@@ -4,13 +4,13 @@ Fecha de corte: **2026-10-02**. Los conteos provienen de `curriculum/catalog.jso
 
 | Estado | Clases | Significado |
 |---|---:|---|
-| Inventariada | 19.051 | OA, nivel, asignatura, eje y fuente oficial identificados |
-| Secuenciada | 19.051 | posición, fase y duración propuestas dentro del OA |
+| Inventariada | 19.260 | OA, nivel, asignatura, eje y fuente oficial identificados |
+| Secuenciada | 19.260 | posición, fase y duración propuestas dentro del OA |
 | Borrador | 0 | no quedan borradores |
-| Desarrollada | 14.895 | contenido disciplinar específico validado contra el contrato estructural |
+| Desarrollada | 15.104 | contenido disciplinar específico validado contra el contrato estructural |
 | Integrada | 4.156 | habilidades o actitudes incorporadas dentro de las clases de contenido |
 | Revisada | 0 | control pedagógico, disciplinar, documental y técnico humano |
-| Publicada | 19.051 | Markdown y HTML accesibles, enlazados y verificados automáticamente |
+| Publicada | 19.260 | Markdown y HTML accesibles, enlazados y verificados automáticamente |
 
 “Publicada” describe disponibilidad técnica; no sustituye “desarrollada” ni “revisada”. **Desde 1° básico hasta 4° medio, los doce niveles tienen desarrollo interno completo**. La revisión humana permanece separada y pendiente.
 
@@ -351,18 +351,24 @@ Límites: escrito por IA y leído por otra instancia de IA, sin revisión humana
 |---|---|---:|---:|---:|
 | 1.º básico | Religión Católica | 5 | 30 | 30 |
 | 1.º básico | Religión Evangélica | 6 | 39 | 39 |
-| **Total** | | **11** | **69** | **69** |
+| 2.º básico | Religión Católica | 5 | 30 | 30 |
+| 2.º básico | Religión Evangélica | 5 | 38 | 38 |
+| 3.º básico | Religión Católica | 6 | 36 | 36 |
+| 3.º básico | Religión Evangélica | 5 | 38 | 38 |
+| 4.º básico | Religión Católica | 6 | 36 | 36 |
+| 4.º básico | Religión Evangélica | 5 | 31 | 31 |
+| **Total** | | **43** | **278** | **278** |
 
-Avance de la fase: 69 de 700 clases estimadas (9,9 %). Cursos propios `religion-<nivel>` que no alteran las cifras de los niveles comunes. Escrito por IA y leído por otra instancia de IA; **sin aprobación ni revisión de la autoridad religiosa y sin revisión humana**. Índice en [docs/religion/README.md](docs/religion/README.md) e [inventario](docs/RELIGION_INVENTARIO.md).
+Avance de la fase: 278 de 709 clases estimadas (39,2 %). Cursos propios `religion-<nivel>` que no alteran las cifras de los niveles comunes. Escrito por IA y leído por otra instancia de IA; **sin aprobación ni revisión de la autoridad religiosa y sin revisión humana**. Índice en [docs/religion/README.md](docs/religion/README.md) e [inventario](docs/RELIGION_INVENTARIO.md).
 
 <!-- /REL:estado -->
 ## Cobertura publicada
 
 - 12 niveles, desde 1° básico hasta 4° medio, más 27 electivos HC, especialidades técnico-profesionales de 3° y 4° medio, asignaturas de EPJA y cursos optativos de Religión.
 - 134 asignaturas o denominaciones curriculares (35 de formación general, 27 electivos HC, 53 de formación técnico-profesional contando las menciones como denominaciones propias, y 17 de EPJA, más 2 de Religión).
-- 4.163 objetivos: 4.152 OA oficiales y 11 objetivos o unidades de Religión (optativa).
+- 4.195 objetivos: 4.152 OA oficiales y 43 objetivos o unidades de Religión (optativa).
 - 595 vínculos de lectura asociados por MINEDUC.
-- 4.163 páginas HTML de OA con anclas estables para 19.051 registros pedagógicos: 14.895 clases y 4.156 experiencias integradas.
+- 4.195 páginas HTML de OA con anclas estables para 19.260 registros pedagógicos: 15.104 clases y 4.156 experiencias integradas.
 
 ## Próximo gate editorial
 

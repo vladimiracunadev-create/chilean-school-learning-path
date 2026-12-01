@@ -200,13 +200,19 @@ Fuentes y lógica en [RELIGION_INVENTARIO.md](RELIGION_INVENTARIO.md). Índice: 
 |---|---|---:|---:|---:|---:|---:|
 | 1.º básico | Religión Católica | 5 | 30 | 30 | 0 | 100 % |
 | 1.º básico | Religión Evangélica | 6 | 39 | 39 | 0 | 100 % |
+| 2.º básico | Religión Católica | 5 | 30 | 30 | 0 | 100 % |
+| 2.º básico | Religión Evangélica | 5 | 38 | 38 | 0 | 100 % |
+| 3.º básico | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
+| 3.º básico | Religión Evangélica | 5 | 38 | 38 | 0 | 100 % |
+| 4.º básico | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
+| 4.º básico | Religión Evangélica | 5 | 31 | 31 | 0 | 100 % |
 
 | Nivel de la fase | Clases (estimadas salvo lo publicado) | Con cuaderno | % |
 |---|---:|---:|---:|
 | 1.º básico | 69 | 69 | 100,0 % |
-| 2.º básico | 65 | 0 | 0,0 % |
-| 3.º básico | 71 | 0 | 0,0 % |
-| 4.º básico | 64 | 0 | 0,0 % |
+| 2.º básico | 68 | 68 | 100,0 % |
+| 3.º básico | 74 | 74 | 100,0 % |
+| 4.º básico | 67 | 67 | 100,0 % |
 | 5.º básico | 75 | 0 | 0,0 % |
 | 6.º básico | 70 | 0 | 0,0 % |
 | 7.º básico | 72 | 0 | 0,0 % |
@@ -215,6 +221,6 @@ Fuentes y lógica en [RELIGION_INVENTARIO.md](RELIGION_INVENTARIO.md). Índice: 
 | 2.º medio | 36 | 0 | 0,0 % |
 | 3.º medio | 36 | 0 | 0,0 % |
 | 4.º medio | 36 | 0 | 0,0 % |
-| **Fase D** | **700** | **69** | **9,9 %** |
+| **Fase D** | **709** | **278** | **39,2 %** |
 
 <!-- /REL:avance -->

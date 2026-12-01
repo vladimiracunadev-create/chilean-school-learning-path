@@ -353,5 +353,11 @@ Estado: dosificación y cuadernos escritos con redacción propia a partir de los
 - **Derechos:** los PDF de origen están en sitios de las instituciones religiosas; el decreto que declara el programa evangélico no se verificó en una fuente oficial del Estado.
 - **Religión Católica · 1.º básico:** ver su [guía](religion/1-basico-religion-catolica.md).
 - **Religión Evangélica · 1.º básico:** ver su [guía](religion/1-basico-religion-evangelica.md).
+- **Religión Católica · 2.º básico:** ver su [guía](religion/2-basico-religion-catolica.md).
+- **Religión Evangélica · 2.º básico:** ver su [guía](religion/2-basico-religion-evangelica.md).
+- **Religión Católica · 3.º básico:** ver su [guía](religion/3-basico-religion-catolica.md).
+- **Religión Evangélica · 3.º básico:** ver su [guía](religion/3-basico-religion-evangelica.md).
+- **Religión Católica · 4.º básico:** ver su [guía](religion/4-basico-religion-catolica.md).
+- **Religión Evangélica · 4.º básico:** ver su [guía](religion/4-basico-religion-evangelica.md).
 
 <!-- /REL:rev -->

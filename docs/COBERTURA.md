@@ -1,6 +1,6 @@
 # Cobertura completa y navegable
 
-El catálogo cubre 12 niveles, 4.163 Objetivos de Aprendizaje (OA) y 19.051 registros pedagógicos: 14.895 clases disciplinares y 4.156 experiencias de integración transversal. Estas experiencias no son clases independientes. El [índice curricular Markdown](../CURRICULUM.md) permite abrir cada OA sin mezclar la navegación del sitio HTML.
+El catálogo cubre 12 niveles, 4.195 Objetivos de Aprendizaje (OA) y 19.260 registros pedagógicos: 15.104 clases disciplinares y 4.156 experiencias de integración transversal. Estas experiencias no son clases independientes. El [índice curricular Markdown](../CURRICULUM.md) permite abrir cada OA sin mezclar la navegación del sitio HTML.
 
 | Nivel | OA | Propuestas | Desarrolladas | Integradas | Borradores |
 |---|---:|---:|---:|---:|---:|
@@ -30,13 +30,16 @@ El catálogo cubre 12 niveles, 4.163 Objetivos de Aprendizaje (OA) y 19.051 regi
 <!-- /EPJA:cob -->
 <!-- REL:cob -->
 | Religión (optativa) · 1.º básico | 11 | 69 | 69 | 0 | 0 |
+| Religión (optativa) · 2.º básico | 10 | 68 | 68 | 0 | 0 |
+| Religión (optativa) · 3.º básico | 11 | 74 | 74 | 0 | 0 |
+| Religión (optativa) · 4.º básico | 11 | 67 | 67 | 0 | 0 |
 <!-- /REL:cob -->
-| **Total** | **4.163** | **19.051** | **14.895** | **4.156** | **0** |
+| **Total** | **4.195** | **19.260** | **15.104** | **4.156** | **0** |
 
 “Secuenciada” significa que la clase tiene posición y dosificación. “Desarrollada” exige contenido pedagógico completo. “Revisada” exige evidencia humana registrada; actualmente hay 0 clases revisadas. Estas categorías no son equivalentes.
 
 <!-- REL:nota -->
-Del total de 4.163 objetivos, 4.152 son OA oficiales y 11 son objetivos o unidades de Religión (optativa), que se publican en cursos propios fuera de los doce niveles.
+Del total de 4.195 objetivos, 4.152 son OA oficiales y 43 son objetivos o unidades de Religión (optativa), que se publican en cursos propios fuera de los doce niveles.
 
 <!-- /REL:nota -->
 En 7° básico, las doce denominaciones curriculares reúnen 760 clases desarrolladas y 515 experiencias integradas. No quedan propuestas secuenciadas ni borradores en el nivel.

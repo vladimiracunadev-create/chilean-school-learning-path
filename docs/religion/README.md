@@ -10,9 +10,15 @@ Religión se publica en **cursos propios** (`religion-<nivel>`), separados de lo
 |---|---|---:|---:|---:|---|
 | 1.º básico | Religión Católica | 5 | 30 | 30 | [📘 Leer guía](1-basico-religion-catolica.md) |
 | 1.º básico | Religión Evangélica | 6 | 39 | 39 | [📘 Leer guía](1-basico-religion-evangelica.md) |
-| **Total publicado** | | **11** | **69** | **69** | |
+| 2.º básico | Religión Católica | 5 | 30 | 30 | [📘 Leer guía](2-basico-religion-catolica.md) |
+| 2.º básico | Religión Evangélica | 5 | 38 | 38 | [📘 Leer guía](2-basico-religion-evangelica.md) |
+| 3.º básico | Religión Católica | 6 | 36 | 36 | [📘 Leer guía](3-basico-religion-catolica.md) |
+| 3.º básico | Religión Evangélica | 5 | 38 | 38 | [📘 Leer guía](3-basico-religion-evangelica.md) |
+| 4.º básico | Religión Católica | 6 | 36 | 36 | [📘 Leer guía](4-basico-religion-catolica.md) |
+| 4.º básico | Religión Evangélica | 5 | 31 | 31 | [📘 Leer guía](4-basico-religion-evangelica.md) |
+| **Total publicado** | | **43** | **278** | **278** | |
 
 ## Lo que no cubre
 
-- Los niveles todavía no publicados de la fase (ver el [inventario](../RELIGION_INVENTARIO.md)): publicado 1.º básico.
+- Los niveles todavía no publicados de la fase (ver el [inventario](../RELIGION_INVENTARIO.md)): publicado 1.º básico, 2.º básico, 3.º básico, 4.º básico.
 - Otros credos con programa aprobado según fuentes secundarias: quedan pendientes porque no se obtuvo su texto.

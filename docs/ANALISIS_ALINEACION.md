@@ -2478,3 +2478,42 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 | OA | Clase | Título planificado | Cobertura OA | Cobertura título | Oración media | Señales |
 |---|---:|---|---:|---:|---:|---|
 | REL-EVA-1B-OAR-03 | 3 | La tierra donde vivió Jesús | 26 % | 33 % | 7.3 | — |
+
+## Religión (optativa) · 2.º básico
+
+Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 50 %, o explicación con oraciones de más de 18 palabras en promedio, o respuestas «depende» en ejercicios cerrados.
+
+### Resumen por asignatura
+
+| Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
+|---|---:|---:|---:|
+| religion-catolica | 30 | 61 % | 0 |
+| religion-evangelica | 38 | 37 % | 0 |
+
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 2.º básico):** 0 de 68.
+
+## Religión (optativa) · 3.º básico
+
+Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 50 %, o explicación con oraciones de más de 20 palabras en promedio, o respuestas «depende» en ejercicios cerrados.
+
+### Resumen por asignatura
+
+| Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
+|---|---:|---:|---:|
+| religion-catolica | 36 | 63 % | 0 |
+| religion-evangelica | 38 | 38 % | 0 |
+
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 3.º básico):** 0 de 74.
+
+## Religión (optativa) · 4.º básico
+
+Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 50 %, o explicación con oraciones de más de 20 palabras en promedio, o respuestas «depende» en ejercicios cerrados.
+
+### Resumen por asignatura
+
+| Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
+|---|---:|---:|---:|
+| religion-catolica | 36 | 59 % | 0 |
+| religion-evangelica | 31 | 39 % | 0 |
+
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 4.º básico):** 0 de 67.

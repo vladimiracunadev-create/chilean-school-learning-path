@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-01 · Fase D (Religión): 2.º, 3.º y 4.º básico
+
+- Se publica Religión, asignatura optativa, en cursos propios (`religion-<nivel>`, cobertura `religion-optativa`) que no alteran las cifras de los niveles comunes ni entran en sus PDF. Religión Católica de 2.º básico: 30 clases en 5 objetivos. Religión Evangélica de 2.º básico: 38 clases en 5 objetivos. Religión Católica de 3.º básico: 36 clases en 6 objetivos. Religión Evangélica de 3.º básico: 38 clases en 5 objetivos. Religión Católica de 4.º básico: 36 clases en 6 objetivos. Religión Evangélica de 4.º básico: 31 clases en 5 objetivos. Catálogo: 19.260 registros (15.104 clases y 4.156 integradas) y 4.195 OA y unidades.
+- Fuentes: programa católico de la Conferencia Episcopal (2020) y programa evangélico de CONAEV (2017), publicados en sitios de las instituciones religiosas; redacción propia, referencias bíblicas sin reproducir traducciones.
+- Las citas del programa evangélico que no existen o no sostienen su tema se reemplazaron y quedan anotadas en las guías y en el inventario; los relatos sensibles se cuentan sin detalles y requieren revisión de especialista.
+- Límites: escrito y leído por IA; sin aprobación ni revisión de la autoridad religiosa y sin revisión humana, ambas requeridas antes del aula. Avance de la fase: 278 de 709 clases estimadas. Detalle en [docs/RELIGION_INVENTARIO.md](docs/RELIGION_INVENTARIO.md).
+
 ## 2026-12-01 · Fase D (Religión): 1.º básico (69 clases de Religión Católica y Evangélica)
 
 - Se publica Religión, asignatura optativa, en cursos propios (`religion-<nivel>`, cobertura `religion-optativa`) que no alteran las cifras de los niveles comunes ni entran en sus PDF. Religión Católica de 1.º básico: 30 clases en 5 objetivos. Religión Evangélica de 1.º básico: 39 clases en 6 objetivos. Catálogo: 19.051 registros (14.895 clases y 4.156 integradas) y 4.163 OA y unidades.
