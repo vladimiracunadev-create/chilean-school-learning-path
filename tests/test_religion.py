@@ -47,6 +47,13 @@ class ReligionSourceTests(unittest.TestCase):
             self.assertEqual([e["item"]["numero"] for e in evangelical], [0, 1, 2, 3, 4], tag)
             self.assertEqual([e["count"] for e in evangelical], topics, tag)
 
+    def test_secondary_dosage_follows_catholic_program(self):
+        for tag in ("1M", "2M", "3M", "4M"):
+            entries = [e for e in rel.ENTRIES.values() if e["tag"] == tag]
+            self.assertEqual({e["credo"] for e in entries}, {"CAT"}, tag)
+            self.assertEqual(sorted(e["item"]["numero"] for e in entries), [1, 2, 3, 4, 5, 6], tag)
+            self.assertTrue(all(e["count"] == 6 for e in entries), tag)
+
     def test_every_class_has_references_and_every_unit_objective_is_used(self):
         for code, entry in rel.ENTRIES.items():
             for clase in entry["item"]["clases"]:

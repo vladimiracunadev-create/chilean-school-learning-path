@@ -207,6 +207,86 @@ def _plan_steps(stage: int, clase: dict) -> tuple[str, str, str, str, str]:
     )
 
 
+def _plan_steps_media(stage: int, clase: dict) -> tuple[str, str, str, str, str]:
+    """Las mismas seis etapas para Enseñanza Media: fuentes, argumentos y diálogo."""
+    scene, question, refs, title = clase["escena"], clase["pregunta"], _refs(clase), clase["titulo"]
+    idea = clase["idea"]
+    if stage == 0:
+        return (
+            f"Presenta el caso: {scene}. Cada estudiante escribe qué observa, qué supone y qué le falta saber.",
+            f"Piensa en voz alta ante la pregunta «{question}»: separa hechos, valoraciones y opiniones, y registra las ideas sin calificarlas.",
+            f"En grupos analizan otra arista del caso («{title}»), listan a las personas afectadas y formulan una pregunta para la unidad.",
+            f"Cada estudiante escribe una posición provisional sobre «{question}» con una razón; puede usar un caso inventado y no necesita contar nada personal.",
+            f"Cierra con la pregunta «{question}» y registra qué dudas quedan abiertas para la clase siguiente.",
+        )
+    if stage == 1:
+        return (
+            f"Presenta {refs} como fuente de la clase: qué tipo de texto es, de dónde viene y qué pregunta ayuda a responder.",
+            f"Explica con palabras propias el contenido de {refs} y deja clara la atribución: {idea}.",
+            f"En grupos separan en una tabla lo que la fuente afirma de lo que cada uno interpreta y responden: «{question}».",
+            "Cada estudiante resume la fuente en un párrafo propio, indica su referencia y distingue la enseñanza de su opinión.",
+            f"Ticket: responde «{question}» apoyándose en una idea de la fuente.",
+        )
+    if stage == 2:
+        return (
+            f"Recupera la fuente anterior y presenta los términos de la clase a partir de este caso: {scene}.",
+            f"Define cada término con un ejemplo y un contraejemplo y relaciónalo con la idea: {idea}.",
+            f"En parejas construyen un mapa de relaciones entre los términos, justifican cada vínculo y conversan «{question}».",
+            "Cada estudiante usa dos términos en un párrafo que explique el caso sin confundirlos.",
+            f"Ticket: define con sus palabras un término trabajado en «{title}» y da un contraejemplo.",
+        )
+    if stage == 3:
+        return (
+            f"Plantea el caso: {scene}. Pregunta qué ocurre, a quién afecta y qué información falta antes de proponer soluciones.",
+            f"Muestra cómo aplicar un criterio tomado de la idea de la clase ({idea}) y compara dos decisiones posibles con sus consecuencias.",
+            f"En grupos evalúan dos alternativas con esos criterios y responden «{question}», declarando qué argumento pesa más.",
+            "Cada estudiante resuelve por escrito un caso parecido: decisión, criterio usado, consecuencia prevista y un límite.",
+            f"Ticket: nombra el criterio principal de «{title}» y una acción concreta que lo cumple.",
+        )
+    if stage == 4:
+        return (
+            f"Acuerda reglas de diálogo (escuchar, repetir con fidelidad lo que dijo otra persona, criticar ideas y no personas) y presenta: {scene}.",
+            f"Modela cómo decir «en la tradición católica se enseña que…», «según esta otra fuente…» y «yo sostengo que… porque…». Idea de la clase: {idea}.",
+            f"En un foro breve discuten «{question}»; cada grupo formula con justicia una postura que no comparte. Hablar es voluntario.",
+            "Cada estudiante escribe el mejor argumento que escuchó en contra de su posición y una respuesta respetuosa.",
+            f"Ticket: registra un punto de acuerdo y un desacuerdo legítimo sobre «{title}».",
+        )
+    return (
+        f"Recupera las preguntas de las clases del objetivo y presenta el caso final: {scene}.",
+        f"Reconstruye en un esquema las ideas trabajadas ({idea}) e indica la fuente de cada una: {refs}.",
+        f"En parejas se interrogan con «{question}», revisan sus argumentos y completan lo que falte.",
+        "Cada estudiante elabora su síntesis y se autoevalúa: lo que puede explicar, lo que necesita repasar y una evidencia propia.",
+        f"Ticket: explica una idea de «{title}» con su fuente y marca cómo la domina (puedo, con ayuda, todavía no).",
+    )
+
+
+def _media_fields(clase: dict) -> dict:
+    """Materiales, apoyos y tareas para Enseñanza Media (reemplazan los de básica)."""
+    title, refs = clase["titulo"], _refs(clase)
+    return {
+        "materials": f"Cuaderno y pizarra; el docente presenta {refs} con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.",
+        "support": f"Entrega un glosario y un esquema de «{title}» con espacios para completar, y permite responder de forma oral.",
+        "extension": f"Contrasta «{title}» con otra fuente o postura, señala coincidencias y diferencias y evalúa qué argumento es más sólido.",
+        "evidence": f"Explicación individual (oral o escrita) sobre «{title}» que distingue la fuente, la interpretación y la opinión propia.",
+        "criteria": [
+            f"explica con sus palabras al menos una idea de «{title}» e indica de qué fuente proviene",
+            "usa una frase que atribuye la enseñanza (según la fuente, en esta tradición se enseña)",
+            "argumenta y escucha con respeto a quien piensa o cree distinto",
+        ],
+        "next_step": f"Si confunde la enseñanza con su opinión en «{title}», revisa la fuente con una tabla de dos columnas; si argumenta con claridad, avanza al tema siguiente.",
+        "short_version": f"En 45 minutos conserva el caso inicial, la explicación de {refs}, una discusión breve y el ticket de salida.",
+        "home_task": f"Escribe un párrafo que explique «{title}» con un argumento propio; no necesitas contar nada personal ni de tu familia.",
+        "complementary": [
+            f"Preparar una tabla de argumentos a favor y en contra sobre un caso inventado de «{title}».",
+            f"Elaborar un glosario de «{title}» con ejemplos y contraejemplos.",
+        ],
+        "difficulty_actions": [
+            {"signal": f"No logra explicar la idea central de «{title}»", "action": "Dividir la idea en dos preguntas y completar un esquema con la fuente.", "check": "Explica la idea en dos oraciones propias."},
+            {"signal": "Se incomoda al hablar de creencias o de su familia", "action": "Cambiar a un personaje inventado y recordar que participar escuchando también vale.", "check": "Trabaja con el personaje sin exponer datos personales."},
+        ],
+    }
+
+
 def _topic_steps(clase: dict) -> tuple[str, str, str, str, str]:
     """Clase evangélica: un tema oficial completo en una sola clase."""
     scene, question, refs, title = clase["escena"], clase["pregunta"], _refs(clase), clase["titulo"]
@@ -226,14 +306,15 @@ def _lesson(entry: dict, index: int) -> dict:
     program = PROGRAMS[credo]["programa"]
     title, idea, refs = clase["titulo"], clase["idea"], _refs(clase)
     if credo == "CAT":
-        opening, model, guided, independent, ticket = _plan_steps(index, clase)
+        steps = _plan_steps_media if entry["tag"].endswith("M") else _plan_steps
+        opening, model, guided, independent, ticket = steps(index, clase)
         stage = STAGES_CAT[index][0].lower()
         purpose = f"Según {program}, avanzar en «{_lower(entry['item']['tema'])}» mediante la etapa de {stage}: {idea}."
     else:
         opening, model, guided, independent, ticket = _topic_steps(clase)
         goals = ", ".join(str(n) for n in clase.get("objetivos", []))
         purpose = f"Según {program}, trabajar el tema «{title}» (unidad {entry['item']['numero']}, objetivo {goals}): {idea}."
-    return {
+    lesson = {
         "title": title,
         "purpose": purpose,
         "goal": f"Hoy voy a trabajar el tema «{title}» y a explicar con mis palabras lo que se cuenta o se enseña.",
@@ -260,6 +341,9 @@ def _lesson(entry: dict, index: int) -> dict:
         ],
         "specialist_coordination": "La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.",
     }
+    if entry["tag"].endswith("M"):
+        lesson.update(_media_fields(clase))
+    return lesson
 
 
 def build_sequence(code: str) -> dict | None:

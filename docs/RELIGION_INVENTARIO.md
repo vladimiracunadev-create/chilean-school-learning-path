@@ -191,6 +191,21 @@ Cada caso queda anotado en la [guía evangélica](religion/8-basico-religion-eva
 - Citas con errata o que no sostienen su tema: Isaías 45:18, Lucas 2:13-17, Joel 2:18 (se usa 2:28), «Juan 2:15-17» (1 Juan 2:15-17), «Mateos 9:13», 2 Samuel 11:2 (se usa 2 Samuel 12) y Marcos 16:15-19 (solo el versículo 15).
 - Pueblos originarios, comparación entre religiones, evolución y cuerpo humano, sacramentos, dones, Trinidad y profecías requieren especialista o autoridad religiosa.
 
+## 5 nonies. Enseñanza Media: cifras confirmadas contando en los textos
+
+| Nivel | Unidades del programa | Objetivos en el catálogo | Clases | Semanas que declara el programa |
+|---|---:|---:|---:|---:|
+| 1.º medio | 4 | 6 OA | 36 | 38 |
+| 2.º medio | 4 | 6 OA | 36 | 38 |
+| 3.º medio | 4 | 6 OA | 36 | 38 |
+| 4.º medio | 4 | 6 OA | 36 | 38 |
+| **Total** | | **24** | **144** | |
+
+- Solo hay Religión Católica: entre las fuentes obtenidas no hay programa evangélico de Enseñanza Media.
+- El plan docente de media trabaja con fuentes, argumentos y diálogo; el de básica no cambió.
+- Ajustes: en 1.º medio (OA 3, clase 4) se cuenta además la pregunta de Lucas 10:25-29, fuera del rango citado; en 2.º medio se agregó Lumen gentium 28 (OA 4, clase 3); en 3.º medio se corrigió la idea de OA 2, clase 6 (Compendio 582), y las formulaciones sobre la Trinidad se declaran como lectura posterior; en 4.º medio (OA 6, clase 2) lo referido a Urías se atribuye a 2 Samuel 11.
+- Biblia, documentos de la Iglesia y textos civiles o filosóficos citados se contrastaron de memoria, sin los textos fuente. Las fichas sobre judaísmo, islam, budismo y pueblos originarios requieren especialista o la comunidad.
+
 ## 6. Plan de la fase
 
 | Nivel | Religión Católica | Religión Evangélica | Total | Estado |
@@ -203,14 +218,17 @@ Cada caso queda anotado en la [guía evangélica](religion/8-basico-religion-eva
 | 6.º básico | 36 | 34 | 70 | publicado |
 | 7.º básico | 36 | 36 | 72 | publicado |
 | 8.º básico | 36 | 35 | 71 | publicado |
-| 1.º a 4.º medio | 36 cada uno | sin programa obtenido | 144 | pendiente |
-| **Total estimado** | **420** | **290** | **710** | 566 publicadas |
+| 1.º medio | 36 | sin programa obtenido | 36 | publicado |
+| 2.º medio | 36 | sin programa obtenido | 36 | publicado |
+| 3.º medio | 36 | sin programa obtenido | 36 | publicado |
+| 4.º medio | 36 | sin programa obtenido | 36 | publicado |
+| **Total** | **420** | **290** | **710** | 710 publicadas |
 
-Las cifras de 1.º a 8.º básico están contadas en los programas; las de Enseñanza Media son el plan y se confirman al publicarlas.
+Todas las cifras están contadas en los programas. Queda fuera, y declarada como pendiente, la Religión Evangélica de Enseñanza Media.
 
 ## 7. Cómo agregar un nivel
 
-1. Leer las páginas del nivel en los programas y escribir la dosificación en `sources/religion-programas.json` (entrada `cursos["<n>-basico"]`; el generador del dato de 1.º básico se conserva como modelo fuera del repositorio).
+1. Leer las páginas del nivel en los programas y escribir la dosificación en `sources/religion-programas.json` (entrada `cursos["<n>-basico"]` o `cursos["<n>-medio"]`; el generador del dato de 1.º básico se conserva como modelo fuera del repositorio).
 2. Generar las fichas, escribir los cuadernos `scripts/student_content_rel*.py` (autor) y hacer la lectura independiente.
 3. Comprobar con `scripts/check_student_module.py`, actualizar guías y cifras, correr validadores y pruebas y publicar.
 

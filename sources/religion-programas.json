@@ -9376,6 +9376,2063 @@
      }
     ]
    }
+  },
+  "1-medio": {
+   "CAT": {
+    "semanas": 38,
+    "unidades": [
+     {
+      "numero": 1,
+      "titulo": "Características del desarrollo humano y el impacto en el medioambiente",
+      "oa": [
+       1,
+       2
+      ],
+      "oaa": [
+       1
+      ],
+      "paginas": "185-189"
+     },
+     {
+      "numero": 2,
+      "titulo": "El pensamiento social de la Iglesia: una propuesta de humanización",
+      "oa": [
+       2,
+       3
+      ],
+      "oaa": [
+       7
+      ],
+      "paginas": "190-193"
+     },
+     {
+      "numero": 3,
+      "titulo": "El centro del mensaje de Jesús es el amor y respeto al prójimo",
+      "oa": [
+       4,
+       5
+      ],
+      "oaa": [
+       8
+      ],
+      "paginas": "194-197"
+     },
+     {
+      "numero": 4,
+      "titulo": "Los valores que surgen de la propuesta espiritual de Jesús",
+      "oa": [
+       5,
+       6
+      ],
+      "oaa": [
+       2
+      ],
+      "paginas": "197-201"
+     }
+    ],
+    "objetivos": [
+     {
+      "numero": 1,
+      "tema": "Ciencia, tecnología y ecología al servicio de las personas y de la casa común",
+      "descripcion": "Analizar el desarrollo científico, tecnológico y ecológico a la luz del Evangelio y de la tradición de la Iglesia, y valorar en qué aporta a las personas y al cuidado de la casa común.",
+      "vocabulario": "desarrollo, ciencia, tecnología, progreso, desarrollo humano integral, ecología integral, casa común, límite ético",
+      "errores": [
+       "creer que todo avance técnico es progreso solo por ser nuevo",
+       "pensar que la tradición de la Iglesia rechaza la ciencia"
+      ],
+      "clases": [
+       {
+        "titulo": "Avances que cambian la vida diaria",
+        "idea": "un avance puede evaluarse preguntando a quién ayuda, a quién deja fuera y qué efecto tiene en el entorno; el relato de Génesis cuenta que el ser humano fue puesto en el jardín para cultivarlo y cuidarlo",
+        "referencias": [
+         "Génesis 2,15"
+        ],
+        "escena": "en un liceo inventado, el curso de Antonia discute si conviene cambiar de teléfono cada año",
+        "pregunta": "¿Cómo se sabe si un avance mejora de verdad la vida?",
+        "nota": "Génesis 2,15 no habla de tecnología; relacionar cultivar y cuidar con los avances actuales es una aplicación y debe presentarse como tal."
+       },
+       {
+        "titulo": "Laudato si’: el poder de la técnica y la responsabilidad",
+        "idea": "la encíclica Laudato si’ del papa Francisco (2015) reconoce que la ciencia y la técnica bien orientadas mejoran la calidad de vida, y advierte que más poder no equivale a progreso si no crecen la responsabilidad, los valores y la conciencia",
+        "referencias": [
+         "Laudato si’ 102-105"
+        ],
+        "escena": "Bruno prepara una exposición sobre un invento útil que también puede usarse para dañar",
+        "pregunta": "¿Qué reconoce y qué advierte la encíclica sobre el poder técnico?"
+       },
+       {
+        "titulo": "Desarrollo humano integral y ecología integral",
+        "idea": "el papa Pablo VI enseñó en Populorum progressio (1967) que el desarrollo auténtico no se reduce al crecimiento económico y debe promover a todas las personas y a toda la persona; Laudato si’ enseña que la crisis social y la ambiental son una sola crisis; el Informe sobre Desarrollo Humano de la ONU (PNUD, 1990) define el desarrollo humano como ampliar las opciones de las personas",
+        "referencias": [
+         "Populorum progressio 14",
+         "Laudato si’ 137-139"
+        ],
+        "escena": "dos grupos inventados definen el progreso de una comuna: uno cuenta solo ingresos y otro suma salud, estudio y aire limpio",
+        "pregunta": "¿En qué se parecen y en qué difieren estas formas de entender el desarrollo?",
+        "nota": "La definición del PNUD (1990) destaca vida larga y saludable, acceso al conocimiento y recursos para un nivel de vida digno; es una fuente civil, distinta del Magisterio."
+       },
+       {
+        "titulo": "Evaluar una tecnología con criterios",
+        "idea": "Laudato si’ plantea que es posible limitar la técnica, orientarla y ponerla al servicio de un progreso más sano, humano, social e integral, como cuando comunidades de pequeños productores eligen formas de producir menos contaminantes; en Mateo, Jesús enseña a reconocer a las personas por sus frutos",
+        "referencias": [
+         "Laudato si’ 112",
+         "Mateo 7,16-17"
+        ],
+        "escena": "el consejo escolar inventado de Camilo evalúa comprar equipos nuevos o reparar los que ya tiene",
+        "pregunta": "¿Qué criterios ayudan a decidir si esta tecnología sirve a las personas y al entorno?",
+        "nota": "Mateo 7,16-17 trata de reconocer a los falsos profetas; usar la imagen de los frutos para juzgar una tecnología es una aplicación."
+       },
+       {
+        "titulo": "Ciencia, fe y límites éticos en diálogo",
+        "idea": "Laudato si’ sostiene que la ciencia y la religión miran la realidad de modos distintos y pueden dialogar con provecho, y pide un debate científico y social amplio y responsable sobre intervenciones como los organismos genéticamente modificados",
+        "referencias": [
+         "Laudato si’ 62",
+         "Laudato si’ 135"
+        ],
+        "escena": "en un debate inventado, Diana habla desde su fe y Elías, que no es creyente, habla desde la evidencia y los derechos",
+        "pregunta": "¿Qué preguntas éticas pueden conversar juntas personas creyentes y no creyentes?",
+        "nota": "Presentar el tema sin dar por cerrada la discusión científica ni pedir que se declare la fe."
+       },
+       {
+        "titulo": "Cierre: argumentar sobre desarrollo y casa común",
+        "idea": "repasar los criterios sobre el avance técnico, el desarrollo integral y la ecología integral, y construir un texto con tesis, argumentos y conclusión",
+        "referencias": [
+         "Génesis 2,15",
+         "Laudato si’ 112"
+        ],
+        "escena": "Fernanda redacta una columna para el diario mural inventado sobre el uso de la energía en su liceo",
+        "pregunta": "¿Cómo se argumenta que un avance ayuda o daña a las personas y a la casa común?"
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "tema": "Responsabilidad compartida para construir una cultura que cuida",
+      "descripcion": "Relacionar el principio de responsabilidad y el cuidado de la casa común, desde la mirada de la Doctrina Social de la Iglesia, con la construcción de una cultura humana en la que participan personas y grupos.",
+      "vocabulario": "responsabilidad, Doctrina Social de la Iglesia, casa común, bien común, generaciones futuras, ciudadanía ecológica, corresponsabilidad, participación",
+      "errores": [
+       "creer que lo que es de todos no es responsabilidad de nadie",
+       "pensar que solo las acciones individuales importan y no las de grupos e instituciones"
+      ],
+      "clases": [
+       {
+        "titulo": "¿Quién responde por lo que es de todos?",
+        "idea": "el relato de Génesis cuenta que, después de que Caín mató a su hermano Abel, Dios le preguntó por él y Caín quiso negar que le correspondiera cuidarlo; Laudato si’ usa este relato para enseñar que dañar la relación con el prójimo daña también la relación con la tierra",
+        "referencias": [
+         "Génesis 4,9",
+         "Laudato si’ 70"
+        ],
+        "escena": "tras una jornada inventada, el parque junto al liceo de Gaspar queda con basura y cada grupo culpa a otro",
+        "pregunta": "¿Qué significa hacerse responsable de otros y de un lugar compartido?",
+        "nota": "Mencionar la muerte de Abel sin detalles."
+       },
+       {
+        "titulo": "La Doctrina Social y las generaciones futuras",
+        "idea": "la Doctrina Social de la Iglesia es su enseñanza sobre la vida en sociedad; Laudato si’ enseña que el bien común incluye a las generaciones futuras y pregunta qué clase de mundo se quiere dejar a quienes vienen después",
+        "referencias": [
+         "Laudato si’ 159-160"
+        ],
+        "escena": "Helena entrevista a un personaje inventado sobre el estero de su barrio hace treinta años",
+        "pregunta": "¿Por qué las decisiones de hoy obligan a pensar en quienes vivirán mañana?"
+       },
+       {
+        "titulo": "Palabras para actuar: casa común y ciudadanía ecológica",
+        "idea": "Laudato si’ llama a proteger la casa común como un desafío urgente que une a toda la familia humana, y habla de una ciudadanía ecológica que se expresa en hábitos como cuidar el agua, separar residuos, usar transporte público o compartido y apagar luces innecesarias",
+        "referencias": [
+         "Laudato si’ 13",
+         "Laudato si’ 211"
+        ],
+        "escena": "Ignacio arma un glosario para una campaña inventada de su curso",
+        "pregunta": "¿Cómo se pasa de una palabra como responsabilidad a un hábito observable?"
+       },
+       {
+        "titulo": "Grupos que cuidan la casa común",
+        "idea": "Laudato si’ destaca cooperativas locales de energías renovables y asociaciones de barrio que cuidan un lugar público, como una plaza o un edificio abandonado, y así recuperan vínculos entre las personas",
+        "referencias": [
+         "Laudato si’ 179",
+         "Laudato si’ 232"
+        ],
+        "escena": "la junta de vecinos inventada, un curso y una familia se proponen recuperar la plaza de Javiera",
+        "pregunta": "¿Qué aporta cada grupo y en qué se complementan?"
+       },
+       {
+        "titulo": "Diálogo: deberes de cada persona y de todos",
+        "idea": "Laudato si’ invita a un diálogo que incluya a todos sobre cómo construir el futuro del planeta, y recuerda que quienes consumen pueden influir en las empresas porque comprar es también un acto moral",
+        "referencias": [
+         "Laudato si’ 14",
+         "Laudato si’ 206"
+        ],
+        "escena": "en un foro inventado, Karina pide cambiar hábitos personales y León pide exigir cambios a empresas y autoridades",
+        "pregunta": "¿Cómo se debate con respeto sobre quién debe actuar primero?",
+        "nota": "Admitir posturas distintas; no convertir la clase en propaganda de un partido, empresa o campaña."
+       },
+       {
+        "titulo": "Cierre: un proyecto de servicio responsable",
+        "idea": "repasar la responsabilidad compartida, las generaciones futuras, los hábitos ecológicos y el aporte de los grupos, para diseñar un servicio posible a la comunidad",
+        "referencias": [
+         "Génesis 4,9",
+         "Laudato si’ 211",
+         "Laudato si’ 232"
+        ],
+        "escena": "el curso inventado de Magdalena diseña un proyecto con meta, tareas, responsables y una forma de revisar resultados",
+        "pregunta": "¿Qué hace que un proyecto de servicio sea responsable y realizable?",
+        "nota": "Los proyectos no deben exponer a estudiantes a riesgos ni exigir gastar dinero."
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "tema": "La dignidad de cada persona y los más desfavorecidos",
+      "descripcion": "Comprender la dignidad humana y el valor de cada persona, en especial de quienes están más desfavorecidos, desde el Pensamiento Social de la Iglesia como fundamento de la acción cristiana.",
+      "vocabulario": "dignidad, persona, imagen de Dios, bien común, solidaridad, subsidiariedad, vulnerabilidad, discriminación",
+      "errores": [
+       "creer que la dignidad se gana con méritos o se pierde con la pobreza",
+       "confundir solidaridad con dar lo que sobra sin escuchar a quien recibe"
+      ],
+      "clases": [
+       {
+        "titulo": "¿De qué depende el valor de una persona?",
+        "idea": "según el programa católico, la dignidad no depende del éxito, el dinero ni la popularidad; el relato de Génesis cuenta que Dios creó al ser humano, hombre y mujer, a su imagen",
+        "referencias": [
+         "Génesis 1,27"
+        ],
+        "escena": "en un grupo de mensajes inventado, a Nicolás lo tratan según sus notas y la ropa que usa",
+        "pregunta": "¿Qué cambia cuando se mide a una persona por lo que tiene o logra?"
+       },
+       {
+        "titulo": "El relato del juicio y los más pequeños",
+        "idea": "el evangelio de Mateo presenta una enseñanza de Jesús en la que dar comida, bebida, acogida, ropa, cuidado y visita a quien lo necesita se considera hecho al propio Jesús",
+        "referencias": [
+         "Mateo 25,35-40"
+        ],
+        "escena": "Olivia lee el pasaje y anota las necesidades que menciona y quién las atiende en una ciudad inventada",
+        "pregunta": "¿Qué acciones nombra el relato y con quién se identifica Jesús en él?"
+       },
+       {
+        "titulo": "Dignidad y principios del pensamiento social",
+        "idea": "el Compendio de la Doctrina Social de la Iglesia presenta como principios permanentes la dignidad de la persona humana, el bien común, la subsidiariedad y la solidaridad; el bien común reúne las condiciones sociales que permiten a personas y grupos desarrollarse mejor",
+        "referencias": [
+         "Compendio de la Doctrina Social de la Iglesia 160",
+         "Compendio de la Doctrina Social de la Iglesia 164"
+        ],
+        "escena": "Pablo clasifica cuatro situaciones inventadas de su comuna según el principio que está en juego",
+        "pregunta": "¿Cómo se distingue un principio social de otro en un caso concreto?",
+        "nota": "Subsidiariedad: lo mayor apoya a lo menor sin quitarle lo que puede hacer por sí mismo."
+       },
+       {
+        "titulo": "Preferir a quien está más desprotegido",
+        "idea": "la parábola del buen samaritano cuenta que un hombre herido en el camino fue ignorado por un sacerdote y un levita y atendido por un samaritano; la Doctrina Social enseña una opción preferencial por los pobres",
+        "referencias": [
+         "Lucas 10,30-37",
+         "Compendio de la Doctrina Social de la Iglesia 182"
+        ],
+        "escena": "en el paradero inventado de Rocío, una persona mayor se desorienta y varios siguen de largo",
+        "pregunta": "¿Qué ayuda respeta la dignidad y es segura para quien ayuda?",
+        "nota": "Ayudar no exige exponerse: avisar a un adulto o a los servicios de emergencia es una forma válida de ayudar."
+       },
+       {
+        "titulo": "Diálogo sobre la dignidad y la no discriminación",
+        "idea": "el Concilio Vaticano II enseña en Gaudium et spes que debe superarse toda discriminación en los derechos fundamentales; la Declaración Universal de Derechos Humanos (1948) afirma en su artículo 1 que todas las personas nacen libres e iguales en dignidad y derechos",
+        "referencias": [
+         "Gaudium et spes 29",
+         "Declaración Universal de Derechos Humanos, artículo 1"
+        ],
+        "escena": "Samuel y Tamara, de convicciones distintas, redactan juntos un acuerdo de trato para su curso inventado",
+        "pregunta": "¿En qué pueden coincidir distintas posturas al defender la dignidad?",
+        "nota": "No pedir contar experiencias propias de discriminación; trabajar con casos inventados."
+       },
+       {
+        "titulo": "Cierre: la dignidad en acciones concretas",
+        "idea": "repasar la imagen de Dios en el relato, la enseñanza sobre los más pequeños y los principios sociales, aplicados a casos concretos",
+        "referencias": [
+         "Génesis 1,27",
+         "Mateo 25,35-40",
+         "Compendio de la Doctrina Social de la Iglesia 160"
+        ],
+        "escena": "el curso inventado revisa su reglamento de convivencia para ver a quién deja desprotegido",
+        "pregunta": "¿Qué acción concreta reconoce la dignidad y en qué fuente o argumento se apoya?"
+       }
+      ]
+     },
+     {
+      "numero": 4,
+      "tema": "Plenitud de vida y el mensaje de Jesús para humanizar la sociedad",
+      "descripcion": "Relacionar la búsqueda de una vida plena, propia y ajena, con el mensaje central del Evangelio de Jesús sobre el amor, como aporte para una sociedad más humana.",
+      "vocabulario": "plenitud, sentido, mandamiento del amor, prójimo, santidad, testimonio, humanizar, coherencia",
+      "errores": [
+       "confundir plenitud con tener éxito o placer todo el tiempo",
+       "creer que en esta tradición la santidad es solo para personas perfectas o religiosas de profesión"
+      ],
+      "clases": [
+       {
+        "titulo": "¿Qué es vivir con plenitud?",
+        "idea": "las personas entienden la vida plena de formas distintas; el evangelio de Juan pone en boca de Jesús que vino para que tengan vida en abundancia",
+        "referencias": [
+         "Juan 10,10"
+        ],
+        "escena": "en una encuesta inventada, Ulises responde que plenitud es fama y Valentina que es querer y ser querido",
+        "pregunta": "¿Qué diferencia hay entre pasarlo bien un rato y una vida con sentido?"
+       },
+       {
+        "titulo": "El centro del mensaje: amar a Dios y al prójimo",
+        "idea": "Mateo cuenta que un maestro de la ley preguntó por el mandamiento mayor y Jesús unió el amor a Dios con el amor al prójimo como a uno mismo; en Juan, Jesús pide a sus discípulos amarse como él los amó",
+        "referencias": [
+         "Mateo 22,34-40",
+         "Juan 13,34-35"
+        ],
+        "escena": "Ximena compara en un esquema los dos pasajes antes de una conversación inventada con su curso",
+        "pregunta": "¿Qué mandamiento destaca Jesús y cómo se reconoce a sus discípulos según Juan?"
+       },
+       {
+        "titulo": "Plenitud, santidad y humanizar",
+        "idea": "el Concilio Vaticano II enseña en Lumen gentium que todos los cristianos están llamados a la plenitud de la vida cristiana y a la perfección del amor, y que esa santidad favorece un modo de vida más humano en la sociedad; Gaudete et exsultate (2018) la sitúa en las tareas de cada día",
+        "referencias": [
+         "Lumen gentium 40",
+         "Gaudete et exsultate 14"
+        ],
+        "escena": "Yasna explica a su grupo inventado por qué santidad no significa no equivocarse nunca",
+        "pregunta": "¿Cómo se relacionan santidad, amor cotidiano y una sociedad más humana?"
+       },
+       {
+        "titulo": "Un testimonio chileno: Alberto Hurtado",
+        "idea": "Alberto Hurtado (1901-1952), sacerdote jesuita chileno, fundó el Hogar de Cristo en 1944 y fue canonizado en 2005; la primera carta de Juan pide amar con hechos y no solo con palabras",
+        "referencias": [
+         "1 Juan 3,17-18"
+        ],
+        "escena": "Zoe investiga una obra solidaria y la compara con una iniciativa inventada de su barrio",
+        "pregunta": "¿Cómo se nota en hechos concretos un amor que humaniza?",
+        "nota": "Usar solo los datos biográficos de la idea. Personas de otras convicciones también realizan obras solidarias."
+       },
+       {
+        "titulo": "Diálogo sobre los caminos de sentido",
+        "idea": "la primera carta de Pedro pide explicar la propia esperanza con suavidad y respeto; Gaudium et spes propone dialogar también con quienes aprecian valores humanos sin reconocer a Dios",
+        "referencias": [
+         "1 Pedro 3,15-16",
+         "Gaudium et spes 92"
+        ],
+        "escena": "en una mesa inventada, Aurora, creyente, y Benjamín, ateo, explican qué da sentido a sus proyectos",
+        "pregunta": "¿Cómo se expone una convicción sin imponerla ni despreciar otra?",
+        "nota": "El objetivo es explicar y escuchar, no convencer."
+       },
+       {
+        "titulo": "Cierre: el amor como camino de plenitud",
+        "idea": "repasar las ideas de plenitud, el mandamiento del amor, la santidad cotidiana y los testimonios que humanizan",
+        "referencias": [
+         "Juan 10,10",
+         "Mateo 22,37-39",
+         "1 Juan 3,17-18"
+        ],
+        "escena": "el curso inventado de Clemente prepara un panel con acciones que hacen más humano su entorno",
+        "pregunta": "¿Qué relación propone esta tradición entre amar y vivir plenamente?"
+       }
+      ]
+     },
+     {
+      "numero": 5,
+      "tema": "Las bienaventuranzas: una espiritualidad que se hace vida",
+      "descripcion": "Expresar, desde las bienaventuranzas propuestas por Jesús, por qué una espiritualidad y una religiosidad necesitan traducirse en actitudes y acciones.",
+      "vocabulario": "bienaventuranza, espiritualidad, religiosidad, pobreza de espíritu, mansedumbre, misericordia, justicia, paz",
+      "errores": [
+       "entender la mansedumbre como aguantar abusos en silencio",
+       "creer que la espiritualidad es solo un sentimiento privado sin efectos en la conducta"
+      ],
+      "clases": [
+       {
+        "titulo": "Entre lo que se dice y lo que se hace",
+        "idea": "la carta de Santiago enseña que una fe sin obras está muerta y pone el ejemplo de desear abrigo y alimento a alguien sin dárselos",
+        "referencias": [
+         "Santiago 2,14-17"
+        ],
+        "escena": "Dafne publica un mensaje solidario inventado, pero no ayuda cuando su compañero se queda sin materiales",
+        "pregunta": "¿Cuándo una convicción se nota en la vida y cuándo queda en palabras?"
+       },
+       {
+        "titulo": "El relato de las bienaventuranzas",
+        "idea": "Mateo cuenta que Jesús subió a un monte, se sentó y enseñó a sus discípulos quiénes son felices: los pobres de espíritu, los que lloran, los mansos, los que tienen hambre y sed de justicia, los misericordiosos, los limpios de corazón, los que trabajan por la paz y los perseguidos por la justicia",
+        "referencias": [
+         "Mateo 5,1-12"
+        ],
+        "escena": "Esteban organiza en tarjetas cada grupo mencionado y la promesa que lo acompaña",
+        "pregunta": "¿A quiénes llama felices Jesús en este relato?",
+        "nota": "El orden de las bienaventuranzas segunda y tercera cambia entre ediciones: no preguntar por posiciones."
+       },
+       {
+        "titulo": "Pobreza de espíritu, mansedumbre y misericordia",
+        "idea": "Gaudete et exsultate presenta las bienaventuranzas como el camino que Jesús explicó para ser santo y como carné de identidad del cristiano, e interpreta cada una para la vida actual",
+        "referencias": [
+         "Mateo 5,3-9",
+         "Gaudete et exsultate 63-64"
+        ],
+        "escena": "Florencia prepara un glosario con un ejemplo y un contraejemplo para cada actitud",
+        "pregunta": "¿Qué significan estas palabras y en qué se diferencian de sus malentendidos?"
+       },
+       {
+        "titulo": "Hambre de justicia y trabajo por la paz hoy",
+        "idea": "en las bienaventuranzas Jesús llama felices a quienes tienen hambre y sed de justicia y a quienes trabajan por la paz; en esta tradición se enseña que eso pide acciones concretas y pacíficas",
+        "referencias": [
+         "Mateo 5,6",
+         "Mateo 5,9"
+        ],
+        "escena": "Gonzalo analiza una noticia inventada sobre una comuna sin agua potable y dos grupos enfrentados",
+        "pregunta": "¿Qué acción busca justicia sin recurrir a la violencia?",
+        "nota": "Las acciones propuestas deben ser seguras: informar, dialogar, pedir apoyo a adultos y usar canales legítimos."
+       },
+       {
+        "titulo": "Diálogo: valores que otros también reconocen",
+        "idea": "la misericordia que proclaman las bienaventuranzas puede reconocerse en personas cristianas y no cristianas; Gaudete et exsultate la describe como dar, ayudar y servir, y también perdonar y comprender",
+        "referencias": [
+         "Mateo 5,7",
+         "Gaudete et exsultate 80"
+        ],
+        "escena": "Hilda y Iván, uno creyente y otro no, comparan a dos personajes inventados que actuaron con misericordia",
+        "pregunta": "¿Qué puede compartir con una bienaventuranza alguien que no comparte la fe?",
+        "nota": "Perdonar no obliga a callar un daño ni a quedar cerca de quien lo causa."
+       },
+       {
+        "titulo": "Cierre: actualizar las bienaventuranzas",
+        "idea": "repasar el relato, el sentido de cada actitud y su relación con las obras para expresar una actualización propia o argumentada",
+        "referencias": [
+         "Mateo 5,1-12",
+         "Santiago 2,14-17"
+        ],
+        "escena": "el curso inventado diseña pancartas que relacionan una bienaventuranza con una necesidad actual",
+        "pregunta": "¿Cómo se actualiza una bienaventuranza sin cambiar su sentido?"
+       }
+      ]
+     },
+     {
+      "numero": 6,
+      "tema": "Tradiciones religiosas, oración y respeto a la dignidad",
+      "descripcion": "Evaluar cómo distintas tradiciones religiosas se relacionan con lo sagrado y con su comunidad mediante la oración y sus formas, usando como criterio el respeto y la promoción de la dignidad humana.",
+      "vocabulario": "sagrado, oración, rito, comunidad creyente, monoteísmo, politeísmo, ateísmo, libertad religiosa",
+      "errores": [
+       "creer que todas las tradiciones religiosas rezan y celebran de la misma manera",
+       "pensar que respetar una religión obliga a creer en ella o a aceptar cualquier práctica que dañe a alguien"
+      ],
+      "clases": [
+       {
+        "titulo": "La búsqueda de lo sagrado",
+        "idea": "muchas personas buscan sentido mediante el silencio, la gratitud, la fiesta o el rito, y otras lo buscan sin religión; Hechos cuenta que Pablo, en Atenas, observó un altar dedicado a un dios desconocido y habló de la búsqueda de Dios",
+        "referencias": [
+         "Hechos 17,22-28"
+        ],
+        "escena": "Josefa observa en una ciudad inventada un templo, un memorial y una plaza donde la gente guarda silencio",
+        "pregunta": "¿Qué señales muestran que una comunidad considera algo sagrado o muy valioso?"
+       },
+       {
+        "titulo": "La oración en la tradición cristiana",
+        "idea": "Mateo cuenta que Jesús pidió orar sin buscar ser visto ni acumular palabras; Hechos cuenta que la primera comunidad perseveraba en la enseñanza, la comunión, la fracción del pan y las oraciones; el Catecismo distingue formas como bendición, petición, intercesión, acción de gracias y alabanza",
+        "referencias": [
+         "Mateo 6,5-8",
+         "Hechos 2,42",
+         "Catecismo de la Iglesia Católica 2626-2643"
+        ],
+        "escena": "Kevin ordena ejemplos inventados según la forma de oración que expresan",
+        "pregunta": "¿Qué formas de oración distingue esta tradición y qué actitud pide Jesús?",
+        "nota": "No pedir rezar ni redactar oraciones propias; trabajar con ejemplos inventados."
+       },
+       {
+        "titulo": "Palabras para hablar de religiones y creencias",
+        "idea": "monoteísmo es creer en un solo Dios, politeísmo en varios dioses, ateísmo es no creer que exista Dios y agnosticismo es considerar que no se puede saber; Nostra aetate enseña que las religiones responden a preguntas profundas del ser humano y que la Iglesia no rechaza lo verdadero y santo que hay en ellas",
+        "referencias": [
+         "Nostra aetate 1-2"
+        ],
+        "escena": "Lorenza clasifica frases de personajes inventados según la postura que expresan",
+        "pregunta": "¿Cómo se nombra con precisión cada postura sin caricaturizarla?"
+       },
+       {
+        "titulo": "Oración y comunidad en distintas tradiciones",
+        "idea": "el judaísmo celebra el sábado y se reúne en sinagogas; en el islam se ora cinco veces al día mirando hacia La Meca y se ayuna en Ramadán; en el budismo es importante la meditación; el pueblo mapuche celebra el nguillatún como ceremonia comunitaria de petición y agradecimiento",
+        "referencias": [
+         "Nostra aetate 2-4"
+        ],
+        "escena": "un equipo inventado prepara fichas con práctica, comunidad y sentido de cada tradición",
+        "pregunta": "¿Cómo une cada práctica a las personas con lo sagrado y con su comunidad?",
+        "nota": "Describir con cuidado y reconocer que dentro de cada tradición hay diversidad. El budismo no se centra en un dios creador: no clasificarlo como monoteísmo ni politeísmo. Nostra aetate no menciona estas prácticas concretas ni al pueblo mapuche."
+       },
+       {
+        "titulo": "Diálogo, libertad religiosa y dignidad",
+        "idea": "Dignitatis humanae enseña que toda persona tiene derecho a la libertad religiosa, sin ser forzada a actuar contra su conciencia ni impedida de actuar según ella dentro de justos límites; Nostra aetate rechaza toda discriminación por religión, raza o condición",
+        "referencias": [
+         "Dignitatis humanae 2",
+         "Nostra aetate 5"
+        ],
+        "escena": "en un curso inventado, alguien se burla del ayuno de Miriam y de la falta de fe de Néstor",
+        "pregunta": "¿Qué respuesta protege la dignidad de quien cree distinto y de quien no cree?"
+       },
+       {
+        "titulo": "Cierre: evaluar con el criterio de la dignidad",
+        "idea": "repasar las formas de oración, las manifestaciones comunitarias, las posturas no creyentes y el criterio de respeto y promoción de la dignidad humana",
+        "referencias": [
+         "Mateo 6,5-8",
+         "Nostra aetate 2",
+         "Dignitatis humanae 2"
+        ],
+        "escena": "el curso inventado de Oriana evalúa casos de prácticas religiosas y de burlas con una pauta de criterios",
+        "pregunta": "¿Cómo se argumenta si una conducta respeta y promueve la dignidad?"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "2-medio": {
+   "CAT": {
+    "semanas": 38,
+    "unidades": [
+     {
+      "numero": 1,
+      "titulo": "La cultura, expresión privilegiada de la persona humana",
+      "oa": [
+       1,
+       3
+      ],
+      "oaa": [
+       6
+      ],
+      "paginas": "203-206"
+     },
+     {
+      "numero": 2,
+      "titulo": "La construcción social desde la dimensión espiritual del ser humano",
+      "oa": [
+       3,
+       2
+      ],
+      "oaa": [
+       2
+      ],
+      "paginas": "207-210"
+     },
+     {
+      "numero": 3,
+      "titulo": "La vocación como servicio a los demás",
+      "oa": [
+       4,
+       1
+      ],
+      "oaa": [
+       5
+      ],
+      "paginas": "210-214"
+     },
+     {
+      "numero": 4,
+      "titulo": "Las grandes preguntas de la existencia humana",
+      "oa": [
+       5,
+       6
+      ],
+      "oaa": [
+       4
+      ],
+      "paginas": "214-217"
+     }
+    ],
+    "objetivos": [
+     {
+      "numero": 1,
+      "tema": "La cultura como creación humana en la que cada persona aporta",
+      "descripcion": "Reconocer que la cultura es una creación de las personas y que en ella cada una puede desplegar y aportar lo más propio que tiene.",
+      "vocabulario": "cultura, naturaleza, patrimonio, identidad, diversidad cultural, talento, don, corresponsabilidad",
+      "errores": [
+       "creer que cultura es solo arte de museo o conocimientos de expertos",
+       "pensar que una persona joven solo recibe cultura y no aporta nada a ella"
+      ],
+      "clases": [
+       {
+        "titulo": "La cultura que se hace cada día",
+        "idea": "la cultura incluye lenguas, costumbres, conocimientos, obras y modos de convivir que las personas reciben, crean y transforman; el relato de Génesis cuenta que Dios presentó los animales al ser humano para que les pusiera nombre",
+        "referencias": [
+         "Génesis 2,19-20"
+        ],
+        "escena": "en un liceo inventado, el curso de Amaro hace un inventario de palabras, juegos, comidas y reglas que aparecen en un recreo",
+        "pregunta": "¿Qué partes de un día corriente son creación humana y quién contribuyó a ellas?",
+        "nota": "El relato no trata de la cultura; ver en el acto de nombrar una señal de creatividad es una aplicación y debe presentarse como tal."
+       },
+       {
+        "titulo": "Gaudium et spes: la persona se cultiva y crea cultura",
+        "idea": "el Concilio Vaticano II enseña en Gaudium et spes (1965) que la persona alcanza una vida plenamente humana mediante la cultura, que en sentido amplio abarca todo aquello con lo que desarrolla sus capacidades de cuerpo y espíritu; también señala que crece la conciencia de ser autores de la cultura de la propia comunidad",
+        "referencias": [
+         "Gaudium et spes 53",
+         "Gaudium et spes 55"
+        ],
+        "escena": "Brisa prepara una exposición sobre una orquesta juvenil inventada y se pregunta si sus integrantes reciben cultura, la crean o ambas cosas",
+        "pregunta": "¿Cómo entiende este documento la relación entre la persona y la cultura?"
+       },
+       {
+        "titulo": "Naturaleza, cultura, patrimonio e identidad",
+        "idea": "se distingue lo que existe sin haber sido fabricado de lo que las personas hacen con ello; Gaudium et spes explica que se puede hablar de culturas en plural, porque hay distintos estilos de vida y escalas de valores ligados a la historia de cada pueblo",
+        "referencias": [
+         "Gaudium et spes 53"
+        ],
+        "escena": "en una salida inventada, el curso de Claudio observa un cerro, un sendero, un mural, una receta local y una fiesta del pueblo",
+        "pregunta": "¿Cómo se distingue lo natural de lo cultural y qué convierte algo en patrimonio?",
+        "nota": "Muchas realidades combinan naturaleza y cultura (un huerto, un paisaje cultivado): admitirlo en las respuestas."
+       },
+       {
+        "titulo": "Talentos puestos al servicio de otros",
+        "idea": "Mateo cuenta una parábola en la que un hombre confía talentos a sus servidores antes de viajar: dos los hacen rendir y uno entierra el suyo; Pablo enseña que hay dones distintos dados a cada persona para el bien común",
+        "referencias": [
+         "Mateo 25,14-30",
+         "1 Corintios 12,4-7"
+        ],
+        "escena": "en la feria cultural inventada de Danae, un compañero dice que no tiene nada que mostrar, aunque sabe organizar, explicar y reparar",
+        "pregunta": "¿Cómo pasa una capacidad personal a ser un aporte para la cultura de un grupo?",
+        "nota": "En la parábola el talento es una suma de dinero; leerlo como capacidad es una interpretación difundida. Usar personajes inventados, sin exigir que cada estudiante exponga sus cualidades."
+       },
+       {
+        "titulo": "Diálogo: fe cristiana y culturas distintas",
+        "idea": "Gaudium et spes enseña que existen muchos vínculos entre el mensaje cristiano y la cultura, y que la Iglesia no queda atada de forma exclusiva a un pueblo ni a un modo de vida; el relato de Hechos cuenta que Pablo, al hablar en Atenas, citó a poetas de esa cultura",
+        "referencias": [
+         "Gaudium et spes 58",
+         "Hechos 17,28"
+        ],
+        "escena": "en un debate inventado, Elías sostiene que las religiones han enriquecido la cultura y Florencia advierte que a veces han impuesto costumbres",
+        "pregunta": "¿Qué puede dar y qué puede recibir una tradición religiosa al encontrarse con una cultura?",
+        "nota": "Admitir aportes y también errores históricos, sin caricaturas y sin declarar superior ninguna cultura."
+       },
+       {
+        "titulo": "Cierre: una cultura inclusiva y corresponsable",
+        "idea": "repasar la creación cultural, los aportes propios y los dones compartidos; en esta tradición se enseña que cada persona tiene parte de responsabilidad en la cultura de su comunidad",
+        "referencias": [
+         "Gaudium et spes 55",
+         "1 Corintios 12,4-7"
+        ],
+        "escena": "el curso inventado de Gaspar rediseña el aniversario del liceo para que distintas personas puedan aportar",
+        "pregunta": "¿Qué decisiones hacen que una comunidad cree cultura sin dejar a nadie fuera?"
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "tema": "Las dimensiones de la persona y una sociedad que la respeta y promueve",
+      "descripcion": "Explicar cómo se relacionan las dimensiones de la persona, en especial la espiritual y religiosa, y qué aporta esa relación a una sociedad que respeta y promueve al ser humano.",
+      "vocabulario": "dimensión corporal, dimensión social, espiritualidad, religiosidad, trascendencia, interioridad, discernimiento, promoción",
+      "errores": [
+       "creer que la vida espiritual consiste en despreciar el cuerpo o apartarse de los demás",
+       "pensar que espiritualidad y religión son siempre lo mismo"
+      ],
+      "clases": [
+       {
+        "titulo": "Una persona, varias dimensiones",
+        "idea": "en la persona se distinguen dimensiones corporal, afectiva, intelectual, social, moral y espiritual, que se influyen entre sí; el evangelio de Lucas cuenta que Jesús, de joven, crecía en sabiduría, en estatura y en gracia ante Dios y ante la gente",
+        "referencias": [
+         "Lucas 2,52"
+        ],
+        "escena": "Helena revisa la semana inventada de un estudiante que solo mide sus notas y su rendimiento deportivo",
+        "pregunta": "¿Qué se pierde cuando se reduce a alguien a una sola de sus dimensiones?",
+        "nota": "La lista de dimensiones es una forma de ordenar el análisis; Lucas 2,52 no la enumera. No pedir datos de salud ni de la vida afectiva."
+       },
+       {
+        "titulo": "Polvo de la tierra y aliento de vida",
+        "idea": "el relato de Génesis cuenta que Dios formó al ser humano con polvo de la tierra y sopló en él aliento de vida; Gaudium et spes enseña que la persona es una unidad de cuerpo y alma y que no es lícito despreciar la vida corporal",
+        "referencias": [
+         "Génesis 2,7",
+         "Gaudium et spes 14"
+        ],
+        "escena": "Ismael compara dos mensajes inventados: uno dice que solo importa la apariencia y otro que el cuerpo estorba a la vida interior",
+        "pregunta": "¿Qué dice esta tradición sobre la unidad entre el cuerpo y la vida interior?",
+        "nota": "El relato usa un lenguaje simbólico y no describe un proceso biológico."
+       },
+       {
+        "titulo": "Espiritualidad, religiosidad y trascendencia",
+        "idea": "el Catecismo enseña que el deseo de Dios está inscrito en el corazón humano y que a lo largo de la historia las personas lo han expresado con creencias, oraciones, cultos y meditaciones; también hay quienes cultivan su vida interior sin pertenecer a una religión",
+        "referencias": [
+         "Catecismo de la Iglesia Católica 27-28"
+        ],
+        "escena": "Josefa clasifica frases de personajes inventados sobre el silencio, la fe, los ritos, el arte y las preguntas por lo que va más allá",
+        "pregunta": "¿En qué se diferencian la espiritualidad y la religiosidad, y cómo se relacionan?",
+        "nota": "Se puede mencionar que culturas antiguas, como la griega, levantaron templos y rindieron culto a sus dioses; no añadir detalles dudosos."
+       },
+       {
+        "titulo": "Discernir cualidades y proyecto de vida",
+        "idea": "discernir es examinar con atención antes de decidir; Pablo pide examinarlo todo y quedarse con lo bueno, y en la carta a los Gálatas nombra como fruto del Espíritu actitudes como el amor, la alegría, la paz y la paciencia",
+        "referencias": [
+         "1 Tesalonicenses 5,21",
+         "Gálatas 5,22-23"
+        ],
+        "escena": "Kevin, estudiante inventado, debe elegir entre dos talleres y quiere considerar sus cualidades, su descanso y a quienes dependen de su ayuda",
+        "pregunta": "¿Cómo ayuda detenerse a discernir antes de tomar una decisión importante?",
+        "nota": "Trabajar el proyecto de vida con un personaje; no pedir que se declare el propio."
+       },
+       {
+        "titulo": "Diálogo: distintas búsquedas en una sociedad",
+        "idea": "Gaudium et spes enseña que el respeto y el amor alcanzan también a quienes piensan o actúan de otro modo en materias sociales, políticas y religiosas",
+        "referencias": [
+         "Gaudium et spes 28"
+        ],
+        "escena": "Laura, que practica una religión, Mauro, que es agnóstico, y Noelia, que busca silencio sin religión, acuerdan el uso de una sala tranquila en un liceo inventado",
+        "pregunta": "¿Qué reglas permiten que distintas búsquedas espirituales convivan con respeto?",
+        "nota": "Respetar a alguien no obliga a compartir sus ideas."
+       },
+       {
+        "titulo": "Cierre: promover a la persona entera",
+        "idea": "repasar las dimensiones, la vida espiritual y religiosa y el discernimiento; Gaudium et spes enseña que el orden social y su progreso deben subordinarse al bien de las personas",
+        "referencias": [
+         "Génesis 2,7",
+         "Gaudium et spes 26"
+        ],
+        "escena": "el centro de estudiantes inventado de Octavio evalúa un plan de actividades que ofrece deporte pero no descanso, diálogo ni espacios de reflexión",
+        "pregunta": "¿Cómo se reconoce que un plan respeta y promueve a la persona completa?"
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "tema": "El servicio social que humaniza la cultura y cuida la naturaleza",
+      "descripcion": "Proponer el servicio social como un camino hacia una cultura más humana, unida de manera clara al cuidado de la naturaleza.",
+      "vocabulario": "servicio social, voluntariado, solidaridad, asistencia, promoción humana, protagonismo, ecología cultural, proyecto",
+      "errores": [
+       "creer que servir es resolver la vida de otros sin preguntarles",
+       "pensar que ayudar a las personas y cuidar la naturaleza son tareas sin relación"
+      ],
+      "clases": [
+       {
+        "titulo": "¿Qué vuelve más humana una convivencia?",
+        "idea": "una cultura se vuelve más humana cuando sus prácticas reconocen y cuidan a las personas; en Mateo, Jesús enseña a tratar a los demás como cada uno quiere que lo traten",
+        "referencias": [
+         "Mateo 7,12"
+        ],
+        "escena": "Pamela compara en una comuna inventada dos paraderos: en uno la gente se ayuda con coches y bultos y en otro nadie mira a nadie",
+        "pregunta": "¿Qué señales muestran que una forma de convivir humaniza o deshumaniza?"
+       },
+       {
+        "titulo": "El lavado de los pies según Juan",
+        "idea": "el evangelio de Juan cuenta que, durante una cena, Jesús se levantó, tomó una toalla y lavó los pies de sus discípulos; Pedro se resistió, y Jesús les pidió hacer unos con otros lo que él había hecho",
+        "referencias": [
+         "Juan 13,3-15"
+        ],
+        "escena": "Quintín lee el relato antes de que su grupo inventado decida quién hará las tareas menos vistosas de una jornada solidaria",
+        "pregunta": "¿Qué enseña este relato sobre la relación entre autoridad y servicio?",
+        "nota": "Servir no significa aceptar humillaciones ni abusos."
+       },
+       {
+        "titulo": "Asistencia, promoción y solidaridad",
+        "idea": "Juan Pablo II enseña en Sollicitudo rei socialis que la solidaridad no es un sentimiento superficial, sino un empeño firme y constante por el bien común; asistir responde a una urgencia y promover fortalece capacidades para que cada persona participe",
+        "referencias": [
+         "Sollicitudo rei socialis 38"
+        ],
+        "escena": "el voluntariado inventado de Renata distingue entre entregar una colación un día y organizar con las familias un huerto comunitario",
+        "pregunta": "¿En qué se diferencian asistir y promover, y cuándo hace falta cada cosa?",
+        "nota": "Ambas son valiosas: no presentar la asistencia urgente como un error. La distinción entre asistencia y promoción es una herramienta de análisis."
+       },
+       {
+        "titulo": "Servir cuidando personas y naturaleza",
+        "idea": "Laudato si’ presenta a Francisco de Asís como ejemplo en quien van unidos el cuidado de la naturaleza, la justicia con los pobres, el compromiso con la sociedad y la paz interior; también valora los gestos de cuidado mutuo como un amor social",
+        "referencias": [
+         "Laudato si’ 10",
+         "Laudato si’ 231"
+        ],
+        "escena": "el grupo inventado de Sebastián planea limpiar la orilla de un estero y acompañar a vecinos mayores que ya no pueden pasear por allí",
+        "pregunta": "¿Cómo un mismo servicio puede cuidar a las personas y a la naturaleza?",
+        "nota": "Toda actividad debe hacerse con adultos responsables y sin exponerse a riesgos."
+       },
+       {
+        "titulo": "Diálogo: servir sin imponer",
+        "idea": "Laudato si’ pide cuidar también las culturas de cada lugar y dar protagonismo a las comunidades locales cuando se decide algo que afecta su vida y su entorno",
+        "referencias": [
+         "Laudato si’ 143-144"
+        ],
+        "escena": "en un proyecto inventado, Tamara quiere pintar la sede vecinal con su diseño y Ulises propone preguntar antes a quienes la usan",
+        "pregunta": "¿Cómo se ofrece ayuda escuchando a quienes la reciben?"
+       },
+       {
+        "titulo": "Cierre: una propuesta de servicio que humaniza",
+        "idea": "repasar el servicio en el relato de Juan, la solidaridad, la promoción y el cuidado de la creación; la primera carta de Pedro pide poner al servicio de los demás el don recibido",
+        "referencias": [
+         "1 Pedro 4,10",
+         "Juan 13,14-15"
+        ],
+        "escena": "el curso inventado de Violeta redacta una propuesta con objetivo, cualidad que se aporta, recursos, plazo, lugar y fundamento",
+        "pregunta": "¿Qué debe tener un proyecto para humanizar y ser realizable?",
+        "nota": "No exigir gastar dinero ni ejecutar el proyecto fuera de un contexto supervisado."
+       }
+      ]
+     },
+     {
+      "numero": 4,
+      "tema": "Vocaciones cristianas, servicio y compromiso ciudadano",
+      "descripcion": "Analizar las distintas vocaciones cristianas y relacionar la respuesta de cada persona con el servicio a los demás y el compromiso ciudadano.",
+      "vocabulario": "vocación, llamado, profesión, laicado, matrimonio, ministerio ordenado, vida consagrada, compromiso ciudadano",
+      "errores": [
+       "creer que vocación es solo la de sacerdotes y religiosas",
+       "confundir la vocación con la carrera que da más dinero o reconocimiento"
+      ],
+      "clases": [
+       {
+        "titulo": "Vocación, trabajo y llamada",
+        "idea": "la palabra vocación viene de un verbo latino que significa llamar y no es idéntica a profesión; el primer libro de Samuel cuenta que el joven Samuel oyó su nombre en la noche, creyó que lo llamaba Elí y aprendió de él a escuchar y responder",
+        "referencias": [
+         "1 Samuel 3,1-10"
+        ],
+        "escena": "Wanda escucha que su tío inventado se jubiló de su oficio, pero sigue enseñando a leer en la sede vecinal",
+        "pregunta": "¿En qué se diferencian una ocupación y una vocación?"
+       },
+       {
+        "titulo": "Relatos de llamado: Moisés, Jeremías y los pescadores",
+        "idea": "los relatos cuentan que Moisés dudó de ser capaz y recibió la promesa de compañía, que Jeremías alegó ser demasiado joven y se le pidió no temer, y que Jesús llamó a pescadores que dejaron sus redes para seguirlo",
+        "referencias": [
+         "Éxodo 3,10-12",
+         "Jeremías 1,4-8",
+         "Marcos 1,16-20"
+        ],
+        "escena": "Ximena ordena los tres relatos en una tabla con quién es llamado, para qué y cómo responde",
+        "pregunta": "¿Qué tienen en común y en qué difieren estos relatos de llamado?"
+       },
+       {
+        "titulo": "Laicado, matrimonio, ministerio y vida consagrada",
+        "idea": "el Concilio Vaticano II enseña en Lumen gentium que los laicos buscan el reino de Dios en las tareas del mundo, presenta el matrimonio como camino propio de los esposos, distingue el ministerio ordenado, con obispos, presbíteros y diáconos, y describe el estado religioso, una forma de vida consagrada, mediante los consejos evangélicos",
+        "referencias": [
+         "Lumen gentium 10-11",
+         "Lumen gentium 28",
+         "Lumen gentium 31",
+         "Lumen gentium 43-44"
+        ],
+        "escena": "Yamil prepara fichas sobre una enfermera casada, un diácono, una religiosa y un profesor soltero, todos inventados",
+        "pregunta": "¿Qué distingue a cada vocación cristiana y qué servicio ofrece?",
+        "nota": "Ninguna se presenta como mejor persona que otra. No pedir contar planes ni la situación familiar propia o ajena."
+       },
+       {
+        "titulo": "Sal, luz y compromiso ciudadano",
+        "idea": "Mateo cuenta que Jesús llamó a sus discípulos sal de la tierra y luz del mundo; Juan Pablo II enseña en Christifideles laici que los fieles laicos no deben desentenderse de la política entendida como búsqueda del bien común",
+        "referencias": [
+         "Mateo 5,13-16",
+         "Christifideles laici 42"
+        ],
+        "escena": "Zulema, electricista inventada, preside su junta de vecinos y gestiona la iluminación de un pasaje",
+        "pregunta": "¿Cómo se relaciona una vocación personal con los asuntos de todos?",
+        "nota": "Hablar de participación ciudadana sin partidos, candidaturas ni campañas reales."
+       },
+       {
+        "titulo": "Diálogo: caminos distintos de servicio",
+        "idea": "Pablo compara a la comunidad con un cuerpo cuyos miembros cumplen funciones distintas, con dones como servir, enseñar, animar, compartir y practicar la misericordia; personas sin fe religiosa también hablan de proyectos a los que se sienten llamadas",
+        "referencias": [
+         "Romanos 12,4-8"
+        ],
+        "escena": "en una mesa inventada, Abril quiere estudiar enfermería movida por su fe y Benicio por una convicción humanista",
+        "pregunta": "¿Cómo dialogan personas con motivos distintos sobre servir a los demás?"
+       },
+       {
+        "titulo": "Cierre: responder con un aporte ciudadano",
+        "idea": "repasar los relatos de llamado, las vocaciones cristianas y su servicio; Gaudium et spes enseña que separar la fe de las tareas diarias es un error grave",
+        "referencias": [
+         "1 Samuel 3,10",
+         "Gaudium et spes 43"
+        ],
+        "escena": "el curso inventado de Camila entrevista a trabajadoras y trabajadores ficticios del liceo sobre a quién sirve su oficio",
+        "pregunta": "¿Cómo puede una respuesta personal convertirse en servicio y compromiso con la comunidad?"
+       }
+      ]
+     },
+     {
+      "numero": 5,
+      "tema": "Las grandes preguntas sobre el sentido de la vida y la misión",
+      "descripcion": "Formular preguntas fundamentales sobre el sentido de la vida y la misión en el mundo, y explorar respuestas posibles a la luz de la propuesta de Jesús y de lo que la tradición enseña sobre la ayuda del Espíritu Santo.",
+      "vocabulario": "pregunta existencial, sentido, misión, finitud, interioridad, Espíritu Santo, cosmovisión, búsqueda",
+      "errores": [
+       "creer que preguntarse por el sentido demuestra debilidad o falta de fe",
+       "pensar que toda gran pregunta se responde con un dato rápido"
+      ],
+      "clases": [
+       {
+        "titulo": "Preguntas que vuelven en cada época",
+        "idea": "Gaudium et spes recoge preguntas que muchas personas se hacen: qué es el ser humano, qué sentido tienen el dolor, el mal y la muerte, y qué hay después de esta vida; el salmo 8 también pregunta qué es el ser humano al contemplar el cielo",
+        "referencias": [
+         "Gaudium et spes 10",
+         "Salmo 8"
+        ],
+        "escena": "Dante, personaje inventado, mira las estrellas en un campamento y anota preguntas que ningún buscador resuelve en un minuto",
+        "pregunta": "¿Qué diferencia una pregunta existencial de una pregunta que se resuelve con un dato?",
+        "nota": "Tratar el dolor y la muerte con cuidado, sin pedir experiencias personales; avisar a un adulto si alguien lo está pasando mal."
+       },
+       {
+        "titulo": "Qohélet: una búsqueda sin respuestas fáciles",
+        "idea": "el libro del Eclesiastés presenta a un sabio que pregunta qué provecho deja tanto esfuerzo, insiste en que muchas cosas son pasajeras como un soplo y observa que hay un tiempo para cada cosa",
+        "referencias": [
+         "Eclesiastés 1,2-3",
+         "Eclesiastés 3,1-8"
+        ],
+        "escena": "Emilia lee el texto después de que su grupo inventado lograra una meta y se preguntara qué viene ahora",
+        "pregunta": "¿Qué aporta un texto que se atreve a dudar y preguntar?",
+        "nota": "Comparar con la idea de vanidad como soplo o algo pasajero; no presentar el libro como una invitación a no hacer nada."
+       },
+       {
+        "titulo": "Sentido, misión y el Espíritu Santo",
+        "idea": "en esta tradición se enseña que el Espíritu Santo ayuda a comprender y orienta la búsqueda; el evangelio de Juan cuenta que Jesús prometió a sus discípulos un defensor que les enseñaría, les recordaría sus palabras y los guiaría hacia la verdad",
+        "referencias": [
+         "Juan 14,26",
+         "Juan 16,13"
+        ],
+        "escena": "Fabián arma un glosario para distinguir meta, sentido y misión a partir del caso inventado de una joven que cuida un vivero",
+        "pregunta": "¿Cómo se distinguen una meta, el sentido de la vida y una misión, y qué enseña la tradición sobre el Espíritu Santo?",
+        "nota": "No pedir rezar ni invocar; quien no comparte la creencia puede explicar lo que ella enseña."
+       },
+       {
+        "titulo": "Un hombre que busca y Nicodemo",
+        "idea": "Marcos cuenta que un hombre preguntó a Jesús qué hacer para heredar la vida eterna y se fue triste ante su propuesta, porque tenía muchos bienes; Juan cuenta que Nicodemo fue de noche a conversar con Jesús, quien le habló de nacer de nuevo por el Espíritu",
+        "referencias": [
+         "Marcos 10,17-22",
+         "Juan 3,1-8"
+        ],
+        "escena": "Gabriela analiza los dos diálogos para preparar una entrevista inventada sobre qué significa preguntar en serio",
+        "pregunta": "¿Qué buscan estos personajes y cómo responde Jesús en cada relato?",
+        "nota": "La propuesta de vender los bienes se dirige a ese personaje del relato; no convertirla en una orden para estudiantes. Nacer de nuevo se traduce también como nacer de lo alto."
+       },
+       {
+        "titulo": "Diálogo: preguntas compartidas, respuestas diversas",
+        "idea": "Nostra aetate enseña que las personas esperan de las religiones respuesta a los enigmas de la condición humana; la filosofía, como en el Sócrates que presenta Platón, defiende examinar la propia vida, y pueblos originarios como el mapuche entienden el buen vivir en relación con la comunidad y la tierra",
+        "referencias": [
+         "Nostra aetate 1",
+         "Platón, Apología de Sócrates 38a"
+        ],
+        "escena": "en un foro inventado, Hernán expone una respuesta cristiana, Inés una filosófica y Julián presenta una ficha sobre el buen vivir mapuche",
+        "pregunta": "¿Cómo se comparan respuestas distintas a una misma pregunta sin caricaturizar ninguna?",
+        "nota": "La mención del pueblo mapuche es general (küme mogen, buen vivir) y requiere revisión de la comunidad o de especialistas; no atribuirle ritos ni doctrinas detalladas. Nostra aetate no lo menciona."
+       },
+       {
+        "titulo": "Cierre: un mapa de preguntas y misión",
+        "idea": "repasar las preguntas existenciales, la voz del Eclesiastés, la promesa del Espíritu en Juan y el diálogo entre respuestas",
+        "referencias": [
+         "Gaudium et spes 10",
+         "Eclesiastés 3,1-8",
+         "Juan 14,26"
+        ],
+        "escena": "el curso inventado de Karen construye un mapa que une cada pregunta con respuestas posibles, sus fuentes y una acción",
+        "pregunta": "¿Cómo se formula una buena pregunta y se explora una respuesta con razones?",
+        "nota": "El mapa se hace sobre un personaje o preguntas generales; las propias son opcionales."
+       }
+      ]
+     },
+     {
+      "numero": 6,
+      "tema": "Evaluar las respuestas del Evangelio y de la tradición cristiana",
+      "descripcion": "Evaluar las respuestas que el Evangelio y la tradición cristiana ofrecen a las preguntas fundamentales del ser humano.",
+      "vocabulario": "evaluar, criterio, coherencia, esperanza, fe, razón, respuesta razonable, testimonio",
+      "errores": [
+       "creer que evaluar una respuesta es burlarse de ella o aceptarla sin examen",
+       "pensar que en la tradición católica la fe y la razón no pueden dialogar"
+      ],
+      "clases": [
+       {
+        "titulo": "Promesas rápidas de felicidad",
+        "idea": "Lucas cuenta una parábola en la que un rico planea graneros más grandes para guardar su cosecha y descansar, sin saber que su vida acaba esa noche; Jesús advierte que la vida no depende de la abundancia de bienes",
+        "referencias": [
+         "Lucas 12,15-21"
+        ],
+        "escena": "Leonor analiza un anuncio inventado que promete sentido a quien compre el último modelo de zapatillas",
+        "pregunta": "¿Con qué criterios se examina una respuesta que promete felicidad rápida?",
+        "nota": "La parábola critica la codicia y el vivir solo para acumular, no la previsión responsable. Mencionar la muerte sin detalles."
+       },
+       {
+        "titulo": "Marta y la pregunta por la muerte",
+        "idea": "el evangelio de Juan cuenta que, tras la muerte de Lázaro, Marta salió al encuentro de Jesús, quien le dijo que él es la resurrección y la vida, y ella expresó su fe; en otro pasaje Jesús se presenta como camino, verdad y vida",
+        "referencias": [
+         "Juan 11,20-27",
+         "Juan 14,6"
+        ],
+        "escena": "Matías prepara un análisis del diálogo para una clase inventada sobre respuestas cristianas a la muerte",
+        "pregunta": "¿Qué respuesta ofrece este relato y qué esperanza expresa según la tradición?",
+        "nota": "No pedir hablar de duelos propios; quien lo necesite puede trabajar otro ejercicio y buscar a un adulto de confianza."
+       },
+       {
+        "titulo": "Fe, razón y respuestas razonables",
+        "idea": "Juan Pablo II presenta en Fides et ratio preguntas como quién soy, de dónde vengo, adónde voy y por qué existe el mal, y compara la fe y la razón con dos alas para buscar la verdad; Agustín escribió en sus Confesiones que el corazón humano está inquieto hasta descansar en Dios",
+        "referencias": [
+         "Fides et ratio 1",
+         "Agustín, Confesiones 1,1"
+        ],
+        "escena": "Nicole revisa dos intervenciones inventadas: una dice que preguntar ofende a la fe y otra que creer obliga a dejar de pensar",
+        "pregunta": "¿Qué significa en esta tradición que una respuesta de fe pueda ser razonable?",
+        "nota": "La imagen de las dos alas abre el documento, antes del número 1. Razonable no significa demostrado como un hecho."
+       },
+       {
+        "titulo": "Maneras de vivir una respuesta",
+        "idea": "Hechos cuenta que la primera comunidad compartía sus bienes de modo que nadie pasaba necesidad; en la tradición cristiana la respuesta sobre el sentido se vive en formas diversas, como la familia, el servicio, el estudio o la vida monástica de oración y trabajo",
+        "referencias": [
+         "Hechos 4,32-35"
+        ],
+        "escena": "Oliver compara cuatro vidas inventadas: una cocinera de un comedor, un monje, una investigadora y un padre que cuida a su hija",
+        "pregunta": "¿Cómo se nota en una forma de vivir la respuesta que alguien da al sentido de la vida?"
+       },
+       {
+        "titulo": "Diálogo: evaluar sin descalificar",
+        "idea": "Gaudium et spes reconoce que quienes creen pueden haber contribuido al ateísmo por descuidos en la formación o por fallas de su vida, y propone un diálogo sincero y prudente entre creyentes y no creyentes",
+        "referencias": [
+         "Gaudium et spes 19",
+         "Gaudium et spes 21"
+        ],
+        "escena": "Paulina, creyente, y Rodrigo, ateo, evalúan en un caso inventado distintas respuestas a la pregunta por el sufrimiento",
+        "pregunta": "¿Cómo se critica una respuesta con argumentos y respeto?"
+       },
+       {
+        "titulo": "Cierre: preguntas, respuestas y criterios",
+        "idea": "repasar las respuestas estudiadas y evaluarlas; el relato de Emaús en Lucas cuenta que dos discípulos desanimados conversaban en el camino, Jesús se les acercó y lo reconocieron al partir el pan",
+        "referencias": [
+         "Lucas 24,13-31",
+         "Gaudium et spes 22"
+        ],
+        "escena": "el curso inventado de Sofía prepara un díptico con preguntas fundamentales, respuestas desde el mensaje de Jesús y una valoración argumentada",
+        "pregunta": "¿Qué criterios permiten valorar una respuesta cristiana a una pregunta fundamental?",
+        "nota": "Gaudium et spes 22 enseña que el misterio humano se aclara a la luz de Cristo. La valoración puede ser favorable, crítica o parcial, siempre con razones."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "3-medio": {
+   "CAT": {
+    "semanas": 38,
+    "unidades": [
+     {
+      "numero": 1,
+      "titulo": "El aporte del cristianismo a la cultura occidental",
+      "oa": [
+       1,
+       5
+      ],
+      "oaa": [
+       8
+      ],
+      "paginas": "219-222"
+     },
+     {
+      "numero": 2,
+      "titulo": "El mensaje de Jesús como propuesta de transformación personal y social",
+      "oa": [
+       3,
+       5
+      ],
+      "oaa": [
+       8
+      ],
+      "paginas": "222-226"
+     },
+     {
+      "numero": 3,
+      "titulo": "La comunidad eclesial como promotora de valores comunitarios",
+      "oa": [
+       4,
+       2
+      ],
+      "oaa": [
+       6
+      ],
+      "paginas": "226-229"
+     },
+     {
+      "numero": 4,
+      "titulo": "Compromiso activo en el cuidado de los demás y la naturaleza",
+      "oa": [
+       6,
+       2
+      ],
+      "oaa": [
+       7
+      ],
+      "paginas": "229-234"
+     }
+    ],
+    "objetivos": [
+     {
+      "numero": 1,
+      "tema": "Aportes de la cultura cristiana a una vida que crece en relación",
+      "descripcion": "Examinar qué ha ofrecido la cultura de raíz cristiana al crecimiento de las personas y de las sociedades, mirando el cuidado de la vida y los vínculos con la naturaleza, con otras personas y con Dios.",
+      "vocabulario": "cultura, desarrollo personal, desarrollo social, cultura de la vida, comunión, piedad popular, patrimonio, inculturación",
+      "errores": [
+       "creer que cultura son solo las bellas artes o los museos",
+       "pensar que reconocer un aporte cristiano exige ocultar las faltas de su historia"
+      ],
+      "clases": [
+       {
+        "titulo": "La cultura que recibimos y la que creamos",
+        "idea": "el Concilio Vaticano II llama cultura a todo aquello con que el ser humano cultiva y desarrolla sus capacidades espirituales y corporales; cada persona recibe una cultura y a la vez la crea y puede transformarla",
+        "referencias": [
+         "Gaudium et spes 53",
+         "Gaudium et spes 55"
+        ],
+        "escena": "un liceo inventado prepara una feria de herencias y el curso de Amanda discute qué merece llamarse cultura",
+        "pregunta": "¿Qué hemos recibido de otros y qué hacemos crecer nosotros?"
+       },
+       {
+        "titulo": "Elegir la vida: una fuente bíblica y una encíclica",
+        "idea": "el libro del Deuteronomio cuenta que Moisés puso ante el pueblo la vida y la muerte y lo llamó a elegir la vida; Juan Pablo II, en la encíclica Evangelium vitae (1995), contrapone una cultura de la vida a una cultura de la muerte y llama a construir entre todos una nueva cultura de la vida",
+        "referencias": [
+         "Deuteronomio 30,19",
+         "Evangelium vitae 28",
+         "Evangelium vitae 95"
+        ],
+        "escena": "el centro de estudiantes inventado de Benjamín revisa qué actividades del liceo protegen la vida y cuáles la descuidan",
+        "pregunta": "¿Qué significa promover la vida y no solo evitar dañarla?",
+        "nota": "Evangelium vitae trata materias debatidas, como aborto y eutanasia; el cuaderno se centra en promover y cuidar la vida y no las abre con detalle ni pide posturas personales."
+       },
+       {
+        "titulo": "Desarrollo y comunión: cuatro palabras y sus relaciones",
+        "idea": "según el programa católico, el aporte cultural se examina mirando cómo favorece la vida y la comunión con la naturaleza, con los demás y con Dios; Gaudium et spes pide que la cultura se ordene al desarrollo integral de la persona y al bien de la comunidad; la primera carta de Juan enseña que no se puede amar a Dios y odiar al hermano, y el Salmo 104 alaba a Dios por la variedad de sus criaturas",
+        "referencias": [
+         "Gaudium et spes 59",
+         "1 Juan 4,20-21",
+         "Salmo 104,24"
+        ],
+        "escena": "Catalina elabora un mapa de conceptos para presentar cuatro iniciativas inventadas de su comuna",
+        "pregunta": "¿Cómo se distingue el desarrollo de una persona del desarrollo de una sociedad?"
+       },
+       {
+        "titulo": "Huellas cristianas en la cultura local y nacional",
+        "idea": "el papa Francisco enseña en Evangelii gaudium que la piedad popular es una forma en que un pueblo expresa su fe con su propia cultura; en Chile, la fiesta de La Tirana y la celebración de Cuasimodo son expresiones conocidas; en la historia occidental, comunidades cristianas impulsaron escuelas, hospitales, obras de arte y la copia de manuscritos",
+        "referencias": [
+         "Evangelii gaudium 122-123"
+        ],
+        "escena": "Damián compara una fiesta patronal inventada de su pueblo con una celebración conocida en todo Chile",
+        "pregunta": "¿Qué aporta una expresión cultural al encuentro con los demás y, para quien cree, con Dios?",
+        "nota": "La referencia apoya el valor de la piedad popular; los datos sobre escuelas, hospitales, arte y manuscritos son históricos generales, y no implican que solo comunidades cristianas hayan hecho esos aportes."
+       },
+       {
+        "titulo": "Diálogo: luces y sombras de un aporte",
+        "idea": "Gaudium et spes reconoce que no todos los miembros de la Iglesia han sido fieles y que la Iglesia ha recibido mucho de la historia y de las culturas humanas; Evangelii gaudium enseña que el cristianismo no tiene un único modelo cultural",
+        "referencias": [
+         "Gaudium et spes 43-44",
+         "Evangelii gaudium 116"
+        ],
+        "escena": "en un foro inventado, Elisa destaca aportes cristianos a la educación y Franco, no creyente, pide hablar también de abusos de poder",
+        "pregunta": "¿Cómo se evalúa un aporte sin ocultar daños ni negar bienes?",
+        "nota": "Tratar las faltas históricas de forma general, sin detalles de violencia o abuso ni testimonios personales."
+       },
+       {
+        "titulo": "Cierre: una propuesta que promueva vida y comunión",
+        "idea": "el relato de Génesis cuenta que Dios vio que todo lo que había hecho era muy bueno; Francisco de Asís alabó a Dios llamando hermanos al sol y a las demás criaturas; repasar cultura, desarrollo, cultura de la vida y las cuatro relaciones para evaluar o diseñar una propuesta cultural",
+        "referencias": [
+         "Génesis 1,31",
+         "Deuteronomio 30,19",
+         "Gaudium et spes 53"
+        ],
+        "escena": "Gabriela diseña una muestra artística inventada para su liceo que una la vida, la naturaleza, la convivencia y la pregunta por Dios",
+        "pregunta": "¿Qué hace que una propuesta cultural favorezca el desarrollo humano?",
+        "nota": "El Cántico de las criaturas es de Francisco de Asís (siglo XIII); se explica sin citarlo."
+       }
+      ]
+     },
+     {
+      "numero": 5,
+      "tema": "La moral cristiana como ayuda para decidir y vivir al estilo de Jesús",
+      "descripcion": "Explicar qué puede ofrecer la moral cristiana a cualquier persona, creyente o no, para juzgar una situación, tomar decisiones libres y orientar la vida según la forma de actuar de Jesús.",
+      "vocabulario": "moral, ética, conciencia, libertad, juicio ético, intención, circunstancias, discernimiento",
+      "errores": [
+       "creer que la moral es solo una lista de prohibiciones",
+       "pensar que seguir la conciencia es hacer lo que dicta el primer impulso"
+      ],
+      "clases": [
+       {
+        "titulo": "Decidir cuando nadie vigila",
+        "idea": "las decisiones muestran qué se valora; Gaudium et spes llama conciencia al núcleo interior donde, según esta enseñanza, la persona reconoce la llamada a hacer el bien y evitar el mal",
+        "referencias": [
+         "Gaudium et spes 16"
+        ],
+        "escena": "una planilla inventada le anota a Matías horas de voluntariado que no cumplió y nadie lo ha notado",
+        "pregunta": "¿Qué ayuda a decidir bien cuando no hay vigilancia ni premio?"
+       },
+       {
+        "titulo": "El joven que pregunta por lo bueno",
+        "idea": "Mateo cuenta que un joven preguntó a Jesús qué debía hacer de bueno; Jesús le recordó los mandamientos, lo invitó a vender sus bienes, darlos a los pobres y seguirlo, y el joven se fue triste; Juan Pablo II lee su pregunta como una búsqueda del sentido de la vida",
+        "referencias": [
+         "Mateo 19,16-22",
+         "Veritatis splendor 7"
+        ],
+        "escena": "Noelia compara el relato con la pregunta de un personaje que cumple las normas y siente que le falta algo",
+        "pregunta": "¿Por qué la propuesta de Jesús va más allá de cumplir normas?",
+        "nota": "La invitación a vender los bienes se dirige a ese joven; no presentarla como orden literal para toda persona."
+       },
+       {
+        "titulo": "Conciencia, libertad y juicio ético",
+        "idea": "el Catecismo enseña que la conciencia es un juicio de la razón que debe formarse, y que para evaluar un acto se consideran lo que se hace, la intención y las circunstancias",
+        "referencias": [
+         "Catecismo de la Iglesia Católica 1778",
+         "Catecismo de la Iglesia Católica 1783-1785",
+         "Catecismo de la Iglesia Católica 1750-1756"
+        ],
+        "escena": "tres estudiantes inventados donan útiles escolares con intenciones y en circunstancias diferentes",
+        "pregunta": "¿Qué elementos hay que revisar antes de juzgar si un acto es bueno?",
+        "nota": "Evaluar actos de casos inventados, no juzgar a personas ni conciencias."
+       },
+       {
+        "titulo": "Ver, juzgar y actuar ante un caso",
+        "idea": "el papa Juan XXIII recomendó en Mater et magistra observar la situación, valorarla a la luz de los principios y decidir qué hacer; Lucas transmite la invitación de Jesús a tratar a los demás como cada uno quiere ser tratado",
+        "referencias": [
+         "Mater et magistra 236",
+         "Lucas 6,31"
+        ],
+        "escena": "en un grupo de curso inventado circula una imagen alterada que deja en ridículo a Olga",
+        "pregunta": "¿Cómo se pasa de una reacción rápida a un juicio ético con pasos?",
+        "nota": "Incluir pedir ayuda a un adulto de confianza ante acoso."
+       },
+       {
+        "titulo": "Diálogo: qué puede aportar la moral cristiana",
+        "idea": "Pablo escribe que personas sin la ley de Moisés pueden cumplir lo que ella pide, con su conciencia como testigo; Gaudium et spes enseña que la fidelidad a la conciencia une a cristianos y no cristianos en la búsqueda de la verdad y del bien",
+        "referencias": [
+         "Romanos 2,14-15",
+         "Gaudium et spes 16"
+        ],
+        "escena": "en un conversatorio inventado, Pamela, creyente, y Quintín, no creyente, discuten qué se puede aprender del modo de actuar de Jesús",
+        "pregunta": "¿Qué aporte moral puede acoger una persona aunque no comparta la fe?",
+        "nota": "No sostener que solo quien cree actúa bien."
+       },
+       {
+        "titulo": "Cierre: optar al estilo de Jesús en un plan concreto",
+        "idea": "repasar conciencia, criterios de juicio y pasos de decisión, y relacionarlos con la carta a los Filipenses, que invita a mirar el interés de los otros teniendo las actitudes de Cristo",
+        "referencias": [
+         "Filipenses 2,3-5",
+         "Lucas 6,31"
+        ],
+        "escena": "Renata, personaje inventado, planifica cómo decidir entre un trabajo de verano y acompañar un taller de apoyo escolar",
+        "pregunta": "¿Cómo se convierte una convicción moral en una decisión revisable?",
+        "nota": "Mirar por otros no exige descuidarse ni aceptar abusos."
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "tema": "El mensaje de Jesús y el sentido de la existencia",
+      "descripcion": "Analizar los valores que propone el mensaje de Jesús según los evangelios y examinar cómo pueden orientar el sentido de la vida propia y el bien de otras personas.",
+      "vocabulario": "sentido, Reino de Dios, conversión, valor, amor, perdón, servicio, libertad, conciencia, proyecto de vida",
+      "errores": [
+       "entender la conversión solo como cambiar de religión o sentir culpa",
+       "confundir perdonar o servir con aceptar abusos o dejarse dañar"
+      ],
+      "clases": [
+       {
+        "titulo": "Preguntas que buscan sentido",
+        "idea": "Gaudium et spes reconoce que las personas se preguntan qué es el ser humano, qué sentido tiene el dolor y qué pueden aportar a la sociedad; el evangelio de Marcos cuenta que un hombre corrió a preguntar a Jesús qué debía hacer para heredar la vida eterna",
+        "referencias": [
+         "Gaudium et spes 10",
+         "Marcos 10,17"
+        ],
+        "escena": "Octavio, estudiante inventado de tercero medio, llena una ficha vocacional y descubre que la pregunta de fondo es para qué quiere estudiar",
+        "pregunta": "¿Qué diferencia hay entre una meta y un sentido?"
+       },
+       {
+        "titulo": "El Reino de Dios y la conversión",
+        "idea": "el evangelio de Marcos resume el anuncio de Jesús así: el Reino de Dios está cerca y pide conversión y fe en la buena noticia; Lucas cuenta que en la sinagoga de Nazaret Jesús leyó a Isaías sobre una buena noticia para los pobres y libertad para los oprimidos; en Mateo compara el Reino con un grano de mostaza y con la levadura",
+        "referencias": [
+         "Marcos 1,14-15",
+         "Lucas 4,16-21",
+         "Mateo 13,31-33"
+        ],
+        "escena": "Paz prepara un ensayo inventado sobre qué cambia en una vida cuando cambian las prioridades",
+        "pregunta": "¿Qué pide cambiar el anuncio del Reino de Dios?",
+        "nota": "El relato de Lucas 4 usa palabras del libro de Isaías; contar el sentido sin citar."
+       },
+       {
+        "titulo": "Palabras del mensaje: servicio, perdón y libertad",
+        "idea": "Juan cuenta que Jesús lavó los pies a sus discípulos y les pidió hacer lo mismo; en Marcos enseña que quien quiera ser grande se haga servidor; en Mateo pide perdonar sin llevar la cuenta, y en Juan afirma que la verdad hace libres",
+        "referencias": [
+         "Juan 13,12-15",
+         "Marcos 10,42-45",
+         "Mateo 18,21-22",
+         "Juan 8,31-32"
+        ],
+        "escena": "Rafael revisa cómo se usan las palabras servir y perdonar en la convivencia de un equipo inventado",
+        "pregunta": "¿Qué significan estos valores y qué no significan?",
+        "nota": "Perdonar no equivale a callar un daño, renunciar a la justicia ni volver a exponerse; ante un abuso se avisa a un adulto de confianza."
+       },
+       {
+        "titulo": "Un caso: el joven rico y Zaqueo",
+        "idea": "Mateo cuenta que un joven que cumplía los mandamientos preguntó qué le faltaba; Jesús lo invitó a vender sus bienes, dar a los pobres y seguirlo, y el joven se fue triste; Lucas cuenta que Zaqueo, tras recibir a Jesús, decidió dar la mitad de sus bienes a los pobres y devolver con creces lo defraudado",
+        "referencias": [
+         "Mateo 19,16-22",
+         "Lucas 19,1-10"
+        ],
+        "escena": "Sofía compara ambas decisiones con la de un personaje inventado que debe elegir entre un ingreso inmediato y un compromiso adquirido",
+        "pregunta": "¿Qué valores están en juego cuando alguien decide qué hacer con lo que tiene?",
+        "nota": "La invitación al joven se dirige a él en el relato; no se presenta como orden de que todo lector venda sus bienes."
+       },
+       {
+        "titulo": "Diálogo: sentido para la vida propia y la de otros",
+        "idea": "Mateo presenta como regla enseñada por Jesús tratar a los demás como uno quiere ser tratado; Gaudium et spes enseña que la fidelidad a la conciencia une a los cristianos con otras personas en la búsqueda de la verdad y de soluciones a problemas morales",
+        "referencias": [
+         "Mateo 7,12",
+         "Gaudium et spes 16"
+        ],
+        "escena": "en una conversación inventada, Tomás encuentra sentido en su fe y Úrsula, no creyente, lo encuentra en cuidar a otros y en la ciencia",
+        "pregunta": "¿Qué pueden compartir y en qué se distinguen dos caminos de sentido?",
+        "nota": "No pedir que se declare la propia fe ni presentar la vida sin religión como vida sin sentido."
+       },
+       {
+        "titulo": "Cierre: un proyecto de vida con sentido",
+        "idea": "Mateo cuenta que Jesús llamó a sus discípulos sal de la tierra y luz del mundo, y en la parábola de los talentos presenta lo recibido como algo que se hace fructificar; repasar Reino, conversión y valores para argumentar cómo orientan un proyecto de vida",
+        "referencias": [
+         "Mateo 5,13-16",
+         "Mateo 25,14-30",
+         "Marcos 1,14-15"
+        ],
+        "escena": "Valentina escribe una carta inventada a quien será dentro de diez años y fija criterios para sus decisiones",
+        "pregunta": "¿Cómo se nota que un valor orienta una vida y beneficia a otros?",
+        "nota": "En el relato, los talentos son una gran suma de dinero; entenderlos como capacidades es una lectura posterior."
+       }
+      ]
+     },
+     {
+      "numero": 4,
+      "tema": "Vida familiar, comunión trinitaria y amistad que humaniza",
+      "descripcion": "Argumentar el valor de la vida en familia para cada persona y para la sociedad, usando como referentes de amor y amistad la comunión de la Trinidad y el trato de Jesús con sus apóstoles según la tradición católica.",
+      "vocabulario": "familia, comunidad, Trinidad, comunión, amor, amistad, humanización, corresponsabilidad",
+      "errores": [
+       "creer que solo hay una forma de familia capaz de cuidar",
+       "pensar que convivir en comunión significa callar los conflictos o soportar un daño"
+      ],
+      "clases": [
+       {
+        "titulo": "Lo que se aprende en la vida familiar",
+        "idea": "en la convivencia con quienes cuidan se aprenden confianza, respeto y responsabilidad; el Concilio Vaticano II, en Gaudium et spes, presenta la familia como una escuela donde las personas crecen en humanidad",
+        "referencias": [
+         "Gaudium et spes 52"
+        ],
+        "escena": "tres personajes inventados, que viven en hogares distintos, cuentan qué aprendieron de quienes los cuidan",
+        "pregunta": "¿Qué se aprende viviendo con otros y por qué importa para la sociedad?",
+        "nota": "Hogares diversos con igual respeto; nadie debe relatar su situación. Si en una convivencia hay daño, se pide ayuda a un adulto de confianza."
+       },
+       {
+        "titulo": "La Trinidad como comunión de personas",
+        "idea": "la tradición católica enseña que hay un solo Dios en tres personas distintas, Padre, Hijo y Espíritu Santo, unidas en comunión de amor, y que la familia está llamada a reflejar esa comunión",
+        "referencias": [
+         "Mateo 28,19",
+         "Juan 17,20-23",
+         "Catecismo de la Iglesia Católica 253-255",
+         "Catecismo de la Iglesia Católica 2205"
+        ],
+        "escena": "Isidora debe explicar a un compañero inventado por qué en esta tradición la unidad no borra las diferencias",
+        "pregunta": "¿Qué enseña la comunión trinitaria sobre vivir unidos siendo distintos?",
+        "nota": "Mateo 28,19 nombra juntos a Padre, Hijo y Espíritu Santo; la doctrina de la Trinidad es formulación posterior de la Iglesia. La comparación con la familia es una analogía con límites."
+       },
+       {
+        "titulo": "Comunión, amor, amistad y humanización",
+        "idea": "el evangelio de Juan cuenta que Jesús pidió a sus discípulos amarse como él los amó y los llamó amigos porque les dio a conocer lo que había oído de su Padre",
+        "referencias": [
+         "Juan 15,12-15"
+        ],
+        "escena": "Joaquín arma un glosario con ejemplos y contraejemplos tomados de un taller inventado",
+        "pregunta": "¿Cómo se distingue una amistad que humaniza de un trato que usa o somete?",
+        "nota": "Juan 15,13 menciona dar la vida por los amigos; no usarlo para justificar que alguien soporte maltrato o se ponga en riesgo."
+       },
+       {
+        "titulo": "Jesús y sus apóstoles: aprender a convivir",
+        "idea": "los evangelios cuentan que Jesús invitó a sus apóstoles a descansar después de la misión, corrigió su disputa por quién era el más importante y les lavó los pies como ejemplo de servicio",
+        "referencias": [
+         "Marcos 6,30-31",
+         "Marcos 9,33-37",
+         "Juan 13,12-15"
+        ],
+        "escena": "en una casa inventada, tres personas que comparten las tareas discuten porque una carga con casi todas",
+        "pregunta": "¿Qué actitudes del trato de Jesús con sus apóstoles ayudan a resolver un conflicto cotidiano?",
+        "nota": "Aplicar los relatos a un hogar es una lectura actual y debe presentarse como tal."
+       },
+       {
+        "titulo": "Diálogo sobre familia y sociedad",
+        "idea": "la exhortación Familiaris consortio de Juan Pablo II presenta la familia como célula primera de la sociedad y experiencia de comunión y participación; la Declaración Universal de Derechos Humanos pide que la sociedad y el Estado la protejan",
+        "referencias": [
+         "Familiaris consortio 42-43",
+         "Declaración Universal de Derechos Humanos, artículo 16"
+        ],
+        "escena": "en una mesa inventada se discute quién debe apoyar a un hogar donde los horarios de trabajo dificultan el cuidado",
+        "pregunta": "¿Qué aporta la familia a la sociedad y qué le debe la sociedad a las familias?",
+        "nota": "Admitir posturas distintas sin partidos ni juicios sobre tipos de familia; no pedir datos propios."
+       },
+       {
+        "titulo": "Cierre: modelos de comunión que humanizan",
+        "idea": "repasar la comunión trinitaria, el trato de Jesús con sus apóstoles y el aporte social de la familia, y usarlos como criterios para proponer mejoras a una convivencia",
+        "referencias": [
+         "Juan 15,12-15",
+         "Catecismo de la Iglesia Católica 2205",
+         "Familiaris consortio 43"
+        ],
+        "escena": "un hogar estudiantil inventado quiere redactar un acuerdo de convivencia justo para quienes viven allí",
+        "pregunta": "¿Qué criterios permiten decir que una convivencia humaniza?"
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "tema": "El bien común y la tarea de una sociedad más justa",
+      "descripcion": "Comprender qué se entiende por bien común y cómo el Evangelio y la enseñanza de la Iglesia proponen un aporte cristiano propio para construir una convivencia más justa junto a otras personas.",
+      "vocabulario": "bien común, justicia, solidaridad, subsidiariedad, destino universal de los bienes, ver-juzgar-actuar, diálogo, civilización del amor",
+      "errores": [
+       "creer que el bien común es lo que prefiere la mayoría o la suma de intereses particulares",
+       "pensar que la fe entrega una sola solución técnica obligatoria para cada problema social"
+      ],
+      "clases": [
+       {
+        "titulo": "Un bien que nadie consigue solo",
+        "idea": "hay bienes que solo se logran y se conservan entre muchos; el Compendio de la Doctrina Social de la Iglesia enseña que el bien común no es la simple suma de bienes particulares; Pablo compara a la comunidad con un cuerpo cuyos miembros se necesitan",
+        "referencias": [
+         "Compendio de la Doctrina Social de la Iglesia 164",
+         "1 Corintios 12,21-26"
+        ],
+        "escena": "en una localidad inventada, el comité de agua potable que preside doña Herminia discute un corte que afecta a todo un sector",
+        "pregunta": "¿Qué se pierde cuando cada uno cuida solo lo suyo?"
+       },
+       {
+        "titulo": "Definiciones de bien común: Iglesia y sociedad",
+        "idea": "Gaudium et spes define el bien común como las condiciones de la vida social que permiten a grupos y personas alcanzar su desarrollo más plena y fácilmente; Juan XXIII, en Pacem in terris, lo une a la defensa de los derechos y deberes de la persona; la Constitución de Chile señala en su artículo 1 que el Estado está al servicio de la persona y tiene por finalidad promover el bien común",
+        "referencias": [
+         "Gaudium et spes 26",
+         "Pacem in terris 60",
+         "Constitución Política de la República de Chile, artículo 1"
+        ],
+        "escena": "Ismael compara tres definiciones para un debate inventado sobre la única plaza techada de su comuna",
+        "pregunta": "¿En qué coinciden y en qué se distinguen estas definiciones?",
+        "nota": "La Constitución es una fuente civil; se usa el sentido general del artículo 1, sin comentar procesos políticos."
+       },
+       {
+        "titulo": "Palabras para construir justicia",
+        "idea": "el Compendio presenta el destino universal de los bienes, la subsidiariedad y la solidaridad como principios de la Doctrina Social, y la justicia como un valor que lleva a reconocer al otro como persona y a darle lo que le corresponde",
+        "referencias": [
+         "Compendio de la Doctrina Social de la Iglesia 171",
+         "Compendio de la Doctrina Social de la Iglesia 186",
+         "Compendio de la Doctrina Social de la Iglesia 193",
+         "Compendio de la Doctrina Social de la Iglesia 201"
+        ],
+        "escena": "Josefa ordena los casos inventados de un diario mural según el principio que cada uno pone en juego",
+        "pregunta": "¿Qué palabra ayuda a nombrar cada problema de justicia?",
+        "nota": "El destino universal de los bienes convive en esta enseñanza con el derecho a la propiedad privada."
+       },
+       {
+        "titulo": "Ver, juzgar y actuar ante una injusticia",
+        "idea": "Juan XXIII recomienda en Mater et magistra tres pasos: ver la situación, juzgarla a la luz de principios y actuar; el profeta Isaías une el ayuno que agrada a Dios con liberar al oprimido y compartir el pan; Hechos cuenta que en la primera comunidad se repartía a cada uno según su necesidad",
+        "referencias": [
+         "Mater et magistra 236",
+         "Isaías 58,6-7",
+         "Hechos 4,32-35"
+        ],
+        "escena": "en un liceo inventado, Kevin nota que quienes viven en el sector rural pierden los talleres porque el último bus sale antes",
+        "pregunta": "¿Cómo se pasa de notar una injusticia a una acción razonada?",
+        "nota": "Hechos describe a una comunidad concreta; no se presenta como modelo económico obligatorio."
+       },
+       {
+        "titulo": "Diálogo: caminos distintos hacia una sociedad justa",
+        "idea": "Gaudium et spes enseña que cristianos igualmente sinceros pueden discrepar sobre soluciones sociales y que nadie puede reservarse para su opinión la autoridad de la Iglesia; Fratelli tutti describe el diálogo como acercarse, expresarse, escucharse, tratar de comprenderse y buscar puntos de contacto",
+        "referencias": [
+         "Gaudium et spes 43",
+         "Fratelli tutti 198"
+        ],
+        "escena": "en un cabildo escolar inventado, Laura y Matías proponen soluciones opuestas para financiar el casino solidario",
+        "pregunta": "¿Cómo se debate sobre justicia sin convertir al otro en enemigo?",
+        "nota": "Sin partidos ni campañas reales; las posturas del caso son legítimas y se presentan sin caricatura."
+       },
+       {
+        "titulo": "Cierre: el aporte cristiano a la convivencia",
+        "idea": "el Compendio pide revalorizar el amor en la vida social, y esta enseñanza se relaciona con la civilización del amor, expresión usada por Pablo VI para una sociedad con relaciones y estructuras justas; repasar bien común, principios sociales, método y diálogo para proponer una mejora de la convivencia",
+        "referencias": [
+         "Compendio de la Doctrina Social de la Iglesia 582",
+         "Gaudium et spes 26",
+         "Mater et magistra 236"
+        ],
+        "escena": "el curso inventado de Natalia redacta una propuesta de convivencia para su liceo que pueda apoyar gente de distintas creencias",
+        "pregunta": "¿Qué aporta la mirada cristiana y qué puede compartir con otras miradas?",
+        "nota": "La expresión civilización del amor fue usada por Pablo VI; el aporte cristiano no excluye aportes de otras personas."
+       }
+      ]
+     },
+     {
+      "numero": 6,
+      "tema": "Escrituras y signos de los tiempos para responder a la realidad",
+      "descripcion": "Formular criterios y propuestas de respuesta a problemas de la vida social, política y cultural, a partir de textos bíblicos y de la lectura de los signos de los tiempos que propone la Iglesia.",
+      "vocabulario": "signos de los tiempos, discernimiento, profeta, justicia, solidaridad, subsidiariedad, participación, propuesta",
+      "errores": [
+       "creer que un texto bíblico entrega directamente un programa político",
+       "confundir un signo de los tiempos con cualquier moda o noticia llamativa"
+      ],
+      "clases": [
+       {
+        "titulo": "Mirar lo que pasa alrededor",
+        "idea": "Gaudium et spes afirma que las alegrías y las angustias de las personas de hoy, sobre todo de las pobres, son también las de los discípulos de Cristo; responder comienza por observar y distinguir hechos, interpretaciones y propuestas",
+        "referencias": [
+         "Gaudium et spes 1"
+        ],
+        "escena": "en el diario mural de una comuna inventada hay avisos sobre soledad de personas mayores, una consulta vecinal y un festival suspendido",
+        "pregunta": "¿Cómo se reconoce una situación social, política o cultural que pide respuesta?"
+       },
+       {
+        "titulo": "Leer los signos de los tiempos",
+        "idea": "Lucas cuenta que Jesús reprochó a la gente saber anticipar el tiempo por las nubes y el viento y no interpretar el momento presente; el Concilio pide escrutar los signos de la época e interpretarlos a la luz del Evangelio",
+        "referencias": [
+         "Lucas 12,54-57",
+         "Gaudium et spes 4",
+         "Gaudium et spes 11"
+        ],
+        "escena": "Sergio revisa varias noticias inventadas y debe decidir cuáles señalan un cambio profundo y cuáles son pasajeras",
+        "pregunta": "¿Qué diferencia un signo de los tiempos de una novedad pasajera?",
+        "nota": "Las noticias son inventadas; no usar actualidad real ni presentar la interpretación como profecía."
+       },
+       {
+        "titulo": "Claves para responder: dignidad, solidaridad, subsidiariedad y participación",
+        "idea": "el Compendio de la Doctrina Social de la Iglesia explica la subsidiariedad como apoyo que no reemplaza lo que personas y grupos pueden hacer, la participación como contribución a la vida común y la solidaridad como compromiso firme con los demás",
+        "referencias": [
+         "Compendio de la Doctrina Social de la Iglesia 185-186",
+         "Compendio de la Doctrina Social de la Iglesia 189",
+         "Compendio de la Doctrina Social de la Iglesia 192-193"
+        ],
+        "escena": "una municipalidad inventada quiere organizar sola la biblioteca que un grupo vecinal ya hace funcionar",
+        "pregunta": "¿Cómo ayudan estas claves a evaluar una respuesta?"
+       },
+       {
+        "titulo": "La voz de los profetas ante la injusticia",
+        "idea": "los libros de Amós e Isaías presentan el rechazo de Dios a un culto sin justicia y el llamado a aprender a hacer el bien y defender a quienes están desprotegidos, como huérfanos y viudas",
+        "referencias": [
+         "Amós 5,21-24",
+         "Isaías 1,16-17"
+        ],
+        "escena": "un club inventado celebra la integración en su aniversario, pero cobra cuotas que dejan fuera a familias recién llegadas",
+        "pregunta": "¿Cómo se aplica hoy una denuncia profética sin sacarla de su contexto?",
+        "nota": "Los textos hablan a su pueblo y época; la aplicación actual debe declararse. Denunciar no autoriza a agredir."
+       },
+       {
+        "titulo": "Diálogo político y cultural entre posturas distintas",
+        "idea": "Pablo VI reconoció en Octogesima adveniens que ante situaciones tan diversas no se propone una solución única y que una misma fe puede llevar a compromisos diferentes; Gaudium et spes admite opiniones legítimas distintas en la vida política",
+        "referencias": [
+         "Octogesima adveniens 4",
+         "Octogesima adveniens 50",
+         "Gaudium et spes 75"
+        ],
+        "escena": "dos grupos inventados discrepan sobre usar un muro del barrio para murales o conservarlo como está",
+        "pregunta": "¿Cómo se discute una decisión pública cuando hay posturas legítimas distintas?",
+        "nota": "Sin partidos, campañas ni conflictos reales."
+       },
+       {
+        "titulo": "Cierre: una propuesta fundada para actuar",
+        "idea": "Lucas cuenta que Jesús leyó en la sinagoga de Nazaret un texto de Isaías sobre anunciar buenas noticias a los pobres y libertad a los oprimidos; con ese horizonte se repasan las claves y se diseña una propuesta con diagnóstico, fundamento, acciones y revisión",
+        "referencias": [
+         "Lucas 4,16-21",
+         "Gaudium et spes 4",
+         "Compendio de la Doctrina Social de la Iglesia 189"
+        ],
+        "escena": "el centro de estudiantes inventado de Tomás prepara una respuesta al aislamiento digital de personas mayores",
+        "pregunta": "¿Qué debe tener una propuesta para responder con fundamento a un signo de los tiempos?",
+        "nota": "La propuesta no debe exponer a estudiantes a riesgos ni exigir gastos."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "4-medio": {
+   "CAT": {
+    "semanas": 38,
+    "unidades": [
+     {
+      "numero": 1,
+      "titulo": "El respeto de toda persona humana",
+      "oa": [
+       2,
+       3
+      ],
+      "oaa": [
+       6
+      ],
+      "paginas": "235-241"
+     },
+     {
+      "numero": 2,
+      "titulo": "El cristianismo y su rol en la construcción social",
+      "oa": [
+       5,
+       6
+      ],
+      "oaa": [
+       5
+      ],
+      "paginas": "242-247"
+     },
+     {
+      "numero": 3,
+      "titulo": "La comunión como impronta de la vida humana",
+      "oa": [
+       1,
+       3
+      ],
+      "oaa": [
+       1
+      ],
+      "paginas": "248-252"
+     },
+     {
+      "numero": 4,
+      "titulo": "La libertad y su importancia para el desarrollo humano",
+      "oa": [
+       1,
+       4
+      ],
+      "oaa": [
+       7
+      ],
+      "paginas": "253-258"
+     }
+    ],
+    "objetivos": [
+     {
+      "numero": 3,
+      "tema": "La dignidad de la persona, ser abierto a la trascendencia y a los demás",
+      "descripcion": "Comprender por qué toda persona merece respeto, considerando su apertura a Dios y al mundo, su vida social y su libertad, y aplicar ese criterio al diálogo y a situaciones concretas.",
+      "vocabulario": "dignidad, persona, trascendencia, sociabilidad, conciencia, derechos y deberes, discriminación, libertad religiosa",
+      "errores": [
+       "creer que la dignidad se gana con logros o se pierde con las faltas",
+       "pensar que respetar a una persona obliga a aprobar todas sus ideas"
+      ],
+      "clases": [
+       {
+        "titulo": "Valer sin condiciones: dignidad y utilidad",
+        "idea": "se distingue entre el precio o la utilidad de algo y la dignidad de una persona, que no depende de su rendimiento; el relato de Génesis cuenta que Dios creó al ser humano, varón y mujer, a su imagen",
+        "referencias": [
+         "Génesis 1,26-27"
+        ],
+        "escena": "Valeria hace una práctica en una residencia inventada de personas mayores y escucha que algunas ya no sirven para nada",
+        "pregunta": "¿De qué depende el respeto que merece una persona?"
+       },
+       {
+        "titulo": "Dialogar con Dios y con el mundo",
+        "idea": "Gaudium et spes pone el fundamento principal de la dignidad en el llamado a la unión y al diálogo con Dios, y que el ser humano es por naturaleza social; el salmo 8 se asombra de que Dios se acuerde del ser humano",
+        "referencias": [
+         "Salmo 8",
+         "Gaudium et spes 12",
+         "Gaudium et spes 19"
+        ],
+        "escena": "Emilio participa en un club de lectura inventado donde conviven creyentes y no creyentes",
+        "pregunta": "¿Qué significa, en esta tradición, que la persona sea un ser trascendente y social?",
+        "nota": "La apertura a Dios es una enseñanza de fe; distinguirla de las preguntas por el sentido que cualquier persona puede plantear."
+       },
+       {
+        "titulo": "Conciencia, libertad y vida social",
+        "idea": "Gaudium et spes describe la conciencia como el núcleo donde la persona reconoce el deber de hacer el bien, vincula la dignidad con una libertad que elige sin coacción y muestra que persona y sociedad se necesitan mutuamente",
+        "referencias": [
+         "Gaudium et spes 16-17",
+         "Gaudium et spes 25"
+        ],
+        "escena": "Noelia analiza el caso inventado de un voluntario al que le piden alterar una lista de espera",
+        "pregunta": "¿Cómo se relacionan la conciencia, la libertad y la convivencia?"
+       },
+       {
+        "titulo": "Derechos y condiciones dignas: juzgar un caso",
+        "idea": "Pacem in terris afirma que cada ser humano es persona con derechos y deberes universales e inviolables; Gaudium et spes pide considerar al prójimo como a uno mismo y rechaza las condiciones de vida y de trabajo que degradan",
+        "referencias": [
+         "Pacem in terris 9",
+         "Gaudium et spes 26-27"
+        ],
+        "escena": "Cristóbal trabaja en una bodega de temporada inventada sin agua potable ni pausas",
+        "pregunta": "¿Con qué criterios se juzga si una situación respeta la dignidad?",
+        "nota": "Ante un problema real se acude a un adulto de confianza o a la institución competente, sin exponerse ni acusar sin pruebas."
+       },
+       {
+        "titulo": "Libertad religiosa y diálogo entre convicciones",
+        "idea": "Dignitatis humanae enseña que la persona tiene derecho a no ser forzada ni impedida en materia religiosa, dentro de límites justos; Gaudium et spes pide respetar a quien piensa distinto; la Declaración Universal de Derechos Humanos incluye la libertad de pensamiento, conciencia y religión",
+        "referencias": [
+         "Dignitatis humanae 2",
+         "Gaudium et spes 28",
+         "Declaración Universal de Derechos Humanos, artículo 18"
+        ],
+        "escena": "Yasna e Isaac, de un centro de estudiantes inventado, revisan una actividad fijada en un día de fiesta religiosa de algunos compañeros",
+        "pregunta": "¿Cómo se resguarda la libertad de creyentes y no creyentes?",
+        "nota": "Distinguir el derecho civil de la enseñanza de la Iglesia; nadie debe declarar sus creencias."
+       },
+       {
+        "titulo": "Cierre: argumentar el respeto de toda persona",
+        "idea": "se reúnen las razones sobre dignidad, dimensiones, derechos y diálogo; Gaudium et spes enseña la igualdad fundamental y pide superar toda discriminación, y la parábola del buen samaritano muestra a alguien que se hace prójimo de un desconocido",
+        "referencias": [
+         "Gaudium et spes 29",
+         "Lucas 10,25-37"
+        ],
+        "escena": "Lautaro escribe una columna para el periódico mural inventado sobre las burlas a un auxiliar del liceo",
+        "pregunta": "¿Cómo se argumenta que toda persona merece respeto y cómo se responde a una objeción fuerte?",
+        "nota": "Mencionar las agresiones del relato sin detalles."
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "tema": "Vocaciones cristianas que dan sentido y aportan a la cultura y la sociedad",
+      "descripcion": "Examinar distintas vocaciones cristianas, en qué se parecen y se diferencian, cómo ofrecen sentido a quienes las viven y qué aportan a la vida social y cultural.",
+      "vocabulario": "vocación, sentido, discernimiento, carisma, laicado, ministerio ordenado, vida consagrada, matrimonio",
+      "errores": [
+       "creer que solo sacerdotes y religiosas tienen vocación",
+       "ordenar las vocaciones como si unas personas valieran más que otras"
+      ],
+      "clases": [
+       {
+        "titulo": "Vocación: una pregunta por el sentido",
+        "idea": "vocación significa llamado y en la tradición cristiana se entiende como una invitación de Dios que pide escucha y respuesta libre; el relato cuenta que el joven Samuel necesitó la ayuda de Elí para reconocer quién lo llamaba",
+        "referencias": [
+         "1 Samuel 3,1-10"
+        ],
+        "escena": "Joaquín recorre una feria de estudios y oficios en un liceo inventado y nota que nadie pregunta para qué",
+        "pregunta": "¿En qué se distingue preguntar por una ocupación de preguntar por la vocación y el sentido?",
+        "nota": "No hacer orientación vocacional personal; trabajar con personajes inventados."
+       },
+       {
+        "titulo": "Muchos dones al servicio de un mismo cuerpo",
+        "idea": "Pablo compara a la comunidad con un cuerpo cuyos miembros distintos se necesitan y enseña que los dones se dan para el bien común; Lumen gentium enseña que todos los fieles, en cualquier estado de vida, están llamados a la santidad",
+        "referencias": [
+         "1 Corintios 12,4-27",
+         "Lumen gentium 40"
+        ],
+        "escena": "Amanda coordina un festival comunitario inventado en el que cada equipo hace algo diferente",
+        "pregunta": "¿Qué enseña esta tradición sobre la diversidad de dones y la llamada común?"
+       },
+       {
+        "titulo": "Laicado, ministerio ordenado, vida consagrada y matrimonio",
+        "idea": "el Concilio Vaticano II describe a los laicos como fieles que buscan el reino de Dios ocupándose de los asuntos del mundo; el ministerio ordenado sirve a la comunidad como obispo, presbítero o diácono; la vida consagrada asume castidad, pobreza y obediencia; el matrimonio es una comunidad de vida y amor",
+        "referencias": [
+         "Lumen gentium 31",
+         "Lumen gentium 28-29",
+         "Lumen gentium 43",
+         "Gaudium et spes 48"
+        ],
+        "escena": "Benjamín arma un glosario para la revista escolar inventada y descubre que mezcló varios términos",
+        "pregunta": "¿Qué distingue a cada una de estas formas de vida cristiana?",
+        "nota": "Una misma persona puede reunir categorías: hay religiosos que son presbíteros y diáconos casados. Las personas solteras también están llamadas a la santidad. Ninguna forma de vida se presenta como superior para el estudiante."
+       },
+       {
+        "titulo": "Vocaciones que construyen cultura y sociedad",
+        "idea": "Gaudium et spes pide no separar la fe de las tareas diarias y profesionales; Lumen gentium encarga a los laicos actuar como fermento en el mundo; en Mateo, Jesús compara a sus discípulos con la sal y la luz",
+        "referencias": [
+         "Gaudium et spes 43",
+         "Lumen gentium 31",
+         "Mateo 5,13-16"
+        ],
+        "escena": "en la caleta inventada Los Piures colaboran una pescadora, un diácono, una religiosa bibliotecaria y un matrimonio",
+        "pregunta": "¿Cómo se reconoce el aporte social y cultural de una vocación?",
+        "nota": "Son personajes ficticios; el aporte social también lo realizan personas de otras convicciones."
+       },
+       {
+        "titulo": "Distintos caminos, igual dignidad",
+        "idea": "Lumen gentium enseña que los miembros de la Iglesia son de verdad iguales en dignidad y comparten una tarea, aunque los servicios sean distintos; Pablo advierte que ningún miembro del cuerpo puede decir a otro que no lo necesita",
+        "referencias": [
+         "Lumen gentium 32",
+         "1 Corintios 12,21-26"
+        ],
+        "escena": "Dante y Milagros discuten durante un almuerzo en un taller inventado sobre qué proyecto de vida vale más",
+        "pregunta": "¿Cómo conversar sobre vocaciones sin estereotipos ni jerarquías entre personas?",
+        "nota": "No presentar el matrimonio, la soltería, la vida consagrada ni el ministerio como más valiosos para el estudiante."
+       },
+       {
+        "titulo": "Cierre: examinar una vocación por su sentido y aporte",
+        "idea": "se examinan las vocaciones con cuatro preguntas sobre libertad, sentido, servicio y aporte social; la primera carta de Pedro pide poner el don recibido al servicio de los demás",
+        "referencias": [
+         "1 Pedro 4,10",
+         "Lumen gentium 40"
+        ],
+        "escena": "Simón pinta con su curso un mural inventado con historias de personas que sirven de maneras distintas",
+        "pregunta": "¿Cómo se fundamenta que una forma de vida da sentido y construye sociedad?",
+        "nota": "El análisis recae en personajes inventados; no pedir al estudiante declarar su vocación ni su fe."
+       }
+      ]
+     },
+     {
+      "numero": 6,
+      "tema": "El rol profético: anunciar, denunciar y hacerse responsable",
+      "descripcion": "Juzgar cómo la tarea profética que la tradición cristiana reconoce a los creyentes lleva a anunciar un bien posible, denunciar injusticias por vías responsables y asumir las propias acciones ante los problemas del mundo.",
+      "vocabulario": "profeta, anunciar, denunciar, responsabilidad, laico, signos de los tiempos, discernimiento, testimonio",
+      "errores": [
+       "creer que profeta significa adivino del futuro",
+       "pensar que denunciar es acusar a alguien sin pruebas o exponerse a un peligro"
+      ],
+      "clases": [
+       {
+        "titulo": "Cuando alguien dice lo que otros callan",
+        "idea": "en la Biblia el profeta habla en nombre de Dios sobre el presente y reclama justicia, más que adivinar el futuro; Amós pide que el derecho corra como el agua",
+        "referencias": [
+         "Amós 5,24"
+        ],
+        "escena": "en un liceo inventado, Joaquín nota que la rampa de acceso lleva meses rota y que nadie lo ha informado",
+        "pregunta": "¿Qué diferencia a quien se queja de quien habla para que algo mejore?",
+        "nota": "Llamar profética la actitud del personaje es una comparación; el texto de Amós se dirige al antiguo reino de Israel."
+       },
+       {
+        "titulo": "Natán, Amós y Jeremías",
+        "idea": "los textos cuentan que Natán confrontó al rey David con una historia, que Amós rechazó un culto sin justicia y que Jeremías recibió su misión aunque se sentía demasiado joven",
+        "referencias": [
+         "2 Samuel 12,1-7",
+         "Amós 5,21-24",
+         "Jeremías 1,4-10"
+        ],
+        "escena": "el club de lectura inventado de Antonella compara cómo hablan tres profetas ante personas con poder",
+        "pregunta": "¿A quién se dirige cada profeta y qué reclama o recibe?"
+       },
+       {
+        "titulo": "Anunciar, denunciar y responsabilizarse",
+        "idea": "la tradición católica enseña que los laicos participan de la función profética de Cristo con la palabra y el testimonio; la doctrina social incluye denunciar la injusticia; el Concilio pide examinar los signos de los tiempos",
+        "referencias": [
+         "Catecismo de la Iglesia Católica 904-905",
+         "Compendio de la Doctrina Social de la Iglesia 81",
+         "Gaudium et spes 4"
+        ],
+        "escena": "una pastoral inventada redacta un afiche y Vicente nota que solo enumera males sin proponer ni comprometer nada",
+        "pregunta": "¿Qué aporta cada una de las tres acciones?"
+       },
+       {
+        "titulo": "Denunciar con pruebas y por vías seguras",
+        "idea": "antes de denunciar conviene separar lo visto de lo supuesto, proteger a las personas y acudir a adultos e instituciones; el Éxodo prohíbe difundir rumores falsos",
+        "referencias": [
+         "Éxodo 23,1",
+         "Mateo 18,15-17",
+         "Laudato si’ 139"
+        ],
+        "escena": "Florencia ve desde un puente de un pueblo inventado que el estero baja teñido cerca de un taller",
+        "pregunta": "¿Cómo se denuncia un posible daño sin acusar sin pruebas ni ponerse en riesgo?",
+        "nota": "Mateo 18,15-17 trata faltas entre miembros de una comunidad; no pide encarar a solas a quien puede causar daño."
+       },
+       {
+        "titulo": "Discernir las voces proféticas de hoy",
+        "idea": "Pablo pide no despreciar las profecías y examinarlo todo para quedarse con lo bueno; Pablo VI observa que se escucha más a los testigos que a los maestros",
+        "referencias": [
+         "1 Tesalonicenses 5,19-21",
+         "Evangelii nuntiandi 41"
+        ],
+        "escena": "en una mesa redonda inventada, Matías, que no es creyente, y Sara discuten a qué voces vale la pena escuchar",
+        "pregunta": "¿Con qué criterios se examina a quien denuncia o promete un cambio?"
+       },
+       {
+        "titulo": "Cierre: un discurso con compromiso",
+        "idea": "reunir un anuncio, una denuncia comprobable y una responsabilidad propia; Miqueas resume lo que Dios pide en practicar la justicia, amar la misericordia y caminar humildemente",
+        "referencias": [
+         "Miqueas 6,8",
+         "Gaudium et spes 4"
+        ],
+        "escena": "Isidora prepara el discurso de una jornada inventada sobre los problemas de agua de su provincia",
+        "pregunta": "¿Qué debe tener un mensaje que anuncia, denuncia y se hace responsable?"
+       }
+      ]
+     },
+     {
+      "numero": 5,
+      "tema": "El trabajo como servicio al prójimo y construcción de la sociedad",
+      "descripcion": "Explicar de qué manera la espiritualidad cristiana, inspirada en Jesús, entiende cualquier labor como ocasión de servir y de construir una sociedad más justa, sin confundir el servicio con el abuso.",
+      "vocabulario": "trabajo, servicio, prójimo, espiritualidad, dignidad, bien común, salario justo, voluntariado",
+      "errores": [
+       "creer que solo algunos oficios prestigiosos aportan a la sociedad",
+       "pensar que servir obliga a aceptar condiciones injustas o trabajar sin pago"
+      ],
+      "clases": [
+       {
+        "titulo": "Labores que sostienen la vida diaria",
+        "idea": "muchas labores, pagadas o no, hacen posible la vida de otros; el Génesis cuenta que el ser humano recibió la tarea de cultivar y cuidar, y en Marcos la gente de su pueblo identifica a Jesús como carpintero",
+        "referencias": [
+         "Génesis 2,15",
+         "Marcos 6,3"
+        ],
+        "escena": "en una mañana de una población inventada, Maite sigue las tareas de quienes limpian, amasan, conducen y cuidan antes de que ella llegue al liceo",
+        "pregunta": "¿Quiénes hacen posible un día corriente y qué pasa si su labor falta?",
+        "nota": "Marcos 6,3 solo muestra que a Jesús se le conocía como carpintero; deducir de ello el valor de cualquier oficio es una reflexión posterior."
+       },
+       {
+        "titulo": "Jesús que sirve: tres textos",
+        "idea": "Juan cuenta que Jesús lavó los pies de sus discípulos como ejemplo; en Marcos enseña que quien quiera ser grande debe servir; la parábola del buen samaritano muestra un auxilio concreto a un desconocido",
+        "referencias": [
+         "Juan 13,1-17",
+         "Marcos 10,42-45",
+         "Lucas 10,25-37"
+        ],
+        "escena": "el taller de teatro inventado de Gaspar prepara tres escenas y discute qué significa servir en cada una",
+        "pregunta": "¿Qué hace Jesús o qué pide hacer en cada texto?"
+       },
+       {
+        "titulo": "Trabajo, dignidad y bien común",
+        "idea": "el Concilio enseña que con el trabajo la persona se sostiene, se une a otros, los sirve y colabora con la creación; Juan Pablo II enseña que el valor del trabajo viene ante todo de que quien lo realiza es una persona",
+        "referencias": [
+         "Gaudium et spes 67",
+         "Laborem exercens 6",
+         "Gaudium et spes 26"
+        ],
+        "escena": "en un debate inventado, Pía sostiene que el trabajo de quien diseña puentes vale más como persona que el de quien los barre",
+        "pregunta": "¿De dónde viene la dignidad de un trabajo?"
+       },
+       {
+        "titulo": "Ver, juzgar y actuar ante una necesidad del barrio",
+        "idea": "Juan XXIII propone examinar la situación, juzgarla con principios y decidir qué hacer; el samaritano del relato ve al herido, se conmueve y actúa con medios concretos",
+        "referencias": [
+         "Mater et magistra 236",
+         "Lucas 10,33-35"
+        ],
+        "escena": "el equipo inventado de Benjamín nota que varias personas mayores de su pasaje no alcanzan a retirar sus remedios",
+        "pregunta": "¿Cómo se pasa de notar un problema a un servicio útil?",
+        "nota": "El relato del samaritano no expone el método; leerlo con los tres pasos es una aplicación."
+       },
+       {
+        "titulo": "Servir no es dejarse explotar",
+        "idea": "la encíclica Laborem exercens presenta el salario justo como una prueba concreta de la justicia de un sistema; la carta de Santiago denuncia el jornal retenido; el servicio gratuito es libre y no reemplaza derechos",
+        "referencias": [
+         "Laborem exercens 19",
+         "Santiago 5,4",
+         "Marcos 10,45"
+        ],
+        "escena": "en un foro inventado, Constanza y Elián discuten si atender sin pago un negocio ajeno todo el verano es un acto de servicio",
+        "pregunta": "¿Qué distingue un servicio libre de un trabajo que debería pagarse?"
+       },
+       {
+        "titulo": "Cierre: una labor que construye sociedad",
+        "idea": "Pablo escribe que hay dones y servicios diversos, dados para el provecho común; el relato del juicio en Mateo identifica a Jesús con quienes pasan necesidad; un proyecto de servicio parte de un diagnóstico y se evalúa",
+        "referencias": [
+         "1 Corintios 12,4-7",
+         "Mateo 25,35-40"
+        ],
+        "escena": "Rocío y su grupo inventado presentan un proyecto para apoyar el comedor de una junta de vecinos",
+        "pregunta": "¿Cómo se argumenta que una labor aporta a la sociedad y sirve al prójimo?",
+        "nota": "Pablo habla de dones dentro de la comunidad cristiana; extenderlo a toda labor es una aplicación."
+       }
+      ]
+     },
+     {
+      "numero": 1,
+      "tema": "Colaborar para construir comunión con la creación, con las personas y con Dios",
+      "descripcion": "Interpretar la colaboración como un llamado propio de la persona, según esta tradición, y reconocer cómo se construye comunión en las relaciones con el entorno, con los demás y con Dios.",
+      "vocabulario": "colaboración, comunión, vocación, relación, casa común, migración, integración, cultura del encuentro",
+      "errores": [
+       "confundir la comunión con pensar todos lo mismo",
+       "creer que colaborar consiste solo en ayudar desde arriba a quien no puede aportar"
+      ],
+      "clases": [
+       {
+        "titulo": "Cuando colaborar crea comunidad",
+        "idea": "se distingue entre coincidir en un lugar, repartirse tareas y compartir un fin cuidando a cada participante; el relato de Génesis cuenta que Dios consideró que no era bueno que el ser humano estuviera solo",
+        "referencias": [
+         "Génesis 2,18"
+        ],
+        "escena": "tras una inundación en el pueblo inventado de Puerto Lenga, Martina observa cómo se organizan los vecinos",
+        "pregunta": "¿Qué diferencia a un grupo que solo se reúne de una comunidad que colabora?",
+        "nota": "Génesis 2,18 introduce el relato de la creación de la mujer; usarlo para pensar la colaboración en un grupo es una aplicación."
+       },
+       {
+        "titulo": "La comunión divina como modelo de comunidad",
+        "idea": "en la fe católica Dios es comunión de tres personas; Gaudium et spes 24 ve una cierta semejanza entre esa unión y la que están llamadas a vivir las personas, y enseña que la persona se realiza cuando se da de verdad a otros; el evangelio de Juan cuenta que Jesús pidió que sus discípulos fueran uno",
+        "referencias": [
+         "Juan 17,21",
+         "Gaudium et spes 24"
+        ],
+        "escena": "Nicolás ensaya en una orquesta juvenil inventada donde cada instrumento suena distinto",
+        "pregunta": "¿Qué enseña esta tradición sobre la unidad entre personas que siguen siendo diferentes?",
+        "nota": "La imagen de la orquesta es una comparación didáctica limitada: no explica la Trinidad."
+       },
+       {
+        "titulo": "Tres relaciones: Dios, el prójimo y la tierra",
+        "idea": "Laudato si’ presenta la existencia humana apoyada en tres relaciones unidas, con Dios, con el prójimo y con la tierra, y rechaza leer el relato de Génesis como permiso para dominar sin límites: la tarea es cultivar y cuidar",
+        "referencias": [
+         "Génesis 2,15",
+         "Laudato si’ 66-67"
+        ],
+        "escena": "Olivia prepara con su curso inventado un informe sobre el humedal que bordea su liceo",
+        "pregunta": "¿Cómo se relacionan el cuidado de la naturaleza, de las personas y, para quien cree, de la relación con Dios?"
+       },
+       {
+        "titulo": "Comunión y migración: acoger e integrar",
+        "idea": "el relato de Mateo cuenta que la familia de Jesús tuvo que huir a Egipto; Deuteronomio pide amar al extranjero recordando que el pueblo también lo fue; Fratelli tutti resume la respuesta a las personas migrantes en acoger, proteger, promover e integrar",
+        "referencias": [
+         "Mateo 2,13-14",
+         "Deuteronomio 10,18-19",
+         "Fratelli tutti 129"
+        ],
+        "escena": "en la villa inventada El Maitén, Rosaura, recién llegada de otro país, quiere vender en la feria y enseñar a hornear",
+        "pregunta": "¿Qué acciones permiten pasar de recibir a alguien a construir comunidad con esa persona?",
+        "nota": "Mateo 2 narra una huida por persecución; relacionarlo con las migraciones actuales es una aplicación. Presentar con respeto posturas distintas sobre políticas migratorias."
+       },
+       {
+        "titulo": "Dialogar entre diferencias para encontrarse",
+        "idea": "Fratelli tutti describe el diálogo con gestos como aproximarse, exponer, prestarse oído, conocerse, entenderse y hallar coincidencias, y propone una cultura del encuentro en la que las diferencias pueden convivir y enriquecerse",
+        "referencias": [
+         "Fratelli tutti 198",
+         "Fratelli tutti 215"
+        ],
+        "escena": "Tomás y Ayelén discrepan en una asamblea inventada sobre los horarios del único gimnasio del barrio",
+        "pregunta": "¿Cómo se dialoga cuando no hay acuerdo y cada parte tiene razones?"
+       },
+       {
+        "titulo": "Cierre: un proyecto que colabora con la comunión",
+        "idea": "se reúnen las tres relaciones, la acogida y el diálogo para revisar un proyecto; Laudato si’ enseña que la persona madura al abrirse a Dios, a los demás y a las criaturas para vivir en comunión",
+        "referencias": [
+         "Laudato si’ 240",
+         "Gaudium et spes 24"
+        ],
+        "escena": "Renata, estudiante inventada, diseña con su curso una última obra colectiva antes de egresar",
+        "pregunta": "¿Con qué criterios se puede decir que un proyecto construye comunión?",
+        "nota": "Trabajar con proyectos de personajes inventados; no pedir contar planes ni experiencias íntimas."
+       }
+      ]
+     },
+     {
+      "numero": 4,
+      "tema": "Libertades que humanizan: elegir, responder y hacer justicia",
+      "descripcion": "Distinguir distintas formas de libertad a la luz de textos bíblicos y de la enseñanza de la Iglesia, y juzgar cómo se unen con la responsabilidad, la justicia y una vida personal y social más humana.",
+      "vocabulario": "libertad, coacción, libertad interior, libertad social, responsabilidad, justicia, conciencia, libertad religiosa",
+      "errores": [
+       "confundir la libertad con hacer cualquier cosa sin responder por ello",
+       "creer que basta con que nadie prohíba algo para que una persona pueda elegirlo de verdad"
+      ],
+      "clases": [
+       {
+        "titulo": "Elegir de verdad en la vida diaria",
+        "idea": "una elección es más libre cuando se conoce lo que está en juego, existen alternativas y no hay presión que obligue; Pablo escribe que los creyentes fueron llamados a la libertad para servirse unos a otros por amor",
+        "referencias": [
+         "Gálatas 5,13"
+        ],
+        "escena": "en un liceo inventado, Ignacia se pregunta si fue libre al inscribirse en una gira solo porque todo su curso lo hizo",
+        "pregunta": "¿Cuándo se puede decir que alguien eligió de verdad?",
+        "nota": "Pablo escribe a comunidades cristianas en una discusión sobre la ley; usar el texto para pensar decisiones escolares es una aplicación."
+       },
+       {
+        "titulo": "Tres relatos y cartas sobre la libertad",
+        "idea": "el Éxodo cuenta que Dios escucha el clamor de un pueblo oprimido y envía a Moisés; el Evangelio de Juan presenta a Jesús enseñando que la verdad hace libres; Pablo une la libertad con el servicio",
+        "referencias": [
+         "Éxodo 3,7-10",
+         "Juan 8,31-36",
+         "Gálatas 5,1.13"
+        ],
+        "escena": "un grupo inventado de Tomás prepara un panel y descubre que cada texto habla de una atadura distinta",
+        "pregunta": "¿De qué libera y para qué libera cada texto?"
+       },
+       {
+        "titulo": "Libertad, coacción y responsabilidad",
+        "idea": "el Catecismo describe la libertad como el poder de obrar o no obrar desde la razón y la voluntad, que hace a la persona responsable de sus actos en la medida en que son voluntarios; la ignorancia, la violencia o el miedo pueden disminuir esa responsabilidad",
+        "referencias": [
+         "Catecismo de la Iglesia Católica 1731",
+         "Catecismo de la Iglesia Católica 1734-1735",
+         "Gaudium et spes 17"
+        ],
+        "escena": "en un caso inventado, Renato firma un documento bajo la amenaza de un conocido y después le exigen responder por él",
+        "pregunta": "¿Qué disminuye la responsabilidad de una persona y por qué?"
+       },
+       {
+        "titulo": "Libertad y justicia en un primer empleo",
+        "idea": "el Catecismo advierte que ser libre no da derecho a hacer cualquier cosa y que sin condiciones económicas y sociales justas la libertad se debilita; la carta de Santiago denuncia el salario retenido a los trabajadores",
+        "referencias": [
+         "Catecismo de la Iglesia Católica 1740",
+         "Santiago 5,4",
+         "Lucas 4,16-21"
+        ],
+        "escena": "Yasna, de 18 años, personaje inventado, acepta horas extra sin pago en un local porque teme perder su primer trabajo",
+        "pregunta": "¿Es libre un acuerdo cuando una parte casi no puede decir que no?"
+       },
+       {
+        "titulo": "Libertad religiosa y convivencia",
+        "idea": "el Concilio Vaticano II enseña que nadie debe ser obligado a actuar contra su conciencia en materia religiosa ni impedido de actuar según ella, dentro de límites justos; la Declaración Universal de Derechos Humanos reconoce la libertad de pensamiento, conciencia y religión",
+        "referencias": [
+         "Dignitatis humanae 2",
+         "Dignitatis humanae 7",
+         "Declaración Universal de Derechos Humanos, artículo 18"
+        ],
+        "escena": "un curso inventado organiza su acto de despedida y discute si incluir una oración que no todos comparten",
+        "pregunta": "¿Cómo se respeta a quien cree, a quien no cree y a quien cree distinto?"
+       },
+       {
+        "titulo": "Cierre: argumentar sobre una libertad que humaniza",
+        "idea": "repasar las formas de libertad y juzgar un caso con criterios declarados: presión, información, responsabilidad, justicia y respeto de la conciencia ajena",
+        "referencias": [
+         "Gálatas 5,13",
+         "Gaudium et spes 17",
+         "Dignitatis humanae 2"
+        ],
+        "escena": "Amaro escribe para la revista de egreso inventada una columna contra la idea de que ser libre es no deber nada a nadie",
+        "pregunta": "¿Qué hace que una libertad ayude a las personas y a la sociedad a ser más humanas?"
+       }
+      ]
+     }
+    ]
+   }
   }
  }
 }
