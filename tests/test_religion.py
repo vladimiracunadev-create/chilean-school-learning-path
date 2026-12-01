@@ -49,16 +49,46 @@ class ReligionSourceTests(unittest.TestCase):
 
     def test_secondary_dosage_follows_catholic_program(self):
         for tag in ("1M", "2M", "3M", "4M"):
-            entries = [e for e in rel.ENTRIES.values() if e["tag"] == tag]
-            self.assertEqual({e["credo"] for e in entries}, {"CAT"}, tag)
+            entries = [e for e in rel.ENTRIES.values() if e["tag"] == tag and e["credo"] == "CAT"]
             self.assertEqual(sorted(e["item"]["numero"] for e in entries), [1, 2, 3, 4, 5, 6], tag)
             self.assertTrue(all(e["count"] == 6 for e in entries), tag)
+
+    def test_secondary_evangelical_dosage_follows_2020_program(self):
+        topics = {"1M": [5, 11, 11], "2M": [5, 5, 10, 6, 5], "3M": [5, 4, 10, 10], "4M": [10, 6, 4, 5, 5]}
+        for tag, counts in topics.items():
+            entries = sorted((e for e in rel.ENTRIES.values() if e["tag"] == tag and e["credo"] == "EVA"), key=lambda e: e["item"]["numero"])
+            self.assertEqual([e["item"]["numero"] for e in entries], list(range(1, len(counts) + 1)), tag)
+            self.assertEqual([e["count"] for e in entries], counts, tag)
+            program = rel.program_for("EVA", tag)
+            self.assertIn("2020", program["documento"], tag)
+            self.assertNotEqual(program["url"], rel.PROGRAMS["EVA"]["url"], tag)
+
+    def test_orthodox_dosage_follows_decree_145_of_1988(self):
+        self.assertEqual(rel.objective_code("ORT", "5B", 1), "REL-ORT-5B-OAR-01")
+        counts = {}
+        for entry in rel.ENTRIES.values():
+            if entry["credo"] == "ORT":
+                counts[entry["tag"]] = entry["count"]
+        # una clase por objetivo específico del decreto; 4.º (José y Moisés) y 5.º (siete sacramentos) se dividen en dos
+        self.assertEqual(counts, {"1B": 4, "2B": 3, "3B": 4, "4B": 5, "5B": 5, "6B": 5, "7B": 6, "8B": 5})
+        self.assertEqual(sum(counts.values()), 37)
+        self.assertEqual(rel.PROGRAMS["ORT"]["url"], "https://www.bcn.cl/leychile/navegar?idNorma=130833")
+
+    def test_bahai_dosage_follows_decree_266_of_1991(self):
+        """El decreto bahá'í solo cubre Enseñanza Media: unidades 3, 3, 4 y 5; una clase por contenido oficial (20, 15, 33 y 37)."""
+        self.assertEqual(rel.objective_code("BAH", "1M", 1), "REL-BAH-1M-OAR-01")
+        expected = {"1M": (3, 20), "2M": (3, 15), "3M": (4, 33), "4M": (5, 37)}
+        for tag, (units, classes) in expected.items():
+            entries = sorted((e for e in rel.ENTRIES.values() if e["tag"] == tag and e["credo"] == "BAH"), key=lambda e: e["item"]["numero"])
+            self.assertEqual([e["item"]["numero"] for e in entries], list(range(1, units + 1)), tag)
+            self.assertEqual(sum(e["count"] for e in entries), classes, tag)
+        self.assertFalse([e for e in rel.ENTRIES.values() if e["credo"] == "BAH" and e["tag"].endswith("B")])
 
     def test_every_class_has_references_and_every_unit_objective_is_used(self):
         for code, entry in rel.ENTRIES.items():
             for clase in entry["item"]["clases"]:
                 self.assertTrue(clase["referencias"], code)
-            if entry["credo"] == "EVA":
+            if entry["credo"] in ("EVA", "ORT", "BAH"):
                 used = {n for clase in entry["item"]["clases"] for n in clase["objetivos"]}
                 self.assertEqual(used, set(range(1, len(entry["item"]["objetivos_unidad"]) + 1)), code)
 

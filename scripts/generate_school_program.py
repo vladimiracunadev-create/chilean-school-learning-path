@@ -235,7 +235,7 @@ def dose_label(item):
 
 def religion_markdown_sections(item):
  """Textos propios de las fichas de Religión: procedencia, fuente y carácter optativo."""
- program=religion.PROGRAMS["CAT" if item["subject_slug"]=="religion-catolica" else "EVA"]
+ program=religion.program_for_order(next(k for k,v in religion.PROGRAMS.items() if v["subject_slug"]==item["subject_slug"]),item["course_order"])
  rights=f"""> **Derechos y procedencia:** la asignatura de Religión es **optativa** (Decreto 924).
 > El texto anterior es una paráfrasis del proyecto basada en {program['documento']},
 > de {program['autoridad']}; el programa conserva los derechos de su titular y sus
@@ -243,7 +243,7 @@ def religion_markdown_sections(item):
 > solo la elaboración pedagógica original. **Sin aprobación ni revisión de la autoridad
 > religiosa y sin revisión humana**: ambas se requieren antes de usarlo en el aula.
 > Consulta [LICENSING.md](../../../LICENSING.md)."""
- reading="Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento."
+ reading=program.get("lectura","Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.")
  source=f"""- [{program['documento']}]({item['source_url']}) — {program['sitio']}
 - {program['advertencia']}
 - Consulta: {item['verified_at']}
@@ -1942,14 +1942,14 @@ def lesson_page(item, previous_item=None, next_item=None):
   "footer":"texto oficial MINEDUC: derechos de su titular",
  }
  if item["course_order"]>=religion.MIN_ORDER:
-  program=religion.PROGRAMS["CAT" if item["subject_slug"]=="religion-catolica" else "EVA"]
+  program=religion.program_for_order(next(k for k,v in religion.PROGRAMS.items() if v["subject_slug"]==item["subject_slug"]),item["course_order"])
   reading_items=""
   editorial_note="Asignatura optativa. Sin aprobación ni revisión de la autoridad religiosa y sin revisión humana."
   texts={
    "objective_eyebrow":"Objetivo según el programa (paráfrasis del proyecto)",
    "rights":f"<strong>Derechos y procedencia:</strong> la Religión es optativa (Decreto 924). Texto parafraseado por el proyecto a partir de {esc(program['documento'])}, de {esc(program['autoridad'])}; los textos del programa son de su titular y no se relicencian bajo CC BY-NC-SA 4.0. Material sin aprobación ni revisión de la autoridad religiosa y sin revisión humana, requeridas antes de usarlo en el aula.",
    "source_heading":"Programa de origen y navegación web",
-   "source_note":program["advertencia"]+" El repositorio no reproduce traducciones bíblicas.",
+   "source_note":program["advertencia"]+" "+program.get("nota_lectura","El repositorio no reproduce traducciones bíblicas."),
    "source_link":program["documento"],"source_origin":program["sitio"],
    "footer":"textos de los programas de Religión: derechos de su titular",
   }

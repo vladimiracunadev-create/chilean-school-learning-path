@@ -1,12 +1,12 @@
 """Religión (Fase D): cursos propios y optativos, a partir de los programas de las autoridades religiosas.
 
 Todo sale de `sources/religion-programas.json`: por curso y credo, los objetivos (católica: un objetivo por OA del
-programa, 6 clases; evangélica: un objetivo por unidad, una clase por tema oficial) con redacción propia, sus unidades,
+programa, 6 clases; evangélica: un objetivo por unidad, una clase por tema oficial; ortodoxa: un bloque por año con una clase por objetivo específico del decreto) con redacción propia, sus unidades,
 referencias bíblicas y la dosificación clase a clase. Agregar un nivel es solo agregar datos a ese archivo y escribir
 sus cuadernos (`student_content_rel*.py`): ver `docs/RELIGION_INVENTARIO.md`.
 
 Religión NO entra en los niveles comunes: usa cursos `religion-<nivel>` (orden 21 a 32), cobertura `religion-optativa`
-y códigos propios `REL-<CAT|EVA>-<1B..8B|1M..4M>-OAR-nn`. Así las cifras de los niveles comunes no cambian y cualquier
+y códigos propios `REL-<CAT|EVA|ORT>-<1B..8B|1M..4M>-OAR-nn`. Así las cifras de los niveles comunes no cambian y cualquier
 exportación puede excluirla con un solo filtro. El texto de la fuente es una paráfrasis del proyecto; no reproduce los
 programas ni traducciones bíblicas.
 """
@@ -28,6 +28,8 @@ LEVELS = {
     **{f"{n}B": (f"religion-{n}-basico", MIN_ORDER + n - 1, f"{n}.º básico") for n in range(1, 9)},
     **{f"{n}M": (f"religion-{n}-medio", MIN_ORDER + 7 + n, f"{n}.º medio") for n in range(1, 5)},
 }
+#: credos con programa propio: CAT (una secuencia de 6 clases por OA); EVA, ORT y BAH (una clase por tema u objetivo oficial)
+CREDOS = ("CAT", "EVA", "ORT", "BAH")
 ORDERS = {order for _slug, order, _name in LEVELS.values()}
 TAG_BY_COURSE = {name_slug.removeprefix("religion-"): tag for tag, (name_slug, _o, _n) in LEVELS.items()}
 
@@ -43,6 +45,8 @@ STAGES_CAT = (
 
 _SOURCE = json.loads(SOURCE_PATH.read_text(encoding="utf-8")) if SOURCE_PATH.exists() else {"cursos": {}, "programas": {}}
 PROGRAMS = _SOURCE.get("programas", {})
+#: documento de origen propio de Enseñanza Media cuando difiere del de básica (hoy, solo la evangélica: edición 2020)
+PROGRAMS_MEDIA = _SOURCE.get("programas_media", {})
 VERIFIED_AT = _SOURCE.get("verified_at", "")
 RIGHTS_NOTICE = _SOURCE.get("rights_notice", "")
 LEGAL_FRAME = _SOURCE.get("marco_legal", "")
@@ -50,9 +54,22 @@ OAA = _SOURCE.get("oaa", {})
 
 
 def objective_code(credo: str, tag: str, number: int) -> str:
-    if credo not in ("CAT", "EVA") or tag not in LEVELS or not 0 <= number <= 99:
+    if credo not in CREDOS or tag not in LEVELS or not 0 <= number <= 99:
         raise ValueError(f"código de Religión inválido: {credo} {tag} {number}")
     return f"{CODE_PREFIX}{credo}-{tag}-OAR-{number:02d}"
+
+
+def program_for(credo: str, tag: str) -> dict:
+    """Datos del programa de un credo para un nivel (media puede tener documento propio)."""
+    if tag.endswith("M") and credo in PROGRAMS_MEDIA:
+        return {**PROGRAMS[credo], **PROGRAMS_MEDIA[credo]}
+    return PROGRAMS[credo]
+
+
+def program_for_order(credo: str, course_order: int) -> dict:
+    """Igual que program_for, a partir del orden del curso (21 a 32)."""
+    tag = next(tag for tag, (_slug, order, _name) in LEVELS.items() if order == course_order)
+    return program_for(credo, tag)
 
 
 def course_name(tag: str) -> str:
@@ -67,14 +84,14 @@ def guide_name(course_slug: str, subject_slug: str) -> str:
 def _description(credo: str, item: dict) -> str:
     program = PROGRAMS[credo]["programa"]
     text = f"Según {program}: {item['descripcion'][0].lower()}{item['descripcion'][1:]}"
-    if credo == "EVA":
+    if credo != "CAT":
         goals = "; ".join(goal[0].lower() + goal[1:] for goal in item["objetivos_unidad"])
         text += f" Objetivos de la unidad, resumidos por el proyecto: {goals}."
     return text
 
 
 def _axis(credo: str, level: dict, item: dict) -> str:
-    if credo == "EVA":
+    if credo != "CAT":
         return f"Unidad {item['numero']}: {item['titulo']}"
     units = [u for u in level["unidades"] if item["numero"] in u["oa"]]
     label = "Unidad" if len(units) == 1 else "Unidades"
@@ -124,7 +141,7 @@ def records() -> list[dict]:
         tag = TAG_BY_COURSE[course]
         course_slug, order, _name = LEVELS[tag]
         for credo, level in by_credo.items():
-            program = PROGRAMS[credo]
+            program = program_for(credo, tag)
             objectives = [
                 {
                     "code": objective_code(credo, tag, item["numero"]),
@@ -300,10 +317,23 @@ def _topic_steps(clase: dict) -> tuple[str, str, str, str, str]:
     )
 
 
+def _topic_steps_media(clase: dict) -> tuple[str, str, str, str, str]:
+    """Clase de Enseñanza Media de un credo con una clase por tema oficial: fuente, atribución y distinción entre enseñanza y opinión."""
+    scene, question, refs, title = clase["escena"], clase["pregunta"], _refs(clase), clase["titulo"]
+    idea = clase["idea"]
+    return (
+        f"Presenta el caso: {scene}. Cada estudiante escribe qué observa y qué supone antes de conocer la fuente de la clase.",
+        f"Explica con palabras propias lo que enseñan {refs} y atribuye cada afirmación: {idea}.",
+        f"En grupos separan en una tabla lo que la tradición enseña, lo que se puede comprobar y lo que cada uno opina, y responden «{question}».",
+        f"Cada estudiante escribe un párrafo sobre «{title}» que atribuya la enseñanza, distinga enseñanza y opinión y no exija declarar si la cree.",
+        f"Ticket: responde «{question}» con una idea de la fuente y una duda legítima.",
+    )
+
+
 def _lesson(entry: dict, index: int) -> dict:
     clase = entry["item"]["clases"][index]
     credo = entry["credo"]
-    program = PROGRAMS[credo]["programa"]
+    program = program_for(credo, entry["tag"])["programa"]
     title, idea, refs = clase["titulo"], clase["idea"], _refs(clase)
     if credo == "CAT":
         steps = _plan_steps_media if entry["tag"].endswith("M") else _plan_steps
@@ -311,7 +341,7 @@ def _lesson(entry: dict, index: int) -> dict:
         stage = STAGES_CAT[index][0].lower()
         purpose = f"Según {program}, avanzar en «{_lower(entry['item']['tema'])}» mediante la etapa de {stage}: {idea}."
     else:
-        opening, model, guided, independent, ticket = _topic_steps(clase)
+        opening, model, guided, independent, ticket = (_topic_steps_media if entry["tag"].endswith("M") else _topic_steps)(clase)
         goals = ", ".join(str(n) for n in clase.get("objetivos", []))
         purpose = f"Según {program}, trabajar el tema «{title}» (unidad {entry['item']['numero']}, objetivo {goals}): {idea}."
     lesson = {
@@ -351,7 +381,7 @@ def build_sequence(code: str) -> dict | None:
     if entry is None:
         return None
     credo, item, level = entry["credo"], entry["item"], entry["level"]
-    program = PROGRAMS[credo]
+    program = program_for(credo, entry["tag"])
     lessons = [_lesson(entry, index) for index in range(entry["count"])]
     if credo == "CAT":
         units = [
@@ -361,13 +391,21 @@ def build_sequence(code: str) -> dict | None:
         ]
         indicators = [f"{clase['titulo']}." for clase in (item["clases"][1], item["clases"][3], item["clases"][5])]
         origin = f"El OA {item['numero']} y su unidad son del programa; las seis etapas y los títulos de clase son organización pedagógica del proyecto."
-    else:
-        units = [f"Unidad {item['numero']} del programa evangélico: «{item['titulo']}» ({item['semanas']} semanas; páginas {item['paginas']} del PDF)"]
+    elif credo == "ORT":
+        units = [f"Año del programa ortodoxo: «{item['titulo']}» ({item['paginas']}; el decreto no declara unidades, horas ni semanas)"]
         indicators = [f"{goal}." for goal in item["objetivos_unidad"][:3]]
         notes = [f"{clase['titulo']}: {clase['nota']}" for clase in item["clases"] if clase.get("nota")]
-        origin = "Los temas y su orden son del programa (una clase por tema); los títulos y objetivos están resumidos con redacción propia."
+        origin = "Los objetivos específicos y su orden son del decreto (una clase por objetivo; dos objetivos se dividen en dos clases); los títulos, ejemplos y referencias bíblicas son elección del proyecto, con redacción propia."
         if notes:
             units += [f"Nota sobre las referencias. {note}" for note in notes]
+    else:
+        extras = "; ".join(x for x in (f"{item['semanas']} semanas" if item.get("semanas") else "", f"páginas {item['paginas']} del PDF" if item.get("paginas") else "") if x)
+        units = [f"Unidad {item['numero']} del {program['programa'].removeprefix('el ')}: «{item['titulo']}»" + (f" ({extras})" if extras else "")]
+        indicators = [f"{goal}." for goal in item["objetivos_unidad"][:3]]
+        notes = [f"{clase['titulo']}: {clase['nota']}" for clase in item["clases"] if clase.get("nota")]
+        origin = program.get("origen_unidades", "Los temas y su orden son del programa (una clase por tema); los títulos y objetivos están resumidos con redacción propia.")
+        if notes:
+            units += [f"{program.get('etiqueta_nota', 'Nota sobre las referencias')}. {note}" for note in notes]
     previous = "lo que cada estudiante ya conoce por su experiencia"
     if item is not level["objetivos" if credo == "CAT" else "unidades"][0]:
         previous = "los objetivos anteriores de la asignatura y la experiencia de cada estudiante"
@@ -386,7 +424,7 @@ def build_sequence(code: str) -> dict | None:
             "indicators": indicators,
             "indicator_origin": "Focos resumidos por el proyecto a partir del programa; no son los indicadores de evaluación oficiales.",
             "source": program["url"],
-            "source_label": f"Programa de {program['nombre']} (PDF publicado por la institución religiosa)",
+            "source_label": program.get("etiqueta_fuente", f"Programa de {program['nombre']} (texto del decreto en LeyChile, BCN)" if credo == "ORT" else f"Programa de {program['nombre']} (PDF publicado por la institución religiosa)"),
         },
         "lessons": lessons,
     }

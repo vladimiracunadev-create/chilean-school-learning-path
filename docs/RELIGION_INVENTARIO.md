@@ -12,10 +12,12 @@ Fecha de lectura de las fuentes: 2026-12-01.
 |---|---|---|---|---|
 | Católico | Asignatura Religión Católica: Bases Curriculares y Programa de Estudio (2020) | Área de Educación de la Conferencia Episcopal de Chile | 12 cursos (1.º básico a 4.º medio), 70 OA (5 en 1.º y en 2.º básico; 6 en cada uno de los otros diez), 4 unidades por curso, 38 semanas y 8 objetivos actitudinales (OAA) | [PDF en iglesia.cl](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf) |
 | Evangélico | Programa de Religión Evangélica, Enseñanza Básica (diciembre de 2017; declara el Decreto Exento N.º 1655 de 2017) | CONAEV e Iglesia para la Doctrina Cristiana | 1.º a 8.º básico; unidades 0 a 5 con objetivos propios y una lista oficial de temas de clases por unidad | [PDF en conaevbiobio.cl](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf) |
+| Evangélico (media) | Programa de Religión Evangélica, Enseñanza Básica y Media, edición 2020 (declara el Decreto Exento N.º 372 de 2020) | CONAEV e Iglesia para la Doctrina Cristiana | 1.º a 4.º medio; 17 unidades con objetivos propios y una lista de temas de clases por unidad. Consultado el 2026-12-01 | [PDF en conaevbiobio.cl](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf) |
+| Ortodoxo | Decreto Exento N.º 145 de 1988, Programas de Estudio de Religión Ortodoxa para la Educación General Básica (Diario Oficial, 10-09-1988) | Ministerio de Educación Pública (el decreto no nombra a la institución religiosa que lo elaboró) | 1.º a 8.º básico; solo objetivos generales y específicos por año, sin unidades, horas ni pasajes bíblicos | [Texto en LeyChile (BCN)](https://www.bcn.cl/leychile/navegar?idNorma=130833) |
 
 **Advertencia de procedencia.** Los dos PDF están publicados en sitios de las instituciones religiosas, no en un sitio del Ministerio de Educación. El proyecto no verificó en una fuente oficial del Estado los decretos que los aprueban, ni que sean las versiones vigentes. Pueden cambiar o dejar de estar disponibles.
 
-**Pendientes declarados.** Fuentes secundarias mencionan otros programas aprobados (judío; ortodoxo, DE 145 de 1988; adventista, entre otros), pero no se obtuvo su texto: no se publica nada de ellos y no se inventa su contenido. Tampoco hay programa evangélico de Enseñanza Media entre las fuentes obtenidas.
+**Pendientes declarados.** Fuentes secundarias mencionan otros programas aprobados (judío, adventista, entre otros), pero no se obtuvo su texto (el ortodoxo sí se obtuvo: ver la sección 9): no se publica nada de ellos y no se inventa su contenido. El programa evangélico de Enseñanza Media se obtuvo después (edición 2020) y se incorporó en la sección 5 decies.
 
 ## 2. Lógica pedagógica
 
@@ -201,30 +203,60 @@ Cada caso queda anotado en la [guía evangélica](religion/8-basico-religion-eva
 | 4.º medio | 4 | 6 OA | 36 | 38 |
 | **Total** | | **24** | **144** | |
 
-- Solo hay Religión Católica: entre las fuentes obtenidas no hay programa evangélico de Enseñanza Media.
+- En esta tabla solo cuenta la Religión Católica; las demás asignaturas de media tienen sus propias secciones (5 decies y 9 bis).
 - El plan docente de media trabaja con fuentes, argumentos y diálogo; el de básica no cambió.
 - Ajustes: en 1.º medio (OA 3, clase 4) se cuenta además la pregunta de Lucas 10:25-29, fuera del rango citado; en 2.º medio se agregó Lumen gentium 28 (OA 4, clase 3); en 3.º medio se corrigió la idea de OA 2, clase 6 (Compendio 582), y las formulaciones sobre la Trinidad se declaran como lectura posterior; en 4.º medio (OA 6, clase 2) lo referido a Urías se atribuye a 2 Samuel 11.
 - Biblia, documentos de la Iglesia y textos civiles o filosóficos citados se contrastaron de memoria, sin los textos fuente. Las fichas sobre judaísmo, islam, budismo y pueblos originarios requieren especialista o la comunidad.
 
+## 5 decies. Religión Evangélica de Enseñanza Media
+
+Fuente: edición 2020 del programa de CONAEV (ver sección 1). El PDF se extrae en columnas, así que el orden de los temas de cada fila se reconstruyó con criterio. Se trabaja una clase por tema de la columna «Temas de clases»; los contenidos sin tema propio se integran en la clase de su fila y quedan anotados en la ficha.
+
+| Nivel | Unidades | Clases | Semanas que declara el programa |
+|---|---:|---:|---:|
+| 1.º medio | 3 (5 + 11 + 11 temas) | 27 | 28 |
+| 2.º medio | 5 (5 + 5 + 10 + 6 + 5 temas) | 31 | 30 |
+| 3.º medio | 4 (5 + 4 + 10 + 10 temas) | 29 | 30 |
+| 4.º medio | 5 (10 + 6 + 4 + 5 + 5 temas) | 30 | 30 |
+| **Total** | **17** | **117** | |
+
+- Códigos `REL-EVA-<n>M-OAR-<unidad>` con el número oficial de la unidad (1 a 5). El documento de origen de media es propio (`programas_media` en la fuente).
+- El plan docente de media trabaja con fuentes, argumentos y diálogo; se agregó la variante para las clases evangélicas de media.
+- El programa trae citas con errores o que no corresponden al tema; se usó la referencia que sostiene cada tema y cada caso queda anotado en la ficha de la clase y en la guía evangélica de su nivel. Ejemplos: Marcos 16:15-16 no se usa; Efesios 1:17 pasó a 1:20-23; Mateo 28:18-21 a 28:18-20; «Éxodo 28» se leyó como Ezequiel 28; Romanos 8:28-29 no se usa para el matrimonio.
+- Temas delicados atribuidos al programa y sin proselitismo: familia, matrimonio y noviazgo (1.º medio), política y economía (2.º), historia de la Iglesia y la Reforma (3.º) y apologética (4.º). Ninguna clase juzga a otras confesiones, religiones ni a quien no cree.
+- Biblia, datos históricos y científicos se contrastaron de memoria, sin los textos fuente. Requieren autoridad evangélica y, en historia, ciencia, familia y sexualidad, especialistas. Cada nivel pasó por un autor y un lector independiente (ambos modelos de IA); no hay revisión humana ni de la autoridad religiosa.
+
+## 9 bis. Religión Bahá'í (Enseñanza Media): incorporada
+
+Estado a 2026-12-01: **media (1.º a 4.º medio) incorporada** con una clase por contenido oficial; **básica no incorporada** (sin texto del programa).
+
+- **Decreto verificado:** Decreto Exento 266, Ministerio de Educación Pública, promulgado el 23-09-1991 y publicado el 28-10-1991 («Aprueba programas de estudio de Religión Bahá'í para la Educación Media»). Firma el ministro Ricardo Lagos Escobar y transcribe el subsecretario Raúl Allard Neumann. LeyChile, idNorma 20837: https://www.bcn.cl/leychile/navegar?idNorma=20837 (versión única, vigente). Visto: Ley 18.956 y Decretos Supremos de Educación 2.039/1980 y 924/1983.
+- **Qué contiene:** objetivos generales y específicos y contenidos por unidad de los cuatro cursos (3, 3, 4 y 5 unidades), sin horas, semanas ni clases. El artículo 2 dice que los programas deben adecuarse a los objetivos fundamentales y contenidos mínimos que fije el Ministerio. Texto extraído de la página de LeyChile (la exportación XML pide API-KEY y el PDF de LeyChile trae solo la portada): `C:\dev\_trabajo-cuadernos\religion\religion_bahai_decreto266_1991.txt`.
+- **Autoridad religiosa:** el decreto no nombra a la entidad bahá'í que propuso el programa; el proyecto no la atribuye.
+- **Básica:** un proyecto educativo escolar (fuente secundaria) cita un «Decreto Superior de Educación Exento 9, del 18/01/99» para el programa bahá'í de básica; un estudio académico dice que obtuvo una copia física del programa de básica de una persona entrevistada. No se encontró el decreto en LeyChile ni el texto del programa en curriculumnacional.cl, Mineduc, el estudio ni sitios de la comunidad; **no se reconstruye** y queda pendiente (se desbloquea con el decreto de 1999 y su PDF, o por Ley de Transparencia al Mineduc).
+- **Dosificación (propia del proyecto, `sources/religion-programas.json`, credo `BAH`, código `REL-BAH-<nivel>-OAR-nn`, asignatura `religion-bahai`):** una clase por contenido oficial (o por pareja de contenidos muy cortos; los largos —los doce principios, las leyes, el estudio de documentos— se reparten en dos clases). 1.º medio: 3 unidades y 20 clases; 2.º medio: 3 unidades y 15 clases; 3.º medio: 4 unidades y 33 clases; 4.º medio: 5 unidades y 37 clases. Total: 15 unidades y 105 clases.
+- **Reglas propias:** no se reproducen ni citan textos sagrados ni documentos de la comunidad; todo se atribuye («según la fe bahá'í»); las prácticas (oración, ayuno, matrimonio, entierro) se describen como lo que hacen las personas bahá'ís; los temas sensibles (castidad, matrimonio, muerte, sustancias, violencia) llevan límites de cuidado y datos de salud neutros.
+- **Límites:** datos históricos y doctrinales escritos por IA, **sin revisión de una autoridad bahá'í ni humana**; la lista de los «doce principios» varía entre fuentes; las obras que el programa pide estudiar («La Promesa de la Paz Mundial», la declaración sobre la naturaleza, «Los Siete Valles», la Declaración de Sevilla) no se reproducen y las aporta el docente.
+
 ## 6. Plan de la fase
 
-| Nivel | Religión Católica | Religión Evangélica | Total | Estado |
-|---|---:|---:|---:|---|
-| 1.º básico | 30 | 39 | 69 | publicado |
-| 2.º básico | 30 | 38 | 68 | publicado |
-| 3.º básico | 36 | 38 | 74 | publicado |
-| 4.º básico | 36 | 31 | 67 | publicado |
-| 5.º básico | 36 | 39 | 75 | publicado |
-| 6.º básico | 36 | 34 | 70 | publicado |
-| 7.º básico | 36 | 36 | 72 | publicado |
-| 8.º básico | 36 | 35 | 71 | publicado |
-| 1.º medio | 36 | sin programa obtenido | 36 | publicado |
-| 2.º medio | 36 | sin programa obtenido | 36 | publicado |
-| 3.º medio | 36 | sin programa obtenido | 36 | publicado |
-| 4.º medio | 36 | sin programa obtenido | 36 | publicado |
-| **Total** | **420** | **290** | **710** | 710 publicadas |
+| Nivel | Católica | Evangélica | Ortodoxa | Bahá'í | Total | Estado |
+|---|---:|---:|---:|---:|---:|---|
+| 1.º básico | 30 | 39 | 4 | — | 73 | por publicar en la tanda de religiones nuevas |
+| 2.º básico | 30 | 38 | 3 | — | 71 | por publicar en la tanda de religiones nuevas |
+| 3.º básico | 36 | 38 | 4 | — | 78 | por publicar en la tanda de religiones nuevas |
+| 4.º básico | 36 | 31 | 5 | — | 72 | por publicar en la tanda de religiones nuevas |
+| 5.º básico | 36 | 39 | 5 | — | 80 | por publicar en la tanda de religiones nuevas |
+| 6.º básico | 36 | 34 | 5 | — | 75 | por publicar en la tanda de religiones nuevas |
+| 7.º básico | 36 | 36 | 6 | — | 78 | por publicar en la tanda de religiones nuevas |
+| 8.º básico | 36 | 35 | 5 | — | 76 | por publicar en la tanda de religiones nuevas |
+| 1.º medio | 36 | 27 | — | 20 | 83 | por publicar en la tanda de religiones nuevas |
+| 2.º medio | 36 | 31 | — | 15 | 82 | por publicar en la tanda de religiones nuevas |
+| 3.º medio | 36 | 29 | — | 33 | 98 | por publicar en la tanda de religiones nuevas |
+| 4.º medio | 36 | 30 | — | 37 | 103 | por publicar en la tanda de religiones nuevas |
+| **Total** | **420** | **407** | **37** | **105** | **969** | 710 publicadas; 259 por publicar |
 
-Todas las cifras están contadas en los programas. Queda fuera, y declarada como pendiente, la Religión Evangélica de Enseñanza Media.
+Todas las cifras están contadas en los programas. La tanda de religiones nuevas agrega la Evangélica de Enseñanza Media (117), la Ortodoxa de básica (37) y la Bahá'í de media (105).
 
 ## 7. Cómo agregar un nivel
 
@@ -240,3 +272,15 @@ La estructura (cursos, códigos, validadores, generador, portal, sitemap, guías
 - Los PDF se leyeron como texto extraído; no se revisaron imágenes ni anexos gráficos.
 - Sin audio, video ni materiales impresos propios; las sugerencias de actividades y evaluaciones de los programas no se reproducen.
 - El bloque de 90 minutos del proyecto es una organización propia y puede partirse o acortarse.
+
+## 9. Religión Ortodoxa (credo ORT)
+
+**Fuente verificada.** Decreto Exento N.º 145, del Ministerio de Educación Pública, dictado el 22 de agosto de 1988 y publicado el 10 de septiembre de 1988 (Diario Oficial 33169). Se obtuvo su texto completo desde LeyChile (BCN, idNorma 130833, XML oficial) y figura como no derogado. Aprueba los programas de Religión Ortodoxa de 1.º a 8.º año de Educación General Básica. El decreto no nombra a la institución religiosa que elaboró el programa.
+
+**Qué trae y qué no.** Solo objetivos generales y específicos por año (35 objetivos específicos en total). No trae unidades, horas, actividades, evaluaciones ni pasajes bíblicos. No se obtuvo ningún programa ortodoxo de Enseñanza Media: no se publica nada para media.
+
+**Dosificación (del proyecto).** Una clase por objetivo específico, un bloque por año (`REL-ORT-<n>B-OAR-01`). Dos objetivos se dividen en dos clases porque nombran dos temas distintos: 4.º (José y Moisés con los mandamientos) y 5.º (siete sacramentos). Resultado: 4, 3, 4, 5, 5, 5, 6 y 5 clases de 1.º a 8.º, **37 clases**. Títulos, ideas y referencias bíblicas son elección del proyecto, con redacción propia, y cada nota lo declara.
+
+**Donde el decreto pide más que conocer.** Los objetivos hablan de «despertar el deseo de asistir», «difundir» o «motivar». Las clases solo enseñan a conocer, sin invitar a creer, asistir ni difundir.
+
+**Límites.** Escrito y leído por IA; sin revisión humana ni de autoridad ortodoxa. Los pasajes y las definiciones simples los eligió el proyecto. Códigos: `REL-ORT-<1B..8B>-OAR-01`; asignatura `religion-ortodoxa`.
