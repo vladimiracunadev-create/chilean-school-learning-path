@@ -28,6 +28,8 @@ LEVEL_NAMES = {
     "3-medio-tp": "3.º medio TP", "4-medio-tp": "4.º medio TP",
     "epja-basica-n1": "EPJA básica N1", "epja-basica-n2": "EPJA básica N2",
     "epja-media-n1": "EPJA media N1", "epja-media-n2": "EPJA media N2",
+    **{f"religion-{n}-basico": f"Religión {n}.º básico" for n in range(1, 9)},
+    **{f"religion-{n}-medio": f"Religión {n}.º medio" for n in range(1, 5)},
 }
 
 
@@ -57,7 +59,7 @@ def lesson_totals() -> dict[str, int]:
 
 def subject_of(code: str) -> str:
     head = code.split()[0]
-    if re.search(r"-OA[CEMGD]-", head.upper()):
+    if re.search(r"-OA[CEMGDR]-", head.upper()):
         return head.split("-")[1]
     return head[:2]
 

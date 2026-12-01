@@ -45,6 +45,7 @@ from grade_three_middle_remaining_lessons import build_sequence as build_grade_t
 from grade_hc_lessons import build_sequence as build_grade_hc_sequence
 from grade_tp_lessons import build_sequence as build_grade_tp_sequence
 from grade_epja_lessons import build_sequence as build_grade_epja_sequence, class_count as epja_class_count, phase_plan as epja_phase_plan
+import grade_religion_lessons as religion
 from grade_four_middle_lessons import build_sequence as build_grade_four_middle_sequence, SUBJECT_PROFILES as GRADE_FOUR_MIDDLE_PROFILES
 from lesson_quality_enrichment import enrich_item
 from student_lessons import render_html as student_html, render_markdown as student_markdown
@@ -86,6 +87,7 @@ def discipline(slug):
  if any(x in slug for x in ("filosofia","mundo-global","ciudadana","ambiente","bienestar","seguridad-prevencion","chile-region")):return ("pregunta, concepto, argumento, evidencia, supuesto, perspectiva y consecuencia","argumento o deliberación fundamentada","afirmar sin razones; atacar a la persona en vez de examinar el argumento")
  return ("concepto, relación, criterio, evidencia, aplicación y revisión","desempeño observable alineado al OA","memorizar sin comprender; completar sin demostrar el aprendizaje")
 def cov(slug,order):
+ if order>=religion.MIN_ORDER:return religion.COVERAGE
  if order>=17:return "formacion-epja"
  if order>=15:return "formacion-diferenciada-tp"
  if order>=13:return "formacion-diferenciada-hc"
@@ -188,8 +190,8 @@ def official_alignment_markdown(item):
  derived=bool(data.get("indicator_origin"))
  indicator_heading="Criterios de progresión derivados del OA" if derived else "Indicadores considerados para diseñar la secuencia"
  indicator_note=f"\n> **Origen:** {data['indicator_origin'].rstrip('.')}.\n" if derived else ""
- source_label="Fuente oficial del OA" if derived else "Fuente oficial de unidades e indicadores"
- return f"""## Alineación con el programa oficial
+ source_label=data.get("source_label") or ("Fuente oficial del OA" if derived else "Fuente oficial de unidades e indicadores")
+ return f"""## {data.get("heading","Alineación con el programa oficial")}
 **{unit_heading}**
 {units}{unit_note}
 
@@ -210,10 +212,10 @@ def official_alignment_html(item):
  unit_note=f'<p><strong>Origen:</strong> {html.escape(data["unit_origin"])}</p>' if data.get("unit_origin") else ""
  indicator_heading="Criterios de progresión derivados del OA" if data.get("indicator_origin") else "Indicadores considerados"
  indicator_note=f'<p><strong>Origen:</strong> {html.escape(data["indicator_origin"])}</p>' if data.get("indicator_origin") else ""
- return f'''<section class="sources-panel official-alignment"><div><p class="eyebrow">Alineación curricular</p><h2>Fuente y progresión utilizada</h2><p>Esta secuencia conserva la ficha oficial y explicita el origen de sus criterios de diseño.</p></div><div><h3>{unit_heading}</h3><ul>{units}</ul>{unit_note}<h3>{indicator_heading}</h3><ul>{indicators}</ul>{indicator_note}<p><a href="{source}" rel="noopener">Consultar fuente oficial</a></p></div></section>'''
+ return f'''<section class="sources-panel official-alignment"><div><p class="eyebrow">Alineación curricular</p><h2>Fuente y progresión utilizada</h2><p>Esta secuencia conserva la ficha oficial y explicita el origen de sus criterios de diseño.</p></div><div><h3>{unit_heading}</h3><ul>{units}</ul>{unit_note}<h3>{indicator_heading}</h3><ul>{indicators}</ul>{indicator_note}<p><a href="{source}" rel="noopener">{html.escape(data.get("source_label","Consultar fuente oficial"))}</a></p></div></section>'''
 
 def hc_markdown_nav(item,previous_item,next_item):
- slug=item["subject_slug"];links=[f"[📘 Guía de la asignatura](../../../docs/formacion-epja/{slug}.md)"] if item["course_order"]>=17 else [f"[📘 Guía de la especialidad](../../../docs/formacion-tp/{slug.split('-mencion-')[0]}.md)"] if item["course_order"]>=15 else [f"[📘 Guía del electivo](../../../docs/electivos-hc/{slug}.md)"]
+ slug=item["subject_slug"];links=[f"[📘 Guía de la asignatura](../../../docs/religion/{religion.guide_name(item['course_slug'],slug)}.md)"] if item["course_order"]>=religion.MIN_ORDER else [f"[📘 Guía de la asignatura](../../../docs/formacion-epja/{slug}.md)"] if item["course_order"]>=17 else [f"[📘 Guía de la especialidad](../../../docs/formacion-tp/{slug.split('-mencion-')[0]}.md)"] if item["course_order"]>=15 else [f"[📘 Guía del electivo](../../../docs/electivos-hc/{slug}.md)"]
  if previous_item:links.append(f"[← OA anterior ({previous_item['oa_code']})]({slugify(previous_item['oa_code'])}.md)")
  if next_item:links.append(f"[OA siguiente ({next_item['oa_code']}) →]({slugify(next_item['oa_code'])}.md)")
  index=" · ".join(f"[Clase {n}](#{code.lower()})" for n,code in enumerate(item["codes"],1))
@@ -225,6 +227,29 @@ def hc_class_nav(item,i,previous_item,next_item):
  if i<len(codes):links.append(f"[Clase siguiente →](#{codes[i].lower()})")
  elif next_item:links.append(f"[Primera clase del OA siguiente →]({slugify(next_item['oa_code'])}.md#{next_item['codes'][0].lower()})")
  return "\n\n"+" · ".join(links)+"\n" if links else ""
+def dose_label(item):
+ total=len(item['phases'])
+ if item['course_order']>=religion.MIN_ORDER:return f"{total} clases (organización del proyecto; plan de 90 min que se puede partir o acortar)"
+ if item['course_order']>=17:return f"{total} clases (una por hora pedagógica del programa; plan de 90 min que se puede partir o acortar)"
+ return f"{total} clases de 90 min"
+
+def religion_markdown_sections(item):
+ """Textos propios de las fichas de Religión: procedencia, fuente y carácter optativo."""
+ program=religion.PROGRAMS["CAT" if item["subject_slug"]=="religion-catolica" else "EVA"]
+ rights=f"""> **Derechos y procedencia:** la asignatura de Religión es **optativa** (Decreto 924).
+> El texto anterior es una paráfrasis del proyecto basada en {program['documento']},
+> de {program['autoridad']}; el programa conserva los derechos de su titular y sus
+> textos no quedan cubiertos por la licencia CC BY-NC-SA 4.0 del proyecto, que alcanza
+> solo la elaboración pedagógica original. **Sin aprobación ni revisión de la autoridad
+> religiosa y sin revisión humana**: ambas se requieren antes de usarlo en el aula.
+> Consulta [LICENSING.md](../../../LICENSING.md)."""
+ reading="Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento."
+ source=f"""- [{program['documento']}]({item['source_url']}) — {program['sitio']}
+- {program['advertencia']}
+- Consulta: {item['verified_at']}
+- [Inventario de Religión](../../../docs/RELIGION_INVENTARIO.md)"""
+ return rights,reading,source
+
 def plan(item,previous_item=None,next_item=None):
  vocab,product,errors=discipline(item["subject_slug"]);parts=[]
  hc=item["course_order"]>=13
@@ -262,28 +287,37 @@ def plan(item,previous_item=None,next_item=None):
  hc_top="";hc_index=""
  if hc:
   _top,_idx=hc_markdown_nav(item,previous_item,next_item);hc_top="\n"+_top+"\n";hc_index="\n**Clases de este OA:** "+_idx+"\n"
+ is_religion=item["course_order"]>=religion.MIN_ORDER
  reads=item["readings"]
  reading="\n".join(f"- [{r['title']}]({r['url']}) — lectura vinculada por MINEDUC." for r in reads) if reads else "La ficha oficial no registra una lectura específica. Selecciona un texto pertinente del plan lector del establecimiento o de recursos oficiales."
+ rights="""> **Derechos y procedencia:** el código y la redacción del OA anterior proceden de
+> Currículum Nacional (MINEDUC) y se reproducen con enlace y fecha de consulta para
+> trazabilidad. No se declaran obra del proyecto ni quedan cubiertos por la licencia
+> CC BY-NC-SA 4.0 del contenido pedagógico original. Consulta
+> [LICENSING.md](../../../LICENSING.md)."""
+ sources_list=f"""- [Ficha oficial del OA]({item['source_url']})
+- [Asignatura y nivel]({item['subject_url']})
+- Snapshot: {item['verified_at']}"""
+ reading_note="Estos recursos asociados no constituyen una lista nacional obligatoria. Este repositorio enlaza y no reproduce obras protegidas."
+ if is_religion:
+  rights,reading,sources_list=religion_markdown_sections(item)
+  reading_note="Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas."
  return f"""# {item['oa_code']} — {item['topic']}
 | Nivel | Asignatura | Tema/eje | Cobertura | Dosificación |
 |---|---|---|---|---|
-| {item['course']} | {item['subject']} | {item['axis']} | {item['coverage']} | {str(len(item['phases']))+' clases (una por hora pedagógica del programa; plan de 90 min que se puede partir o acortar)' if item['course_order']>=17 else str(len(item['phases']))+' clases de 90 min'} |
+| {item['course']} | {item['subject']} | {item['axis']} | {item['coverage']} | {dose_label(item)} |
 {hc_top}
 ## Qué se debe aprender
 > {item['oa_text']}
 
-> **Derechos y procedencia:** el código y la redacción del OA anterior proceden de
-> Currículum Nacional (MINEDUC) y se reproducen con enlace y fecha de consulta para
-> trazabilidad. No se declaran obra del proyecto ni quedan cubiertos por la licencia
-> CC BY-NC-SA 4.0 del contenido pedagógico original. Consulta
-> [LICENSING.md](../../../LICENSING.md).
+{rights}
 
 {pedagogical_intro}
 
 {alignment}## Lecturas y textos
 {reading}
 
-Estos recursos asociados no constituyen una lista nacional obligatoria. Este repositorio enlaza y no reproduce obras protegidas.
+{reading_note}
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -293,9 +327,7 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.
 
 ## Fuente
-- [Ficha oficial del OA]({item['source_url']})
-- [Asignatura y nivel]({item['subject_url']})
-- Snapshot: {item['verified_at']}
+{sources_list}
 - [Volver a la malla](../../../CURRICULUM.md)
 """
 
@@ -1760,7 +1792,7 @@ def lesson_page(item, previous_item=None, next_item=None):
    elif _next:_links.append(f'<a href="{_name(_next)}.html#{esc(_next["codes"][0].lower())}">Primera clase del OA siguiente →</a>')
    if _links:sessions[_n]=sessions[_n].replace("</article>",f'<nav class="class-nav" aria-label="Navegación entre clases">{" ".join(_links)}</nav></article>')
   _index="".join(f'<a href="#{esc(c.lower())}">Clase {n}</a>' for n,c in enumerate(_codes,1))
-  _top=[f'<a href="../../../docs/formacion-epja/{esc(item["subject_slug"])}.html">📘 Guía de la asignatura</a>'] if item["course_order"]>=17 else [f'<a href="../../../docs/formacion-tp/{esc(item["subject_slug"].split("-mencion-")[0])}.html">📘 Guía de la especialidad</a>'] if item["course_order"]>=15 else [f'<a href="../../../docs/electivos-hc/{esc(item["subject_slug"])}.html">📘 Guía del electivo</a>']
+  _top=[f'<a href="../../../docs/religion/{esc(religion.guide_name(item["course_slug"],item["subject_slug"]))}.html">📘 Guía de la asignatura</a>'] if item["course_order"]>=religion.MIN_ORDER else [f'<a href="../../../docs/formacion-epja/{esc(item["subject_slug"])}.html">📘 Guía de la asignatura</a>'] if item["course_order"]>=17 else [f'<a href="../../../docs/formacion-tp/{esc(item["subject_slug"].split("-mencion-")[0])}.html">📘 Guía de la especialidad</a>'] if item["course_order"]>=15 else [f'<a href="../../../docs/electivos-hc/{esc(item["subject_slug"])}.html">📘 Guía del electivo</a>']
   if _prev:_top.append(f'<a href="{_name(_prev)}.html">← OA anterior ({esc(_prev["oa_code"])})</a>')
   if _next:_top.append(f'<a href="{_name(_next)}.html">OA siguiente ({esc(_next["oa_code"])}) →</a>')
   sessions.insert(0,f'<nav class="class-index" aria-label="Clases de este OA"><strong>Clases de este OA:</strong> {_index}<span>{" ".join(_top)}</span></nav>')
@@ -1770,6 +1802,26 @@ def lesson_page(item, previous_item=None, next_item=None):
  if alignment_html:alignment_html+="\n"
  canonical=f"https://vladimiracunadev-create.github.io/chilean-school-learning-path/{page_path(item)}"
  description=f"{item['course']} · {item['subject']} · {item['oa_code']}: {item['topic']}"
+ texts={
+  "objective_eyebrow":"Objetivo oficial",
+  "rights":"<strong>Derechos y procedencia:</strong> el código y la redacción del OA proceden de Currículum Nacional (MINEDUC), se muestran con enlace y fecha de consulta y no se declaran obra del proyecto ni se relicencian bajo CC BY-NC-SA 4.0.",
+  "source_heading":"Fuente oficial y navegación web",
+  "source_note":"Esta página conserva el OA oficial, la fecha de consulta y la secuencia completa sin abandonar el árbol de GitHub Pages.",
+  "source_link":"Ficha oficial del OA","source_origin":"Currículum Nacional",
+  "footer":"texto oficial MINEDUC: derechos de su titular",
+ }
+ if item["course_order"]>=religion.MIN_ORDER:
+  program=religion.PROGRAMS["CAT" if item["subject_slug"]=="religion-catolica" else "EVA"]
+  reading_items=""
+  editorial_note="Asignatura optativa. Sin aprobación ni revisión de la autoridad religiosa y sin revisión humana."
+  texts={
+   "objective_eyebrow":"Objetivo según el programa (paráfrasis del proyecto)",
+   "rights":f"<strong>Derechos y procedencia:</strong> la Religión es optativa (Decreto 924). Texto parafraseado por el proyecto a partir de {esc(program['documento'])}, de {esc(program['autoridad'])}; los textos del programa son de su titular y no se relicencian bajo CC BY-NC-SA 4.0. Material sin aprobación ni revisión de la autoridad religiosa y sin revisión humana, requeridas antes de usarlo en el aula.",
+   "source_heading":"Programa de origen y navegación web",
+   "source_note":program["advertencia"]+" El repositorio no reproduce traducciones bíblicas.",
+   "source_link":program["documento"],"source_origin":program["sitio"],
+   "footer":"textos de los programas de Religión: derechos de su titular",
+  }
  return f'''<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#071c2c"><meta name="description" content="{esc(description)}">
@@ -1780,11 +1832,11 @@ def lesson_page(item, previous_item=None, next_item=None):
 <header class="detail-topbar"><a class="brand" href="../../../index.html"><span class="brand-mark">TE</span><span>Trayectoria Escolar<small>Currículum chileno abierto</small></span></a><a class="back-link" href="../../../index.html">← Volver al explorador</a></header>
 <main id="contenido" class="detail-shell"><nav class="breadcrumbs" aria-label="Migas de pan"><a href="../../../index.html">Inicio</a><span>›</span><span>{esc(item['course'])}</span><span>›</span><span>{esc(item['subject'])}</span></nav>
 <header class="lesson-hero"><div><p class="eyebrow">{esc(item['course'])} · {esc(item['subject'])}</p><h1>{esc(item['topic'])}</h1><p class="oa-code">{esc(item['oa_code'])} · {esc(item['axis'])}</p></div><div class="hero-status"><span>Estado editorial</span><strong>{editorial}</strong><small>{editorial_note}</small></div></header>
-<section class="oa-panel" aria-labelledby="oa-title"><p class="eyebrow">Objetivo oficial</p><h2 id="oa-title">Qué se espera aprender</h2><p class="oa-help"><strong>OA significa Objetivo de Aprendizaje:</strong> el resultado que debe alcanzar el estudiante. No es una actividad ni una clase; por eso este OA se desarrolla en una secuencia.</p><blockquote>{esc(item['oa_text'])}</blockquote><p class="rights-note"><strong>Derechos y procedencia:</strong> el código y la redacción del OA proceden de Currículum Nacional (MINEDUC), se muestran con enlace y fecha de consulta y no se declaran obra del proyecto ni se relicencian bajo CC BY-NC-SA 4.0.</p><div class="oa-meta"><span>{len(item['phases'])} clases</span><span>Bloques adaptables a 45 o 90 min</span><span>{esc(item['coverage'])}</span></div></section>
+<section class="oa-panel" aria-labelledby="oa-title"><p class="eyebrow">{texts["objective_eyebrow"]}</p><h2 id="oa-title">Qué se espera aprender</h2><p class="oa-help"><strong>OA significa Objetivo de Aprendizaje:</strong> el resultado que debe alcanzar el estudiante. No es una actividad ni una clase; por eso este OA se desarrolla en una secuencia.</p><blockquote>{esc(item['oa_text'])}</blockquote><p class="rights-note">{texts["rights"]}</p><div class="oa-meta"><span>{len(item['phases'])} clases</span><span>Bloques adaptables a 45 o 90 min</span><span>{esc(item['coverage'])}</span></div></section>
 {alignment_html}<section class="content-section"><div class="section-heading"><div><p class="eyebrow">Secuencia propuesta</p><h2>De la activación a la evidencia</h2></div><p>La dosificación responde a la amplitud y demanda cognitiva del OA. El docente ajusta el ritmo según la evidencia.</p></div>{''.join(sessions)}</section>
-<section class="sources-panel"><div><p class="eyebrow">Trazabilidad HTML</p><h2>Fuente oficial y navegación web</h2><p>Esta página conserva el OA oficial, la fecha de consulta y la secuencia completa sin abandonar el árbol de GitHub Pages.</p></div><ul><li><a href="../../../docs/formatos.html">Cómo se publican los formatos</a><span>Separación entre navegación HTML y navegación Markdown</span></li>{reading_items}<li><a href="{esc(item['source_url'])}" rel="noopener">Ficha oficial del OA</a><span>Currículum Nacional · consulta {esc(item['verified_at'])}</span></li></ul></section>
+<section class="sources-panel"><div><p class="eyebrow">Trazabilidad HTML</p><h2>{texts["source_heading"]}</h2><p>{esc(texts["source_note"])}</p></div><ul><li><a href="../../../docs/formatos.html">Cómo se publican los formatos</a><span>Separación entre navegación HTML y navegación Markdown</span></li>{reading_items}<li><a href="{esc(item['source_url'])}" rel="noopener">{esc(texts["source_link"])}</a><span>{esc(texts["source_origin"])} · consulta {esc(item['verified_at'])}</span></li></ul></section>
 <nav class="sequence-nav" aria-label="Objetivos anterior y siguiente">{nav_link(previous_item,'Objetivo anterior')}{nav_link(next_item,'Objetivo siguiente')}</nav></main>
-<footer class="site-footer"><div><strong>Proyecto educativo independiente</strong><span>Elaboración pedagógica original: CC BY-NC-SA 4.0 · texto oficial MINEDUC: derechos de su titular</span></div><div><a class="star-link" href="https://github.com/vladimiracunadev-create/chilean-school-learning-path/stargazers">⭐ Dar una estrella</a><a href="../../../docs/licensing.html">Licencias</a></div></footer></body></html>'''
+<footer class="site-footer"><div><strong>Proyecto educativo independiente</strong><span>Elaboración pedagógica original: CC BY-NC-SA 4.0 · {texts["footer"]}</span></div><div><a class="star-link" href="https://github.com/vladimiracunadev-create/chilean-school-learning-path/stargazers">⭐ Dar una estrella</a><a href="../../../docs/licensing.html">Licencias</a></div></footer></body></html>'''
 def changelog_updates(limit=3):
  text=(ROOT/"CHANGELOG.md").read_text(encoding="utf-8")
  updates=[];current=None
@@ -1803,13 +1855,13 @@ def changelog_updates(limit=3):
 def main():
  defer_generic_docs=os.environ.get("DEFER_GENERIC_DOCS")=="1" or (ROOT/".defer-generic-docs").is_file()
  snap=json.loads(SNAPSHOT.read_text(encoding="utf-8"));developed=json.loads(DEVELOPED.read_text(encoding="utf-8"))["objectives"];objs=[];classes=[];num=1
- for r in sorted(snap["records"],key=lambda x:(x["course_order"],x["subject"],x["subject_slug"])):
+ for r in sorted(snap["records"]+religion.records(),key=lambda x:(x["course_order"],x["subject"],x["subject_slug"])):
   for oa in r["objectives"]:
-   reads=oa.get("readings",[]);phases=epja_phase_plan(oa["code"],PH) or dose(oa["description"],r["subject_slug"],reads);codes=[f"CL-{num+i:05d}" for i in range(len(phases))];path=f"curriculum/{r['course_slug']}/{r['subject_slug']}/{slugify(oa['code'])}.md"
-   developed_content=build_grade_hc_sequence(oa["code"]) or build_grade_tp_sequence(oa["code"]) or build_grade_epja_sequence(oa["code"]) or build_remaining_sequence(oa["code"]) or build_sha_sequence(oa["code"]) or build_grade_two_math_sequence(oa["code"]) or build_grade_two_lsh_sequence(oa["code"]) or build_grade_two_amp_sequence(oa["code"]) or build_grade_two_remaining_sequence(oa["code"]) or build_grade_three_ml_sequence(oa["code"]) or build_grade_three_sh_sequence(oa["code"]) or build_grade_three_apei_sequence(oa["code"]) or build_grade_three_mot_sequence(oa["code"]) or build_grade_four_math_sequence(oa["code"]) or build_grade_four_remaining_sequence(oa["code"]) or build_grade_five_core_sequence(oa["code"]) or build_grade_five_remaining_sequence(oa["code"]) or build_grade_six_math_sequence(oa["code"]) or build_grade_six_remaining_sequence(oa["code"]) or build_grade_seven_core_sequence(oa["code"]) or build_grade_seven_next_five_sequence(oa["code"]) or build_grade_seven_remaining_sequence(oa["code"]) or build_grade_eight_core_sequence(oa["code"]) or build_grade_eight_next_four_sequence(oa["code"]) or build_grade_eight_remaining_sequence(oa["code"]) or build_grade_one_middle_core_sequence(oa["code"]) or build_grade_one_middle_next_four_sequence(oa["code"]) or build_grade_one_middle_remaining_sequence(oa["code"]) or build_grade_two_middle_core_sequence(oa["code"]) or build_grade_two_middle_next_four_sequence(oa["code"]) or build_grade_two_middle_remaining_sequence(oa["code"]) or build_grade_three_middle_core_sequence(oa["code"]) or (build_grade_three_middle_remaining_sequence(oa["code"]) if r["course_order"]==11 else None) or (build_grade_four_middle_sequence(oa["code"]) if r["course_order"]==12 else None) or developed.get(oa["code"]) or build_math_sequence(oa["code"]) or build_language_sequence(oa["code"])
+   reads=oa.get("readings",[]);phases=religion.phase_plan(oa["code"]) or epja_phase_plan(oa["code"],PH) or dose(oa["description"],r["subject_slug"],reads);codes=[f"CL-{num+i:05d}" for i in range(len(phases))];path=f"curriculum/{r['course_slug']}/{r['subject_slug']}/{slugify(oa['code'])}.md"
+   developed_content=religion.build_sequence(oa["code"]) or build_grade_hc_sequence(oa["code"]) or build_grade_tp_sequence(oa["code"]) or build_grade_epja_sequence(oa["code"]) or build_remaining_sequence(oa["code"]) or build_sha_sequence(oa["code"]) or build_grade_two_math_sequence(oa["code"]) or build_grade_two_lsh_sequence(oa["code"]) or build_grade_two_amp_sequence(oa["code"]) or build_grade_two_remaining_sequence(oa["code"]) or build_grade_three_ml_sequence(oa["code"]) or build_grade_three_sh_sequence(oa["code"]) or build_grade_three_apei_sequence(oa["code"]) or build_grade_three_mot_sequence(oa["code"]) or build_grade_four_math_sequence(oa["code"]) or build_grade_four_remaining_sequence(oa["code"]) or build_grade_five_core_sequence(oa["code"]) or build_grade_five_remaining_sequence(oa["code"]) or build_grade_six_math_sequence(oa["code"]) or build_grade_six_remaining_sequence(oa["code"]) or build_grade_seven_core_sequence(oa["code"]) or build_grade_seven_next_five_sequence(oa["code"]) or build_grade_seven_remaining_sequence(oa["code"]) or build_grade_eight_core_sequence(oa["code"]) or build_grade_eight_next_four_sequence(oa["code"]) or build_grade_eight_remaining_sequence(oa["code"]) or build_grade_one_middle_core_sequence(oa["code"]) or build_grade_one_middle_next_four_sequence(oa["code"]) or build_grade_one_middle_remaining_sequence(oa["code"]) or build_grade_two_middle_core_sequence(oa["code"]) or build_grade_two_middle_next_four_sequence(oa["code"]) or build_grade_two_middle_remaining_sequence(oa["code"]) or build_grade_three_middle_core_sequence(oa["code"]) or (build_grade_three_middle_remaining_sequence(oa["code"]) if r["course_order"]==11 else None) or (build_grade_four_middle_sequence(oa["code"]) if r["course_order"]==12 else None) or developed.get(oa["code"]) or build_math_sequence(oa["code"]) or build_language_sequence(oa["code"])
    if oa["code"]=="MA03 OA 11":developed_content=complete_pilot_sequence(developed_content)
    if oa["code"]=="HI03 OA 05":developed_content=complete_history_pilot(developed_content)
-   item={"topic":(developed_content or {}).get("topic",topic_from(oa["description"])),"course":r["course"],"course_slug":r["course_slug"],"course_order":r["course_order"],"subject":r["subject"],"subject_slug":r["subject_slug"],"axis":oa["axis"],"oa_code":oa["code"],"oa_text":oa["description"],"coverage":cov(r["subject_slug"],r["course_order"]),"source_url":oa["url"],"subject_url":r["subject_url"],"verified_at":snap["verified_at"],"readings":reads,"path":path,"codes":codes,"phases":phases,"developed":developed_content}
+   item={"topic":(developed_content or {}).get("topic",topic_from(oa["description"])),"course":r["course"],"course_slug":r["course_slug"],"course_order":r["course_order"],"subject":r["subject"],"subject_slug":r["subject_slug"],"axis":oa["axis"],"oa_code":oa["code"],"oa_text":oa["description"],"coverage":cov(r["subject_slug"],r["course_order"]),"source_url":oa["url"],"subject_url":r["subject_url"],"verified_at":r.get("verified_at",snap["verified_at"]),"readings":reads,"path":path,"codes":codes,"phases":phases,"developed":developed_content}
    integrated_attitude_subjects={"matematica","lenguaje-comunicacion","ciencias-naturales","historia-geografia-ciencias-sociales","artes-visuales","musica","educacion-fisica-salud","tecnologia","ingles-propuesta","lengua-cultura-pueblos-originarios-ancestrales"}
    transversal_integration=r["course_order"]==1 and ((r["subject_slug"] in {"matematica","ciencias-naturales","historia-geografia-ciencias-sociales"} and oa["code"].startswith("de Habilidad")) or (r["subject_slug"] in integrated_attitude_subjects and oa["code"].startswith("de Actitud")))
    if r["course_order"]==1:
@@ -1929,7 +1981,7 @@ def main():
    developed_count=sum(x["editorial_status"]=="desarrollada" for x in classes)
  draft_count=sum(x["editorial_status"]=="borrador" for x in classes)
  integrated_count=sum(x["editorial_status"]=="integrada" for x in classes)
- cat={"schema_version":8,"verified_at":snap["verified_at"],"source_url":snap["source_url"],"rights_notice":snap["rights_notice"],"class_count":len(classes),"objective_count":len(objs),"course_count":12,"subject_count":len({x["subject"] for x in classes}),"reading_link_count":sum(len(x["readings"]) for x in objs),"editorial_counts":{"inventariada":len(classes),"secuenciada":len(classes),"borrador":draft_count,"desarrollada":developed_count,"integrada":integrated_count,"revisada":0,"publicada":len(classes)},"classes":classes}
+ cat={"schema_version":8,"verified_at":snap["verified_at"],"source_url":snap["source_url"],"rights_notice":snap["rights_notice"]+(" "+religion.RIGHTS_NOTICE if religion.ENTRIES else ""),"class_count":len(classes),"objective_count":len(objs),"course_count":12,"subject_count":len({x["subject"] for x in classes}),"reading_link_count":sum(len(x["readings"]) for x in objs),"editorial_counts":{"inventariada":len(classes),"secuenciada":len(classes),"borrador":draft_count,"desarrollada":developed_count,"integrada":integrated_count,"revisada":0,"publicada":len(classes)},"classes":classes}
  (CURRICULUM/"catalog.json").write_text(json.dumps(cat,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  pages_root=ROOT/"site"/"classes"
  if pages_root.exists():
@@ -2104,7 +2156,7 @@ def main():
  reviews_site=ROOT/"site"/"reviews";reviews_site.mkdir(parents=True,exist_ok=True)
  for schema_name in ("review-record.schema.json","pilot-record.schema.json"):
   shutil.copyfile(ROOT/"reviews"/schema_name,reviews_site/schema_name)
- lines=["# Planificación curricular chilena","",f"## {developed_count:,} clases · {integrated_count:,} experiencias integradas · {cat['objective_count']:,} OA · 12 niveles".replace(",","."),"",f"El catálogo contiene {len(classes):,} registros pedagógicos: {developed_count:,} clases disciplinares y {integrated_count:,} experiencias de integración transversal. Las experiencias integradas no son clases independientes.".replace(",","."),"","> Formación común, propuestas, asignaturas según contexto y electivos se distinguen; no representan una carga simultánea.",""]
+ lines=["# Planificación curricular chilena","",f"## {developed_count:,} clases · {integrated_count:,} experiencias integradas · {cat['objective_count']:,} OA · 12 niveles".replace(",","."),"",f"El catálogo contiene {len(classes):,} registros pedagógicos: {developed_count:,} clases disciplinares y {integrated_count:,} experiencias de integración transversal. Las experiencias integradas no son clases independientes.".replace(",","."),"","> Formación común, propuestas, asignaturas según contexto y electivos se distinguen; no representan una carga simultánea.","","La asignatura optativa de [Religión](docs/religion/README.md) se publica en cursos propios, fuera de estos doce niveles.",""]
  for order in range(1,13):
   cur=[x for x in classes if x["course_order"]==order];seen={}
   for x in cur:seen[(x["subject"],x["oa_code"],x["path"].split("#")[0],x["topic"],x["coverage"],x["editorial_status"])]=x["lesson_count"]

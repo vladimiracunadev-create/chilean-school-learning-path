@@ -1,0 +1,1138 @@
+{
+ "schema_version": 1,
+ "verified_at": "2026-12-01",
+ "rights_notice": "Los programas de Religión, sus códigos de objetivo, títulos de unidad y listas de temas pertenecen a las autoridades religiosas que los elaboran. Este archivo solo registra su estructura y referencias bíblicas con redacción propia; la licencia de contenido del proyecto cubre únicamente la elaboración pedagógica original. Material sin aprobación ni revisión de la autoridad religiosa.",
+ "marco_legal": "Decreto 924 de 1983 del Ministerio de Educación: la clase de Religión es optativa para el estudiante y su familia y se imparte con programas aprobados por el Ministerio a propuesta de cada autoridad religiosa.",
+ "programas": {
+  "CAT": {
+   "nombre": "Religión Católica",
+   "subject_slug": "religion-catolica",
+   "tradicion": "católica",
+   "programa": "el programa católico",
+   "autoridad": "Área de Educación de la Conferencia Episcopal de Chile",
+   "documento": "Asignatura Religión Católica: Bases Curriculares y Programa de Estudio (2020)",
+   "url": "https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf",
+   "sitio": "Sitio de la Iglesia Católica de Chile (iglesia.cl)",
+   "advertencia": "El PDF está publicado en el sitio de la institución religiosa, no en un sitio del Ministerio de Educación; el documento puede cambiar o dejar de estar disponible."
+  },
+  "EVA": {
+   "nombre": "Religión Evangélica",
+   "subject_slug": "religion-evangelica",
+   "tradicion": "evangélica",
+   "programa": "el programa evangélico",
+   "autoridad": "Comité Nacional de Educación Evangélica (CONAEV) e Iglesia para la Doctrina Cristiana",
+   "documento": "Programa de Religión Evangélica, Enseñanza Básica (diciembre de 2017; el documento declara el Decreto Exento N.º 1655 de 2017)",
+   "url": "https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf",
+   "sitio": "Sitio de CONAEV Biobío (conaevbiobio.cl)",
+   "advertencia": "El PDF está publicado en el sitio de una institución religiosa regional, no en un sitio del Ministerio de Educación; el proyecto no verificó el decreto en una fuente oficial del Estado y el documento puede cambiar o dejar de estar disponible."
+  }
+ },
+ "oaa": {
+  "CAT": {
+   "1": "cuidado y respeto de sí mismo, de las personas y del entorno",
+   "2": "cultivo de la vida interior para encontrarse mejor consigo y con los demás",
+   "3": "interés por preguntar sobre el origen y el sentido de la vida a la luz de la tradición de la Iglesia"
+  }
+ },
+ "cursos": {
+  "1-basico": {
+   "CAT": {
+    "semanas": 38,
+    "unidades": [
+     {
+      "numero": 1,
+      "titulo": "Dios nos creó para vivir como hermanos e hijos suyos",
+      "oa": [
+       3,
+       4
+      ],
+      "oaa": [
+       2
+      ],
+      "paginas": "56-59"
+     },
+     {
+      "numero": 2,
+      "titulo": "La importancia de cuidar al mundo que nos regaló Dios es responsabilidad de todos",
+      "oa": [
+       1,
+       4
+      ],
+      "oaa": [
+       1
+      ],
+      "paginas": "60-62"
+     },
+     {
+      "numero": 3,
+      "titulo": "Todos necesitamos del cuidado de los demás para poder vivir y crecer, en especial de nuestra familia o quienes nos cuidan",
+      "oa": [
+       2,
+       5
+      ],
+      "oaa": [
+       3
+      ],
+      "paginas": "63-66"
+     },
+     {
+      "numero": 4,
+      "titulo": "Dios pide cuidar al prójimo para vivir mejor y desarrollar la propia personalidad",
+      "oa": [
+       1,
+       3
+      ],
+      "oaa": [
+       3
+      ],
+      "paginas": "66-69"
+     }
+    ],
+    "objetivos": [
+     {
+      "numero": 3,
+      "tema": "Cómo somos y cómo convivimos con los demás",
+      "descripcion": "Reconocer rasgos y capacidades de las personas que, en la tradición católica, se entienden como dados por Dios y que ayudan a convivir en la casa, en la escuela y en la comunidad.",
+      "vocabulario": "persona, cualidad, capacidad, diferente, convivir, respeto, creación, hermano",
+      "errores": [
+       "creer que solo algunas personas tienen cualidades valiosas",
+       "pensar que ser diferente es estar mal"
+      ],
+      "clases": [
+       {
+        "titulo": "Somos distintos y cada uno puede algo",
+        "idea": "cada persona tiene rasgos y capacidades propias, como conversar, mirar, oír, reír y ayudar",
+        "referencias": [
+         "Salmo 139,14"
+        ],
+        "escena": "en la sala de un curso inventado, Ana dibuja muy bien, Beni canta y Caro ordena los lápices",
+        "pregunta": "¿Qué sabe hacer cada niño del curso de Ana?"
+       },
+       {
+        "titulo": "El relato: creados a imagen de Dios",
+        "idea": "según el programa católico, Génesis cuenta que Dios creó a las personas a su imagen y vio que todo era muy bueno; el programa enseña además que la vida es fruto de su amor",
+        "referencias": [
+         "Génesis 1,26-31"
+        ],
+        "escena": "una maestra cuenta el relato de la creación del ser humano con tarjetas dibujadas",
+        "pregunta": "¿Qué se cuenta en este relato sobre las personas?"
+       },
+       {
+        "titulo": "Palabras para entender: don, cualidad y capacidad",
+        "idea": "en esta tradición se llama don a algo bueno que se recibe como regalo y se puede compartir",
+        "referencias": [
+         "1 Corintios 12,4-7"
+        ],
+        "escena": "Dani sabe amarrar cordones y enseña a un compañero que todavía no puede",
+        "pregunta": "¿Por qué enseñar a otro es una forma de compartir un don?"
+       },
+       {
+        "titulo": "Mis capacidades ayudan a convivir",
+        "idea": "las capacidades sirven para relacionarse bien: escuchar, pedir perdón, agradecer y colaborar",
+        "referencias": [
+         "Marcos 12,31"
+        ],
+        "escena": "en el recreo Emi queda fuera de un juego y Fran puede invitarlo",
+        "pregunta": "¿Qué capacidad puede usar Fran para ayudar a Emi?"
+       },
+       {
+        "titulo": "Diferentes y con la misma dignidad",
+        "idea": "en esta tradición se enseña que, aunque las personas sean distintas, todas merecen respeto",
+        "referencias": [
+         "Génesis 1,27",
+         "1 Corintios 12,14-26"
+        ],
+        "escena": "en un curso hay niños altos y bajos, rápidos y tranquilos, que preparan juntos un mural",
+        "pregunta": "¿Cómo se respeta a quien hace las cosas de otra manera o piensa distinto?"
+       },
+       {
+        "titulo": "Repasamos cómo somos y cómo convivimos",
+        "idea": "repasar los rasgos, las capacidades, el relato de Génesis y las formas de convivir con respeto",
+        "referencias": [
+         "Génesis 1,26-31",
+         "Salmo 139,14"
+        ],
+        "escena": "el curso inventado arma un afiche con una cualidad de cada personaje",
+        "pregunta": "¿Qué aprendí sobre las cualidades y sobre el respeto?"
+       }
+      ]
+     },
+     {
+      "numero": 4,
+      "tema": "La vida y la creación como regalo",
+      "descripcion": "Conocer cómo la tradición católica entiende el origen de la vida: una obra creadora de Dios, nacida de su amor, que se puede admirar y agradecer.",
+      "vocabulario": "creación, Creador, vida, regalo, agradecer, naturaleza, ser vivo, admirar",
+      "errores": [
+       "confundir lo que hacen las personas con lo que el relato llama creación de Dios",
+       "creer que agradecer es solo decir una palabra sin pensar por qué"
+      ],
+      "clases": [
+       {
+        "titulo": "Miramos la vida que nos rodea",
+        "idea": "observar seres vivos y cosas, y distinguir lo que fabrican las personas de lo que está en la naturaleza",
+        "referencias": [
+         "Salmo 104,24"
+        ],
+        "escena": "desde la ventana de una sala se ven un árbol, un pájaro, una silla y una bicicleta",
+        "pregunta": "¿Qué cosas de la ventana fabricaron las personas y cuáles no?"
+       },
+       {
+        "titulo": "El relato de la creación: seis días y un descanso",
+        "idea": "según el programa católico, Génesis cuenta que Dios creó la luz, el cielo, la tierra, las plantas, los astros, los animales y las personas, y descansó",
+        "referencias": [
+         "Génesis 1,1-31",
+         "Génesis 2,1-3"
+        ],
+        "escena": "un grupo ordena siete tarjetas con lo que se cuenta en cada día",
+        "pregunta": "¿Qué aparece primero y qué aparece al final en el relato?"
+       },
+       {
+        "titulo": "Palabras para entender: Creador, regalo y agradecer",
+        "idea": "en esta tradición se llama a Dios Creador y se entiende la vida como un regalo que se agradece",
+        "referencias": [
+         "Salmo 8,4-10"
+        ],
+        "escena": "Gael recibe una planta de regalo y piensa cómo dar las gracias y cuidarla",
+        "pregunta": "¿Qué se hace con un regalo que se valora?",
+        "nota": "En algunas Biblias estos versículos del Salmo 8 aparecen numerados como 3 a 9."
+       },
+       {
+        "titulo": "Regalos que se pueden tocar y regalos que se sienten",
+        "idea": "el programa católico distingue regalos como árboles y mares, y también el amor, la paz, la alegría y la amistad (Gálatas habla de fruto del Espíritu, no de regalos)",
+        "referencias": [
+         "Génesis 1,11-12",
+         "Gálatas 5,22"
+        ],
+        "escena": "Hana hace dos columnas: cosas que se ven y cosas que se sienten",
+        "pregunta": "¿Qué regalo de la lista se puede tocar y cuál se siente?"
+       },
+       {
+        "titulo": "Gracias por la vida: cada uno a su manera",
+        "idea": "quienes creen agradecen a Dios con oraciones, cantos o dibujos; otras personas agradecen la vida de otras formas",
+        "referencias": [
+         "Salmo 136,1-9"
+        ],
+        "escena": "en un curso, Ivo escribe una oración de gracias y Jade dibuja lo que le gusta de la vida sin dirigirlo a nadie",
+        "pregunta": "¿De qué maneras distintas se puede mostrar gratitud?"
+       },
+       {
+        "titulo": "Repasamos la vida como regalo",
+        "idea": "repasar el relato de la creación, las palabras Creador y gratitud y las clases de regalos",
+        "referencias": [
+         "Génesis 1,1-31",
+         "Génesis 2,1-3",
+         "Salmo 104,24"
+        ],
+        "escena": "el curso inventado hace un libro de gratitud con una página por alumno",
+        "pregunta": "¿Qué puedo explicar del relato de la creación?"
+       }
+      ]
+     },
+     {
+      "numero": 1,
+      "tema": "Cuidar y respetar a las personas y a la naturaleza",
+      "descripcion": "Distinguir acciones de cuidado y respeto hacia otras personas y hacia la naturaleza, que la tradición católica considera obra de Dios para compartir y vivir mejor.",
+      "vocabulario": "cuidar, respetar, prójimo, naturaleza, responsabilidad, compartir, basura, ser vivo",
+      "errores": [
+       "creer que cuidar la naturaleza es tarea solo de los adultos",
+       "pensar que respetar es lo mismo que estar de acuerdo en todo"
+      ],
+      "clases": [
+       {
+        "titulo": "¿Qué nos da la naturaleza?",
+        "idea": "la naturaleza entrega alimento, ropa, remedios, abrigo y lugares para jugar",
+        "referencias": [
+         "Génesis 1,29"
+        ],
+        "escena": "en la colación de Kai hay una manzana y su polerón es de algodón",
+        "pregunta": "¿De dónde vienen la manzana y el algodón?",
+        "nota": "Génesis 1,29 solo habla del alimento; el abrigo, los remedios y el juego son conocimientos generales."
+       },
+       {
+        "titulo": "El relato: cuidar el jardín",
+        "idea": "según el programa católico, Génesis cuenta que Dios puso al ser humano en un jardín para trabajarlo y cuidarlo",
+        "referencias": [
+         "Génesis 2,8-15"
+        ],
+        "escena": "un curso planta semillas en vasos y acuerda turnos de riego",
+        "pregunta": "¿Qué encargo recibe la persona en el jardín del relato?"
+       },
+       {
+        "titulo": "Palabras para entender: cuidar, respetar y prójimo",
+        "idea": "en esta tradición se llama prójimo a la persona cercana o necesitada a quien se puede ayudar",
+        "referencias": [
+         "Lucas 10,25-37"
+        ],
+        "escena": "Lía ve que un compañero se cayó y busca a un adulto para que lo ayude",
+        "pregunta": "¿Quién fue prójimo en la historia de Lía?"
+       },
+       {
+        "titulo": "Cuido la sala, el patio y los animales",
+        "idea": "cuidar se nota en acciones: botar la basura, no desperdiciar agua, tratar bien a los animales y ordenar",
+        "referencias": [
+         "Génesis 6,19-21"
+        ],
+        "escena": "después de la colación quedan papeles en el patio y una llave de agua abierta",
+        "pregunta": "¿Qué dos acciones de cuidado se pueden hacer en ese patio?",
+        "nota": "Génesis 6,19-21 trata de conservar a los animales y su alimento; la basura y el agua son ejemplos de la vida diaria."
+       },
+       {
+        "titulo": "Cuidar es tarea de todas las personas",
+        "idea": "creyentes y no creyentes pueden cuidar; en la fe católica además se hace como respuesta a Dios creador",
+        "referencias": [
+         "Mateo 7,12"
+        ],
+        "escena": "dos amigas cuidan el huerto: una porque cree que Dios lo creó y otra porque quiere a las plantas",
+        "pregunta": "¿En qué se parecen las razones y las acciones de las dos amigas?"
+       },
+       {
+        "titulo": "Repasamos cómo cuidar y respetar",
+        "idea": "repasar acciones de cuidado, el relato del jardín y la historia del buen samaritano",
+        "referencias": [
+         "Génesis 2,15",
+         "Lucas 10,25-37"
+        ],
+        "escena": "el curso inventado escribe tres compromisos para la sala",
+        "pregunta": "¿Qué acción de cuidado puedo explicar y practicar?"
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "tema": "Mis relaciones con los demás y con la naturaleza",
+      "descripcion": "Describir cómo es la relación con quienes cuidan, con amistades, compañeros y la naturaleza, y qué de esas relaciones ayuda a crecer.",
+      "vocabulario": "familia, cuidar, amistad, compañero, acuerdo, turno, conversar, crecer",
+      "errores": [
+       "creer que todas las familias son iguales",
+       "pensar que un desacuerdo se resuelve solo ganando"
+      ],
+      "clases": [
+       {
+        "titulo": "Quiénes nos acompañan cada día",
+        "idea": "las personas necesitan de otras para vivir y crecer; hay distintas familias y distintas personas que cuidan",
+        "referencias": [
+         "Génesis 2,18"
+        ],
+        "escena": "Milo vive con su abuela, Nina con su papá y su mamá y Olaf en un hogar con cuidadoras",
+        "pregunta": "¿Qué tienen en común las personas que cuidan a Milo, Nina y Olaf?"
+       },
+       {
+        "titulo": "El relato: Rut acompaña a Noemí",
+        "idea": "según el programa católico, la familia es un regalo; el libro de Rut cuenta cómo una joven no deja sola a su suegra",
+        "referencias": [
+         "Rut 1,6-18"
+        ],
+        "escena": "un curso representa el camino de Noemí y Rut con dos pañuelos",
+        "pregunta": "¿Qué decide hacer Rut cuando Noemí quiere volver sola?"
+       },
+       {
+        "titulo": "Palabras para entender: amistad y acuerdo",
+        "idea": "una amistad crece con tiempo, respeto y gestos de cariño; un acuerdo se logra conversando",
+        "referencias": [
+         "1 Samuel 18,1-4",
+         "1 Samuel 20,42"
+        ],
+        "escena": "Pía y Quim quieren la misma pelota y deciden turnarse",
+        "pregunta": "¿Qué acuerdo encontraron Pía y Quim y por qué ayuda?"
+       },
+       {
+        "titulo": "Rasgos que aprendemos de otros",
+        "idea": "de las personas cercanas se aprenden modos de hablar, ayudar, cocinar o celebrar",
+        "referencias": [
+         "Lucas 2,51-52"
+        ],
+        "escena": "Rosa aprendió a saludar con cariño mirando a la señora que la cuida",
+        "pregunta": "¿Qué aprendió Rosa y de quién lo aprendió?",
+        "nota": "Lucas 2,51-52 cuenta que Jesús crecía junto a sus padres; no dice qué aprendió de ellos."
+       },
+       {
+        "titulo": "Resolvemos problemas conversando",
+        "idea": "escuchar, esperar el turno y pedir ayuda favorecen una buena convivencia, se tenga o no la misma creencia",
+        "referencias": [
+         "Colosenses 3,12-14"
+        ],
+        "escena": "dos compañeros discuten por el lugar en la fila y una niña propone conversar",
+        "pregunta": "¿Qué pasos pueden seguir para arreglar el desacuerdo sin pelear?"
+       },
+       {
+        "titulo": "Repasamos nuestras relaciones",
+        "idea": "repasar quiénes cuidan, la historia de Rut, la amistad, los acuerdos y el cuidado de un ser vivo",
+        "referencias": [
+         "Rut 1,16",
+         "Génesis 2,18"
+        ],
+        "escena": "el curso inventado dibuja una flor de la amistad con cuatro pétalos",
+        "pregunta": "¿Qué hace crecer una amistad y una planta?"
+       }
+      ]
+     },
+     {
+      "numero": 5,
+      "tema": "El cariño y el cuidado de Dios en relatos de Jesús",
+      "descripcion": "Identificar, a partir de experiencias buenas de cariño y de relatos sobre Jesús, cómo la tradición católica presenta la ternura y el cuidado de Dios.",
+      "vocabulario": "ternura, cariño, cuidado, Jesús, parábola, pastor, confianza, misericordia",
+      "errores": [
+       "creer que una parábola cuenta algo que le pasó al niño que la escucha",
+       "pensar que la ternura solo se muestra con regalos"
+      ],
+      "clases": [
+       {
+        "titulo": "Gestos de cariño que hacen bien",
+        "idea": "un abrazo con permiso, escuchar, preparar comida o curar una herida son gestos de cuidado",
+        "referencias": [
+         "Isaías 49,15-16"
+        ],
+        "escena": "cuando Sami se raspa la rodilla, la encargada de enfermería le limpia la herida y le habla con calma",
+        "pregunta": "¿Qué gesto de cuidado recibe Sami?"
+       },
+       {
+        "titulo": "El relato: Jesús recibe a los niños",
+        "idea": "según el programa católico, en Jesús se ve el cariño de Dios; Marcos cuenta que Jesús pidió que dejaran acercarse a los niños",
+        "referencias": [
+         "Marcos 10,13-16"
+        ],
+        "escena": "un curso escucha el relato y representa quiénes querían alejar a los niños",
+        "pregunta": "¿Qué hizo Jesús cuando querían alejar a los niños?"
+       },
+       {
+        "titulo": "La parábola de la oveja perdida",
+        "idea": "una parábola es un relato que enseña con un ejemplo; Lucas cuenta que un pastor busca una oveja perdida y se alegra al hallarla",
+        "referencias": [
+         "Lucas 15,3-7"
+        ],
+        "escena": "Tami busca por toda la sala un cuaderno perdido de su compañero",
+        "pregunta": "¿Qué hace el pastor y cómo se siente cuando encuentra la oveja?"
+       },
+       {
+        "titulo": "Confiar: las aves y los lirios",
+        "idea": "en el evangelio, Jesús habla de las aves y las flores para enseñar que, según esta fe, Dios cuida de las personas",
+        "referencias": [
+         "Mateo 6,25-34"
+        ],
+        "escena": "Uma está preocupada antes de un acto escolar y su profesora la acompaña a respirar y ensayar",
+        "pregunta": "¿Qué ejemplo de la naturaleza aparece en la enseñanza de Jesús?"
+       },
+       {
+        "titulo": "Cada persona imagina y expresa de forma distinta",
+        "idea": "quienes creen imaginan a Dios como Padre cariñoso y creador; otras personas pueden pensar distinto y todas hablan del cariño con respeto",
+        "referencias": [
+         "Lucas 15,20"
+        ],
+        "escena": "Vale dibuja cómo imagina el cuidado de Dios y Wen dibuja a alguien que cuida a un ser querido",
+        "pregunta": "¿Cómo se escucha con respeto un dibujo distinto del propio?"
+       },
+       {
+        "titulo": "Repasamos el cariño y el cuidado",
+        "idea": "repasar los gestos de cuidado, el relato de los niños, la oveja perdida y la enseñanza de las aves",
+        "referencias": [
+         "Marcos 10,13-16",
+         "Lucas 15,3-7",
+         "Mateo 6,26"
+        ],
+        "escena": "el curso inventado arma una exposición de gestos de ternura",
+        "pregunta": "¿Qué relato puedo contar y qué enseña según la fe católica?"
+       }
+      ]
+     }
+    ]
+   },
+   "EVA": {
+    "semanas": 40,
+    "unidades": [
+     {
+      "numero": 0,
+      "titulo": "Últimos momentos de la vida terrenal de Jesús",
+      "semanas": 3,
+      "paginas": "18-20",
+      "tema": "Los últimos días de Jesús y su resurrección",
+      "descripcion": "Conocer lo que los evangelios cuentan de la entrada en Jerusalén, la última cena, la muerte y la resurrección de Jesús, y el significado que les da la tradición evangélica.",
+      "vocabulario": "Jerusalén, discípulo, Santa Cena, cruz, resurrección, cristiano, evangelio, amor",
+      "errores": [
+       "mezclar el orden de los hechos que cuentan los evangelios",
+       "creer que se necesita describir detalles de dolor para entender el relato"
+      ],
+      "objetivos_unidad": [
+       "Ubicar la entrada de Jesús en Jerusalén",
+       "Conocer hechos y mensajes de la última cena",
+       "Comprender el sentido que la tradición da a la muerte de Jesús",
+       "Descubrir el amor de Jesús por sus amigos",
+       "Describir lo que se cuenta de la resurrección",
+       "Reconocer que hoy existen cristianos y cómo viven su fe"
+      ],
+      "clases": [
+       {
+        "titulo": "Jesús entra en Jerusalén",
+        "idea": "los evangelios cuentan que Jesús llegó a Jerusalén montado en un burrito y mucha gente lo recibió con ramas y alegría",
+        "referencias": [
+         "Mateo 21:1-11",
+         "Lucas 19:28-40",
+         "Juan 12:12-19"
+        ],
+        "escena": "un curso recibe en el patio a una visita querida y prepara carteles de bienvenida",
+        "pregunta": "¿Cómo recibió la gente a Jesús según el relato?",
+        "objetivos": [
+         1
+        ]
+       },
+       {
+        "titulo": "La última cena: pan y copa",
+        "idea": "en la tradición evangélica se enseña que Jesús compartió pan y una copa con sus discípulos y les pidió recordarlo; a esto se le llama Santa Cena",
+        "referencias": [
+         "Lucas 22:7-20",
+         "1 Corintios 11:23-26"
+        ],
+        "escena": "un grupo pone la mesa para compartir pan y conversa sobre recordar a alguien",
+        "pregunta": "¿Qué compartió Jesús y qué pidió a sus discípulos?",
+        "objetivos": [
+         2
+        ],
+        "nota": "El programa cita «Lucas 22:7.28» y 1 Corintios 11:17-32; se usan los versículos del relato de la cena."
+       },
+       {
+        "titulo": "Jesús es arrestado y muere en la cruz",
+        "idea": "los evangelios cuentan que Jesús fue apresado y murió en una cruz; esta tradición enseña que entregó su vida por amor",
+        "referencias": [
+         "Mateo 26:47-56",
+         "Lucas 23:33-47",
+         "Juan 15:13-14"
+        ],
+        "escena": "un relato breve y sin detalles de dolor, con tres tarjetas: huerto, cruz y amigos",
+        "pregunta": "Según esta tradición, ¿por qué entregó Jesús su vida?",
+        "objetivos": [
+         3,
+         4
+        ],
+        "nota": "El programa cita Mateo 26:41-75; el arresto está en 26:47-56."
+       },
+       {
+        "titulo": "Jesús resucita",
+        "idea": "los evangelios cuentan que unas mujeres hallaron vacía la tumba y que Jesús resucitado se encontró con sus seguidores",
+        "referencias": [
+         "Mateo 28:1-20",
+         "1 Corintios 15:3-8"
+        ],
+        "escena": "un grupo ordena escenas: mañana, tumba abierta, saludo y alegría",
+        "pregunta": "¿Qué encontraron las mujeres y a quién vieron después?",
+        "objetivos": [
+         5
+        ],
+        "nota": "El programa repite aquí 1 Corintios 11:17-32 (pasaje de la cena); para la resurrección se usa 1 Corintios 15:3-8."
+       },
+       {
+        "titulo": "Ser cristiano hoy",
+        "idea": "hoy hay muchas personas cristianas en el mundo que, según esta tradición, siguen las enseñanzas de Jesús reuniéndose, orando, leyendo la Biblia y ayudando",
+        "referencias": [
+         "Marcos 16:15",
+         "Juan 17:18"
+        ],
+        "escena": "en un barrio inventado, un grupo cristiano junta abrigos y otras personas, creyentes o no, también ayudan",
+        "pregunta": "¿Cómo practican su fe las personas cristianas del relato?",
+        "objetivos": [
+         6
+        ],
+        "nota": "El programa cita Marcos 16:17-18; se usa Marcos 16:15, adecuado para la edad (16:17-18 menciona peligros que no corresponde imitar)."
+       }
+      ]
+     },
+     {
+      "numero": 1,
+      "titulo": "Dios creó todo porque nos ama",
+      "semanas": 8,
+      "paginas": "21-23",
+      "tema": "El relato de la creación en la tradición evangélica",
+      "descripcion": "Conocer el relato bíblico de la creación y lo que la tradición evangélica enseña sobre el Creador, el valor de las personas y su responsabilidad con lo creado.",
+      "vocabulario": "creación, Creador, universo, imagen y semejanza, valor, cuidado, responsabilidad, atributo",
+      "errores": [
+       "creer que los objetos fabricados por personas aparecen en el relato de los seis días",
+       "pensar que el valor de una persona depende de lo que tiene o de cómo se ve"
+      ],
+      "objetivos_unidad": [
+       "Valorar la creación en el relato",
+       "Reconocer que, según Génesis 1, la creación habla de su Creador",
+       "Conocer el acto creador según Génesis 2",
+       "Reconocer que se presenta a Dios como amor que busca relación con las personas",
+       "Distinguir la responsabilidad de las personas ante lo creado",
+       "Distinguir cualidades de Dios en la obra creadora"
+      ],
+      "clases": [
+       {
+        "titulo": "Dios, el poderoso Creador del universo",
+        "idea": "en esta tradición se enseña que Dios creó el universo con su poder y por medio de su palabra",
+        "referencias": [
+         "Génesis 1:1-3",
+         "Salmo 8:3",
+         "Hebreos 11:3"
+        ],
+        "escena": "una noche despejada, un grupo inventado mira la luna y las estrellas",
+        "pregunta": "¿Qué dice el relato sobre cómo comenzó todo?",
+        "objetivos": [
+         1
+        ]
+       },
+       {
+        "titulo": "Los seis días de la creación",
+        "idea": "Génesis 1 ordena la creación en seis días: luz, cielo, tierra y plantas, astros, peces y aves, animales y personas",
+        "referencias": [
+         "Génesis 1:3-31"
+        ],
+        "escena": "seis cajas numeradas donde un curso guarda un dibujo por cada día",
+        "pregunta": "¿Qué aparece en cada día del relato?",
+        "objetivos": [
+         1,
+         2
+        ]
+       },
+       {
+        "titulo": "La creación habla de su Creador",
+        "idea": "Génesis 1 y 2 cuentan que Dios actuó y vio que era bueno; Romanos enseña que lo creado muestra el poder de Dios",
+        "referencias": [
+         "Génesis 1:31",
+         "Génesis 2:7-9",
+         "Romanos 1:20"
+        ],
+        "escena": "Alex mira de cerca una semilla que brota y se asombra",
+        "pregunta": "Según esta tradición, ¿qué muestra la naturaleza?",
+        "objetivos": [
+         2,
+         3
+        ]
+       },
+       {
+        "titulo": "Cada persona tiene valor",
+        "idea": "la tradición evangélica enseña que las personas fueron hechas a imagen y semejanza de Dios y por eso tienen dignidad",
+        "referencias": [
+         "Génesis 1:26-27",
+         "1 Corintios 6:20"
+        ],
+        "escena": "en un curso, Bruna usa lentes y Cris silla de ruedas; ambos participan del mismo juego",
+        "pregunta": "¿Por qué, según este relato, cada persona merece respeto?",
+        "objetivos": [
+         3
+        ]
+       },
+       {
+        "titulo": "Dios quiere relacionarse porque ama",
+        "idea": "en esta tradición se enseña que Dios ama a las personas, las llama hijos y busca estar cerca de ellas",
+        "referencias": [
+         "1 Juan 3:1",
+         "Romanos 5:8"
+        ],
+        "escena": "Dana espera con ganas la llamada de una amiga que vive lejos y quiere seguir cerca",
+        "pregunta": "¿Cómo presenta este pasaje el amor de Dios?",
+        "objetivos": [
+         4
+        ]
+       },
+       {
+        "titulo": "Responsables de cuidar lo creado",
+        "idea": "los relatos enseñan que las personas reciben el encargo de administrar y cuidar la tierra y los animales",
+        "referencias": [
+         "Génesis 1:27-28",
+         "Salmo 8:4-9",
+         "Salmo 115:16"
+        ],
+        "escena": "en la plaza hay basura junto a un nido caído de hojas y ramas",
+        "pregunta": "¿Qué acciones muestran responsabilidad con lo creado?",
+        "objetivos": [
+         5
+        ],
+        "nota": "El programa escribe «Salmo1:15:16», que no existe; se interpreta como Salmo 115:16."
+       },
+       {
+        "titulo": "Cómo describe la Biblia a Dios",
+        "idea": "los pasajes del tema describen a Dios como amor, sabio, refugio y quien guía según su voluntad",
+        "referencias": [
+         "1 Juan 4:16",
+         "Romanos 11:33",
+         "Deuteronomio 33:27",
+         "Efesios 1:11-12"
+        ],
+        "escena": "cuatro tarjetas con las palabras amor, sabiduría, refugio y propósito",
+        "pregunta": "¿Qué cualidad de Dios se menciona en cada pasaje?",
+        "objetivos": [
+         6
+        ]
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "titulo": "La tristeza de la desobediencia",
+      "semanas": 3,
+      "paginas": "24-25",
+      "tema": "Desobediencia, obediencia y la salvación en Jesús según esta tradición",
+      "descripcion": "Conocer cómo la tradición evangélica explica la desobediencia, el valor de obedecer a Dios y su enseñanza de que Jesús salva.",
+      "vocabulario": "obedecer, desobedecer, pecado, consecuencia, perdón, bendición, salvar, Jesús",
+      "errores": [
+       "creer que un error vuelve mala a una persona para siempre",
+       "confundir obedecer con aceptar algo que hace daño"
+      ],
+      "objetivos_unidad": [
+       "Identificar que, según esta tradición, el pecado aleja de Dios",
+       "Comprender la importancia de obedecer a Dios",
+       "Descubrir la enseñanza de que Jesús limpia y salva"
+      ],
+      "clases": [
+       {
+        "titulo": "La primera desobediencia en el jardín",
+        "idea": "Génesis 3 cuenta que Adán y Eva comieron el fruto que Dios les había pedido no comer y que eso trajo tristeza y distancia",
+        "referencias": [
+         "Génesis 3:1-24"
+        ],
+        "escena": "Eli rompe una regla del juego y después se siente triste y quiere arreglarlo",
+        "pregunta": "¿Qué pidió Dios y qué hicieron Adán y Eva en el relato?",
+        "objetivos": [
+         1
+        ]
+       },
+       {
+        "titulo": "Obedecer trae bendición",
+        "idea": "en esta tradición se enseña que amar a Dios se muestra obedeciendo su palabra y que eso trae bien a la vida",
+        "referencias": [
+         "Juan 14:23",
+         "Deuteronomio 28:1",
+         "Proverbios 10:17"
+        ],
+        "escena": "Fede escucha la indicación de cruzar por el paso peatonal y llega bien",
+        "pregunta": "Según estos pasajes, ¿cómo se relacionan amar y obedecer?",
+        "objetivos": [
+         2
+        ],
+        "nota": "El programa incluye también Hebreos 11:31 y Deuteronomio 28:13; la guía enseña a obedecer indicaciones buenas y a avisar a un adulto de confianza si algo hace daño."
+       },
+       {
+        "titulo": "Jesús salva, según la fe evangélica",
+        "idea": "la tradición evangélica enseña que todas las personas fallan y que Jesús perdona y salva",
+        "referencias": [
+         "Romanos 3:23-24",
+         "Romanos 6:23",
+         "Hebreos 9:28"
+        ],
+        "escena": "Gabi pide perdón a un amigo y lo ayuda a reconstruir una torre de bloques",
+        "pregunta": "¿Qué enseña esta tradición que hace Jesús ante las faltas?",
+        "objetivos": [
+         3
+        ],
+        "nota": "El programa titula el tema en primera persona; aquí se presenta como enseñanza de la tradición, sin pedir confesión ni declaración al estudiante."
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "titulo": "Cristo nos salva",
+      "semanas": 10,
+      "paginas": "26-28",
+      "tema": "La promesa, el nacimiento, la obra y la resurrección de Jesús",
+      "descripcion": "Conocer lo que la Biblia cuenta sobre el anuncio del Mesías, la vida de Jesús, sus discípulos, sus milagros, su muerte y su resurrección, y la relación que esta tradición hace con el plan de Dios.",
+      "vocabulario": "Mesías, profeta, promesa, discípulo, milagro, Belén, cruz, resurrección",
+      "errores": [
+       "creer que los profetas escribieron después del nacimiento de Jesús",
+       "confundir el orden del relato: anuncio, nacimiento, discípulos, milagros, muerte y resurrección"
+      ],
+      "objetivos_unidad": [
+       "Comprender la promesa de un salvador",
+       "Reconocer el encuentro de María y Elisabet",
+       "Conocer cómo se vivía en la tierra de Jesús",
+       "Descubrir la importancia de su nacimiento",
+       "Identificar rasgos de los discípulos",
+       "Conocer milagros de Jesús",
+       "Conocer los hechos centrales de su obra",
+       "Identificar el relato de su victoria sobre la muerte"
+      ],
+      "clases": [
+       {
+        "titulo": "Un salvador anunciado",
+        "idea": "en esta tradición se enseña que profetas anunciaron mucho antes que nacería un salvador, y se menciona Belén",
+        "referencias": [
+         "Isaías 9:6",
+         "Isaías 7:14",
+         "Miqueas 5:2"
+        ],
+        "escena": "una familia inventada anuncia con anticipación la llegada de un bebé y prepara todo",
+        "pregunta": "¿Qué anunciaron los profetas según estos textos?",
+        "objetivos": [
+         1
+        ]
+       },
+       {
+        "titulo": "Elisabet se alegra con María",
+        "idea": "Lucas cuenta que María visitó a su pariente Elisabet, que también esperaba un hijo, y ambas se alegraron",
+        "referencias": [
+         "Lucas 1:36",
+         "Lucas 1:39-56"
+        ],
+        "escena": "Hilda visita a una prima y comparte con ella una buena noticia",
+        "pregunta": "¿Qué pasó cuando María llegó a la casa de Elisabet?",
+        "objetivos": [
+         2
+        ],
+        "nota": "El programa la llama prima; Lucas 1:36 la presenta como pariente de María."
+       },
+       {
+        "titulo": "La tierra donde vivió Jesús",
+        "idea": "los evangelios mencionan pueblos como Nazaret y Belén, un viaje entre ellos y la región de Galilea",
+        "referencias": [
+         "Lucas 1:26-27",
+         "Lucas 2:4-5",
+         "Mateo 4:23-25",
+         "Lucas 2:51-52"
+        ],
+        "escena": "un mapa simple dibujado con tres lugares unidos por un camino",
+        "pregunta": "¿Qué lugares nombran los relatos y quiénes viajaron entre ellos?",
+        "objetivos": [
+         3
+        ],
+        "nota": "El programa cita Mateo 19:23, que no trata del lugar donde nació Jesús; no se usa."
+       },
+       {
+        "titulo": "El nacimiento de Jesús",
+        "idea": "Mateo y Lucas cuentan que Jesús nació en Belén, de María, y que su llegada fue buena noticia",
+        "referencias": [
+         "Mateo 1:18-25",
+         "Lucas 2:1-20"
+        ],
+        "escena": "un grupo arma una escena con pastores, pesebre y María",
+        "pregunta": "¿Quiénes aparecen en el relato del nacimiento y qué hacen?",
+        "objetivos": [
+         4
+        ],
+        "nota": "El programa cita Mateo 1:18-25; se agrega Lucas 2:1-20 para los pastores y el pesebre."
+       },
+       {
+        "titulo": "Jesús llama discípulos",
+        "idea": "los evangelios cuentan que Jesús llamó a doce discípulos, les enseñó y los envió de dos en dos",
+        "referencias": [
+         "Mateo 10:1-2",
+         "Marcos 6:7",
+         "Lucas 9:1-2",
+         "Hechos 1:13-14"
+        ],
+        "escena": "la profesora forma parejas para llevar un recado y cada pareja tiene una tarea",
+        "pregunta": "¿Para qué llamó y envió Jesús a sus discípulos?",
+        "objetivos": [
+         5
+        ]
+       },
+       {
+        "titulo": "Los milagros de Jesús",
+        "idea": "los evangelios cuentan hechos que llaman milagros: una pesca muy grande y sanaciones de personas enfermas",
+        "referencias": [
+         "Lucas 5:1-11",
+         "Marcos 1:29-31",
+         "Mateo 9:1-8",
+         "Lucas 7:1-10"
+        ],
+        "escena": "Iván ayuda a llevar a un compañero con el pie lastimado donde la persona de enfermería",
+        "pregunta": "¿Qué hizo Jesús en cada relato?",
+        "objetivos": [
+         6
+        ],
+        "nota": "El programa cita «Lucas 1:29-31»; el relato correspondiente es Marcos 1:29-31. La clase no sustituye la atención de salud."
+       },
+       {
+        "titulo": "Jesús es juzgado",
+        "idea": "los evangelios cuentan que Jesús fue arrestado y llevado ante las autoridades, que lo acusaron injustamente según el relato",
+        "referencias": [
+         "Mateo 26:47-56",
+         "Marcos 14:43-65"
+        ],
+        "escena": "en un juego acusan a Jota sin haber escuchado lo que pasó y una niña pide oírlo",
+        "pregunta": "Según el relato, ¿qué ocurrió cuando arrestaron a Jesús?",
+        "objetivos": [
+         7
+        ],
+        "nota": "El programa cita pasajes del arresto bajo «juicio»; se agrega Marcos 14:53-65 para el interrogatorio."
+       },
+       {
+        "titulo": "La muerte de Jesús",
+        "idea": "Juan y Lucas cuentan que Jesús murió en una cruz; la tradición evangélica enseña que murió para salvar",
+        "referencias": [
+         "Juan 19:16-30",
+         "Lucas 23:33-46",
+         "Mateo 27:2"
+        ],
+        "escena": "un relato corto con apoyo de una cruz de cartulina, sin escenas de violencia",
+        "pregunta": "Según esta tradición, ¿para qué murió Jesús?",
+        "objetivos": [
+         7
+        ]
+       },
+       {
+        "titulo": "Jesús vence la muerte",
+        "idea": "la Biblia cuenta que Jesús resucitó y se mostró a sus seguidores; esta tradición ve en ello su victoria sobre la muerte",
+        "referencias": [
+         "Mateo 28:1-10",
+         "Marcos 16:9"
+        ],
+        "escena": "al amanecer un grupo inventado decora un afiche con luz y flores",
+        "pregunta": "¿Qué noticia reciben los seguidores de Jesús?",
+        "objetivos": [
+         8
+        ]
+       }
+      ]
+     },
+     {
+      "numero": 4,
+      "titulo": "Cómo recibir una vida nueva con Cristo",
+      "semanas": 8,
+      "paginas": "29-31",
+      "tema": "Fe, arrepentimiento, la Biblia y la confianza según la tradición evangélica",
+      "descripcion": "Conocer qué entiende la tradición evangélica por fe, arrepentimiento, conversión, obediencia a la Biblia y confianza en Dios, con ejemplos bíblicos.",
+      "vocabulario": "fe, confiar, camino, arrepentimiento, perdón, cambio, Biblia, promesa",
+      "errores": [
+       "creer que tener fe significa no hacer preguntas",
+       "confundir arrepentirse con sentirse mal sin intentar reparar"
+      ],
+      "objetivos_unidad": [
+       "Conocer qué es la fe",
+       "Descubrir la enseñanza sobre la salvación en Jesús",
+       "Identificar arrepentimiento y conversión",
+       "Conocer la importancia de obedecer la Biblia",
+       "Explicar promesas para quienes obedecen",
+       "Conocer enseñanzas de Jesús sobre la fe",
+       "Descubrir ejemplos de fe",
+       "Analizar la confianza en Dios cada día"
+      ],
+      "clases": [
+       {
+        "titulo": "¿Qué es la fe?",
+        "idea": "Hebreos enseña que la fe es confiar en lo que se espera y no se ve; en esta tradición esa confianza se dirige a Dios",
+        "referencias": [
+         "Hebreos 11:1",
+         "Hebreos 11:6",
+         "2 Corintios 5:7",
+         "Efesios 2:8-9"
+        ],
+        "escena": "Kira siembra una semilla y la riega confiando en que brotará aunque aún no la ve",
+        "pregunta": "¿Cómo explica Hebreos la palabra fe?",
+        "objetivos": [
+         1
+        ]
+       },
+       {
+        "titulo": "Jesús, el camino al Padre",
+        "idea": "la tradición evangélica enseña que Jesús es el camino para llegar a Dios Padre y recibir salvación",
+        "referencias": [
+         "Juan 14:1-6",
+         "Hechos 4:8-12"
+        ],
+        "escena": "un grupo sigue en un plano dibujado el camino hacia una casa",
+        "pregunta": "Según el evangelio de Juan, ¿qué dijo Jesús de sí mismo?",
+        "objetivos": [
+         2
+        ],
+        "nota": "El programa cita Hechos 4:14; el texto sobre la salvación es Hechos 4:12."
+       },
+       {
+        "titulo": "Arrepentirse y cambiar",
+        "idea": "arrepentirse es reconocer una falta, pedir perdón y querer cambiar; esta tradición lo une a la conversión",
+        "referencias": [
+         "1 Juan 1:9",
+         "Hechos 3:19"
+        ],
+        "escena": "Leo manchó el dibujo de una compañera, lo reconoce y la ayuda a hacerlo de nuevo",
+        "pregunta": "¿Qué muestra que Leo quiere cambiar?",
+        "objetivos": [
+         3
+        ]
+       },
+       {
+        "titulo": "La Biblia, Palabra de Dios para esta fe",
+        "idea": "las iglesias evangélicas consideran la Biblia Palabra de Dios, que guía como una lámpara",
+        "referencias": [
+         "Salmo 119:105",
+         "Hebreos 4:12",
+         "Lucas 11:28"
+        ],
+        "escena": "con la sala a media luz, una linterna ayuda a ver por dónde caminar",
+        "pregunta": "¿Con qué compara el salmo a la Palabra?",
+        "objetivos": [
+         4
+        ]
+       },
+       {
+        "titulo": "Escuchar y obedecer a Jesús",
+        "idea": "en esta tradición se enseña que quien es amigo de Jesús procura hacer lo que él enseña",
+        "referencias": [
+         "Juan 15:14",
+         "Hechos 5:32"
+        ],
+        "escena": "Mara escucha una indicación de ordenar juntos y la cumple con su equipo",
+        "pregunta": "Según Juan, ¿qué hacen los amigos de Jesús?",
+        "objetivos": [
+         4,
+         5
+        ]
+       },
+       {
+        "titulo": "Jesús enseña sobre la fe",
+        "idea": "los evangelios cuentan encuentros en que Jesús destacó la fe de personas que le pidieron ayuda",
+        "referencias": [
+         "Mateo 15:22-28",
+         "Marcos 10:46-52",
+         "Juan 11:39-40",
+         "Lucas 18:27"
+        ],
+        "escena": "Noel no logra abrir un frasco, pide ayuda y confía en quien sabe hacerlo",
+        "pregunta": "¿Qué dijo Jesús a las personas que confiaron en él?",
+        "objetivos": [
+         6
+        ]
+       },
+       {
+        "titulo": "Personas de fe en la Biblia",
+        "idea": "esta tradición recuerda como ejemplos de fe a Abel, Abraham, Caleb y Natanael",
+        "referencias": [
+         "Hebreos 11:4",
+         "Hebreos 11:8",
+         "Números 14:24",
+         "Juan 1:49"
+        ],
+        "escena": "cuatro tarjetas con nombres y una acción de cada personaje",
+        "pregunta": "¿Qué hizo cada personaje para ser recordado por su fe?",
+        "objetivos": [
+         7
+        ]
+       },
+       {
+        "titulo": "Confiar en Dios cada día",
+        "idea": "Proverbios y los Salmos animan a confiar en Dios al tener miedo y al decidir",
+        "referencias": [
+         "Proverbios 3:5-6",
+         "Salmo 56:3",
+         "Salmo 143:8"
+        ],
+        "escena": "Olga siente miedo el primer día en un taller y habla con una persona adulta de confianza",
+        "pregunta": "¿Qué aconseja el salmo cuando hay miedo?",
+        "objetivos": [
+         8
+        ]
+       }
+      ]
+     },
+     {
+      "numero": 5,
+      "titulo": "Cómo crecer espiritualmente",
+      "semanas": 8,
+      "paginas": "32-34",
+      "tema": "La oración, la iglesia, el testimonio y el Espíritu Santo según esta tradición",
+      "descripcion": "Conocer cómo la tradición evangélica presenta la oración, la reunión en la iglesia, su aporte a la sociedad, el testimonio y la acción del Espíritu Santo.",
+      "vocabulario": "orar, oración, iglesia, congregarse, comunidad, testigo, Espíritu Santo, fruto",
+      "errores": [
+       "creer que orar exige palabras difíciles",
+       "pensar que dar testimonio es obligar a otros a creer lo mismo"
+      ],
+      "objetivos_unidad": [
+       "Conocer la oración como relación con Jesús",
+       "Comprender el ejemplo de oración de Jesús",
+       "Conocer por qué la iglesia se reúne",
+       "Reconocer el papel de la iglesia en la sociedad",
+       "Conocer la idea de testificar",
+       "Comprender la misión encargada por Jesús",
+       "Conocer la obra del Espíritu Santo"
+      ],
+      "clases": [
+       {
+        "titulo": "Orar es conversar",
+        "idea": "en esta tradición orar es hablar con Dios y confiar en que escucha",
+        "referencias": [
+         "Salmo 65:2",
+         "Salmo 66:20",
+         "Proverbios 15:29",
+         "Jonás 2:7"
+        ],
+        "escena": "Pablo cuenta con calma a una persona cercana lo que le alegra y lo que le preocupa",
+        "pregunta": "Según estos pasajes, ¿qué se hace al orar?",
+        "objetivos": [
+         1
+        ]
+       },
+       {
+        "titulo": "La oración que enseñó Jesús",
+        "idea": "Mateo y Lucas cuentan que Jesús enseñó una oración que llama Padre a Dios y pide pan, perdón y cuidado",
+        "referencias": [
+         "Mateo 6:9-13",
+         "Lucas 11:2-4"
+        ],
+        "escena": "tarjetas con las partes: saludo, pan, perdón y protección",
+        "pregunta": "¿Qué cosas se piden en la oración que enseñó Jesús?",
+        "objetivos": [
+         2
+        ]
+       },
+       {
+        "titulo": "La iglesia, una familia de fe",
+        "idea": "las comunidades evangélicas se reúnen y se consideran una familia que aprende, ora y se ayuda",
+        "referencias": [
+         "Hechos 2:42-47",
+         "Hechos 9:31",
+         "1 Corintios 1:2"
+        ],
+        "escena": "un barrio inventado donde una iglesia, un club y una junta de vecinos reparten tareas para ayudar",
+        "pregunta": "¿Qué hacían juntas las personas de las primeras comunidades?",
+        "objetivos": [
+         3,
+         4
+        ]
+       },
+       {
+        "titulo": "Dar a conocer lo que se cree",
+        "idea": "Romanos enseña que para conocer un mensaje alguien tiene que contarlo; los cristianos hablan de su fe respetando la libertad de otros",
+        "referencias": [
+         "Romanos 10:14"
+        ],
+        "escena": "Quela cuenta una noticia a su curso y cada uno decide qué pensar",
+        "pregunta": "Según Romanos, ¿qué se necesita para que alguien conozca un mensaje?",
+        "objetivos": [
+         5
+        ]
+       },
+       {
+        "titulo": "El encargo de Jesús a sus seguidores",
+        "idea": "en esta tradición se llama gran comisión al encargo de Jesús de anunciar su mensaje y enseñar",
+        "referencias": [
+         "Marcos 16:15",
+         "Mateo 28:16-20"
+        ],
+        "escena": "una profesora pide a dos alumnos llevar un mensaje claro y amable a otra sala",
+        "pregunta": "¿Qué encargo dio Jesús según Mateo?",
+        "objetivos": [
+         6
+        ]
+       },
+       {
+        "titulo": "Ser testigo",
+        "idea": "un testigo cuenta lo que ha visto u oído; Hechos dice que los discípulos serían testigos de Jesús",
+        "referencias": [
+         "Hechos 1:8",
+         "Juan 15:27"
+        ],
+        "escena": "Rafa vio quién devolvió un estuche perdido y lo cuenta con verdad",
+        "pregunta": "¿Qué hace un buen testigo?",
+        "objetivos": [
+         6
+        ],
+        "nota": "El programa cita Juan 5:30 y 5:47, que no tratan de los discípulos como testigos; se usa Juan 15:27. La clase no pide evangelizar a nadie."
+       },
+       {
+        "titulo": "El Espíritu Santo ayuda",
+        "idea": "esta tradición enseña que el Espíritu Santo acompaña y ayuda, y que su fruto se nota en amor, alegría, paz y paciencia",
+        "referencias": [
+         "Gálatas 5:22-23",
+         "2 Timoteo 1:7",
+         "Romanos 8:26"
+        ],
+        "escena": "Sol espera su turno con paciencia y anima a un compañero nervioso",
+        "pregunta": "¿Qué frutos nombra Gálatas?",
+        "objetivos": [
+         7
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

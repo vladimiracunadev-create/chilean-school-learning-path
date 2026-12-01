@@ -440,7 +440,11 @@ LEVELS = (("1-basico", 1, MANUAL_1), ("2-basico", 2, MANUAL_2), ("3-basico", 3, 
 
 def section(level_prefix: str, grade: int, manual: list[str]) -> list[str]:
     label = f"{grade}.º básico" if grade <= 8 else f"{grade - 8}.º medio"
+    if level_prefix.startswith("religion-"):
+        label = f"Religión (optativa) · {label}"
     rows = analyse(level_prefix)
+    if level_prefix.startswith("religion-") and not rows:
+        return []
     limit = MAX_SENTENCE_WORDS.get(grade, 20)
     flagged = [r for r in rows if (r["coverage"] < LOW_OA and r["title_cov"] < MIN_COVERAGE) or r["sentence"] > limit or r["smells"]]
     by_subject: dict[str, list[dict]] = {}
@@ -479,7 +483,8 @@ def report() -> str:
         "**Límite de la medida.** Es una heurística de triage por coincidencia de términos: sobre-marca, sobre todo en Inglés, donde el título planificado es metalenguaje docente («Connect prior knowledge») que no aparece en un cuaderno para estudiantes, y en las clases de Lengua y Cultura, cuyo título lleva rótulos de método. Una marca no prueba un defecto; una ausencia de marca no prueba exactitud.",
         "",
     ]
-    for level_prefix, grade, manual in LEVELS:
+    religion = tuple((f"religion-{g}-basico", g, []) for g in range(1, 9)) + tuple((f"religion-{g}-medio", g + 8, []) for g in range(1, 5))
+    for level_prefix, grade, manual in LEVELS + religion:
         out += section(level_prefix, grade, manual)
     return chr(10).join(out)
 

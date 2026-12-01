@@ -1,0 +1,90 @@
+"""Fase D: Religión en cursos propios y optativos."""
+import json
+import re
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+
+import grade_religion_lessons as rel  # noqa: E402
+import student_lessons as sl  # noqa: E402
+CATALOG = json.loads((ROOT / "curriculum/catalog.json").read_text(encoding="utf-8"))
+CLASSES = [item for item in CATALOG["classes"] if item["course_order"] >= rel.MIN_ORDER]
+
+
+class ReligionSourceTests(unittest.TestCase):
+    def test_codes_and_levels(self):
+        self.assertEqual(rel.objective_code("CAT", "1B", 3), "REL-CAT-1B-OAR-03")
+        self.assertEqual(rel.objective_code("EVA", "4M", 0), "REL-EVA-4M-OAR-00")
+        with self.assertRaises(ValueError):
+            rel.objective_code("XXX", "1B", 1)
+        self.assertEqual(len(rel.LEVELS), 12)
+        self.assertEqual(sorted(rel.ORDERS), list(range(21, 33)))
+
+    def test_first_grade_dosage_follows_programs(self):
+        catholic = [e for e in rel.ENTRIES.values() if e["tag"] == "1B" and e["credo"] == "CAT"]
+        evangelical = sorted((e for e in rel.ENTRIES.values() if e["tag"] == "1B" and e["credo"] == "EVA"), key=lambda e: e["item"]["numero"])
+        self.assertEqual(sorted(e["item"]["numero"] for e in catholic), [1, 2, 3, 4, 5])
+        self.assertTrue(all(e["count"] == 6 for e in catholic))
+        self.assertEqual([e["count"] for e in evangelical], [5, 7, 3, 9, 8, 7])
+
+    def test_every_class_has_references_and_every_unit_objective_is_used(self):
+        for code, entry in rel.ENTRIES.items():
+            for clase in entry["item"]["clases"]:
+                self.assertTrue(clase["referencias"], code)
+            if entry["credo"] == "EVA":
+                used = {n for clase in entry["item"]["clases"] for n in clase["objetivos"]}
+                self.assertEqual(used, set(range(1, len(entry["item"]["objetivos_unidad"]) + 1)), code)
+
+
+class ReligionCatalogTests(unittest.TestCase):
+    def test_religion_stays_out_of_common_levels(self):
+        for item in CATALOG["classes"]:
+            is_religion = item["oa_code"].startswith(rel.CODE_PREFIX)
+            self.assertEqual(is_religion, item["course_order"] >= rel.MIN_ORDER, item["oa_code"])
+            self.assertEqual(is_religion, item["coverage"] == rel.COVERAGE, item["oa_code"])
+        self.assertEqual(len(CLASSES), sum(entry["count"] for entry in rel.ENTRIES.values()))
+
+    def test_every_religion_class_is_developed_with_a_notebook(self):
+        sl.load_all()
+        for item in CLASSES:
+            self.assertEqual(item["editorial_status"], "desarrollada", item["oa_code"])
+            self.assertTrue((item["oa_code"], item["lesson"]) in sl.REGISTRY, f"sin cuaderno: {item['oa_code']} clase {item['lesson']}")
+
+    def test_pages_declare_optional_subject_and_missing_religious_review(self):
+        seen = set()
+        for item in CLASSES:
+            markdown = ROOT / item["path"].split("#")[0]
+            if markdown in seen:
+                continue
+            seen.add(markdown)
+            text = markdown.read_text(encoding="utf-8").replace("\n> ", " ")
+            for token in ("optativa", "Decreto 924", "Sin aprobación ni revisión de la autoridad religiosa", "paráfrasis del proyecto"):
+                self.assertIn(token, text, markdown.name)
+            self.assertNotIn("proceden de Currículum Nacional", text)
+            page = (ROOT / "site" / item["web_path"].split("#")[0]).read_text(encoding="utf-8")
+            self.assertIn("sin revisión humana", page.lower())
+            self.assertNotIn("texto oficial MINEDUC", page)
+
+    def test_guides_exist_and_declare_limits(self):
+        for item in CLASSES:
+            guide = ROOT / "docs/religion" / f"{rel.guide_name(item['course_slug'], item['subject_slug'])}.md"
+            text = guide.read_text(encoding="utf-8")
+            self.assertIn("optativa", text)
+            self.assertIn("no está aprobado ni revisado", text)
+            self.assertIn("https://", text)
+
+    def test_exercises_do_not_ask_for_personal_belief(self):
+        sl.load_all()
+        personal = re.compile(r"\b(tu familia|tus padres|tu iglesia|tu religión|tu fe|crees tú|tú crees)\b", re.I)
+        for (code, number), content in sl.REGISTRY.items():
+            if not code.startswith(rel.CODE_PREFIX):
+                continue
+            for question in sl.closed_exercises(content):
+                self.assertIsNone(personal.search(question["q"]), f"{code} {number}: {question['q']}")
+
+
+if __name__ == "__main__":
+    unittest.main()
