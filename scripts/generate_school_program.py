@@ -414,7 +414,12 @@ Esta página reúne solo **{name}**: tiene sus propios niveles, su propio recorr
    prev_l=f"[← {_level_name(courses[n-1][0])}]({religion.guide_name(courses[n-1][0]['course_slug'],subject_slug)}.md)" if n else "Primer nivel"
    next_l=f"[{_level_name(courses[n+1][0])} →]({religion.guide_name(courses[n+1][0]['course_slug'],subject_slug)}.md)" if n+1<len(courses) else "Último nivel"
    line=f"**{name} · recorrido:** {prev_l} · [Todos los niveles de {name}]({hub}) · {next_l}"
-   lines=[l for l in guide.read_text(encoding="utf-8").split("\n") if not l.startswith("**"+name+" · recorrido:**")]
+   lines=guide.read_text(encoding="utf-8").split("\n")
+   marker="**"+name+" · recorrido:**"
+   while any(l.startswith(marker) for l in lines):
+    k=next(k for k,l in enumerate(lines) if l.startswith(marker))
+    del lines[k]
+    if k and lines[k-1]=="":del lines[k-1]
    at=next((k for k,l in enumerate(lines) if l.startswith("[⬅️ Índice de Religión]")),2)
    lines[at+1:at+1]=["",line]
    guide.write_text("\n".join(lines),encoding="utf-8")
