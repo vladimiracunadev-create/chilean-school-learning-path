@@ -5,6 +5,15 @@
   "updates": [
     {
       "date": "2026-12-01",
+      "title": "Religión: una clase por vez",
+      "summary": [
+        "Cada página de objetivo de Religión muestra **una sola clase**: la primera al abrirla, o la que indica el enlace. Antes se apilaban las seis o más clases y costaba sentir el recorrido; ahora se avanza y se retrocede con botones grandes «← Clase anterior» y «Clase siguiente →» arriba y abajo de cada clase, que cruzan de un objetivo al siguiente y de una unidad a otra, con el título de la clase. La última clase del curso ofrece «Volver a la guía».",
+        "La barra «Clases de este OA» marca la clase que se está viendo y enlaza a la guía del curso y a la página de entrada de la religión. Funciona sin JavaScript (CSS `:target`); un script pequeño (`site/lesson-pager.js`) solo agrega `aria-current` y lleva el foco al título de la clase. Al imprimir se muestran todas las clases.",
+        "Vale para todas las religiones y niveles porque se calcula desde los datos. El contenido de las clases no cambia."
+      ]
+    },
+    {
+      "date": "2026-12-01",
       "title": "Religión: navegación entre clases",
       "summary": [
         "Las clases de Religión siguen una ruta: el orden de las unidades del programa, que ahora recorren «anterior» y «siguiente» también entre objetivos. Cada clase muestra «Clase N de M del curso», la unidad, una barra de avance y, en la católica, las seis etapas del objetivo con la actual resaltada.",
@@ -20,16 +29,6 @@
         "Fuente: programa católico de la Conferencia Episcopal (2020), publicado en un sitio de la institución religiosa; redacción propia, referencias bíblicas y de documentos sin reproducir sus textos. Enseñanza Media tiene un plan docente propio.",
         "Cierre de la fase D: pendiente declarado la Religión Evangélica de Enseñanza Media (sin programa obtenido). Las citas se contrastaron de memoria; las prácticas de otras religiones y de pueblos originarios requieren especialista o la comunidad.",
         "Límites: escrito y leído por IA; sin aprobación ni revisión de la autoridad religiosa y sin revisión humana, ambas requeridas antes del aula. Avance de la fase: 710 de 710 clases dosificadas. Detalle en [docs/RELIGION_INVENTARIO.md](docs/RELIGION_INVENTARIO.md)."
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Fase D (Religión): 5.º, 6.º, 7.º y 8.º básico",
-      "summary": [
-        "Se publica Religión, asignatura optativa, en cursos propios (`religion-<nivel>`, cobertura `religion-optativa`) que no alteran las cifras de los niveles comunes ni entran en sus PDF. Religión Católica de 5.º básico: 36 clases en 6 objetivos. Religión Evangélica de 5.º básico: 39 clases en 6 objetivos. Religión Católica de 6.º básico: 36 clases en 6 objetivos. Religión Evangélica de 6.º básico: 34 clases en 5 objetivos. Religión Católica de 7.º básico: 36 clases en 6 objetivos. Religión Evangélica de 7.º básico: 36 clases en 5 objetivos. Religión Católica de 8.º básico: 36 clases en 6 objetivos. Religión Evangélica de 8.º básico: 35 clases en 6 objetivos. Catálogo: 19.548 registros (15.392 clases y 4.156 integradas) y 4.241 OA y unidades.",
-        "Fuentes: programa católico de la Conferencia Episcopal (2020) y programa evangélico de CONAEV (2017), publicados en sitios de las instituciones religiosas; redacción propia, referencias bíblicas sin reproducir traducciones.",
-        "Las citas del programa evangélico que no existen o no sostienen su tema se reemplazaron y quedan anotadas en las guías y en el inventario; los relatos sensibles se cuentan sin detalles y requieren revisión de especialista.",
-        "Límites: escrito y leído por IA; sin aprobación ni revisión de la autoridad religiosa y sin revisión humana, ambas requeridas antes del aula. Avance de la fase: 566 de 710 clases estimadas. Detalle en [docs/RELIGION_INVENTARIO.md](docs/RELIGION_INVENTARIO.md)."
       ]
     }
   ]

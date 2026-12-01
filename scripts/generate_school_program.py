@@ -1906,27 +1906,27 @@ def lesson_page(item, previous_item=None, next_item=None):
     _arc=""
     if item["subject_slug"]=="religion-catolica" and len(sessions)==len(religion.STAGES_CAT):
      _arc=route_steps_html(_n)
-    _around="".join([
-     f'<a class="route-before" href="{_before[0]}"><span>Antes</span><strong>{esc(_before[1])}</strong></a>' if _before else '<span class="route-before is-edge"><span>Antes</span><strong>Inicio del curso</strong></span>',
-     f'<span class="route-now"><span>Ahora</span><strong>{esc(lesson_title(item,_n))}</strong></span>',
-     f'<a class="route-after" href="{_after[0]}"><span>Después</span><strong>{esc(_after[1])}</strong></a>' if _after else f'<a class="route-after is-edge" href="{_guide}"><span>Después</span><strong>Fin del curso: volver a la guía</strong></a>'])
-    _route=f'<div class="lesson-route"><p class="route-where"><strong>Clase {_g} de {_rel["total"]}</strong> del curso · {esc(unit_label(item))} · objetivo {_rel["oa_n"]} de {_rel["oa_total"]} · clase {_n+1} de {len(sessions)} del objetivo</p><progress value="{_g}" max="{_rel["total"]}" aria-label="Avance en el curso">{_g} de {_rel["total"]}</progress>{_arc}<div class="route-around">{_around}</div></div>'
     _nav=" ".join([
      f'<a class="nav-prev" href="{_before[0]}"><span>← Clase anterior</span><strong>{esc(_before[1])}</strong></a>' if _before else '<span class="nav-prev is-edge"><span>Primera clase del curso</span></span>',
      f'<a class="nav-guide" href="{_guide}"><span>Guía del curso</span><strong>Ver todas las clases</strong></a>',
      f'<a class="nav-next" href="{_after[0]}"><span>Clase siguiente →</span><strong>{esc(_after[1])}</strong></a>' if _after else f'<a class="nav-next" href="{_guide}"><span>Terminaste el curso</span><strong>Volver a la guía →</strong></a>'])
-    sessions[_n]=sessions[_n].replace("</header>","</header>"+_route,1).replace("</article>",f'<nav class="class-nav class-nav-rich" aria-label="Navegación entre clases">{_nav}</nav></article>')
+    _route=f'<div class="lesson-route"><p class="route-where"><strong>Clase {_g} de {_rel["total"]}</strong> del curso · {esc(unit_label(item))} · objetivo {_rel["oa_n"]} de {_rel["oa_total"]} · clase {_n+1} de {len(sessions)} del objetivo</p><progress value="{_g}" max="{_rel["total"]}" aria-label="Avance en el curso">{_g} de {_rel["total"]}</progress><nav class="class-nav class-nav-rich class-nav-top" aria-label="Clase anterior y siguiente (arriba)">{_nav}</nav>{_arc}</div>'
+    sessions[_n]=sessions[_n].replace("</header>","</header>"+_route,1).replace("</article>",f'<nav class="class-nav class-nav-rich" aria-label="Clase anterior y siguiente (abajo)">{_nav}</nav></article>')
     continue
    if _n>0:_links.append(f'<a href="#{esc(_codes[_n-1].lower())}">← Clase anterior</a>')
    elif _prev:_links.append(f'<a href="{_name(_prev)}.html#{esc(_prev["codes"][-1].lower())}">← Última clase del OA anterior</a>')
    if _n+1<len(sessions):_links.append(f'<a href="#{esc(_codes[_n+1].lower())}">Clase siguiente →</a>')
    elif _next:_links.append(f'<a href="{_name(_next)}.html#{esc(_next["codes"][0].lower())}">Primera clase del OA siguiente →</a>')
    if _links:sessions[_n]=sessions[_n].replace("</article>",f'<nav class="class-nav" aria-label="Navegación entre clases">{" ".join(_links)}</nav></article>')
-  _index="".join(f'<a href="#{esc(c.lower())}">Clase {n}</a>' for n,c in enumerate(_codes,1))
+  _index="".join(f'<a href="#{esc(c.lower())}" title="{esc(lesson_title(item,n-1))}">Clase {n}</a>' for n,c in enumerate(_codes,1))
   _top=[f'<a href="../../../docs/religion/{esc(religion.guide_name(item["course_slug"],item["subject_slug"]))}.html">📘 Guía de la asignatura</a>'] if item["course_order"]>=religion.MIN_ORDER else [f'<a href="../../../docs/formacion-epja/{esc(item["subject_slug"])}.html">📘 Guía de la asignatura</a>'] if item["course_order"]>=17 else [f'<a href="../../../docs/formacion-tp/{esc(item["subject_slug"].split("-mencion-")[0])}.html">📘 Guía de la especialidad</a>'] if item["course_order"]>=15 else [f'<a href="../../../docs/electivos-hc/{esc(item["subject_slug"])}.html">📘 Guía del electivo</a>']
+  if _rel:_top.append(f'<a href="../../../docs/religion/credo-{credo_slug(item)}.html">🚪 Entrada de {esc(item["subject"])}</a>')
   if _prev:_top.append(f'<a href="{_name(_prev)}.html">← OA anterior ({esc(_prev["topic"] if _rel else _prev["oa_code"])})</a>')
   if _next:_top.append(f'<a href="{_name(_next)}.html">OA siguiente ({esc(_next["topic"] if _rel else _next["oa_code"])}) →</a>')
-  sessions.insert(0,f'<nav class="class-index" aria-label="Clases de este OA"><strong>Clases de este OA:</strong> {_index}<span>{" ".join(_top)}</span></nav>')
+  if _rel:
+   sessions=[f'<div class="lesson-pager" data-lesson-pager><nav class="class-index" aria-label="Clases de este OA"><strong>Clases de este OA:</strong> <span class="class-steps">{_index}</span><span>{" ".join(_top)}</span></nav>'+"".join(sessions)+'</div><noscript><p class="pager-note">Sin JavaScript la navegación sigue funcionando con los botones de cada clase.</p></noscript><script src="../../../lesson-pager.js" defer></script>']
+  else:
+   sessions.insert(0,f'<nav class="class-index" aria-label="Clases de este OA"><strong>Clases de este OA:</strong> {_index}<span>{" ".join(_top)}</span></nav>')
  editorial="Desarrollada" if item.get("developed") else "Integración transversal" if item.get("integration") else "Borrador estructurado" if item.get("draft") else "Secuenciada"
  editorial_note="Contenido disciplinar específico; pendiente de revisión humana." if item.get("developed") else "Habilidad o actitud incorporada dentro de las 83 clases de contenido; no se cuenta como clase independiente." if item.get("integration") else "Plantilla navegable pendiente de desarrollo disciplinar específico." if item.get("draft") else "No equivale aún a una clase disciplinar revisada."
  alignment_html=official_alignment_html(item)

@@ -92,6 +92,20 @@ class ReligionCatalogTests(unittest.TestCase):
             self.assertIn("sin revisión humana", page.lower())
             self.assertNotIn("texto oficial MINEDUC", page)
 
+    def test_pages_show_one_lesson_at_a_time_with_top_and_bottom_navigation(self):
+        pages = {item["web_path"].split("#")[0] for item in CLASSES}
+        for web in pages:
+            page = (ROOT / "site" / web).read_text(encoding="utf-8")
+            lessons = page.count('<article class="lesson')
+            self.assertEqual(page.count("data-lesson-pager"), 1, web)
+            self.assertEqual(page.count("class-nav-top"), lessons, web)
+            self.assertEqual(page.count("class-nav-rich"), lessons * 2, web)
+            self.assertIn("lesson-pager.js", page, web)
+            self.assertIn("Entrada de", page, web)
+        css = (ROOT / "site/styles.css").read_text(encoding="utf-8")
+        self.assertIn(".lesson-pager .lesson:target", css)
+        self.assertIn("@media print{.lesson-pager .lesson{display:block!important}", css)
+
     def test_guides_exist_and_declare_limits(self):
         for item in CLASSES:
             guide = ROOT / "docs/religion" / f"{rel.guide_name(item['course_slug'], item['subject_slug'])}.md"

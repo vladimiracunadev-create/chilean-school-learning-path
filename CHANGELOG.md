@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-01 · Religión: una clase por vez
+
+- Cada página de objetivo de Religión muestra **una sola clase**: la primera al abrirla, o la que indica el enlace. Antes se apilaban las seis o más clases y costaba sentir el recorrido; ahora se avanza y se retrocede con botones grandes «← Clase anterior» y «Clase siguiente →» arriba y abajo de cada clase, que cruzan de un objetivo al siguiente y de una unidad a otra, con el título de la clase. La última clase del curso ofrece «Volver a la guía».
+- La barra «Clases de este OA» marca la clase que se está viendo y enlaza a la guía del curso y a la página de entrada de la religión. Funciona sin JavaScript (CSS `:target`); un script pequeño (`site/lesson-pager.js`) solo agrega `aria-current` y lleva el foco al título de la clase. Al imprimir se muestran todas las clases.
+- Vale para todas las religiones y niveles porque se calcula desde los datos. El contenido de las clases no cambia.
+
 ## 2026-12-01 · Religión: navegación entre clases
 
 - Las clases de Religión siguen una ruta: el orden de las unidades del programa, que ahora recorren «anterior» y «siguiente» también entre objetivos. Cada clase muestra «Clase N de M del curso», la unidad, una barra de avance y, en la católica, las seis etapas del objetivo con la actual resaltada.

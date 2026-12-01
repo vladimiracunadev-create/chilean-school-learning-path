@@ -17,7 +17,7 @@ REQUIRED_FILES = [
     "LEARNING_PATHS.md", "OFFICIAL_REFERENCES.md",
     "sources/mineduc-curriculum-snapshot.json", "content/developed-lessons.json",
     "curriculum/catalog.json", "site/catalog.json", "site/index.html",
-    "site/styles.css", "site/app.js", "competencies/taxonomy.v1.json",
+    "site/styles.css", "site/app.js", "site/lesson-pager.js", "competencies/taxonomy.v1.json",
     "competencies/progressions.v1.json", "competencies/frameworks.v1.json",
     "assessments/item-bank.v1.json", "evidence/evidence-cycle.schema.json",
 ]
