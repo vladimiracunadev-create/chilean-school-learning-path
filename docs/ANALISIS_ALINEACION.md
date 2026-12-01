@@ -19,12 +19,12 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 | ingles-propuesta | 69 | 28 % | 28 |
 | lengua-cultura-pueblos-originarios-ancestrales | 129 | 44 % | 13 |
 | lenguaje-comunicacion | 131 | 41 % | 6 |
-| matematica | 83 | 51 % | 7 |
+| matematica | 83 | 51 % | 6 |
 | musica | 29 | 51 % | 1 |
 | orientacion | 35 | 41 % | 0 |
 | tecnologia | 26 | 41 % | 0 |
 
-**Clases marcadas para lectura prioritaria (1.º básico):** 89 de 691.
+**Clases marcadas para lectura prioritaria (1.º básico):** 88 de 691.
 
 ### Segunda lectura crítica de las 691 clases
 
@@ -110,7 +110,6 @@ Todos los contenidos que requieren especialista, incluida la verificación contr
 | EF01 OA 05 | 3 | Una idea en movimiento | 38 % | 100 % | 16.6 | — |
 | EF01 OA 01 | 5 | Circuito combinado | 39 % | 50 % | 17.5 | — |
 | HI01 OA 14 | 2 | Buena convivencia | 40 % | 100 % | 18.1 | — |
-| MA01 OA 13 | 1 | Derecha e izquierda en mi cuerpo | 40 % | 100 % | 13.9 | respuesta «depende» en ejercicio cerrado |
 | AR01 OA 01 | 6 | Obra con punto de vista propio | 41 % | 100 % | 20.0 | — |
 | AR01 OA 04 | 1 | Detenerse a observar | 41 % | 50 % | 17.0 | — |
 | EF01 OA 09 | 1 | Higiene después de moverse | 42 % | 67 % | 16.7 | — |
@@ -132,7 +131,7 @@ Todos los contenidos que requieren especialista, incluida la verificación contr
 | MA01 OA 19 | 4 | Responder con evidencia | 50 % | 100 % | 17.0 | — |
 | HI01 OA 06 | 2 | Fiestas y tradiciones | 52 % | 100 % | 24.5 | — |
 | AR01 OA 03 | 2 | Herramientas y seguridad | 53 % | 100 % | 26.6 | — |
-| MA01 OA 02 | 2 | Del sexto al décimo | 56 % | 100 % | 16.6 | — |
+| MA01 OA 02 | 2 | Del sexto al décimo | 56 % | 100 % | 16.7 | — |
 | LC01 OA 10 | 1 | Observar relaciones | 60 % | 100 % | 18.1 | — |
 | LC01 OA 12 | 4 | Aprendizaje sin escenificación | 60 % | 100 % | 16.3 | — |
 | CN01 OA 12 | 4 | Informe estacional local | 64 % | 67 % | 16.7 | — |

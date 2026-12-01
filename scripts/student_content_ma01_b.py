@@ -29,7 +29,7 @@ register(
         "Fíjate en lo que sobra. Si en la fila roja ● ● ● ● ● y en la azul ● ● ● quedan 2 rojas sin pareja, entonces hay más rojas que azules, y hay 2 más. Las azules son menos.",
         "Emparejar sirve aunque las fichas estén muy separadas o muy juntas. Lo que importa no es cuánto espacio ocupan, sino si cada una tiene su pareja. Después puedes contar para confirmar.",
     ],
-    vocab=[("emparejar", "unir cada objeto de una colección con uno de la otra"), ("más", "tiene sobrantes al emparejar"), ("menos", "se quedó sin pareja para algunos de la otra"), ("la misma cantidad", "todos tienen pareja y no sobra nadie"), ("sobrante", "objeto que queda sin pareja")],
+    vocab=[("emparejar", "unir cada objeto de una colección con uno de la otra"), ("más", "tiene sobrantes al emparejar"), ("menos", "cuando hay una cantidad más chica que otra"), ("la misma cantidad", "todos tienen pareja y no sobra nadie"), ("sobrante", "objeto que queda sin pareja")],
     worked=[
         {"title": "Emparejar dos filas", "problem": f"Fila roja: {dots(5)}. Fila azul: {dots(3)}. ¿Cuál tiene más?", "steps": ["Uno cada roja con una azul.", "Se acaban las azules con 3 parejas.", "Sobran 2 rojas.", "Las rojas tienen más."], "answer": "Las rojas tienen más; hay 2 más"},
         {"title": "La misma cantidad", "problem": f"Fila verde: {dots(4)}. Fila amarilla: {dots(4)}. ¿Hay más en alguna?", "steps": ["Emparejo una verde con una amarilla.", "Hay 4 parejas.", "No sobra ninguna."], "answer": "Hay la misma cantidad"},
@@ -52,7 +52,7 @@ register(
         ],
         "reason": [
             ex("Juan dice que 5 fichas muy separadas son más que 5 fichas juntas. ¿Tiene razón?", "No", "Emparejándolas todas tienen pareja."),
-            ex("En un baile hay 6 niñas y 5 niños. Si todos bailan en pareja, ¿qué pasa?", "Sobra una niña", "Hay una niña más."),
+            ex("En un baile hay 6 niñas y 5 niños. Cada pareja es de una niña y un niño. Si se forman todas las parejas posibles, ¿qué pasa?", "Sobra una niña", "Hay una niña más."),
         ],
         "challenge": [
             ex("Tengo 8 fichas rojas. ¿Cuántas azules necesito para tener la misma cantidad?", "8", "Cada roja necesita su pareja azul."),
@@ -136,8 +136,8 @@ register(
             ex("En una lista ordenada de menor a mayor, ¿qué número va al final?", "El mayor", "Termina con el más grande."),
         ],
         "apply": [
-            ex("Ordena de menor a mayor: 17, 3, 9, 14.", "3, 9, 14, 17", "Se busca siempre el menor que queda."),
-            ex("Ordena de mayor a menor: 6, 20, 11, 0.", "20, 11, 6, 0", "Se parte por el mayor."),
+            ex("Ordena de menor a mayor: 16, 4, 8, 13.", "4, 8, 13, 16", "Se busca el menor, luego el siguiente, hasta el mayor."),
+            ex("Ordena de mayor a menor: 5, 19, 12, 1.", "19, 12, 5, 1", "Se busca el mayor, luego el siguiente, hasta el menor."),
             ex("Ordena de menor a mayor: 13, 18, 12, 15, 11.", "11, 12, 13, 15, 18", "Todos tienen un diez, luego decide la unidad."),
         ],
         "reason": [
@@ -145,7 +145,7 @@ register(
             ex("Ana ordenó 2, 12, 7 como 2, 12, 7. ¿Qué número cambia de lugar?", "El 7 va antes del 12", "Menor a mayor es 2, 7, 12."),
         ],
         "challenge": [
-            ex("Escribe tres números entre 5 y 15 y ordénalos de mayor a menor.", "Por ejemplo 12, 9, 7", "Los tres están entre 5 y 15."),
+            ex("Los números 9, 14 y 7 están entre 5 y 15. Ordénalos de mayor a menor.", "14, 9, 7", "14 es mayor que 9 y 9 es mayor que 7."),
             ex("Hay números de 0 a 20 en una fila de menor a mayor. ¿Qué número va justo antes del 13?", "12", "Antes del 13 va el 12."),
         ],
     },
@@ -193,7 +193,7 @@ register(
         ],
         "challenge": [
             ex("Mara tiene 7 y Teo tiene 3 más que Mara. ¿Cuántos tiene Teo?", "10", "7 y 3 más son 10."),
-            ex("Ema tiene 15 y quiere igualar a Lola, que tiene 11. ¿Cuántos debe regalar?", "4", "15 − 11 = 4."),
+            ex("Ema tiene 15 fichas y Lola tiene 11. ¿Cuántas fichas debe guardar Ema en una caja para quedar con las mismas que Lola?", "4", "15 − 4 = 11, igual que Lola."),
         ],
     },
     context=[arith("En un bus hay 16 asientos y 9 pasajeros. ¿Cuántos asientos están vacíos?", "16-9", "Se empareja cada pasajero con un asiento y se cuenta lo que sobra.")],
@@ -224,15 +224,15 @@ register(
         {"wrong": "Estimar sin comparar con el referente.", "why": "Se dice un número al azar.", "fix": "Usa el grupo de cinco como medida."},
     ],
     tiers={
-        "recovery": [arith("Una colección ocupa 2 grupos de cinco. ¿Cuánto estimas?", "2*5", "Dos grupos de 5 son 10."), arith("Otra ocupa 1 grupo de cinco. ¿Cuánto estimas?", "1*5", "Un grupo vale 5."), arith("Otra ocupa 4 grupos de cinco. ¿Cuánto estimas?", "4*5", "Cuatro grupos son 20.")],
+        "recovery": [ex("Una colección ocupa 2 grupos de cinco. ¿Cuánto estimas?", "10", "5 y 5 son 10.", calc="2*5"), ex("Una colección ocupa 1 grupo de cinco. ¿Cuánto estimas?", "5", "Un grupo de cinco tiene 5.", calc="1*5"), ex("Una colección ocupa 4 grupos de cinco. ¿Cuánto estimas?", "20", "Cuento de 5 en 5: 5, 10, 15, 20.", calc="4*5")],
         "understand": [
             ex("¿Para qué sirve un referente al estimar?", "Para comparar con una cantidad conocida", "Sirve como medida."),
             ex("Si estimo «cerca de 15», ¿hay exactamente 15?", "No necesariamente", "Estimar es acercarse."),
             ex("¿Cuántos puntos tiene un grupo de cinco?", "5", "Así se define el referente."),
         ],
         "apply": [
-            ex(f"Hay {dots(5)} y un grupo parecido. ¿Cuánto estimas en total?", "Cerca de 10", "Son dos grupos de cinco."),
-            arith("Una caja tiene tres grupos de cinco bolitas y 2 sueltas. ¿Cuántas bolitas hay?", "3*5+2", "15 y 2 más."),
+            ex("Hay ● ● ● ● ● y otro grupo de cinco. ¿Cuánto estimas en total?", "Cerca de 10", "Son dos grupos de cinco."),
+            ex("Una caja tiene tres grupos de cinco bolitas y 2 sueltas. ¿Cuántas bolitas hay?", "17", "5, 10, 15 y 2 más son 17.", calc="3*5+2"),
             ex("Estimé 15 y había 14. ¿Qué tan buena fue mi estimación?", "Muy buena; 1 de diferencia", "15 − 14 = 1."),
         ],
         "reason": [
@@ -244,8 +244,8 @@ register(
             ex("Una colección ocupa 4 grupos de cinco menos 2 objetos. ¿Cuántos hay?", "18", "20 − 2 = 18."),
         ],
     },
-    context=[arith("En una bandeja hay 3 filas de 5 galletas. Estima y calcula cuántas galletas hay.", "3*5", "Tres filas de 5 son 15 galletas.")],
-    selfcheck=[ex("¿Qué número estimas si caben 2 grupos de cinco?", "Cerca de 10", "Dos grupos de cinco: 5 y 5 son 10."), ex("¿Qué es estimar?", "Decir un número cercano sin contar todo", "No es contar uno por uno."), arith("¿Cuántos son 4 grupos de cinco?", "4*5", "Cuatro grupos de 5 son 20.")],
+    context=[ex("En una bandeja hay 3 filas de 5 galletas. Estima y calcula cuántas galletas hay.", "15", "Cuento las filas de 5 en 5: 5, 10, 15.", calc="3*5")],
+    selfcheck=[ex("¿Qué número estimas si caben 2 grupos de cinco?", "Cerca de 10", "Dos grupos de cinco: 5 y 5 son 10."), ex("¿Qué es estimar?", "Decir un número cercano sin contar todo", "No es contar uno por uno."), ex("¿Cuántos son 4 grupos de cinco?", "20", "Cuento de 5 en 5: 5, 10, 15, 20.", calc="4*5")],
     open_task=task(f"Mira esta colección: {dots(5)} {dots(5)} {dots(3)}. Estima cuántos puntos hay usando el grupo de cinco, escribe tu estimación y luego cuenta para comprobar.", "Veo dos grupos de cinco y casi otro más, estimo cerca de 13. Al contar hay 13 puntos: coincidió.", ["usa el referente de cinco", "da un número cercano", "comprueba contando"], ["estimación", "conteo", "diferencia"], ["estimar sin referente", "no comprobar"], "Reconoce el uso del referente y pide calcular la diferencia."),
     reinforce="Con 12 fichas, arma grupos de cinco y estima cuántos hay antes de contar.",
     extend="Estima una colección de 18 objetos usando cinco como referente y compara con tu amigo.",
@@ -283,12 +283,12 @@ register(
             ex("Un frasco llena un marco y medio marco más. ¿Cuánto estimas?", "Cerca de 15", "Diez y cinco."),
         ],
         "reason": [
-            ex("Beto dice que si llena un marco hay exactamente 10 y nada más. ¿Tiene razón?", "Sí", "Un marco lleno es diez."),
+            ex("Un marco de diez está lleno y no quedan fichas afuera. Beto dice que hay 10 fichas. ¿Tiene razón?", "Sí", "Un marco lleno tiene 10 fichas."),
             ex("Estimé 10 y había 17. ¿Qué debo mirar de nuevo?", "Que se pasaba del marco lleno", "17 es mucho más que 10."),
         ],
         "challenge": [
             ex("Estimé 15 y había 13. Mi amigo estimó 18. ¿Quién se acercó más?", "Yo (15)", "15 − 13 = 2 y 18 − 13 = 5."),
-            ex("Dos marcos llenos y otro con 3. ¿Cuántos hay en total?", "23", "10, 20 y 3 más."),
+            ex("Un marco de diez está lleno y otro tiene 7 fichas. ¿Cuántas fichas hay en total?", "17", "10 y 7 más son 17."),
         ],
     },
     context=[ex("En una caja hay lápices que llenan un marco de diez y sobran 4. Estima y calcula cuántos hay.", "14", "Diez y cuatro más.")],
@@ -339,7 +339,7 @@ register(
         ],
     },
     context=[ex("En el patio hay 11 niños jugando por todas partes y en la sala 11 sentados. ¿Dónde hay más niños?", "Hay los mismos", "11 y 11 son iguales.")],
-    selfcheck=[ex("Si mueves las fichas sin quitar ni agregar, ¿cambia la cantidad?", "No", "Sigue siendo la misma."), arith("Dos grupos de cinco y 3 más, ¿cuántos son?", "2*5+3", "10 y 3 más."), ex("¿Qué grupo ocupa más espacio: uno junto o uno esparcido?", "El esparcido", "Está más separado.")],
+    selfcheck=[ex("Si mueves las fichas sin quitar ni agregar, ¿cambia la cantidad?", "No", "Sigue siendo la misma."), ex("Dos grupos de cinco y 3 más, ¿cuántos son?", "13", "Dos grupos de cinco son 10; 10 y 3 más son 13.", calc="2*5+3"), ex("¿Qué grupo ocupa más espacio: uno junto o uno esparcido?", "El esparcido", "Está más separado.")],
     open_task=task("Pon 9 fichas muy juntas y luego esparcidas. Dibuja las dos disposiciones, estima cuántas hay en cada una y explica por qué el número es el mismo.", "Dibujé 9 juntas y 9 separadas. Estimé 10 en las dos. Son 9 porque no agregué ni quité ninguna.", ["dibuja las dos disposiciones", "estima en ambas", "explica por qué son iguales"], ["dibujos", "estimaciones", "explicación"], ["decir que una tiene más", "no agrupar"], "Pide contar de nuevo para confirmar que no cambia."),
     reinforce="Mueve 8 fichas de lugar y cuenta cada vez.",
     extend="Diseña un dibujo donde 10 objetos parezcan muchos y otro donde parezcan pocos.",
@@ -377,17 +377,17 @@ register(
             ex("Estimé 18 y había 15. ¿Fue razonable?", "Sí; 3 de diferencia", "18 − 15 = 3."),
         ],
         "reason": [
-            ex("Ema estimó 20 para 11 objetos. ¿Fue razonable? ¿Qué falló?", "No; se pasó mucho del referente", "20 − 11 = 9."),
+            ex("Ema estimó 20 para 11 objetos. ¿Fue razonable? ¿Por qué?", "No; 20 está muy lejos de 11", "20 − 11 = 9."),
             ex("Hay 14 objetos y dos amigos estimaron 12 y 17. ¿Quién se acercó más?", "El que dijo 12", "14 − 12 = 2 y 17 − 14 = 3."),
         ],
         "challenge": [
             ex("Estimé 12 y la diferencia con el número real fue 3. ¿Qué dos números reales son posibles?", "9 o 15", "12 − 3 = 9 y 12 + 3 = 15."),
-            ex("Hay 16. ¿Cuántas estimaciones razonables (diferencia 3 o menos) hay entre 13 y 19?", "7", "Son 13, 14, 15, 16, 17, 18 y 19."),
+            ex("Hay 16 objetos. ¿Cuáles de estas estimaciones tienen una diferencia de 3 o menos: 11, 14, 18 y 20?", "14 y 18", "16 − 14 = 2 y 18 − 16 = 2."),
         ],
     },
     context=[ex("Se estimó que en una caja había 12 bolitas; Luis las contó y había 17. ¿Fue razonable la estimación?", "No; 5 de diferencia", "17 − 12 = 5, mayor que 3.")],
     selfcheck=[arith("Estimé 10 y había 11. ¿Diferencia?", "11-10", "11 − 10 = 1."), ex("¿Es razonable una diferencia de 3?", "Sí", "Es menor o igual que 3."), ex("¿Qué es la cantidad real?", "Lo que da al contar", "Es el conteo verdadero.")],
-    open_task=task("Mira 14 puntos agrupados como 10 y 4 más. Escribe tres estimaciones posibles (por ejemplo 6, 13 y 20), calcula la diferencia de cada una con 14 y elige la más cercana.", "6 → 8 de diferencia; 13 → 1 de diferencia; 20 → 6 de diferencia. La más cercana es 13.", ["calcula las tres diferencias", "elige la menor", "explica con palabras"], ["tres restas", "elección"], ["restar al revés", "no justificar"], "Pide comprobar cada resta con la recta numérica."),
+    open_task=task("Dibuja 14 puntos agrupados como 10 y 4 más. Escribe tres estimaciones posibles (por ejemplo 6, 13 y 20), calcula la diferencia de cada una con 14, elige la más cercana y explica por qué.", "6 → 8 de diferencia; 13 → 1 de diferencia; 20 → 6 de diferencia. La más cercana es 13, porque su diferencia es la menor.", ["calcula las tres diferencias", "elige la menor", "explica con palabras"], ["tres restas", "elección"], ["restar al revés", "no justificar"], "Pide comprobar cada resta con la recta numérica."),
     reinforce="Estima y cuenta tres colecciones pequeñas; anota la diferencia.",
     extend="Descubre cuántas estimaciones razonables hay para una colección de 10.",
 )
@@ -430,7 +430,7 @@ register(
         ],
         "challenge": [
             ex("Tengo 12 fichas y las separo en dos partes iguales. ¿Cuántas fichas hay en cada parte?", "6", "6 + 6 = 12."),
-            ex("Dibuja un diagrama con todo 6 y partes 2 y 4. ¿Cuánto es 2 + 4?", "6", "Las partes juntas forman 6."),
+            ex("Dibuja un diagrama con partes 2 y 4. ¿Qué número escribes en el todo?", "6", "Las partes juntas forman 6."),
         ],
     },
     context=[arith("En una caja hay 6 lápices rojos y 8 azules. ¿Cuántos lápices hay en total?", "6+8", "Se juntan las dos partes para obtener el todo.")],
@@ -469,10 +469,10 @@ register(
         "apply": [
             ex("Separa el 8 en 3 y en otro número.", "3 + 5", "3 + 5 = 8."),
             ex("Separa el 10 en 7 y en otro número.", "7 + 3", "7 + 3 = 10."),
-            ex("Separa el 9 de otra manera que 4 + 5.", "6 + 3", "6 + 3 = 9."),
+            ex("Completa otra manera de formar 9: 8 + __.", "1", "8 + 1 = 9."),
         ],
         "reason": [
-            ex("Beto dice que 6 + 2 = 8 y 5 + 3 = 9 son otras maneras del 8. ¿Tiene razón?", "No; 5 + 3 = 8, no 9", "Una de las sumas está mal."),
+            ex("Beto quiere escribir maneras de formar 8 y anota 6 + 2 y 5 + 4. ¿Cuál está mal?", "5 + 4", "5 + 4 = 9, no 8."),
             ex("¿Por qué 2 + 6 y 6 + 2 dan lo mismo?", "Son las mismas partes en otro orden", "El total no depende del orden."),
         ],
         "challenge": [
@@ -524,11 +524,11 @@ register(
         ],
         "challenge": [
             ex("Diagrama: todo 13, una parte es 5 más que la otra. ¿Cuáles son?", "4 y 9", "4 + 9 = 13 y 9 es 5 más que 4."),
-            ex("Diagrama: todo 11. Escribe dos diagramas distintos.", "6 + 5 y 7 + 4", "Ambos suman 11."),
+            ex("Diagrama con todo 11. Si una parte es 6, ¿cuál es la otra? ¿Y si una parte es 7?", "5 y 4", "6 + 5 = 11 y 7 + 4 = 11."),
         ],
     },
     context=[ex("En un jardín hay 13 flores: 8 rojas y el resto blancas. Completa el diagrama y escribe la suma.", "8 + 5 = 13", "8 y 5 forman 13: hay 5 blancas.")],
-    selfcheck=[ex("Diagrama: partes 5 y 4. ¿Todo?", "9", "5 + 4 = 9."), ex("Diagrama: todo 6, partes 2 y ?.", "4", "2 y 4 forman 6."), ex("¿Qué va antes del signo =: las partes o el todo?", "Las partes", "Las partes se suman y dan el todo.")],
+    selfcheck=[ex("Diagrama: partes 5 y 4. ¿Todo?", "9", "5 + 4 = 9."), ex("Diagrama: todo 6, partes 2 y ?.", "4", "2 y 4 forman 6."), ex("En 6 + 1 = 7, ¿qué número es el todo?", "7", "Las dos partes juntas forman 7.")],
     open_task=task("Dibuja un diagrama de parte-parte-todo con todo 14. Elige una parte (por ejemplo 9), calcula la otra y escribe la suma.", "Todo 14, partes 9 y 5. 9 + 5 = 14. Comprobé con los dedos: 9 y 5 más llegan a 14.", ["diagrama correcto", "calcula la parte que falta", "suma coherente"], ["dibujo", "suma"], ["poner el todo en una parte", "calcular mal la parte"], "Pide comprobar sumando las partes."),
     reinforce="Con 10 fichas, arma diagramas con tapas y escribe la suma.",
     extend="Dibuja un diagrama con 3 partes y todo 15 y escribe la suma de 3 sumandos.",
@@ -554,7 +554,7 @@ register(
         {"wrong": "Repetir la misma pareja en otro orden y contarla dos veces.", "why": "No se acordó cómo contar.", "fix": "Define si 3 + 5 y 5 + 3 cuentan como una o como dos."},
     ],
     tiers={
-        "recovery": [pairs_ex(4), pairs_ex(5), pairs_ex(6)],
+        "recovery": [pairs_ex(4), pairs_ex(5), ex("Escribe todas las parejas de sumandos que forman 3, sin repetir el orden.", "0 + 3, 1 + 2", "Se parte de 0 y se sube el primer sumando.")],
         "understand": [
             ex("¿Cambia el total cuando una parte sube y la otra baja lo mismo?", "No", "El todo se conserva."),
             ex("¿Es 0 + 7 una manera de formar 7?", "Sí", "Una parte vacía y todo en la otra."),
@@ -643,7 +643,7 @@ register(
     tiers={
         "recovery": [ex("Tengo 8 caramelos y me como 1. ¿Cuántos quedan?", "7", "Retrocedo un lugar desde 8."), ex("Parto en 7 y retrocedo dos lugares. ¿A qué número llego?", "5", "Retrocedo: 6, 5."), arith("Calcula 10 − 3.", "10-3", "Retrocedo tres lugares: 9, 8, 7.")],
         "understand": [
-            ex("En 9 − 3, ¿desde dónde parto?", "Desde 9", "El primer número de la resta."),
+            ex("En 12 − 4, ¿desde dónde parto?", "Desde 12", "El primer número de la resta."),
             ex("¿Hacia dónde cuento al restar?", "Hacia atrás", "Quito, así que retrocedo."),
             ex("¿Cómo compruebo 9 − 3 = 6?", "Sumando 6 + 3", "Debe dar 9."),
         ],
@@ -731,7 +731,7 @@ register(
         "understand": [
             ex("¿Qué es un doble?", "Un número sumado consigo mismo", "Por ejemplo 4 + 4."),
             ex("¿Cómo se relaciona 6 + 7 con 6 + 6?", "Es uno más", "7 es uno más que 6."),
-            ex("¿Qué estrategia conviene para 9 + 8?", "Completar diez", "9 está cerca de 10."),
+            ex("¿Qué estrategia conviene para 9 + 6?", "Completar diez", "9 está cerca de 10."),
         ],
         "apply": [arith("Calcula 8 + 9 usando el doble de 8.", "8+9", "8 + 8 = 16 y 9 es uno más."), arith("Calcula 7 + 8 usando el doble de 7.", "7+8", "7 + 7 = 14 y 8 es uno más."), arith("Calcula 9 + 9.", "9+9", "Es un doble.")],
         "reason": [
@@ -831,7 +831,7 @@ register(
         ],
         "reason": [
             ex("Pedro dice que 12 es 2 decenas y 1 unidad. ¿Qué error comete?", "Invirtió las cifras; es 1 decena y 2 unidades", "La decena va a la izquierda."),
-            ex("¿Por qué todos los números del 11 al 19 tienen una sola decena?", "Porque 20 ya son dos decenas", "Entre 10 y 19 no se llegan a dos grupos."),
+            ex("¿Por qué todos los números del 11 al 19 tienen una sola decena?", "Porque no alcanzan para formar dos decenas", "La segunda decena se completa en el 20."),
         ],
         "challenge": [
             ex("Un número tiene una decena y su cifra de unidades es el doble de 3. ¿Cuál es?", "16", "El doble de 3 es 6."),
@@ -882,7 +882,7 @@ register(
         ],
         "challenge": [
             ex("Un número tiene D = 1 y U = 9. Si le agrego 1, ¿cuál es la nueva tabla?", "D = 2, U = 0", "19 + 1 = 20."),
-            ex("Dibuja un número del 11 al 19 que tenga más unidades que 5.", "Por ejemplo 17", "Una barra y siete puntos."),
+            ex("¿Cuál de estos números tiene más de 5 unidades sueltas: 13, 17 o 14?", "17", "17 tiene 7 unidades sueltas."),
         ],
     },
     context=[ex("Una caja tiene una barra de 10 clips y 8 clips sueltos. Completa la tabla D U y escribe el número.", "D = 1, U = 8; 18", "10 + 8 = 18.")],
@@ -921,7 +921,7 @@ register(
         "apply": [cmp_ex(16, 18, "Misma decena; 6 es menor que 8."), cmp_ex(19, 20, "20 tiene dos decenas."), cmp_ex(15, 15, "Son el mismo número.")],
         "reason": [
             ex("Ana dice que 19 > 20 porque 9 > 0. ¿Qué error cometió?", "Comparó las unidades primero; 20 es mayor", "Se compara primero la decena."),
-            ex("¿Por qué 20 no tiene punto en la tabla D U?", "Porque no hay unidades sueltas", "U = 0."),
+            ex("En la tabla D U, ¿por qué el 20 tiene 0 en las unidades?", "Porque no hay unidades sueltas", "Son dos decenas completas."),
         ],
         "challenge": [
             ex("Ordena de menor a mayor: 20, 15, 18, 12.", "12, 15, 18, 20", "Una decena y luego 20."),

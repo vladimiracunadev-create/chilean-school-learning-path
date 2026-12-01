@@ -106,7 +106,7 @@ register(
         ],
         "challenge": [
             ex("Había 10 fichas, se quitaron algunas y quedan 4. ¿Cuántas se quitaron?", "6", "10 − 6 = 4."),
-            ex("Inventa una historia para 7 − 2 = 5.", "Por ejemplo: había 7 pelotas y se perdieron 2", "Hay que quitar 2 de 7."),
+            ex("Inventa una historia con una pregunta para 7 − 2.", "Por ejemplo: Había 7 pelotas y se perdieron 2. ¿Cuántas quedan? Quedan 5", "Una historia de resta cuenta lo que había, lo que se quita y pregunta lo que queda."),
         ],
     },
     context=[arith("En una caja hay 10 crayones y 3 se rompen. ¿Cuántos crayones sirven aún?", "10-3", "Se quitan los rotos.")],
@@ -140,7 +140,7 @@ register(
         "understand": [
             ex("¿Qué pasa en el marco de diez cuando se llena?", "Se pasa al siguiente marco", "Después del diez empieza otro marco."),
             ex("En la recta, ¿cuántos saltos hago para sumar 5?", "5 saltos", "Un salto por cada unidad."),
-            ex("¿Es el total mayor o menor que cada sumando?", "Mayor", "Al agregar hay más."),
+            ex("Había 8 y agrego 4. ¿El total es mayor o menor que 8?", "Mayor", "12 es mayor que 8."),
         ],
         "apply": [
             arith("En un bus hay 13 personas y suben 4. ¿Cuántas hay?", "13+4", "Parto en 13 y salto cuatro."),
@@ -179,14 +179,14 @@ register(
         {"title": "Comparar", "problem": "Ana tiene 14 figuritas y Beto 9. ¿Cuántas más tiene Ana?", "steps": ["Parto en 9 y sumo hasta 14: 10, 11, 12, 13, 14.", "Conté 5 saltos.", "14 − 9 = 5."], "answer": "Ana tiene 5 más"},
     ],
     mistakes=[
-        {"wrong": "Decir que Ana tiene 14 más.", "why": "Se confunde cuántas tiene con cuántas más tiene.", "fix": "La pregunta es la diferencia: 14 − 9."},
-        {"wrong": "Retroceder cinco lugares en vez de cuatro.", "why": "Se cuenta el punto de partida.", "fix": "Parte en 15 y di los números que van antes."},
+        {"wrong": "Ana tiene 16 y Beto 9; al preguntar cuántas más tiene Ana, responder 16.", "why": "Se confunde cuántas tiene con cuántas más tiene.", "fix": "La pregunta es la diferencia: 16 − 9 = 7."},
+        {"wrong": "En 17 − 4, retroceder cinco lugares en vez de cuatro.", "why": "Se retrocede un lugar de más.", "fix": "Parte en 17 sin contarlo y di cuatro números hacia atrás: 16, 15, 14, 13."},
     ],
     tiers={
         "recovery": [arith("Hay 12 sillas y se llevan 2. ¿Cuántas quedan?", "12-2", "Desde el inicio retrocedo dos lugares."), arith("Hay 16 tapas y pierdo 4. ¿Cuántas quedan?", "16-4", "Desde el inicio retrocedo cuatro lugares."), arith("Hay 20 palitos y uso 5. ¿Cuántos quedan?", "20-5", "Desde el inicio retrocedo cinco lugares.")],
         "understand": [
-            ex("¿Cuántos más tiene Ana si tiene 14 y Beto 9?", "5 más", "14 − 9 = 5."),
-            ex("En 14 − 9, ¿se puede comparar y también quitar?", "Sí", "La resta sirve para ambas situaciones."),
+            ex("Luz tiene 13 fichas y Nico tiene 6. ¿Cuántas fichas más tiene Luz que Nico?", "7 más", "13 − 6 = 7."),
+            ex("Tengo 12 fichas y mi amiga tiene 7. Para saber cuántas más tengo, ¿puedo calcular 12 − 7?", "Sí", "La resta sirve para comparar."),
             ex("¿Qué debo leer para saber si quito o comparo?", "La pregunta", "Dice qué se pide."),
         ],
         "apply": [
@@ -222,7 +222,7 @@ register(
     ],
     vocab=[("crear", "inventar un problema nuevo"), ("revisar", "comprobar que todo está bien"), ("operación inversa", "la operación contraria que comprueba"), ("tiene sentido", "la respuesta es posible en la historia"), ("pregunta", "lo que se quiere saber")],
     worked=[
-        {"title": "Crear y resolver", "problem": "Crea un problema con 12 y 5 que se resuelva con una resta.", "steps": ["Elijo pájaros y la acción de irse.", "Escribo: «Hay 12 pájaros y se van 5. ¿Cuántos quedan?».", "12 − 5 = 7.", "Compruebo: 7 + 5 = 12."], "answer": "Quedan 7 pájaros"},
+        {"title": "Crear y resolver", "problem": "Inventa un problema de resta con 12 y 5 y resuélvelo.", "steps": ["Elijo pájaros y la acción de irse.", "Escribo: «Hay 12 pájaros y se van 5. ¿Cuántos quedan?».", "12 − 5 = 7.", "Compruebo: 7 + 5 = 12."], "answer": "Hay 12 pájaros y se van 5. ¿Cuántos quedan? Quedan 7 pájaros."},
         {"title": "Revisar", "problem": "Un amigo resolvió «hay 9 flores y se cortan 3» como 9 + 3 = 12. ¿Qué corriges?", "steps": ["Se cortan flores: se quitan.", "Corresponde una resta.", "9 − 3 = 6."], "answer": "9 − 3 = 6; quedan 6 flores"},
     ],
     mistakes=[
@@ -246,7 +246,7 @@ register(
             ex("¿Por qué conviene comprobar con la operación inversa?", "Porque muestra si el resultado vuelve al inicio", "Si no vuelve, hay error."),
         ],
         "challenge": [
-            ex("Inventa un problema que se resuelva con 20 − 12.", "Por ejemplo: Había 20 sillas y se llevaron 12", "Hay que quitar 12 de 20."),
+            ex("Inventa un problema con una pregunta que se resuelva con 20 − 12.", "Por ejemplo: Había 20 sillas y se llevaron 12. ¿Cuántas quedan? Quedan 8", "Se quitan 12 de 20."),
             ex("Dos problemas distintos usan 9 y 6. Uno se suma y otro se resta. ¿Qué resultados dan?", "15 y 3", "9 + 6 = 15 y 9 − 6 = 3."),
         ],
     },
@@ -299,7 +299,7 @@ register(
         ],
     },
     context=[ex("En una caja hay 6 lápices. Meto 4 y luego saco 4. ¿Cuántos lápices hay?", "6", "Meter y sacar 4 se deshacen.")],
-    selfcheck=[ex("Si sumo 2 y resto 2, ¿qué pasa?", "Vuelvo al inicio", "Sumar y restar lo mismo se deshace."), ex("Si quito 3 fichas, ¿qué operación me devuelve al inicio?", "La suma", "Agrega lo quitado."), ex("Parto en 7, resto 3 y sumo 3. ¿Llego a?", "7", "Volví al inicio.")],
+    selfcheck=[ex("Si sumo 2 y resto 2, ¿qué pasa?", "Vuelvo al inicio", "Sumar y restar lo mismo se deshace."), ex("Si quito 3 fichas, ¿qué operación me devuelve al inicio?", "La suma", "Agrega lo quitado."), ex("Parto en 7, resto 3 y sumo 3. ¿A qué número llego?", "7", "Volví al inicio.")],
     open_task=task("Elige el 6, el 8 o el 9 como punto de partida. Usa fichas: agrega 3, escribe cuántas hay; luego quita 3 y escribe cuántas hay. Explica qué notas.", "Elegí 8. 8 + 3 = 11. 11 − 3 = 8. Noto que vuelvo al 8 porque quité lo mismo que agregué.", ["usa el mismo número", "escribe ambos pasos", "explica que vuelve al inicio"], ["fichas o dibujo", "dos operaciones", "explicación"], ["cambiar el número que se quita", "no escribir los dos pasos"], "Pide mostrar con fichas que se vuelve al principio."),
     reinforce="Haz tres veces con fichas: agregar un número y deshacerlo.",
     extend="Descubre qué pasa si agregas 5 y luego quitas 3. ¿Qué número tendrías que quitar para volver?",
@@ -327,7 +327,7 @@ register(
     tiers={
         "recovery": [ex("Partes 2 y 4, todo 6. Escribe 2 + 4 = ?.", "6", "Dos partes forman el todo."), ex("Partes 2 y 4, todo 6. Escribe 6 − 2 = ?.", "4", "Quito una parte del todo."), ex("Partes 2 y 4, todo 6. Escribe 6 − 4 = ?.", "2", "Quito la otra parte.")],
         "understand": [
-            ex("¿Cuántos números distintos hay en una familia de operaciones?", "3", "Dos partes y un todo."),
+            ex("En la familia de operaciones de 2, 7 y 9, ¿cuáles son las partes y cuál es el todo?", "Las partes son 2 y 7; el todo es 9", "2 y 7 juntos forman 9."),
             ex("¿Cuál de los tres números es el mayor?", "El todo", "Es el resultado de juntar."),
             ex("¿Cuántas operaciones tiene una familia?", "4", "Dos sumas y dos restas."),
         ],
@@ -440,7 +440,7 @@ register(
         ],
     },
     context=[arith("Marcos tenía algunas figuritas, regaló 5 y le quedan 8. ¿Cuántas tenía? (__ − 5 = 8)", "8+5", "Antes de regalar tenía más.")],
-    selfcheck=[arith("Completa: 5 + __ = 11.", "11-5", "Uso la resta inversa."), ex("En __ − 2 = 7, ¿falta una suma o una resta?", "Una suma", "7 + 2."), arith("Completa: __ + 3 = 9.", "9-3", "Uso la resta inversa.")],
+    selfcheck=[arith("Completa: 5 + __ = 11.", "11-5", "Uso la resta inversa."), ex("Para completar __ − 2 = 7, ¿te ayuda sumar o restar?", "Sumar", "7 + 2 = 9, y 9 − 2 = 7."), arith("Completa: __ + 3 = 9.", "9-3", "Uso la resta inversa.")],
     open_task=task("Resuelve estos dos: 6 + __ = 14 y __ − 4 = 9. Escribe qué operación usaste en cada uno, el número que falta y la comprobación.", "6 + __ = 14: uso 14 − 6 = 8; compruebo 6 + 8 = 14. __ − 4 = 9: uso 9 + 4 = 13; compruebo 13 − 4 = 9.", ["usa la inversa", "encuentra el número", "comprueba"], ["dos resoluciones", "dos comprobaciones"], ["sumar en vez de restar", "no comprobar"], "Pide explicar por qué una necesita resta y la otra suma."),
     reinforce="Resuelve 5 sumas con un número que falta hasta 12.",
     extend="Inventa tres sumas con un número que falta y deja que otra persona las resuelva.",
@@ -467,7 +467,7 @@ register(
         {"wrong": "Parar a mitad de la unidad.", "why": "No se completa.", "fix": "Termina la unidad antes de parar."},
     ],
     tiers={
-        "recovery": [ex(f"Continúa el patrón: {pat('AB', 6, 4)}.", next_items('AB', 4, 2), "La unidad es A B."), ex(f"Continúa el patrón: {pat('ABB', 6, 4)}.", next_items('ABB', 4, 2), "La unidad es A B B."), ex(f"Continúa el patrón: {pat('AAB', 6, 4)}.", next_items('AAB', 4, 2), "La unidad es A A B.")],
+        "recovery": [ex(f"Continúa el patrón: {pat('AB', 6, 4)}.", next_items('AB', 4, 2), "La unidad es A B."), ex("Continúa el patrón: A B B A B B __ __ __.", "A B B", "La unidad es A B B."), ex("Continúa el patrón: A A B B A A B B __ __ __ __.", "A A B B", "La unidad es A A B B.")],
         "understand": [
             ex("En A B A B, ¿cuál es la unidad?", "A B", "Es lo que se repite."),
             ex("En A A B A A B, ¿cuál es la unidad?", "A A B", "Se repiten tres elementos."),
@@ -514,7 +514,7 @@ register(
         {"wrong": "Terminar el patrón con la unidad incompleta.", "why": "Se corta antes.", "fix": "Completa la unidad."},
     ],
     tiers={
-        "recovery": [ex(f"Continúa con ▲ y ●: {pat('▲●', 6, 4)}.", next_items('▲●', 4, 2), "La unidad es ▲ ●."), ex(f"Continúa con ■ y ●: {pat('■●●', 7, 4)}.", next_items('■●●', 4, 3), "La unidad es ■ ● ●."), ex(f"Continúa con ▲ ■ ●: {pat('▲■●', 6, 3)}.", next_items('▲■●', 3, 3), "La unidad es ▲ ■ ●.")],
+        "recovery": [ex(f"Continúa con ▲ y ●: {pat('▲●', 6, 4)}.", next_items('▲●', 4, 2), "La unidad es ▲ ●."), ex(f"Continúa con ■ y ●: {pat('■●●', 7, 4)}.", next_items('■●●', 4, 3), "La unidad es ■ ● ●."), ex("Continúa el patrón: ▲ ■ ● ▲ ■ ● __ __ __.", "▲ ■ ●", "La unidad es ▲ ■ ●.")],
         "understand": [
             ex("En ▲ ● ▲ ● ▲ ●, ¿cuál es la unidad?", "▲ ●", "Es lo que se repite."),
             ex("En ■ ■ ● ■ ■ ●, ¿cuál es la unidad?", "■ ■ ●", "Tres elementos que se repiten."),
@@ -579,7 +579,7 @@ register(
     },
     context=[ex("Cada día una planta crece 2 cm. El lunes mide 4 cm. ¿Cuánto mide el miércoles?", "8 cm", "4, 6, 8 cm.")],
     selfcheck=[fill(10, 2, 5, (2, 4), "Se suma 2."), ex("En 5, 10, 15, ¿qué sigue?", "20", "La regla es sumar 5."), ex("¿La regla de 1, 4, 7 es sumar 3?", "Sí", "4 − 1 = 3 y 7 − 4 = 3.")],
-    open_task=task("Crea un patrón creciente que empiece en 1 y use la regla «suma 3» hasta pasar de 15. Escribe la lista, comprueba la diferencia entre cada par de vecinos y señala el número más grande menor que 20.", "1, 4, 7, 10, 13, 16, 19. Diferencias: 3 en todos los pares. El mayor menor que 20 es 19.", ["aplica la regla", "comprueba las diferencias", "encuentra el número pedido"], ["lista", "diferencias", "respuesta"], ["cambiar la regla", "no comprobar"], "Pide recorrer la lista con la recta."),
+    open_task=task("Crea un patrón creciente que empiece en 1 y use la regla «suma 3» hasta llegar a 19. Escribe la lista, comprueba la diferencia entre cada par de vecinos y señala el número que está justo antes del 19.", "1, 4, 7, 10, 13, 16, 19. Diferencias: 3 en todos los pares. Justo antes del 19 está el 16.", ["aplica la regla", "comprueba las diferencias", "encuentra el número pedido"], ["lista", "diferencias", "respuesta"], ["cambiar la regla", "no comprobar"], "Pide recorrer la lista con la recta."),
     reinforce="Marca en la tabla del 20 los números de 2 en 2 y de 5 en 5.",
     extend="Descubre qué pasa si combinas dos patrones crecientes (de 2 y de 3) y marca los números que comparten.",
 )
@@ -612,7 +612,7 @@ register(
         ],
         "apply": [fill(18, -3, 6, (3, 4, 5), "Se resta 3."), ex("Escribe 5 números empezando en 20 con la regla «resta 4».", "20, 16, 12, 8, 4", "Se resta 4 cada vez."), fill(19, -2, 5, (2, 3), "Se resta 2.")],
         "reason": [
-            ex("Rocío dice que 10, 8, 5, 4 baja de 2 en 2. ¿Qué error ve?", "De 8 a 5 baja 3", "Debería ser 6."),
+            ex("Rocío dice que 10, 8, 5, 4 baja de 2 en 2. ¿Qué número está mal y cuál debería ir?", "El 5; debería ir el 6", "10, 8, 6, 4 baja de 2 en 2."),
             ex("¿Se puede seguir restando 5 desde 4?", "No", "Desde 4 no se pueden quitar 5: no alcanzan."),
         ],
         "challenge": [
@@ -664,7 +664,7 @@ register(
         ],
         "challenge": [
             ex("Crea un patrón decreciente de 4 números con la regla «resta 5» desde 20.", "20, 15, 10, 5", "Se resta 5 cada vez."),
-            ex("Crea un patrón que combine un color y una figura con unidad de 4 elementos.", "Por ejemplo: rojo ▲, azul ●, rojo ▲, azul ●", "Los colores y las figuras se repiten."),
+            ex("La unidad de un patrón es: rojo ▲, azul ●, verde ■, amarillo ▲. ¿Qué viene después del verde ■?", "Amarillo ▲", "Es el cuarto elemento de la unidad."),
         ],
     },
     context=[ex("Dani quiere un collar con cuentas: roja, azul, azul, roja, azul, azul, ... Si tiene 12 cuentas, ¿cuántas son rojas?", "4", "La unidad roja, azul, azul tiene 1 roja y hay 4 unidades.")],

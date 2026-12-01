@@ -105,7 +105,7 @@ register(
             ex("En una sala hay 3 objetos con bordes rectos y 2 con curvos. ¿Cuántos objetos hay en total?", "5", "3 + 2 = 5."),
         ],
     },
-    context=[arith("En una mochila hay 3 cuadernos (bordes rectos) y 2 pelotitas (bordes curvos). ¿Cuántos objetos hay?", "3+2", "Se juntan los dos grupos.")],
+    context=[ex("En una mochila hay un cuaderno, una regla y una pelota. ¿Cuántos de esos objetos tienen bordes rectos?", "2", "El cuaderno y la regla tienen bordes rectos; la pelota es curva.")],
     selfcheck=[ex("¿El borde de una galleta redonda es recto o curvo?", "Curvo", "El borde va girando todo el tiempo."), ex("¿El borde de una hoja de cuaderno es recto o curvo?", "Recto", "Tiene lados derechos."), ex("¿Qué usas para anotar los resultados?", "Una tabla", "Ordena por tipo.")],
     open_task=task("Recorre tu pieza o tu sala y encuentra 3 objetos con líneas rectas y 3 con líneas curvas. Anótalos en una tabla de dos columnas y cuenta cuántos hay en cada una.", "Rectas: mesa, libro, puerta (3). Curvas: plato, reloj, pelota (3). Total: 6 objetos.", ["3 y 3 objetos", "los ordena en tabla", "cuenta cada columna"], ["tabla", "conteo"], ["poner un objeto en la columna equivocada", "no contar"], "Pide recorrer el borde con el dedo."),
     reinforce="Busca líneas rectas y curvas en las letras de tu nombre.",
@@ -179,7 +179,7 @@ register(
         {"wrong": "Usar sólo curvas para un dibujo con edificios.", "why": "No se analiza la forma.", "fix": "Los edificios necesitan rectas."},
     ],
     tiers={
-        "recovery": [ex("¿Cuántas curvas cerradas tiene la letra «O»?", "1", "Es una sola curva."), ex("¿Cuántas rectas tiene la letra «T» mayúscula?", "2", "Una horizontal y una vertical."), ex("¿Cuántas rectas tiene la letra «L» mayúscula?", "2", "Una vertical y una horizontal.")],
+        "recovery": [ex("¿Cuántas curvas cerradas tiene la letra «O»?", "1", "Es una sola curva."), ex("¿Cuántas rectas tiene la letra «T» mayúscula?", "2", "Una horizontal y una vertical."), ex("¿Cuántas rectas tiene la letra «F» mayúscula?", "3", "Una vertical y dos horizontales.")],
         "understand": [
             ex("¿Qué líneas tiene un sol dibujado con rayos?", "Una curva cerrada y rectas", "Círculo y rayos."),
             ex("¿Qué líneas necesita un árbol simple?", "Rectas para el tronco y curvas para las hojas", "Se combinan rectas y curvas."),
@@ -231,7 +231,7 @@ register(
         "understand": [
             ex("¿Qué es una unidad de tiempo?", "Lo que repito para medir", "Por ejemplo un aplauso."),
             ex("¿Por qué el ritmo del aplauso debe ser parejo?", "Para que cada unidad dure lo mismo", "Así se puede comparar."),
-            ex("¿Cuándo empiezo a contar?", "Cuando empieza el evento", "Así mido toda la duración."),
+            ex("Dejé de contar cuando Ana llevaba un solo brazo dentro del abrigo. ¿Medí bien cuánto tardó en ponérselo?", "No", "Debía contar hasta que terminara de ponérselo."),
         ],
         "apply": [
             ex("Luis tardó 12 aplausos en armar una torre. ¿Cuánto duró?", "12 aplausos", "Se mide en aplausos."),
@@ -294,7 +294,7 @@ register(
             ex("Dos eventos suman 15 aplausos y uno dura 9. ¿Cuánto dura el otro?", "6", "15 − 9 = 6."),
         ],
     },
-    context=[ex("En el recreo, Pedro tardó 14 aplausos en dar una vuelta al patio corriendo y Mari tardó 11. ¿Quién llegó antes y por cuánto?", "Mari; por 3 aplausos", "Menos aplausos es menos tiempo: 14 − 11 = 3.")],
+    context=[ex("En el recreo, Pedro y Mari partieron juntos a dar una vuelta al patio. Pedro tardó 14 aplausos y Mari 11. ¿Quién llegó antes y por cuánto?", "Mari; por 3 aplausos", "Menos aplausos es menos tiempo: 14 − 11 = 3.")],
     selfcheck=[ex("12 aplausos y 9 aplausos, ¿cuál duró menos?", "9 aplausos", "9 es menor."), ex("¿Se comparan aplausos con pulsos?", "No", "Las unidades son distintas."), ex("¿Cuánto más es 10 que 7?", "3", "10 − 7 = 3.")],
     open_task=task("Mide con aplausos cuánto tardas en ponerte un zapato y en ponerte una chaqueta. Anota los dos números, escribe cuál duró más y cuánto más.", "Zapato: 6 aplausos. Chaqueta: 10 aplausos. Duró más la chaqueta, 4 aplausos más.", ["usa la misma unidad", "compara con signo o palabra", "calcula la diferencia"], ["dos mediciones", "diferencia"], ["cambiar de unidad", "no calcular la diferencia"], "Pide repetir la medición."),
     reinforce="Compara con aplausos dos actividades de tu rutina.",
@@ -314,7 +314,7 @@ register(
     vocab=[("ordenar", "poner en fila según un criterio"), ("de menos a más", "del evento más corto al más largo"), ("de más a menos", "del más largo al más corto"), ("más corto", "dura menos"), ("más largo", "dura más")],
     worked=[
         {"title": "Ordenar eventos", "problem": "Ordena de menos a más: lavarse 8, guardar 5, galleta 12, chaqueta 10.", "steps": ["El menor es 5 (guardar).", "Luego 8 (lavarse).", "Luego 10 (chaqueta).", "Último 12 (galleta)."], "answer": "Guardar, lavarse, chaqueta, galleta"},
-        {"title": "El más largo", "problem": "¿Cuál es el más largo del ejemplo anterior?", "steps": ["El que tiene más aplausos.", "Es la galleta con 12."], "answer": "Comer la galleta"},
+        {"title": "El más largo", "problem": "Lavarse dura 8 aplausos, guardar 5, comer una galleta 12 y ponerse la chaqueta 10. ¿Cuál dura más?", "steps": ["El que tiene más aplausos.", "Es la galleta con 12."], "answer": "Comer la galleta"},
     ],
     mistakes=[
         {"wrong": "Ordenar por el nombre del evento en vez de la duración.", "why": "No se mira el número.", "fix": "Ordena por el número de aplausos."},
@@ -337,7 +337,7 @@ register(
             ex("Ana ordenó por nombre alfabético. ¿Sirve para ordenar duraciones?", "No", "Se ordena por el número."),
         ],
         "challenge": [
-            ex("Hay cuatro eventos. Dos duran lo mismo. ¿Cuántas duraciones distintas hay?", "3", "Dos eventos repiten una duración."),
+            ex("Cuatro actividades duran 5, 8, 8 y 10 aplausos. ¿Cuántas duraciones distintas hay?", "3", "Las duraciones son 5, 8 y 10."),
             ex("Tres eventos duran 5, 10 y 15 aplausos. ¿Cuánto dura todo si ocurren uno tras otro?", "30 aplausos", "5 + 10 + 15 = 30."),
         ],
     },
@@ -370,7 +370,7 @@ register(
     tiers={
         "recovery": [ex("¿Qué debe ser igual en una medición justa: la unidad o el color del lápiz?", "La unidad", "Es la condición clave."), ex("¿Qué debe ser igual: el ritmo o el nombre del niño?", "El ritmo", "Sirve para comparar."), ex("¿Debe empezar el conteo al inicio del evento?", "Sí", "Para medirlo entero.")],
         "understand": [
-            ex("¿Cuántas condiciones tiene una medición justa?", "4", "Unidad, ritmo, inicio y final."),
+            ex("Para comparar dos actividades con aplausos de forma justa, ¿qué debe ser igual: el ritmo de los aplausos o el color de la ropa?", "El ritmo de los aplausos", "Con otro ritmo los números no se pueden comparar."),
             ex("¿Es justo comparar una torre de 4 cubos con otra de 8?", "No", "El trabajo no es igual."),
             ex("¿Qué escribo en un plan de medición?", "Evento, unidad, quién cuenta, inicio y final", "Así todos miden igual."),
         ],
@@ -403,7 +403,7 @@ register(
     prior=["Sé qué es una rutina.", "Sé decir primero y luego."],
     explain=[
         "Los eventos ocurren en un orden en el tiempo. Lo primero que pasa es el comienzo; lo último es el final. Para ordenar, usa las palabras antes, durante, después, primero, luego y al final.",
-        "Antes significa que ya ocurrió: antes de ir al colegio, desayuno. Durante significa que ocurre al mismo tiempo: durante la clase, escribimos. Después significa que viene más tarde: después del recreo, volvemos a la sala.",
+        "Antes quiere decir que pasa primero: antes de ir al colegio, desayuno. Durante significa que ocurre al mismo tiempo: durante la clase, escribimos. Después significa que viene más tarde: después del recreo, volvemos a la sala.",
         "Para ordenar una rutina, haz una lista con números: 1, 2, 3. Pregúntate qué sucede primero y qué se necesita para el siguiente paso. Así no te equivocas.",
     ],
     vocab=[("rutina", "lo que hago cada día"), ("antes", "ya ocurrió"), ("después", "ocurre más tarde"), ("durante", "ocurre al mismo tiempo"), ("orden", "primero, segundo, tercero")],
@@ -419,7 +419,7 @@ register(
         "recovery": [ex("¿Qué pasa primero: despertar o desayunar?", "Despertar", "Hay que estar despierto para desayunar."), ex("¿Qué pasa después: almorzar o ir a dormir?", "Ir a dormir", "Dormir ocurre de noche."), ex("¿Qué pasa antes de ir al colegio: desayunar o volver a casa?", "Desayunar", "Volver a casa es después.")],
         "understand": [
             ex("¿Qué significa «después»?", "Más tarde", "Después ocurre más tarde."),
-            ex("¿Qué significa «antes»?", "Ya ocurrió", "Antes pasó primero."),
+            ex("Antes de salir a jugar, me pongo los zapatos. ¿Qué hago primero: ponerme los zapatos o salir a jugar?", "Ponerme los zapatos", "Lo que va antes pasa primero."),
             ex("¿Qué significa «durante»?", "Al mismo tiempo", "Mientras ocurre otra cosa."),
         ],
         "apply": [
@@ -476,7 +476,7 @@ register(
         ],
         "reason": [
             ex("Mateo dice que después del domingo viene el sábado. ¿Qué error comete?", "Viene el lunes", "La semana vuelve a empezar."),
-            ex("¿Por qué lunes a viernes son días de colegio y sábado y domingo no?", "Porque son días de descanso", "Es la organización de la semana escolar."),
+            ex("Hoy es viernes. ¿Mañana es día de colegio o de descanso?", "De descanso", "Después del viernes viene el sábado."),
         ],
         "challenge": [
             ex("Hoy es lunes. ¿Qué día será dentro de 7 días?", "Lunes", "Una semana completa vuelve al mismo día."),
@@ -526,11 +526,11 @@ register(
             ex("¿Por qué conviene una tabla de 12 casillas para el año?", "Porque hay 12 meses", "Una casilla por mes."),
         ],
         "challenge": [
-            ex("Mi cumpleaños es en abril. ¿Cuántos meses faltan desde enero?", "3", "Febrero, marzo y abril."),
-            ex("¿Cuántos meses hay entre marzo y septiembre sin contarlos?", "5", "Abril, mayo, junio, julio y agosto."),
+            ex("¿Cuántos meses hay entre enero y abril, sin contar enero ni abril?", "2", "Febrero y marzo."),
+            ex("¿Cuántos meses hay entre marzo y septiembre, sin contar marzo ni septiembre?", "5", "Abril, mayo, junio, julio y agosto."),
         ],
     },
-    context=[ex("El colegio empieza en marzo y las vacaciones de invierno son en julio. ¿Cuántos meses hay entre marzo y julio sin contarlos?", "3", "Abril, mayo y junio.")],
+    context=[ex("El colegio empieza en marzo y las vacaciones de invierno son en julio. ¿Cuántos meses hay entre los dos, sin contar marzo ni julio?", "3", "Abril, mayo y junio.")],
     selfcheck=[ex("¿Qué mes viene después de septiembre?", month_after("septiembre"), "Es el siguiente."), ex("¿Qué mes viene antes de febrero?", month_after("febrero", -1), "Es el anterior."), ex("¿Cuántas casillas necesita una tabla con todos los meses?", "12", "Una casilla por cada mes.")],
     open_task=task("Dibuja una tabla de 12 casillas con los meses del año en orden. Escribe en cada casilla algo que ocurre ese mes (cumpleaños, fiesta, vacaciones). Marca tu mes de cumpleaños.", "Enero: vacaciones. Febrero: playa. Marzo: inicio de clases... Septiembre: fiestas patrias... Diciembre: Navidad. Mi cumpleaños: abril.", ["12 meses en orden", "una actividad por mes", "marca su cumpleaños"], ["tabla", "marca"], ["saltar un mes", "orden equivocado"], "Pide recitar los meses señalando cada casilla."),
     reinforce="Recita los meses en voz alta señalando un calendario.",
@@ -605,7 +605,7 @@ register(
         {"wrong": "Comparar sin alinear.", "why": "Un extremo puede engañar.", "fix": "Alinea un extremo antes de comparar."},
     ],
     tiers={
-        "recovery": [ex("Un lápiz y una goma: ¿cuál es más largo?", "El lápiz", "El lápiz mide más que la goma."), ex("Una regla de 30 cubitos y un lápiz de 15 cubitos: ¿cuál es más corto?", "El lápiz", "Ese objeto mide menos que el otro."), ex("Un riel de cortina y un botón: ¿cuál es largo?", "El riel", "El riel mide mucho más.")],
+        "recovery": [ex("Una cuchara mide 10 cubitos y un clip mide 3. ¿Cuál es más largo?", "La cuchara", "10 cubitos es más que 3."), ex("Una regla de 30 cubitos y un lápiz de 15 cubitos: ¿cuál es más corto?", "El lápiz", "Ese objeto mide menos que el otro."), ex("Un riel de cortina y un botón: ¿cuál es largo?", "El riel", "El riel mide mucho más.")],
         "understand": [
             ex("¿Qué palabras usamos para hablar de la longitud?", "Largo y corto", "Describen cuánto mide."),
             ex("¿Es un lápiz siempre largo?", "No; depende con qué se compare", "Largo es relativo."),
@@ -659,7 +659,7 @@ register(
             ex("¿Qué significa «igual de largo que»?", "Que miden lo mismo", "Ninguno de los dos sobresale."),
         ],
         "apply": [
-            ex("Un lápiz mide 14 cubitos y una regla 30 cubitos. Escribe la frase de comparación.", "El lápiz es más corto que la regla", "14 es menor que 30."),
+            ex("Un lápiz mide 14 cubitos y una regla 30 cubitos. Completa: el lápiz es más ___ que la regla.", "corto", "14 es menor que 30."),
             ex("Alineas un zapato de 20 cubitos con uno de 18 cubitos. ¿Cuál sobresale?", "El de 20 cubitos", "Es el más largo."),
             ex("Dos cuerdas de 15 cubitos y 15 cubitos. ¿Qué concluyes al alinearlas?", "Son igual de largas", "15 = 15."),
         ],
@@ -699,7 +699,7 @@ register(
         {"wrong": "Invertir el orden.", "why": "No se lee el sentido pedido.", "fix": "Lee si piden del más corto al más largo o al revés."},
     ],
     tiers={
-        "recovery": [ex("Tres cintas miden 10, 25 y 15 cubitos. ¿Cuál es la más corta?", "La de 10 cubitos", "Es la menor."), ex("Las mismas cintas. ¿Cuál es la más larga?", "La de 25 cubitos", "Es la mayor."), ex("Las mismas cintas. ¿Cuál es la del medio?", "La de 15 cubitos", "Ni la más corta ni la más larga.")],
+        "recovery": [ex("Tres cintas miden 10, 25 y 15 cubitos. ¿Cuál es la más corta?", "La de 10 cubitos", "Es la menor."), ex("Tres cintas miden 10, 25 y 15 cubitos. ¿Cuánto mide la más larga?", "25 cubitos", "25 es el mayor."), ex("Tres cintas miden 10, 25 y 15 cubitos. ¿Cuánto mide la del medio?", "15 cubitos", "15 está entre 10 y 25.")],
         "understand": [
             ex("¿Cómo encuentro el orden de tres objetos?", "Comparando de a dos", "Así se llega al orden completo."),
             ex("¿Qué significa «del más corto al más largo»?", "Empezar por el que mide menos", "La longitud va creciendo."),
@@ -738,7 +738,7 @@ register(
     ],
     vocab=[("intermediario", "objeto que sirve para pasar la medida"), ("cinta", "tira que puedo mover y marcar"), ("marcar", "señalar el largo"), ("calzar", "ajustarse justo"), ("fijo", "que no se puede mover")],
     worked=[
-        {"title": "Comparar con una cinta", "problem": "Compara el alto de la puerta con el largo de una mesa.", "steps": ["Mido el alto de la puerta con la cinta y marco el largo.", "Llevo la cinta a la mesa.", "La cinta sobra, entonces la mesa es más corta."], "answer": "La mesa es más corta que la puerta"},
+        {"title": "Comparar con una cinta", "problem": "Marcas en una cinta el alto de la puerta y, al ponerla sobre la mesa, sobra cinta. ¿Cuál es más corto: el alto de la puerta o el largo de la mesa?", "steps": ["Mido el alto de la puerta con la cinta y marco el largo.", "Llevo la cinta a la mesa.", "La cinta sobra, entonces la mesa es más corta."], "answer": "El largo de la mesa"},
         {"title": "Igual de largo", "problem": "La cinta calza justo con ambos objetos.", "steps": ["Calza con el primero.", "Calza con el segundo."], "answer": "Son igual de largos"},
     ],
     mistakes=[

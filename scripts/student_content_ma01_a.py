@@ -99,16 +99,16 @@ register(
             ex("¿Es 8 un número par?", "Sí", "8 se forma con 4 parejas completas."),
         ],
         "apply": [
-            arith("Hay 4 pares de calcetines. ¿Cuántos calcetines hay?", "4*2", "Cuatro parejas de 2 son 8."),
+            ex("Hay 4 pares de calcetines. ¿Cuántos calcetines hay?", "8", "Cuento de 2 en 2: 2, 4, 6, 8.", calc="4*2"),
             ex("Cuenta de 2 en 2 hasta llegar a 14, escribiendo todos los números.", "2, 4, 6, 8, 10, 12, 14", "Siete saltos de 2 llegan a 14."),
-            arith("En una mesa hay 6 niños. Cada uno tiene 2 manos. ¿Cuántas manos hay?", "6*2", "Seis parejas de manos son 12."),
+            ex("En una mesa hay 6 niños. Cada uno tiene 2 manos. ¿Cuántas manos hay?", "12", "Cuento de 2 en 2, una vez por niño: 2, 4, 6, 8, 10, 12.", calc="6*2"),
         ],
         "reason": [
             ex("Marta dice que 2, 4, 5, 8 sigue el salto de 2. ¿Dónde está el error?", "El 5 debe ser 6", "Entre 4 y el siguiente debe haber 2: 4 + 2 = 6."),
             ex("Hay 7 fichas. ¿Puedo formar parejas sin que sobre ninguna?", "No; sobra 1", "3 parejas usan 6 fichas y sobra una."),
         ],
         "challenge": [
-            ex("Cuento de 2 en 2 y llego a 16. ¿Cuántos saltos di?", "8 saltos", "2, 4, 6, 8, 10, 12, 14, 16 son 8 números."),
+            ex("Parto en 0, cuento de 2 en 2 y llego a 16. ¿Cuántos saltos di?", "8 saltos", "2, 4, 6, 8, 10, 12, 14, 16 son 8 números."),
             ex("Si tengo 9 fichas y consigo 1 más, ¿puedo hacer parejas sin que sobre ninguna? Explica.", "Sí, con 10 hay 5 parejas", "9 + 1 = 10 y 10 se forma con 5 parejas."),
         ],
     },
@@ -153,8 +153,8 @@ register(
             ex("¿Cuántos saltos de 10 hacen falta para llegar a 100 desde 0?", "10 saltos", "10, 20, 30, 40, 50, 60, 70, 80, 90, 100."),
         ],
         "apply": [
-            arith("Hay 3 manos. ¿Cuántos dedos hay si cuento de 5 en 5?", "3*5", "Tres saltos de 5 son 15."),
-            arith("Hay 9 paquetes de 10 lápices. ¿Cuántos lápices hay?", "9*10", "Nueve saltos de 10 llegan a 90."),
+            ex("Hay 3 manos. ¿Cuántos dedos hay si cuento de 5 en 5?", "15", "Cuento de 5 en 5: 5, 10, 15.", calc="3*5"),
+            ex("Hay 9 paquetes de 10 lápices. ¿Cuántos lápices hay?", "90", "Cuento de 10 en 10 nueve veces: 10, 20, 30, 40, 50, 60, 70, 80, 90.", calc="9*10"),
             fill(35, 5, 6, (1, 3, 5), "35, 40, 45, 50, 55, 60."),
         ],
         "reason": [
@@ -166,7 +166,7 @@ register(
             ex("Tengo 2 paquetes de 10 palitos y 5 palitos sueltos. ¿Cuántos palitos hay?", "25", "Primero 10, 20 y luego 21, 22, 23, 24, 25."),
         ],
     },
-    context=[arith("En la sala hay 5 niños. Cada niño tiene 10 palitos de helado. ¿Cuántos palitos hay en total?", "5*10", "Cinco paquetes de 10 son 50 palitos.")],
+    context=[ex("En la sala hay 5 niños. Cada niño tiene 10 palitos de helado. ¿Cuántos palitos hay en total?", "50", "Cuento de 10 en 10, una vez por niño: 10, 20, 30, 40, 50.", calc="5*10")],
     selfcheck=[fill(20, 10, 5, (1, 3), "20, 30, 40, 50, 60."), ex("¿Cuántos dedos hay en 2 manos?", "10", "5 + 5 = 10."), ex("¿Qué número sigue: 40, 45, __?", "50", "45 + 5 = 50.")],
     open_task={
         "statement": "En tu tabla del 100, pinta de rojo los números que dices al contar de 10 en 10 y de azul los que dices al contar de 5 en 5 desde 5 hasta 50. Describe qué ves.",
@@ -187,7 +187,7 @@ register(
     prior=["Sé contar de 1, 2, 5 y 10 en 10 hacia adelante.", "Sé qué significa hacia atrás."],
     explain=[
         "Para llegar de un número a otro, primero elige el salto. Si el salto es de 10 y partes en 30, el siguiente es 40. Hacia atrás es lo contrario: desde 30 con salto de 10 vas a 20.",
-        "Puedes empezar en cualquier número, no sólo en 0. Si partes en 27 y cuentas de 1 en 1 llegas a 28, 29, 30. Si cuentas de 10 en 10 llegas a 37, 47, 57. Fíjate en el último número de cada uno: en los saltos de 10 no cambia (siempre termina en 7).",
+        "Puedes empezar en cualquier número, no sólo en 0. Si partes en 27 y cuentas de 1 en 1 llegas a 28, 29, 30. Si cuentas de 10 en 10 llegas a 37, 47, 57. Fíjate en la última cifra de cada número: en los saltos de 10 no cambia (siempre termina en 7).",
         "Con una flecha puedes marcar lo que haces: «+5» avanza cinco, «−5» retrocede cinco. Elige el salto que te lleve a la meta con menos pasos y comprueba que la meta coincida.",
     ],
     vocab=[("hacia adelante", "sumar al contar"), ("hacia atrás", "restar al contar"), ("meta", "el número al que quiero llegar"), ("punto de partida", "el número desde el que empiezo"), ("flecha", "dibujo que muestra un salto en la recta")],
@@ -257,8 +257,8 @@ register(
         "recovery": [ex("¿Cómo se llama el que está al comienzo de la fila?", "Primero (1º)", "El primer lugar es el del comienzo."), ex("¿Qué lugar viene después del primero?", "Segundo (2º)", "Segundo significa el que sigue al primero."), ex("Escribe el ordinal del número 3.", "Tercero (3º)", "3º se lee tercero.")],
         "understand": [
             ex("Fila de izquierda a derecha: sol, luna, estrella, nube, rayo. ¿En qué lugar está la estrella?", "Tercero (3º)", "Sol 1º, luna 2º, estrella 3º."),
-            ex("En la misma fila, ¿qué hay en el quinto lugar?", "El rayo", "Sol 1º, luna 2º, estrella 3º, nube 4º, rayo 5º."),
-            ex("En la misma fila, ¿quién está en el segundo lugar?", "La luna", "La luna está justo después del sol."),
+            ex("Fila de izquierda a derecha: sol, luna, estrella, nube, rayo. ¿Qué hay en el quinto lugar?", "El rayo", "Sol 1º, luna 2º, estrella 3º, nube 4º, rayo 5º."),
+            ex("Fila de izquierda a derecha: sol, luna, estrella, nube, rayo. ¿Qué hay en el segundo lugar?", "La luna", "La luna es la segunda desde la izquierda."),
         ],
         "apply": [
             ex("Fila: Ana, Beto, Carla, Diego. ¿Quién es el tercero?", "Carla", "Ana 1º, Beto 2º, Carla 3º."),
@@ -296,7 +296,7 @@ register(
     explain=[
         "Después del quinto vienen el sexto (6º), el séptimo (7º), el octavo (8º), el noveno (9º) y el décimo (10º). Con ellos puedes ubicar a alguien en una fila de hasta diez lugares.",
         "Los ordinales se escriben con el número y una pequeña «o» arriba: 6º, 7º, 8º, 9º, 10º. Se leen sexto, séptimo, octavo, noveno y décimo. Cuando hablas de una niña o de algo femenino, se dice sexta, séptima, octava, novena, décima (6ª, 7ª…).",
-        "Para encontrar un lugar largo, no cuentes desde cero cada vez: cuenta desde el primero, apoyándote en los que ya sabes. El quinto lleva la mitad de la fila de diez delante; el sexto es el que viene justo después.",
+        "Para encontrar un lugar largo, no cuentes desde cero cada vez: cuenta desde el primero, apoyándote en los que ya sabes. Contando hasta el quinto llevas la mitad de una fila de diez; el sexto es el que viene justo después.",
     ],
     vocab=[("sexto (6º)", "el lugar después del quinto"), ("séptimo (7º)", "el lugar después del sexto"), ("octavo (8º)", "el lugar después del séptimo"), ("noveno (9º)", "el lugar antes del último en una fila de diez"), ("décimo (10º)", "el lugar después del noveno")],
     worked=[
@@ -312,12 +312,12 @@ register(
         "understand": [
             ex("Escribe con el símbolo el octavo lugar.", "8º", "Octavo es 8º."),
             ex("¿Qué número ordinal viene justo antes del décimo?", "Noveno (9º)", "9º está justo antes de 10º."),
-            ex("¿Qué lugar es más adelante: el sexto o el séptimo?", "El séptimo", "7º viene después de 6º."),
+            ex("En una fila, ¿quién está más cerca del comienzo: el sexto o el séptimo?", "El sexto", "El sexto va antes que el séptimo."),
         ],
         "apply": [
             ex("Fila: 🍎 🍌 🍇 🍊 🍓 🍒 🍑 🍋 🍐 🍍. ¿Qué fruta es la sexta?", "🍒 (cereza)", "Manzana 1ª, plátano 2ª, uva 3ª, naranja 4ª, frutilla 5ª, cereza 6ª."),
-            ex("En la misma fila, ¿qué fruta es la décima?", "🍍 (piña)", "La fila tiene diez frutas y la última es la piña."),
-            ex("En la misma fila, ¿qué fruta ocupa el séptimo lugar?", "🍑 (durazno)", "Después de la cereza, la séptima es el durazno."),
+            ex("Fila de izquierda a derecha: 🍎 🍌 🍇 🍊 🍓 🍒 🍑 🍋 🍐 🍍. ¿Qué fruta es la décima?", "🍍 (piña)", "La fila tiene diez frutas y la última es la piña."),
+            ex("Fila de izquierda a derecha: 🍎 🍌 🍇 🍊 🍓 🍒 🍑 🍋 🍐 🍍. ¿Qué fruta ocupa el séptimo lugar?", "🍑 (durazno)", "Después de la cereza, la séptima es el durazno."),
         ],
         "reason": [
             ex("Ema dice que el noveno está después del décimo. ¿Es correcto?", "No", "El noveno está justo antes del décimo."),
@@ -354,7 +354,7 @@ register(
     ],
     vocab=[("antes", "en un lugar anterior"), ("después", "en un lugar posterior"), ("entre", "en medio de dos lugares"), ("justo", "inmediatamente al lado"), ("pista", "dato que ayuda a encontrar un lugar")],
     worked=[
-        {"title": "Antes y después", "problem": "¿Quién está justo antes del sexto y quién justo después?", "steps": ["Antes del 6º está el 5º.", "Después del 6º está el 7º."], "answer": "Quinto y séptimo"},
+        {"title": "Antes y después", "problem": "En una fila de 10 lugares, ¿cuál está justo antes del sexto y cuál justo después?", "steps": ["Antes del 6º está el 5º.", "Después del 6º está el 7º."], "answer": "Quinto y séptimo"},
         {"title": "Entre dos lugares", "problem": "¿Quién está entre el segundo y el cuarto?", "steps": ["El 2º y el 4º están separados por un lugar.", "Ese lugar es el 3º."], "answer": "Tercero (3º)"},
     ],
     mistakes=[
@@ -365,8 +365,8 @@ register(
         "recovery": [ex("¿Qué lugar está justo después del 4º?", "Quinto (5º)", "4º y luego 5º."), ex("¿Qué lugar está justo antes del 7º?", "Sexto (6º)", "6º está antes del 7º."), ex("¿Qué lugar está entre el 1º y el 3º?", "Segundo (2º)", "El 2º queda en medio.")],
         "understand": [
             ex("Fila: perro, gato, pez, ave, vaca. ¿Quién está después del pez?", "El ave", "Pez es 3º, el 4º es el ave."),
-            ex("En la misma fila, ¿quién está antes del gato?", "El perro", "Perro 1º, gato 2º."),
-            ex("En la misma fila, ¿quién está entre el gato y el ave?", "El pez", "Gato 2º, pez 3º, ave 4º."),
+            ex("Fila de izquierda a derecha: perro, gato, pez, ave, vaca. ¿Quién está antes del gato?", "El perro", "Perro 1º, gato 2º."),
+            ex("Fila: perro, gato, pez, ave, vaca. ¿Quién está entre el gato y el ave?", "El pez", "Gato 2º, pez 3º, ave 4º."),
         ],
         "apply": [
             ex("En una fila de 10, ¿qué lugares están entre el 5º y el 8º?", "6º y 7º", "Quedan dos lugares en medio."),

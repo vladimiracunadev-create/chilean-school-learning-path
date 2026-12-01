@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-26 · 1.º básico: 122 correcciones en el cuaderno de Matemática
+
+- Se corrigen 122 piezas de 66 clases de Matemática de 1.º básico: respuestas erróneas o incoherentes, enunciados confusos o sin los datos necesarios, ejercicios que copiaban un ejemplo resuelto, tareas que solo se entendían junto a la anterior y 12 explicaciones de respuesta escritas con multiplicación.
+- La entrada «1° básico: segunda lectura crítica de las 691 clases» (2026-10-30) registra haber corregido, entre otras cosas, la multiplicación: en Matemática seguía presente. Otras asignaturas de 1.º básico usan «×» y no se han revisado.
+- Los casos salieron de una lectura asistida por IA registrada en [learning-path-datasets](https://github.com/vladimiracunadev-create/learning-path-datasets). Se mantienen los ejercicios que repiten lo que enseña la explicación. No cambian objetivos ni clases.
+- Límites: redactado por IA, con dos lecturas ciegas de otros agentes de IA; algunos textos cambiaron después y no tuvieron otra lectura. El mantenedor autorizó aplicarlos, lo que no es una revisión profesional ni cambia el estado editorial.
+
 ## 2026-11-26 · 1.º básico: 13 preguntas y 22 definiciones del cuaderno del estudiante
 
 - Se reescriben 13 preguntas que se respondían copiando, tenían redacción confusa o quedaban adelantadas en el mismo cuaderno, o repetían un ejemplo, en Historia, Geografía y Ciencias Sociales (5), Matemática (3), Lenguaje y Comunicación (2), Música (2) y Tecnología (1).

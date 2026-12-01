@@ -40,7 +40,7 @@ register(
             ex("Convierte «¿Qué te gusta comer?» en una pregunta con opciones.", "Por ejemplo: ¿Qué prefieres: pizza, arroz o ensalada?", "Ahora tiene opciones claras."),
         ],
         "reason": [
-            ex("Ana preguntó «¿Cómo te llamas?» a todo su curso. ¿Sirve para contar?", "No; cada persona tiene un nombre distinto", "Las respuestas no se agrupan."),
+            ex("Ana preguntó «¿Cómo te llamas?» a todo su curso. ¿Es una pregunta con pocas opciones para contar?", "No; hay demasiados nombres distintos", "Hay muchas respuestas posibles y no unas pocas opciones."),
             ex("¿Por qué «¿Te gusta el helado: sí o no?» sirve?", "Porque tiene dos opciones que se pueden contar", "Se agrupan en sí y no."),
         ],
         "challenge": [
@@ -96,7 +96,7 @@ register(
         ],
     },
     context=[ex("En un grupo, 3 niños eligen pelota y 2 eligen cuerda. ¿Cuántos niños respondieron?", "5", "3 + 2 = 5.")],
-    selfcheck=[ex("Pregunté a 7 y tengo 7 respuestas. ¿Está bien?", "Sí", "Las respuestas coinciden con las personas."), ex("¿Cuántos bloques para 5 respuestas?", "5", "Un bloque por respuesta."), ex("¿Qué debo revisar al final?", "Que las respuestas sean igual a las personas", "Para no olvidar ni repetir.")],
+    selfcheck=[ex("Pregunté a 7 y tengo 7 respuestas. ¿Está bien?", "Sí", "Las respuestas coinciden con las personas."), ex("¿Cuántos bloques para 5 respuestas?", "5", "Un bloque por respuesta."), ex("Terminaste de preguntar a tu curso. ¿Cómo revisas que no falte ni sobre ninguna respuesta?", "Cuento las respuestas y los compañeros: deben ser la misma cantidad", "Para no olvidar ni repetir.")],
     open_task=task("Pregunta a cinco personas de tu casa o curso «¿Prefieres perro o gato?». Registra cada respuesta con un bloque (cuadrado de color) y escribe cuántos hay de cada uno y el total.", "Perro: 3 bloques. Gato: 2 bloques. Total: 5 personas y 5 respuestas.", ["5 respuestas", "un bloque por persona", "cuenta cada opción"], ["bloques", "conteo", "total"], ["más o menos de 5", "respuestas repetidas"], "Pide contar los bloques y comparar con las personas."),
     reinforce="Registra con fichas las respuestas de tu familia sobre una pregunta.",
     extend="Haz el mismo registro con otra pregunta y compara los resultados.",
@@ -108,13 +108,13 @@ register(
     use="Aprenderé a pasar los datos de bloques a una tabla de conteo con marcas. Sirve para organizar muchas respuestas con orden.",
     prior=["Sé registrar con bloques.", "Sé contar de 5 en 5."],
     explain=[
-        "Una tabla de conteo tiene una fila por opción y una marca por cada respuesta. Se escribe una raya (|) por cada persona. Después de cuatro rayas, la quinta cruza las cuatro: ||||. Así se cuenta de 5 en 5.",
+        "Una tabla de conteo tiene una fila por opción y una marca por cada respuesta. Se escribe una raya (|) por cada persona. Después de cuatro rayas, la quinta cruza las cuatro, como si las amarrara. Así se cuenta de 5 en 5.",
         "Por ejemplo, 7 respuestas a «perro» se anotan con un grupo de cinco más dos rayas. Al terminar, escribe en otra columna el número total de cada opción. La suma de todos los totales debe ser el número de personas.",
         "La tabla es más ordenada que una lista y es más fácil de contar. Revisa siempre que la suma de totales sea igual al número de personas que respondieron.",
     ],
     vocab=[("tabla de conteo", "tabla con marcas para contar"), ("marca", "una raya por respuesta"), ("grupo de cinco", "cuatro rayas cruzadas por una quinta"), ("total", "cuántas marcas hay en una fila"), ("fila", "línea horizontal de la tabla")],
     worked=[
-        {"title": "Pasar de bloques a marcas", "problem": "Bloques: perro 6, gato 3. Haz la tabla de conteo.", "steps": ["Perro: un grupo de cinco y una raya.", "Gato: tres rayas.", "Totales: 6 y 3."], "answer": "Perro 6, gato 3"},
+        {"title": "Pasar de bloques a marcas", "problem": "Hay 6 bloques para perro y 3 para gato. ¿Qué marcas pones en la tabla de conteo?", "steps": ["Perro: un grupo de cinco y una raya.", "Gato: tres rayas.", "Totales: 6 y 3."], "answer": "Perro: un grupo de cinco rayas y una raya más. Gato: tres rayas."},
         {"title": "Revisar", "problem": "La tabla dice perro 6, gato 3. ¿Cuántas personas respondieron?", "steps": ["Sumo los totales.", "6 + 3 = 9."], "answer": "9 personas"},
     ],
     mistakes=[
@@ -169,7 +169,7 @@ register(
         {"wrong": "Generalizar a todas las personas.", "why": "Se piensa que el grupo representa a todos.", "fix": "Habla sólo del grupo que preguntaste."},
     ],
     tiers={
-        "recovery": [ex("Manzana 7, plátano 4. ¿Cuál es la más elegida?", "La manzana", "7 es mayor que 4."), ex("Perro 8, gato 5. ¿Cuál es la menos elegida?", "El gato", "5 es menor que 8."), ex("Rojo 6, azul 6. ¿Cuál es la más elegida?", "Empatan", "Los totales son iguales.")],
+        "recovery": [ex("Pera 8, uva 3. ¿Cuál es la más elegida?", "La pera", "8 es mayor que 3."), ex("Perro 8, gato 5. ¿Cuál es la menos elegida?", "El gato", "5 es menor que 8."), ex("Rojo 6, azul 6. ¿Cuál es la más elegida?", "Empatan", "Los totales son iguales.")],
         "understand": [
             ex("¿Qué es evidencia?", "Datos que prueban una respuesta", "Los números de la tabla."),
             ex("¿Qué debe tener una respuesta con evidencia?", "Qué es la más elegida y cuánto", "Cita los números."),
@@ -181,7 +181,7 @@ register(
             arith("Totales: pelota 9, cuerda 6, escondida 4. ¿Cuántas personas respondieron?", "9+6+4", "Se suman."),
         ],
         "reason": [
-            ex("Mateo dice que la manzana es la favorita de todos los niños de Chile. ¿Qué error comete?", "Preguntó sólo a su curso", "No puede generalizar."),
+            ex("Sofía preguntó solo a su familia y dice que a todo su barrio le gusta la pera. ¿Qué error comete?", "Dice de todo el barrio lo que solo averiguó en su familia", "No puede generalizar."),
             ex("Dos opciones tienen el mismo total. ¿Qué respondes a «¿cuál es la más elegida?»", "Hay un empate", "No hay una sola más elegida."),
         ],
         "challenge": [
@@ -224,20 +224,20 @@ register(
             ex("¿Qué es una categoría?", "Cada grupo del gráfico", "Por ejemplo, cada fruta."),
         ],
         "apply": [
-            ex("Perro: ● ● ● ● ● ● ● ●. Gato: ● ● ● ●. ¿Cuántos eligieron perro y cuántos gato?", "Perro 8, gato 4", "Se cuentan los símbolos de cada fila."),
-            arith("Perro tiene 8 símbolos y gato 4. ¿Cuántos más eligieron perro?", "8-4", "Diferencia de los símbolos."),
-            arith("Perro tiene 8 símbolos, gato 4 y pez 3. ¿Cuántas personas respondieron en total?", "8+4+3", "Se suman todos."),
+            ex("Cada ● es una persona. Perro: ● ● ● ● ● ● ● ●. Gato: ● ● ● ●. ¿Cuántos eligieron perro y cuántos gato?", "Perro 8, gato 4", "Se cuentan los símbolos de cada fila."),
+            ex("En un pictograma cada símbolo es una persona. Perro tiene 8 símbolos y gato 4. ¿Cuántas personas más eligieron perro?", "4", "Diferencia de los símbolos. Cálculo: 8 − 4 = 4.", calc="8-4"),
+            ex("En un pictograma cada símbolo es una persona. Perro tiene 8 símbolos, gato 4 y pez 3. ¿Cuántas personas respondieron en total?", "15", "Se suman todos. Cálculo: 8 + 4 + 3 = 15.", calc="8+4+3"),
         ],
         "reason": [
             ex("Ana cuenta 5 símbolos en la fila de gato y dice que 5 personas eligieron gato. ¿Qué debe revisar?", "La clave", "Si cada símbolo vale 1, está bien."),
             ex("¿Cómo sé cuál categoría es la más elegida?", "Es la fila con más símbolos", "Más símbolos es más personas."),
         ],
         "challenge": [
-            ex("Hay filas con 6, 3 y 7 símbolos. ¿Cuál es la menos elegida y cuánto se diferencia de la más elegida?", "La de 3; 4 menos que la de 7", "7 − 3 = 4."),
+            ex("En un pictograma cada símbolo es una persona. Perro tiene 6 símbolos, gato 3 y pez 7. ¿Cuál es la menos elegida y cuántas personas menos tiene que la más elegida?", "Gato; 4 personas menos que pez", "7 − 3 = 4."),
             arith("Si la fila de pez crece en 2 símbolos y tenía 3, ¿cuántos tiene ahora?", "3+2", "Se suman 2."),
         ],
     },
-    context=[arith("En el pictograma de «Juegos favoritos», pelota tiene 6 símbolos y cuerda 5. ¿Cuántos niños respondieron en total?", "6+5", "Se suman los símbolos de las dos filas.")],
+    context=[ex("En el pictograma «Juegos favoritos» cada símbolo es un niño. Pelota tiene 6 símbolos y cuerda 5. ¿Cuántos niños respondieron en total?", "11", "Se suman los símbolos de las dos filas. Cálculo: 6 + 5 = 11.", calc="6+5")],
     selfcheck=[ex("Fila: ● ● ● ● ● ●. Clave: ● = 1. ¿Cuánto vale?", "6", "Hay seis símbolos en la fila."), ex("¿Qué fila tiene más: 5 o 7 símbolos?", "La de 7", "7 > 5."), ex("¿Qué leo primero en un pictograma?", "El título y la clave", "Dicen qué muestra y cuánto vale.")],
     open_task=task("Observa este pictograma: Pelota ● ● ● ● ● ●; Cuerda ● ● ● ●; Escondida ● ● ● ●. Clave: ● = 1 niño. Escribe cuántos niños eligieron cada juego, cuál es el más elegido y cuántos niños respondieron.", "Pelota 6, cuerda 4, escondida 4. El más elegido es la pelota. Respondieron 6 + 4 + 4 = 14 niños.", ["cuenta cada fila", "identifica la más elegida", "suma el total"], ["tres números", "frase", "total"], ["no leer la clave", "contar mal"], "Pide tachar cada símbolo al contarlo."),
     reinforce="Lee un pictograma del diario o de un libro y cuenta sus símbolos.",
@@ -271,7 +271,7 @@ register(
             ex("Si dos categorías tienen lo mismo, ¿cuántos más tiene una?", "Cero", "Si hay empate, no hay diferencia."),
         ],
         "apply": [
-            arith("Manzana 9, naranja 5, plátano 6. ¿Cuántos respondieron?", "9+5+6", "Se suman."),
+            ex("Perro 8, gato 7, pez 4. ¿Cuántos respondieron?", "19", "8 + 7 = 15 y 15 + 4 = 19.", calc="8+7+4"),
             arith("Manzana 9, plátano 6. ¿Cuántos más eligieron manzana?", "9-6", "Se resta."),
             arith("Naranja 5, plátano 6. ¿Cuántos menos eligieron naranja?", "6-5", "Se resta."),
         ],
@@ -281,11 +281,11 @@ register(
         ],
         "challenge": [
             ex("Manzana 9, naranja 5, plátano 6. Ordena de la más a la menos elegida.", "Manzana, plátano, naranja", "9 > 6 > 5."),
-            ex("¿Cuántos símbolos debe agregar la naranja para igualar a la manzana?", "4", "9 − 5 = 4."),
+            ex("La pera tiene 8 símbolos y la uva 2. ¿Cuántos símbolos debe agregar la uva para igualar a la pera?", "6", "8 − 2 = 6."),
         ],
     },
     context=[arith("En una fiesta, 8 niños eligen jugo y 5 eligen leche. ¿Cuántos niños más prefieren jugo?", "8-5", "Se resta.")],
-    selfcheck=[arith("A 7 y B 3. ¿Cuántos más tiene A?", "7-3", "Se resta."), arith("A 7 y B 3. ¿Cuántos en total?", "7+3", "Se suma."), ex("¿Cómo respondo?", "Con una frase", "La frase completa muestra que entendí.")],
+    selfcheck=[arith("A 7 y B 3. ¿Cuántos más tiene A?", "7-3", "Se resta."), arith("A 7 y B 3. ¿Cuántos en total?", "7+3", "Se suma."), ex("Después de calcular, ¿cómo comunico mi respuesta?", "Con una frase completa", "La frase completa muestra que entendí.")],
     open_task=task("Con el pictograma Pelota 7, Cuerda 4 y Escondida 6 (cada símbolo es un niño), escribe tres frases: cuántos más eligieron pelota que cuerda, cuántos menos eligieron cuerda que escondida y cuántos niños respondieron en total.", "Pelota tiene 3 más que cuerda (7 − 4). Cuerda tiene 2 menos que escondida (6 − 4). Respondieron 7 + 4 + 6 = 17 niños.", ["tres frases", "usa resta y suma", "resultados correctos"], ["tres frases"], ["sumar en vez de restar", "no escribir frase"], "Pide comprobar con símbolos emparejados."),
     reinforce="Compara dos filas de un pictograma con los dedos.",
     extend="Haz una pregunta nueva sobre el pictograma y respóndela.",
@@ -303,8 +303,8 @@ register(
     ],
     vocab=[("clasificar", "separar por tipo"), ("fila", "línea con los símbolos de un tipo"), ("clave", "dice cuánto vale cada símbolo"), ("título", "nombre del gráfico"), ("comprobar", "revisar que todo coincida")],
     worked=[
-        {"title": "Construir", "problem": "Hay 5 tapas rojas, 3 azules y 4 verdes. Construye el pictograma.", "steps": ["Título: «Tapas por color».", "Rojas: ● ● ● ● ●.", "Azules: ● ● ●.", "Verdes: ● ● ● ●.", "Clave: ● = 1 tapa."], "answer": "Rojas 5, azules 3, verdes 4"},
-        {"title": "Comprobar", "problem": "¿Cuántas tapas hay en total?", "steps": ["5 + 3 + 4.", "5 + 3 = 8; 8 + 4 = 12."], "answer": "12"},
+        {"title": "Construir", "problem": "Hay 5 tapas rojas, 3 azules y 4 verdes. ¿Qué símbolos dibujas en cada fila del pictograma?", "steps": ["Título: «Tapas por color».", "Rojas: ● ● ● ● ●.", "Azules: ● ● ●.", "Verdes: ● ● ● ●.", "Clave: ● = 1 tapa."], "answer": "Rojas ● ● ● ● ●, azules ● ● ●, verdes ● ● ● ● (● = 1 tapa)"},
+        {"title": "Comprobar", "problem": "Un pictograma muestra 5 tapas rojas, 3 azules y 4 verdes. ¿Cuántas tapas hay en total?", "steps": ["5 + 3 + 4.", "5 + 3 = 8; 8 + 4 = 12."], "answer": "12"},
     ],
     mistakes=[
         {"wrong": "Olvidar la clave.", "why": "No se explica qué vale el símbolo.", "fix": "Siempre escribe la clave."},
@@ -350,8 +350,8 @@ register(
     ],
     vocab=[("tabla de datos", "tabla con totales por categoría"), ("traducir", "pasar de números a símbolos"), ("símbolo", "dibujo que representa una cantidad"), ("coincidir", "ser igual"), ("total", "cuántos hay en cada categoría")],
     worked=[
-        {"title": "De la tabla al pictograma", "problem": "Perro 6, gato 4, pez 2. Construye el pictograma.", "steps": ["Título: «Mascotas favoritas».", "Perro: ● ● ● ● ● ●.", "Gato: ● ● ● ●.", "Pez: ● ●.", "Clave: ● = 1 persona."], "answer": "Perro 6, gato 4, pez 2"},
-        {"title": "Comprobar", "problem": "¿Coincide el total del gráfico con la tabla?", "steps": ["6 + 4 + 2 = 12 en el gráfico.", "La tabla suma 12.", "Las respuestas coinciden con las personas."], "answer": "Sí"},
+        {"title": "De la tabla al pictograma", "problem": "La tabla dice perro 6, gato 4 y pez 2. ¿Qué símbolos dibujas en cada fila?", "steps": ["Título: «Mascotas favoritas».", "Perro: ● ● ● ● ● ●.", "Gato: ● ● ● ●.", "Pez: ● ●.", "Clave: ● = 1 persona."], "answer": "Perro ● ● ● ● ● ●, gato ● ● ● ●, pez ● ● (● = 1 persona)"},
+        {"title": "Comprobar", "problem": "La tabla dice perro 6, gato 4 y pez 2, y el pictograma tiene 12 símbolos. ¿Coinciden los totales?", "steps": ["La tabla suma 6 + 4 + 2 = 12.", "El pictograma tiene 12 símbolos.", "Los totales coinciden."], "answer": "Sí"},
     ],
     mistakes=[
         {"wrong": "Dibujar un símbolo distinto en cada fila.", "why": "No se mantiene una clave.", "fix": "Usa el mismo símbolo en todo el gráfico."},
@@ -426,7 +426,7 @@ register(
         ],
     },
     context=[ex("Un curso quiere elegir una excursión: plaza, museo o parque. Si 9 votan plaza, 6 museo y 5 parque, ¿cuál se elige y cuántos votaron?", "La plaza; 20 votaron", "9 + 6 + 5 = 20.")],
-    selfcheck=[ex("¿Cuántos pasos tiene la investigación del cuaderno?", "5", "Preguntar, tabla, pictograma, interpretar y comunicar."), ex("¿Qué debe tener el pictograma?", "Título y clave", "Es lo mínimo."), ex("¿Qué hago al final?", "Comunicar", "Cuento lo que descubrí.")],
+    selfcheck=[ex("En una investigación, ¿qué haces primero: la pregunta o el pictograma?", "La pregunta", "Sin pregunta no hay datos para dibujar."), ex("¿Qué debe tener el pictograma?", "Título y clave", "Es lo mínimo."), ex("¿Qué hago al final?", "Comunicar", "Cuento lo que descubrí.")],
     open_task=task("Haz tu propia investigación: elige una pregunta con tres opciones, pregunta a 10 personas, haz la tabla de conteo, construye el pictograma con título y clave, escribe tres frases de conclusión con números y cuéntaselo a alguien.", "Pregunta: ¿Qué fruta prefieres: manzana, plátano o naranja? Tabla: manzana 5, plátano 3, naranja 2. Pictograma: ●●●●● / ●●● / ●● (● = 1 persona). Conclusiones: La manzana fue la más elegida (5). La naranja tuvo 3 menos. Respondieron 10 personas.", ["cumple los cinco pasos", "pictograma con título y clave", "tres frases con números"], ["tabla", "pictograma", "frases"], ["saltarse un paso", "generalizar"], "Pide presentarlo a otra persona y recoger una pregunta."),
     reinforce="Repite tu investigación con otro grupo de personas y compara.",
     extend="Haz una segunda pregunta y compara los dos pictogramas.",

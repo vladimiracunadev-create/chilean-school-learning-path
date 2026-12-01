@@ -128,8 +128,8 @@ register(
             ex("¿Son equivalentes 5 + 5 y 6 + 3?", "No", "10 y 9 son distintos."),
         ],
         "apply": [
-            ex("Escribe una suma equivalente a 9 + 1.", "8 + 2", "8 + 2 = 10."),
-            ex("Escribe una suma equivalente a 7 + 5.", "6 + 6", "Las dos valen 12."),
+            ex("¿Qué suma vale lo mismo que 9 + 1: 8 + 3 u 8 + 2?", "8 + 2", "9 + 1 = 10 y 8 + 2 = 10."),
+            ex("¿Qué suma vale lo mismo que 7 + 5: 6 + 6 o 6 + 5?", "6 + 6", "7 + 5 = 12 y 6 + 6 = 12."),
             ex("Completa para que sea equivalente: 4 + 6 = 7 + __.", "3", "4 + 6 = 10 y 7 + 3 = 10."),
         ],
         "reason": [
@@ -137,12 +137,12 @@ register(
             ex("Pía dice que 5 + 4 = 4 + 6. ¿Tiene razón?", "No", "9 y 10 son distintos."),
         ],
         "challenge": [
-            ex("Escribe tres sumas equivalentes a 12.", "6 + 6, 7 + 5 y 9 + 3", "Todas valen 12."),
+            ex("¿Cuáles de estas sumas valen 12: 6 + 6, 7 + 4, 9 + 3, 8 + 3?", "6 + 6 y 9 + 3", "Las dos dan 12; las otras dan 11."),
             ex("Completa: 10 + 3 = 8 + __.", "5", "Las dos valen 13."),
         ],
     },
     context=[ex("Sofi tiene 4 manzanas rojas y 6 verdes. Su hermano tiene 7 manzanas amarillas y 3 verdes. ¿Tienen la misma cantidad de manzanas?", "Sí; 4 + 6 = 7 + 3", "Las dos valen 10.")],
-    selfcheck=[ex("¿Son equivalentes 2 + 6 y 4 + 4?", "Sí", "Ambas valen 8."), ex("¿Es equivalente 5 + 5 a 3 + 6?", "No", "10 y 9."), ex("Escribe una suma equivalente a 3 + 3.", "4 + 2", "Ambas valen 6.")],
+    selfcheck=[ex("¿Son equivalentes 2 + 6 y 4 + 4?", "Sí", "Ambas valen 8."), ex("¿Es equivalente 5 + 5 a 3 + 6?", "No", "10 y 9."), ex("¿Qué suma vale lo mismo que 3 + 3: 4 + 2 o 4 + 3?", "4 + 2", "3 + 3 = 6 y 4 + 2 = 6.")],
     open_task=task("Encuentra tres sumas equivalentes a 5 + 4 y comprueba cada una calculando los dos lados. Escribe la igualdad completa.", "5 + 4 = 6 + 3, 5 + 4 = 7 + 2, 5 + 4 = 8 + 1. Todas valen 9.", ["tres sumas distintas", "las tres valen 9", "comprueba los dos lados"], ["tres igualdades", "cálculo"], ["una suma que no vale 9", "repetir sumas"], "Pide verificar con la balanza."),
     reinforce="Usa fichas para comprobar que 3 + 4 y 5 + 2 se equilibran.",
     extend="Busca una suma de tres números equivalente a 3 + 4.",
@@ -164,7 +164,7 @@ register(
         {"title": "Número que falta", "problem": "Completa 5 + __ = 9.", "steps": ["Necesito llegar de 5 a 9.", "9 − 5 = 4.", "Compruebo: 5 + 4 = 9."], "answer": "4"},
     ],
     mistakes=[
-        {"wrong": "Agregar 7 al lado menor.", "why": "No se calcula la diferencia.", "fix": "Calcula 7 − 4 = 3 y agrega sólo 3."},
+        {"wrong": "Con 7 a un lado y 4 al otro, agregar 7 al lado menor.", "why": "No se calcula la diferencia.", "fix": "Calcula 7 − 4 = 3 y agrega sólo 3."},
         {"wrong": "Quitar del lado menor.", "why": "Se empeora el desequilibrio.", "fix": "Se quita al lado que tiene más."},
     ],
     tiers={
@@ -180,7 +180,7 @@ register(
             ex("Izquierda: 12. Derecha: 7. Escribe una manera de equilibrar.", "Agregar 5 a la derecha o quitar 5 de la izquierda", "12 − 7 = 5."),
         ],
         "reason": [
-            ex("Raúl dice que para equilibrar 9 y 4 hay que agregar 9 a la derecha. ¿Qué error comete?", "Debe agregar 5", "9 − 4 = 5."),
+            ex("Un lado tiene 9 y el otro 4. Raúl dice que para equilibrar hay que agregar 9 al lado de 4. ¿Cuántos debe agregar de verdad?", "5", "9 − 4 = 5."),
             ex("¿Hay una sola manera de equilibrar una balanza desequilibrada?", "No; se puede agregar o quitar", "Las dos acciones funcionan."),
         ],
         "challenge": [
@@ -189,7 +189,7 @@ register(
         ],
     },
     context=[ex("En una tienda, un platillo tiene 9 bananas y el otro 6. El vendedor quiere equilibrar sacando bananas. ¿Cuántas debe sacar?", "3", "9 − 3 = 6.")],
-    selfcheck=[ex("Completa: 4 + __ = 10.", "6", "10 − 4 = 6."), ex("Izquierda: 8. Derecha: 5. ¿Cuánto falta?", "3", "8 − 5 = 3."), ex("¿Se puede equilibrar quitando?", "Sí", "Se saca del lado mayor.")],
+    selfcheck=[ex("Completa: 4 + __ = 10.", "6", "10 − 4 = 6."), ex("Izquierda: 8. Derecha: 5. ¿Cuántos faltan a la derecha para igualar?", "3", "8 − 5 = 3."), ex("¿Se puede equilibrar quitando?", "Sí", "Se saca del lado mayor.")],
     open_task=task("Dibuja una balanza con 11 fichas a la izquierda y 5 a la derecha. Escribe la diferencia, y dos formas de recuperar el equilibrio con las operaciones que usas.", "Diferencia: 11 − 5 = 6. Forma 1: agrego 6 a la derecha, 5 + 6 = 11. Forma 2: quito 6 de la izquierda, 11 − 6 = 5.", ["calcula la diferencia", "dos formas", "escribe las operaciones"], ["dibujo", "operaciones"], ["agregar o quitar una cantidad incorrecta", "una sola forma"], "Pide comprobar con fichas."),
     reinforce="Equilibra con fichas balanzas con 7 y 10, 6 y 11, 9 y 4.",
     extend="Equilibra una balanza agregando una parte a un lado y quitando otra del otro.",
@@ -216,7 +216,7 @@ register(
         {"wrong": "Usar «derecha» para el lado donde hay una puerta.", "why": "Se mezcla un lugar con el cuerpo.", "fix": "Derecha e izquierda se refieren a mi cuerpo."},
     ],
     tiers={
-        "recovery": [ex("¿Con cuál mano escribes: derecha o izquierda? Responde para ti.", "Depende de cada persona; la mano que usas se llama así", "La mano con que escribes es una de las dos."), ex("Nombra una parte del cuerpo que tiene lado derecho e izquierdo.", "Por ejemplo, pie, mano, ojo u oreja", "Muchas partes vienen en pares."), ex("Si levantas la mano derecha, ¿levantas la que está del lado de la cinta?", "Sí, si pusiste la cinta en la derecha", "La cinta ayuda a recordar.")],
+        "recovery": [ex("Tienes dos manos. Si una es la derecha, ¿cómo se llama la otra?", "Izquierda", "Las dos manos son la derecha y la izquierda."), ex("Nombra una parte del cuerpo que tiene lado derecho e izquierdo.", "Por ejemplo, pie, mano, ojo u oreja", "Muchas partes vienen en pares."), ex("Si levantas la mano derecha, ¿levantas la que está del lado de la cinta?", "Sí, si pusiste la cinta en la derecha", "La cinta ayuda a recordar.")],
         "understand": [
             ex("¿Cuántas manos tienes: derecha e izquierda?", "Dos", "Una a cada lado."),
             ex("¿Qué lado es el contrario del izquierdo?", "El derecho", "Son los dos lados del cuerpo."),
@@ -263,7 +263,7 @@ register(
         {"wrong": "Confundir la derecha de la mesa con la mía.", "why": "No se aclara desde dónde se mira.", "fix": "Di desde dónde miras."},
     ],
     tiers={
-        "recovery": [ex("Fila de izquierda a derecha: gato, perro, pez. ¿Qué hay a la derecha del gato?", "El perro", "Viene después del gato."), ex("Misma fila. ¿Qué hay a la izquierda del pez?", "El perro", "Viene antes del pez."), ex("Misma fila. ¿Qué está entre el gato y el pez?", "El perro", "Queda en el medio.")],
+        "recovery": [ex("Fila de izquierda a derecha: gato, perro, pez. ¿Qué hay a la derecha del gato?", "El perro", "Viene después del gato."), ex("Fila de izquierda a derecha: gato, perro, pez. ¿Qué hay justo a la izquierda del pez?", "El perro", "El perro está justo antes del pez, a su izquierda."), ex("Fila de izquierda a derecha: gato, perro, pez. ¿Qué está entre el gato y el pez?", "El perro", "Queda en el medio.")],
         "understand": [
             ex("¿Qué necesitas para decir dónde está un objeto?", "Un objeto de referencia y una palabra de posición", "Se compara con otro."),
             ex("¿Qué significa «arriba»?", "Más alto", "Está en un nivel superior."),
@@ -319,7 +319,7 @@ register(
         "apply": [
             ex("Miras hacia arriba. «Avanza 2, gira a la derecha y avanza 3.» ¿Dónde terminas?", "2 cuadrados arriba y 3 a la derecha", "Cada instrucción se hace en orden."),
             ex("Miras hacia arriba. «Gira a la izquierda y avanza 4.» ¿Hacia dónde avanzas?", "Hacia la izquierda", "Giraste a la izquierda."),
-            ex("Escribe una instrucción para ir 3 cuadrados hacia arriba y luego 1 a la derecha.", "Avanza 3, gira a la derecha y avanza 1", "Dirección y cantidad."),
+            ex("Miras hacia arriba en la hoja. Escribe una instrucción para ir 1 cuadrado hacia arriba y luego 4 a la derecha.", "Avanza 1, gira a la derecha y avanza 4", "Dirección y cantidad."),
         ],
         "reason": [
             ex("Luis dice «avanza» sin decir cuánto. ¿Qué problema hay?", "No se sabe cuánto avanzar", "Falta la cantidad."),
@@ -327,7 +327,7 @@ register(
         ],
         "challenge": [
             ex("Miras hacia arriba. «Avanza 1, gira a la derecha, avanza 1, gira a la derecha, avanza 1.» ¿Hacia dónde miras al final?", "Hacia abajo", "Dos giros a la derecha dan media vuelta."),
-            ex("Escribe una instrucción de tres pasos que te lleve del inicio a un cuadrado 2 arriba y 2 a la izquierda.", "Avanza 2, gira a la izquierda y avanza 2", "Dirección y cantidad."),
+            ex("Miras hacia arriba en la hoja. Escribe una instrucción para ir primero 2 cuadrados hacia arriba y después 2 a la izquierda.", "Avanza 2, gira a la izquierda y avanza 2", "Dirección y cantidad."),
         ],
     },
     context=[ex("Una niña está en la puerta mirando hacia la sala. Debe llegar a su silla, que está 3 pasos adelante y luego 1 paso a su derecha. Escribe la instrucción.", "Avanza 3 pasos, gira a la derecha y avanza 1 paso", "Tiene dirección y cantidad.")],
@@ -349,7 +349,7 @@ register(
     ],
     vocab=[("plano", "dibujo de un lugar visto desde arriba"), ("fila", "línea horizontal de cuadrados"), ("columna", "línea vertical de cuadrados"), ("cuadrado", "casilla del plano"), ("ubicación", "lugar donde está algo")],
     worked=[
-        {"title": "Leer un plano", "problem": "En un plano, la mesa está en la fila 2, columna 3. ¿Cómo la encuentras?", "steps": ["Parto en la esquina de arriba a la izquierda.", "Cuento 2 filas hacia abajo, y la de arriba es la fila 1.", "Cuento 3 columnas hacia la derecha, y la de la izquierda es la columna 1."], "answer": "Fila 2, columna 3"},
+        {"title": "Leer un plano", "problem": "En un plano, la mesa está en la fila 2, columna 3. ¿Dónde pones el dedo?", "steps": ["Parto en la esquina de arriba a la izquierda.", "Cuento 2 filas hacia abajo, y la de arriba es la fila 1.", "Cuento 3 columnas hacia la derecha, y la de la izquierda es la columna 1."], "answer": "En el cuadro de la segunda fila desde arriba y la tercera columna desde la izquierda"},
         {"title": "Describir una posición", "problem": "La silla está en la fila 2, columna 4. ¿Dónde está respecto de la mesa (fila 2, columna 3)?", "steps": ["Están en la misma fila.", "La silla está una columna más a la derecha.", "Está a la derecha de la mesa."], "answer": "A la derecha de la mesa"},
     ],
     mistakes=[
@@ -378,7 +378,7 @@ register(
         ],
     },
     context=[ex("En un plano de una sala, el escritorio de la profesora está en la fila 1, columna 3. Tu puesto está en la fila 3, columna 3. ¿Cuántas filas hay entre su escritorio y tu puesto?", "1", "Entre la fila 1 y la fila 3 está la fila 2.")],
-    selfcheck=[ex("Objeto en fila 1, columna 2. ¿En qué fila está?", "En la primera fila, la de más arriba", "Es la fila 1."), ex("¿Qué indica la columna?", "Qué columna es, contando desde la izquierda", "Se cuenta desde la izquierda."), ex("¿Se puede dibujar un plano de la mesa?", "Sí", "Es una vista desde arriba.")],
+    selfcheck=[ex("Objeto en fila 1, columna 2. ¿En qué fila está?", "En la primera fila, la de más arriba", "Es la fila 1."), ex("En un plano, ¿las columnas van de arriba abajo o de un lado al otro?", "De arriba abajo", "La columna va de arriba abajo; la fila va de un lado al otro."), ex("¿Se puede dibujar un plano de la mesa?", "Sí", "Es una vista desde arriba.")],
     open_task=task("Dibuja un plano de 3 filas por 3 columnas. Pon un libro en la fila 1, columna 1, un lápiz en la fila 2, columna 3 y una goma en la fila 3, columna 2. Escribe una frase que describa dónde está la goma respecto del lápiz.", "La goma está en la fila 3, columna 2: una fila más abajo y una columna a la izquierda del lápiz.", ["ubica los tres objetos", "usa filas y columnas", "describe una posición relativa"], ["plano", "frase"], ["invertir fila y columna", "ubicar mal un objeto"], "Pide señalar con el dedo cada ubicación."),
     reinforce="Juega a la batalla naval simple con un plano de 3 por 3.",
     extend="Dibuja un plano de tu pieza y escribe tres ubicaciones.",
@@ -408,7 +408,7 @@ register(
         "recovery": [ex("¿Cuántos lados tiene un triángulo?", "3", "Por eso se llama así."), ex("¿Cuántos lados tiene un cuadrado?", "4", "Y los 4 son iguales."), ex("¿Qué figura no tiene esquinas?", "El círculo", "El círculo es redondo, sin lados rectos.")],
         "understand": [
             ex("¿En qué se parecen el cuadrado y el rectángulo?", "Los dos tienen 4 lados y 4 esquinas", "Se diferencian por el largo de los lados."),
-            ex("¿En qué se diferencian?", "El cuadrado tiene los 4 lados iguales; el rectángulo no", "Es lo que los distingue."),
+            ex("Un cuadrado y un rectángulo alargado tienen 4 lados. ¿En cuál son iguales los 4 lados?", "En el cuadrado", "El rectángulo alargado tiene dos lados más largos."),
             ex("¿Qué figura tiene una moneda de frente?", "Círculo", "Es redonda, sin lados."),
         ],
         "apply": [
@@ -452,14 +452,14 @@ register(
         {"wrong": "Decir que la caja rueda.", "why": "No se prueba.", "fix": "La caja tiene caras planas y no rueda."},
     ],
     tiers={
-        "recovery": [ex("¿Rueda una pelota?", "Sí", "Es toda curva."), ex("¿Rueda un dado?", "No", "Tiene caras planas."), ex("¿Se apila un dado sobre otro?", "Sí", "Tiene caras planas.")],
+        "recovery": [ex("¿Rueda una naranja?", "Sí", "Es redonda por todos lados."), ex("¿Rueda un dado?", "No", "Tiene caras planas."), ex("¿Se apila un dado sobre otro?", "Sí", "Tiene caras planas.")],
         "understand": [
             ex("¿Qué necesita un cuerpo para rodar?", "Una parte curva", "Las caras planas no ruedan."),
-            ex("¿Qué necesita un cuerpo para apilarse?", "Una cara plana", "Se apoya y sostiene."),
+            ex("¿Qué le ayuda a una caja a quedar firme cuando la apilas?", "Sus caras planas", "Se apoya y sostiene."),
             ex("¿Cuál cuerpo rueda y se apila (según cómo se ponga)?", "El cilindro", "Rueda de lado y se apila parado."),
         ],
         "apply": [
-            ex("Clasifica: pelota. ¿Rueda? ¿Se apila?", "Rueda; no se apila bien", "La pelota es toda curva."),
+            ex("Clasifica: caja de leche. ¿Rueda? ¿Se apila?", "No rueda; se apila", "La caja tiene caras planas."),
             ex("Clasifica: caja de zapatos. ¿Rueda? ¿Se apila?", "No rueda; se apila", "La caja tiene todas sus caras planas."),
             ex("Clasifica: tarro de conserva. ¿Rueda? ¿Se apila?", "Rueda de lado; se apila parado", "Es un cilindro: lado curvo y tapas planas."),
         ],
@@ -520,7 +520,7 @@ register(
         ],
     },
     context=[ex("Una profesora estampa con una caja de cartón, un tarro y un dado. ¿Qué figuras salen?", "Rectángulo, círculo y cuadrado", "Cada cuerpo deja la figura de su cara.")],
-    selfcheck=[ex("¿Qué figura deja un dado?", "Cuadrado", "Sus caras son cuadradas."), ex("¿Qué figura deja un tarro de pie?", "Círculo", "La tapa es redonda."), ex("¿Qué cuerpo no deja figuras planas?", "La esfera", "No tiene caras planas.")],
+    selfcheck=[ex("¿Qué figura deja la cara grande de una caja de zapatos?", "Rectángulo", "Esa cara es un rectángulo."), ex("¿Qué figura deja un tarro de pie?", "Círculo", "La tapa es redonda."), ex("¿Qué cuerpo no deja figuras planas?", "La esfera", "No tiene caras planas.")],
     open_task=task("Con tinta o lápiz suave, apoya sobre una hoja un dado, una caja y un tarro. Marca la huella de cada uno, escribe el nombre del cuerpo y de la figura, y cuántos lados tiene la figura.", "Dado: cuadrado, 4 lados. Caja: rectángulo, 4 lados. Tarro: círculo, 0 lados.", ["tres huellas", "nombra el cuerpo y la figura", "cuenta los lados"], ["huellas", "tabla"], ["confundir figura con cuerpo", "contar mal lados"], "Pide predecir la figura antes de estampar."),
     reinforce="Estampa con otros objetos de tu casa y clasifica las huellas.",
     extend="Busca un cuerpo que deje dos figuras distintas según la cara con que lo apoyes.",
@@ -539,7 +539,7 @@ register(
     vocab=[("clasificar", "agrupar según una característica"), ("criterio", "la regla para agrupar"), ("construir", "armar algo juntando piezas"), ("característica", "algo que describe una forma"), ("grupo", "conjunto de formas con algo en común")],
     worked=[
         {"title": "Clasificar figuras", "problem": "Clasifica por lados: círculo, triángulo, cuadrado, rectángulo.", "steps": ["Sin lados: círculo.", "3 lados: triángulo.", "4 lados: cuadrado y rectángulo."], "answer": "0 lados: círculo; 3 lados: triángulo; 4 lados: cuadrado y rectángulo"},
-        {"title": "Construir", "problem": "Describe un cohete con cilindro y cono.", "steps": ["El cuerpo es un cilindro.", "La punta es un cono.", "Las ventanas son círculos."], "answer": "Un cilindro, un cono y círculos"},
+        {"title": "Construir", "problem": "Describe un cohete con cilindro y cono.", "steps": ["El cuerpo es un cilindro.", "La punta es un cono.", "Las ventanas son círculos."], "answer": "Un cilindro para el cuerpo y un cono para la punta"},
     ],
     mistakes=[
         {"wrong": "Clasificar sin un criterio claro.", "why": "Se agrupa al azar.", "fix": "Elige una característica y revisa que todos la cumplan."},
@@ -554,7 +554,7 @@ register(
         ],
         "apply": [
             ex("Clasifica por rueda/no rueda: pelota, caja, tarro, dado.", "Ruedan: pelota y tarro. No ruedan: caja y dado", "Los curvos ruedan."),
-            ex("Clasifica por lados: triángulo, círculo, rectángulo, cuadrado.", "0: círculo; 3: triángulo; 4: rectángulo y cuadrado", "Se cuentan los lados."),
+            ex("Dibujo el borde de una hoja (un rectángulo), de una tapa (un círculo) y de un cartel (un triángulo). ¿Cuántos lados tiene cada figura?", "El rectángulo 4, el círculo ninguno y el triángulo 3", "Se cuentan los lados de cada figura."),
             ex("Dibuja una casa con un cuadrado y un triángulo.", "Un cuadrado para las paredes y un triángulo para el techo", "Cada figura cumple una función."),
         ],
         "reason": [
@@ -567,7 +567,7 @@ register(
         ],
     },
     context=[ex("Una tienda quiere guardar balones, cajas y latas. Para que nada ruede, ¿qué debe poner en estantes con tope?", "Balones y latas", "Son cuerpos con partes curvas.")],
-    selfcheck=[ex("¿Qué criterio agrupa círculo aparte del cuadrado?", "El número de lados", "Cero y cuatro."), ex("¿Se puede construir con cubos y conos?", "Sí", "Sirven como piezas."), ex("¿Es una esfera una figura plana?", "No", "Es un cuerpo.")],
+    selfcheck=[ex("¿Cuántos lados rectos tiene el círculo y cuántos el cuadrado?", "El círculo ninguno y el cuadrado 4", "Cero y cuatro."), ex("¿Se puede construir con cubos y conos?", "Sí", "Sirven como piezas."), ex("¿Es una esfera una figura plana?", "No", "Es un cuerpo.")],
     open_task=task("Elige cinco formas: círculo, triángulo, cuadrado, pelota y caja. Clasifícalas en dos grupos con un criterio que tú elijas. Escribe el criterio y los dos grupos, y comprueba que todos cumplen.", "Criterio: «tiene bordes rectos». Sí: triángulo, cuadrado, caja. No: círculo, pelota. Comprobé uno por uno.", ["elige un criterio claro", "forma dos grupos", "comprueba cada una"], ["criterio", "dos grupos", "comprobación"], ["criterio ambiguo", "una forma en el grupo equivocado"], "Pide explicar por qué cada forma va en su grupo."),
     reinforce="Arma una torre con tres cuerpos y nombra cada uno.",
     extend="Inventa otro criterio para clasificar las mismas formas y compara los grupos.",
