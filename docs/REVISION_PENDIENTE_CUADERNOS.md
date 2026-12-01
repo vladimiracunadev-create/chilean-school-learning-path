@@ -343,3 +343,15 @@ Estado: planes docentes generados por el proyecto desde los programas de estudio
 - Nada de lo anterior fue revisado por una persona profesional ni contrastado con el Currículum Nacional más allá del sitio oficial.
 <!-- /EPJA:rev2 -->
 
+<!-- REL:rev -->
+## Religión (optativa, Fase D)
+
+Estado: dosificación y cuadernos escritos con redacción propia a partir de los programas de las autoridades religiosas; autor y lector independiente asistidos por IA. **Nada está aprobado ni revisado por una autoridad religiosa ni por una persona.**
+
+- **Autoridad religiosa (obligatorio antes del aula):** fidelidad doctrinal, elección de pasajes, tono y adecuación a la edad.
+- **Docente:** verificación de cada referencia bíblica en la Biblia que use el establecimiento, y la alternativa para quien no cursa Religión.
+- **Derechos:** los PDF de origen están en sitios de las instituciones religiosas; el decreto que declara el programa evangélico no se verificó en una fuente oficial del Estado.
+- **Religión Católica · 1.º básico:** ver su [guía](religion/1-basico-religion-catolica.md).
+- **Religión Evangélica · 1.º básico:** ver su [guía](religion/1-basico-religion-evangelica.md).
+
+<!-- /REL:rev -->

@@ -191,3 +191,30 @@ Ciencias Naturales de Media Nivel 1 suma 98 clases y no 96: el programa declara 
 Límites: escrito por IA y leído por otra instancia de IA, sin revisión humana profesional ni contraste con el Currículum Nacional más allá de lo leído en el sitio oficial; sin audio, video, calculadora real, experimentos ni materiales físicos; los textos de salud, dinero y trámites son lectura de ejemplos con datos inventados, sin consejo clínico, legal ni financiero; la hora pedagógica del programa no coincide con el bloque de 90 minutos del proyecto.
 <!-- /EPJA:cierre -->
 
+<!-- REL:avance -->
+## Fase D · Religión (optativa)
+
+Fuentes y lógica en [RELIGION_INVENTARIO.md](RELIGION_INVENTARIO.md). Índice: [Religión](religion/README.md).
+
+| Nivel | Asignatura | Objetivos | Clases totales | Cuaderno escrito | Pendientes | % |
+|---|---|---:|---:|---:|---:|---:|
+| 1.º básico | Religión Católica | 5 | 30 | 30 | 0 | 100 % |
+| 1.º básico | Religión Evangélica | 6 | 39 | 39 | 0 | 100 % |
+
+| Nivel de la fase | Clases (estimadas salvo lo publicado) | Con cuaderno | % |
+|---|---:|---:|---:|
+| 1.º básico | 69 | 69 | 100,0 % |
+| 2.º básico | 65 | 0 | 0,0 % |
+| 3.º básico | 71 | 0 | 0,0 % |
+| 4.º básico | 64 | 0 | 0,0 % |
+| 5.º básico | 75 | 0 | 0,0 % |
+| 6.º básico | 70 | 0 | 0,0 % |
+| 7.º básico | 72 | 0 | 0,0 % |
+| 8.º básico | 70 | 0 | 0,0 % |
+| 1.º medio | 36 | 0 | 0,0 % |
+| 2.º medio | 36 | 0 | 0,0 % |
+| 3.º medio | 36 | 0 | 0,0 % |
+| 4.º medio | 36 | 0 | 0,0 % |
+| **Fase D** | **700** | **69** | **9,9 %** |
+
+<!-- /REL:avance -->

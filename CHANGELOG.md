@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-01 · Fase D (Religión): 1.º básico (69 clases de Religión Católica y Evangélica)
+
+- Se publica Religión, asignatura optativa, en cursos propios (`religion-<nivel>`, cobertura `religion-optativa`) que no alteran las cifras de los niveles comunes ni entran en sus PDF. Religión Católica de 1.º básico: 30 clases en 5 objetivos. Religión Evangélica de 1.º básico: 39 clases en 6 objetivos. Catálogo: 19.051 registros (14.895 clases y 4.156 integradas) y 4.163 OA y unidades.
+- Fuentes: programa católico de la Conferencia Episcopal (2020) y programa evangélico de CONAEV (2017), publicados en sitios de las instituciones religiosas; redacción propia, referencias bíblicas sin reproducir traducciones.
+- Límites: escrito y leído por IA; sin aprobación ni revisión de la autoridad religiosa y sin revisión humana, ambas requeridas antes del aula. Avance de la fase: 69 de 700 clases estimadas. Detalle en [docs/RELIGION_INVENTARIO.md](docs/RELIGION_INVENTARIO.md).
+
 ## 2026-11-26 · 1.º básico: 122 correcciones en el cuaderno de Matemática
 
 - Se corrigen 122 piezas de 66 clases de Matemática de 1.º básico: respuestas erróneas o incoherentes, enunciados confusos o sin los datos necesarios, ejercicios que copiaban un ejemplo resuelto, tareas que solo se entendían junto a la anterior y 12 explicaciones de respuesta escritas con multiplicación.

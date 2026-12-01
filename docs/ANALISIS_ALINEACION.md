@@ -2459,3 +2459,22 @@ Los 67 OA con código «3y4» (339 clases) comparten cuaderno con 3.º medio; lo
 | FG-ECIU-4M-OAC-08 | 1 | Precisar conceptos y derechos: Principios éticos, virtudes p | 88 % | 78 % | 25.1 | respuesta «depende» en ejercicio cerrado |
 | FG-LELI-4M-OAC-02 | 1 | Situar corpus, género y propósito: Interpretaciones múltiple | 90 % | 89 % | 20.8 | — |
 | FG-LELI-4M-OAC-01 | 1 | Situar corpus, género y propósito: Interpretación comparada  | 92 % | 100 % | 21.0 | — |
+
+## Religión (optativa) · 1.º básico
+
+Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 50 %, o explicación con oraciones de más de 16 palabras en promedio, o respuestas «depende» en ejercicios cerrados.
+
+### Resumen por asignatura
+
+| Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
+|---|---:|---:|---:|
+| religion-catolica | 30 | 64 % | 0 |
+| religion-evangelica | 39 | 41 % | 1 |
+
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 1.º básico):** 1 de 69.
+
+### Clases marcadas de Religión (optativa) · 1.º básico
+
+| OA | Clase | Título planificado | Cobertura OA | Cobertura título | Oración media | Señales |
+|---|---:|---|---:|---:|---:|---|
+| REL-EVA-1B-OAR-03 | 3 | La tierra donde vivió Jesús | 26 % | 33 % | 7.3 | — |

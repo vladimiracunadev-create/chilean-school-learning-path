@@ -4,7 +4,7 @@ Este panel cuenta únicamente clases que publican un **cuaderno del estudiante**
 
 Se informa por separado la **validación automática** (estructura, cantidad, verificación aritmética de las respuestas calculables, ejercicios repetidos y plantillas dominantes) y la **revisión profesional**. Ninguna clase de este panel tiene revisión disciplinar humana documentada: el estado de revisión es *pendiente*.
 
-**Resumen:** 14590 de 14.826 clases desarrolladas tienen cuaderno del estudiante (98,4 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
+**Resumen:** 14659 de 14.895 clases desarrolladas tienen cuaderno del estudiante (98,4 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
 
 ## Cobertura por nivel
 
@@ -32,6 +32,18 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | EPJA básica N2 | 480 | 480 | 0 | completo | 0 | 8.160 | 960 | pendiente |
 | EPJA media N1 | 674 | 674 | 0 | completo | 0 | 11.458 | 1.348 | pendiente |
 | EPJA media N2 | 288 | 288 | 0 | completo | 0 | 4.896 | 576 | pendiente |
+| Religión 1.º básico | 69 | 69 | 0 | completo | 0 | 1.173 | 138 | pendiente |
+| Religión 2.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Religión 3.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Religión 4.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Religión 5.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Religión 6.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Religión 7.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Religión 8.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Religión 1.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Religión 2.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Religión 3.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Religión 4.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
 
 ## Objetivos con cuaderno
 
@@ -2450,6 +2462,17 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | 2.º medio | orientacion | OR2M OA 08 | 5 | 5 | 85 | 10 |
 | 2.º medio | orientacion | OR2M OA 09 | 4 | 4 | 68 | 8 |
 | 2.º medio | orientacion | OR2M OA 10 | 6 | 6 | 102 | 12 |
+| Religión 1.º básico | religion-catolica | REL-CAT-1B-OAR-01 | 6 | 6 | 102 | 12 |
+| Religión 1.º básico | religion-catolica | REL-CAT-1B-OAR-02 | 6 | 6 | 102 | 12 |
+| Religión 1.º básico | religion-catolica | REL-CAT-1B-OAR-03 | 6 | 6 | 102 | 12 |
+| Religión 1.º básico | religion-catolica | REL-CAT-1B-OAR-04 | 6 | 6 | 102 | 12 |
+| Religión 1.º básico | religion-catolica | REL-CAT-1B-OAR-05 | 6 | 6 | 102 | 12 |
+| Religión 1.º básico | religion-evangelica | REL-EVA-1B-OAR-00 | 5 | 5 | 85 | 10 |
+| Religión 1.º básico | religion-evangelica | REL-EVA-1B-OAR-01 | 7 | 7 | 119 | 14 |
+| Religión 1.º básico | religion-evangelica | REL-EVA-1B-OAR-02 | 3 | 3 | 51 | 6 |
+| Religión 1.º básico | religion-evangelica | REL-EVA-1B-OAR-03 | 9 | 9 | 153 | 18 |
+| Religión 1.º básico | religion-evangelica | REL-EVA-1B-OAR-04 | 8 | 8 | 136 | 16 |
+| Religión 1.º básico | religion-evangelica | REL-EVA-1B-OAR-05 | 7 | 7 | 119 | 14 |
 | 1.º básico | tecnologia | TE01 OA 01 | 5 | 5 | 85 | 10 |
 | 1.º básico | tecnologia | TE01 OA 02 | 4 | 4 | 68 | 8 |
 | 1.º básico | tecnologia | TE01 OA 03 | 4 | 4 | 68 | 11 |

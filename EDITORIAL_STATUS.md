@@ -4,13 +4,13 @@ Fecha de corte: **2026-10-02**. Los conteos provienen de `curriculum/catalog.jso
 
 | Estado | Clases | Significado |
 |---|---:|---|
-| Inventariada | 18.982 | OA, nivel, asignatura, eje y fuente oficial identificados |
-| Secuenciada | 18.982 | posición, fase y duración propuestas dentro del OA |
+| Inventariada | 19.051 | OA, nivel, asignatura, eje y fuente oficial identificados |
+| Secuenciada | 19.051 | posición, fase y duración propuestas dentro del OA |
 | Borrador | 0 | no quedan borradores |
-| Desarrollada | 14.826 | contenido disciplinar específico validado contra el contrato estructural |
+| Desarrollada | 14.895 | contenido disciplinar específico validado contra el contrato estructural |
 | Integrada | 4.156 | habilidades o actitudes incorporadas dentro de las clases de contenido |
 | Revisada | 0 | control pedagógico, disciplinar, documental y técnico humano |
-| Publicada | 18.982 | Markdown y HTML accesibles, enlazados y verificados automáticamente |
+| Publicada | 19.051 | Markdown y HTML accesibles, enlazados y verificados automáticamente |
 
 “Publicada” describe disponibilidad técnica; no sustituye “desarrollada” ni “revisada”. **Desde 1° básico hasta 4° medio, los doce niveles tienen desarrollo interno completo**. La revisión humana permanece separada y pendiente.
 
@@ -344,13 +344,25 @@ Ciencias Naturales de Media Nivel 1 suma 98 clases y no 96: el programa declara 
 Límites: escrito por IA y leído por otra instancia de IA, sin revisión humana profesional ni contraste con el Currículum Nacional más allá de lo leído en el sitio oficial; sin audio, video, calculadora real, experimentos ni materiales físicos; los textos de salud, dinero y trámites son lectura de ejemplos con datos inventados, sin consejo clínico, legal ni financiero; la hora pedagógica del programa no coincide con el bloque de 90 minutos del proyecto.
 <!-- /EPJA:cierre -->
 
+<!-- REL:estado -->
+## Religión (optativa, Fase D, publicada por niveles)
+
+| Nivel | Asignatura | Objetivos | Clases | Cuaderno escrito |
+|---|---|---:|---:|---:|
+| 1.º básico | Religión Católica | 5 | 30 | 30 |
+| 1.º básico | Religión Evangélica | 6 | 39 | 39 |
+| **Total** | | **11** | **69** | **69** |
+
+Avance de la fase: 69 de 700 clases estimadas (9,9 %). Cursos propios `religion-<nivel>` que no alteran las cifras de los niveles comunes. Escrito por IA y leído por otra instancia de IA; **sin aprobación ni revisión de la autoridad religiosa y sin revisión humana**. Índice en [docs/religion/README.md](docs/religion/README.md) e [inventario](docs/RELIGION_INVENTARIO.md).
+
+<!-- /REL:estado -->
 ## Cobertura publicada
 
-- 12 niveles, desde 1° básico hasta 4° medio, más 27 electivos HC, especialidades técnico-profesionales de 3° y 4° medio y asignaturas de EPJA.
-- 132 asignaturas o denominaciones curriculares (35 de formación general, 27 electivos HC, 53 de formación técnico-profesional contando las menciones como denominaciones propias, y 17 de EPJA).
-- 4.152 Objetivos de Aprendizaje.
+- 12 niveles, desde 1° básico hasta 4° medio, más 27 electivos HC, especialidades técnico-profesionales de 3° y 4° medio, asignaturas de EPJA y cursos optativos de Religión.
+- 134 asignaturas o denominaciones curriculares (35 de formación general, 27 electivos HC, 53 de formación técnico-profesional contando las menciones como denominaciones propias, y 17 de EPJA, más 2 de Religión).
+- 4.163 objetivos: 4.152 OA oficiales y 11 objetivos o unidades de Religión (optativa).
 - 595 vínculos de lectura asociados por MINEDUC.
-- 4.152 páginas HTML de OA con anclas estables para 18.982 registros pedagógicos: 14.826 clases y 4.156 experiencias integradas.
+- 4.163 páginas HTML de OA con anclas estables para 19.051 registros pedagógicos: 14.895 clases y 4.156 experiencias integradas.
 
 ## Próximo gate editorial
 
