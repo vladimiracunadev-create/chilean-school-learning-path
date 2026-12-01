@@ -115,6 +115,82 @@ Cada caso queda anotado en la [guía evangélica](religion/2-basico-religion-eva
 - Referencias ajustadas en la evangélica: «Juan 2:5» se lee como 1 Juan 2:5, «2 Pedro 1:14» como 2 Pedro 1:4 y la victoria de Gedeón está en Jueces 7, no en Jueces 6. El programa atribuye a David salmos que la Biblia presenta de otra autoría. Cada caso queda anotado en la [guía evangélica](religion/4-basico-religion-evangelica.md).
 - Los relatos de Josué, Jueces y David se cuentan sin combates, muertes ni contenido íntimo.
 
+## 5 quinquies. 5.º básico: cifras confirmadas contando en los textos
+
+| Asignatura | Unidades del programa | Objetivos en el catálogo | Clases | Semanas que declara el programa |
+|---|---:|---:|---:|---:|
+| Religión Católica | 4 | 6 OA | 36 | 38 |
+| Religión Evangélica | 6 (unidades 0 a 5) | 6 (una por unidad; 40 objetivos de unidad) | 39 | 40 (suma de sus unidades) |
+| **Total** | | **12** | **75** | |
+
+- El conteo de temas oficiales por unidad da 4 + 5 + 8 + 8 + 7 + 7 = **39**, igual a la estimación previa.
+- En el programa católico, los OA 2 y 5 aparecen en dos unidades; cada OA se publica una vez, con sus 6 clases.
+
+### Referencias y datos de 5.º básico que se ajustaron
+
+Cada caso queda anotado en la [guía evangélica](religion/5-basico-religion-evangelica.md) y requiere confirmación de la autoridad religiosa:
+
+- El tema «Jerusalén es cautiva de Asiria (2 Reyes 17:5-12)» no corresponde: ese pasaje trata de Samaria. La clase se titula sobre la caída de Jerusalén ante Babilonia (2 Reyes 24-25).
+- Las lecturas cristianas de los profetas se atribuyen a la tradición y se señala que el pueblo judío lee esos textos de otra manera.
+- Los relatos sensibles (violencia, sitios, muertes, matrimonios) se omiten o se mencionan sin detalles.
+
+## 5 sexies. 6.º básico: cifras confirmadas contando en los textos
+
+| Asignatura | Unidades del programa | Objetivos en el catálogo | Clases | Semanas que declara el programa |
+|---|---:|---:|---:|---:|
+| Religión Católica | 4 | 6 OA | 36 | 38 |
+| Religión Evangélica | 5 (unidades 0 a 4) | 5 (una por unidad; 34 objetivos de unidad) | 34 | 34 (suma de sus unidades) |
+| **Total** | | **11** | **70** | |
+
+- El conteo de temas oficiales por unidad da 4 + 4 + 4 + 11 + 11 = **34**, igual a la estimación previa.
+- En el programa católico, los OA 3 y 5 aparecen en dos unidades; cada OA se publica una vez, con sus 6 clases.
+
+### Referencias y datos de 6.º básico que se ajustaron
+
+Cada caso queda anotado en la [guía evangélica](religion/6-basico-religion-evangelica.md) y requiere confirmación de la autoridad religiosa:
+
+- Citas con errata o que no sostienen su tema: «Marcos 11-10», «Romano 1:4», «4.12» y «Lucas 5-7»; Isaías 63:1-2 se reemplaza por Isaías 61:1-2 y Colosenses 1:20 se amplía a 1:19-20.
+- No se usa Marcos 16:17-18 por la edad, ni se reproduce el folleto de una organización que el programa sugiere.
+- Un dato usa una fuente externa (Tácito, *Anales* 15.44) y requiere revisión de especialista.
+
+## 5 septies. 7.º básico: cifras confirmadas contando en los textos
+
+| Asignatura | Unidades del programa | Objetivos en el catálogo | Clases | Semanas que declara el programa |
+|---|---:|---:|---:|---:|
+| Religión Católica | 4 | 6 OA | 36 | 38 |
+| Religión Evangélica | 5 (unidades 0 a 4) | 5 (una por unidad; 38 objetivos de unidad) | 36 | 38 (suma de sus unidades) |
+| **Total** | | **11** | **72** | |
+
+- El conteo de temas oficiales por unidad da 4 + 8 + 9 + 11 + 4 = **36**, igual a la estimación previa.
+- En el programa católico, los OA 2 y 5 aparecen en dos unidades; cada OA se publica una vez, con sus 6 clases.
+- El programa católico numera dos veces una actitud «OAA 6» con redacciones distintas; se usa la numeración común a los niveles.
+
+### Referencias y dosificación de 7.º básico que se ajustaron
+
+Cada caso queda anotado en la [guía evangélica](religion/7-basico-religion-evangelica.md) y requiere confirmación de la autoridad religiosa:
+
+- El tercer viaje de Pablo no tiene número propio en el programa y va junto con el segundo.
+- Se ajustaron referencias de Juan 3, Hechos 8, 1 Corintios 5 y 11, Hechos 12, Apocalipsis 2 y Efesios 5.
+- Datos históricos de Tácito y Josefo sin cotejar con los textos; afectividad, sexualidad y autocuidado requieren especialista.
+
+## 5 octies. 8.º básico: cifras confirmadas contando en los textos
+
+| Asignatura | Unidades del programa | Objetivos en el catálogo | Clases | Semanas que declara el programa |
+|---|---:|---:|---:|---:|
+| Religión Católica | 4 | 6 OA | 36 | 38 |
+| Religión Evangélica | 6 (unidades 0 a 5) | 6 (una por unidad; 38 objetivos de unidad) | 35 | 37 (suma de sus unidades) |
+| **Total** | | **12** | **71** | |
+
+- La estimación previa era de unas 70 clases (unas 34 evangélicas). El conteo de temas oficiales por unidad da 4 + 5 + 4 + 11 + 5 + 6 = **35**; los temas «Introducción» cuentan.
+- En el programa católico, los OA 3 y 5 aparecen en dos unidades; cada OA se publica una vez, con sus 6 clases.
+
+### Referencias de 8.º básico que se ajustaron
+
+Cada caso queda anotado en la [guía evangélica](religion/8-basico-religion-evangelica.md) y requiere confirmación de la autoridad religiosa:
+
+- Citas con errata o que no sostienen su tema: Isaías 45:18, Lucas 2:13-17, Joel 2:18 (se usa 2:28), «Juan 2:15-17» (1 Juan 2:15-17), «Mateos 9:13», 2 Samuel 11:2 (se usa 2 Samuel 12) y Marcos 16:15-19 (solo el versículo 15).
+- Pueblos originarios, comparación entre religiones, evolución y cuerpo humano, sacramentos, dones, Trinidad y profecías requieren especialista o autoridad religiosa.
+
 ## 6. Plan de la fase
 
 | Nivel | Religión Católica | Religión Evangélica | Total | Estado |
@@ -123,14 +199,14 @@ Cada caso queda anotado en la [guía evangélica](religion/2-basico-religion-eva
 | 2.º básico | 30 | 38 | 68 | publicado |
 | 3.º básico | 36 | 38 | 74 | publicado |
 | 4.º básico | 36 | 31 | 67 | publicado |
-| 5.º básico | 36 | ≈39 | ≈75 | pendiente |
-| 6.º básico | 36 | ≈34 | ≈70 | pendiente |
-| 7.º básico | 36 | ≈36 | ≈72 | pendiente |
-| 8.º básico | 36 | ≈34 | ≈70 | pendiente |
+| 5.º básico | 36 | 39 | 75 | publicado |
+| 6.º básico | 36 | 34 | 70 | publicado |
+| 7.º básico | 36 | 36 | 72 | publicado |
+| 8.º básico | 36 | 35 | 71 | publicado |
 | 1.º a 4.º medio | 36 cada uno | sin programa obtenido | 144 | pendiente |
-| **Total estimado** | **420** | **≈289** | **≈709** | 278 publicadas |
+| **Total estimado** | **420** | **290** | **710** | 566 publicadas |
 
-Las cifras evangélicas de 5.º a 8.º básico son estimaciones y se confirman contando temas en la sesión de cada nivel.
+Las cifras de 1.º a 8.º básico están contadas en los programas; las de Enseñanza Media son el plan y se confirman al publicarlas.
 
 ## 7. Cómo agregar un nivel
 
