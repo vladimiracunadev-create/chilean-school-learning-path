@@ -2517,3 +2517,55 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 | religion-evangelica | 31 | 39 % | 0 |
 
 **Clases marcadas para lectura prioritaria (Religión (optativa) · 4.º básico):** 0 de 67.
+
+## Religión (optativa) · 5.º básico
+
+Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 50 %, o explicación con oraciones de más de 20 palabras en promedio, o respuestas «depende» en ejercicios cerrados.
+
+### Resumen por asignatura
+
+| Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
+|---|---:|---:|---:|
+| religion-catolica | 36 | 65 % | 0 |
+| religion-evangelica | 39 | 45 % | 0 |
+
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 5.º básico):** 0 de 75.
+
+## Religión (optativa) · 6.º básico
+
+Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 50 %, o explicación con oraciones de más de 20 palabras en promedio, o respuestas «depende» en ejercicios cerrados.
+
+### Resumen por asignatura
+
+| Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
+|---|---:|---:|---:|
+| religion-catolica | 36 | 67 % | 0 |
+| religion-evangelica | 34 | 40 % | 0 |
+
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 6.º básico):** 0 de 70.
+
+## Religión (optativa) · 7.º básico
+
+Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 50 %, o explicación con oraciones de más de 20 palabras en promedio, o respuestas «depende» en ejercicios cerrados.
+
+### Resumen por asignatura
+
+| Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
+|---|---:|---:|---:|
+| religion-catolica | 36 | 66 % | 0 |
+| religion-evangelica | 36 | 44 % | 0 |
+
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 7.º básico):** 0 de 72.
+
+## Religión (optativa) · 8.º básico
+
+Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 50 %, o explicación con oraciones de más de 20 palabras en promedio, o respuestas «depende» en ejercicios cerrados.
+
+### Resumen por asignatura
+
+| Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
+|---|---:|---:|---:|
+| religion-catolica | 36 | 69 % | 0 |
+| religion-evangelica | 35 | 49 % | 0 |
+
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 8.º básico):** 0 de 71.

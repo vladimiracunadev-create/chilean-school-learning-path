@@ -359,5 +359,13 @@ Estado: dosificación y cuadernos escritos con redacción propia a partir de los
 - **Religión Evangélica · 3.º básico:** ver su [guía](religion/3-basico-religion-evangelica.md).
 - **Religión Católica · 4.º básico:** ver su [guía](religion/4-basico-religion-catolica.md).
 - **Religión Evangélica · 4.º básico:** ver su [guía](religion/4-basico-religion-evangelica.md).
+- **Religión Católica · 5.º básico:** ver su [guía](religion/5-basico-religion-catolica.md).
+- **Religión Evangélica · 5.º básico:** ver su [guía](religion/5-basico-religion-evangelica.md).
+- **Religión Católica · 6.º básico:** ver su [guía](religion/6-basico-religion-catolica.md).
+- **Religión Evangélica · 6.º básico:** ver su [guía](religion/6-basico-religion-evangelica.md).
+- **Religión Católica · 7.º básico:** ver su [guía](religion/7-basico-religion-catolica.md).
+- **Religión Evangélica · 7.º básico:** ver su [guía](religion/7-basico-religion-evangelica.md).
+- **Religión Católica · 8.º básico:** ver su [guía](religion/8-basico-religion-catolica.md).
+- **Religión Evangélica · 8.º básico:** ver su [guía](religion/8-basico-religion-evangelica.md).
 
 <!-- /REL:rev -->

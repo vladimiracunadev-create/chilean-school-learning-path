@@ -6,7 +6,7 @@
 
 **1°: 691 desarrolladas + 343 integradas · 2°: 721 + 351 · 3°: 757 + 379 · 4°: 811 + 384 · 5°: 920 + 420 · 6°: 952 + 422 · 7°: 760 + 515 · 8°: 771 + 430 · 1° medio: 753 + 456 · 2° medio: 744 + 456 · 3° medio: 495 desarrolladas · 4° medio: 466 desarrolladas**
 
-> El catálogo reúne **4.195 OA y 19.260 registros pedagógicos**: 15.104 clases disciplinares y 4.156 experiencias de integración transversal que no son clases adicionales. Los doce niveles tienen desarrollo interno completo y permanecen pendientes de revisión humana especializada.
+> El catálogo reúne **4.241 OA y 19.548 registros pedagógicos**: 15.392 clases disciplinares y 4.156 experiencias de integración transversal que no son clases adicionales. Los doce niveles tienen desarrollo interno completo y permanecen pendientes de revisión humana especializada.
 
 ---
 
@@ -288,7 +288,7 @@ Las doce denominaciones curriculares tienen desarrollo interno completo; habilid
 <!-- REL:syl -->
 ### Religión (asignatura optativa)
 
-Religión Católica y Religión Evangélica para 1.º básico, 2.º básico, 3.º básico, 4.º básico: 278 clases en cursos propios, con 278 cuadernos del estudiante. Detalle en el [índice de Religión](religion/README.md).
+Religión Católica y Religión Evangélica para 1.º básico, 2.º básico, 3.º básico, 4.º básico, 5.º básico, 6.º básico, 7.º básico, 8.º básico: 566 clases en cursos propios, con 566 cuadernos del estudiante. Detalle en el [índice de Religión](religion/README.md).
 
 <!-- /REL:syl -->
 <!-- TP:syl -->

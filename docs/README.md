@@ -4,7 +4,7 @@
 
 ## **1° básico a 4° medio completos internamente**
 
-**4.195 OA · 15.104 clases disciplinares · 4.156 experiencias integradas · 19.260 registros pedagógicos · 149 guías · 0 revisiones humanas registradas**
+**4.241 OA · 15.392 clases disciplinares · 4.156 experiencias integradas · 19.548 registros pedagógicos · 149 guías · 0 revisiones humanas registradas**
 
 **1°: 691 + 343 integradas · 2°: 721 + 351 · 3°: 757 + 379 · 4°: 811 + 384 · 5°: 920 + 420 · 6°: 952 + 422 · 7°: 760 + 515 · 8°: 771 + 430**
 
@@ -84,9 +84,9 @@ Aquí puedes responder:
 | Ver la Educación de Personas Jóvenes y Adultas | [Asignaturas EPJA](formacion-epja/README.md) | 17 asignaturas, 1.680 clases; cuaderno del estudiante en 1.680; ver el [inventario de la fase](EPJA_INVENTARIO.md) |
 <!-- /EPJA:fila -->
 <!-- REL:fila -->
-| Ver Religión (optativa) | [Religión](religion/README.md) | 278 clases en 1.º básico, 2.º básico, 3.º básico, 4.º básico; sin revisión de la autoridad religiosa ni humana; ver el [inventario](RELIGION_INVENTARIO.md) |
+| Ver Religión (optativa) | [Religión](religion/README.md) | 566 clases en 1.º básico, 2.º básico, 3.º básico, 4.º básico, 5.º básico, 6.º básico, 7.º básico, 8.º básico; sin revisión de la autoridad religiosa ni humana; ver el [inventario](RELIGION_INVENTARIO.md) |
 <!-- /REL:fila -->
-| Entender Markdown y HTML | [Formatos](FORMATOS.md) | correspondencia de 15.104 clases y 4.156 experiencias integradas |
+| Entender Markdown y HTML | [Formatos](FORMATOS.md) | correspondencia de 15.392 clases y 4.156 experiencias integradas |
 | Entender cómo se versiona y publica | [Flujo de contenido](CONTENT_LIFECYCLE.md) | fuente, versión, changelog, generación, CI, Pages y rollback |
 | Revisar presentación y enlaces | [Estándar Markdown, HTML y PDF](CONTENT_PRESENTATION_STANDARD.md) | jerarquía visual, enlaces por formato y PDF derivados |
 | Reutilizar contenido o código | [Licencias](LICENCIAS.md) | reglas por tipo de obra y atribución |
@@ -170,13 +170,13 @@ flowchart TD
 
 | Estado | Clases | Lectura correcta |
 |---|---:|---|
-| Inventariadas | 19.260 | tienen OA, nivel, asignatura, eje y fuente |
-| Secuenciadas | 19.260 | tienen posición y dosificación |
+| Inventariadas | 19.548 | tienen OA, nivel, asignatura, eje y fuente |
+| Secuenciadas | 19.548 | tienen posición y dosificación |
 | Borradores | 0 | no quedan propuestas pendientes ni plantillas que aparenten desarrollo |
-| Desarrolladas | 15.104 | contienen decisiones disciplinares y contrato pedagógico completo |
+| Desarrolladas | 15.392 | contienen decisiones disciplinares y contrato pedagógico completo |
 | Integradas | 4.156 | habilidades o actitudes incorporadas en clases de contenido |
 | Revisadas | 0 | todavía no existe evidencia humana registrada |
-| Publicadas | 19.260 | tienen Markdown y HTML navegable |
+| Publicadas | 19.548 | tienen Markdown y HTML navegable |
 
 1° básico reúne 691 clases desarrolladas y 343 experiencias integradas; 2°, 721 y 351; 3°, 757 y 379; 4°, 811 y 384; 5°, 920 y 420; 6°, 952 y 422; 7°, 760 y 515; 8°, 771 y 430; 1° medio, 753 y 456; 2° medio, 744 y 456; 3° medio, 495 clases desarrolladas; y 4° medio, 466. La revisión profesional humana permanece pendiente.
 
