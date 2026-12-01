@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-01 · Fase D (Religión): 1.º a 4.º medio (Religión Católica) y cierre de la fase
+
+- Se publica Religión, asignatura optativa, en cursos propios (`religion-<nivel>`, cobertura `religion-optativa`) que no alteran las cifras de los niveles comunes ni entran en sus PDF. Religión Católica de 1.º medio: 36 clases en 6 objetivos. Religión Católica de 2.º medio: 36 clases en 6 objetivos. Religión Católica de 3.º medio: 36 clases en 6 objetivos. Religión Católica de 4.º medio: 36 clases en 6 objetivos. Catálogo: 19.692 registros (15.536 clases y 4.156 integradas) y 4.265 OA y unidades.
+- Fuente: programa católico de la Conferencia Episcopal (2020), publicado en un sitio de la institución religiosa; redacción propia, referencias bíblicas y de documentos sin reproducir sus textos. Enseñanza Media tiene un plan docente propio.
+- Cierre de la fase D: pendiente declarado la Religión Evangélica de Enseñanza Media (sin programa obtenido). Las citas se contrastaron de memoria; las prácticas de otras religiones y de pueblos originarios requieren especialista o la comunidad.
+- Límites: escrito y leído por IA; sin aprobación ni revisión de la autoridad religiosa y sin revisión humana, ambas requeridas antes del aula. Avance de la fase: 710 de 710 clases dosificadas. Detalle en [docs/RELIGION_INVENTARIO.md](docs/RELIGION_INVENTARIO.md).
+
 ## 2026-12-01 · Fase D (Religión): 5.º, 6.º, 7.º y 8.º básico
 
 - Se publica Religión, asignatura optativa, en cursos propios (`religion-<nivel>`, cobertura `religion-optativa`) que no alteran las cifras de los niveles comunes ni entran en sus PDF. Religión Católica de 5.º básico: 36 clases en 6 objetivos. Religión Evangélica de 5.º básico: 39 clases en 6 objetivos. Religión Católica de 6.º básico: 36 clases en 6 objetivos. Religión Evangélica de 6.º básico: 34 clases en 5 objetivos. Religión Católica de 7.º básico: 36 clases en 6 objetivos. Religión Evangélica de 7.º básico: 36 clases en 5 objetivos. Religión Católica de 8.º básico: 36 clases en 6 objetivos. Religión Evangélica de 8.º básico: 35 clases en 6 objetivos. Catálogo: 19.548 registros (15.392 clases y 4.156 integradas) y 4.241 OA y unidades.

@@ -214,6 +214,10 @@ Fuentes y lógica en [RELIGION_INVENTARIO.md](RELIGION_INVENTARIO.md). Índice: 
 | 7.º básico | Religión Evangélica | 5 | 36 | 36 | 0 | 100 % |
 | 8.º básico | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
 | 8.º básico | Religión Evangélica | 6 | 35 | 35 | 0 | 100 % |
+| 1.º medio | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
+| 2.º medio | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
+| 3.º medio | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
+| 4.º medio | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
 
 | Nivel de la fase | Clases (estimadas salvo lo publicado) | Con cuaderno | % |
 |---|---:|---:|---:|
@@ -225,10 +229,10 @@ Fuentes y lógica en [RELIGION_INVENTARIO.md](RELIGION_INVENTARIO.md). Índice: 
 | 6.º básico | 70 | 70 | 100,0 % |
 | 7.º básico | 72 | 72 | 100,0 % |
 | 8.º básico | 71 | 71 | 100,0 % |
-| 1.º medio | 36 | 0 | 0,0 % |
-| 2.º medio | 36 | 0 | 0,0 % |
-| 3.º medio | 36 | 0 | 0,0 % |
-| 4.º medio | 36 | 0 | 0,0 % |
-| **Fase D** | **710** | **566** | **79,7 %** |
+| 1.º medio | 36 | 36 | 100,0 % |
+| 2.º medio | 36 | 36 | 100,0 % |
+| 3.º medio | 36 | 36 | 100,0 % |
+| 4.º medio | 36 | 36 | 100,0 % |
+| **Fase D** | **710** | **710** | **100,0 %** |
 
 <!-- /REL:avance -->

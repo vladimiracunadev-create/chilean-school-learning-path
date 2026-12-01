@@ -2569,3 +2569,51 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 | religion-evangelica | 35 | 49 % | 0 |
 
 **Clases marcadas para lectura prioritaria (Religión (optativa) · 8.º básico):** 0 de 71.
+
+## Religión (optativa) · 1.º medio
+
+Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 50 %, o explicación con oraciones de más de 20 palabras en promedio, o respuestas «depende» en ejercicios cerrados.
+
+### Resumen por asignatura
+
+| Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
+|---|---:|---:|---:|
+| religion-catolica | 36 | 61 % | 0 |
+
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 1.º medio):** 0 de 36.
+
+## Religión (optativa) · 2.º medio
+
+Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 50 %, o explicación con oraciones de más de 20 palabras en promedio, o respuestas «depende» en ejercicios cerrados.
+
+### Resumen por asignatura
+
+| Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
+|---|---:|---:|---:|
+| religion-catolica | 36 | 62 % | 0 |
+
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 2.º medio):** 0 de 36.
+
+## Religión (optativa) · 3.º medio
+
+Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 50 %, o explicación con oraciones de más de 20 palabras en promedio, o respuestas «depende» en ejercicios cerrados.
+
+### Resumen por asignatura
+
+| Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
+|---|---:|---:|---:|
+| religion-catolica | 36 | 63 % | 0 |
+
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 3.º medio):** 0 de 36.
+
+## Religión (optativa) · 4.º medio
+
+Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 50 %, o explicación con oraciones de más de 20 palabras en promedio, o respuestas «depende» en ejercicios cerrados.
+
+### Resumen por asignatura
+
+| Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
+|---|---:|---:|---:|
+| religion-catolica | 36 | 64 % | 0 |
+
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 4.º medio):** 0 de 36.

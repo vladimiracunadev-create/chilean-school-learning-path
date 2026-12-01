@@ -24,9 +24,13 @@ Religión se publica en **cursos propios** (`religion-<nivel>`), separados de lo
 | 7.º básico | Religión Evangélica | 5 | 36 | 36 | [📘 Leer guía](7-basico-religion-evangelica.md) |
 | 8.º básico | Religión Católica | 6 | 36 | 36 | [📘 Leer guía](8-basico-religion-catolica.md) |
 | 8.º básico | Religión Evangélica | 6 | 35 | 35 | [📘 Leer guía](8-basico-religion-evangelica.md) |
-| **Total publicado** | | **89** | **566** | **566** | |
+| 1.º medio | Religión Católica | 6 | 36 | 36 | [📘 Leer guía](1-medio-religion-catolica.md) |
+| 2.º medio | Religión Católica | 6 | 36 | 36 | [📘 Leer guía](2-medio-religion-catolica.md) |
+| 3.º medio | Religión Católica | 6 | 36 | 36 | [📘 Leer guía](3-medio-religion-catolica.md) |
+| 4.º medio | Religión Católica | 6 | 36 | 36 | [📘 Leer guía](4-medio-religion-catolica.md) |
+| **Total publicado** | | **113** | **710** | **710** | |
 
 ## Lo que no cubre
 
-- Los niveles todavía no publicados de la fase (ver el [inventario](../RELIGION_INVENTARIO.md)): publicado 1.º básico, 2.º básico, 3.º básico, 4.º básico, 5.º básico, 6.º básico, 7.º básico, 8.º básico.
+- Religión Evangélica de Enseñanza Media: pendiente, porque no se obtuvo su programa (ver el [inventario](../RELIGION_INVENTARIO.md)).
 - Otros credos con programa aprobado según fuentes secundarias: quedan pendientes porque no se obtuvo su texto.

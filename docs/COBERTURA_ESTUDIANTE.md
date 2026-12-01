@@ -4,7 +4,7 @@ Este panel cuenta únicamente clases que publican un **cuaderno del estudiante**
 
 Se informa por separado la **validación automática** (estructura, cantidad, verificación aritmética de las respuestas calculables, ejercicios repetidos y plantillas dominantes) y la **revisión profesional**. Ninguna clase de este panel tiene revisión disciplinar humana documentada: el estado de revisión es *pendiente*.
 
-**Resumen:** 15156 de 15.392 clases desarrolladas tienen cuaderno del estudiante (98,5 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
+**Resumen:** 15300 de 15.536 clases desarrolladas tienen cuaderno del estudiante (98,5 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
 
 ## Cobertura por nivel
 
@@ -40,10 +40,10 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | Religión 6.º básico | 70 | 70 | 0 | completo | 0 | 1.190 | 140 | pendiente |
 | Religión 7.º básico | 72 | 72 | 0 | completo | 0 | 1.224 | 144 | pendiente |
 | Religión 8.º básico | 71 | 71 | 0 | completo | 0 | 1.207 | 142 | pendiente |
-| Religión 1.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
-| Religión 2.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
-| Religión 3.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
-| Religión 4.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Religión 1.º medio | 36 | 36 | 0 | completo | 0 | 612 | 72 | pendiente |
+| Religión 2.º medio | 36 | 36 | 0 | completo | 0 | 612 | 72 | pendiente |
+| Religión 3.º medio | 36 | 36 | 0 | completo | 0 | 612 | 72 | pendiente |
+| Religión 4.º medio | 36 | 36 | 0 | completo | 0 | 612 | 72 | pendiente |
 
 ## Objetivos con cuaderno
 
@@ -2467,23 +2467,47 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | Religión 1.º básico | religion-catolica | REL-CAT-1B-OAR-03 | 6 | 6 | 102 | 12 |
 | Religión 1.º básico | religion-catolica | REL-CAT-1B-OAR-04 | 6 | 6 | 102 | 12 |
 | Religión 1.º básico | religion-catolica | REL-CAT-1B-OAR-05 | 6 | 6 | 102 | 12 |
+| Religión 1.º medio | religion-catolica | REL-CAT-1M-OAR-01 | 6 | 6 | 102 | 12 |
+| Religión 1.º medio | religion-catolica | REL-CAT-1M-OAR-02 | 6 | 6 | 102 | 12 |
+| Religión 1.º medio | religion-catolica | REL-CAT-1M-OAR-03 | 6 | 6 | 102 | 12 |
+| Religión 1.º medio | religion-catolica | REL-CAT-1M-OAR-04 | 6 | 6 | 102 | 12 |
+| Religión 1.º medio | religion-catolica | REL-CAT-1M-OAR-05 | 6 | 6 | 102 | 12 |
+| Religión 1.º medio | religion-catolica | REL-CAT-1M-OAR-06 | 6 | 6 | 102 | 12 |
 | Religión 2.º básico | religion-catolica | REL-CAT-2B-OAR-01 | 6 | 6 | 102 | 12 |
 | Religión 2.º básico | religion-catolica | REL-CAT-2B-OAR-02 | 6 | 6 | 102 | 12 |
 | Religión 2.º básico | religion-catolica | REL-CAT-2B-OAR-03 | 6 | 6 | 102 | 12 |
 | Religión 2.º básico | religion-catolica | REL-CAT-2B-OAR-04 | 6 | 6 | 102 | 12 |
 | Religión 2.º básico | religion-catolica | REL-CAT-2B-OAR-05 | 6 | 6 | 102 | 12 |
+| Religión 2.º medio | religion-catolica | REL-CAT-2M-OAR-01 | 6 | 6 | 102 | 12 |
+| Religión 2.º medio | religion-catolica | REL-CAT-2M-OAR-02 | 6 | 6 | 102 | 12 |
+| Religión 2.º medio | religion-catolica | REL-CAT-2M-OAR-03 | 6 | 6 | 102 | 12 |
+| Religión 2.º medio | religion-catolica | REL-CAT-2M-OAR-04 | 6 | 6 | 102 | 12 |
+| Religión 2.º medio | religion-catolica | REL-CAT-2M-OAR-05 | 6 | 6 | 102 | 12 |
+| Religión 2.º medio | religion-catolica | REL-CAT-2M-OAR-06 | 6 | 6 | 102 | 12 |
 | Religión 3.º básico | religion-catolica | REL-CAT-3B-OAR-01 | 6 | 6 | 102 | 12 |
 | Religión 3.º básico | religion-catolica | REL-CAT-3B-OAR-02 | 6 | 6 | 102 | 12 |
 | Religión 3.º básico | religion-catolica | REL-CAT-3B-OAR-03 | 6 | 6 | 102 | 12 |
 | Religión 3.º básico | religion-catolica | REL-CAT-3B-OAR-04 | 6 | 6 | 102 | 12 |
 | Religión 3.º básico | religion-catolica | REL-CAT-3B-OAR-05 | 6 | 6 | 102 | 12 |
 | Religión 3.º básico | religion-catolica | REL-CAT-3B-OAR-06 | 6 | 6 | 102 | 12 |
+| Religión 3.º medio | religion-catolica | REL-CAT-3M-OAR-01 | 6 | 6 | 102 | 12 |
+| Religión 3.º medio | religion-catolica | REL-CAT-3M-OAR-02 | 6 | 6 | 102 | 12 |
+| Religión 3.º medio | religion-catolica | REL-CAT-3M-OAR-03 | 6 | 6 | 102 | 12 |
+| Religión 3.º medio | religion-catolica | REL-CAT-3M-OAR-04 | 6 | 6 | 102 | 12 |
+| Religión 3.º medio | religion-catolica | REL-CAT-3M-OAR-05 | 6 | 6 | 102 | 12 |
+| Religión 3.º medio | religion-catolica | REL-CAT-3M-OAR-06 | 6 | 6 | 102 | 12 |
 | Religión 4.º básico | religion-catolica | REL-CAT-4B-OAR-01 | 6 | 6 | 102 | 12 |
 | Religión 4.º básico | religion-catolica | REL-CAT-4B-OAR-02 | 6 | 6 | 102 | 12 |
 | Religión 4.º básico | religion-catolica | REL-CAT-4B-OAR-03 | 6 | 6 | 102 | 12 |
 | Religión 4.º básico | religion-catolica | REL-CAT-4B-OAR-04 | 6 | 6 | 102 | 12 |
 | Religión 4.º básico | religion-catolica | REL-CAT-4B-OAR-05 | 6 | 6 | 102 | 12 |
 | Religión 4.º básico | religion-catolica | REL-CAT-4B-OAR-06 | 6 | 6 | 102 | 12 |
+| Religión 4.º medio | religion-catolica | REL-CAT-4M-OAR-01 | 6 | 6 | 102 | 12 |
+| Religión 4.º medio | religion-catolica | REL-CAT-4M-OAR-02 | 6 | 6 | 102 | 12 |
+| Religión 4.º medio | religion-catolica | REL-CAT-4M-OAR-03 | 6 | 6 | 102 | 12 |
+| Religión 4.º medio | religion-catolica | REL-CAT-4M-OAR-04 | 6 | 6 | 102 | 12 |
+| Religión 4.º medio | religion-catolica | REL-CAT-4M-OAR-05 | 6 | 6 | 102 | 12 |
+| Religión 4.º medio | religion-catolica | REL-CAT-4M-OAR-06 | 6 | 6 | 102 | 12 |
 | Religión 5.º básico | religion-catolica | REL-CAT-5B-OAR-01 | 6 | 6 | 102 | 12 |
 | Religión 5.º básico | religion-catolica | REL-CAT-5B-OAR-02 | 6 | 6 | 102 | 12 |
 | Religión 5.º básico | religion-catolica | REL-CAT-5B-OAR-03 | 6 | 6 | 102 | 12 |

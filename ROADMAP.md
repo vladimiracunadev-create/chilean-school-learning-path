@@ -19,7 +19,7 @@ El desarrollo avanza **nivel por nivel**. Los conteos de esta página describen 
 | 3° medio FG | 98 | 495 | Completo: 495 desarrolladas · 18 denominaciones · 0 pendientes |
 | 4° medio FG | 91 | 466 | Completo: 466 desarrolladas · 17 denominaciones · 0 pendientes |
 
-Total actual: **19.548 propuestas**, **4.241 OA**, **15.392 clases desarrolladas**, **4.156 experiencias integradas**, **0 propuestas pendientes desde 1° básico hasta 4° medio** y **0 clases con revisión humana registrada**.
+Total actual: **19.692 propuestas**, **4.265 OA**, **15.536 clases desarrolladas**, **4.156 experiencias integradas**, **0 propuestas pendientes desde 1° básico hasta 4° medio** y **0 clases con revisión humana registrada**.
 
 ## Capa longitudinal transversal
 
@@ -141,6 +141,6 @@ Un nivel solo se declara desarrollado cuando todas sus clases tienen contenido e
 <!-- REL:road -->
 ## Religión (optativa, Fase D)
 
-Publicado: 1.º básico, 2.º básico, 3.º básico, 4.º básico, 5.º básico, 6.º básico, 7.º básico, 8.º básico (566 de 710 clases estimadas, 79,7 %). Cada nivel siguiente se publica completo, en orden, hasta 4.º medio. Pendiente: otros credos sin texto obtenido y revisión de la autoridad religiosa y humana. Ver [inventario](docs/RELIGION_INVENTARIO.md).
+Publicado: 1.º básico a 4.º medio (710 de 710 clases dosificadas, 100,0 %). Todos los niveles con programa obtenido están publicados. Pendiente: Religión Evangélica de Enseñanza Media y otros credos sin texto obtenido, y revisión de la autoridad religiosa y humana. Ver [inventario](docs/RELIGION_INVENTARIO.md).
 
 <!-- /REL:road -->

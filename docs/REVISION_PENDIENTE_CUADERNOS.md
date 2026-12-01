@@ -367,5 +367,9 @@ Estado: dosificación y cuadernos escritos con redacción propia a partir de los
 - **Religión Evangélica · 7.º básico:** ver su [guía](religion/7-basico-religion-evangelica.md).
 - **Religión Católica · 8.º básico:** ver su [guía](religion/8-basico-religion-catolica.md).
 - **Religión Evangélica · 8.º básico:** ver su [guía](religion/8-basico-religion-evangelica.md).
+- **Religión Católica · 1.º medio:** ver su [guía](religion/1-medio-religion-catolica.md).
+- **Religión Católica · 2.º medio:** ver su [guía](religion/2-medio-religion-catolica.md).
+- **Religión Católica · 3.º medio:** ver su [guía](religion/3-medio-religion-catolica.md).
+- **Religión Católica · 4.º medio:** ver su [guía](religion/4-medio-religion-catolica.md).
 
 <!-- /REL:rev -->
