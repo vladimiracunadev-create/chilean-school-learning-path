@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-01 · Religión: navegación entre clases
+
+- Las clases de Religión siguen una ruta: el orden de las unidades del programa, que ahora recorren «anterior» y «siguiente» también entre objetivos. Cada clase muestra «Clase N de M del curso», la unidad, una barra de avance y, en la católica, las seis etapas del objetivo con la actual resaltada.
+- Cada clase indica con su título qué se hizo antes, qué se hace ahora y qué viene después, y termina con «Clase anterior», «Guía del curso» y «Clase siguiente». Las migas de pan y la barra superior enlazan a la guía del curso y al índice de Religión.
+- El contenido de las clases no cambia; solo su navegación (páginas HTML y fichas Markdown).
+
 ## 2026-12-01 · Fase D (Religión): 1.º a 4.º medio (Religión Católica) y cierre de la fase
 
 - Se publica Religión, asignatura optativa, en cursos propios (`religion-<nivel>`, cobertura `religion-optativa`) que no alteran las cifras de los niveles comunes ni entran en sus PDF. Religión Católica de 1.º medio: 36 clases en 6 objetivos. Religión Católica de 2.º medio: 36 clases en 6 objetivos. Religión Católica de 3.º medio: 36 clases en 6 objetivos. Religión Católica de 4.º medio: 36 clases en 6 objetivos. Catálogo: 19.692 registros (15.536 clases y 4.156 integradas) y 4.265 OA y unidades.

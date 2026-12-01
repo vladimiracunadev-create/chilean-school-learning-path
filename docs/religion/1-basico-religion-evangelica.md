@@ -2,6 +2,8 @@
 
 [⬅️ Índice de Religión](README.md) · [Inventario de la fase](../RELIGION_INVENTARIO.md)
 
+**Religión Evangélica · recorrido:** Primer nivel · [Todos los niveles de Religión Evangélica](credo-evangelica.md) · [2.º básico →](2-basico-religion-evangelica.md)
+
 > **Importante.** La asignatura de Religión es **optativa** (Decreto 924 de 1983 del Ministerio de Educación). Este material **no está aprobado ni revisado por la autoridad religiosa ni por una persona**: antes de usarlo en el aula requiere la revisión de la autoridad religiosa que corresponda y de la persona docente autorizada.
 
 ## De dónde sale

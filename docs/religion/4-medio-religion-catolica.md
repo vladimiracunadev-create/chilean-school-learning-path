@@ -2,6 +2,8 @@
 
 [⬅️ Índice de Religión](README.md) · [Inventario de la fase](../RELIGION_INVENTARIO.md)
 
+**Religión Católica · recorrido:** [← 3.º medio](3-medio-religion-catolica.md) · [Todos los niveles de Religión Católica](credo-catolica.md) · Último nivel
+
 > **Importante.** La asignatura de Religión es **optativa** (Decreto 924 de 1983 del Ministerio de Educación). Este material **no está aprobado ni revisado por la autoridad religiosa ni por una persona**: antes de usarlo en el aula requiere la revisión de la autoridad religiosa que corresponda y de la persona docente autorizada.
 
 ## De dónde sale

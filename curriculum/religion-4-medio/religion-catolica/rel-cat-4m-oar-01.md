@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 4.º medio | Religión Católica | Unidades 3 y 4 del programa católico · OA 1 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/4-medio-religion-catolica.md) · [← OA anterior (REL-CAT-4M-OAR-05)](rel-cat-4m-oar-05.md) · [OA siguiente (REL-CAT-4M-OAR-04) →](rel-cat-4m-oar-04.md)
+[📘 Guía de la asignatura](../../../docs/religion/4-medio-religion-catolica.md) · [← OA anterior (REL-CAT-4M-OAR-03)](rel-cat-4m-oar-03.md) · [OA siguiente (REL-CAT-4M-OAR-02) →](rel-cat-4m-oar-02.md)
 
 ## Qué se debe aprender
 > Según el programa católico: interpretar la colaboración como un llamado propio de la persona, según esta tradición, y reconocer cómo se construye comunión en las relaciones con el entorno, con los demás y con Dios.
@@ -252,7 +252,7 @@ Respuesta: Solo en parte: hubo trabajo coordinado, pero faltó cuidar y escuchar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-4m-oar-05.md#cl-19680) · [Clase siguiente →](#cl-19682)
+[← Última clase del OA anterior](rel-cat-4m-oar-03.md#cl-19662) · [Clase siguiente →](#cl-19682)
 
 ### Clase 2 de 6: La comunión divina como modelo de comunidad {#cl-19682}
 **Estado editorial:** Desarrollada con contenido específico.
@@ -1281,7 +1281,7 @@ Respuesta: Registrando quién propuso, quién participó y qué obstáculos hubo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19685) · [Primera clase del OA siguiente →](rel-cat-4m-oar-04.md#cl-19687)
+[← Clase anterior](#cl-19685) · [Primera clase del OA siguiente →](rel-cat-4m-oar-02.md#cl-19663)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

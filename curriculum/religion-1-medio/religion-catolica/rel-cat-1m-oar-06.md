@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 1.º medio | Religión Católica | Unidad 4 del programa católico · OA 6 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/1-medio-religion-catolica.md) · [← OA anterior (REL-CAT-1M-OAR-05)](rel-cat-1m-oar-05.md)
+[📘 Guía de la asignatura](../../../docs/religion/1-medio-religion-catolica.md) · [← OA anterior (REL-CAT-1M-OAR-04)](rel-cat-1m-oar-04.md)
 
 ## Qué se debe aprender
 > Según el programa católico: evaluar cómo distintas tradiciones religiosas se relacionan con lo sagrado y con su comunidad mediante la oración y sus formas, usando como criterio el respeto y la promoción de la dignidad humana.
@@ -249,7 +249,7 @@ Respuesta: El árbol parece muy valioso para ellos; falta preguntar si lo consid
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-1m-oar-05.md#cl-19578) · [Clase siguiente →](#cl-19580)
+[← Última clase del OA anterior](rel-cat-1m-oar-04.md#cl-19572) · [Clase siguiente →](#cl-19580)
 
 ### Clase 2 de 6: La oración en la tradición cristiana {#cl-19580}
 **Estado editorial:** Desarrollada con contenido específico.

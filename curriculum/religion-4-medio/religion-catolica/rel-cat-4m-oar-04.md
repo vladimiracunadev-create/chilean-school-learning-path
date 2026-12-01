@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 4.º medio | Religión Católica | Unidad 4 del programa católico · OA 4 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/4-medio-religion-catolica.md) · [← OA anterior (REL-CAT-4M-OAR-01)](rel-cat-4m-oar-01.md)
+[📘 Guía de la asignatura](../../../docs/religion/4-medio-religion-catolica.md) · [← OA anterior (REL-CAT-4M-OAR-02)](rel-cat-4m-oar-02.md) · [OA siguiente (REL-CAT-4M-OAR-05) →](rel-cat-4m-oar-05.md)
 
 ## Qué se debe aprender
 > Según el programa católico: distinguir distintas formas de libertad a la luz de textos bíblicos y de la enseñanza de la Iglesia, y juzgar cómo se unen con la responsabilidad, la justicia y una vida personal y social más humana.
@@ -250,7 +250,7 @@ Respuesta: El primero es un consejo; el segundo presiona porque castiga a quien 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-4m-oar-01.md#cl-19686) · [Clase siguiente →](#cl-19688)
+[← Última clase del OA anterior](rel-cat-4m-oar-02.md#cl-19668) · [Clase siguiente →](#cl-19688)
 
 ### Clase 2 de 6: Tres relatos y cartas sobre la libertad {#cl-19688}
 **Estado editorial:** Desarrollada con contenido específico.
@@ -1276,7 +1276,7 @@ Respuesta: Corresponde retirar las fotos, reparar y avisar a un adulto; la liber
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19691)
+[← Clase anterior](#cl-19691) · [Primera clase del OA siguiente →](rel-cat-4m-oar-05.md#cl-19675)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

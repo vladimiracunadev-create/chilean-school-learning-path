@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 8.º básico | Religión Católica | Unidades 1 y 2 del programa católico · OA 5 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/8-basico-religion-catolica.md) · [← OA anterior (REL-CAT-8B-OAR-03)](rel-cat-8b-oar-03.md) · [OA siguiente (REL-CAT-8B-OAR-04) →](rel-cat-8b-oar-04.md)
+[📘 Guía de la asignatura](../../../docs/religion/8-basico-religion-catolica.md) · [← OA anterior (REL-CAT-8B-OAR-03)](rel-cat-8b-oar-03.md) · [OA siguiente (REL-CAT-8B-OAR-01) →](rel-cat-8b-oar-01.md)
 
 ## Qué se debe aprender
 > Según el programa católico: describir expresiones de religiosidad popular, relacionarlas con textos bíblicos y con el crecimiento espiritual, y distinguir los rasgos que, según la tradición católica, muestran una fe auténtica.
@@ -1280,7 +1280,7 @@ Respuesta: Ambos viven la fe en comunidad y con gestos compartidos de alegría
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19488) · [Primera clase del OA siguiente →](rel-cat-8b-oar-04.md#cl-19490)
+[← Clase anterior](#cl-19488) · [Primera clase del OA siguiente →](rel-cat-8b-oar-01.md#cl-19508)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 7.º básico | Religión Católica | Unidades 3 y 4 del programa católico · OA 5 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/7-basico-religion-catolica.md) · [← OA anterior (REL-CAT-7B-OAR-04)](rel-cat-7b-oar-04.md) · [OA siguiente (REL-CAT-7B-OAR-01) →](rel-cat-7b-oar-01.md)
+[📘 Guía de la asignatura](../../../docs/religion/7-basico-religion-catolica.md) · [← OA anterior (REL-CAT-7B-OAR-02)](rel-cat-7b-oar-02.md) · [OA siguiente (REL-CAT-7B-OAR-01) →](rel-cat-7b-oar-01.md)
 
 ## Qué se debe aprender
 > Según el programa católico: interpretar cómo la religiosidad y la fe se relacionan con la vida y pueden humanizarla, mirando el modelo que los evangelios presentan en Jesús y el amor cristiano.
@@ -250,7 +250,7 @@ Respuesta: Se conmovió y lloró por su amigo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-7b-oar-04.md#cl-19429) · [Clase siguiente →](#cl-19431)
+[← Última clase del OA anterior](rel-cat-7b-oar-02.md#cl-19417) · [Clase siguiente →](#cl-19431)
 
 ### Clase 2 de 6: El texto: el amor según Pablo {#cl-19431}
 **Estado editorial:** Desarrollada con contenido específico.

@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 2.º básico | Religión Católica | Unidades 2 y 3 y 4 del programa católico · OA 4 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/2-basico-religion-catolica.md) · [← OA anterior (REL-CAT-2B-OAR-01)](rel-cat-2b-oar-01.md) · [OA siguiente (REL-CAT-2B-OAR-05) →](rel-cat-2b-oar-05.md)
+[📘 Guía de la asignatura](../../../docs/religion/2-basico-religion-catolica.md) · [← OA anterior (REL-CAT-2B-OAR-03)](rel-cat-2b-oar-03.md) · [OA siguiente (REL-CAT-2B-OAR-01) →](rel-cat-2b-oar-01.md)
 
 ## Qué se debe aprender
 > Según el programa católico: descubrir qué significa para la tradición católica ser hijos de Dios y por qué esa idea invita a vivir como hermanos y amigos, unidos por su amor y bondad.
@@ -250,7 +250,7 @@ Respuesta: Decir que no y avisar a un adulto si insiste
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-2b-oar-01.md#cl-19069) · [Clase siguiente →](#cl-19071)
+[← Última clase del OA anterior](rel-cat-2b-oar-03.md#cl-19063) · [Clase siguiente →](#cl-19071)
 
 ### Clase 2 de 6: El relato: el padre y sus dos hijos {#cl-19071}
 **Estado editorial:** Desarrollada con contenido específico.
@@ -1265,7 +1265,7 @@ Respuesta: «Confiar»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19074) · [Primera clase del OA siguiente →](rel-cat-2b-oar-05.md#cl-19076)
+[← Clase anterior](#cl-19074) · [Primera clase del OA siguiente →](rel-cat-2b-oar-01.md#cl-19064)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

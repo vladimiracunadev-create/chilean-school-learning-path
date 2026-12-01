@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 3.º básico | Religión Católica | Unidad 4 del programa católico · OA 1 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/3-basico-religion-catolica.md) · [← OA anterior (REL-CAT-3B-OAR-06)](rel-cat-3b-oar-06.md)
+[📘 Guía de la asignatura](../../../docs/religion/3-basico-religion-catolica.md) · [← OA anterior (REL-CAT-3B-OAR-03)](rel-cat-3b-oar-03.md) · [OA siguiente (REL-CAT-3B-OAR-02) →](rel-cat-3b-oar-02.md)
 
 ## Qué se debe aprender
 > Según el programa católico: dar razones, apoyadas en pasajes bíblicos como los lee la tradición católica y en hechos observables, para comprometerse con el cuidado de la naturaleza e idear campañas sencillas y seguras.
@@ -248,7 +248,7 @@ Respuesta: A las personas del patio, a las aves y al árbol
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-3b-oar-06.md#cl-19149) · [Clase siguiente →](#cl-19151)
+[← Última clase del OA anterior](rel-cat-3b-oar-03.md#cl-19137) · [Clase siguiente →](#cl-19151)
 
 ### Clase 2 de 6: El relato del huerto que hay que cuidar {#cl-19151}
 **Estado editorial:** Desarrollada con contenido específico.
@@ -1264,7 +1264,7 @@ Respuesta: «La tradición católica lee en Génesis 2 una tarea de cuidar, y bo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19154)
+[← Clase anterior](#cl-19154) · [Primera clase del OA siguiente →](rel-cat-3b-oar-02.md#cl-19138)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

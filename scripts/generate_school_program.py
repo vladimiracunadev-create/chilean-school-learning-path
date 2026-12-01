@@ -336,6 +336,108 @@ def hc_neighbor(objs,index,step):
  if 0<=j<len(objs) and objs[j]["course_slug"]==objs[index]["course_slug"] and objs[j]["subject_slug"]==objs[index]["subject_slug"]:return objs[j]
  return None
 
+RELFLOW={}
+def _unit_number(item):
+ m=re.match(r"Unidades? (\d+)",item["axis"]);return int(m.group(1)) if m else 99
+def unit_label(item):
+ m=re.match(r"(Unidades? \d+(?: y \d+)*)",item["axis"]);return m.group(1) if m else item["axis"]
+def religion_flow(objs):
+ """Ruta de cada curso de Religión: el orden de las unidades del programa. Un OA que reaparece en varias unidades se trabaja la primera vez."""
+ groups={}
+ for it in objs:
+  if it["course_order"]>=religion.MIN_ORDER:groups.setdefault((it["course_slug"],it["subject_slug"]),[]).append(it)
+ flow={}
+ for items in groups.values():
+  ordered=sorted(items,key=lambda it:(_unit_number(it),int(re.search(r"(\d+)$",it["oa_code"]).group(1))))
+  total=sum(len(it["codes"]) for it in ordered);start=0
+  for n,it in enumerate(ordered):
+   flow[it["oa_code"]]={"prev":ordered[n-1] if n else None,"next":ordered[n+1] if n+1<len(ordered) else None,"start":start,"total":total,"oa_n":n+1,"oa_total":len(ordered),"ordered":ordered}
+   start+=len(it["codes"])
+ return flow
+def credo_slug(item):return item["subject_slug"].removeprefix("religion-")
+def _level_name(item):return item["course"].replace("Religión (optativa) · ","")
+def write_religion_docs(objs):
+ """Cada religión tiene su página de entrada, su recorrido de niveles y su cuadro en el índice; ninguna depende de otra."""
+ docs=ROOT/"docs"/"religion"
+ programs={v["subject_slug"]:v for v in religion.PROGRAMS.values()}
+ creeds={}
+ for it in objs:
+  if it["course_order"]>=religion.MIN_ORDER:creeds.setdefault(it["subject_slug"],{}).setdefault(it["course_slug"],[]).append(it)
+ def stats(items):
+  classes=sum(len(i["codes"]) for i in items)
+  written=sum(sum(1 for l in (i.get("developed") or {}).get("lessons",[]) if l.get("student")) for i in items)
+  return len(items),classes,written
+ sections=[];grand=[0,0,0]
+ for subject_slug in sorted(creeds,key=lambda k:min(i["course_order"] for c in creeds[k].values() for i in c)):
+  courses=sorted(creeds[subject_slug].values(),key=lambda items:items[0]["course_order"])
+  program=programs[subject_slug];name=program["nombre"];hub=f"credo-{subject_slug.removeprefix('religion-')}.md"
+  rows=[];total=[0,0,0]
+  for items in courses:
+   o,c,w=stats(items);total=[total[0]+o,total[1]+c,total[2]+w]
+   guide=religion.guide_name(items[0]["course_slug"],subject_slug)
+   rows.append(f"| {_level_name(items[0])} | {o} | {c} | {w} | [📘 Leer guía]({guide}.md) |")
+  grand=[grand[0]+total[0],grand[1]+total[1],grand[2]+total[2]]
+  first_level=courses[0][0]
+  first=RELFLOW[first_level["oa_code"]]["ordered"][0]
+  table="| Nivel | Objetivos | Clases | Cuaderno escrito | Guía |\n|---|---:|---:|---:|---|\n"+"\n".join(rows)+f"\n| **Total {name}** | **{total[0]}** | **{total[1]}** | **{total[2]}** | |"
+  levels=f"{_level_name(courses[0][0])} a {_level_name(courses[-1][0])}"
+  sections.append((name,hub,table,levels,total))
+  recorrido=" → ".join(f"[{_level_name(items[0])}]({religion.guide_name(items[0]['course_slug'],subject_slug)}.md)" for items in courses)
+  hub_text=f"""# {name}
+
+[⬅️ Índice de Religión](README.md) · [Inventario de la fase](../RELIGION_INVENTARIO.md)
+
+> **Importante.** La asignatura de Religión es **optativa** (Decreto 924 de 1983 del Ministerio de Educación). Este material **no está aprobado ni revisado por la autoridad religiosa ni por una persona**: antes de usarlo en el aula requiere la revisión de la autoridad religiosa que corresponda y de la persona docente autorizada.
+
+Esta página reúne solo **{name}**: tiene sus propios niveles, su propio recorrido y su propia navegación entre clases, independientes de las demás religiones.
+
+## De dónde sale
+
+- Programa: [{program['documento']}]({program['url']}).
+- Autoridad: {program['autoridad']}.
+- {program['advertencia']}
+
+## Cómo recorrerla
+
+1. Elige el nivel en la tabla o sigue el recorrido: {recorrido}.
+2. Dentro de un nivel las clases van en el orden de las unidades del programa; cada clase indica su posición («Clase N de M del curso»), qué se hizo antes y qué viene después.
+3. Para empezar desde el principio: [primera clase de {_level_name(first_level)}](../../{first['path']}#{first['codes'][0].lower()}).
+
+## Niveles
+
+{table}
+"""
+  (docs/hub).write_text(hub_text,encoding="utf-8")
+  for n,items in enumerate(courses):
+   guide=docs/f"{religion.guide_name(items[0]['course_slug'],subject_slug)}.md"
+   if not guide.exists():continue
+   prev_l=f"[← {_level_name(courses[n-1][0])}]({religion.guide_name(courses[n-1][0]['course_slug'],subject_slug)}.md)" if n else "Primer nivel"
+   next_l=f"[{_level_name(courses[n+1][0])} →]({religion.guide_name(courses[n+1][0]['course_slug'],subject_slug)}.md)" if n+1<len(courses) else "Último nivel"
+   line=f"**{name} · recorrido:** {prev_l} · [Todos los niveles de {name}]({hub}) · {next_l}"
+   lines=[l for l in guide.read_text(encoding="utf-8").split("\n") if not l.startswith("**"+name+" · recorrido:**")]
+   at=next((k for k,l in enumerate(lines) if l.startswith("[⬅️ Índice de Religión]")),2)
+   lines[at+1:at+1]=["",line]
+   guide.write_text("\n".join(lines),encoding="utf-8")
+ readme=docs/"README.md";old=readme.read_text(encoding="utf-8")
+ head=old.split("\n| Nivel |")[0].split("\n## Una religión por vez")[0].rstrip()
+ tail=old[old.index("## Lo que no cubre"):] if "## Lo que no cubre" in old else ""
+ boxes="\n\n".join(f"## {name}\n\n{levels}. Tiene su propia página de entrada y su propia navegación: [Entrar a {name}]({hub}).\n\n{table}" for name,hub,table,levels,total in sections)
+ summary="\n".join(f"| {name} | {total[0]} | {total[1]} | {total[2]} |" for name,hub,table,levels,total in sections)
+ whole=head+"\n\n## Una religión por vez\n\nCada religión está separada de las demás: sus clases se recorren solo entre sí.\n\n| Religión | Objetivos | Clases | Cuaderno escrito |\n|---|---:|---:|---:|\n"+summary+f"\n| **Total publicado** | **{grand[0]}** | **{grand[1]}** | **{grand[2]}** |\n\n"+boxes+"\n\n"+tail
+ readme.write_text(whole,encoding="utf-8")
+def lesson_title(item,i):
+ content=item.get("developed") or item.get("integration") or item.get("draft")
+ return content["lessons"][i]["title"] if content else item["phases"][i][0]
+def route_steps_html(current):
+ items=[]
+ for k,stage in enumerate(religion.STAGES_CAT):
+  attr=' class="is-current" aria-current="step"' if k==current else (' class="is-done"' if k<current else "")
+  items.append(f'<li{attr}><span>{k+1}</span> {html.escape(stage[0])}</li>')
+ return '<ol class="route-steps" aria-label="Las seis etapas de cada objetivo">'+"".join(items)+'</ol>'
+def route_neighbors(item):
+ info=RELFLOW.get(item["oa_code"])
+ return (info["prev"],info["next"]) if info else (None,None)
+
 def page_path(item):
  return f"classes/{item['course_slug']}/{item['subject_slug']}/{slugify(item['oa_code'])}.html"
 
@@ -1760,6 +1862,7 @@ def lesson_page(item, previous_item=None, next_item=None):
  def esc(value): return html.escape(str(value), quote=True)
  def nav_link(other, label):
   if not other:return ""
+  if other["oa_code"] in RELFLOW:return f'<a class="sequence-link" href="../../../{page_path(other)}"><span>{label} · {esc(unit_label(other))}</span><strong>{esc(other["topic"])}</strong></a>'
   return f'<a class="sequence-link" href="../../../{page_path(other)}"><span>{label}</span><strong>{esc(other["oa_code"])}</strong></a>'
  reading_items="".join(
   f'<li><a href="{esc(r["url"])}" rel="noopener">{esc(r["title"])}</a><span>Lectura vinculada por MINEDUC</span></li>'
@@ -1784,8 +1887,31 @@ def lesson_page(item, previous_item=None, next_item=None):
   _same=lambda other:other and other["course_slug"]==item["course_slug"] and other["subject_slug"]==item["subject_slug"]
   _prev=previous_item if _same(previous_item) else None;_next=next_item if _same(next_item) else None
   _codes=item["codes"];_name=lambda other:slugify(other["oa_code"])
+  _rel=RELFLOW.get(item["oa_code"])
+  _guide=f'../../../docs/religion/{esc(religion.guide_name(item["course_slug"],item["subject_slug"]))}.html' if _rel else ""
+  def _cl(other,j):
+   own=other is item or other["oa_code"]==item["oa_code"]
+   return (f'#{esc(other["codes"][j].lower())}' if own else f'{_name(other)}.html#{esc(other["codes"][j].lower())}'),lesson_title(other,j)
   for _n in range(len(sessions)):
    _links=[]
+   if _rel:
+    _before=_cl(item,_n-1) if _n>0 else (_cl(_prev,len(_prev["codes"])-1) if _prev else None)
+    _after=_cl(item,_n+1) if _n+1<len(sessions) else (_cl(_next,0) if _next else None)
+    _g=_rel["start"]+_n+1
+    _arc=""
+    if item["subject_slug"]=="religion-catolica" and len(sessions)==len(religion.STAGES_CAT):
+     _arc=route_steps_html(_n)
+    _around="".join([
+     f'<a class="route-before" href="{_before[0]}"><span>Antes</span><strong>{esc(_before[1])}</strong></a>' if _before else '<span class="route-before is-edge"><span>Antes</span><strong>Inicio del curso</strong></span>',
+     f'<span class="route-now"><span>Ahora</span><strong>{esc(lesson_title(item,_n))}</strong></span>',
+     f'<a class="route-after" href="{_after[0]}"><span>Después</span><strong>{esc(_after[1])}</strong></a>' if _after else f'<a class="route-after is-edge" href="{_guide}"><span>Después</span><strong>Fin del curso: volver a la guía</strong></a>'])
+    _route=f'<div class="lesson-route"><p class="route-where"><strong>Clase {_g} de {_rel["total"]}</strong> del curso · {esc(unit_label(item))} · objetivo {_rel["oa_n"]} de {_rel["oa_total"]} · clase {_n+1} de {len(sessions)} del objetivo</p><progress value="{_g}" max="{_rel["total"]}" aria-label="Avance en el curso">{_g} de {_rel["total"]}</progress>{_arc}<div class="route-around">{_around}</div></div>'
+    _nav=" ".join([
+     f'<a class="nav-prev" href="{_before[0]}"><span>← Clase anterior</span><strong>{esc(_before[1])}</strong></a>' if _before else '<span class="nav-prev is-edge"><span>Primera clase del curso</span></span>',
+     f'<a class="nav-guide" href="{_guide}"><span>Guía del curso</span><strong>Ver todas las clases</strong></a>',
+     f'<a class="nav-next" href="{_after[0]}"><span>Clase siguiente →</span><strong>{esc(_after[1])}</strong></a>' if _after else f'<a class="nav-next" href="{_guide}"><span>Terminaste el curso</span><strong>Volver a la guía →</strong></a>'])
+    sessions[_n]=sessions[_n].replace("</header>","</header>"+_route,1).replace("</article>",f'<nav class="class-nav class-nav-rich" aria-label="Navegación entre clases">{_nav}</nav></article>')
+    continue
    if _n>0:_links.append(f'<a href="#{esc(_codes[_n-1].lower())}">← Clase anterior</a>')
    elif _prev:_links.append(f'<a href="{_name(_prev)}.html#{esc(_prev["codes"][-1].lower())}">← Última clase del OA anterior</a>')
    if _n+1<len(sessions):_links.append(f'<a href="#{esc(_codes[_n+1].lower())}">Clase siguiente →</a>')
@@ -1793,8 +1919,8 @@ def lesson_page(item, previous_item=None, next_item=None):
    if _links:sessions[_n]=sessions[_n].replace("</article>",f'<nav class="class-nav" aria-label="Navegación entre clases">{" ".join(_links)}</nav></article>')
   _index="".join(f'<a href="#{esc(c.lower())}">Clase {n}</a>' for n,c in enumerate(_codes,1))
   _top=[f'<a href="../../../docs/religion/{esc(religion.guide_name(item["course_slug"],item["subject_slug"]))}.html">📘 Guía de la asignatura</a>'] if item["course_order"]>=religion.MIN_ORDER else [f'<a href="../../../docs/formacion-epja/{esc(item["subject_slug"])}.html">📘 Guía de la asignatura</a>'] if item["course_order"]>=17 else [f'<a href="../../../docs/formacion-tp/{esc(item["subject_slug"].split("-mencion-")[0])}.html">📘 Guía de la especialidad</a>'] if item["course_order"]>=15 else [f'<a href="../../../docs/electivos-hc/{esc(item["subject_slug"])}.html">📘 Guía del electivo</a>']
-  if _prev:_top.append(f'<a href="{_name(_prev)}.html">← OA anterior ({esc(_prev["oa_code"])})</a>')
-  if _next:_top.append(f'<a href="{_name(_next)}.html">OA siguiente ({esc(_next["oa_code"])}) →</a>')
+  if _prev:_top.append(f'<a href="{_name(_prev)}.html">← OA anterior ({esc(_prev["topic"] if _rel else _prev["oa_code"])})</a>')
+  if _next:_top.append(f'<a href="{_name(_next)}.html">OA siguiente ({esc(_next["topic"] if _rel else _next["oa_code"])}) →</a>')
   sessions.insert(0,f'<nav class="class-index" aria-label="Clases de este OA"><strong>Clases de este OA:</strong> {_index}<span>{" ".join(_top)}</span></nav>')
  editorial="Desarrollada" if item.get("developed") else "Integración transversal" if item.get("integration") else "Borrador estructurado" if item.get("draft") else "Secuenciada"
  editorial_note="Contenido disciplinar específico; pendiente de revisión humana." if item.get("developed") else "Habilidad o actitud incorporada dentro de las 83 clases de contenido; no se cuenta como clase independiente." if item.get("integration") else "Plantilla navegable pendiente de desarrollo disciplinar específico." if item.get("draft") else "No equivale aún a una clase disciplinar revisada."
@@ -1822,6 +1948,12 @@ def lesson_page(item, previous_item=None, next_item=None):
    "source_link":program["documento"],"source_origin":program["sitio"],
    "footer":"textos de los programas de Religión: derechos de su titular",
   }
+ crumbs=f'<a href="../../../index.html">Inicio</a><span>›</span><span>{esc(item["course"])}</span><span>›</span><span>{esc(item["subject"])}</span>'
+ topbar_links='<a class="back-link" href="../../../index.html">← Volver al explorador</a>'
+ if item["oa_code"] in RELFLOW:
+  _gd=f'../../../docs/religion/{esc(religion.guide_name(item["course_slug"],item["subject_slug"]))}.html'
+  crumbs=f'<a href="../../../index.html">Inicio</a><span>›</span><a href="../../../docs/religion/index.html">Religión (optativa)</a><span>›</span><a href="../../../docs/religion/credo-{credo_slug(item)}.html">{esc(item["subject"])}</a><span>›</span><a href="{_gd}">{esc(item["course"].replace("Religión (optativa) · ",""))}</a><span>›</span><span>{esc(unit_label(item))}</span><span>›</span><span>{esc(item["topic"])}</span>'
+  topbar_links=f'<span class="topbar-links"><a class="back-link" href="{_gd}">Guía del curso</a><a class="back-link" href="../../../index.html">← Explorador</a></span>'
  return f'''<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#071c2c"><meta name="description" content="{esc(description)}">
@@ -1829,8 +1961,8 @@ def lesson_page(item, previous_item=None, next_item=None):
 <link rel="canonical" href="{canonical}"><link rel="icon" href="../../../icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../styles.css">
 <title>{esc(item['oa_code'])} · {esc(item['topic'])} | Trayectoria Escolar Chile</title></head>
 <body class="detail-page"><a class="skip-link" href="#contenido">Saltar al contenido</a>
-<header class="detail-topbar"><a class="brand" href="../../../index.html"><span class="brand-mark">TE</span><span>Trayectoria Escolar<small>Currículum chileno abierto</small></span></a><a class="back-link" href="../../../index.html">← Volver al explorador</a></header>
-<main id="contenido" class="detail-shell"><nav class="breadcrumbs" aria-label="Migas de pan"><a href="../../../index.html">Inicio</a><span>›</span><span>{esc(item['course'])}</span><span>›</span><span>{esc(item['subject'])}</span></nav>
+<header class="detail-topbar"><a class="brand" href="../../../index.html"><span class="brand-mark">TE</span><span>Trayectoria Escolar<small>Currículum chileno abierto</small></span></a>{topbar_links}</header>
+<main id="contenido" class="detail-shell"><nav class="breadcrumbs" aria-label="Migas de pan">{crumbs}</nav>
 <header class="lesson-hero"><div><p class="eyebrow">{esc(item['course'])} · {esc(item['subject'])}</p><h1>{esc(item['topic'])}</h1><p class="oa-code">{esc(item['oa_code'])} · {esc(item['axis'])}</p></div><div class="hero-status"><span>Estado editorial</span><strong>{editorial}</strong><small>{editorial_note}</small></div></header>
 <section class="oa-panel" aria-labelledby="oa-title"><p class="eyebrow">{texts["objective_eyebrow"]}</p><h2 id="oa-title">Qué se espera aprender</h2><p class="oa-help"><strong>OA significa Objetivo de Aprendizaje:</strong> el resultado que debe alcanzar el estudiante. No es una actividad ni una clase; por eso este OA se desarrolla en una secuencia.</p><blockquote>{esc(item['oa_text'])}</blockquote><p class="rights-note">{texts["rights"]}</p><div class="oa-meta"><span>{len(item['phases'])} clases</span><span>Bloques adaptables a 45 o 90 min</span><span>{esc(item['coverage'])}</span></div></section>
 {alignment_html}<section class="content-section"><div class="section-heading"><div><p class="eyebrow">Secuencia propuesta</p><h2>De la activación a la evidencia</h2></div><p>La dosificación responde a la amplitud y demanda cognitiva del OA. El docente ajusta el ritmo según la evidencia.</p></div>{''.join(sessions)}</section>
@@ -1986,10 +2118,13 @@ def main():
  pages_root=ROOT/"site"/"classes"
  if pages_root.exists():
   shutil.rmtree(pages_root)
+ RELFLOW.clear();RELFLOW.update(religion_flow(objs));write_religion_docs(objs)
  for index,item in enumerate(objs):
-  target=ROOT/item["path"];target.parent.mkdir(parents=True,exist_ok=True);target.write_text(plan(item,hc_neighbor(objs,index,-1),hc_neighbor(objs,index,1)),encoding="utf-8")
+  if item["oa_code"] in RELFLOW:before,after=route_neighbors(item);md_before,md_after=before,after
+  else:before=objs[index-1] if index else None;after=objs[index+1] if index+1<len(objs) else None;md_before,md_after=hc_neighbor(objs,index,-1),hc_neighbor(objs,index,1)
+  target=ROOT/item["path"];target.parent.mkdir(parents=True,exist_ok=True);target.write_text(plan(item,md_before,md_after),encoding="utf-8")
   web_target=ROOT/"site"/page_path(item);web_target.parent.mkdir(parents=True,exist_ok=True)
-  web_target.write_text(lesson_page(item,objs[index-1] if index else None,objs[index+1] if index+1<len(objs) else None),encoding="utf-8")
+  web_target.write_text(lesson_page(item,before,after),encoding="utf-8")
  levels_root=ROOT/"site"/"levels";levels_root.mkdir(parents=True,exist_ok=True)
  if not defer_generic_docs:
   (levels_root/"1-basico.html").write_text(grade_one_page(objs,classes),encoding="utf-8")

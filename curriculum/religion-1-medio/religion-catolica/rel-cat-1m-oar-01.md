@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 1.º medio | Religión Católica | Unidad 1 del programa católico · OA 1 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/1-medio-religion-catolica.md) · [OA siguiente (REL-CAT-1M-OAR-02) →](rel-cat-1m-oar-02.md)
+[📘 Guía de la asignatura](../../../docs/religion/1-medio-religion-catolica.md) · [← OA anterior (REL-CAT-1M-OAR-05)](rel-cat-1m-oar-05.md) · [OA siguiente (REL-CAT-1M-OAR-03) →](rel-cat-1m-oar-03.md)
 
 ## Qué se debe aprender
 > Según el programa católico: analizar el desarrollo científico, tecnológico y ecológico a la luz del Evangelio y de la tradición de la Iglesia, y valorar en qué aporta a las personas y al cuidado de la casa común.
@@ -250,7 +250,7 @@ Respuesta: La fecha de instalación es un hecho; que todo sea mejor es un juicio
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19550)
+[← Última clase del OA anterior](rel-cat-1m-oar-05.md#cl-19578) · [Clase siguiente →](#cl-19550)
 
 ### Clase 2 de 6: Laudato si’: el poder de la técnica y la responsabilidad {#cl-19550}
 **Estado editorial:** Desarrollada con contenido específico.
@@ -1275,7 +1275,7 @@ Respuesta: Es un riesgo real; por eso la prueba tendrá registro y fecha para de
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19553) · [Primera clase del OA siguiente →](rel-cat-1m-oar-02.md#cl-19555)
+[← Clase anterior](#cl-19553) · [Primera clase del OA siguiente →](rel-cat-1m-oar-03.md#cl-19561)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

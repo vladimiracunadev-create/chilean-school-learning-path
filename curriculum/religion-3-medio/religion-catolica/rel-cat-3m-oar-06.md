@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 3.º medio | Religión Católica | Unidad 4 del programa católico · OA 6 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/3-medio-religion-catolica.md) · [← OA anterior (REL-CAT-3M-OAR-02)](rel-cat-3m-oar-02.md)
+[📘 Guía de la asignatura](../../../docs/religion/3-medio-religion-catolica.md) · [← OA anterior (REL-CAT-3M-OAR-04)](rel-cat-3m-oar-04.md)
 
 ## Qué se debe aprender
 > Según el programa católico: formular criterios y propuestas de respuesta a problemas de la vida social, política y cultural, a partir de textos bíblicos y de la lectura de los signos de los tiempos que propone la Iglesia.
@@ -251,7 +251,7 @@ Respuesta: Principalmente política, con posibles efectos culturales y sociales 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-3m-oar-02.md#cl-19650) · [Clase siguiente →](#cl-19652)
+[← Última clase del OA anterior](rel-cat-3m-oar-04.md#cl-19644) · [Clase siguiente →](#cl-19652)
 
 ### Clase 2 de 6: Leer los signos de los tiempos {#cl-19652}
 **Estado editorial:** Desarrollada con contenido específico.

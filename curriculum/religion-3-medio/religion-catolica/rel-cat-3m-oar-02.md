@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 3.º medio | Religión Católica | Unidades 3 y 4 del programa católico · OA 2 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/3-medio-religion-catolica.md) · [← OA anterior (REL-CAT-3M-OAR-04)](rel-cat-3m-oar-04.md) · [OA siguiente (REL-CAT-3M-OAR-06) →](rel-cat-3m-oar-06.md)
+[📘 Guía de la asignatura](../../../docs/religion/3-medio-religion-catolica.md) · [← OA anterior (REL-CAT-3M-OAR-05)](rel-cat-3m-oar-05.md) · [OA siguiente (REL-CAT-3M-OAR-01) →](rel-cat-3m-oar-01.md)
 
 ## Qué se debe aprender
 > Según el programa católico: comprender qué se entiende por bien común y cómo el Evangelio y la enseñanza de la Iglesia proponen un aporte cristiano propio para construir una convivencia más justa junto a otras personas.
@@ -252,7 +252,7 @@ Respuesta: Desde esta imagen, el sector alto importa porque el sufrimiento de un
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-3m-oar-04.md#cl-19644) · [Clase siguiente →](#cl-19646)
+[← Última clase del OA anterior](rel-cat-3m-oar-05.md#cl-19632) · [Clase siguiente →](#cl-19646)
 
 ### Clase 2 de 6: Definiciones de bien común: Iglesia y sociedad {#cl-19646}
 **Estado editorial:** Desarrollada con contenido específico.
@@ -1281,7 +1281,7 @@ Respuesta: Se presenta como aporte cristiano, y sus fines pueden discutirse y co
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19649) · [Primera clase del OA siguiente →](rel-cat-3m-oar-06.md#cl-19651)
+[← Clase anterior](#cl-19649) · [Primera clase del OA siguiente →](rel-cat-3m-oar-01.md#cl-19621)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

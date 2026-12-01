@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 7.º básico | Religión Católica | Unidades 1 y 2 del programa católico · OA 2 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/7-basico-religion-catolica.md) · [← OA anterior (REL-CAT-7B-OAR-03)](rel-cat-7b-oar-03.md) · [OA siguiente (REL-CAT-7B-OAR-06) →](rel-cat-7b-oar-06.md)
+[📘 Guía de la asignatura](../../../docs/religion/7-basico-religion-catolica.md) · [OA siguiente (REL-CAT-7B-OAR-05) →](rel-cat-7b-oar-05.md)
 
 ## Qué se debe aprender
 > Según el programa católico: proponer formas de relación que ayuden a convivir en la familia, la escuela, la amistad y la calle, considerando las enseñanzas que los evangelios ponen en boca de Jesús mediante parábolas y comparaciones.
@@ -250,7 +250,7 @@ Respuesta: Porque protege a quien cruza y ordena el tránsito
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-7b-oar-03.md#cl-19411) · [Clase siguiente →](#cl-19413)
+[Clase siguiente →](#cl-19413)
 
 ### Clase 2 de 6: El relato: el buen samaritano {#cl-19413}
 **Estado editorial:** Desarrollada con contenido específico.
@@ -1271,7 +1271,7 @@ Respuesta: Con Mateo 7,3-5: revisarse mejora la manera de corregir
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19416) · [Primera clase del OA siguiente →](rel-cat-7b-oar-06.md#cl-19418)
+[← Clase anterior](#cl-19416) · [Primera clase del OA siguiente →](rel-cat-7b-oar-05.md#cl-19430)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

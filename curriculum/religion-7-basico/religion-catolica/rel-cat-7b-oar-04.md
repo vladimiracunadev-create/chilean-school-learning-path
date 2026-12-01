@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 7.º básico | Religión Católica | Unidad 3 del programa católico · OA 4 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/7-basico-religion-catolica.md) · [← OA anterior (REL-CAT-7B-OAR-06)](rel-cat-7b-oar-06.md) · [OA siguiente (REL-CAT-7B-OAR-05) →](rel-cat-7b-oar-05.md)
+[📘 Guía de la asignatura](../../../docs/religion/7-basico-religion-catolica.md) · [← OA anterior (REL-CAT-7B-OAR-03)](rel-cat-7b-oar-03.md) · [OA siguiente (REL-CAT-7B-OAR-06) →](rel-cat-7b-oar-06.md)
 
 ## Qué se debe aprender
 > Según el programa católico: explicar, a partir de relatos y textos bíblicos, qué aporta el cristianismo a la vida en sociedad: fidelidad, servicio, fraternidad, cuidado de quienes más lo necesitan y bien común.
@@ -249,7 +249,7 @@ Respuesta: Que las funciones diferentes se necesitan mutuamente
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-7b-oar-06.md#cl-19423) · [Clase siguiente →](#cl-19425)
+[← Última clase del OA anterior](rel-cat-7b-oar-03.md#cl-19411) · [Clase siguiente →](#cl-19425)
 
 ### Clase 2 de 6: El relato: Jesús lava los pies {#cl-19425}
 **Estado editorial:** Desarrollada con contenido específico.
@@ -1269,7 +1269,7 @@ Respuesta: A la fidelidad a un compromiso
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19428) · [Primera clase del OA siguiente →](rel-cat-7b-oar-05.md#cl-19430)
+[← Clase anterior](#cl-19428) · [Primera clase del OA siguiente →](rel-cat-7b-oar-06.md#cl-19418)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

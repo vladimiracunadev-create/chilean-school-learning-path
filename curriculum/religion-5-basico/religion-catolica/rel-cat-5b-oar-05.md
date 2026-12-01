@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 5.º básico | Religión Católica | Unidades 3 y 4 del programa católico · OA 5 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/5-basico-religion-catolica.md) · [← OA anterior (REL-CAT-5B-OAR-01)](rel-cat-5b-oar-01.md) · [OA siguiente (REL-CAT-5B-OAR-06) →](rel-cat-5b-oar-06.md)
+[📘 Guía de la asignatura](../../../docs/religion/5-basico-religion-catolica.md) · [← OA anterior (REL-CAT-5B-OAR-02)](rel-cat-5b-oar-02.md) · [OA siguiente (REL-CAT-5B-OAR-01) →](rel-cat-5b-oar-01.md)
 
 ## Qué se debe aprender
 > Según el programa católico: argumentar cómo los valores que Jesús propone en el Sermón de la Montaña, según el evangelio de Mateo, pueden enriquecer la vida personal, escolar y social de hoy.
@@ -249,7 +249,7 @@ Respuesta: Sube a un monte y se sienta, y sus discípulos se acercan
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-5b-oar-01.md#cl-19278) · [Clase siguiente →](#cl-19280)
+[← Última clase del OA anterior](rel-cat-5b-oar-02.md#cl-19266) · [Clase siguiente →](#cl-19280)
 
 ### Clase 2 de 6: Las bienaventuranzas: felices según Jesús {#cl-19280}
 **Estado editorial:** Desarrollada con contenido específico.
@@ -1264,7 +1264,7 @@ Respuesta: El sensato practica lo que oye; el otro no lo hace
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19283) · [Primera clase del OA siguiente →](rel-cat-5b-oar-06.md#cl-19285)
+[← Clase anterior](#cl-19283) · [Primera clase del OA siguiente →](rel-cat-5b-oar-01.md#cl-19273)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

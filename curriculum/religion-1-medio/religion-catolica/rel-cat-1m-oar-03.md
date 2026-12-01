@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 1.º medio | Religión Católica | Unidad 2 del programa católico · OA 3 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/1-medio-religion-catolica.md) · [← OA anterior (REL-CAT-1M-OAR-02)](rel-cat-1m-oar-02.md) · [OA siguiente (REL-CAT-1M-OAR-04) →](rel-cat-1m-oar-04.md)
+[📘 Guía de la asignatura](../../../docs/religion/1-medio-religion-catolica.md) · [← OA anterior (REL-CAT-1M-OAR-01)](rel-cat-1m-oar-01.md) · [OA siguiente (REL-CAT-1M-OAR-04) →](rel-cat-1m-oar-04.md)
 
 ## Qué se debe aprender
 > Según el programa católico: comprender la dignidad humana y el valor de cada persona, en especial de quienes están más desfavorecidos, desde el Pensamiento Social de la Iglesia como fundamento de la acción cristiana.
@@ -249,7 +249,7 @@ Respuesta: Respetar es la acción; la imagen de Dios es el fundamento que propon
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-1m-oar-02.md#cl-19560) · [Clase siguiente →](#cl-19562)
+[← Última clase del OA anterior](rel-cat-1m-oar-01.md#cl-19554) · [Clase siguiente →](#cl-19562)
 
 ### Clase 2 de 6: El relato del juicio y los más pequeños {#cl-19562}
 **Estado editorial:** Desarrollada con contenido específico.

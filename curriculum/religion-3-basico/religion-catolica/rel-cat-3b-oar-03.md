@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 3.º básico | Religión Católica | Unidades 2 y 4 del programa católico · OA 3 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/3-basico-religion-catolica.md) · [← OA anterior (REL-CAT-3B-OAR-05)](rel-cat-3b-oar-05.md) · [OA siguiente (REL-CAT-3B-OAR-02) →](rel-cat-3b-oar-02.md)
+[📘 Guía de la asignatura](../../../docs/religion/3-basico-religion-catolica.md) · [← OA anterior (REL-CAT-3B-OAR-05)](rel-cat-3b-oar-05.md) · [OA siguiente (REL-CAT-3B-OAR-01) →](rel-cat-3b-oar-01.md)
 
 ## Qué se debe aprender
 > Según el programa católico: explicar de qué manera, en la tradición católica, la cercanía con Dios y la práctica de lo que enseña ayudan a madurar como persona, en los grupos y en la familia.
@@ -1265,7 +1265,7 @@ Respuesta: Mateo 7, versículos 24 al 27
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19136) · [Primera clase del OA siguiente →](rel-cat-3b-oar-02.md#cl-19138)
+[← Clase anterior](#cl-19136) · [Primera clase del OA siguiente →](rel-cat-3b-oar-01.md#cl-19150)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

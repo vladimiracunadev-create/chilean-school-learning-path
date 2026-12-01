@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 3.º medio | Religión Católica | Unidad 2 del programa católico · OA 3 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/3-medio-religion-catolica.md) · [← OA anterior (REL-CAT-3M-OAR-05)](rel-cat-3m-oar-05.md) · [OA siguiente (REL-CAT-3M-OAR-04) →](rel-cat-3m-oar-04.md)
+[📘 Guía de la asignatura](../../../docs/religion/3-medio-religion-catolica.md) · [← OA anterior (REL-CAT-3M-OAR-01)](rel-cat-3m-oar-01.md) · [OA siguiente (REL-CAT-3M-OAR-04) →](rel-cat-3m-oar-04.md)
 
 ## Qué se debe aprender
 > Según el programa católico: analizar los valores que propone el mensaje de Jesús según los evangelios y examinar cómo pueden orientar el sentido de la vida propia y el bien de otras personas.
@@ -249,7 +249,7 @@ Respuesta: La pregunta por el aporte a otros es fundamental porque Gaudium et sp
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-3m-oar-05.md#cl-19632) · [Clase siguiente →](#cl-19634)
+[← Última clase del OA anterior](rel-cat-3m-oar-01.md#cl-19626) · [Clase siguiente →](#cl-19634)
 
 ### Clase 2 de 6: El Reino de Dios y la conversión {#cl-19634}
 **Estado editorial:** Desarrollada con contenido específico.

@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 6.º básico | Religión Católica | Unidad 1 del programa católico · OA 2 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/6-basico-religion-catolica.md) · [← OA anterior (REL-CAT-6B-OAR-03)](rel-cat-6b-oar-03.md) · [OA siguiente (REL-CAT-6B-OAR-01) →](rel-cat-6b-oar-01.md)
+[📘 Guía de la asignatura](../../../docs/religion/6-basico-religion-catolica.md) · [← OA anterior (REL-CAT-6B-OAR-01)](rel-cat-6b-oar-01.md) · [OA siguiente (REL-CAT-6B-OAR-04) →](rel-cat-6b-oar-04.md)
 
 ## Qué se debe aprender
 > Según el programa católico: comparar actitudes y modos de vivir de las primeras comunidades cristianas, narrados en los Hechos de los Apóstoles y en las cartas de Pablo, con experiencias actuales, valorando distintas expresiones culturales.
@@ -249,7 +249,7 @@ Respuesta: No; es un dato del club, que sirve para compararlo con la constancia 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-6b-oar-03.md#cl-19341) · [Clase siguiente →](#cl-19343)
+[← Última clase del OA anterior](rel-cat-6b-oar-01.md#cl-19353) · [Clase siguiente →](#cl-19343)
 
 ### Clase 2 de 6: Un solo corazón: compartir según la necesidad {#cl-19343}
 **Estado editorial:** Desarrollada con contenido específico.
@@ -1268,7 +1268,7 @@ Respuesta: No; la venta se cuenta en Hechos 4, y Hechos 6 trata un reclamo sobre
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19346) · [Primera clase del OA siguiente →](rel-cat-6b-oar-01.md#cl-19348)
+[← Clase anterior](#cl-19346) · [Primera clase del OA siguiente →](rel-cat-6b-oar-04.md#cl-19366)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

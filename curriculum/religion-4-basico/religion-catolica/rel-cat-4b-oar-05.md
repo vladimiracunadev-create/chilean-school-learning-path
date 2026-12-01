@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 4.º básico | Religión Católica | Unidad 3 del programa católico · OA 5 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/4-basico-religion-catolica.md) · [← OA anterior (REL-CAT-4B-OAR-02)](rel-cat-4b-oar-02.md) · [OA siguiente (REL-CAT-4B-OAR-06) →](rel-cat-4b-oar-06.md)
+[📘 Guía de la asignatura](../../../docs/religion/4-basico-religion-catolica.md) · [← OA anterior (REL-CAT-4B-OAR-03)](rel-cat-4b-oar-03.md) · [OA siguiente (REL-CAT-4B-OAR-06) →](rel-cat-4b-oar-06.md)
 
 ## Qué se debe aprender
 > Según el programa católico: reconocer, en textos del Nuevo Testamento, cómo la tradición católica presenta a Jesús comunicando el mensaje central de Dios Padre con palabras, acciones y oración.
@@ -248,7 +248,7 @@ Respuesta: Investigó con cuidado desde el comienzo y escribió en orden
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-4b-oar-02.md#cl-19211) · [Clase siguiente →](#cl-19213)
+[← Última clase del OA anterior](rel-cat-4b-oar-03.md#cl-19199) · [Clase siguiente →](#cl-19213)
 
 ### Clase 2 de 6: El relato: Jesús, la Palabra hecha persona {#cl-19213}
 **Estado editorial:** Desarrollada con contenido específico.

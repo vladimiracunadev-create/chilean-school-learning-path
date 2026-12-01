@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 3.º básico | Religión Católica | Unidad 1 del programa católico · OA 4 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/3-basico-religion-catolica.md) · [OA siguiente (REL-CAT-3B-OAR-05) →](rel-cat-3b-oar-05.md)
+[📘 Guía de la asignatura](../../../docs/religion/3-basico-religion-catolica.md) · [← OA anterior (REL-CAT-3B-OAR-02)](rel-cat-3b-oar-02.md) · [OA siguiente (REL-CAT-3B-OAR-06) →](rel-cat-3b-oar-06.md)
 
 ## Qué se debe aprender
 > Según el programa católico: reconocer que las personas son diversas en su cuerpo, sus emociones, sus ideas y su conducta, y que cada una tiene responsabilidades que ayudan a crecer a ella y a su grupo.
@@ -248,7 +248,7 @@ Respuesta: Su idea ordena el trabajo y facilita las piezas del centro
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19121)
+[← Última clase del OA anterior](rel-cat-3b-oar-02.md#cl-19143) · [Clase siguiente →](#cl-19121)
 
 ### Clase 2 de 6: El relato de los talentos {#cl-19121}
 **Estado editorial:** Desarrollada con contenido específico.
@@ -1263,7 +1263,7 @@ Respuesta: Acompañar y animar a quien llega al grupo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19124) · [Primera clase del OA siguiente →](rel-cat-3b-oar-05.md#cl-19126)
+[← Clase anterior](#cl-19124) · [Primera clase del OA siguiente →](rel-cat-3b-oar-06.md#cl-19144)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

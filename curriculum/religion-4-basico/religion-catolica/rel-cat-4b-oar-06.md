@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 4.º básico | Religión Católica | Unidad 3 del programa católico · OA 6 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/4-basico-religion-catolica.md) · [← OA anterior (REL-CAT-4B-OAR-05)](rel-cat-4b-oar-05.md) · [OA siguiente (REL-CAT-4B-OAR-01) →](rel-cat-4b-oar-01.md)
+[📘 Guía de la asignatura](../../../docs/religion/4-basico-religion-catolica.md) · [← OA anterior (REL-CAT-4B-OAR-05)](rel-cat-4b-oar-05.md)
 
 ## Qué se debe aprender
 > Según el programa católico: descubrir el sentido del mensaje de Jesús sobre el Reino de Dios, a través de parábolas, de su oración y de las actitudes que la tradición católica relaciona con ese Reino.
@@ -1263,7 +1263,7 @@ Respuesta: Marcos 1,15
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19222) · [Primera clase del OA siguiente →](rel-cat-4b-oar-01.md#cl-19224)
+[← Clase anterior](#cl-19222)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

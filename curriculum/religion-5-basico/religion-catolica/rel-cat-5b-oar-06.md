@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 5.º básico | Religión Católica | Unidad 3 del programa católico · OA 6 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/5-basico-religion-catolica.md) · [← OA anterior (REL-CAT-5B-OAR-05)](rel-cat-5b-oar-05.md) · [OA siguiente (REL-CAT-5B-OAR-03) →](rel-cat-5b-oar-03.md)
+[📘 Guía de la asignatura](../../../docs/religion/5-basico-religion-catolica.md) · [← OA anterior (REL-CAT-5B-OAR-04)](rel-cat-5b-oar-04.md)
 
 ## Qué se debe aprender
 > Según el programa católico: descubrir acciones personales y sociales que nacen de los valores que Jesús propone y que, según la tradición católica, hacen presente el Reino de Dios.
@@ -248,7 +248,7 @@ Respuesta: Ambos, porque nace de su decisión y sirve a la comunidad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-5b-oar-05.md#cl-19284) · [Clase siguiente →](#cl-19286)
+[← Última clase del OA anterior](rel-cat-5b-oar-04.md#cl-19272) · [Clase siguiente →](#cl-19286)
 
 ### Clase 2 de 6: Ayudar a quien lo necesita {#cl-19286}
 **Estado editorial:** Desarrollada con contenido específico.
@@ -1263,7 +1263,7 @@ Respuesta: Mateo 25,34-40, que menciona acoger al forastero
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19289) · [Primera clase del OA siguiente →](rel-cat-5b-oar-03.md#cl-19291)
+[← Clase anterior](#cl-19289)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

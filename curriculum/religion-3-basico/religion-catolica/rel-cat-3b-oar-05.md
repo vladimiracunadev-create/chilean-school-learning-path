@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | Religión (optativa) · 3.º básico | Religión Católica | Unidades 1 y 3 del programa católico · OA 5 | religion-optativa | 6 clases (organización del proyecto; plan de 90 min que se puede partir o acortar) |
 
-[📘 Guía de la asignatura](../../../docs/religion/3-basico-religion-catolica.md) · [← OA anterior (REL-CAT-3B-OAR-04)](rel-cat-3b-oar-04.md) · [OA siguiente (REL-CAT-3B-OAR-03) →](rel-cat-3b-oar-03.md)
+[📘 Guía de la asignatura](../../../docs/religion/3-basico-religion-catolica.md) · [OA siguiente (REL-CAT-3B-OAR-03) →](rel-cat-3b-oar-03.md)
 
 ## Qué se debe aprender
 > Según el programa católico: dar ejemplos de acciones cotidianas de bien en las que, según la tradición católica, se hace presente el amor de Dios, y que invitan a tratarse como hermanos y amigos.
@@ -249,7 +249,7 @@ Respuesta: Devolver la mochila y pedir disculpas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-3b-oar-04.md#cl-19125) · [Clase siguiente →](#cl-19127)
+[Clase siguiente →](#cl-19127)
 
 ### Clase 2 de 6: El relato: Jonatán, amigo de David {#cl-19127}
 **Estado editorial:** Desarrollada con contenido específico.
