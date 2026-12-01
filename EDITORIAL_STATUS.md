@@ -387,7 +387,7 @@ Límites: escrito por IA y leído por otra instancia de IA, sin revisión humana
 | 4.º medio | Religión Evangélica | 5 | 30 | 30 |
 | **Total** | | **153** | **969** | **969** |
 
-Avance de la fase: 969 de 700 clases estimadas (138,4 %). Cursos propios `religion-<nivel>` que no alteran las cifras de los niveles comunes. Escrito por IA y leído por otra instancia de IA; **sin aprobación ni revisión de la autoridad religiosa y sin revisión humana**. Índice en [docs/religion/README.md](docs/religion/README.md) e [inventario](docs/RELIGION_INVENTARIO.md).
+Avance de la fase: 969 clases publicadas, todas con cuaderno (100 %). Cursos propios `religion-<nivel>` que no alteran las cifras de los niveles comunes. Escrito por IA y leído por otra instancia de IA; **sin aprobación ni revisión de la autoridad religiosa y sin revisión humana**. Índice en [docs/religion/README.md](docs/religion/README.md) e [inventario](docs/RELIGION_INVENTARIO.md).
 
 <!-- /REL:estado -->
 ## Cobertura publicada

@@ -258,6 +258,53 @@ Estado a 2026-12-01: **media (1.º a 4.º medio) incorporada** con una clase por
 
 Todas las cifras están contadas en los programas. La tanda de religiones nuevas agrega la Evangélica de Enseñanza Media (117), la Ortodoxa de básica (37) y la Bahá'í de media (105).
 
+## 9 ter. Religiones con programa aprobado cuyo texto no se obtuvo
+
+No se incorpora contenido de ninguna de las tres; reconstruirlo de memoria sería inventar un programa oficial. Las notas conservan lo que se probó y cómo retomarlo.
+
+### Religión Adventista del Séptimo Día: intento de obtención (1 de diciembre de 2026)
+
+**Resultado: no se obtuvo el texto del programa. No se incorpora ningún contenido adventista.**
+
+- **Existencia.** El diario Emol (3 de junio de 2019) lista «Adventista del Séptimo Día» entre las 15 religiones con programa. Un contrato de servicios educacionales 2025 de un colegio adventista chileno afirma que el programa de Religión Adventista fue aprobado por «Decreto Exento N.º 191 del 8 de marzo de 2019», para 1.º a 8.º básico y 1.º a 4.º medio.
+- **Decreto sin verificar.** Ese número y esa fecha provienen solo de un documento escolar. No se pudo confirmarlos en el Diario Oficial, en LeyChile (bcn.cl, la búsqueda devolvió error 401) ni en el listado de normativa de transparencia del Mineduc (solo muestra los decretos católico, evangélico y metodista). No se cita como verificado.
+- **Dónde se buscó y qué se encontró.** Currículum Nacional (portal de Religión y páginas de 1.º a 6.º básico): solo el Decreto 924, sin programas por credo. Biblioteca Digital Mineduc: solo el programa católico y estudios generales. Transparencia Mineduc, normativas: sin entrada adventista. Sitios de educación adventista (educacionadventista.cl y .com, adventistas.cl): sin programa de Religión descargable. Informes escolares (PEI y reglamentos de colegios adventistas): citan decretos generales, sin el texto del programa.
+- **Alcance.** No se sabe qué cursos cubre con certeza (el contrato dice 1.º básico a 4.º medio). Sin el texto no se puede dosificar ni escribir cuadernos: reconstruirlo de memoria sería inventar un programa oficial.
+- **Para retomarlo.** Pedir el programa y el decreto a la Unidad de Currículum y Evaluación del Mineduc, o al departamento de educación de la Iglesia Adventista en Chile, o consultar el Diario Oficial (decretos exentos de 2019).
+
+### Religión Judía: sin programa obtenible (2026-12-01)
+
+Estado: **no incorporada**. No se encontró ni se pudo obtener el texto del programa oficial, y por regla del proyecto no se reconstruye contenido de memoria.
+
+Lo que sí se verificó:
+
+- El Decreto 924 (1983, Diario Oficial 07-01-1984) exige programas aprobados por el Mineduc a propuesta de la autoridad religiosa (art. 6).
+- Un artículo del Observatorio de la Religión en la Escuela (ore.fundacion-sm.org) cita «una ordenanza de 2016» con los credos cuyos programas están aprobados, y entre ellos nombra la Judía. Es una cita de segunda mano; no entrega número de decreto ni niveles, y no se halló la ordenanza.
+
+Lo que se probó y no dio el programa:
+
+- LeyChile (bcn.cl), por la búsqueda del sitio y la API `obtxml`: las consultas «religion judia», «judio», «israelita» y «programas religion» devuelven decretos de otros credos (católico, ortodoxo D.E. 145/1988, anglicano D.E. 75/1985, presbiteriano, luterano, bahá'í) y la Res. Ex. 1.261/2002, que es un plan de estudio del Instituto Hebreo de Santiago (no un programa de religión). **No existe un decreto judío publicado en LeyChile.** Tampoco se halló en el listado de actos del Diario Oficial del Mineduc (transparencia.mineduc.cl, que sí lista el D.E. 1.546/2016 de la Iglesia Metodista).
+- curriculumnacional.cl: la página de Religión solo remite al Decreto 924 y no aloja programas judíos.
+- Artículos académicos (cuadernosjudaicos.uchile.cl, revistas.uft.cl): bloqueados por verificación anti-robots; no se intentó eludirla.
+- Sin acceso verificado a la Biblioteca Digital Mineduc ni a sitios de la comunidad judía de Chile (búsquedas web sin resultados útiles).
+
+**Número de decreto verificado: ninguno.** Para avanzar hace falta que alguien con acceso consulte a la Unidad de Currículum y Evaluación del Mineduc o a la Comunidad Judía de Chile y entregue el texto del programa y su decreto. Sin eso no se publican clases de Religión Judía.
+
+### Religión Metodista: bloqueada (sin texto del programa)
+
+Estado a 2026-12-01: **no se incorporó**, porque no se pudo obtener el texto del programa.
+
+- **Decreto verificado:** Decreto Exento 1.546, de 1 de diciembre de 2016, Ministerio de Educación (Subsecretaría de Educación, firma la subsecretaria Valentina Quiroga Canahuate). Publicado el 16-12-2016 como extracto. LeyChile, idNorma 1098039: https://www.leychile.cl/N?i=1098039&f=2016-12-16 . El listado de transparencia del Mineduc lo repite con el mismo texto.
+- **Qué dice el extracto (única fuente oficial hallada):** «se han aprobado programas de estudio para la Religión de la Iglesia Metodista de Chile, para la educación básica y media». No trae objetivos, unidades, niveles ni horas.
+- **Lo que se probó y falló:**
+  1. LeyChile: búsqueda por «metodista», «iglesia metodista» y «programas de estudio religión 2016». Solo aparece el extracto (1098039); no hay decreto con el texto del programa. La exportación XML (`obtxml`) ahora exige API-KEY.
+  2. Transparencia Mineduc (listado normativo, copia guardada por la sesión judía): solo el mismo extracto con enlace a LeyChile.
+  3. curriculumnacional.cl, sección Religión (1.º a 6.º básico) y el decreto 924: no listan programa metodista ni enlazan PDF de credos.
+  4. Sitio de la Iglesia Metodista de Chile (metodistachile.cl): la búsqueda devuelve error 406; sin documento de programa.
+  5. Búsquedas web generales (programa, pdf, Mineduc): solo proyectos educativos de colegios metodistas, ninguno con el programa.
+- **Decisión:** no se inventa ni reconstruye contenido a partir de doctrina general; sin el programa no hay dosificación verificable. Se desbloquea si el Mineduc o la Iglesia Metodista de Chile entrega el PDF del programa (por ejemplo por Ley de Transparencia al Mineduc, pidiendo el expediente del decreto 1.546/2016).
+- Copias de lo obtenido: `C:\dev\_trabajo-cuadernos\religion\metodista\` (extracto en `d1546.txt`).
+
 ## 7. Cómo agregar un nivel
 
 1. Leer las páginas del nivel en los programas y escribir la dosificación en `sources/religion-programas.json` (entrada `cursos["<n>-basico"]` o `cursos["<n>-medio"]`; el generador del dato de 1.º básico se conserva como modelo fuera del repositorio).
