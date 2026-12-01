@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19150) · [Clase 2](#cl-19151) · [Clase 3](#cl-19152) · [Clase 4](#cl-19153) · [Clase 5](#cl-19154) · [Clase 6](#cl-19155)
+**Clases de este OA:** [Clase 1](#cl-19157) · [Clase 2](#cl-19158) · [Clase 3](#cl-19159) · [Clase 4](#cl-19160) · [Clase 5](#cl-19161) · [Clase 6](#cl-19162)
 
-### Clase 1 de 6: Observamos un lugar y sus necesidades {#cl-19150}
+### Clase 1 de 6: Observamos un lugar y sus necesidades {#cl-19157}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «compromiso con el cuidado de la naturaleza» mediante la etapa de experiencia y preguntas de partida: observar el agua, las plantas, los animales y los residuos permite reconocer necesidades de un lugar; el Salmo 104 describe aguas que dan de beber a los animales y hierba que los alimenta.
@@ -248,9 +248,9 @@ Respuesta: A las personas del patio, a las aves y al árbol
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-3b-oar-03.md#cl-19137) · [Clase siguiente →](#cl-19151)
+[← Última clase del OA anterior](rel-cat-3b-oar-03.md#cl-19144) · [Clase siguiente →](#cl-19158)
 
-### Clase 2 de 6: El relato del huerto que hay que cuidar {#cl-19151}
+### Clase 2 de 6: El relato del huerto que hay que cuidar {#cl-19158}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «compromiso con el cuidado de la naturaleza» mediante la etapa de lo que dice la fuente: Génesis cuenta que Dios plantó un huerto en Edén, hizo brotar árboles, puso allí agua que lo regaba y dejó al ser humano en él para cultivarlo y cuidarlo.
@@ -451,9 +451,9 @@ Respuesta: Cultivar hace producir y cuidar protege
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19150) · [Clase siguiente →](#cl-19152)
+[← Clase anterior](#cl-19157) · [Clase siguiente →](#cl-19159)
 
-### Clase 3 de 6: Palabras para entender: compromiso, argumento y casa común {#cl-19152}
+### Clase 3 de 6: Palabras para entender: compromiso, argumento y casa común {#cl-19159}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «compromiso con el cuidado de la naturaleza» mediante la etapa de comprensión y vocabulario: según el programa, los relatos de la creación confían a las personas una responsabilidad sobre los seres vivos y su ambiente; la carta Laudato si’ del papa Francisco llama casa común a la Tierra.
@@ -655,9 +655,9 @@ Respuesta: «Cada tarde pondré mi papel usado en la caja»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19151) · [Clase siguiente →](#cl-19153)
+[← Clase anterior](#cl-19158) · [Clase siguiente →](#cl-19160)
 
-### Clase 4 de 6: Preparamos una campaña en la escuela {#cl-19153}
+### Clase 4 de 6: Preparamos una campaña en la escuela {#cl-19160}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «compromiso con el cuidado de la naturaleza» mediante la etapa de ejemplo aplicado a la vida: una campaña útil nombra un problema, propone una acción segura, reparte tareas y se puede comprobar; el argumento bíblico del programa es la tarea de cultivar y cuidar.
@@ -858,9 +858,9 @@ Respuesta: Poner una bandeja de borradores y nombrar dos encargados por semana
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19152) · [Clase siguiente →](#cl-19154)
+[← Clase anterior](#cl-19159) · [Clase siguiente →](#cl-19161)
 
-### Clase 5 de 6: Muchas razones para cuidar juntos {#cl-19154}
+### Clase 5 de 6: Muchas razones para cuidar juntos {#cl-19161}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «compromiso con el cuidado de la naturaleza» mediante la etapa de diálogo y reflexión: Jesús invitó a mirar las aves del cielo, alimentadas por el Padre, y la belleza de los lirios del campo; para los creyentes es una razón para cuidar, y otras personas tienen otras razones.
@@ -1061,9 +1061,9 @@ Respuesta: Limpiar y regar la plaza por turnos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19153) · [Clase siguiente →](#cl-19155)
+[← Clase anterior](#cl-19160) · [Clase siguiente →](#cl-19162)
 
-### Clase 6 de 6: Repasamos el compromiso ecológico {#cl-19155}
+### Clase 6 de 6: Repasamos el compromiso ecológico {#cl-19162}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «compromiso con el cuidado de la naturaleza» mediante la etapa de cierre y autoevaluación: repasar las necesidades de un lugar, el huerto confiado al ser humano, los argumentos, la campaña y las distintas razones para cuidar.
@@ -1264,7 +1264,7 @@ Respuesta: «La tradición católica lee en Génesis 2 una tarea de cuidar, y bo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19154) · [Primera clase del OA siguiente →](rel-cat-3b-oar-02.md#cl-19138)
+[← Clase anterior](#cl-19161) · [Primera clase del OA siguiente →](rel-cat-3b-oar-02.md#cl-19145)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

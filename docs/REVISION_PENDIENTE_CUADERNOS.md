@@ -350,26 +350,43 @@ Estado: dosificación y cuadernos escritos con redacción propia a partir de los
 
 - **Autoridad religiosa (obligatorio antes del aula):** fidelidad doctrinal, elección de pasajes, tono y adecuación a la edad.
 - **Docente:** verificación de cada referencia bíblica en la Biblia que use el establecimiento, y la alternativa para quien no cursa Religión.
-- **Derechos:** los PDF de origen están en sitios de las instituciones religiosas; el decreto que declara el programa evangélico no se verificó en una fuente oficial del Estado.
+- **Religión Bahá'í:** cotejo de cada afirmación doctrinal e histórica con una autoridad bahá'í; los textos sagrados no se reproducen, y el docente aporta la edición.
+- **Derechos:** los PDF de origen están en sitios de las instituciones religiosas; el decreto que declara el programa evangélico no se verificó en una fuente oficial del Estado. El programa bahá'í sí proviene de un decreto oficial (LeyChile), que solo trae objetivos y contenidos.
 - **Religión Católica · 1.º básico:** ver su [guía](religion/1-basico-religion-catolica.md).
 - **Religión Evangélica · 1.º básico:** ver su [guía](religion/1-basico-religion-evangelica.md).
+- **Religión Ortodoxa · 1.º básico:** ver su [guía](religion/1-basico-religion-ortodoxa.md).
 - **Religión Católica · 2.º básico:** ver su [guía](religion/2-basico-religion-catolica.md).
 - **Religión Evangélica · 2.º básico:** ver su [guía](religion/2-basico-religion-evangelica.md).
+- **Religión Ortodoxa · 2.º básico:** ver su [guía](religion/2-basico-religion-ortodoxa.md).
 - **Religión Católica · 3.º básico:** ver su [guía](religion/3-basico-religion-catolica.md).
 - **Religión Evangélica · 3.º básico:** ver su [guía](religion/3-basico-religion-evangelica.md).
+- **Religión Ortodoxa · 3.º básico:** ver su [guía](religion/3-basico-religion-ortodoxa.md).
 - **Religión Católica · 4.º básico:** ver su [guía](religion/4-basico-religion-catolica.md).
 - **Religión Evangélica · 4.º básico:** ver su [guía](religion/4-basico-religion-evangelica.md).
+- **Religión Ortodoxa · 4.º básico:** ver su [guía](religion/4-basico-religion-ortodoxa.md).
 - **Religión Católica · 5.º básico:** ver su [guía](religion/5-basico-religion-catolica.md).
 - **Religión Evangélica · 5.º básico:** ver su [guía](religion/5-basico-religion-evangelica.md).
+- **Religión Ortodoxa · 5.º básico:** ver su [guía](religion/5-basico-religion-ortodoxa.md).
 - **Religión Católica · 6.º básico:** ver su [guía](religion/6-basico-religion-catolica.md).
 - **Religión Evangélica · 6.º básico:** ver su [guía](religion/6-basico-religion-evangelica.md).
+- **Religión Ortodoxa · 6.º básico:** ver su [guía](religion/6-basico-religion-ortodoxa.md).
 - **Religión Católica · 7.º básico:** ver su [guía](religion/7-basico-religion-catolica.md).
 - **Religión Evangélica · 7.º básico:** ver su [guía](religion/7-basico-religion-evangelica.md).
+- **Religión Ortodoxa · 7.º básico:** ver su [guía](religion/7-basico-religion-ortodoxa.md).
 - **Religión Católica · 8.º básico:** ver su [guía](religion/8-basico-religion-catolica.md).
 - **Religión Evangélica · 8.º básico:** ver su [guía](religion/8-basico-religion-evangelica.md).
+- **Religión Ortodoxa · 8.º básico:** ver su [guía](religion/8-basico-religion-ortodoxa.md).
+- **Religión Bahá'í · 1.º medio:** ver su [guía](religion/1-medio-religion-bahai.md).
 - **Religión Católica · 1.º medio:** ver su [guía](religion/1-medio-religion-catolica.md).
+- **Religión Evangélica · 1.º medio:** ver su [guía](religion/1-medio-religion-evangelica.md).
+- **Religión Bahá'í · 2.º medio:** ver su [guía](religion/2-medio-religion-bahai.md).
 - **Religión Católica · 2.º medio:** ver su [guía](religion/2-medio-religion-catolica.md).
+- **Religión Evangélica · 2.º medio:** ver su [guía](religion/2-medio-religion-evangelica.md).
+- **Religión Bahá'í · 3.º medio:** ver su [guía](religion/3-medio-religion-bahai.md).
 - **Religión Católica · 3.º medio:** ver su [guía](religion/3-medio-religion-catolica.md).
+- **Religión Evangélica · 3.º medio:** ver su [guía](religion/3-medio-religion-evangelica.md).
+- **Religión Bahá'í · 4.º medio:** ver su [guía](religion/4-medio-religion-bahai.md).
 - **Religión Católica · 4.º medio:** ver su [guía](religion/4-medio-religion-catolica.md).
+- **Religión Evangélica · 4.º medio:** ver su [guía](religion/4-medio-religion-evangelica.md).
 
 <!-- /REL:rev -->

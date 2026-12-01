@@ -53,9 +53,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19314) · [Clase 2](#cl-19315) · [Clase 3](#cl-19316) · [Clase 4](#cl-19317) · [Clase 5](#cl-19318) · [Clase 6](#cl-19319) · [Clase 7](#cl-19320) · [Clase 8](#cl-19321)
+**Clases de este OA:** [Clase 1](#cl-19330) · [Clase 2](#cl-19331) · [Clase 3](#cl-19332) · [Clase 4](#cl-19333) · [Clase 5](#cl-19334) · [Clase 6](#cl-19335) · [Clase 7](#cl-19336) · [Clase 8](#cl-19337)
 
-### Clase 1 de 8: Los imperios asirio y babilónico {#cl-19314}
+### Clase 1 de 8: Los imperios asirio y babilónico {#cl-19330}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los imperios asirio y babilónico» (unidad 3, objetivo 1): dos imperios de Mesopotamia marcaron esta historia: Asiria, con capital en Nínive, conquistó Samaria; más tarde Babilonia, con Nabucodonosor, conquistó Jerusalén.
@@ -257,9 +257,9 @@ Respuesta: Lo del año 722
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-5b-oar-02.md#cl-19313) · [Clase siguiente →](#cl-19315)
+[← Última clase del OA anterior](rel-eva-5b-oar-02.md#cl-19329) · [Clase siguiente →](#cl-19331)
 
-### Clase 2 de 8: Las advertencias que el pueblo no escuchó {#cl-19315}
+### Clase 2 de 8: Las advertencias que el pueblo no escuchó {#cl-19331}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Las advertencias que el pueblo no escuchó» (unidad 3, objetivo 2, 4, 5): el relato explica que Dios advirtió a Israel y a Judá por medio de profetas para que dejaran sus malos caminos, pero no escucharon, imitaron a otros pueblos y adoraron otros dioses.
@@ -461,9 +461,9 @@ Respuesta: En que se desatiende una advertencia que buscaba proteger
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19314) · [Clase siguiente →](#cl-19316)
+[← Clase anterior](#cl-19330) · [Clase siguiente →](#cl-19332)
 
-### Clase 3 de 8: Avisos para librar a Samaria y Jerusalén {#cl-19316}
+### Clase 3 de 8: Avisos para librar a Samaria y Jerusalén {#cl-19332}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Avisos para librar a Samaria y Jerusalén» (unidad 3, objetivo 3, 4, 5): los profetas avisaban porque Dios tenía compasión y quería librar a su pueblo; muchos se burlaron, a diferencia de la gente de Nínive en el libro de Jonás, que escuchó y cambió.
@@ -665,9 +665,9 @@ Respuesta: La ciudad no fue destruida
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19315) · [Clase siguiente →](#cl-19317)
+[← Clase anterior](#cl-19331) · [Clase siguiente →](#cl-19333)
 
-### Clase 4 de 8: La rebeldía tiene consecuencias {#cl-19317}
+### Clase 4 de 8: La rebeldía tiene consecuencias {#cl-19333}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La rebeldía tiene consecuencias» (unidad 3, objetivo 2, 3, 5): bajo el rey Manasés el pueblo hizo lo malo y Dios anunció consecuencias para Jerusalén; Crónicas cuenta que Manasés, preso lejos, se humilló, oró y Dios lo escuchó.
@@ -869,9 +869,9 @@ Respuesta: Se humilló y oró; Dios lo escuchó y volvió
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19316) · [Clase siguiente →](#cl-19318)
+[← Clase anterior](#cl-19332) · [Clase siguiente →](#cl-19334)
 
-### Clase 5 de 8: Asiria sitia Samaria {#cl-19318}
+### Clase 5 de 8: Asiria sitia Samaria {#cl-19334}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Asiria sitia Samaria» (unidad 3, objetivo 1, 2): el rey Oseas pagaba tributo a Asiria, buscó apoyo en Egipto y dejó de pagar; fue apresado, Samaria quedó sitiada tres años, cayó, y su gente fue llevada lejos.
@@ -1073,9 +1073,9 @@ Respuesta: No, fue un proceso de tres años
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19317) · [Clase siguiente →](#cl-19319)
+[← Clase anterior](#cl-19333) · [Clase siguiente →](#cl-19335)
 
-### Clase 6 de 8: Jerusalén cae ante Babilonia {#cl-19319}
+### Clase 6 de 8: Jerusalén cae ante Babilonia {#cl-19335}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jerusalén cae ante Babilonia» (unidad 3, objetivo 1, 3): Babilonia llevó cautivos en una primera ocasión; después sitió Jerusalén, quemó el templo, derribó los muros y desterró a gran parte del pueblo; Jeremías había anunciado también una esperanza de regreso.
@@ -1277,9 +1277,9 @@ Respuesta: Que Dios haría volver al pueblo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19318) · [Clase siguiente →](#cl-19320)
+[← Clase anterior](#cl-19334) · [Clase siguiente →](#cl-19336)
 
-### Clase 7 de 8: Jóvenes fieles en el exilio de Babilonia {#cl-19320}
+### Clase 7 de 8: Jóvenes fieles en el exilio de Babilonia {#cl-19336}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jóvenes fieles en el exilio de Babilonia» (unidad 3, objetivo 6): Jeremías pidió a los desterrados construir, plantar y buscar el bien de la ciudad; el libro de Daniel cuenta que cuatro jóvenes de Judá estudiaron allí con excelencia sin abandonar sus convicciones.
@@ -1481,9 +1481,9 @@ Respuesta: Aprender con excelencia en Babilonia
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19319) · [Clase siguiente →](#cl-19321)
+[← Clase anterior](#cl-19335) · [Clase siguiente →](#cl-19337)
 
-### Clase 8 de 8: La reina Ester intercede por su pueblo {#cl-19321}
+### Clase 8 de 8: La reina Ester intercede por su pueblo {#cl-19337}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La reina Ester intercede por su pueblo» (unidad 3, objetivo 4, 7): el libro cuenta que Amán planeó destruir al pueblo judío, que Mardoqueo pidió ayuda a Ester y que ella, arriesgándose, habló ante el rey; el pueblo se salvó y se celebra la fiesta de Purim.
@@ -1685,7 +1685,7 @@ Respuesta: No: contó con Mardoqueo y con el apoyo de su pueblo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19320) · [Primera clase del OA siguiente →](rel-eva-5b-oar-04.md#cl-19322)
+[← Clase anterior](#cl-19336) · [Primera clase del OA siguiente →](rel-eva-5b-oar-04.md#cl-19338)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

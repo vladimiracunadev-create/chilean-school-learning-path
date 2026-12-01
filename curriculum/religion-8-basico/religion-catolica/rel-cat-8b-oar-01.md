@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19508) · [Clase 2](#cl-19509) · [Clase 3](#cl-19510) · [Clase 4](#cl-19511) · [Clase 5](#cl-19512) · [Clase 6](#cl-19513)
+**Clases de este OA:** [Clase 1](#cl-19540) · [Clase 2](#cl-19541) · [Clase 3](#cl-19542) · [Clase 4](#cl-19543) · [Clase 5](#cl-19544) · [Clase 6](#cl-19545)
 
-### Clase 1 de 6: La tierra en la mirada de pueblos originarios {#cl-19508}
+### Clase 1 de 6: La tierra en la mirada de pueblos originarios {#cl-19540}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «pueblos originarios: persona, naturaleza y divinidad» mediante la etapa de experiencia y preguntas de partida: las palabras muestran relaciones: mapuche significa gente de la tierra y el pueblo aymara habla de la Pachamama como madre tierra; el salmo 24 proclama que la tierra y quienes la habitan pertenecen al Señor.
@@ -251,9 +251,9 @@ Respuesta: Respeto y gratitud hacia la tierra que sostiene la vida
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-8b-oar-05.md#cl-19489) · [Clase siguiente →](#cl-19509)
+[← Última clase del OA anterior](rel-cat-8b-oar-05.md#cl-19521) · [Clase siguiente →](#cl-19541)
 
-### Clase 2 de 6: Mirada mapuche: persona, naturaleza y divinidad {#cl-19509}
+### Clase 2 de 6: Mirada mapuche: persona, naturaleza y divinidad {#cl-19541}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «pueblos originarios: persona, naturaleza y divinidad» mediante la etapa de lo que dice la fuente: según la cosmovisión mapuche, la persona forma parte de la tierra, los elementos tienen fuerzas protectoras llamadas ngen, la divinidad se nombra Ngünechen y el nguillatún reúne a la comunidad para pedir y agradecer; Génesis, por su parte, encarga cultivar y cuidar el jardín.
@@ -457,9 +457,9 @@ Respuesta: Ambas incluyen relación con lo divino, pero una es una ceremonia map
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19508) · [Clase siguiente →](#cl-19510)
+[← Clase anterior](#cl-19540) · [Clase siguiente →](#cl-19542)
 
-### Clase 3 de 6: Cosmovisión, reciprocidad y buen vivir {#cl-19510}
+### Clase 3 de 6: Cosmovisión, reciprocidad y buen vivir {#cl-19542}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «pueblos originarios: persona, naturaleza y divinidad» mediante la etapa de comprensión y vocabulario: cosmovisión es la forma de entender el mundo; los aymaras llaman ayni a la ayuda recíproca, y las expresiones küme mongen, en mapuche, y suma qamaña, en aymara, nombran un buen vivir; en Hechos, Pablo recuerda que Jesús enseñó que hay más felicidad en dar que en recibir.
@@ -663,9 +663,9 @@ Respuesta: No es lo mismo, porque la fruta se da sin esperar retorno y el ayni e
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19509) · [Clase siguiente →](#cl-19511)
+[← Clase anterior](#cl-19541) · [Clase siguiente →](#cl-19543)
 
-### Clase 4 de 6: Pueblos aymara y rapanui: naturaleza y antepasados {#cl-19511}
+### Clase 4 de 6: Pueblos aymara y rapanui: naturaleza y antepasados {#cl-19543}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «pueblos originarios: persona, naturaleza y divinidad» mediante la etapa de ejemplo aplicado a la vida: el pueblo aymara honra a la Pachamama y celebra en junio su año nuevo; en la tradición rapanui, Make Make es una divinidad creadora y los moái representan antepasados; el libro de los Hechos dice que Dios dio testimonio de sí con lluvias y cosechas.
@@ -869,9 +869,9 @@ Respuesta: Lluvias y cosechas, leídas desde la fe cristiana como testimonio de 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19510) · [Clase siguiente →](#cl-19512)
+[← Clase anterior](#cl-19542) · [Clase siguiente →](#cl-19544)
 
-### Clase 5 de 6: Encuentro de culturas: daño, respeto y diálogo {#cl-19512}
+### Clase 5 de 6: Encuentro de culturas: daño, respeto y diálogo {#cl-19544}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «pueblos originarios: persona, naturaleza y divinidad» mediante la etapa de diálogo y reflexión: la llegada europea a América produjo intercambios y también graves daños a los pueblos originarios, como pérdida de tierras, lenguas y vidas; hubo voces cristianas que los defendieron, y el libro de los Hechos afirma que Dios no hace diferencias entre naciones.
@@ -1075,9 +1075,9 @@ Respuesta: Según este texto, Dios no hace diferencias entre naciones
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19511) · [Clase siguiente →](#cl-19513)
+[← Clase anterior](#cl-19543) · [Clase siguiente →](#cl-19545)
 
-### Clase 6 de 6: Semejanzas y diferencias con la enseñanza de la Iglesia {#cl-19513}
+### Clase 6 de 6: Semejanzas y diferencias con la enseñanza de la Iglesia {#cl-19545}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «pueblos originarios: persona, naturaleza y divinidad» mediante la etapa de cierre y autoevaluación: repasar las miradas mapuche, aymara y rapanui y compararlas con la enseñanza de la Iglesia sobre un Dios creador, la persona creada a su imagen y el cuidado de la tierra.
@@ -1279,7 +1279,7 @@ Respuesta: La Iglesia confiesa un solo Dios revelado en Jesús, mientras la trad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19512) · [Primera clase del OA siguiente →](rel-cat-8b-oar-02.md#cl-19496)
+[← Clase anterior](#cl-19544) · [Primera clase del OA siguiente →](rel-cat-8b-oar-02.md#cl-19528)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

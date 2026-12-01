@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19687) · [Clase 2](#cl-19688) · [Clase 3](#cl-19689) · [Clase 4](#cl-19690) · [Clase 5](#cl-19691) · [Clase 6](#cl-19692)
+**Clases de este OA:** [Clase 1](#cl-19916) · [Clase 2](#cl-19917) · [Clase 3](#cl-19918) · [Clase 4](#cl-19919) · [Clase 5](#cl-19920) · [Clase 6](#cl-19921)
 
-### Clase 1 de 6: Elegir de verdad en la vida diaria {#cl-19687}
+### Clase 1 de 6: Elegir de verdad en la vida diaria {#cl-19916}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «libertades que humanizan: elegir, responder y hacer justicia» mediante la etapa de experiencia y preguntas de partida: una elección es más libre cuando se conoce lo que está en juego, existen alternativas y no hay presión que obligue; Pablo escribe que los creyentes fueron llamados a la libertad para servirse unos a otros por amor.
@@ -250,9 +250,9 @@ Respuesta: El primero es un consejo; el segundo presiona porque castiga a quien 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-4m-oar-02.md#cl-19668) · [Clase siguiente →](#cl-19688)
+[← Última clase del OA anterior](rel-cat-4m-oar-02.md#cl-19897) · [Clase siguiente →](#cl-19917)
 
-### Clase 2 de 6: Tres relatos y cartas sobre la libertad {#cl-19688}
+### Clase 2 de 6: Tres relatos y cartas sobre la libertad {#cl-19917}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «libertades que humanizan: elegir, responder y hacer justicia» mediante la etapa de lo que dice la fuente: el Éxodo cuenta que Dios escucha el clamor de un pueblo oprimido y envía a Moisés; el Evangelio de Juan presenta a Jesús enseñando que la verdad hace libres; Pablo une la libertad con el servicio.
@@ -455,9 +455,9 @@ Respuesta: La afirmación es inexacta: comparten el tema de la liberación y dif
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19687) · [Clase siguiente →](#cl-19689)
+[← Clase anterior](#cl-19916) · [Clase siguiente →](#cl-19918)
 
-### Clase 3 de 6: Libertad, coacción y responsabilidad {#cl-19689}
+### Clase 3 de 6: Libertad, coacción y responsabilidad {#cl-19918}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «libertades que humanizan: elegir, responder y hacer justicia» mediante la etapa de comprensión y vocabulario: el Catecismo describe la libertad como el poder de obrar o no obrar desde la razón y la voluntad, que hace a la persona responsable de sus actos en la medida en que son voluntarios; la ignorancia, la violencia o el miedo pueden disminuir esa responsabilidad.
@@ -660,9 +660,9 @@ Respuesta: La segunda es más responsable; a la primera todavía le corresponde 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19688) · [Clase siguiente →](#cl-19690)
+[← Clase anterior](#cl-19917) · [Clase siguiente →](#cl-19919)
 
-### Clase 4 de 6: Libertad y justicia en un primer empleo {#cl-19690}
+### Clase 4 de 6: Libertad y justicia en un primer empleo {#cl-19919}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «libertades que humanizan: elegir, responder y hacer justicia» mediante la etapa de ejemplo aplicado a la vida: el Catecismo advierte que ser libre no da derecho a hacer cualquier cosa y que sin condiciones económicas y sociales justas la libertad se debilita; la carta de Santiago denuncia el salario retenido a los trabajadores.
@@ -866,9 +866,9 @@ Respuesta: Reúne registros y orientación antes de actuar; así protege su situ
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19689) · [Clase siguiente →](#cl-19691)
+[← Clase anterior](#cl-19918) · [Clase siguiente →](#cl-19920)
 
-### Clase 5 de 6: Libertad religiosa y convivencia {#cl-19691}
+### Clase 5 de 6: Libertad religiosa y convivencia {#cl-19920}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «libertades que humanizan: elegir, responder y hacer justicia» mediante la etapa de diálogo y reflexión: el Concilio Vaticano II enseña que nadie debe ser obligado a actuar contra su conciencia en materia religiosa ni impedido de actuar según ella, dentro de límites justos; la Declaración Universal de Derechos Humanos reconoce la libertad de pensamiento, conciencia y religión.
@@ -1070,9 +1070,9 @@ Respuesta: También restringe sin razón suficiente la libertad: quienes desean 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19690) · [Clase siguiente →](#cl-19692)
+[← Clase anterior](#cl-19919) · [Clase siguiente →](#cl-19921)
 
-### Clase 6 de 6: Cierre: argumentar sobre una libertad que humaniza {#cl-19692}
+### Clase 6 de 6: Cierre: argumentar sobre una libertad que humaniza {#cl-19921}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «libertades que humanizan: elegir, responder y hacer justicia» mediante la etapa de cierre y autoevaluación: repasar las formas de libertad y juzgar un caso con criterios declarados: presión, información, responsabilidad, justicia y respeto de la conciencia ajena.
@@ -1276,7 +1276,7 @@ Respuesta: Corresponde retirar las fotos, reparar y avisar a un adulto; la liber
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19691) · [Primera clase del OA siguiente →](rel-cat-4m-oar-05.md#cl-19675)
+[← Clase anterior](#cl-19920) · [Primera clase del OA siguiente →](rel-cat-4m-oar-05.md#cl-19904)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19354) · [Clase 2](#cl-19355) · [Clase 3](#cl-19356) · [Clase 4](#cl-19357) · [Clase 5](#cl-19358) · [Clase 6](#cl-19359)
+**Clases de este OA:** [Clase 1](#cl-19375) · [Clase 2](#cl-19376) · [Clase 3](#cl-19377) · [Clase 4](#cl-19378) · [Clase 5](#cl-19379) · [Clase 6](#cl-19380)
 
-### Clase 1 de 6: Decir y hacer: la casa sobre la roca {#cl-19354}
+### Clase 1 de 6: Decir y hacer: la casa sobre la roca {#cl-19375}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los valores de Jesús en la vida diaria» mediante la etapa de experiencia y preguntas de partida: el evangelio de Mateo recoge la comparación de Jesús entre quien oye sus palabras y las practica, como quien edifica sobre roca, y quien las oye sin practicarlas, como quien edifica sobre arena.
@@ -250,9 +250,9 @@ Respuesta: Todavía no hay coherencia; puede corregirlo cumpliendo la tarea
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-6b-oar-03.md#cl-19341) · [Clase siguiente →](#cl-19355)
+[← Última clase del OA anterior](rel-cat-6b-oar-03.md#cl-19362) · [Clase siguiente →](#cl-19376)
 
-### Clase 2 de 6: Lo que se hace a los más pequeños {#cl-19355}
+### Clase 2 de 6: Lo que se hace a los más pequeños {#cl-19376}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los valores de Jesús en la vida diaria» mediante la etapa de lo que dice la fuente: el evangelio de Mateo cuenta que Jesús habló de dar de comer y de beber, acoger al forastero, vestir, visitar al enfermo y al preso, y dijo que lo hecho a los más pequeños se le hace a él.
@@ -454,9 +454,9 @@ Respuesta: Entregarla acompañado por un adulto, sin exponerse
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19354) · [Clase siguiente →](#cl-19356)
+[← Clase anterior](#cl-19375) · [Clase siguiente →](#cl-19377)
 
-### Clase 3 de 6: Misericordia: corazón que actúa {#cl-19356}
+### Clase 3 de 6: Misericordia: corazón que actúa {#cl-19377}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los valores de Jesús en la vida diaria» mediante la etapa de comprensión y vocabulario: se llama misericordia a la compasión que lleva a actuar; la tradición católica enumera obras de misericordia corporales y espirituales, y el evangelio de Lucas pide ser misericordiosos como el Padre.
@@ -658,9 +658,9 @@ Respuesta: Consolar, una obra espiritual
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19355) · [Clase siguiente →](#cl-19357)
+[← Clase anterior](#cl-19376) · [Clase siguiente →](#cl-19378)
 
-### Clase 4 de 6: Detenerse y preguntar: Bartimeo {#cl-19357}
+### Clase 4 de 6: Detenerse y preguntar: Bartimeo {#cl-19378}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los valores de Jesús en la vida diaria» mediante la etapa de ejemplo aplicado a la vida: el evangelio de Marcos cuenta que Bartimeo, un hombre ciego que pedía limosna, llamó a Jesús; algunos quisieron callarlo, pero Jesús se detuvo, lo hizo llamar, le preguntó qué quería y le devolvió la vista.
@@ -862,9 +862,9 @@ Respuesta: Preguntarle si desea ayuda y de qué forma antes de actuar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19356) · [Clase siguiente →](#cl-19358)
+[← Clase anterior](#cl-19377) · [Clase siguiente →](#cl-19379)
 
-### Clase 5 de 6: ¿Quién es el más importante? Servir {#cl-19358}
+### Clase 5 de 6: ¿Quién es el más importante? Servir {#cl-19379}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los valores de Jesús en la vida diaria» mediante la etapa de diálogo y reflexión: el evangelio de Marcos cuenta que los discípulos habían discutido sobre quién era el mayor, y que Jesús les dijo que el primero debe hacerse servidor de todos y puso en medio a un niño.
@@ -1066,9 +1066,9 @@ Respuesta: No; es un abuso y conviene contarlo a un adulto de confianza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19357) · [Clase siguiente →](#cl-19359)
+[← Clase anterior](#cl-19378) · [Clase siguiente →](#cl-19380)
 
-### Clase 6 de 6: Repasamos los valores que enriquecen la vida {#cl-19359}
+### Clase 6 de 6: Repasamos los valores que enriquecen la vida {#cl-19380}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los valores de Jesús en la vida diaria» mediante la etapa de cierre y autoevaluación: repasar la coherencia, el cuidado de quien necesita, la misericordia, la atención a quien llama y el servicio.
@@ -1269,7 +1269,7 @@ Respuesta: Enriquece al curso y a la sociedad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19358) · [Primera clase del OA siguiente →](rel-cat-6b-oar-01.md#cl-19348)
+[← Clase anterior](#cl-19379) · [Primera clase del OA siguiente →](rel-cat-6b-oar-01.md#cl-19369)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

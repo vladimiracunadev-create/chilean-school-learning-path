@@ -52,9 +52,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19306) · [Clase 2](#cl-19307) · [Clase 3](#cl-19308) · [Clase 4](#cl-19309) · [Clase 5](#cl-19310) · [Clase 6](#cl-19311) · [Clase 7](#cl-19312) · [Clase 8](#cl-19313)
+**Clases de este OA:** [Clase 1](#cl-19322) · [Clase 2](#cl-19323) · [Clase 3](#cl-19324) · [Clase 4](#cl-19325) · [Clase 5](#cl-19326) · [Clase 6](#cl-19327) · [Clase 7](#cl-19328) · [Clase 8](#cl-19329)
 
-### Clase 1 de 8: La historia de Israel y Judá {#cl-19306}
+### Clase 1 de 8: La historia de Israel y Judá {#cl-19322}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La historia de Israel y Judá» (unidad 2, objetivo 1, 3): después de Salomón el reino se dividió: Israel al norte, con Samaria como capital, y Judá al sur, con Jerusalén; siglos de reyes y profetas terminaron con la caída de ambos, y los textos presentan a un Dios compasivo y paciente.
@@ -256,9 +256,9 @@ Respuesta: La toma de Samaria
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-5b-oar-01.md#cl-19305) · [Clase siguiente →](#cl-19307)
+[← Última clase del OA anterior](rel-eva-5b-oar-01.md#cl-19321) · [Clase siguiente →](#cl-19323)
 
-### Clase 2 de 8: Elías y los profetas de Baal {#cl-19307}
+### Clase 2 de 8: Elías y los profetas de Baal {#cl-19323}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Elías y los profetas de Baal» (unidad 2, objetivo 2, 4, 5, 6): el relato cuenta que el rey Acab adoró a Baal, que Elías anunció una sequía, fue alimentado y que en el monte Carmelo pidió al pueblo decidirse; cayó fuego sobre su altar y el pueblo reconoció al Señor.
@@ -460,9 +460,9 @@ Respuesta: Confianza en lo anunciado, unida a generosidad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19306) · [Clase siguiente →](#cl-19308)
+[← Clase anterior](#cl-19322) · [Clase siguiente →](#cl-19324)
 
-### Clase 3 de 8: Elías en Horeb: debilidad y restauración {#cl-19308}
+### Clase 3 de 8: Elías en Horeb: debilidad y restauración {#cl-19324}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Elías en Horeb: debilidad y restauración» (unidad 2, objetivo 2, 3, 6): Elías huyó con miedo y desánimo; recibió comida y descanso, caminó hasta Horeb, percibió a Dios en un sonido suave, fue corregido y enviado otra vez, y supo que no estaba solo.
@@ -664,9 +664,9 @@ Respuesta: Que quedaban siete mil fieles
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19307) · [Clase siguiente →](#cl-19309)
+[← Clase anterior](#cl-19323) · [Clase siguiente →](#cl-19325)
 
-### Clase 4 de 8: Elías, el rey Acab y la viña de Nabot {#cl-19309}
+### Clase 4 de 8: Elías, el rey Acab y la viña de Nabot {#cl-19325}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Elías, el rey Acab y la viña de Nabot» (unidad 2, objetivo 2, 3, 9): el rey quiso la viña de Nabot, que no quiso venderla; Jezabel organizó una acusación falsa, Nabot perdió la vida y el rey tomó la viña; Elías lo enfrentó y Acab se humilló.
@@ -868,9 +868,9 @@ Respuesta: Cuando se usa el engaño para quitarle lo que no quiso vender
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19308) · [Clase siguiente →](#cl-19310)
+[← Clase anterior](#cl-19324) · [Clase siguiente →](#cl-19326)
 
-### Clase 5 de 8: Eliseo y los arameos: oponerse a la violencia {#cl-19310}
+### Clase 5 de 8: Eliseo y los arameos: oponerse a la violencia {#cl-19326}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Eliseo y los arameos: oponerse a la violencia» (unidad 2, objetivo 2, 6, 7): Eliseo avisaba al rey de Israel los planes arameos; un ejército rodeó su ciudad y su ayudante vio la protección de Dios; el profeta guió a los soldados a Samaria, pidió darles de comer y dejarlos volver.
@@ -1072,9 +1072,9 @@ Respuesta: Las bandas arameas dejaron de atacar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19309) · [Clase siguiente →](#cl-19311)
+[← Clase anterior](#cl-19325) · [Clase siguiente →](#cl-19327)
 
-### Clase 6 de 8: El profeta Eliseo {#cl-19311}
+### Clase 6 de 8: El profeta Eliseo {#cl-19327}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El profeta Eliseo» (unidad 2, objetivo 2, 5, 6): Eliseo dejó su arado para seguir a Elías, continuó su tarea y los relatos cuentan que ayudó a una viuda con aceite, que alcanzó el pan para muchos y que Naamán sanó, sin que el profeta aceptara regalos.
@@ -1276,9 +1276,9 @@ Respuesta: Reunir envases vacíos y echar en ellos su aceite
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19310) · [Clase siguiente →](#cl-19312)
+[← Clase anterior](#cl-19326) · [Clase siguiente →](#cl-19328)
 
-### Clase 7 de 8: Principios y valores cristianos en la familia {#cl-19312}
+### Clase 7 de 8: Principios y valores cristianos en la familia {#cl-19328}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Principios y valores cristianos en la familia» (unidad 2, objetivo 5, 7): pasajes que la tradición aplica a la familia: hablar de las enseñanzas, honrar y cuidar sin provocar enojo, vestirse de compasión, paciencia y perdón, y compartir en la escasez como la viuda con Elías.
@@ -1480,9 +1480,9 @@ Respuesta: También a los padres
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19311) · [Clase siguiente →](#cl-19313)
+[← Clase anterior](#cl-19327) · [Clase siguiente →](#cl-19329)
 
-### Clase 8 de 8: Idolatría y justicia {#cl-19313}
+### Clase 8 de 8: Idolatría y justicia {#cl-19329}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Idolatría y justicia» (unidad 2, objetivo 4, 8, 9): esta tradición llama idolatría a poner cualquier cosa en el lugar de Dios; los profetas unen la fidelidad con la justicia: Miqueas pide hacer justicia, amar la misericordia y andar humildemente.
@@ -1684,7 +1684,7 @@ Respuesta: Hacer justicia
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19312) · [Primera clase del OA siguiente →](rel-eva-5b-oar-03.md#cl-19314)
+[← Clase anterior](#cl-19328) · [Primera clase del OA siguiente →](rel-eva-5b-oar-03.md#cl-19330)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

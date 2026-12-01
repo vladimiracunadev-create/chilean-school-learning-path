@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19273) · [Clase 2](#cl-19274) · [Clase 3](#cl-19275) · [Clase 4](#cl-19276) · [Clase 5](#cl-19277) · [Clase 6](#cl-19278)
+**Clases de este OA:** [Clase 1](#cl-19289) · [Clase 2](#cl-19290) · [Clase 3](#cl-19291) · [Clase 4](#cl-19292) · [Clase 5](#cl-19293) · [Clase 6](#cl-19294)
 
-### Clase 1 de 6: Observamos nuestra casa común {#cl-19273}
+### Clase 1 de 6: Observamos nuestra casa común {#cl-19289}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la casa común: textos bíblicos y cuidado del medioambiente» mediante la etapa de experiencia y preguntas de partida: casa común es una forma de llamar al planeta que comparten todos los seres vivos; el salmo 24 proclama que la tierra y lo que hay en ella pertenecen al Señor, y según el programa católico eso pide cuidarla.
@@ -248,9 +248,9 @@ Respuesta: A los animales del agua y a las personas que viven río abajo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-5b-oar-05.md#cl-19284) · [Clase siguiente →](#cl-19274)
+[← Última clase del OA anterior](rel-cat-5b-oar-05.md#cl-19300) · [Clase siguiente →](#cl-19290)
 
-### Clase 2 de 6: El jardín: cultivar y cuidar {#cl-19274}
+### Clase 2 de 6: El jardín: cultivar y cuidar {#cl-19290}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la casa común: textos bíblicos y cuidado del medioambiente» mediante la etapa de lo que dice la fuente: el relato de Génesis cuenta que Dios plantó un jardín en Edén, puso allí al ser humano y le encargó cultivarlo y cuidarlo.
@@ -451,9 +451,9 @@ Respuesta: Falta cuidar, porque se saca el fruto sin proteger el huerto
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19273) · [Clase siguiente →](#cl-19275)
+[← Clase anterior](#cl-19289) · [Clase siguiente →](#cl-19291)
 
-### Clase 3 de 6: Palabras de la ecología: ecosistema y contaminación {#cl-19275}
+### Clase 3 de 6: Palabras de la ecología: ecosistema y contaminación {#cl-19291}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la casa común: textos bíblicos y cuidado del medioambiente» mediante la etapa de comprensión y vocabulario: un ecosistema reúne seres vivos y el ambiente con el que se relacionan; el salmo 104 describe manantiales, animales, aves y plantas unidos en una misma creación, y la encíclica Laudato si' del papa Francisco habla de la casa común.
@@ -655,9 +655,9 @@ Respuesta: Contaminación acústica
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19274) · [Clase siguiente →](#cl-19276)
+[← Clase anterior](#cl-19290) · [Clase siguiente →](#cl-19292)
 
-### Clase 4 de 6: La tierra descansa y el nido se respeta {#cl-19276}
+### Clase 4 de 6: La tierra descansa y el nido se respeta {#cl-19292}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la casa común: textos bíblicos y cuidado del medioambiente» mediante la etapa de ejemplo aplicado a la vida: las leyes antiguas de Israel mandaban dejar descansar la tierra cada séptimo año y no tomar a la vez a un ave madre y sus crías; hoy ayudan a pensar en límites para usar lo que la naturaleza ofrece.
@@ -858,9 +858,9 @@ Respuesta: Guardar una parte de las semillas para volver a sembrar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19275) · [Clase siguiente →](#cl-19277)
+[← Clase anterior](#cl-19291) · [Clase siguiente →](#cl-19293)
 
-### Clase 5 de 6: Que nada se pierda: proponemos juntos {#cl-19277}
+### Clase 5 de 6: Que nada se pierda: proponemos juntos {#cl-19293}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la casa común: textos bíblicos y cuidado del medioambiente» mediante la etapa de diálogo y reflexión: el evangelio de Juan cuenta que, después de alimentar a una multitud, Jesús pidió recoger lo que sobró para que nada se perdiera; el curso puede relacionarlo con reducir, reutilizar y reciclar, y acordar propuestas escuchando razones.
@@ -1062,9 +1062,9 @@ Respuesta: Gastar menos desde hoy y probar el punto de reciclaje con responsable
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19276) · [Clase siguiente →](#cl-19278)
+[← Clase anterior](#cl-19292) · [Clase siguiente →](#cl-19294)
 
-### Clase 6 de 6: Repasamos el cuidado de la casa común {#cl-19278}
+### Clase 6 de 6: Repasamos el cuidado de la casa común {#cl-19294}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la casa común: textos bíblicos y cuidado del medioambiente» mediante la etapa de cierre y autoevaluación: repasar los textos bíblicos, las palabras de la ecología y las acciones concretas de cuidado.
@@ -1266,7 +1266,7 @@ Respuesta: Juan 6,12-13, aplicado al cuidado de los alimentos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19277) · [Primera clase del OA siguiente →](rel-cat-5b-oar-03.md#cl-19291)
+[← Clase anterior](#cl-19293) · [Primera clase del OA siguiente →](rel-cat-5b-oar-03.md#cl-19307)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

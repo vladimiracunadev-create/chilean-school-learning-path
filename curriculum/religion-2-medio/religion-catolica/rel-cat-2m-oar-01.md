@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19585) · [Clase 2](#cl-19586) · [Clase 3](#cl-19587) · [Clase 4](#cl-19588) · [Clase 5](#cl-19589) · [Clase 6](#cl-19590)
+**Clases de este OA:** [Clase 1](#cl-19684) · [Clase 2](#cl-19685) · [Clase 3](#cl-19686) · [Clase 4](#cl-19687) · [Clase 5](#cl-19688) · [Clase 6](#cl-19689)
 
-### Clase 1 de 6: La cultura que se hace cada día {#cl-19585}
+### Clase 1 de 6: La cultura que se hace cada día {#cl-19684}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la cultura como creación humana en la que cada persona aporta» mediante la etapa de experiencia y preguntas de partida: la cultura incluye lenguas, costumbres, conocimientos, obras y modos de convivir que las personas reciben, crean y transforman; el relato de Génesis cuenta que Dios presentó los animales al ser humano para que les pusiera nombre.
@@ -251,9 +251,9 @@ Respuesta: El relato cuenta que el ser humano nombró a los animales y, al aplic
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19586)
+[Clase siguiente →](#cl-19685)
 
-### Clase 2 de 6: Gaudium et spes: la persona se cultiva y crea cultura {#cl-19586}
+### Clase 2 de 6: Gaudium et spes: la persona se cultiva y crea cultura {#cl-19685}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la cultura como creación humana en la que cada persona aporta» mediante la etapa de lo que dice la fuente: el Concilio Vaticano II enseña en Gaudium et spes (1965) que la persona alcanza una vida plenamente humana mediante la cultura, que en sentido amplio abarca todo aquello con lo que desarrolla sus capacidades de cuerpo y espíritu; también señala que crece la conciencia de ser autores de la cultura de la propia comunidad.
@@ -457,9 +457,9 @@ Respuesta: Ella actúa como autora de cultura y se hace cargo del efecto de su a
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19585) · [Clase siguiente →](#cl-19587)
+[← Clase anterior](#cl-19684) · [Clase siguiente →](#cl-19686)
 
-### Clase 3 de 6: Naturaleza, cultura, patrimonio e identidad {#cl-19587}
+### Clase 3 de 6: Naturaleza, cultura, patrimonio e identidad {#cl-19686}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la cultura como creación humana en la que cada persona aporta» mediante la etapa de comprensión y vocabulario: se distingue lo que existe sin haber sido fabricado de lo que las personas hacen con ello; Gaudium et spes explica que se puede hablar de culturas en plural, porque hay distintos estilos de vida y escalas de valores ligados a la historia de cada pueblo.
@@ -662,9 +662,9 @@ Respuesta: Puede considerarse patrimonio de ese grupo, ya que lo valora y procur
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19586) · [Clase siguiente →](#cl-19588)
+[← Clase anterior](#cl-19685) · [Clase siguiente →](#cl-19687)
 
-### Clase 4 de 6: Talentos puestos al servicio de otros {#cl-19588}
+### Clase 4 de 6: Talentos puestos al servicio de otros {#cl-19687}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la cultura como creación humana en la que cada persona aporta» mediante la etapa de ejemplo aplicado a la vida: Mateo cuenta una parábola en la que un hombre confía talentos a sus servidores antes de viajar: dos los hacen rendir y uno entierra el suyo; Pablo enseña que hay dones distintos dados a cada persona para el bien común.
@@ -867,9 +867,9 @@ Respuesta: La frase debe decir que el relato habla de dinero y que, por interpre
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19587) · [Clase siguiente →](#cl-19589)
+[← Clase anterior](#cl-19686) · [Clase siguiente →](#cl-19688)
 
-### Clase 5 de 6: Diálogo: fe cristiana y culturas distintas {#cl-19589}
+### Clase 5 de 6: Diálogo: fe cristiana y culturas distintas {#cl-19688}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la cultura como creación humana en la que cada persona aporta» mediante la etapa de diálogo y reflexión: Gaudium et spes enseña que existen muchos vínculos entre el mensaje cristiano y la cultura, y que la Iglesia no queda atada de forma exclusiva a un pueblo ni a un modo de vida; el relato de Hechos cuenta que Pablo, al hablar en Atenas, citó a poetas de esa cultura.
@@ -1073,9 +1073,9 @@ Respuesta: Según los datos, el encuentro cumple los tres criterios, aunque falt
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19588) · [Clase siguiente →](#cl-19590)
+[← Clase anterior](#cl-19687) · [Clase siguiente →](#cl-19689)
 
-### Clase 6 de 6: Cierre: una cultura inclusiva y corresponsable {#cl-19590}
+### Clase 6 de 6: Cierre: una cultura inclusiva y corresponsable {#cl-19689}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la cultura como creación humana en la que cada persona aporta» mediante la etapa de cierre y autoevaluación: repasar la creación cultural, los aportes propios y los dones compartidos; en esta tradición se enseña que cada persona tiene parte de responsabilidad en la cultura de su comunidad.
@@ -1278,7 +1278,7 @@ Respuesta: Todos responden por una parte, y quien decide recursos o permisos asu
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19589) · [Primera clase del OA siguiente →](rel-cat-2m-oar-03.md#cl-19591)
+[← Clase anterior](#cl-19688) · [Primera clase del OA siguiente →](rel-cat-2m-oar-03.md#cl-19690)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

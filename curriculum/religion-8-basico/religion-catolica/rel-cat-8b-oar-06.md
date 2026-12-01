@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19502) · [Clase 2](#cl-19503) · [Clase 3](#cl-19504) · [Clase 4](#cl-19505) · [Clase 5](#cl-19506) · [Clase 6](#cl-19507)
+**Clases de este OA:** [Clase 1](#cl-19534) · [Clase 2](#cl-19535) · [Clase 3](#cl-19536) · [Clase 4](#cl-19537) · [Clase 5](#cl-19538) · [Clase 6](#cl-19539)
 
-### Clase 1 de 6: Huellas religiosas en la vida diaria {#cl-19502}
+### Clase 1 de 6: Huellas religiosas en la vida diaria {#cl-19534}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la búsqueda de trascendencia en las religiones» mediante la etapa de experiencia y preguntas de partida: nombres, calles, monumentos y templos muestran búsquedas de trascendencia; el libro de los Hechos cuenta que Pablo, en Atenas, observó los lugares de culto, halló un altar dedicado a un dios desconocido y reconoció que la gente era muy religiosa.
@@ -251,9 +251,9 @@ Respuesta: El altar dedicado a un dios desconocido
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-8b-oar-04.md#cl-19495) · [Clase siguiente →](#cl-19503)
+[← Última clase del OA anterior](rel-cat-8b-oar-04.md#cl-19527) · [Clase siguiente →](#cl-19535)
 
-### Clase 2 de 6: Jesús y su Padre: un modelo de relación {#cl-19503}
+### Clase 2 de 6: Jesús y su Padre: un modelo de relación {#cl-19535}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la búsqueda de trascendencia en las religiones» mediante la etapa de lo que dice la fuente: el evangelio de Marcos cuenta que Jesús salió de madrugada a un lugar solitario para orar, y el de Lucas que un discípulo le pidió enseñarles a orar y Jesús les enseñó a llamar Padre a Dios.
@@ -459,9 +459,9 @@ Respuesta: Una cercanía confiada que otros desean aprender
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19502) · [Clase siguiente →](#cl-19504)
+[← Clase anterior](#cl-19534) · [Clase siguiente →](#cl-19536)
 
-### Clase 3 de 6: Rito, relato sagrado, norma y signo {#cl-19504}
+### Clase 3 de 6: Rito, relato sagrado, norma y signo {#cl-19536}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la búsqueda de trascendencia en las religiones» mediante la etapa de comprensión y vocabulario: las religiones suelen tener ritos, relatos sagrados, formas de vida y signos; según el libro de los Hechos, Pablo enseñó que Dios hizo las naciones para que lo buscaran y que no está lejos de cada persona.
@@ -665,9 +665,9 @@ Respuesta: Para que lo buscaran, y Pablo agrega que no está lejos de cada perso
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19503) · [Clase siguiente →](#cl-19505)
+[← Clase anterior](#cl-19535) · [Clase siguiente →](#cl-19537)
 
-### Clase 4 de 6: Comparar religiones: judaísmo, cristianismo e islam {#cl-19505}
+### Clase 4 de 6: Comparar religiones: judaísmo, cristianismo e islam {#cl-19537}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la búsqueda de trascendencia en las religiones» mediante la etapa de ejemplo aplicado a la vida: judaísmo, cristianismo e islam creen en un solo Dios y tienen diferencias importantes; el evangelio de Mateo muestra a Jesús resumiendo la ley en amar a Dios y al prójimo, con palabras que ya estaban en el Deuteronomio y el Levítico.
@@ -871,9 +871,9 @@ Respuesta: Jesús retoma el mandato de amar a Dios que ya aparece en Deuteronomi
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19504) · [Clase siguiente →](#cl-19506)
+[← Clase anterior](#cl-19536) · [Clase siguiente →](#cl-19538)
 
-### Clase 5 de 6: Ecumenismo, libertad religiosa y tolerancia {#cl-19506}
+### Clase 5 de 6: Ecumenismo, libertad religiosa y tolerancia {#cl-19538}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la búsqueda de trascendencia en las religiones» mediante la etapa de diálogo y reflexión: el evangelio de Juan recoge el deseo de Jesús de que sus discípulos sean uno, base del ecumenismo; Marcos cuenta que Jesús pidió no impedir a alguien ajeno al grupo que actuaba en su nombre.
@@ -1077,9 +1077,9 @@ Respuesta: Que impidan hacer algo en su nombre a una persona solo por no pertene
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19505) · [Clase siguiente →](#cl-19507)
+[← Clase anterior](#cl-19537) · [Clase siguiente →](#cl-19539)
 
-### Clase 6 de 6: Repasamos la búsqueda de trascendencia {#cl-19507}
+### Clase 6 de 6: Repasamos la búsqueda de trascendencia {#cl-19539}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la búsqueda de trascendencia en las religiones» mediante la etapa de cierre y autoevaluación: repasar las huellas religiosas, los elementos comunes, las comparaciones, el diálogo y la relación de Jesús con su Padre.
@@ -1283,7 +1283,7 @@ Respuesta: Marcos 1,35, leído como modelo de relación confiada con el Padre
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19506)
+[← Clase anterior](#cl-19538)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

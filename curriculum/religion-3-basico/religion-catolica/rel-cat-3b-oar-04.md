@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19120) · [Clase 2](#cl-19121) · [Clase 3](#cl-19122) · [Clase 4](#cl-19123) · [Clase 5](#cl-19124) · [Clase 6](#cl-19125)
+**Clases de este OA:** [Clase 1](#cl-19127) · [Clase 2](#cl-19128) · [Clase 3](#cl-19129) · [Clase 4](#cl-19130) · [Clase 5](#cl-19131) · [Clase 6](#cl-19132)
 
-### Clase 1 de 6: Cada persona es única {#cl-19120}
+### Clase 1 de 6: Cada persona es única {#cl-19127}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «personas distintas con responsabilidades» mediante la etapa de experiencia y preguntas de partida: las personas se diferencian en su cuerpo, sus emociones, sus ideas y su manera de actuar; el Salmo 139 expresa que Dios conoce a cada una y la formó, y en esta tradición cada persona es única.
@@ -248,9 +248,9 @@ Respuesta: Su idea ordena el trabajo y facilita las piezas del centro
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-3b-oar-02.md#cl-19143) · [Clase siguiente →](#cl-19121)
+[← Última clase del OA anterior](rel-cat-3b-oar-02.md#cl-19150) · [Clase siguiente →](#cl-19128)
 
-### Clase 2 de 6: El relato de los talentos {#cl-19121}
+### Clase 2 de 6: El relato de los talentos {#cl-19128}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «personas distintas con responsabilidades» mediante la etapa de lo que dice la fuente: Jesús contó que un hombre repartió talentos, que eran dinero, según la capacidad de tres servidores; dos los hicieron rendir y el tercero, por miedo, escondió el suyo; el programa usa el relato para hablar de poner en juego lo recibido.
@@ -451,9 +451,9 @@ Respuesta: El segundo hizo rendir lo recibido y el tercero lo escondió
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19120) · [Clase siguiente →](#cl-19122)
+[← Clase anterior](#cl-19127) · [Clase siguiente →](#cl-19129)
 
-### Clase 3 de 6: Palabras para entender: diversidad, don y responsabilidad {#cl-19122}
+### Clase 3 de 6: Palabras para entender: diversidad, don y responsabilidad {#cl-19129}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «personas distintas con responsabilidades» mediante la etapa de comprensión y vocabulario: Pablo compara a la comunidad con un cuerpo de muchos miembros con funciones distintas, y nombra dones diferentes, como servir, enseñar, animar y compartir.
@@ -654,9 +654,9 @@ Respuesta: El don de enseñar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19121) · [Clase siguiente →](#cl-19123)
+[← Clase anterior](#cl-19128) · [Clase siguiente →](#cl-19130)
 
-### Clase 4 de 6: Soy responsable en lo pequeño {#cl-19123}
+### Clase 4 de 6: Soy responsable en lo pequeño {#cl-19130}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «personas distintas con responsabilidades» mediante la etapa de ejemplo aplicado a la vida: Jesús enseñó que quien es fiel en lo muy poco también lo es en lo mucho; cumplir tareas pequeñas tiene consecuencias para uno mismo y para el grupo.
@@ -857,9 +857,9 @@ Respuesta: Avisar, regar y anotar el turno para cumplirlo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19122) · [Clase siguiente →](#cl-19124)
+[← Clase anterior](#cl-19129) · [Clase siguiente →](#cl-19131)
 
-### Clase 5 de 6: Escuchar antes de responder {#cl-19124}
+### Clase 5 de 6: Escuchar antes de responder {#cl-19131}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «personas distintas con responsabilidades» mediante la etapa de diálogo y reflexión: la carta de Santiago aconseja escuchar con prontitud y no apurarse a hablar ni a enojarse; eso ayuda a conversar entre personas que piensan distinto.
@@ -1060,9 +1060,9 @@ Respuesta: Diciendo lo que entendió antes de dar su opinión
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19123) · [Clase siguiente →](#cl-19125)
+[← Clase anterior](#cl-19130) · [Clase siguiente →](#cl-19132)
 
-### Clase 6 de 6: Repasamos la diversidad y la responsabilidad {#cl-19125}
+### Clase 6 de 6: Repasamos la diversidad y la responsabilidad {#cl-19132}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «personas distintas con responsabilidades» mediante la etapa de cierre y autoevaluación: repasar que cada persona es única, el relato de los talentos, la imagen del cuerpo, la fidelidad en lo pequeño y la escucha.
@@ -1263,7 +1263,7 @@ Respuesta: Acompañar y animar a quien llega al grupo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19124) · [Primera clase del OA siguiente →](rel-cat-3b-oar-06.md#cl-19144)
+[← Clase anterior](#cl-19131) · [Primera clase del OA siguiente →](rel-cat-3b-oar-06.md#cl-19151)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19342) · [Clase 2](#cl-19343) · [Clase 3](#cl-19344) · [Clase 4](#cl-19345) · [Clase 5](#cl-19346) · [Clase 6](#cl-19347)
+**Clases de este OA:** [Clase 1](#cl-19363) · [Clase 2](#cl-19364) · [Clase 3](#cl-19365) · [Clase 4](#cl-19366) · [Clase 5](#cl-19367) · [Clase 6](#cl-19368)
 
-### Clase 1 de 6: Comunidades de ayer y grupos de hoy {#cl-19342}
+### Clase 1 de 6: Comunidades de ayer y grupos de hoy {#cl-19363}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las primeras comunidades cristianas y las experiencias de hoy» mediante la etapa de experiencia y preguntas de partida: el libro de los Hechos cuenta que los primeros cristianos se mantenían constantes en la enseñanza de los apóstoles, en la vida común, en partir el pan y en la oración, y que comían juntos con alegría.
@@ -249,9 +249,9 @@ Respuesta: No; es un dato del club, que sirve para compararlo con la constancia 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-6b-oar-01.md#cl-19353) · [Clase siguiente →](#cl-19343)
+[← Última clase del OA anterior](rel-cat-6b-oar-01.md#cl-19374) · [Clase siguiente →](#cl-19364)
 
-### Clase 2 de 6: Un solo corazón: compartir según la necesidad {#cl-19343}
+### Clase 2 de 6: Un solo corazón: compartir según la necesidad {#cl-19364}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las primeras comunidades cristianas y las experiencias de hoy» mediante la etapa de lo que dice la fuente: el libro de los Hechos cuenta que la comunidad tenía un solo corazón, que ponían sus bienes en común, que quienes tenían campos o casas los vendían y que se repartía a cada uno según su necesidad.
@@ -453,9 +453,9 @@ Respuesta: Venden el campo, llevan el dinero y se reparte
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19342) · [Clase siguiente →](#cl-19344)
+[← Clase anterior](#cl-19363) · [Clase siguiente →](#cl-19365)
 
-### Clase 3 de 6: Muchas lenguas en Pentecostés {#cl-19344}
+### Clase 3 de 6: Muchas lenguas en Pentecostés {#cl-19365}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las primeras comunidades cristianas y las experiencias de hoy» mediante la etapa de comprensión y vocabulario: el libro de los Hechos cuenta que en la fiesta de Pentecostés los discípulos recibieron el Espíritu Santo y que personas venidas de muchos lugares los oyeron hablar en sus propias lenguas.
@@ -657,9 +657,9 @@ Respuesta: Cultura
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19343) · [Clase siguiente →](#cl-19345)
+[← Clase anterior](#cl-19364) · [Clase siguiente →](#cl-19366)
 
-### Clase 4 de 6: Un reparto injusto y cómo se corrigió {#cl-19345}
+### Clase 4 de 6: Un reparto injusto y cómo se corrigió {#cl-19366}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las primeras comunidades cristianas y las experiencias de hoy» mediante la etapa de ejemplo aplicado a la vida: el libro de los Hechos cuenta que creyentes de habla griega reclamaron porque sus viudas quedaban desatendidas en el reparto diario, y que la comunidad eligió a siete personas para ese servicio.
@@ -861,9 +861,9 @@ Respuesta: Para atender el servicio sin descuidar el anuncio de la palabra de Di
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19344) · [Clase siguiente →](#cl-19346)
+[← Clase anterior](#cl-19365) · [Clase siguiente →](#cl-19367)
 
-### Clase 5 de 6: Pensar distinto sin despreciarse {#cl-19346}
+### Clase 5 de 6: Pensar distinto sin despreciarse {#cl-19367}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las primeras comunidades cristianas y las experiencias de hoy» mediante la etapa de diálogo y reflexión: Pablo escribió a los cristianos de Roma que unos comían de todo y otros solo verduras por convicción, y les pidió no despreciarse ni juzgarse por eso.
@@ -1065,9 +1065,9 @@ Respuesta: Retirar el insulto, explicar su razón y escuchar la de Julieta
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19345) · [Clase siguiente →](#cl-19347)
+[← Clase anterior](#cl-19366) · [Clase siguiente →](#cl-19368)
 
-### Clase 6 de 6: Repasamos las primeras comunidades {#cl-19347}
+### Clase 6 de 6: Repasamos las primeras comunidades {#cl-19368}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las primeras comunidades cristianas y las experiencias de hoy» mediante la etapa de cierre y autoevaluación: repasar la vida común, el compartir, las muchas lenguas, la solución de un reparto injusto y el respeto entre quienes piensan distinto.
@@ -1268,7 +1268,7 @@ Respuesta: No; la venta se cuenta en Hechos 4, y Hechos 6 trata un reclamo sobre
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19346) · [Primera clase del OA siguiente →](rel-cat-6b-oar-04.md#cl-19366)
+[← Clase anterior](#cl-19367) · [Primera clase del OA siguiente →](rel-cat-6b-oar-04.md#cl-19387)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

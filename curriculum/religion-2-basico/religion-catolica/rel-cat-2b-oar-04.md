@@ -47,9 +47,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19070) · [Clase 2](#cl-19071) · [Clase 3](#cl-19072) · [Clase 4](#cl-19073) · [Clase 5](#cl-19074) · [Clase 6](#cl-19075)
+**Clases de este OA:** [Clase 1](#cl-19074) · [Clase 2](#cl-19075) · [Clase 3](#cl-19076) · [Clase 4](#cl-19077) · [Clase 5](#cl-19078) · [Clase 6](#cl-19079)
 
-### Clase 1 de 6: ¿Qué hace un buen amigo? {#cl-19070}
+### Clase 1 de 6: ¿Qué hace un buen amigo? {#cl-19074}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vivir como hermanos y amigos» mediante la etapa de experiencia y preguntas de partida: un buen amigo acompaña en los buenos y en los malos momentos y no pide hacer algo que dañe.
@@ -250,9 +250,9 @@ Respuesta: Decir que no y avisar a un adulto si insiste
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-2b-oar-03.md#cl-19063) · [Clase siguiente →](#cl-19071)
+[← Última clase del OA anterior](rel-cat-2b-oar-03.md#cl-19067) · [Clase siguiente →](#cl-19075)
 
-### Clase 2 de 6: El relato: el padre y sus dos hijos {#cl-19071}
+### Clase 2 de 6: El relato: el padre y sus dos hijos {#cl-19075}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vivir como hermanos y amigos» mediante la etapa de lo que dice la fuente: Jesús contó que un hijo se fue y gastó su parte, volvió, y su padre corrió a abrazarlo; el hermano mayor se enojó y el padre salió a hablar con él.
@@ -453,9 +453,9 @@ Respuesta: Salió a hablar con él
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19070) · [Clase siguiente →](#cl-19072)
+[← Clase anterior](#cl-19074) · [Clase siguiente →](#cl-19076)
 
-### Clase 3 de 6: Palabras para entender: hijo de Dios y hermano {#cl-19072}
+### Clase 3 de 6: Palabras para entender: hijo de Dios y hermano {#cl-19076}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vivir como hermanos y amigos» mediante la etapa de comprensión y vocabulario: según el programa católico las personas son hijas de Dios y por eso hermanas con la misma dignidad; Gálatas llama hijos de Dios a quienes creen en Cristo.
@@ -656,9 +656,9 @@ Respuesta: El programa católico enseña que las personas son hermanas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19071) · [Clase siguiente →](#cl-19073)
+[← Clase anterior](#cl-19075) · [Clase siguiente →](#cl-19077)
 
-### Clase 4 de 6: Amigos que sirven {#cl-19073}
+### Clase 4 de 6: Amigos que sirven {#cl-19077}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vivir como hermanos y amigos» mediante la etapa de ejemplo aplicado a la vida: el relato de Juan cuenta que Jesús lavó los pies a sus discípulos y les pidió hacer lo mismo entre ellos: servir con humildad.
@@ -859,9 +859,9 @@ Respuesta: Ordenar los libros que quedaron sueltos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19072) · [Clase siguiente →](#cl-19074)
+[← Clase anterior](#cl-19076) · [Clase siguiente →](#cl-19078)
 
-### Clase 5 de 6: En paz con quien piensa distinto {#cl-19074}
+### Clase 5 de 6: En paz con quien piensa distinto {#cl-19078}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vivir como hermanos y amigos» mediante la etapa de diálogo y reflexión: en esta tradición se enseña a procurar vivir en paz con todos, en cuanto dependa de uno, sin dejar de pedir ayuda si alguien hace daño.
@@ -1062,9 +1062,9 @@ Respuesta: Avisa a un adulto de confianza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19073) · [Clase siguiente →](#cl-19075)
+[← Clase anterior](#cl-19077) · [Clase siguiente →](#cl-19079)
 
-### Clase 6 de 6: Repasamos ser hermanos y amigos {#cl-19075}
+### Clase 6 de 6: Repasamos ser hermanos y amigos {#cl-19079}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vivir como hermanos y amigos» mediante la etapa de cierre y autoevaluación: repasar el relato del padre y sus hijos, el servicio y la amistad como camino para vivir como hermanos.
@@ -1265,7 +1265,7 @@ Respuesta: «Confiar»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19074) · [Primera clase del OA siguiente →](rel-cat-2b-oar-01.md#cl-19064)
+[← Clase anterior](#cl-19078) · [Primera clase del OA siguiente →](rel-cat-2b-oar-01.md#cl-19068)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

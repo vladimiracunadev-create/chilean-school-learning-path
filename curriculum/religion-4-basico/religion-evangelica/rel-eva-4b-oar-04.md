@@ -52,9 +52,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19254) · [Clase 2](#cl-19255) · [Clase 3](#cl-19256) · [Clase 4](#cl-19257) · [Clase 5](#cl-19258) · [Clase 6](#cl-19259) · [Clase 7](#cl-19260)
+**Clases de este OA:** [Clase 1](#cl-19265) · [Clase 2](#cl-19266) · [Clase 3](#cl-19267) · [Clase 4](#cl-19268) · [Clase 5](#cl-19269) · [Clase 6](#cl-19270) · [Clase 7](#cl-19271)
 
-### Clase 1 de 7: La Biblia, un libro inspirado {#cl-19254}
+### Clase 1 de 7: La Biblia, un libro inspirado {#cl-19265}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La Biblia, un libro inspirado» (unidad 4, objetivo 1): según la tradición evangélica, Dios es autor de la Biblia porque inspiró a quienes la escribieron; es una colección de 66 libros en sus ediciones evangélicas.
@@ -256,9 +256,9 @@ Respuesta: Enseñar, reprender, corregir y formar en lo justo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-4b-oar-03.md#cl-19253) · [Clase siguiente →](#cl-19255)
+[← Última clase del OA anterior](rel-eva-4b-oar-03.md#cl-19264) · [Clase siguiente →](#cl-19266)
 
-### Clase 2 de 7: Las partes del Antiguo Testamento {#cl-19255}
+### Clase 2 de 7: Las partes del Antiguo Testamento {#cl-19266}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Las partes del Antiguo Testamento» (unidad 4, objetivo 2): en las Biblias evangélicas el Antiguo Testamento tiene 39 libros: 5 de la Ley, 12 históricos, 5 poéticos, 5 profetas mayores y 12 profetas menores.
@@ -460,9 +460,9 @@ Respuesta: En los libros históricos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19254) · [Clase siguiente →](#cl-19256)
+[← Clase anterior](#cl-19265) · [Clase siguiente →](#cl-19267)
 
-### Clase 3 de 7: Las partes del Nuevo Testamento {#cl-19256}
+### Clase 3 de 7: Las partes del Nuevo Testamento {#cl-19267}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Las partes del Nuevo Testamento» (unidad 4, objetivo 3): el Nuevo Testamento tiene 27 libros: 4 evangelios, Hechos, 13 cartas de Pablo, 8 cartas más (Hebreos y las generales) y Apocalipsis.
@@ -664,9 +664,9 @@ Respuesta: Después
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19255) · [Clase siguiente →](#cl-19257)
+[← Clase anterior](#cl-19266) · [Clase siguiente →](#cl-19268)
 
-### Clase 4 de 7: Cómo se transmitió la Biblia {#cl-19257}
+### Clase 4 de 7: Cómo se transmitió la Biblia {#cl-19268}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cómo se transmitió la Biblia» (unidad 4, objetivo 4): los relatos se contaron de viva voz, se escribieron en hebreo, arameo y griego, se copiaron a mano, se tradujeron y se imprimieron.
@@ -868,9 +868,9 @@ Respuesta: 33 años
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19256) · [Clase siguiente →](#cl-19258)
+[← Clase anterior](#cl-19267) · [Clase siguiente →](#cl-19269)
 
-### Clase 5 de 7: La sabiduría que enseña la Biblia {#cl-19258}
+### Clase 5 de 7: La sabiduría que enseña la Biblia {#cl-19269}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La sabiduría que enseña la Biblia» (unidad 4, objetivo 5, 6): estos pasajes dicen que el respeto a Dios es el comienzo del saber, que es feliz quien halla sabiduría, que la sabiduría fortalece y que el salmista promete guardar las enseñanzas justas.
@@ -1072,9 +1072,9 @@ Respuesta: Eclesiastés 7:19
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19257) · [Clase siguiente →](#cl-19259)
+[← Clase anterior](#cl-19268) · [Clase siguiente →](#cl-19270)
 
-### Clase 6 de 7: Jesús, el centro de la Biblia {#cl-19259}
+### Clase 6 de 7: Jesús, el centro de la Biblia {#cl-19270}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús, el centro de la Biblia» (unidad 4, objetivo 7): en esta tradición se enseña que toda la Biblia conduce a Jesús: Juan lo presenta como la Palabra, y Colosenses dice que en él habita la plenitud y que por él llega la paz.
@@ -1276,9 +1276,9 @@ Respuesta: Lucas 24:27
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19258) · [Clase siguiente →](#cl-19260)
+[← Clase anterior](#cl-19269) · [Clase siguiente →](#cl-19271)
 
-### Clase 7 de 7: Las parábolas de Jesús {#cl-19260}
+### Clase 7 de 7: Las parábolas de Jesús {#cl-19271}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Las parábolas de Jesús» (unidad 4, objetivo 8): las parábolas son relatos con enseñanza: la del padre y sus dos hijos habla de recibir al que vuelve, y las del tesoro, la perla y la red hablan del valor del Reino y de lo que se separa al final.
@@ -1480,7 +1480,7 @@ Respuesta: Corre y lo abraza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19259)
+[← Clase anterior](#cl-19270)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

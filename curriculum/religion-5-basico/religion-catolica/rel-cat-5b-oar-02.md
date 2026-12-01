@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19261) · [Clase 2](#cl-19262) · [Clase 3](#cl-19263) · [Clase 4](#cl-19264) · [Clase 5](#cl-19265) · [Clase 6](#cl-19266)
+**Clases de este OA:** [Clase 1](#cl-19277) · [Clase 2](#cl-19278) · [Clase 3](#cl-19279) · [Clase 4](#cl-19280) · [Clase 5](#cl-19281) · [Clase 6](#cl-19282)
 
-### Clase 1 de 6: Convivir se aprende en cada lugar {#cl-19261}
+### Clase 1 de 6: Convivir se aprende en cada lugar {#cl-19277}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «actitudes que cuidan la convivencia» mediante la etapa de experiencia y preguntas de partida: la convivencia depende en parte de las actitudes de cada persona en la casa, el curso y las amistades; la carta a los Romanos invita a vivir en paz con todos en lo que dependa de uno.
@@ -251,9 +251,9 @@ Respuesta: Depende de él hablar con respeto, aunque no controle lo que haga su 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19262)
+[Clase siguiente →](#cl-19278)
 
-### Clase 2 de 6: Jesús lava los pies: servir a los demás {#cl-19262}
+### Clase 2 de 6: Jesús lava los pies: servir a los demás {#cl-19278}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «actitudes que cuidan la convivencia» mediante la etapa de lo que dice la fuente: el evangelio de Juan cuenta que, en una cena, Jesús lavó los pies a sus discípulos, que Pedro se resistió al comienzo y que Jesús les pidió seguir ese ejemplo de servicio.
@@ -456,9 +456,9 @@ Respuesta: Quien dirige puede dar ejemplo ayudando a ordenar con los demás
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19261) · [Clase siguiente →](#cl-19263)
+[← Clase anterior](#cl-19277) · [Clase siguiente →](#cl-19279)
 
-### Clase 3 de 6: Actitud, paciencia y perdón: palabras para convivir {#cl-19263}
+### Clase 3 de 6: Actitud, paciencia y perdón: palabras para convivir {#cl-19279}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «actitudes que cuidan la convivencia» mediante la etapa de comprensión y vocabulario: la carta a los Colosenses anima a una comunidad cristiana a vivir con compasión, bondad, humildad, mansedumbre y paciencia, a perdonarse y a poner el amor sobre todo.
@@ -660,9 +660,9 @@ Respuesta: Que la bondad debe practicarse cada día y notarse en la conducta
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19262) · [Clase siguiente →](#cl-19264)
+[← Clase anterior](#cl-19278) · [Clase siguiente →](#cl-19280)
 
-### Clase 4 de 6: Cuidar los espacios comunes es cuidarnos {#cl-19264}
+### Clase 4 de 6: Cuidar los espacios comunes es cuidarnos {#cl-19280}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «actitudes que cuidan la convivencia» mediante la etapa de ejemplo aplicado a la vida: la regla de oro del evangelio de Lucas pide tratar a los demás como se quiere ser tratado; aplicada a los espacios compartidos, une el cuidado de las personas y el de la casa común.
@@ -864,9 +864,9 @@ Respuesta: No lo dice; es una aplicación actual de la enseñanza sobre el trato
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19263) · [Clase siguiente →](#cl-19265)
+[← Clase anterior](#cl-19279) · [Clase siguiente →](#cl-19281)
 
-### Clase 5 de 6: Hablar a tiempo para resolver un desacuerdo {#cl-19265}
+### Clase 5 de 6: Hablar a tiempo para resolver un desacuerdo {#cl-19281}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «actitudes que cuidan la convivencia» mediante la etapa de diálogo y reflexión: en el evangelio de Mateo, Jesús aconseja hablar primero a solas con quien ofendió y, si no escucha, pedir ayuda a una o dos personas.
@@ -1068,9 +1068,9 @@ Respuesta: Volver a conversar acompañado de una o dos personas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19264) · [Clase siguiente →](#cl-19266)
+[← Clase anterior](#cl-19280) · [Clase siguiente →](#cl-19282)
 
-### Clase 6 de 6: Repasamos las actitudes que ayudan a convivir {#cl-19266}
+### Clase 6 de 6: Repasamos las actitudes que ayudan a convivir {#cl-19282}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «actitudes que cuidan la convivencia» mediante la etapa de cierre y autoevaluación: repasar el servicio, las actitudes de Colosenses, la regla de oro y la forma de resolver desacuerdos.
@@ -1271,7 +1271,7 @@ Respuesta: Esperaremos que cada persona termine antes de opinar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19265) · [Primera clase del OA siguiente →](rel-cat-5b-oar-05.md#cl-19279)
+[← Clase anterior](#cl-19281) · [Primera clase del OA siguiente →](rel-cat-5b-oar-05.md#cl-19295)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19248) · [Clase 2](#cl-19249) · [Clase 3](#cl-19250) · [Clase 4](#cl-19251) · [Clase 5](#cl-19252) · [Clase 6](#cl-19253)
+**Clases de este OA:** [Clase 1](#cl-19259) · [Clase 2](#cl-19260) · [Clase 3](#cl-19261) · [Clase 4](#cl-19262) · [Clase 5](#cl-19263) · [Clase 6](#cl-19264)
 
-### Clase 1 de 6: Saúl, un rey como los de otros pueblos {#cl-19248}
+### Clase 1 de 6: Saúl, un rey como los de otros pueblos {#cl-19259}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Saúl, un rey como los de otros pueblos» (unidad 3, objetivo 1, 4): el pueblo pidió un rey como las demás naciones; Saúl, alto y de buena presencia, fue ungido, comenzó con humildad y más tarde desobedeció.
@@ -254,9 +254,9 @@ Respuesta: No: seguía sin cumplir lo que se le pidió
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-4b-oar-02.md#cl-19247) · [Clase siguiente →](#cl-19249)
+[← Última clase del OA anterior](rel-eva-4b-oar-02.md#cl-19258) · [Clase siguiente →](#cl-19260)
 
-### Clase 2 de 6: David es ungido: Dios mira el corazón {#cl-19249}
+### Clase 2 de 6: David es ungido: Dios mira el corazón {#cl-19260}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «David es ungido: Dios mira el corazón» (unidad 3, objetivo 2): Samuel visitó a Isaí; Dios le dijo que no mirara la apariencia, y eligió al menor, David, que cuidaba ovejas.
@@ -458,9 +458,9 @@ Respuesta: Pregunta si falta algún hijo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19248) · [Clase siguiente →](#cl-19250)
+[← Clase anterior](#cl-19259) · [Clase siguiente →](#cl-19261)
 
-### Clase 3 de 6: David y Goliat: la fe ante un gigante {#cl-19250}
+### Clase 3 de 6: David y Goliat: la fe ante un gigante {#cl-19261}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «David y Goliat: la fe ante un gigante» (unidad 3, objetivo 2, 3): el relato cuenta que Goliat desafiaba a Israel y que David, confiando en Dios, rechazó la armadura y venció con su honda y una piedra; esta tradición lo relaciona con la victoria de Cristo.
@@ -662,9 +662,9 @@ Respuesta: Porque no estaba acostumbrado y no podía moverse bien
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19249) · [Clase siguiente →](#cl-19251)
+[← Clase anterior](#cl-19260) · [Clase siguiente →](#cl-19262)
 
-### Clase 4 de 6: David en el palacio: útil y envidiado {#cl-19251}
+### Clase 4 de 6: David en el palacio: útil y envidiado {#cl-19262}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «David en el palacio: útil y envidiado» (unidad 3, objetivo 2, 4): David tocaba el arpa y servía bien a Saúl; cuando el pueblo lo alabó, Saúl sintió envidia y quiso dañarlo, y David actuó con prudencia.
@@ -866,9 +866,9 @@ Respuesta: Se aparta del peligro y escapa
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19250) · [Clase siguiente →](#cl-19252)
+[← Clase anterior](#cl-19261) · [Clase siguiente →](#cl-19263)
 
-### Clase 5 de 6: Los salmos: adorar con poesía {#cl-19252}
+### Clase 5 de 6: Los salmos: adorar con poesía {#cl-19263}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los salmos: adorar con poesía» (unidad 3, objetivo 5, 6): los salmos 23, 84 y 91 comparan a Dios con un pastor, expresan alegría por su casa y lo llaman refugio; esta tradición los usa para adorar.
@@ -1070,9 +1070,9 @@ Respuesta: No: se presenta como de los hijos de Coré
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19251) · [Clase siguiente →](#cl-19253)
+[← Clase anterior](#cl-19262) · [Clase siguiente →](#cl-19264)
 
-### Clase 6 de 6: David y Jonatán: una amistad sincera {#cl-19253}
+### Clase 6 de 6: David y Jonatán: una amistad sincera {#cl-19264}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «David y Jonatán: una amistad sincera» (unidad 3, objetivo 7): Jonatán, hijo de Saúl, quiso a David, hizo un pacto con él, le regaló su manto, habló bien de él, lo advirtió del peligro y lo animó.
@@ -1274,7 +1274,7 @@ Respuesta: Habla bien de él, con razones
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19252) · [Primera clase del OA siguiente →](rel-eva-4b-oar-04.md#cl-19254)
+[← Clase anterior](#cl-19263) · [Primera clase del OA siguiente →](rel-eva-4b-oar-04.md#cl-19265)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

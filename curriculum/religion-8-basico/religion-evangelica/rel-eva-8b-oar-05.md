@@ -51,9 +51,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19543) · [Clase 2](#cl-19544) · [Clase 3](#cl-19545) · [Clase 4](#cl-19546) · [Clase 5](#cl-19547) · [Clase 6](#cl-19548)
+**Clases de este OA:** [Clase 1](#cl-19575) · [Clase 2](#cl-19576) · [Clase 3](#cl-19577) · [Clase 4](#cl-19578) · [Clase 5](#cl-19579) · [Clase 6](#cl-19580)
 
-### Clase 1 de 6: Cómo mantener la comunión con Dios {#cl-19543}
+### Clase 1 de 6: Cómo mantener la comunión con Dios {#cl-19575}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cómo mantener la comunión con Dios» (unidad 5, objetivo 5, 6): Pablo escribe que quienes están en Cristo viven guiados por el Espíritu y pueden llamar Padre a Dios; David aconseja a Salomón conocer a Dios y servirle con corazón sincero; Jesús pide permanecer en él.
@@ -255,9 +255,9 @@ Respuesta: Conocer, servir de corazón y buscar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-8b-oar-04.md#cl-19542) · [Clase siguiente →](#cl-19544)
+[← Última clase del OA anterior](rel-eva-8b-oar-04.md#cl-19574) · [Clase siguiente →](#cl-19576)
 
-### Clase 2 de 6: El Espíritu Santo: quién es, qué hace y cómo se recibe {#cl-19544}
+### Clase 2 de 6: El Espíritu Santo: quién es, qué hace y cómo se recibe {#cl-19576}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El Espíritu Santo: quién es, qué hace y cómo se recibe» (unidad 5, objetivo 1, 6): Jesús promete otro Consolador que acompaña; Hechos narra su llegada en Pentecostés para dar testimonio; otros textos le atribuyen eternidad, presencia en todo lugar, conocimiento y poder creador.
@@ -459,9 +459,9 @@ Respuesta: Responde qué hace
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19543) · [Clase siguiente →](#cl-19545)
+[← Clase anterior](#cl-19575) · [Clase siguiente →](#cl-19577)
 
-### Clase 3 de 6: El Espíritu frente a la carne {#cl-19545}
+### Clase 3 de 6: El Espíritu frente a la carne {#cl-19577}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El Espíritu frente a la carne» (unidad 5, objetivo 2, 3): Pablo describe deseos opuestos entre carne y Espíritu y pide andar en el Espíritu; la tradición llama carne a las inclinaciones que dañan, no al cuerpo, y enseña que el Espíritu capacita para vencerlas.
@@ -663,9 +663,9 @@ Respuesta: No; el cuerpo es valioso y merece cuidado
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19544) · [Clase siguiente →](#cl-19546)
+[← Clase anterior](#cl-19576) · [Clase siguiente →](#cl-19578)
 
-### Clase 4 de 6: Vivir en el Espíritu: el carácter de Cristo {#cl-19546}
+### Clase 4 de 6: Vivir en el Espíritu: el carácter de Cristo {#cl-19578}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Vivir en el Espíritu: el carácter de Cristo» (unidad 5, objetivo 4, 6): Ezequiel y Joel anuncian un espíritu nuevo derramado; Jesús promete un guía a la verdad y poder para ser testigos; Pablo habla de una transformación a imagen del Señor, que la tradición llama formar el carácter de Cristo.
@@ -867,9 +867,9 @@ Respuesta: Sí, avanza paso a paso
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19545) · [Clase siguiente →](#cl-19547)
+[← Clase anterior](#cl-19577) · [Clase siguiente →](#cl-19579)
 
-### Clase 5 de 6: La oración guiada por el Espíritu Santo {#cl-19547}
+### Clase 5 de 6: La oración guiada por el Espíritu Santo {#cl-19579}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La oración guiada por el Espíritu Santo» (unidad 5, objetivo 5): Pablo habla de orar con el espíritu y con el entendimiento, pide orar con perseverancia por otros y escribe que el Espíritu ayuda cuando no se sabe qué pedir; la tradición ve la oración como relación de amor.
@@ -1071,9 +1071,9 @@ Respuesta: La fe
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19546) · [Clase siguiente →](#cl-19548)
+[← Clase anterior](#cl-19578) · [Clase siguiente →](#cl-19580)
 
-### Clase 6 de 6: El fruto del Espíritu y las obras de la carne {#cl-19548}
+### Clase 6 de 6: El fruto del Espíritu y las obras de la carne {#cl-19580}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El fruto del Espíritu y las obras de la carne» (unidad 5, objetivo 7, 4): Pablo contrasta conductas que rompen la convivencia, como odios, pleitos, celos y divisiones, con un fruto que incluye amor, paz, paciencia, bondad y dominio propio.
@@ -1275,7 +1275,7 @@ Respuesta: El dominio propio junto con la búsqueda de paz
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19547)
+[← Clase anterior](#cl-19579)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

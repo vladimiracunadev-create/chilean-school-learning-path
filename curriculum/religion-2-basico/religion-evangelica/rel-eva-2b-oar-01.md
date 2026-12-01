@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19085) · [Clase 2](#cl-19086) · [Clase 3](#cl-19087) · [Clase 4](#cl-19088) · [Clase 5](#cl-19089) · [Clase 6](#cl-19090)
+**Clases de este OA:** [Clase 1](#cl-19089) · [Clase 2](#cl-19090) · [Clase 3](#cl-19091) · [Clase 4](#cl-19092) · [Clase 5](#cl-19093) · [Clase 6](#cl-19094)
 
-### Clase 1 de 6: La historia de Caín y Abel {#cl-19085}
+### Clase 1 de 6: La historia de Caín y Abel {#cl-19089}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La historia de Caín y Abel» (unidad 1, objetivo 1): Génesis cuenta que Caín trabajaba la tierra y Abel cuidaba ovejas; ambos presentaron ofrendas, Caín se enojó, hizo un daño muy grave a su hermano y Abel murió.
@@ -253,9 +253,9 @@ Respuesta: Primero las ofrendas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-2b-oar-00.md#cl-19084) · [Clase siguiente →](#cl-19086)
+[← Última clase del OA anterior](rel-eva-2b-oar-00.md#cl-19088) · [Clase siguiente →](#cl-19090)
 
-### Clase 2 de 6: La actitud de los dos hermanos {#cl-19086}
+### Clase 2 de 6: La actitud de los dos hermanos {#cl-19090}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La actitud de los dos hermanos» (unidad 1, objetivo 2): Génesis cuenta que Abel trajo lo mejor de su rebaño, que Caín se enojó mucho y que Dios le advirtió que debía dominar lo malo que sentía.
@@ -457,9 +457,9 @@ Respuesta: La que pide cuidar lo que se hace con el enojo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19085) · [Clase siguiente →](#cl-19087)
+[← Clase anterior](#cl-19089) · [Clase siguiente →](#cl-19091)
 
-### Clase 3 de 6: Dios cubre al ser humano con su provisión {#cl-19087}
+### Clase 3 de 6: Dios cubre al ser humano con su provisión {#cl-19091}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Dios cubre al ser humano con su provisión» (unidad 1, objetivo 5): Génesis cuenta que Dios hizo ropa para Adán y Eva y que puso una señal para proteger a Caín; esta tradición lo entiende como cuidado de Dios aun después de una falta.
@@ -661,9 +661,9 @@ Respuesta: No, era una protección
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19086) · [Clase siguiente →](#cl-19088)
+[← Clase anterior](#cl-19090) · [Clase siguiente →](#cl-19092)
 
-### Clase 4 de 6: La religiosidad egoísta de Caín y la fe de Abel {#cl-19088}
+### Clase 4 de 6: La religiosidad egoísta de Caín y la fe de Abel {#cl-19092}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La religiosidad egoísta de Caín y la fe de Abel» (unidad 1, objetivo 3, 4, 7): Hebreos dice que Abel ofreció por fe un sacrificio mejor; el programa contrasta esa fe con la religiosidad egoísta de Caín, que en la lección se explica como cumplir sin amor ni confianza.
@@ -865,9 +865,9 @@ Respuesta: La primera carta de Juan
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19087) · [Clase siguiente →](#cl-19089)
+[← Clase anterior](#cl-19091) · [Clase siguiente →](#cl-19093)
 
-### Clase 5 de 6: Abel, un ejemplo de fe {#cl-19089}
+### Clase 5 de 6: Abel, un ejemplo de fe {#cl-19093}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Abel, un ejemplo de fe» (unidad 1, objetivo 4, 6): Hebreos recuerda a Abel como persona de fe; en esta tradición la fe es confiar en Dios y se nota en lo que se hace.
@@ -1069,9 +1069,9 @@ Respuesta: Su ejemplo de fe todavía se recuerda y enseña
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19088) · [Clase siguiente →](#cl-19090)
+[← Clase anterior](#cl-19092) · [Clase siguiente →](#cl-19094)
 
-### Clase 6 de 6: Amar a Dios y al prójimo {#cl-19090}
+### Clase 6 de 6: Amar a Dios y al prójimo {#cl-19094}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Amar a Dios y al prójimo» (unidad 1, objetivo 8, 9): Jesús enseñó a amar a Dios y al prójimo; la primera carta de Juan dice que quien ama a Dios ame también a su hermano, y el egoísmo daña la convivencia.
@@ -1273,7 +1273,7 @@ Respuesta: Repartir las piezas para jugar juntos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19089) · [Primera clase del OA siguiente →](rel-eva-2b-oar-02.md#cl-19091)
+[← Clase anterior](#cl-19093) · [Primera clase del OA siguiente →](rel-eva-2b-oar-02.md#cl-19095)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19132) · [Clase 2](#cl-19133) · [Clase 3](#cl-19134) · [Clase 4](#cl-19135) · [Clase 5](#cl-19136) · [Clase 6](#cl-19137)
+**Clases de este OA:** [Clase 1](#cl-19139) · [Clase 2](#cl-19140) · [Clase 3](#cl-19141) · [Clase 4](#cl-19142) · [Clase 5](#cl-19143) · [Clase 6](#cl-19144)
 
-### Clase 1 de 6: Crecemos junto a otras personas {#cl-19132}
+### Clase 1 de 6: Crecemos junto a otras personas {#cl-19139}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «crecer en relación con Dios y con los demás» mediante la etapa de experiencia y preguntas de partida: las personas pertenecen a grupos, como la familia, el curso o un equipo, con señales y costumbres que las unen, y en ellos aprenden; el Salmo 133 celebra que los hermanos vivan unidos.
@@ -249,9 +249,9 @@ Respuesta: Aprendió a esperar su turno para cantar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-3b-oar-05.md#cl-19131) · [Clase siguiente →](#cl-19133)
+[← Última clase del OA anterior](rel-cat-3b-oar-05.md#cl-19138) · [Clase siguiente →](#cl-19140)
 
-### Clase 2 de 6: El relato: Jesús a los doce años {#cl-19133}
+### Clase 2 de 6: El relato: Jesús a los doce años {#cl-19140}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «crecer en relación con Dios y con los demás» mediante la etapa de lo que dice la fuente: Lucas cuenta que Jesús, a los doce años, fue a Jerusalén, se quedó en el templo escuchando y preguntando a los maestros, volvió a Nazaret con sus padres y crecía en sabiduría, estatura y gracia.
@@ -452,9 +452,9 @@ Respuesta: En sabiduría, estatura y gracia
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19132) · [Clase siguiente →](#cl-19134)
+[← Clase anterior](#cl-19139) · [Clase siguiente →](#cl-19141)
 
-### Clase 3 de 6: Palabras para entender: caridad, perdón y fraternidad {#cl-19134}
+### Clase 3 de 6: Palabras para entender: caridad, perdón y fraternidad {#cl-19141}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «crecer en relación con Dios y con los demás» mediante la etapa de comprensión y vocabulario: la carta a los Colosenses pide compasión, bondad, humildad, paciencia, perdón y, sobre todo, amor, además de paz y gratitud.
@@ -656,9 +656,9 @@ Respuesta: Olga repara y Raúl la perdona
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19133) · [Clase siguiente →](#cl-19135)
+[← Clase anterior](#cl-19140) · [Clase siguiente →](#cl-19142)
 
-### Clase 4 de 6: Escuchar la enseñanza y vivirla {#cl-19135}
+### Clase 4 de 6: Escuchar la enseñanza y vivirla {#cl-19142}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «crecer en relación con Dios y con los demás» mediante la etapa de ejemplo aplicado a la vida: Jesús comparó a quien escucha sus palabras y las pone en práctica con un hombre prudente que construyó su casa sobre roca, y a quien no las practica con uno que la hizo sobre arena.
@@ -859,9 +859,9 @@ Respuesta: Perdona a Samu y vuelven a ordenar los turnos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19134) · [Clase siguiente →](#cl-19136)
+[← Clase anterior](#cl-19141) · [Clase siguiente →](#cl-19143)
 
-### Clase 5 de 6: Explicar lo que se cree, con respeto {#cl-19136}
+### Clase 5 de 6: Explicar lo que se cree, con respeto {#cl-19143}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «crecer en relación con Dios y con los demás» mediante la etapa de diálogo y reflexión: la primera carta de Pedro pide a los creyentes dar razón de su esperanza con suavidad y respeto; cada persona es libre de creer y de preguntar.
@@ -1062,9 +1062,9 @@ Respuesta: «Así lo celebro yo; tú puedes verlo de otra forma»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19135) · [Clase siguiente →](#cl-19137)
+[← Clase anterior](#cl-19142) · [Clase siguiente →](#cl-19144)
 
-### Clase 6 de 6: Repasamos cómo crecemos {#cl-19137}
+### Clase 6 de 6: Repasamos cómo crecemos {#cl-19144}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «crecer en relación con Dios y con los demás» mediante la etapa de cierre y autoevaluación: repasar los grupos, el relato de Jesús a los doce años, las actitudes de Colosenses, la casa sobre roca y el diálogo respetuoso.
@@ -1265,7 +1265,7 @@ Respuesta: Mateo 7, versículos 24 al 27
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19136) · [Primera clase del OA siguiente →](rel-cat-3b-oar-01.md#cl-19150)
+[← Clase anterior](#cl-19143) · [Primera clase del OA siguiente →](rel-cat-3b-oar-01.md#cl-19157)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

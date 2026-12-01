@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19376) · [Clase 2](#cl-19377) · [Clase 3](#cl-19378) · [Clase 4](#cl-19379)
+**Clases de este OA:** [Clase 1](#cl-19397) · [Clase 2](#cl-19398) · [Clase 3](#cl-19399) · [Clase 4](#cl-19400)
 
-### Clase 1 de 4: El anuncio de un gran mensajero {#cl-19376}
+### Clase 1 de 4: El anuncio de un gran mensajero {#cl-19397}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El anuncio de un gran mensajero» (unidad 1, objetivo 1): Isaías y Malaquías hablan de una voz y de un mensajero que preparan el camino; Lucas cuenta que un ángel anunció a Zacarías, sacerdote, que él y Elisabet tendrían un hijo llamado Juan.
@@ -253,9 +253,9 @@ Respuesta: Anuncio en el templo, nacimiento y nombre escrito
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-6b-oar-00.md#cl-19375) · [Clase siguiente →](#cl-19377)
+[← Última clase del OA anterior](rel-eva-6b-oar-00.md#cl-19396) · [Clase siguiente →](#cl-19398)
 
-### Clase 2 de 4: Una voz que clama en el desierto {#cl-19377}
+### Clase 2 de 4: Una voz que clama en el desierto {#cl-19398}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Una voz que clama en el desierto» (unidad 1, objetivo 2): Mateo y Juan aplican a Juan el Bautista las palabras de Isaías; él negó ser el Mesías y se presentó como una voz que prepara el camino del Señor, vestido y alimentado con sencillez.
@@ -457,9 +457,9 @@ Respuesta: Que reconocía la superioridad de quien venía después
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19376) · [Clase siguiente →](#cl-19378)
+[← Clase anterior](#cl-19397) · [Clase siguiente →](#cl-19399)
 
-### Clase 3 de 4: Juan llama al arrepentimiento {#cl-19378}
+### Clase 3 de 4: Juan llama al arrepentimiento {#cl-19399}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Juan llama al arrepentimiento» (unidad 1, objetivo 3): Marcos cuenta que Juan bautizaba y llamaba al arrepentimiento para el perdón; pedía frutos visibles como compartir, no cobrar de más ni abusar, y 1 Juan habla de reconocer las faltas.
@@ -661,9 +661,9 @@ Respuesta: No cobrar de más, para no abusar de quienes pagan
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19377) · [Clase siguiente →](#cl-19379)
+[← Clase anterior](#cl-19398) · [Clase siguiente →](#cl-19400)
 
-### Clase 4 de 4: Ley y Evangelio {#cl-19379}
+### Clase 4 de 4: Ley y Evangelio {#cl-19400}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Ley y Evangelio» (unidad 1, objetivo 4): Éxodo cuenta que Dios dio diez mandamientos; Pablo escribe que la Ley permite reconocer el pecado y resume el Evangelio en la muerte y resurrección de Cristo; Jesús dijo que no venía a anular la Ley sino a cumplirla.
@@ -865,7 +865,7 @@ Respuesta: La Ley muestra la falta y el Evangelio anuncia lo hecho por Cristo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19378) · [Primera clase del OA siguiente →](rel-eva-6b-oar-02.md#cl-19380)
+[← Clase anterior](#cl-19399) · [Primera clase del OA siguiente →](rel-eva-6b-oar-02.md#cl-19401)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

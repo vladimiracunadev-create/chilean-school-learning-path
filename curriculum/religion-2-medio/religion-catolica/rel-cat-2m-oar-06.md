@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19615) · [Clase 2](#cl-19616) · [Clase 3](#cl-19617) · [Clase 4](#cl-19618) · [Clase 5](#cl-19619) · [Clase 6](#cl-19620)
+**Clases de este OA:** [Clase 1](#cl-19714) · [Clase 2](#cl-19715) · [Clase 3](#cl-19716) · [Clase 4](#cl-19717) · [Clase 5](#cl-19718) · [Clase 6](#cl-19719)
 
-### Clase 1 de 6: Promesas rápidas de felicidad {#cl-19615}
+### Clase 1 de 6: Promesas rápidas de felicidad {#cl-19714}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «evaluar las respuestas del Evangelio y de la tradición cristiana» mediante la etapa de experiencia y preguntas de partida: Lucas cuenta una parábola en la que un rico planea graneros más grandes para guardar su cosecha y descansar, sin saber que su vida acaba esa noche; Jesús advierte que la vida no depende de la abundancia de bienes.
@@ -250,9 +250,9 @@ Respuesta: No: es previsión responsable; la parábola critica la codicia y el v
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-2m-oar-05.md#cl-19614) · [Clase siguiente →](#cl-19616)
+[← Última clase del OA anterior](rel-cat-2m-oar-05.md#cl-19713) · [Clase siguiente →](#cl-19715)
 
-### Clase 2 de 6: Marta y la pregunta por la muerte {#cl-19616}
+### Clase 2 de 6: Marta y la pregunta por la muerte {#cl-19715}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «evaluar las respuestas del Evangelio y de la tradición cristiana» mediante la etapa de lo que dice la fuente: el evangelio de Juan cuenta que, tras la muerte de Lázaro, Marta salió al encuentro de Jesús, quien le dijo que él es la resurrección y la vida, y ella expresó su fe; en otro pasaje Jesús se presenta como camino, verdad y vida.
@@ -455,9 +455,9 @@ Respuesta: En el relato de Juan, Jesús dice ser la resurrección y la vida, y l
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19615) · [Clase siguiente →](#cl-19617)
+[← Clase anterior](#cl-19714) · [Clase siguiente →](#cl-19716)
 
-### Clase 3 de 6: Fe, razón y respuestas razonables {#cl-19617}
+### Clase 3 de 6: Fe, razón y respuestas razonables {#cl-19716}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «evaluar las respuestas del Evangelio y de la tradición cristiana» mediante la etapa de comprensión y vocabulario: Juan Pablo II presenta en Fides et ratio preguntas como quién soy, de dónde vengo, adónde voy y por qué existe el mal, y compara la fe y la razón con dos alas para buscar la verdad; Agustín escribió en sus Confesiones que el corazón humano está inquieto hasta descansar en Dios.
@@ -660,9 +660,9 @@ Respuesta: Su postura puede ser razonable sin quedar demostrada como un hecho.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19616) · [Clase siguiente →](#cl-19618)
+[← Clase anterior](#cl-19715) · [Clase siguiente →](#cl-19717)
 
-### Clase 4 de 6: Maneras de vivir una respuesta {#cl-19618}
+### Clase 4 de 6: Maneras de vivir una respuesta {#cl-19717}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «evaluar las respuestas del Evangelio y de la tradición cristiana» mediante la etapa de ejemplo aplicado a la vida: Hechos cuenta que la primera comunidad compartía sus bienes de modo que nadie pasaba necesidad; en la tradición cristiana la respuesta sobre el sentido se vive en formas diversas, como la familia, el servicio, el estudio o la vida monástica de oración y trabajo.
@@ -865,9 +865,9 @@ Respuesta: Comparten la atención a la necesidad y difieren en la época, la for
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19617) · [Clase siguiente →](#cl-19619)
+[← Clase anterior](#cl-19716) · [Clase siguiente →](#cl-19718)
 
-### Clase 5 de 6: Diálogo: evaluar sin descalificar {#cl-19619}
+### Clase 5 de 6: Diálogo: evaluar sin descalificar {#cl-19718}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «evaluar las respuestas del Evangelio y de la tradición cristiana» mediante la etapa de diálogo y reflexión: Gaudium et spes reconoce que quienes creen pueden haber contribuido al ateísmo por descuidos en la formación o por fallas de su vida, y propone un diálogo sincero y prudente entre creyentes y no creyentes.
@@ -1070,9 +1070,9 @@ Respuesta: No: el documento admite que la propia conducta de los creyentes puede
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19618) · [Clase siguiente →](#cl-19620)
+[← Clase anterior](#cl-19717) · [Clase siguiente →](#cl-19719)
 
-### Clase 6 de 6: Cierre: preguntas, respuestas y criterios {#cl-19620}
+### Clase 6 de 6: Cierre: preguntas, respuestas y criterios {#cl-19719}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «evaluar las respuestas del Evangelio y de la tradición cristiana» mediante la etapa de cierre y autoevaluación: repasar las respuestas estudiadas y evaluarlas; el relato de Emaús en Lucas cuenta que dos discípulos desanimados conversaban en el camino, Jesús se les acercó y lo reconocieron al partir el pan.
@@ -1276,7 +1276,7 @@ Respuesta: Es una valoración parcial legítima porque declara qué reconoce, qu
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19619)
+[← Clase anterior](#cl-19718)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

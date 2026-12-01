@@ -56,9 +56,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19384) · [Clase 2](#cl-19385) · [Clase 3](#cl-19386) · [Clase 4](#cl-19387) · [Clase 5](#cl-19388) · [Clase 6](#cl-19389) · [Clase 7](#cl-19390) · [Clase 8](#cl-19391) · [Clase 9](#cl-19392) · [Clase 10](#cl-19393) · [Clase 11](#cl-19394)
+**Clases de este OA:** [Clase 1](#cl-19405) · [Clase 2](#cl-19406) · [Clase 3](#cl-19407) · [Clase 4](#cl-19408) · [Clase 5](#cl-19409) · [Clase 6](#cl-19410) · [Clase 7](#cl-19411) · [Clase 8](#cl-19412) · [Clase 9](#cl-19413) · [Clase 10](#cl-19414) · [Clase 11](#cl-19415)
 
-### Clase 1 de 11: Jesús el Cristo {#cl-19384}
+### Clase 1 de 11: Jesús el Cristo {#cl-19405}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús el Cristo» (unidad 3, objetivo 1): Marcos cuenta que Jesús preguntó quién decía la gente que era y Pedro respondió que era el Cristo, el ungido esperado; Hechos cuenta que Apolos lo argumentaba con las Escrituras.
@@ -260,9 +260,9 @@ Respuesta: Razones tomadas de las Escrituras
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-6b-oar-02.md#cl-19383) · [Clase siguiente →](#cl-19385)
+[← Última clase del OA anterior](rel-eva-6b-oar-02.md#cl-19404) · [Clase siguiente →](#cl-19406)
 
-### Clase 2 de 11: Jesús profeta y maestro {#cl-19385}
+### Clase 2 de 11: Jesús profeta y maestro {#cl-19406}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús profeta y maestro» (unidad 3, objetivo 2): varias personas lo reconocen: los caminantes de Emaús lo llaman profeta poderoso en obras y palabras, la samaritana ve en él un profeta, y un escriba y Nicodemo lo llaman maestro.
@@ -464,9 +464,9 @@ Respuesta: Que por sus señales se ve que viene de Dios
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19384) · [Clase siguiente →](#cl-19386)
+[← Clase anterior](#cl-19405) · [Clase siguiente →](#cl-19407)
 
-### Clase 3 de 11: Jesús sacerdote y rey {#cl-19386}
+### Clase 3 de 11: Jesús sacerdote y rey {#cl-19407}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús sacerdote y rey» (unidad 3, objetivo 3): Isaías y Zacarías hablan de un gobernante esperado; Hebreos presenta a Jesús como sumo sacerdote santo que entró una vez y para siempre; Juan cuenta que lo aclamaron como rey.
@@ -668,9 +668,9 @@ Respuesta: Que su entrega fue única y para siempre
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19385) · [Clase siguiente →](#cl-19387)
+[← Clase anterior](#cl-19406) · [Clase siguiente →](#cl-19408)
 
-### Clase 4 de 11: Ministerio y entrada triunfal de Jesús {#cl-19387}
+### Clase 4 de 11: Ministerio y entrada triunfal de Jesús {#cl-19408}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Ministerio y entrada triunfal de Jesús» (unidad 3, objetivo 4): los evangelios cuentan el bautismo en el Jordán, la prueba en el desierto, el anuncio en Galilea, la lectura en Nazaret, enseñanzas y sanaciones, y la entrada en Jerusalén entre aclamaciones.
@@ -872,9 +872,9 @@ Respuesta: En la sinagoga de Nazaret
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19386) · [Clase siguiente →](#cl-19388)
+[← Clase anterior](#cl-19407) · [Clase siguiente →](#cl-19409)
 
-### Clase 5 de 11: Jesús llama a sus discípulos {#cl-19388}
+### Clase 5 de 11: Jesús llama a sus discípulos {#cl-19409}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús llama a sus discípulos» (unidad 3, objetivo 5): Juan cuenta que dos seguidores de Juan fueron tras Jesús, que Andrés buscó a su hermano Simón, que Felipe fue llamado y que Natanael dudó, fue a ver y reconoció quién era.
@@ -1076,9 +1076,9 @@ Respuesta: Disposición a comprobar antes de decidir
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19387) · [Clase siguiente →](#cl-19389)
+[← Clase anterior](#cl-19408) · [Clase siguiente →](#cl-19410)
 
-### Clase 6 de 11: La gran pregunta de Nicodemo {#cl-19389}
+### Clase 6 de 11: La gran pregunta de Nicodemo {#cl-19410}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La gran pregunta de Nicodemo» (unidad 3, objetivo 6): Nicodemo, un fariseo principal, visitó de noche a Jesús; este le habló de nacer de nuevo, del Espíritu y del Hijo del Hombre que sería levantado, y del amor de Dios.
@@ -1280,9 +1280,9 @@ Respuesta: La acción del Espíritu, que se nota aunque no se vea de dónde vien
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19388) · [Clase siguiente →](#cl-19390)
+[← Clase anterior](#cl-19409) · [Clase siguiente →](#cl-19411)
 
-### Clase 7 de 11: El Sermón del Monte {#cl-19390}
+### Clase 7 de 11: El Sermón del Monte {#cl-19411}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El Sermón del Monte» (unidad 3, objetivo 7): Mateo reúne enseñanzas de Jesús sobre felicidad, ser sal y luz, reconciliarse, amar a enemigos, ayudar sin presumir, confiar, no juzgar, la regla de oro y construir sobre roca; Lucas trae un discurso parecido en un llano.
@@ -1484,9 +1484,9 @@ Respuesta: A quien pone en práctica las palabras y queda firme
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19389) · [Clase siguiente →](#cl-19391)
+[← Clase anterior](#cl-19410) · [Clase siguiente →](#cl-19412)
 
-### Clase 8 de 11: La parábola del sembrador {#cl-19391}
+### Clase 8 de 11: La parábola del sembrador {#cl-19412}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La parábola del sembrador» (unidad 3, objetivo 8): Jesús cuenta que un sembrador esparce semilla que cae en el camino, entre piedras, entre espinos y en buena tierra, y la explica como distintas maneras de recibir la palabra.
@@ -1688,9 +1688,9 @@ Respuesta: Porque no tenía raíz suficiente
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19390) · [Clase siguiente →](#cl-19392)
+[← Clase anterior](#cl-19411) · [Clase siguiente →](#cl-19413)
 
-### Clase 9 de 11: El padre misericordioso {#cl-19392}
+### Clase 9 de 11: El padre misericordioso {#cl-19413}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El padre misericordioso» (unidad 3, objetivo 9): un hijo pide su parte, la malgasta y vuelve; el padre corre a recibirlo y celebra; el hijo mayor se enoja y el padre sale también a buscarlo.
@@ -1892,9 +1892,9 @@ Respuesta: El hambre y la reflexión lo llevaron a regresar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19391) · [Clase siguiente →](#cl-19393)
+[← Clase anterior](#cl-19412) · [Clase siguiente →](#cl-19414)
 
-### Clase 10 de 11: La parábola de los talentos: mis talentos {#cl-19393}
+### Clase 10 de 11: La parábola de los talentos: mis talentos {#cl-19414}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La parábola de los talentos: mis talentos» (unidad 3, objetivo 10): un señor entrega distintas sumas a tres siervos antes de viajar; dos las trabajan y uno la esconde por miedo; Lucas cuenta una parábola parecida con minas.
@@ -2096,9 +2096,9 @@ Respuesta: Apoyando en un horario acordado a quien necesite repasar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19392) · [Clase siguiente →](#cl-19394)
+[← Clase anterior](#cl-19413) · [Clase siguiente →](#cl-19415)
 
-### Clase 11 de 11: Mis dones y los talentos {#cl-19394}
+### Clase 11 de 11: Mis dones y los talentos {#cl-19415}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Mis dones y los talentos» (unidad 3, objetivo 11): Pablo escribe que el Espíritu reparte dones distintos para el bien común y compara a la comunidad con un cuerpo; Romanos pide usar cada don; la tradición los distingue de las habilidades naturales.
@@ -2300,7 +2300,7 @@ Respuesta: Que en la comunidad cada integrante necesita a los demás
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19393) · [Primera clase del OA siguiente →](rel-eva-6b-oar-04.md#cl-19395)
+[← Clase anterior](#cl-19414) · [Primera clase del OA siguiente →](rel-eva-6b-oar-04.md#cl-19416)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

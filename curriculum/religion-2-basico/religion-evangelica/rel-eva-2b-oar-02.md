@@ -48,9 +48,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19091) · [Clase 2](#cl-19092) · [Clase 3](#cl-19093) · [Clase 4](#cl-19094) · [Clase 5](#cl-19095) · [Clase 6](#cl-19096) · [Clase 7](#cl-19097) · [Clase 8](#cl-19098) · [Clase 9](#cl-19099)
+**Clases de este OA:** [Clase 1](#cl-19095) · [Clase 2](#cl-19096) · [Clase 3](#cl-19097) · [Clase 4](#cl-19098) · [Clase 5](#cl-19099) · [Clase 6](#cl-19100) · [Clase 7](#cl-19101) · [Clase 8](#cl-19102) · [Clase 9](#cl-19103)
 
-### Clase 1 de 9: La historia de Noé y el diluvio {#cl-19091}
+### Clase 1 de 9: La historia de Noé y el diluvio {#cl-19095}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La historia de Noé y el diluvio» (unidad 2, objetivo 1): Génesis cuenta que Noé construyó un arca, que su familia y los animales entraron, que llovió cuarenta días, que después salieron y que Dios puso un arco en las nubes como señal.
@@ -252,9 +252,9 @@ Respuesta: Que el agua había bajado
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-2b-oar-01.md#cl-19090) · [Clase siguiente →](#cl-19092)
+[← Última clase del OA anterior](rel-eva-2b-oar-01.md#cl-19094) · [Clase siguiente →](#cl-19096)
 
-### Clase 2 de 9: Dios ve la maldad en tiempos de Noé {#cl-19092}
+### Clase 2 de 9: Dios ve la maldad en tiempos de Noé {#cl-19096}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Dios ve la maldad en tiempos de Noé» (unidad 2, objetivo 2): Génesis cuenta que la maldad de las personas era grande, que Dios se entristeció y que Noé halló gracia ante él.
@@ -456,9 +456,9 @@ Respuesta: El relato cuenta que Dios se entristeció
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19091) · [Clase siguiente →](#cl-19093)
+[← Clase anterior](#cl-19095) · [Clase siguiente →](#cl-19097)
 
-### Clase 3 de 9: Dios ve cómo actuamos hoy {#cl-19093}
+### Clase 3 de 9: Dios ve cómo actuamos hoy {#cl-19097}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Dios ve cómo actuamos hoy» (unidad 2, objetivo 3): Proverbios dice que Dios observa a quienes hacen el mal y el bien; en esta tradición se revisan conductas actuales que dañan o ayudan, sin señalar a nadie.
@@ -660,9 +660,9 @@ Respuesta: Hablar con calma y pedir disculpas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19092) · [Clase siguiente →](#cl-19094)
+[← Clase anterior](#cl-19096) · [Clase siguiente →](#cl-19098)
 
-### Clase 4 de 9: El mal afecta a las personas y a la creación {#cl-19094}
+### Clase 4 de 9: El mal afecta a las personas y a la creación {#cl-19098}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El mal afecta a las personas y a la creación» (unidad 2, objetivo 4): Génesis cuenta que la tierra estaba llena de violencia; esta tradición enseña que el mal daña a las personas, a la naturaleza y la relación con Dios.
@@ -864,9 +864,9 @@ Respuesta: No colgarse de las ramas y avisar a un adulto
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19093) · [Clase siguiente →](#cl-19095)
+[← Clase anterior](#cl-19097) · [Clase siguiente →](#cl-19099)
 
-### Clase 5 de 9: La justicia de Dios {#cl-19095}
+### Clase 5 de 9: La justicia de Dios {#cl-19099}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La justicia de Dios» (unidad 2, objetivo 5): Deuteronomio dice que los caminos de Dios son justos; Génesis cuenta que Noé era un hombre justo en su tiempo.
@@ -1068,9 +1068,9 @@ Respuesta: A Noé
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19094) · [Clase siguiente →](#cl-19096)
+[← Clase anterior](#cl-19098) · [Clase siguiente →](#cl-19100)
 
-### Clase 6 de 9: La misericordia alcanzó a Noé {#cl-19096}
+### Clase 6 de 9: La misericordia alcanzó a Noé {#cl-19100}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La misericordia alcanzó a Noé» (unidad 2, objetivo 6): Génesis cuenta que Noé halló gracia ante Dios y que Dios se acordó de él y de los animales; misericordia es compasión que ayuda.
@@ -1272,9 +1272,9 @@ Respuesta: La que ofrece ayuda
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19095) · [Clase siguiente →](#cl-19097)
+[← Clase anterior](#cl-19099) · [Clase siguiente →](#cl-19101)
 
-### Clase 7 de 9: El arca y la salvación {#cl-19097}
+### Clase 7 de 9: El arca y la salvación {#cl-19101}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El arca y la salvación» (unidad 2, objetivo 7): Génesis cuenta que Dios indicó a Noé cómo hacer el arca y Noé obedeció; esta tradición ve en el arca una figura de la salvación que ofrece Jesús.
@@ -1476,9 +1476,9 @@ Respuesta: El programa evangélico
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19096) · [Clase siguiente →](#cl-19098)
+[← Clase anterior](#cl-19100) · [Clase siguiente →](#cl-19102)
 
-### Clase 8 de 9: El pacto con Noé y el arco iris {#cl-19098}
+### Clase 8 de 9: El pacto con Noé y el arco iris {#cl-19102}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El pacto con Noé y el arco iris» (unidad 2, objetivo 8): Génesis cuenta que Dios hizo un pacto con Noé y los seres vivos: no destruir otra vez la tierra con un diluvio, y puso el arco iris como señal.
@@ -1680,9 +1680,9 @@ Respuesta: El arco
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19097) · [Clase siguiente →](#cl-19099)
+[← Clase anterior](#cl-19101) · [Clase siguiente →](#cl-19103)
 
-### Clase 9 de 9: Un pacto para toda la humanidad {#cl-19099}
+### Clase 9 de 9: Un pacto para toda la humanidad {#cl-19103}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Un pacto para toda la humanidad» (unidad 2, objetivo 9): esta tradición enseña que en Jesús Dios ofrece un pacto nuevo para toda la humanidad y compara sus señales con las del pacto de Noé.
@@ -1884,7 +1884,7 @@ Respuesta: Los dos pactos tienen una señal
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19098) · [Primera clase del OA siguiente →](rel-eva-2b-oar-03.md#cl-19100)
+[← Clase anterior](#cl-19102) · [Primera clase del OA siguiente →](rel-eva-2b-oar-03.md#cl-19104)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

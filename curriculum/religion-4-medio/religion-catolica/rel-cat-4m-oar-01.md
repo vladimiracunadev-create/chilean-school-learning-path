@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19681) · [Clase 2](#cl-19682) · [Clase 3](#cl-19683) · [Clase 4](#cl-19684) · [Clase 5](#cl-19685) · [Clase 6](#cl-19686)
+**Clases de este OA:** [Clase 1](#cl-19910) · [Clase 2](#cl-19911) · [Clase 3](#cl-19912) · [Clase 4](#cl-19913) · [Clase 5](#cl-19914) · [Clase 6](#cl-19915)
 
-### Clase 1 de 6: Cuando colaborar crea comunidad {#cl-19681}
+### Clase 1 de 6: Cuando colaborar crea comunidad {#cl-19910}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «colaborar para construir comunión con la creación, con las personas y con Dios» mediante la etapa de experiencia y preguntas de partida: se distingue entre coincidir en un lugar, repartirse tareas y compartir un fin cuidando a cada participante; el relato de Génesis cuenta que Dios consideró que no era bueno que el ser humano estuviera solo.
@@ -252,9 +252,9 @@ Respuesta: Solo en parte: hubo trabajo coordinado, pero faltó cuidar y escuchar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-4m-oar-03.md#cl-19662) · [Clase siguiente →](#cl-19682)
+[← Última clase del OA anterior](rel-cat-4m-oar-03.md#cl-19891) · [Clase siguiente →](#cl-19911)
 
-### Clase 2 de 6: La comunión divina como modelo de comunidad {#cl-19682}
+### Clase 2 de 6: La comunión divina como modelo de comunidad {#cl-19911}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «colaborar para construir comunión con la creación, con las personas y con Dios» mediante la etapa de lo que dice la fuente: en la fe católica Dios es comunión de tres personas; Gaudium et spes 24 ve una cierta semejanza entre esa unión y la que están llamadas a vivir las personas, y enseña que la persona se realiza cuando se da de verdad a otros; el evangelio de Juan cuenta que Jesús pidió que sus discípulos fueran uno.
@@ -458,9 +458,9 @@ Respuesta: Se acerca la ayuda de Nicolás, porque es una entrega libre; callar a
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19681) · [Clase siguiente →](#cl-19683)
+[← Clase anterior](#cl-19910) · [Clase siguiente →](#cl-19912)
 
-### Clase 3 de 6: Tres relaciones: Dios, el prójimo y la tierra {#cl-19683}
+### Clase 3 de 6: Tres relaciones: Dios, el prójimo y la tierra {#cl-19912}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «colaborar para construir comunión con la creación, con las personas y con Dios» mediante la etapa de comprensión y vocabulario: Laudato si’ presenta la existencia humana apoyada en tres relaciones unidas, con Dios, con el prójimo y con la tierra, y rechaza leer el relato de Génesis como permiso para dominar sin límites: la tarea es cultivar y cuidar.
@@ -663,9 +663,9 @@ Respuesta: La primera, porque une cultivar y cuidar; la segunda separa el benefi
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19682) · [Clase siguiente →](#cl-19684)
+[← Clase anterior](#cl-19911) · [Clase siguiente →](#cl-19913)
 
-### Clase 4 de 6: Comunión y migración: acoger e integrar {#cl-19684}
+### Clase 4 de 6: Comunión y migración: acoger e integrar {#cl-19913}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «colaborar para construir comunión con la creación, con las personas y con Dios» mediante la etapa de ejemplo aplicado a la vida: el relato de Mateo cuenta que la familia de Jesús tuvo que huir a Egipto; Deuteronomio pide amar al extranjero recordando que el pueblo también lo fue; Fratelli tutti resume la respuesta a las personas migrantes en acoger, proteger, promover e integrar.
@@ -870,9 +870,9 @@ Respuesta: Son, en orden, relato, enseñanza atribuida y opinión que se debe fu
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19683) · [Clase siguiente →](#cl-19685)
+[← Clase anterior](#cl-19912) · [Clase siguiente →](#cl-19914)
 
-### Clase 5 de 6: Dialogar entre diferencias para encontrarse {#cl-19685}
+### Clase 5 de 6: Dialogar entre diferencias para encontrarse {#cl-19914}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «colaborar para construir comunión con la creación, con las personas y con Dios» mediante la etapa de diálogo y reflexión: Fratelli tutti describe el diálogo con gestos como aproximarse, exponer, prestarse oído, conocerse, entenderse y hallar coincidencias, y propone una cultura del encuentro en la que las diferencias pueden convivir y enriquecerse.
@@ -1075,9 +1075,9 @@ Respuesta: Primero comprueba que comprendió y luego propone, a partir de la seg
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19684) · [Clase siguiente →](#cl-19686)
+[← Clase anterior](#cl-19913) · [Clase siguiente →](#cl-19915)
 
-### Clase 6 de 6: Cierre: un proyecto que colabora con la comunión {#cl-19686}
+### Clase 6 de 6: Cierre: un proyecto que colabora con la comunión {#cl-19915}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «colaborar para construir comunión con la creación, con las personas y con Dios» mediante la etapa de cierre y autoevaluación: se reúnen las tres relaciones, la acogida y el diálogo para revisar un proyecto; Laudato si’ enseña que la persona madura al abrirse a Dios, a los demás y a las criaturas para vivir en comunión.
@@ -1281,7 +1281,7 @@ Respuesta: Registrando quién propuso, quién participó y qué obstáculos hubo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19685) · [Primera clase del OA siguiente →](rel-cat-4m-oar-02.md#cl-19663)
+[← Clase anterior](#cl-19914) · [Primera clase del OA siguiente →](rel-cat-4m-oar-02.md#cl-19892)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

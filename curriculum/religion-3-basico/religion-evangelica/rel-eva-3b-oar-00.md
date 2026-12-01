@@ -48,9 +48,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19156) · [Clase 2](#cl-19157) · [Clase 3](#cl-19158)
+**Clases de este OA:** [Clase 1](#cl-19163) · [Clase 2](#cl-19164) · [Clase 3](#cl-19165)
 
-### Clase 1 de 3: Jesús es aclamado como rey en Jerusalén {#cl-19156}
+### Clase 1 de 3: Jesús es aclamado como rey en Jerusalén {#cl-19163}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús es aclamado como rey en Jerusalén» (unidad 0, objetivo 1): los evangelios cuentan que Jesús entró en Jerusalén montado en un burrito, que la gente puso mantos y ramas en el camino y lo aclamó como el rey que viene de parte de Dios.
@@ -252,9 +252,9 @@ Respuesta: Mateo y Marcos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19157)
+[Clase siguiente →](#cl-19164)
 
-### Clase 2 de 3: La noche de la Última Cena {#cl-19157}
+### Clase 2 de 3: La noche de la Última Cena {#cl-19164}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La noche de la Última Cena» (unidad 0, objetivo 2): los evangelios cuentan que Jesús celebró la Pascua con sus discípulos, les dio pan y una copa, habló de su entrega y de un pacto, y pidió recordarlo.
@@ -456,9 +456,9 @@ Respuesta: La copa se une con el pacto nuevo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19156) · [Clase siguiente →](#cl-19158)
+[← Clase anterior](#cl-19163) · [Clase siguiente →](#cl-19165)
 
-### Clase 3 de 3: Jesús es tomado prisionero, muere y resucita {#cl-19158}
+### Clase 3 de 3: Jesús es tomado prisionero, muere y resucita {#cl-19165}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús es tomado prisionero, muere y resucita» (unidad 0, objetivo 3): los evangelios cuentan que Jesús fue apresado en un huerto, que murió en una cruz y que al tercer día resucitó; esta tradición enseña que dio su vida por amor.
@@ -660,7 +660,7 @@ Respuesta: En esta tradición se enseña que dio su vida por amor
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19157) · [Primera clase del OA siguiente →](rel-eva-3b-oar-01.md#cl-19159)
+[← Clase anterior](#cl-19164) · [Primera clase del OA siguiente →](rel-eva-3b-oar-01.md#cl-19166)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

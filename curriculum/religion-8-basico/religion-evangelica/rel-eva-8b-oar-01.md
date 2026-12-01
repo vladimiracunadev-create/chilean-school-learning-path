@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19518) · [Clase 2](#cl-19519) · [Clase 3](#cl-19520) · [Clase 4](#cl-19521) · [Clase 5](#cl-19522)
+**Clases de este OA:** [Clase 1](#cl-19550) · [Clase 2](#cl-19551) · [Clase 3](#cl-19552) · [Clase 4](#cl-19553) · [Clase 5](#cl-19554)
 
-### Clase 1 de 5: Introducción: el Todopoderoso que crea por amor {#cl-19518}
+### Clase 1 de 5: Introducción: el Todopoderoso que crea por amor {#cl-19550}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Introducción: el Todopoderoso que crea por amor» (unidad 1, objetivo 1, 6): Génesis abre diciendo que Dios creó los cielos y la tierra y un salmo canta que el cielo proclama su gloria; la tradición llama a Dios omnipotente y enseña que creó personas para amarlas y ser amado.
@@ -254,9 +254,9 @@ Respuesta: Romanos 5:8
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-8b-oar-00.md#cl-19517) · [Clase siguiente →](#cl-19519)
+[← Última clase del OA anterior](rel-eva-8b-oar-00.md#cl-19549) · [Clase siguiente →](#cl-19551)
 
-### Clase 2 de 5: Huellas del poder de Dios en la naturaleza {#cl-19519}
+### Clase 2 de 5: Huellas del poder de Dios en la naturaleza {#cl-19551}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Huellas del poder de Dios en la naturaleza» (unidad 1, objetivo 1, 5): Génesis narra en dos relatos que Dios ordena luz, aguas, tierra, plantas, astros y animales, los declara buenos y pone al ser humano en un huerto para cultivarlo y cuidarlo; la tradición ve allí su poder.
@@ -458,9 +458,9 @@ Respuesta: Las plantas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19518) · [Clase siguiente →](#cl-19520)
+[← Clase anterior](#cl-19550) · [Clase siguiente →](#cl-19552)
 
-### Clase 3 de 5: Las maravillas del cuerpo humano {#cl-19520}
+### Clase 3 de 5: Las maravillas del cuerpo humano {#cl-19552}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Las maravillas del cuerpo humano» (unidad 1, objetivo 2): Génesis cuenta que Dios formó al hombre del polvo, le dio aliento de vida y formó a la mujer como compañera de la misma naturaleza; un salmo se admira de haber sido hecho maravillosamente.
@@ -662,9 +662,9 @@ Respuesta: La expresión de Génesis 2:23
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19519) · [Clase siguiente →](#cl-19521)
+[← Clase anterior](#cl-19551) · [Clase siguiente →](#cl-19553)
 
-### Clase 4 de 5: Creacionismo y evolución: preguntas y métodos {#cl-19521}
+### Clase 4 de 5: Creacionismo y evolución: preguntas y métodos {#cl-19553}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Creacionismo y evolución: preguntas y métodos» (unidad 1, objetivo 3): la evolución es la explicación científica, con amplia evidencia, de cómo cambian y se diversifican los seres vivos; Génesis es un texto religioso sobre origen y sentido; hay posturas creacionistas distintas y creyentes que aceptan la evolución.
@@ -866,9 +866,9 @@ Respuesta: Una es científica y la otra de sentido
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19520) · [Clase siguiente →](#cl-19522)
+[← Clase anterior](#cl-19552) · [Clase siguiente →](#cl-19554)
 
-### Clase 5 de 5: Imagen de Dios: carácter, cuidado y misión {#cl-19522}
+### Clase 5 de 5: Imagen de Dios: carácter, cuidado y misión {#cl-19554}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Imagen de Dios: carácter, cuidado y misión» (unidad 1, objetivo 4, 5, 7): Génesis dice que Dios hizo a hombre y mujer a su imagen y les encargó la tierra; la tradición entiende que cada persona tiene dignidad, refleja el carácter de Dios, administra lo creado y recibe una misión de servicio.
@@ -1070,7 +1070,7 @@ Respuesta: La verdad y la responsabilidad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19521) · [Primera clase del OA siguiente →](rel-eva-8b-oar-02.md#cl-19523)
+[← Clase anterior](#cl-19553) · [Primera clase del OA siguiente →](rel-eva-8b-oar-02.md#cl-19555)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

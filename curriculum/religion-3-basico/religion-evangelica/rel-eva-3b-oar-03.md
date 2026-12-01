@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19175) · [Clase 2](#cl-19176) · [Clase 3](#cl-19177) · [Clase 4](#cl-19178) · [Clase 5](#cl-19179) · [Clase 6](#cl-19180) · [Clase 7](#cl-19181)
+**Clases de este OA:** [Clase 1](#cl-19182) · [Clase 2](#cl-19183) · [Clase 3](#cl-19184) · [Clase 4](#cl-19185) · [Clase 5](#cl-19186) · [Clase 6](#cl-19187) · [Clase 7](#cl-19188)
 
-### Clase 1 de 7: La tiranía de Egipto hacia Israel {#cl-19175}
+### Clase 1 de 7: La tiranía de Egipto hacia Israel {#cl-19182}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La tiranía de Egipto hacia Israel» (unidad 3, objetivo 1): Éxodo cuenta que un nuevo rey de Egipto, que no conocía a José, tuvo miedo del pueblo de Israel y lo obligó a trabajos muy duros, y que aun así el pueblo siguió creciendo.
@@ -254,9 +254,9 @@ Respuesta: Tenían capataces y eran obligados a construir ciudades
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-3b-oar-02.md#cl-19174) · [Clase siguiente →](#cl-19176)
+[← Última clase del OA anterior](rel-eva-3b-oar-02.md#cl-19181) · [Clase siguiente →](#cl-19183)
 
-### Clase 2 de 7: Moisés, un tipo de Cristo {#cl-19176}
+### Clase 2 de 7: Moisés, un tipo de Cristo {#cl-19183}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Moisés, un tipo de Cristo» (unidad 3, objetivo 2): esta tradición ve en Moisés una figura que anuncia a Cristo: Moisés habló de un profeta como él, y Jesús comparó la serpiente levantada en el desierto con su propia entrega.
@@ -458,9 +458,9 @@ Respuesta: En Números, una serpiente de bronce; en Juan, Jesús mismo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19175) · [Clase siguiente →](#cl-19177)
+[← Clase anterior](#cl-19182) · [Clase siguiente →](#cl-19184)
 
-### Clase 3 de 7: Moisés, líder de Israel {#cl-19177}
+### Clase 3 de 7: Moisés, líder de Israel {#cl-19184}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Moisés, líder de Israel» (unidad 3, objetivo 3, 5): Éxodo cuenta que Dios llamó a Moisés mientras cuidaba ovejas, le prometió estar con él, le dio como ayuda a su hermano Aarón y los envió a hablar con el faraón.
@@ -662,9 +662,9 @@ Respuesta: Moisés lo recibe y Aarón lo comunica
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19176) · [Clase siguiente →](#cl-19178)
+[← Clase anterior](#cl-19183) · [Clase siguiente →](#cl-19185)
 
-### Clase 4 de 7: Moisés y Aarón frente a los dioses de Egipto {#cl-19178}
+### Clase 4 de 7: Moisés y Aarón frente a los dioses de Egipto {#cl-19185}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Moisés y Aarón frente a los dioses de Egipto» (unidad 3, objetivo 4, 5): Éxodo cuenta que Moisés y Aarón pidieron al faraón dejar salir al pueblo, que los sabios de Egipto no pudieron igualarlos y que al final el pueblo salió; el programa enseña que los ídolos no tuvieron poder.
@@ -866,9 +866,9 @@ Respuesta: Cuando aparecieron los insectos pequeños
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19177) · [Clase siguiente →](#cl-19179)
+[← Clase anterior](#cl-19184) · [Clase siguiente →](#cl-19186)
 
-### Clase 5 de 7: La pascua, desde Moisés hasta Cristo {#cl-19179}
+### Clase 5 de 7: La pascua, desde Moisés hasta Cristo {#cl-19186}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La pascua, desde Moisés hasta Cristo» (unidad 3, objetivo 6): Éxodo cuenta que el pueblo comió una cena preparada para salir y que debía recordarla cada año; esta tradición la relaciona con Cristo, a quien Pablo compara con la pascua.
@@ -1070,9 +1070,9 @@ Respuesta: La pascua
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19178) · [Clase siguiente →](#cl-19180)
+[← Clase anterior](#cl-19185) · [Clase siguiente →](#cl-19187)
 
-### Clase 6 de 7: De la vida vieja a la vida nueva {#cl-19180}
+### Clase 6 de 7: De la vida vieja a la vida nueva {#cl-19187}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «De la vida vieja a la vida nueva» (unidad 3, objetivo 7): las cartas del Nuevo Testamento enseñan que quien está en Cristo recibe una vida nueva, deja la mentira y el maltrato y se viste de verdad, bondad y perdón.
@@ -1274,9 +1274,9 @@ Respuesta: Con cambiarse de ropa
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19179) · [Clase siguiente →](#cl-19181)
+[← Clase anterior](#cl-19186) · [Clase siguiente →](#cl-19188)
 
-### Clase 7 de 7: El cruce del mar Rojo {#cl-19181}
+### Clase 7 de 7: El cruce del mar Rojo {#cl-19188}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El cruce del mar Rojo» (unidad 3, objetivo 8): Éxodo cuenta que el pueblo tuvo miedo frente al mar, que Dios abrió un camino seco con un fuerte viento, que pasaron y que Moisés, Miriam y el pueblo cantaron.
@@ -1478,7 +1478,7 @@ Respuesta: Dios abrió un camino, pasaron a salvo y cantaron
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19180) · [Primera clase del OA siguiente →](rel-eva-3b-oar-04.md#cl-19182)
+[← Clase anterior](#cl-19187) · [Primera clase del OA siguiente →](rel-eva-3b-oar-04.md#cl-19189)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

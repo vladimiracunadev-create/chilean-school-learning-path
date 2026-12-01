@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19360) · [Clase 2](#cl-19361) · [Clase 3](#cl-19362) · [Clase 4](#cl-19363) · [Clase 5](#cl-19364) · [Clase 6](#cl-19365)
+**Clases de este OA:** [Clase 1](#cl-19381) · [Clase 2](#cl-19382) · [Clase 3](#cl-19383) · [Clase 4](#cl-19384) · [Clase 5](#cl-19385) · [Clase 6](#cl-19386)
 
-### Clase 1 de 6: El anuncio de que el Reino está cerca {#cl-19360}
+### Clase 1 de 6: El anuncio de que el Reino está cerca {#cl-19381}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la invitación a colaborar en el Reino de Dios» mediante la etapa de experiencia y preguntas de partida: el evangelio de Marcos cuenta que Jesús comenzó a anunciar en Galilea que el Reino de Dios estaba cerca e invitó a convertirse y creer en la buena noticia; según el programa católico, ese Reino empieza a vivirse aquí y ahora.
@@ -249,9 +249,9 @@ Respuesta: En la segunda ficha, como explicación del programa
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-6b-oar-04.md#cl-19371) · [Clase siguiente →](#cl-19361)
+[← Última clase del OA anterior](rel-cat-6b-oar-04.md#cl-19392) · [Clase siguiente →](#cl-19382)
 
-### Clase 2 de 6: Mostaza y levadura: comienzos pequeños {#cl-19361}
+### Clase 2 de 6: Mostaza y levadura: comienzos pequeños {#cl-19382}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la invitación a colaborar en el Reino de Dios» mediante la etapa de lo que dice la fuente: el evangelio de Mateo recoge dos parábolas: una semilla de mostaza, muy pequeña, crece hasta hacerse como un árbol donde anidan las aves, y un poco de levadura hace fermentar toda la masa.
@@ -453,9 +453,9 @@ Respuesta: La del grano de mostaza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19360) · [Clase siguiente →](#cl-19362)
+[← Clase anterior](#cl-19381) · [Clase siguiente →](#cl-19383)
 
-### Clase 3 de 6: Reino de Dios, justicia, paz y compromiso {#cl-19362}
+### Clase 3 de 6: Reino de Dios, justicia, paz y compromiso {#cl-19383}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la invitación a colaborar en el Reino de Dios» mediante la etapa de comprensión y vocabulario: Pablo escribe que el Reino de Dios no consiste en comidas ni bebidas, sino en justicia, paz y alegría en el Espíritu Santo.
@@ -658,9 +658,9 @@ Respuesta: Sí; trabaja con otros por un fin, con sus propias razones
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19361) · [Clase siguiente →](#cl-19363)
+[← Clase anterior](#cl-19382) · [Clase siguiente →](#cl-19384)
 
-### Clase 4 de 6: Sal y luz: un plan para colaborar {#cl-19363}
+### Clase 4 de 6: Sal y luz: un plan para colaborar {#cl-19384}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la invitación a colaborar en el Reino de Dios» mediante la etapa de ejemplo aplicado a la vida: el evangelio de Mateo cuenta que Jesús llamó a sus discípulos sal de la tierra y luz del mundo, y les pidió que sus buenas obras se vieran para que la gente alabara al Padre.
@@ -863,9 +863,9 @@ Respuesta: El plazo, por ejemplo antes del miércoles
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19362) · [Clase siguiente →](#cl-19364)
+[← Clase anterior](#cl-19383) · [Clase siguiente →](#cl-19385)
 
-### Clase 5 de 6: Hacer el bien desde fuera del grupo {#cl-19364}
+### Clase 5 de 6: Hacer el bien desde fuera del grupo {#cl-19385}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la invitación a colaborar en el Reino de Dios» mediante la etapa de diálogo y reflexión: el evangelio de Marcos cuenta que los discípulos quisieron impedir actuar a alguien que no era de su grupo y que Jesús les pidió no impedírselo, porque quien no está contra ellos está a su favor.
@@ -1067,9 +1067,9 @@ Respuesta: Agradecer las sillas y acordar juntos dónde ponerlas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19363) · [Clase siguiente →](#cl-19365)
+[← Clase anterior](#cl-19384) · [Clase siguiente →](#cl-19386)
 
-### Clase 6 de 6: Repasamos la invitación al Reino de Dios {#cl-19365}
+### Clase 6 de 6: Repasamos la invitación al Reino de Dios {#cl-19386}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la invitación a colaborar en el Reino de Dios» mediante la etapa de cierre y autoevaluación: repasar el anuncio de Jesús, las parábolas de crecimiento, la justicia y la paz, las obras visibles y la colaboración con otros.
@@ -1270,7 +1270,7 @@ Respuesta: Mateo 13,31-33
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19364)
+[← Clase anterior](#cl-19385)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

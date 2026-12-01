@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19669) · [Clase 2](#cl-19670) · [Clase 3](#cl-19671) · [Clase 4](#cl-19672) · [Clase 5](#cl-19673) · [Clase 6](#cl-19674)
+**Clases de este OA:** [Clase 1](#cl-19898) · [Clase 2](#cl-19899) · [Clase 3](#cl-19900) · [Clase 4](#cl-19901) · [Clase 5](#cl-19902) · [Clase 6](#cl-19903)
 
-### Clase 1 de 6: Cuando alguien dice lo que otros callan {#cl-19669}
+### Clase 1 de 6: Cuando alguien dice lo que otros callan {#cl-19898}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el rol profético: anunciar, denunciar y hacerse responsable» mediante la etapa de experiencia y preguntas de partida: en la Biblia el profeta habla en nombre de Dios sobre el presente y reclama justicia, más que adivinar el futuro; Amós pide que el derecho corra como el agua.
@@ -251,9 +251,9 @@ Respuesta: La imagen pide una justicia permanente y abundante, no un acto aislad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-4m-oar-05.md#cl-19680) · [Clase siguiente →](#cl-19670)
+[← Última clase del OA anterior](rel-cat-4m-oar-05.md#cl-19909) · [Clase siguiente →](#cl-19899)
 
-### Clase 2 de 6: Natán, Amós y Jeremías {#cl-19670}
+### Clase 2 de 6: Natán, Amós y Jeremías {#cl-19899}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el rol profético: anunciar, denunciar y hacerse responsable» mediante la etapa de lo que dice la fuente: los textos cuentan que Natán confrontó al rey David con una historia, que Amós rechazó un culto sin justicia y que Jeremías recibió su misión aunque se sentía demasiado joven.
@@ -456,9 +456,9 @@ Respuesta: La crítica se dirige a un culto separado de la justicia; el pasaje n
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19669) · [Clase siguiente →](#cl-19671)
+[← Clase anterior](#cl-19898) · [Clase siguiente →](#cl-19900)
 
-### Clase 3 de 6: Anunciar, denunciar y responsabilizarse {#cl-19671}
+### Clase 3 de 6: Anunciar, denunciar y responsabilizarse {#cl-19900}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el rol profético: anunciar, denunciar y hacerse responsable» mediante la etapa de comprensión y vocabulario: la tradición católica enseña que los laicos participan de la función profética de Cristo con la palabra y el testimonio; la doctrina social incluye denunciar la injusticia; el Concilio pide examinar los signos de los tiempos.
@@ -662,9 +662,9 @@ Respuesta: El hecho no se aplaude ni se condena de antemano: primero se examina 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19670) · [Clase siguiente →](#cl-19672)
+[← Clase anterior](#cl-19899) · [Clase siguiente →](#cl-19901)
 
-### Clase 4 de 6: Denunciar con pruebas y por vías seguras {#cl-19672}
+### Clase 4 de 6: Denunciar con pruebas y por vías seguras {#cl-19901}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el rol profético: anunciar, denunciar y hacerse responsable» mediante la etapa de ejemplo aplicado a la vida: antes de denunciar conviene separar lo visto de lo supuesto, proteger a las personas y acudir a adultos e instituciones; el Éxodo prohíbe difundir rumores falsos.
@@ -868,9 +868,9 @@ Respuesta: El aviso llega a quien puede investigar, sin acusaciones públicas ni
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19671) · [Clase siguiente →](#cl-19673)
+[← Clase anterior](#cl-19900) · [Clase siguiente →](#cl-19902)
 
-### Clase 5 de 6: Discernir las voces proféticas de hoy {#cl-19673}
+### Clase 5 de 6: Discernir las voces proféticas de hoy {#cl-19902}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el rol profético: anunciar, denunciar y hacerse responsable» mediante la etapa de diálogo y reflexión: Pablo pide no despreciar las profecías y examinarlo todo para quedarse con lo bueno; Pablo VI observa que se escucha más a los testigos que a los maestros.
@@ -1074,9 +1074,9 @@ Respuesta: La emoción no suple las faltas; conviene pedir pruebas antes de apoy
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19672) · [Clase siguiente →](#cl-19674)
+[← Clase anterior](#cl-19901) · [Clase siguiente →](#cl-19903)
 
-### Clase 6 de 6: Cierre: un discurso con compromiso {#cl-19674}
+### Clase 6 de 6: Cierre: un discurso con compromiso {#cl-19903}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el rol profético: anunciar, denunciar y hacerse responsable» mediante la etapa de cierre y autoevaluación: reunir un anuncio, una denuncia comprobable y una responsabilidad propia; Miqueas resume lo que Dios pide en practicar la justicia, amar la misericordia y caminar humildemente.
@@ -1279,7 +1279,7 @@ Respuesta: Debe separar ambos hechos y pedir información sobre la causa, sin ex
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19673)
+[← Clase anterior](#cl-19902)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

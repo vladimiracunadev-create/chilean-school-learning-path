@@ -4,7 +4,7 @@ Este panel cuenta únicamente clases que publican un **cuaderno del estudiante**
 
 Se informa por separado la **validación automática** (estructura, cantidad, verificación aritmética de las respuestas calculables, ejercicios repetidos y plantillas dominantes) y la **revisión profesional**. Ninguna clase de este panel tiene revisión disciplinar humana documentada: el estado de revisión es *pendiente*.
 
-**Resumen:** 15300 de 15.536 clases desarrolladas tienen cuaderno del estudiante (98,5 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
+**Resumen:** 15559 de 15.795 clases desarrolladas tienen cuaderno del estudiante (98,5 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
 
 ## Cobertura por nivel
 
@@ -32,18 +32,18 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | EPJA básica N2 | 480 | 480 | 0 | completo | 0 | 8.160 | 960 | pendiente |
 | EPJA media N1 | 674 | 674 | 0 | completo | 0 | 11.458 | 1.348 | pendiente |
 | EPJA media N2 | 288 | 288 | 0 | completo | 0 | 4.896 | 576 | pendiente |
-| Religión 1.º básico | 69 | 69 | 0 | completo | 0 | 1.173 | 138 | pendiente |
-| Religión 2.º básico | 68 | 68 | 0 | completo | 0 | 1.156 | 136 | pendiente |
-| Religión 3.º básico | 74 | 74 | 0 | completo | 0 | 1.258 | 148 | pendiente |
-| Religión 4.º básico | 67 | 67 | 0 | completo | 0 | 1.139 | 134 | pendiente |
-| Religión 5.º básico | 75 | 75 | 0 | completo | 0 | 1.275 | 150 | pendiente |
-| Religión 6.º básico | 70 | 70 | 0 | completo | 0 | 1.190 | 140 | pendiente |
-| Religión 7.º básico | 72 | 72 | 0 | completo | 0 | 1.224 | 144 | pendiente |
-| Religión 8.º básico | 71 | 71 | 0 | completo | 0 | 1.207 | 142 | pendiente |
-| Religión 1.º medio | 36 | 36 | 0 | completo | 0 | 612 | 72 | pendiente |
-| Religión 2.º medio | 36 | 36 | 0 | completo | 0 | 612 | 72 | pendiente |
-| Religión 3.º medio | 36 | 36 | 0 | completo | 0 | 612 | 72 | pendiente |
-| Religión 4.º medio | 36 | 36 | 0 | completo | 0 | 612 | 72 | pendiente |
+| Religión 1.º básico | 73 | 73 | 0 | completo | 0 | 1.241 | 146 | pendiente |
+| Religión 2.º básico | 71 | 71 | 0 | completo | 0 | 1.207 | 142 | pendiente |
+| Religión 3.º básico | 78 | 78 | 0 | completo | 0 | 1.326 | 156 | pendiente |
+| Religión 4.º básico | 72 | 72 | 0 | completo | 0 | 1.224 | 144 | pendiente |
+| Religión 5.º básico | 80 | 80 | 0 | completo | 0 | 1.360 | 160 | pendiente |
+| Religión 6.º básico | 75 | 75 | 0 | completo | 0 | 1.275 | 150 | pendiente |
+| Religión 7.º básico | 78 | 78 | 0 | completo | 0 | 1.326 | 156 | pendiente |
+| Religión 8.º básico | 76 | 76 | 0 | completo | 0 | 1.292 | 152 | pendiente |
+| Religión 1.º medio | 83 | 83 | 0 | completo | 0 | 1.411 | 166 | pendiente |
+| Religión 2.º medio | 82 | 82 | 0 | completo | 0 | 1.394 | 164 | pendiente |
+| Religión 3.º medio | 98 | 98 | 0 | completo | 0 | 1.666 | 196 | pendiente |
+| Religión 4.º medio | 103 | 103 | 0 | completo | 0 | 1.751 | 206 | pendiente |
 
 ## Objetivos con cuaderno
 
@@ -2462,6 +2462,21 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | 2.º medio | orientacion | OR2M OA 08 | 5 | 5 | 85 | 10 |
 | 2.º medio | orientacion | OR2M OA 09 | 4 | 4 | 68 | 8 |
 | 2.º medio | orientacion | OR2M OA 10 | 6 | 6 | 102 | 12 |
+| Religión 1.º medio | religion-bahai | REL-BAH-1M-OAR-01 | 5 | 5 | 85 | 10 |
+| Religión 1.º medio | religion-bahai | REL-BAH-1M-OAR-02 | 5 | 5 | 85 | 10 |
+| Religión 1.º medio | religion-bahai | REL-BAH-1M-OAR-03 | 10 | 10 | 170 | 20 |
+| Religión 2.º medio | religion-bahai | REL-BAH-2M-OAR-01 | 6 | 6 | 102 | 12 |
+| Religión 2.º medio | religion-bahai | REL-BAH-2M-OAR-02 | 5 | 5 | 85 | 10 |
+| Religión 2.º medio | religion-bahai | REL-BAH-2M-OAR-03 | 4 | 4 | 68 | 8 |
+| Religión 3.º medio | religion-bahai | REL-BAH-3M-OAR-01 | 9 | 9 | 153 | 18 |
+| Religión 3.º medio | religion-bahai | REL-BAH-3M-OAR-02 | 7 | 7 | 119 | 14 |
+| Religión 3.º medio | religion-bahai | REL-BAH-3M-OAR-03 | 11 | 11 | 187 | 22 |
+| Religión 3.º medio | religion-bahai | REL-BAH-3M-OAR-04 | 6 | 6 | 102 | 12 |
+| Religión 4.º medio | religion-bahai | REL-BAH-4M-OAR-01 | 5 | 5 | 85 | 10 |
+| Religión 4.º medio | religion-bahai | REL-BAH-4M-OAR-02 | 9 | 9 | 153 | 18 |
+| Religión 4.º medio | religion-bahai | REL-BAH-4M-OAR-03 | 8 | 8 | 136 | 16 |
+| Religión 4.º medio | religion-bahai | REL-BAH-4M-OAR-04 | 7 | 7 | 119 | 14 |
+| Religión 4.º medio | religion-bahai | REL-BAH-4M-OAR-05 | 8 | 8 | 136 | 16 |
 | Religión 1.º básico | religion-catolica | REL-CAT-1B-OAR-01 | 6 | 6 | 102 | 12 |
 | Religión 1.º básico | religion-catolica | REL-CAT-1B-OAR-02 | 6 | 6 | 102 | 12 |
 | Religión 1.º básico | religion-catolica | REL-CAT-1B-OAR-03 | 6 | 6 | 102 | 12 |
@@ -2538,21 +2553,38 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | Religión 1.º básico | religion-evangelica | REL-EVA-1B-OAR-03 | 9 | 9 | 153 | 18 |
 | Religión 1.º básico | religion-evangelica | REL-EVA-1B-OAR-04 | 8 | 8 | 136 | 16 |
 | Religión 1.º básico | religion-evangelica | REL-EVA-1B-OAR-05 | 7 | 7 | 119 | 14 |
+| Religión 1.º medio | religion-evangelica | REL-EVA-1M-OAR-01 | 5 | 5 | 85 | 10 |
+| Religión 1.º medio | religion-evangelica | REL-EVA-1M-OAR-02 | 11 | 11 | 187 | 22 |
+| Religión 1.º medio | religion-evangelica | REL-EVA-1M-OAR-03 | 11 | 11 | 187 | 22 |
 | Religión 2.º básico | religion-evangelica | REL-EVA-2B-OAR-00 | 3 | 3 | 51 | 6 |
 | Religión 2.º básico | religion-evangelica | REL-EVA-2B-OAR-01 | 6 | 6 | 102 | 12 |
 | Religión 2.º básico | religion-evangelica | REL-EVA-2B-OAR-02 | 9 | 9 | 153 | 18 |
 | Religión 2.º básico | religion-evangelica | REL-EVA-2B-OAR-03 | 10 | 10 | 170 | 20 |
 | Religión 2.º básico | religion-evangelica | REL-EVA-2B-OAR-04 | 10 | 10 | 170 | 20 |
+| Religión 2.º medio | religion-evangelica | REL-EVA-2M-OAR-01 | 5 | 5 | 85 | 10 |
+| Religión 2.º medio | religion-evangelica | REL-EVA-2M-OAR-02 | 5 | 5 | 85 | 10 |
+| Religión 2.º medio | religion-evangelica | REL-EVA-2M-OAR-03 | 10 | 10 | 170 | 20 |
+| Religión 2.º medio | religion-evangelica | REL-EVA-2M-OAR-04 | 6 | 6 | 102 | 12 |
+| Religión 2.º medio | religion-evangelica | REL-EVA-2M-OAR-05 | 5 | 5 | 85 | 10 |
 | Religión 3.º básico | religion-evangelica | REL-EVA-3B-OAR-00 | 3 | 3 | 51 | 6 |
 | Religión 3.º básico | religion-evangelica | REL-EVA-3B-OAR-01 | 5 | 5 | 85 | 10 |
 | Religión 3.º básico | religion-evangelica | REL-EVA-3B-OAR-02 | 11 | 11 | 187 | 22 |
 | Religión 3.º básico | religion-evangelica | REL-EVA-3B-OAR-03 | 7 | 7 | 119 | 14 |
 | Religión 3.º básico | religion-evangelica | REL-EVA-3B-OAR-04 | 12 | 12 | 204 | 24 |
+| Religión 3.º medio | religion-evangelica | REL-EVA-3M-OAR-01 | 5 | 5 | 85 | 10 |
+| Religión 3.º medio | religion-evangelica | REL-EVA-3M-OAR-02 | 4 | 4 | 68 | 8 |
+| Religión 3.º medio | religion-evangelica | REL-EVA-3M-OAR-03 | 10 | 10 | 170 | 20 |
+| Religión 3.º medio | religion-evangelica | REL-EVA-3M-OAR-04 | 10 | 10 | 170 | 20 |
 | Religión 4.º básico | religion-evangelica | REL-EVA-4B-OAR-00 | 3 | 3 | 51 | 6 |
 | Religión 4.º básico | religion-evangelica | REL-EVA-4B-OAR-01 | 8 | 8 | 136 | 16 |
 | Religión 4.º básico | religion-evangelica | REL-EVA-4B-OAR-02 | 7 | 7 | 119 | 14 |
 | Religión 4.º básico | religion-evangelica | REL-EVA-4B-OAR-03 | 6 | 6 | 102 | 12 |
 | Religión 4.º básico | religion-evangelica | REL-EVA-4B-OAR-04 | 7 | 7 | 119 | 14 |
+| Religión 4.º medio | religion-evangelica | REL-EVA-4M-OAR-01 | 10 | 10 | 170 | 20 |
+| Religión 4.º medio | religion-evangelica | REL-EVA-4M-OAR-02 | 6 | 6 | 102 | 12 |
+| Religión 4.º medio | religion-evangelica | REL-EVA-4M-OAR-03 | 4 | 4 | 68 | 8 |
+| Religión 4.º medio | religion-evangelica | REL-EVA-4M-OAR-04 | 5 | 5 | 85 | 10 |
+| Religión 4.º medio | religion-evangelica | REL-EVA-4M-OAR-05 | 5 | 5 | 85 | 10 |
 | Religión 5.º básico | religion-evangelica | REL-EVA-5B-OAR-00 | 4 | 4 | 68 | 8 |
 | Religión 5.º básico | religion-evangelica | REL-EVA-5B-OAR-01 | 5 | 5 | 85 | 10 |
 | Religión 5.º básico | religion-evangelica | REL-EVA-5B-OAR-02 | 8 | 8 | 136 | 16 |
@@ -2575,6 +2607,14 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | Religión 8.º básico | religion-evangelica | REL-EVA-8B-OAR-03 | 11 | 11 | 187 | 22 |
 | Religión 8.º básico | religion-evangelica | REL-EVA-8B-OAR-04 | 5 | 5 | 85 | 10 |
 | Religión 8.º básico | religion-evangelica | REL-EVA-8B-OAR-05 | 6 | 6 | 102 | 12 |
+| Religión 1.º básico | religion-ortodoxa | REL-ORT-1B-OAR-01 | 4 | 4 | 68 | 8 |
+| Religión 2.º básico | religion-ortodoxa | REL-ORT-2B-OAR-01 | 3 | 3 | 51 | 6 |
+| Religión 3.º básico | religion-ortodoxa | REL-ORT-3B-OAR-01 | 4 | 4 | 68 | 8 |
+| Religión 4.º básico | religion-ortodoxa | REL-ORT-4B-OAR-01 | 5 | 5 | 85 | 10 |
+| Religión 5.º básico | religion-ortodoxa | REL-ORT-5B-OAR-01 | 5 | 5 | 85 | 10 |
+| Religión 6.º básico | religion-ortodoxa | REL-ORT-6B-OAR-01 | 5 | 5 | 85 | 10 |
+| Religión 7.º básico | religion-ortodoxa | REL-ORT-7B-OAR-01 | 6 | 6 | 102 | 12 |
+| Religión 8.º básico | religion-ortodoxa | REL-ORT-8B-OAR-01 | 5 | 5 | 85 | 10 |
 | 1.º básico | tecnologia | TE01 OA 01 | 5 | 5 | 85 | 10 |
 | 1.º básico | tecnologia | TE01 OA 02 | 4 | 4 | 68 | 8 |
 | 1.º básico | tecnologia | TE01 OA 03 | 4 | 4 | 68 | 11 |

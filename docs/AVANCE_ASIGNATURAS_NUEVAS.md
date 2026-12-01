@@ -200,39 +200,55 @@ Fuentes y lógica en [RELIGION_INVENTARIO.md](RELIGION_INVENTARIO.md). Índice: 
 |---|---|---:|---:|---:|---:|---:|
 | 1.º básico | Religión Católica | 5 | 30 | 30 | 0 | 100 % |
 | 1.º básico | Religión Evangélica | 6 | 39 | 39 | 0 | 100 % |
+| 1.º básico | Religión Ortodoxa | 1 | 4 | 4 | 0 | 100 % |
 | 2.º básico | Religión Católica | 5 | 30 | 30 | 0 | 100 % |
 | 2.º básico | Religión Evangélica | 5 | 38 | 38 | 0 | 100 % |
+| 2.º básico | Religión Ortodoxa | 1 | 3 | 3 | 0 | 100 % |
 | 3.º básico | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
 | 3.º básico | Religión Evangélica | 5 | 38 | 38 | 0 | 100 % |
+| 3.º básico | Religión Ortodoxa | 1 | 4 | 4 | 0 | 100 % |
 | 4.º básico | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
 | 4.º básico | Religión Evangélica | 5 | 31 | 31 | 0 | 100 % |
+| 4.º básico | Religión Ortodoxa | 1 | 5 | 5 | 0 | 100 % |
 | 5.º básico | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
 | 5.º básico | Religión Evangélica | 6 | 39 | 39 | 0 | 100 % |
+| 5.º básico | Religión Ortodoxa | 1 | 5 | 5 | 0 | 100 % |
 | 6.º básico | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
 | 6.º básico | Religión Evangélica | 5 | 34 | 34 | 0 | 100 % |
+| 6.º básico | Religión Ortodoxa | 1 | 5 | 5 | 0 | 100 % |
 | 7.º básico | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
 | 7.º básico | Religión Evangélica | 5 | 36 | 36 | 0 | 100 % |
+| 7.º básico | Religión Ortodoxa | 1 | 6 | 6 | 0 | 100 % |
 | 8.º básico | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
 | 8.º básico | Religión Evangélica | 6 | 35 | 35 | 0 | 100 % |
+| 8.º básico | Religión Ortodoxa | 1 | 5 | 5 | 0 | 100 % |
+| 1.º medio | Religión Bahá'í | 3 | 20 | 20 | 0 | 100 % |
 | 1.º medio | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
+| 1.º medio | Religión Evangélica | 3 | 27 | 27 | 0 | 100 % |
+| 2.º medio | Religión Bahá'í | 3 | 15 | 15 | 0 | 100 % |
 | 2.º medio | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
+| 2.º medio | Religión Evangélica | 5 | 31 | 31 | 0 | 100 % |
+| 3.º medio | Religión Bahá'í | 4 | 33 | 33 | 0 | 100 % |
 | 3.º medio | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
+| 3.º medio | Religión Evangélica | 4 | 29 | 29 | 0 | 100 % |
+| 4.º medio | Religión Bahá'í | 5 | 37 | 37 | 0 | 100 % |
 | 4.º medio | Religión Católica | 6 | 36 | 36 | 0 | 100 % |
+| 4.º medio | Religión Evangélica | 5 | 30 | 30 | 0 | 100 % |
 
 | Nivel de la fase | Clases (estimadas salvo lo publicado) | Con cuaderno | % |
 |---|---:|---:|---:|
-| 1.º básico | 69 | 69 | 100,0 % |
-| 2.º básico | 68 | 68 | 100,0 % |
-| 3.º básico | 74 | 74 | 100,0 % |
-| 4.º básico | 67 | 67 | 100,0 % |
-| 5.º básico | 75 | 75 | 100,0 % |
-| 6.º básico | 70 | 70 | 100,0 % |
-| 7.º básico | 72 | 72 | 100,0 % |
-| 8.º básico | 71 | 71 | 100,0 % |
-| 1.º medio | 36 | 36 | 100,0 % |
-| 2.º medio | 36 | 36 | 100,0 % |
-| 3.º medio | 36 | 36 | 100,0 % |
-| 4.º medio | 36 | 36 | 100,0 % |
-| **Fase D** | **710** | **710** | **100,0 %** |
+| 1.º básico | 73 | 73 | 100,0 % |
+| 2.º básico | 71 | 71 | 100,0 % |
+| 3.º básico | 78 | 78 | 100,0 % |
+| 4.º básico | 72 | 72 | 100,0 % |
+| 5.º básico | 80 | 80 | 100,0 % |
+| 6.º básico | 75 | 75 | 100,0 % |
+| 7.º básico | 78 | 78 | 100,0 % |
+| 8.º básico | 76 | 76 | 100,0 % |
+| 1.º medio | 83 | 83 | 100,0 % |
+| 2.º medio | 82 | 82 | 100,0 % |
+| 3.º medio | 98 | 98 | 100,0 % |
+| 4.º medio | 103 | 103 | 100,0 % |
+| **Fase D** | **700** | **969** | **138,4 %** |
 
 <!-- /REL:avance -->

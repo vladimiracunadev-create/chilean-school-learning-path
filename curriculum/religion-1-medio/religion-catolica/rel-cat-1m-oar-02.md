@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19555) · [Clase 2](#cl-19556) · [Clase 3](#cl-19557) · [Clase 4](#cl-19558) · [Clase 5](#cl-19559) · [Clase 6](#cl-19560)
+**Clases de este OA:** [Clase 1](#cl-19612) · [Clase 2](#cl-19613) · [Clase 3](#cl-19614) · [Clase 4](#cl-19615) · [Clase 5](#cl-19616) · [Clase 6](#cl-19617)
 
-### Clase 1 de 6: ¿Quién responde por lo que es de todos? {#cl-19555}
+### Clase 1 de 6: ¿Quién responde por lo que es de todos? {#cl-19612}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «responsabilidad compartida para construir una cultura que cuida» mediante la etapa de experiencia y preguntas de partida: el relato de Génesis cuenta que, después de que Caín mató a su hermano Abel, Dios le preguntó por él y Caín quiso negar que le correspondiera cuidarlo; Laudato si’ usa este relato para enseñar que dañar la relación con el prójimo daña también la relación con la tierra.
@@ -251,9 +251,9 @@ Respuesta: No son actos comparables; el relato ayuda a preguntar qué cuidado se
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19556)
+[Clase siguiente →](#cl-19613)
 
-### Clase 2 de 6: La Doctrina Social y las generaciones futuras {#cl-19556}
+### Clase 2 de 6: La Doctrina Social y las generaciones futuras {#cl-19613}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «responsabilidad compartida para construir una cultura que cuida» mediante la etapa de lo que dice la fuente: la Doctrina Social de la Iglesia es su enseñanza sobre la vida en sociedad; Laudato si’ enseña que el bien común incluye a las generaciones futuras y pregunta qué clase de mundo se quiere dejar a quienes vienen después.
@@ -456,9 +456,9 @@ Respuesta: Debe evaluar sus efectos sobre las personas actuales y futuras antes 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19555) · [Clase siguiente →](#cl-19557)
+[← Clase anterior](#cl-19612) · [Clase siguiente →](#cl-19614)
 
-### Clase 3 de 6: Palabras para actuar: casa común y ciudadanía ecológica {#cl-19557}
+### Clase 3 de 6: Palabras para actuar: casa común y ciudadanía ecológica {#cl-19614}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «responsabilidad compartida para construir una cultura que cuida» mediante la etapa de comprensión y vocabulario: Laudato si’ llama a proteger la casa común como un desafío urgente que une a toda la familia humana, y habla de una ciudadanía ecológica que se expresa en hábitos como cuidar el agua, separar residuos, usar transporte público o compartido y apagar luces innecesarias.
@@ -661,9 +661,9 @@ Respuesta: Puede informar el cumplimiento observado, pero no el dinero ahorrado 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19556) · [Clase siguiente →](#cl-19558)
+[← Clase anterior](#cl-19613) · [Clase siguiente →](#cl-19615)
 
-### Clase 4 de 6: Grupos que cuidan la casa común {#cl-19558}
+### Clase 4 de 6: Grupos que cuidan la casa común {#cl-19615}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «responsabilidad compartida para construir una cultura que cuida» mediante la etapa de ejemplo aplicado a la vida: Laudato si’ destaca cooperativas locales de energías renovables y asociaciones de barrio que cuidan un lugar público, como una plaza o un edificio abandonado, y así recuperan vínculos entre las personas.
@@ -866,9 +866,9 @@ Respuesta: Hay que comprobar producción, participación, mantención y benefici
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19557) · [Clase siguiente →](#cl-19559)
+[← Clase anterior](#cl-19614) · [Clase siguiente →](#cl-19616)
 
-### Clase 5 de 6: Diálogo: deberes de cada persona y de todos {#cl-19559}
+### Clase 5 de 6: Diálogo: deberes de cada persona y de todos {#cl-19616}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «responsabilidad compartida para construir una cultura que cuida» mediante la etapa de diálogo y reflexión: Laudato si’ invita a un diálogo que incluya a todos sobre cómo construir el futuro del planeta, y recuerda que quienes consumen pueden influir en las empresas porque comprar es también un acto moral.
@@ -1071,9 +1071,9 @@ Respuesta: Se puede pedir primero modificar envases y mantener la separación de
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19558) · [Clase siguiente →](#cl-19560)
+[← Clase anterior](#cl-19615) · [Clase siguiente →](#cl-19617)
 
-### Clase 6 de 6: Cierre: un proyecto de servicio responsable {#cl-19560}
+### Clase 6 de 6: Cierre: un proyecto de servicio responsable {#cl-19617}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «responsabilidad compartida para construir una cultura que cuida» mediante la etapa de cierre y autoevaluación: repasar la responsabilidad compartida, las generaciones futuras, los hábitos ecológicos y el aporte de los grupos, para diseñar un servicio posible a la comunidad.
@@ -1276,7 +1276,7 @@ Respuesta: Se mantiene el cuidado mediante observación y aviso, sin ingresar al
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19559) · [Primera clase del OA siguiente →](rel-cat-1m-oar-05.md#cl-19573)
+[← Clase anterior](#cl-19616) · [Primera clase del OA siguiente →](rel-cat-1m-oar-05.md#cl-19630)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

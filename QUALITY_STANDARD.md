@@ -89,14 +89,14 @@ Una clase no cumple el estándar si:
 
 Los validadores revisan estructura, campos, conteos, estados, archivos, anclas y documentos esenciales. También exigen:
 
-- separación verificable entre 15.536 clases desarrolladas, 4.156 experiencias integradas y 0 propuestas pendientes;
+- separación verificable entre 15.795 clases desarrolladas, 4.156 experiencias integradas y 0 propuestas pendientes;
 - índices completos de 1° a 8° básico;
 - 149 guías de asignatura: 92 para los ocho niveles básicos completos, once para 1° medio, once para 2° medio, dieciocho para 3° medio y diecisiete para 4° medio;
 - paridad documental: ningún índice o guía de un nivel completo puede tener menor profundidad estructural que su equivalente;
 - syllabus, rúbrica, FAQ, guía para familias y protocolo de revisión;
 - portada documental HTML;
 - ausencia de contenido heredado ajeno al curso;
-- presencia de los cinco componentes de uso de aula en cada una de las 15.536 clases desarrolladas;
+- presencia de los cinco componentes de uso de aula en cada una de las 15.795 clases desarrolladas;
 - ausencia de criterios de relleno, códigos usados como falsa diferenciación y defectos de puntuación conocidos.
 - referencias de habilidad, OA, prerrequisito, error, intervención e ítem válidas dentro del sistema longitudinal;
 - fuente, versión, limitaciones y tipo de alineamiento explícitos para cada marco externo;
@@ -138,6 +138,6 @@ Cada nivel se publica en `main` sólo después de este recorrido, y se registra 
 <!-- REL:calidad -->
 ## Religión: reglas adicionales
 
-Redacción propia sin traducciones bíblicas; toda creencia atribuida a su tradición; sin proselitismo ni juicios sobre otras creencias; sin pedir declarar la fe ni datos de la familia; ejercicios cerrados sobre el relato o la enseñanza; actividades abiertas válidas para quien no cree o cree distinto; Religión declarada optativa y sin aprobación ni revisión de la autoridad religiosa.
+Redacción propia sin traducciones bíblicas; toda creencia atribuida a su tradición; sin proselitismo ni juicios sobre otras creencias; sin textos sagrados reproducidos; sin pedir declarar la fe ni datos de la familia; ejercicios cerrados sobre el relato o la enseñanza; actividades abiertas válidas para quien no cree o cree distinto; Religión declarada optativa y sin aprobación ni revisión de la autoridad religiosa.
 
 <!-- /REL:calidad -->

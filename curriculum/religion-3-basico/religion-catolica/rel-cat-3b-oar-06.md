@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19144) · [Clase 2](#cl-19145) · [Clase 3](#cl-19146) · [Clase 4](#cl-19147) · [Clase 5](#cl-19148) · [Clase 6](#cl-19149)
+**Clases de este OA:** [Clase 1](#cl-19151) · [Clase 2](#cl-19152) · [Clase 3](#cl-19153) · [Clase 4](#cl-19154) · [Clase 5](#cl-19155) · [Clase 6](#cl-19156)
 
-### Clase 1 de 6: Gestos que hacen sentir querida a una persona {#cl-19144}
+### Clase 1 de 6: Gestos que hacen sentir querida a una persona {#cl-19151}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «gestos y enseñanzas de Jesús sobre el amor de Dios» mediante la etapa de experiencia y preguntas de partida: los gestos de acogida hacen que alguien se sienta querido; Marcos cuenta que Jesús recibió a los niños que otros querían apartar, los abrazó y los bendijo.
@@ -248,9 +248,9 @@ Respuesta: Los discípulos apartan y Jesús acoge
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-3b-oar-04.md#cl-19125) · [Clase siguiente →](#cl-19145)
+[← Última clase del OA anterior](rel-cat-3b-oar-04.md#cl-19132) · [Clase siguiente →](#cl-19152)
 
-### Clase 2 de 6: El relato de los diez leprosos {#cl-19145}
+### Clase 2 de 6: El relato de los diez leprosos {#cl-19152}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «gestos y enseñanzas de Jesús sobre el amor de Dios» mediante la etapa de lo que dice la fuente: Lucas cuenta que diez hombres con una enfermedad de la piel pidieron compasión a Jesús; él los envió a presentarse a los sacerdotes, quedaron sanos en el camino y solo uno, samaritano, volvió a agradecer.
@@ -451,9 +451,9 @@ Respuesta: Para que se reconociera que podían volver con su gente
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19144) · [Clase siguiente →](#cl-19146)
+[← Clase anterior](#cl-19151) · [Clase siguiente →](#cl-19153)
 
-### Clase 3 de 6: Palabras para entender: parábola, alegría y perdón {#cl-19146}
+### Clase 3 de 6: Palabras para entender: parábola, alegría y perdón {#cl-19153}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «gestos y enseñanzas de Jesús sobre el amor de Dios» mediante la etapa de comprensión y vocabulario: Jesús contó la parábola de un pastor que deja noventa y nueve ovejas para buscar la perdida, la carga feliz sobre los hombros y celebra; la une a la alegría del cielo por quien cambia.
@@ -655,9 +655,9 @@ Respuesta: Cuando la encuentra, y luego celebra con otros
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19145) · [Clase siguiente →](#cl-19147)
+[← Clase anterior](#cl-19152) · [Clase siguiente →](#cl-19154)
 
-### Clase 4 de 6: El mandamiento del amor en casos concretos {#cl-19147}
+### Clase 4 de 6: El mandamiento del amor en casos concretos {#cl-19154}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «gestos y enseñanzas de Jesús sobre el amor de Dios» mediante la etapa de ejemplo aplicado a la vida: Marcos cuenta que Jesús señaló como mandamientos mayores amar a Dios con todo el ser y amar al prójimo como a uno mismo.
@@ -858,9 +858,9 @@ Respuesta: Esa ayuda sin burlas es la que se puede ofrecer a Matías
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19146) · [Clase siguiente →](#cl-19148)
+[← Clase anterior](#cl-19153) · [Clase siguiente →](#cl-19155)
 
-### Clase 5 de 6: Jesús se sienta a la mesa con quienes otros apartan {#cl-19148}
+### Clase 5 de 6: Jesús se sienta a la mesa con quienes otros apartan {#cl-19155}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «gestos y enseñanzas de Jesús sobre el amor de Dios» mediante la etapa de diálogo y reflexión: Lucas cuenta que Jesús llamó a Leví, un cobrador de impuestos, y comió en su casa; algunos criticaron y Jesús respondió que quienes necesitan médico son los enfermos y que venía a llamar a los pecadores.
@@ -1062,9 +1062,9 @@ Respuesta: Invitarlo con las reglas claras y revisadas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19147) · [Clase siguiente →](#cl-19149)
+[← Clase anterior](#cl-19154) · [Clase siguiente →](#cl-19156)
 
-### Clase 6 de 6: Repasamos cómo Jesús muestra el amor de Dios {#cl-19149}
+### Clase 6 de 6: Repasamos cómo Jesús muestra el amor de Dios {#cl-19156}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «gestos y enseñanzas de Jesús sobre el amor de Dios» mediante la etapa de cierre y autoevaluación: repasar la acogida a los niños, los diez leprosos, la oveja perdida, el mandamiento del amor y la comida en casa de Leví.
@@ -1265,7 +1265,7 @@ Respuesta: La tercera, de Lucas 15
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19148)
+[← Clase anterior](#cl-19155)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19538) · [Clase 2](#cl-19539) · [Clase 3](#cl-19540) · [Clase 4](#cl-19541) · [Clase 5](#cl-19542)
+**Clases de este OA:** [Clase 1](#cl-19570) · [Clase 2](#cl-19571) · [Clase 3](#cl-19572) · [Clase 4](#cl-19573) · [Clase 5](#cl-19574)
 
-### Clase 1 de 5: Sentidos de vida en una sociedad de consumo {#cl-19538}
+### Clase 1 de 5: Sentidos de vida en una sociedad de consumo {#cl-19570}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Sentidos de vida en una sociedad de consumo» (unidad 4, objetivo 1): frente a mensajes que unen el valor propio con tener cosas, la tradición contrasta textos sobre una creación buena, el trabajo, la compañía, el amor a Dios y al prójimo y los deseos pasajeros.
@@ -254,9 +254,9 @@ Respuesta: Lucas 12:15
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-8b-oar-03.md#cl-19537) · [Clase siguiente →](#cl-19539)
+[← Última clase del OA anterior](rel-eva-8b-oar-03.md#cl-19569) · [Clase siguiente →](#cl-19571)
 
-### Clase 2 de 5: El contenido y el poder del Evangelio del Reino {#cl-19539}
+### Clase 2 de 5: El contenido y el poder del Evangelio del Reino {#cl-19571}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El contenido y el poder del Evangelio del Reino» (unidad 4, objetivo 2): Jesús anuncia que el reino de Dios se acercó y llama a cambiar y creer; sus obras alcanzan a pobres y enfermos; Pablo llama al Evangelio poder de Dios para salvar a quien cree.
@@ -458,9 +458,9 @@ Respuesta: Es poder de Dios para salvar y revela su justicia
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19538) · [Clase siguiente →](#cl-19540)
+[← Clase anterior](#cl-19570) · [Clase siguiente →](#cl-19572)
 
-### Clase 3 de 5: Qué es el arrepentimiento {#cl-19540}
+### Clase 3 de 5: Qué es el arrepentimiento {#cl-19572}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Qué es el arrepentimiento» (unidad 4, objetivo 3): Juan y Jesús llamaron a arrepentirse porque el reino se acerca; la palabra griega indica un cambio de mente que se nota en la conducta; Lucas narra a una mujer perdonada que muestra gran amor.
@@ -662,9 +662,9 @@ Respuesta: El que recibió el perdón mayor
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19539) · [Clase siguiente →](#cl-19541)
+[← Clase anterior](#cl-19571) · [Clase siguiente →](#cl-19573)
 
-### Clase 4 de 5: Cómo conocer a Cristo y al Espíritu Santo {#cl-19541}
+### Clase 4 de 5: Cómo conocer a Cristo y al Espíritu Santo {#cl-19573}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cómo conocer a Cristo y al Espíritu Santo» (unidad 4, objetivo 4): esta tradición presenta a Jesús como camino al Padre, habla de humildad y búsqueda, de misericordia hacia pecadores, de arrepentimiento y bautismo, y de recibir el Espíritu que Jesús prometió.
@@ -866,9 +866,9 @@ Respuesta: Al pueblo de Israel; la tradición luego toma sus actitudes
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19540) · [Clase siguiente →](#cl-19542)
+[← Clase anterior](#cl-19572) · [Clase siguiente →](#cl-19574)
 
-### Clase 5 de 5: Nacer de nuevo: identidad y propósito {#cl-19542}
+### Clase 5 de 5: Nacer de nuevo: identidad y propósito {#cl-19574}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Nacer de nuevo: identidad y propósito» (unidad 4, objetivo 5): Juan narra que Jesús habló con Nicodemo de nacer de nuevo, del Espíritu; la tradición enseña que da identidad de hijos de Dios y la primera carta de Juan señala evidencias: creer, amar y practicar el bien.
@@ -1070,7 +1070,7 @@ Respuesta: El amor
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19541) · [Primera clase del OA siguiente →](rel-eva-8b-oar-05.md#cl-19543)
+[← Clase anterior](#cl-19573) · [Primera clase del OA siguiente →](rel-eva-8b-oar-05.md#cl-19575)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

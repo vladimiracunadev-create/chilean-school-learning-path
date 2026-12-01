@@ -54,9 +54,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19164) · [Clase 2](#cl-19165) · [Clase 3](#cl-19166) · [Clase 4](#cl-19167) · [Clase 5](#cl-19168) · [Clase 6](#cl-19169) · [Clase 7](#cl-19170) · [Clase 8](#cl-19171) · [Clase 9](#cl-19172) · [Clase 10](#cl-19173) · [Clase 11](#cl-19174)
+**Clases de este OA:** [Clase 1](#cl-19171) · [Clase 2](#cl-19172) · [Clase 3](#cl-19173) · [Clase 4](#cl-19174) · [Clase 5](#cl-19175) · [Clase 6](#cl-19176) · [Clase 7](#cl-19177) · [Clase 8](#cl-19178) · [Clase 9](#cl-19179) · [Clase 10](#cl-19180) · [Clase 11](#cl-19181)
 
-### Clase 1 de 11: José en el seno de su familia {#cl-19164}
+### Clase 1 de 11: José en el seno de su familia {#cl-19171}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «José en el seno de su familia» (unidad 2, objetivo 1): Génesis cuenta que José era uno de los doce hijos de Jacob, que cuidaba rebaños con sus hermanos y que contó dos sueños que a ellos les molestaron.
@@ -258,9 +258,9 @@ Respuesta: En el primero, el de las gavillas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-3b-oar-01.md#cl-19163) · [Clase siguiente →](#cl-19165)
+[← Última clase del OA anterior](rel-eva-3b-oar-01.md#cl-19170) · [Clase siguiente →](#cl-19172)
 
-### Clase 2 de 11: El amor desigual de Jacob {#cl-19165}
+### Clase 2 de 11: El amor desigual de Jacob {#cl-19172}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El amor desigual de Jacob» (unidad 2, objetivo 2): Génesis cuenta que Jacob amaba a José más que a sus otros hijos, le hizo una túnica especial y que los hermanos le tomaron rabia y no le hablaban en paz.
@@ -462,9 +462,9 @@ Respuesta: El segundo, porque no es igual para todos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19164) · [Clase siguiente →](#cl-19166)
+[← Clase anterior](#cl-19171) · [Clase siguiente →](#cl-19173)
 
-### Clase 3 de 11: José es vendido por sus hermanos {#cl-19166}
+### Clase 3 de 11: José es vendido por sus hermanos {#cl-19173}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «José es vendido por sus hermanos» (unidad 2, objetivo 3): Génesis cuenta que los hermanos, llenos de envidia, echaron a José en un pozo vacío y luego lo vendieron a unos mercaderes por veinte piezas de plata.
@@ -666,9 +666,9 @@ Respuesta: Primero le quitaron la túnica
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19165) · [Clase siguiente →](#cl-19167)
+[← Clase anterior](#cl-19172) · [Clase siguiente →](#cl-19174)
 
-### Clase 4 de 11: José es vendido en Egipto {#cl-19167}
+### Clase 4 de 11: José es vendido en Egipto {#cl-19174}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «José es vendido en Egipto» (unidad 2, objetivo 4): Génesis cuenta que en Egipto Potifar, oficial del faraón, compró a José, que Dios estaba con él y que su amo le confió el cuidado de su casa.
@@ -870,9 +870,9 @@ Respuesta: Potifar era el amo y José el mayordomo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19166) · [Clase siguiente →](#cl-19168)
+[← Clase anterior](#cl-19173) · [Clase siguiente →](#cl-19175)
 
-### Clase 5 de 11: La soberanía de Dios se manifiesta con José {#cl-19168}
+### Clase 5 de 11: La soberanía de Dios se manifiesta con José {#cl-19175}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La soberanía de Dios se manifiesta con José» (unidad 2, objetivo 5): Génesis cuenta que Dios estuvo con José en la casa, en la cárcel y en el gobierno, y José dice que Dios usó lo ocurrido para salvar vidas; esta tradición lo llama soberanía.
@@ -1074,9 +1074,9 @@ Respuesta: Es gobernar por encima de todo; esta tradición enseña que Dios es s
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19167) · [Clase siguiente →](#cl-19169)
+[← Clase anterior](#cl-19174) · [Clase siguiente →](#cl-19176)
 
-### Clase 6 de 11: José es encarcelado después de resistir la tentación {#cl-19169}
+### Clase 6 de 11: José es encarcelado después de resistir la tentación {#cl-19176}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «José es encarcelado después de resistir la tentación» (unidad 2, objetivo 6): Génesis cuenta que en la casa de su amo le pidieron a José hacer algo malo, que él se negó y se fue, que lo acusaron falsamente y que en la cárcel Dios siguió con él.
@@ -1278,9 +1278,9 @@ Respuesta: Decir que no, alejarse y avisar a un adulto de confianza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19168) · [Clase siguiente →](#cl-19170)
+[← Clase anterior](#cl-19175) · [Clase siguiente →](#cl-19177)
 
-### Clase 7 de 11: José se reconcilia con sus hermanos {#cl-19170}
+### Clase 7 de 11: José se reconcilia con sus hermanos {#cl-19177}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «José se reconcilia con sus hermanos» (unidad 2, objetivo 7): Génesis cuenta que José, ya gobernante, dijo a sus hermanos quién era, lloró, les pidió acercarse, los abrazó y conversó con ellos.
@@ -1482,9 +1482,9 @@ Respuesta: Quedaron turbados al descubrir que era José
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19169) · [Clase siguiente →](#cl-19171)
+[← Clase anterior](#cl-19176) · [Clase siguiente →](#cl-19178)
 
-### Clase 8 de 11: La justicia de Dios favorece a José {#cl-19171}
+### Clase 8 de 11: La justicia de Dios favorece a José {#cl-19178}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La justicia de Dios favorece a José» (unidad 2, objetivo 8): Génesis cuenta que José salió de la cárcel, que el faraón le dio un cargo de gran confianza y que volvió a abrazar a su padre; esta tradición ve allí la justicia de Dios.
@@ -1686,9 +1686,9 @@ Respuesta: Volvió a abrazar a su padre
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19170) · [Clase siguiente →](#cl-19172)
+[← Clase anterior](#cl-19177) · [Clase siguiente →](#cl-19179)
 
-### Clase 9 de 11: Un propósito: preservar al pueblo de Israel {#cl-19172}
+### Clase 9 de 11: Un propósito: preservar al pueblo de Israel {#cl-19179}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Un propósito: preservar al pueblo de Israel» (unidad 2, objetivo 9): Génesis cuenta que la familia de José vivió y creció en Egipto, que él explicó que Dios cambió el mal en bien para mantener con vida a mucha gente y que recordó la promesa de la tierra.
@@ -1890,9 +1890,9 @@ Respuesta: José prometió cuidarlos; recordó que Dios los llevaría a la tierr
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19171) · [Clase siguiente →](#cl-19173)
+[← Clase anterior](#cl-19178) · [Clase siguiente →](#cl-19180)
 
-### Clase 10 de 11: La importancia de José para su pueblo {#cl-19173}
+### Clase 10 de 11: La importancia de José para su pueblo {#cl-19180}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La importancia de José para su pueblo» (unidad 2, objetivo 10): Génesis cuenta que José gobernó con sabiduría, guardó alimento en los años de abundancia, lo repartió en los años de hambre y sostuvo a su familia.
@@ -2094,9 +2094,9 @@ Respuesta: Guardaron en la abundancia lo que se necesitó en el hambre
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19172) · [Clase siguiente →](#cl-19174)
+[← Clase anterior](#cl-19179) · [Clase siguiente →](#cl-19181)
 
-### Clase 11 de 11: El viaje de Israel y su asentamiento en Egipto {#cl-19174}
+### Clase 11 de 11: El viaje de Israel y su asentamiento en Egipto {#cl-19181}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El viaje de Israel y su asentamiento en Egipto» (unidad 2, objetivo 11): Génesis cuenta que, por el hambre y porque José estaba allí, Jacob viajó a Egipto con su familia, que Dios le dijo que no temiera y que se instalaron en Gosén.
@@ -2298,7 +2298,7 @@ Respuesta: Que sus descendientes llegarían a ser un pueblo numeroso
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19173) · [Primera clase del OA siguiente →](rel-eva-3b-oar-03.md#cl-19175)
+[← Clase anterior](#cl-19180) · [Primera clase del OA siguiente →](rel-eva-3b-oar-03.md#cl-19182)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

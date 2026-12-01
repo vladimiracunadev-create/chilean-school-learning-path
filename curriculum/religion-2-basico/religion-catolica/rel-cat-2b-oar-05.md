@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19076) · [Clase 2](#cl-19077) · [Clase 3](#cl-19078) · [Clase 4](#cl-19079) · [Clase 5](#cl-19080) · [Clase 6](#cl-19081)
+**Clases de este OA:** [Clase 1](#cl-19080) · [Clase 2](#cl-19081) · [Clase 3](#cl-19082) · [Clase 4](#cl-19083) · [Clase 5](#cl-19084) · [Clase 6](#cl-19085)
 
-### Clase 1 de 6: Conocemos a alguien por lo que hace {#cl-19076}
+### Clase 1 de 6: Conocemos a alguien por lo que hace {#cl-19080}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «lo que los relatos cuentan sobre Dios» mediante la etapa de experiencia y preguntas de partida: conocemos a las personas por lo que dicen y hacen; los relatos bíblicos hablan así de Dios, que en esta tradición es bueno y paciente.
@@ -248,9 +248,9 @@ Respuesta: El Salmo 145 describe a Dios como bueno con todos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-2b-oar-02.md#cl-19057) · [Clase siguiente →](#cl-19077)
+[← Última clase del OA anterior](rel-cat-2b-oar-02.md#cl-19061) · [Clase siguiente →](#cl-19081)
 
-### Clase 2 de 6: El relato: el bautismo de Jesús {#cl-19077}
+### Clase 2 de 6: El relato: el bautismo de Jesús {#cl-19081}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «lo que los relatos cuentan sobre Dios» mediante la etapa de lo que dice la fuente: Mateo cuenta que Juan bautizó a Jesús en el río Jordán, que el Espíritu descendió como paloma y una voz del cielo lo llamó su Hijo amado.
@@ -451,9 +451,9 @@ Respuesta: Que se alegra en su Hijo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19076) · [Clase siguiente →](#cl-19078)
+[← Clase anterior](#cl-19080) · [Clase siguiente →](#cl-19082)
 
-### Clase 3 de 6: Palabras para entender: compasión, paciencia y fidelidad {#cl-19078}
+### Clase 3 de 6: Palabras para entender: compasión, paciencia y fidelidad {#cl-19082}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «lo que los relatos cuentan sobre Dios» mediante la etapa de comprensión y vocabulario: el Salmo 103 describe a Dios como compasivo, lento para enojarse y comparable a un padre que se compadece de sus hijos.
@@ -654,9 +654,9 @@ Respuesta: El Salmo 103 describe al Señor como lento para enojarse
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19077) · [Clase siguiente →](#cl-19079)
+[← Clase anterior](#cl-19081) · [Clase siguiente →](#cl-19083)
 
-### Clase 4 de 6: Jesús se retira a orar {#cl-19079}
+### Clase 4 de 6: Jesús se retira a orar {#cl-19083}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «lo que los relatos cuentan sobre Dios» mediante la etapa de ejemplo aplicado a la vida: Marcos cuenta que Jesús se levantó muy temprano y fue a un lugar apartado a orar; en esta tradición eso muestra su relación con el Padre.
@@ -857,9 +857,9 @@ Respuesta: Respirar tranquilo y respetar a los demás
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19078) · [Clase siguiente →](#cl-19080)
+[← Clase anterior](#cl-19082) · [Clase siguiente →](#cl-19084)
 
-### Clase 5 de 6: Formas de dirigirse a Dios {#cl-19080}
+### Clase 5 de 6: Formas de dirigirse a Dios {#cl-19084}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «lo que los relatos cuentan sobre Dios» mediante la etapa de diálogo y reflexión: según el programa católico, se puede alabar, agradecer, pedir y pedir perdón; Lucas cuenta que Jesús alabó a su Padre.
@@ -1060,9 +1060,9 @@ Respuesta: «Que mañana salga el sol»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19079) · [Clase siguiente →](#cl-19081)
+[← Clase anterior](#cl-19083) · [Clase siguiente →](#cl-19085)
 
-### Clase 6 de 6: Repasamos lo que cuentan sobre Dios {#cl-19081}
+### Clase 6 de 6: Repasamos lo que cuentan sobre Dios {#cl-19085}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «lo que los relatos cuentan sobre Dios» mediante la etapa de cierre y autoevaluación: repasar las características que los salmos atribuyen a Dios y los relatos de Jesús y su Padre.
@@ -1263,7 +1263,7 @@ Respuesta: Que tarda en enojarse
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19080)
+[← Clase anterior](#cl-19084)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

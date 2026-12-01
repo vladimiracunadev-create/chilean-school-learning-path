@@ -14,7 +14,7 @@ Esta página reúne solo **Religión Evangélica**: tiene sus propios niveles, s
 
 ## Cómo recorrerla
 
-1. Elige el nivel en la tabla o sigue el recorrido: [1.º básico](1-basico-religion-evangelica.md) → [2.º básico](2-basico-religion-evangelica.md) → [3.º básico](3-basico-religion-evangelica.md) → [4.º básico](4-basico-religion-evangelica.md) → [5.º básico](5-basico-religion-evangelica.md) → [6.º básico](6-basico-religion-evangelica.md) → [7.º básico](7-basico-religion-evangelica.md) → [8.º básico](8-basico-religion-evangelica.md).
+1. Elige el nivel en la tabla o sigue el recorrido: [1.º básico](1-basico-religion-evangelica.md) → [2.º básico](2-basico-religion-evangelica.md) → [3.º básico](3-basico-religion-evangelica.md) → [4.º básico](4-basico-religion-evangelica.md) → [5.º básico](5-basico-religion-evangelica.md) → [6.º básico](6-basico-religion-evangelica.md) → [7.º básico](7-basico-religion-evangelica.md) → [8.º básico](8-basico-religion-evangelica.md) → [1.º medio](1-medio-religion-evangelica.md) → [2.º medio](2-medio-religion-evangelica.md) → [3.º medio](3-medio-religion-evangelica.md) → [4.º medio](4-medio-religion-evangelica.md).
 2. Dentro de un nivel las clases van en el orden de las unidades del programa; cada clase indica su posición («Clase N de M del curso»), qué se hizo antes y qué viene después.
 3. Para empezar desde el principio: [primera clase de 1.º básico](../../curriculum/religion-1-basico/religion-evangelica/rel-eva-1b-oar-00.md#cl-19013).
 
@@ -30,4 +30,8 @@ Esta página reúne solo **Religión Evangélica**: tiene sus propios niveles, s
 | 6.º básico | 5 | 34 | 34 | [📘 Leer guía](6-basico-religion-evangelica.md) |
 | 7.º básico | 5 | 36 | 36 | [📘 Leer guía](7-basico-religion-evangelica.md) |
 | 8.º básico | 6 | 35 | 35 | [📘 Leer guía](8-basico-religion-evangelica.md) |
-| **Total Religión Evangélica** | **43** | **290** | **290** | |
+| 1.º medio | 3 | 27 | 27 | [📘 Leer guía](1-medio-religion-evangelica.md) |
+| 2.º medio | 5 | 31 | 31 | [📘 Leer guía](2-medio-religion-evangelica.md) |
+| 3.º medio | 4 | 29 | 29 | [📘 Leer guía](3-medio-religion-evangelica.md) |
+| 4.º medio | 5 | 30 | 30 | [📘 Leer guía](4-medio-religion-evangelica.md) |
+| **Total Religión Evangélica** | **60** | **407** | **407** | |

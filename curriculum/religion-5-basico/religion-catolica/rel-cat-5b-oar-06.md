@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19285) · [Clase 2](#cl-19286) · [Clase 3](#cl-19287) · [Clase 4](#cl-19288) · [Clase 5](#cl-19289) · [Clase 6](#cl-19290)
+**Clases de este OA:** [Clase 1](#cl-19301) · [Clase 2](#cl-19302) · [Clase 3](#cl-19303) · [Clase 4](#cl-19304) · [Clase 5](#cl-19305) · [Clase 6](#cl-19306)
 
-### Clase 1 de 6: Valores que se notan en las acciones {#cl-19285}
+### Clase 1 de 6: Valores que se notan en las acciones {#cl-19301}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «valores de Jesús convertidos en acciones» mediante la etapa de experiencia y preguntas de partida: un valor personal guía las propias decisiones y un valor social orienta la vida en común; Jesús compara las obras de las personas con los frutos que permiten reconocer un árbol.
@@ -248,9 +248,9 @@ Respuesta: Ambos, porque nace de su decisión y sirve a la comunidad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-5b-oar-04.md#cl-19272) · [Clase siguiente →](#cl-19286)
+[← Última clase del OA anterior](rel-cat-5b-oar-04.md#cl-19288) · [Clase siguiente →](#cl-19302)
 
-### Clase 2 de 6: Ayudar a quien lo necesita {#cl-19286}
+### Clase 2 de 6: Ayudar a quien lo necesita {#cl-19302}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «valores de Jesús convertidos en acciones» mediante la etapa de lo que dice la fuente: en una enseñanza de Mateo, Jesús enumera dar de comer y beber, acoger al forastero, vestir, visitar al enfermo y al preso, y dice que lo hecho a los más pequeños se hace a él.
@@ -451,9 +451,9 @@ Respuesta: Porque lo hecho a uno de los más pequeños se hizo a él
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19285) · [Clase siguiente →](#cl-19287)
+[← Clase anterior](#cl-19301) · [Clase siguiente →](#cl-19303)
 
-### Clase 3 de 6: Reino de Dios y prioridades {#cl-19287}
+### Clase 3 de 6: Reino de Dios y prioridades {#cl-19303}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «valores de Jesús convertidos en acciones» mediante la etapa de comprensión y vocabulario: según la tradición católica, el Reino de Dios se hace presente donde se vive la voluntad de Dios; Mateo pide buscarlo primero y la carta a los Romanos lo une con justicia, paz y alegría.
@@ -654,9 +654,9 @@ Respuesta: Justicia, paz y alegría
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19286) · [Clase siguiente →](#cl-19288)
+[← Clase anterior](#cl-19302) · [Clase siguiente →](#cl-19304)
 
-### Clase 4 de 6: Alberto Hurtado: un valor hecho obra {#cl-19288}
+### Clase 4 de 6: Alberto Hurtado: un valor hecho obra {#cl-19304}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «valores de Jesús convertidos en acciones» mediante la etapa de ejemplo aplicado a la vida: Alberto Hurtado fue un sacerdote jesuita chileno del siglo veinte que fundó el Hogar de Cristo en 1944 para acoger a personas pobres; la Iglesia católica lo declaró santo en 2005.
@@ -857,9 +857,9 @@ Respuesta: Solidaridad, porque se hace cargo de necesidades ajenas de forma esta
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19287) · [Clase siguiente →](#cl-19289)
+[← Clase anterior](#cl-19303) · [Clase siguiente →](#cl-19305)
 
-### Clase 5 de 6: Normas y acuerdos que protegen valores {#cl-19289}
+### Clase 5 de 6: Normas y acuerdos que protegen valores {#cl-19305}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «valores de Jesús convertidos en acciones» mediante la etapa de diálogo y reflexión: las normas de curso, la Constitución del país y la Convención sobre los Derechos del Niño buscan proteger a las personas; la carta a los Romanos enseña que quien ama no hace daño al prójimo.
@@ -1060,9 +1060,9 @@ Respuesta: Plantea turnos por tipo de juego con sus razones y pide que el consej
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19288) · [Clase siguiente →](#cl-19290)
+[← Clase anterior](#cl-19304) · [Clase siguiente →](#cl-19306)
 
-### Clase 6 de 6: Repasamos los valores hechos acciones {#cl-19290}
+### Clase 6 de 6: Repasamos los valores hechos acciones {#cl-19306}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «valores de Jesús convertidos en acciones» mediante la etapa de cierre y autoevaluación: repasar valores personales y sociales, acciones de ayuda, prioridades, un testimonio chileno y normas.
@@ -1263,7 +1263,7 @@ Respuesta: Mateo 25,34-40, que menciona acoger al forastero
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19289)
+[← Clase anterior](#cl-19305)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

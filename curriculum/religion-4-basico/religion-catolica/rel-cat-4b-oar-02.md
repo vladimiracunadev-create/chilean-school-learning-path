@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19206) · [Clase 2](#cl-19207) · [Clase 3](#cl-19208) · [Clase 4](#cl-19209) · [Clase 5](#cl-19210) · [Clase 6](#cl-19211)
+**Clases de este OA:** [Clase 1](#cl-19217) · [Clase 2](#cl-19218) · [Clase 3](#cl-19219) · [Clase 4](#cl-19220) · [Clase 5](#cl-19221) · [Clase 6](#cl-19222)
 
-### Clase 1 de 6: Símbolos que dicen quiénes somos {#cl-19206}
+### Clase 1 de 6: Símbolos que dicen quiénes somos {#cl-19217}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «símbolos religiosos en la cultura y el entorno» mediante la etapa de experiencia y preguntas de partida: las personas, las familias y los grupos usan signos y símbolos, como nombres, colores, insignias o recuerdos, para expresar su identidad.
@@ -249,9 +249,9 @@ Respuesta: Mirando el anillo, la ropa de lino y el collar de oro
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-4b-oar-04.md#cl-19205) · [Clase siguiente →](#cl-19207)
+[← Última clase del OA anterior](rel-cat-4b-oar-04.md#cl-19216) · [Clase siguiente →](#cl-19218)
 
-### Clase 2 de 6: Los primeros símbolos cristianos: la cruz y el pez {#cl-19207}
+### Clase 2 de 6: Los primeros símbolos cristianos: la cruz y el pez {#cl-19218}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «símbolos religiosos en la cultura y el entorno» mediante la etapa de lo que dice la fuente: en la tradición católica la cruz recuerda la entrega de Jesús, y los primeros cristianos usaron el dibujo de un pez para representar su fe.
@@ -452,9 +452,9 @@ Respuesta: Sus letras resumían su fe en Jesús como Cristo, Hijo de Dios y Salv
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19206) · [Clase siguiente →](#cl-19208)
+[← Clase anterior](#cl-19217) · [Clase siguiente →](#cl-19219)
 
-### Clase 3 de 6: Símbolos religiosos en el barrio y en el país {#cl-19208}
+### Clase 3 de 6: Símbolos religiosos en el barrio y en el país {#cl-19219}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «símbolos religiosos en la cultura y el entorno» mediante la etapa de comprensión y vocabulario: campanas, templos, imágenes, animitas y cruces en cerros o caminos son signos religiosos que se pueden reconocer en el entorno chileno.
@@ -655,9 +655,9 @@ Respuesta: Es una buena obra visible, como la luz que Jesús describe
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19207) · [Clase siguiente →](#cl-19209)
+[← Clase anterior](#cl-19218) · [Clase siguiente →](#cl-19220)
 
-### Clase 4 de 6: Fiestas religiosas chilenas y su mensaje {#cl-19209}
+### Clase 4 de 6: Fiestas religiosas chilenas y su mensaje {#cl-19220}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «símbolos religiosos en la cultura y el entorno» mediante la etapa de ejemplo aplicado a la vida: fiestas como la de la Virgen del Carmen en La Tirana, Cuasimodo y San Pedro en las caletas reúnen a comunidades con bailes, caminatas y símbolos que comunican fe y gratitud.
@@ -858,9 +858,9 @@ Respuesta: En ambos, la danza expresa fe y alabanza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19208) · [Clase siguiente →](#cl-19210)
+[← Clase anterior](#cl-19219) · [Clase siguiente →](#cl-19221)
 
-### Clase 5 de 6: El amor comunicado con arte {#cl-19210}
+### Clase 5 de 6: El amor comunicado con arte {#cl-19221}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «símbolos religiosos en la cultura y el entorno» mediante la etapa de diálogo y reflexión: según el programa católico, el amor a Dios, a sí mismo y a los demás puede expresarse con pintura, música, danza o teatro.
@@ -1061,9 +1061,9 @@ Respuesta: Con una escena donde un personaje ayuda a otro a llevar cajas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19209) · [Clase siguiente →](#cl-19211)
+[← Clase anterior](#cl-19220) · [Clase siguiente →](#cl-19222)
 
-### Clase 6 de 6: Repasamos los símbolos religiosos {#cl-19211}
+### Clase 6 de 6: Repasamos los símbolos religiosos {#cl-19222}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «símbolos religiosos en la cultura y el entorno» mediante la etapa de cierre y autoevaluación: repasar identidad, cruz y pez, símbolos del entorno, fiestas chilenas y arte, con respeto por quienes creen distinto.
@@ -1264,7 +1264,7 @@ Respuesta: Disculpándose, reparando el dibujo y respetándolo en adelante
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19210) · [Primera clase del OA siguiente →](rel-cat-4b-oar-01.md#cl-19224)
+[← Clase anterior](#cl-19221) · [Primera clase del OA siguiente →](rel-cat-4b-oar-01.md#cl-19235)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19159) · [Clase 2](#cl-19160) · [Clase 3](#cl-19161) · [Clase 4](#cl-19162) · [Clase 5](#cl-19163)
+**Clases de este OA:** [Clase 1](#cl-19166) · [Clase 2](#cl-19167) · [Clase 3](#cl-19168) · [Clase 4](#cl-19169) · [Clase 5](#cl-19170)
 
-### Clase 1 de 5: La historia de Isaac y su familia {#cl-19159}
+### Clase 1 de 5: La historia de Isaac y su familia {#cl-19166}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La historia de Isaac y su familia» (unidad 1, objetivo 1): Génesis cuenta que Isaac y Rebeca tuvieron mellizos, Esaú y Jacob, que Dios prometió estar con Isaac y que él buscó la paz cuando le disputaron los pozos.
@@ -253,9 +253,9 @@ Respuesta: Porque sin ellos faltaba el agua
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-3b-oar-00.md#cl-19158) · [Clase siguiente →](#cl-19160)
+[← Última clase del OA anterior](rel-eva-3b-oar-00.md#cl-19165) · [Clase siguiente →](#cl-19167)
 
-### Clase 2 de 5: La misericordia de Dios {#cl-19160}
+### Clase 2 de 5: La misericordia de Dios {#cl-19167}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La misericordia de Dios» (unidad 1, objetivo 2): la Biblia habla de la misericordia de Dios, que esta tradición explica como compasión que ayuda; los textos la piden, la agradecen y se alegran en ella.
@@ -457,9 +457,9 @@ Respuesta: En el Salmo 25
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19159) · [Clase siguiente →](#cl-19161)
+[← Clase anterior](#cl-19166) · [Clase siguiente →](#cl-19168)
 
-### Clase 3 de 5: Dios trata con el carácter de Jacob y Esaú {#cl-19161}
+### Clase 3 de 5: Dios trata con el carácter de Jacob y Esaú {#cl-19168}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Dios trata con el carácter de Jacob y Esaú» (unidad 1, objetivo 3, 6): Génesis cuenta que Esaú estuvo muy enojado con Jacob y que años después corrió a abrazarlo; Jacob volvió con humildad y ambos sepultaron juntos a su padre.
@@ -661,9 +661,9 @@ Respuesta: Se inclinó siete veces ante su hermano
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19160) · [Clase siguiente →](#cl-19162)
+[← Clase anterior](#cl-19167) · [Clase siguiente →](#cl-19169)
 
-### Clase 4 de 5: Jacob aprende bajo la disciplina de Dios {#cl-19162}
+### Clase 4 de 5: Jacob aprende bajo la disciplina de Dios {#cl-19169}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jacob aprende bajo la disciplina de Dios» (unidad 1, objetivo 4): Génesis cuenta que Jacob, que antes había engañado, trabajó muchos años lejos de su casa y fue engañado por Labán; el programa ve allí una disciplina de Dios, una enseñanza para cambiar.
@@ -865,9 +865,9 @@ Respuesta: Catorce años
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19161) · [Clase siguiente →](#cl-19163)
+[← Clase anterior](#cl-19168) · [Clase siguiente →](#cl-19170)
 
-### Clase 5 de 5: Dios concede bendiciones a Jacob {#cl-19163}
+### Clase 5 de 5: Dios concede bendiciones a Jacob {#cl-19170}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Dios concede bendiciones a Jacob» (unidad 1, objetivo 5, 6): Génesis cuenta que Dios prometió acompañar a Jacob, que en su regreso lo bendijo y le dio el nombre Israel, y que ya anciano Jacob bendijo a sus nietos.
@@ -1069,7 +1069,7 @@ Respuesta: Jacob bendice a los dos hijos de José
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19162) · [Primera clase del OA siguiente →](rel-eva-3b-oar-02.md#cl-19164)
+[← Clase anterior](#cl-19169) · [Primera clase del OA siguiente →](rel-eva-3b-oar-02.md#cl-19171)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

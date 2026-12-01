@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19212) · [Clase 2](#cl-19213) · [Clase 3](#cl-19214) · [Clase 4](#cl-19215) · [Clase 5](#cl-19216) · [Clase 6](#cl-19217)
+**Clases de este OA:** [Clase 1](#cl-19223) · [Clase 2](#cl-19224) · [Clase 3](#cl-19225) · [Clase 4](#cl-19226) · [Clase 5](#cl-19227) · [Clase 6](#cl-19228)
 
-### Clase 1 de 6: La Biblia comunica un mensaje {#cl-19212}
+### Clase 1 de 6: La Biblia comunica un mensaje {#cl-19223}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «jesús comunica el mensaje de su Padre» mediante la etapa de experiencia y preguntas de partida: según el programa católico, la Sagrada Escritura es Palabra de Dios; el Nuevo Testamento reúne 27 libros, entre ellos los cuatro evangelios.
@@ -248,9 +248,9 @@ Respuesta: Investigó con cuidado desde el comienzo y escribió en orden
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-4b-oar-03.md#cl-19199) · [Clase siguiente →](#cl-19213)
+[← Última clase del OA anterior](rel-cat-4b-oar-03.md#cl-19210) · [Clase siguiente →](#cl-19224)
 
-### Clase 2 de 6: El relato: Jesús, la Palabra hecha persona {#cl-19213}
+### Clase 2 de 6: El relato: Jesús, la Palabra hecha persona {#cl-19224}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «jesús comunica el mensaje de su Padre» mediante la etapa de lo que dice la fuente: el evangelio de Juan llama Palabra a quien estaba con Dios y se hizo hombre; la tradición católica enseña que Jesús es esa Palabra y que muestra cómo es el Padre.
@@ -451,9 +451,9 @@ Respuesta: Muestra que llegar en persona comunica de un modo más cercano
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19212) · [Clase siguiente →](#cl-19214)
+[← Clase anterior](#cl-19223) · [Clase siguiente →](#cl-19225)
 
-### Clase 3 de 6: Jesús ora a su Padre en momentos importantes {#cl-19214}
+### Clase 3 de 6: Jesús ora a su Padre en momentos importantes {#cl-19225}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «jesús comunica el mensaje de su Padre» mediante la etapa de comprensión y vocabulario: el evangelio de Lucas cuenta que Jesús oraba en su bautismo, en lugares solitarios, antes de elegir a los Doce y antes de enseñar a orar.
@@ -654,9 +654,9 @@ Respuesta: Mucha gente lo buscaba y él se apartaba a orar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19213) · [Clase siguiente →](#cl-19215)
+[← Clase anterior](#cl-19224) · [Clase siguiente →](#cl-19226)
 
-### Clase 4 de 6: Confiar en el Padre ante un desafío {#cl-19215}
+### Clase 4 de 6: Confiar en el Padre ante un desafío {#cl-19226}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «jesús comunica el mensaje de su Padre» mediante la etapa de ejemplo aplicado a la vida: el evangelio cuenta que Jesús confiaba en su Padre, y enseñó a pedir con confianza como a un padre bueno.
@@ -857,9 +857,9 @@ Respuesta: Que el Padre del cielo da cosas buenas, según Jesús
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19214) · [Clase siguiente →](#cl-19216)
+[← Clase anterior](#cl-19225) · [Clase siguiente →](#cl-19227)
 
-### Clase 5 de 6: El mensaje central: Dios es un Padre misericordioso {#cl-19216}
+### Clase 5 de 6: El mensaje central: Dios es un Padre misericordioso {#cl-19227}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «jesús comunica el mensaje de su Padre» mediante la etapa de diálogo y reflexión: la parábola del padre y sus dos hijos cuenta que el padre recibe con alegría al hijo que vuelve y sale a hablar con el que está enojado; la tradición católica ve en él la misericordia de Dios.
@@ -1060,9 +1060,9 @@ Respuesta: Sale a hablar con él con cariño
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19215) · [Clase siguiente →](#cl-19217)
+[← Clase anterior](#cl-19226) · [Clase siguiente →](#cl-19228)
 
-### Clase 6 de 6: Repasamos el mensaje que Jesús comunica {#cl-19217}
+### Clase 6 de 6: Repasamos el mensaje que Jesús comunica {#cl-19228}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «jesús comunica el mensaje de su Padre» mediante la etapa de cierre y autoevaluación: repasar la Biblia y los evangelios, la Palabra, la oración de Jesús, la confianza y la parábola del padre.
@@ -1263,7 +1263,7 @@ Respuesta: Juan 1,14
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19216) · [Primera clase del OA siguiente →](rel-cat-4b-oar-06.md#cl-19218)
+[← Clase anterior](#cl-19227) · [Primera clase del OA siguiente →](rel-cat-4b-oar-06.md#cl-19229)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

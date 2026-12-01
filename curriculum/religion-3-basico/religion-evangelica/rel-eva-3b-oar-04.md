@@ -56,9 +56,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19182) · [Clase 2](#cl-19183) · [Clase 3](#cl-19184) · [Clase 4](#cl-19185) · [Clase 5](#cl-19186) · [Clase 6](#cl-19187) · [Clase 7](#cl-19188) · [Clase 8](#cl-19189) · [Clase 9](#cl-19190) · [Clase 10](#cl-19191) · [Clase 11](#cl-19192) · [Clase 12](#cl-19193)
+**Clases de este OA:** [Clase 1](#cl-19189) · [Clase 2](#cl-19190) · [Clase 3](#cl-19191) · [Clase 4](#cl-19192) · [Clase 5](#cl-19193) · [Clase 6](#cl-19194) · [Clase 7](#cl-19195) · [Clase 8](#cl-19196) · [Clase 9](#cl-19197) · [Clase 10](#cl-19198) · [Clase 11](#cl-19199) · [Clase 12](#cl-19200)
 
-### Clase 1 de 12: Israel muestra rebeldía y Dios muestra amor {#cl-19182}
+### Clase 1 de 12: Israel muestra rebeldía y Dios muestra amor {#cl-19189}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Israel muestra rebeldía y Dios muestra amor» (unidad 4, objetivo 1, 11): Éxodo cuenta que el pueblo caminó tres días sin agua, se quejó en Mara porque el agua era amarga, y que Dios respondió: el agua se volvió dulce y luego llegaron a Elim.
@@ -260,9 +260,9 @@ Respuesta: Moisés, que clama, y Dios, que le muestra un árbol
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-3b-oar-03.md#cl-19181) · [Clase siguiente →](#cl-19183)
+[← Última clase del OA anterior](rel-eva-3b-oar-03.md#cl-19188) · [Clase siguiente →](#cl-19190)
 
-### Clase 2 de 12: El pacto de Dios con Israel {#cl-19183}
+### Clase 2 de 12: El pacto de Dios con Israel {#cl-19190}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El pacto de Dios con Israel» (unidad 4, objetivo 2): Éxodo cuenta que en el monte Sinaí Dios propuso un pacto, que el pueblo respondió que haría lo que Dios dijera y que Dios dio diez mandamientos.
@@ -464,9 +464,9 @@ Respuesta: Del trato con las personas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19182) · [Clase siguiente →](#cl-19184)
+[← Clase anterior](#cl-19189) · [Clase siguiente →](#cl-19191)
 
-### Clase 3 de 12: Énfasis de Dios: la relación entre personas {#cl-19184}
+### Clase 3 de 12: Énfasis de Dios: la relación entre personas {#cl-19191}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Énfasis de Dios: la relación entre personas» (unidad 4, objetivo 3): los textos enseñan que el amor viene de Dios, que amó antes, que el amor al prójimo es un gran mandamiento y que la ley pide ayudar incluso a quien no es amigo.
@@ -668,9 +668,9 @@ Respuesta: El amor de Dios vino antes
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19183) · [Clase siguiente →](#cl-19185)
+[← Clase anterior](#cl-19190) · [Clase siguiente →](#cl-19192)
 
-### Clase 4 de 12: Analogía entre el tabernáculo y Cristo {#cl-19185}
+### Clase 4 de 12: Analogía entre el tabernáculo y Cristo {#cl-19192}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Analogía entre el tabernáculo y Cristo» (unidad 4, objetivo 4): Éxodo cuenta que Dios pidió un santuario para habitar en medio del pueblo; esta tradición compara sus objetos y su sentido con Jesús, que según Juan habitó entre las personas.
@@ -872,9 +872,9 @@ Respuesta: Para habitar en medio del pueblo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19184) · [Clase siguiente →](#cl-19186)
+[← Clase anterior](#cl-19191) · [Clase siguiente →](#cl-19193)
 
-### Clase 5 de 12: La Ley que Dios entrega a su pueblo {#cl-19186}
+### Clase 5 de 12: La Ley que Dios entrega a su pueblo {#cl-19193}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La Ley que Dios entrega a su pueblo» (unidad 4, objetivo 2, 5): Éxodo cuenta que Dios dio diez mandamientos y Deuteronomio une guardarlos con amar a Dios, andar en sus caminos y vivir bien.
@@ -1076,9 +1076,9 @@ Respuesta: Protege las cosas de los demás
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19185) · [Clase siguiente →](#cl-19187)
+[← Clase anterior](#cl-19192) · [Clase siguiente →](#cl-19194)
 
-### Clase 6 de 12: La Ley y la gracia {#cl-19187}
+### Clase 6 de 12: La Ley y la gracia {#cl-19194}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La Ley y la gracia» (unidad 4, objetivo 5, 6): Pablo enseña que quienes siguen a Cristo viven bajo la gracia, un regalo que no se gana, y que eso no da permiso para hacer el mal.
@@ -1280,9 +1280,9 @@ Respuesta: No; responde con un no muy claro
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19186) · [Clase siguiente →](#cl-19188)
+[← Clase anterior](#cl-19193) · [Clase siguiente →](#cl-19195)
 
-### Clase 7 de 12: Cristo cumple la Ley y da libertad {#cl-19188}
+### Clase 7 de 12: Cristo cumple la Ley y da libertad {#cl-19195}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cristo cumple la Ley y da libertad» (unidad 4, objetivo 6): Jesús dijo que vino a cumplir la ley, y las cartas enseñan que él hace libres; esta tradición entiende esa libertad como una vida para amar a Dios y al prójimo.
@@ -1484,9 +1484,9 @@ Respuesta: No, la libertad de la clase es para vivir amando
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19187) · [Clase siguiente →](#cl-19189)
+[← Clase anterior](#cl-19194) · [Clase siguiente →](#cl-19196)
 
-### Clase 8 de 12: Dios nos enseña a manifestar amor por Él y por otros {#cl-19189}
+### Clase 8 de 12: Dios nos enseña a manifestar amor por Él y por otros {#cl-19196}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Dios nos enseña a manifestar amor por Él y por otros» (unidad 4, objetivo 7): Jesús resumió la ley en amar a Dios y al prójimo, Gálatas invita a servirse con amor y los cuatro primeros mandamientos hablan de la relación con Dios.
@@ -1688,9 +1688,9 @@ Respuesta: Puede ayudar a guardar los balones con ellos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19188) · [Clase siguiente →](#cl-19190)
+[← Clase anterior](#cl-19195) · [Clase siguiente →](#cl-19197)
 
-### Clase 9 de 12: El amor al prójimo según los mandamientos {#cl-19190}
+### Clase 9 de 12: El amor al prójimo según los mandamientos {#cl-19197}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El amor al prójimo según los mandamientos» (unidad 4, objetivo 8): desde el quinto hasta el noveno, los mandamientos piden honrar a los padres, cuidar la vida, ser fiel, no robar y no mentir sobre otros; las cartas piden paciencia y amor.
@@ -1892,9 +1892,9 @@ Respuesta: Diciendo la verdad sobre los demás
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19189) · [Clase siguiente →](#cl-19191)
+[← Clase anterior](#cl-19196) · [Clase siguiente →](#cl-19198)
 
-### Clase 10 de 12: El último mandamiento: el pecado del corazón {#cl-19191}
+### Clase 10 de 12: El último mandamiento: el pecado del corazón {#cl-19198}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El último mandamiento: el pecado del corazón» (unidad 4, objetivo 9): el décimo mandamiento pide no codiciar lo que es de otra persona; la codicia empieza dentro, en el deseo, y Pablo resume la ley en amar al prójimo.
@@ -2096,9 +2096,9 @@ Respuesta: Primero el ansia dentro; luego podría venir la acción
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19190) · [Clase siguiente →](#cl-19192)
+[← Clase anterior](#cl-19197) · [Clase siguiente →](#cl-19199)
 
-### Clase 11 de 12: El Espíritu Santo ayuda a obedecer {#cl-19192}
+### Clase 11 de 12: El Espíritu Santo ayuda a obedecer {#cl-19199}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El Espíritu Santo ayuda a obedecer» (unidad 4, objetivo 10): las cartas y Hechos enseñan que Dios da su Espíritu Santo, que guía a sus hijos y los ayuda a vivir sus mandamientos; Gálatas nombra frutos como amor, paz y paciencia.
@@ -2300,9 +2300,9 @@ Respuesta: Según esta tradición, el Espíritu Santo ayuda a obedecer
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19191) · [Clase siguiente →](#cl-19193)
+[← Clase anterior](#cl-19198) · [Clase siguiente →](#cl-19200)
 
-### Clase 12 de 12: Los rebeldes que no alcanzan las promesas {#cl-19193}
+### Clase 12 de 12: Los rebeldes que no alcanzan las promesas {#cl-19200}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los rebeldes que no alcanzan las promesas» (unidad 4, objetivo 11): los textos cuentan que Israel recibió un guía y advertencias, que muchos se rebelaron y desconfiaron y no entraron en la tierra, y piden a las nuevas generaciones no repetirlo.
@@ -2504,7 +2504,7 @@ Respuesta: Terquedad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19192)
+[← Clase anterior](#cl-19199)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

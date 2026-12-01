@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19052) · [Clase 2](#cl-19053) · [Clase 3](#cl-19054) · [Clase 4](#cl-19055) · [Clase 5](#cl-19056) · [Clase 6](#cl-19057)
+**Clases de este OA:** [Clase 1](#cl-19056) · [Clase 2](#cl-19057) · [Clase 3](#cl-19058) · [Clase 4](#cl-19059) · [Clase 5](#cl-19060) · [Clase 6](#cl-19061)
 
-### Clase 1 de 6: Muchas manos en la sala y en el barrio {#cl-19052}
+### Clase 1 de 6: Muchas manos en la sala y en el barrio {#cl-19056}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «colaborar en la escuela, la casa y el barrio» mediante la etapa de experiencia y preguntas de partida: en la escuela, la casa y el barrio hay tareas que salen mejor cuando varias personas se reparten el trabajo y se ayudan.
@@ -248,9 +248,9 @@ Respuesta: Lila guarda los libros y Beto junta las sillas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-2b-oar-01.md#cl-19069) · [Clase siguiente →](#cl-19053)
+[← Última clase del OA anterior](rel-cat-2b-oar-01.md#cl-19073) · [Clase siguiente →](#cl-19057)
 
-### Clase 2 de 6: El relato: cuatro personas llevan a su compañero {#cl-19053}
+### Clase 2 de 6: El relato: cuatro personas llevan a su compañero {#cl-19057}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «colaborar en la escuela, la casa y el barrio» mediante la etapa de lo que dice la fuente: el relato de Marcos cuenta que cuatro personas cargaron a un hombre que no podía caminar, abrieron el techo para acercarlo a Jesús, y Jesús vio su fe, lo perdonó y lo sanó.
@@ -451,9 +451,9 @@ Respuesta: Primero abrieron el techo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19052) · [Clase siguiente →](#cl-19054)
+[← Clase anterior](#cl-19056) · [Clase siguiente →](#cl-19058)
 
-### Clase 3 de 6: Palabras para entender: colaborar, servir y mandamiento {#cl-19054}
+### Clase 3 de 6: Palabras para entender: colaborar, servir y mandamiento {#cl-19058}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «colaborar en la escuela, la casa y el barrio» mediante la etapa de comprensión y vocabulario: según el programa católico, Jesús dio un mandamiento a sus discípulos: amarse unos a otros como él los amó, y eso se nota al colaborar y servir.
@@ -654,9 +654,9 @@ Respuesta: Según Juan, Jesús pidió a sus discípulos quererse unos a otros
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19053) · [Clase siguiente →](#cl-19055)
+[← Clase anterior](#cl-19057) · [Clase siguiente →](#cl-19059)
 
-### Clase 4 de 6: Colaboro donde estoy {#cl-19055}
+### Clase 4 de 6: Colaboro donde estoy {#cl-19059}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «colaborar en la escuela, la casa y el barrio» mediante la etapa de ejemplo aplicado a la vida: una forma de vivir la enseñanza es ayudar a llevar lo que a otra persona le pesa, en una tarea adecuada a la edad y avisando a un adulto si hace falta.
@@ -857,9 +857,9 @@ Respuesta: No; avisan a un adulto
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19054) · [Clase siguiente →](#cl-19056)
+[← Clase anterior](#cl-19058) · [Clase siguiente →](#cl-19060)
 
-### Clase 5 de 6: Muchas costumbres, un mismo barrio {#cl-19056}
+### Clase 5 de 6: Muchas costumbres, un mismo barrio {#cl-19060}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «colaborar en la escuela, la casa y el barrio» mediante la etapa de diálogo y reflexión: las personas aportan juegos, comidas, canciones y trabajos que enriquecen la vida del barrio; en la fe católica se enseña a tratar a los demás como cada uno quiere ser tratado.
@@ -1060,9 +1060,9 @@ Respuesta: Lo escucha con atención
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19055) · [Clase siguiente →](#cl-19057)
+[← Clase anterior](#cl-19059) · [Clase siguiente →](#cl-19061)
 
-### Clase 6 de 6: Repasamos la colaboración {#cl-19057}
+### Clase 6 de 6: Repasamos la colaboración {#cl-19061}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «colaborar en la escuela, la casa y el barrio» mediante la etapa de cierre y autoevaluación: repasar el relato de Marcos, el mandamiento del amor y las formas de colaborar en la escuela, la casa y el barrio.
@@ -1263,7 +1263,7 @@ Respuesta: Llevar entre varios una alfombra liviana
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19056) · [Primera clase del OA siguiente →](rel-cat-2b-oar-05.md#cl-19076)
+[← Clase anterior](#cl-19060) · [Primera clase del OA siguiente →](rel-cat-2b-oar-05.md#cl-19080)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

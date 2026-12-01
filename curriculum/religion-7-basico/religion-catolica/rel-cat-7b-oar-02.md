@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19412) · [Clase 2](#cl-19413) · [Clase 3](#cl-19414) · [Clase 4](#cl-19415) · [Clase 5](#cl-19416) · [Clase 6](#cl-19417)
+**Clases de este OA:** [Clase 1](#cl-19438) · [Clase 2](#cl-19439) · [Clase 3](#cl-19440) · [Clase 4](#cl-19441) · [Clase 5](#cl-19442) · [Clase 6](#cl-19443)
 
-### Clase 1 de 6: Distintas relaciones, distintos cuidados {#cl-19412}
+### Clase 1 de 6: Distintas relaciones, distintos cuidados {#cl-19438}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «relaciones humanas a la luz de las parábolas» mediante la etapa de experiencia y preguntas de partida: en la familia, la escuela, la amistad y la calle cambian la confianza y los cuidados, pero en todas se necesitan respeto y normas que protejan.
@@ -250,9 +250,9 @@ Respuesta: Porque protege a quien cruza y ordena el tránsito
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19413)
+[Clase siguiente →](#cl-19439)
 
-### Clase 2 de 6: El relato: el buen samaritano {#cl-19413}
+### Clase 2 de 6: El relato: el buen samaritano {#cl-19439}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «relaciones humanas a la luz de las parábolas» mediante la etapa de lo que dice la fuente: el evangelio de Lucas cuenta que, ante la pregunta por el prójimo, Jesús narró cómo un samaritano atendió a un hombre herido junto al que otros dos pasaron de largo.
@@ -454,9 +454,9 @@ Respuesta: Pasa de a quién ayudar a quién actuó como prójimo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19412) · [Clase siguiente →](#cl-19414)
+[← Clase anterior](#cl-19438) · [Clase siguiente →](#cl-19440)
 
-### Clase 3 de 6: Parábola, prójimo, empatía y misericordia {#cl-19414}
+### Clase 3 de 6: Parábola, prójimo, empatía y misericordia {#cl-19440}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «relaciones humanas a la luz de las parábolas» mediante la etapa de comprensión y vocabulario: una parábola es un relato breve con comparaciones de la vida que invita a pensar; prójimo, empatía y misericordia ayudan a entender cómo acercarse a quien necesita.
@@ -659,9 +659,9 @@ Respuesta: No: funciona como parábola
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19413) · [Clase siguiente →](#cl-19415)
+[← Clase anterior](#cl-19439) · [Clase siguiente →](#cl-19441)
 
-### Clase 4 de 6: Un conflicto entre hermanos: el padre que sale a conversar {#cl-19415}
+### Clase 4 de 6: Un conflicto entre hermanos: el padre que sale a conversar {#cl-19441}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «relaciones humanas a la luz de las parábolas» mediante la etapa de ejemplo aplicado a la vida: en la parábola de Lucas el hijo menor vuelve y es recibido, el hermano mayor se enoja y el padre sale a escucharlo y a explicarle por qué celebra.
@@ -863,9 +863,9 @@ Respuesta: Acercarse a conversar y escuchar antes de explicar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19414) · [Clase siguiente →](#cl-19416)
+[← Clase anterior](#cl-19440) · [Clase siguiente →](#cl-19442)
 
-### Clase 5 de 6: La paja y la viga: revisarse antes de corregir {#cl-19416}
+### Clase 5 de 6: La paja y la viga: revisarse antes de corregir {#cl-19442}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «relaciones humanas a la luz de las parábolas» mediante la etapa de diálogo y reflexión: con la comparación de la paja y la viga, Jesús invita a reconocer las propias fallas antes de señalar las ajenas, lo que ayuda a conversar con empatía.
@@ -1067,9 +1067,9 @@ Respuesta: Para destacar que cuesta reconocer las faltas propias
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19415) · [Clase siguiente →](#cl-19417)
+[← Clase anterior](#cl-19441) · [Clase siguiente →](#cl-19443)
 
-### Clase 6 de 6: Repasamos parábolas y convivencia {#cl-19417}
+### Clase 6 de 6: Repasamos parábolas y convivencia {#cl-19443}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «relaciones humanas a la luz de las parábolas» mediante la etapa de cierre y autoevaluación: repasar los tipos de relación, las parábolas del samaritano y del padre, la comparación de la viga y las formas de resolver conflictos.
@@ -1271,7 +1271,7 @@ Respuesta: Con Mateo 7,3-5: revisarse mejora la manera de corregir
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19416) · [Primera clase del OA siguiente →](rel-cat-7b-oar-05.md#cl-19430)
+[← Clase anterior](#cl-19442) · [Primera clase del OA siguiente →](rel-cat-7b-oar-05.md#cl-19456)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -52,9 +52,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19322) · [Clase 2](#cl-19323) · [Clase 3](#cl-19324) · [Clase 4](#cl-19325) · [Clase 5](#cl-19326) · [Clase 6](#cl-19327) · [Clase 7](#cl-19328)
+**Clases de este OA:** [Clase 1](#cl-19338) · [Clase 2](#cl-19339) · [Clase 3](#cl-19340) · [Clase 4](#cl-19341) · [Clase 5](#cl-19342) · [Clase 6](#cl-19343) · [Clase 7](#cl-19344)
 
-### Clase 1 de 7: Los imperios de medos y persas {#cl-19322}
+### Clase 1 de 7: Los imperios de medos y persas {#cl-19338}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los imperios de medos y persas» (unidad 4, objetivo 1): Babilonia pasó a manos de medos y persas; Ciro, rey de Persia, permitió que el pueblo volviera a reconstruir el templo, y la tradición ve en ello la fidelidad de Dios.
@@ -256,9 +256,9 @@ Respuesta: El decreto de Ciro
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-5b-oar-03.md#cl-19321) · [Clase siguiente →](#cl-19323)
+[← Última clase del OA anterior](rel-eva-5b-oar-03.md#cl-19337) · [Clase siguiente →](#cl-19339)
 
-### Clase 2 de 7: El regreso de Judá a su tierra {#cl-19323}
+### Clase 2 de 7: El regreso de Judá a su tierra {#cl-19339}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El regreso de Judá a su tierra» (unidad 4, objetivo 1, 2): Ciro autorizó el retorno y devolvió utensilios del templo; un grupo grande volvió con Zorobabel; años después llegaron Esdras y Nehemías, y Malaquías profetizó en ese período.
@@ -460,9 +460,9 @@ Respuesta: No, era mayor
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19322) · [Clase siguiente →](#cl-19324)
+[← Clase anterior](#cl-19338) · [Clase siguiente →](#cl-19340)
 
-### Clase 3 de 7: Construcción del templo: comienzo y oposición {#cl-19324}
+### Clase 3 de 7: Construcción del templo: comienzo y oposición {#cl-19340}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Construcción del templo: comienzo y oposición» (unidad 4, objetivo 2, 4, 7): Zorobabel y Jesúa levantaron primero el altar y pusieron los cimientos; unos gritaban de alegría y otros lloraban; hubo oposición y la obra se detuvo.
@@ -664,9 +664,9 @@ Respuesta: Actuaron para frustrar la obra
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19323) · [Clase siguiente →](#cl-19325)
+[← Clase anterior](#cl-19339) · [Clase siguiente →](#cl-19341)
 
-### Clase 4 de 7: Restauración y edificación del templo {#cl-19325}
+### Clase 4 de 7: Restauración y edificación del templo {#cl-19341}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Restauración y edificación del templo» (unidad 4, objetivo 2, 3, 4): los profetas Hageo y Zacarías animaron a retomar la obra: pensar en sus caminos, trabajar y confiar en el Espíritu de Dios; el templo se terminó y se celebró.
@@ -868,9 +868,9 @@ Respuesta: Para revisar qué estaban descuidando y actuar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19324) · [Clase siguiente →](#cl-19326)
+[← Clase anterior](#cl-19340) · [Clase siguiente →](#cl-19342)
 
-### Clase 5 de 7: Nehemías intercede y trabaja por su pueblo {#cl-19326}
+### Clase 5 de 7: Nehemías intercede y trabaja por su pueblo {#cl-19342}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Nehemías intercede y trabaja por su pueblo» (unidad 4, objetivo 4, 5): Nehemías servía al rey persa; al saber que Jerusalén seguía en ruinas lloró, ayunó, oró reconociendo faltas propias y ajenas, pidió permiso, observó los muros y convocó a reconstruir.
@@ -1072,9 +1072,9 @@ Respuesta: Humildad al interceder
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19325) · [Clase siguiente →](#cl-19327)
+[← Clase anterior](#cl-19341) · [Clase siguiente →](#cl-19343)
 
-### Clase 6 de 7: La reconstrucción del muro de Jerusalén {#cl-19327}
+### Clase 6 de 7: La reconstrucción del muro de Jerusalén {#cl-19343}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La reconstrucción del muro de Jerusalén» (unidad 4, objetivo 6, 7): las familias y oficios repararon tramos vecinos; Sambalat y Tobías se burlaron y presionaron; el pueblo oró, vigiló, no se distrajo y terminó el muro en cincuenta y dos días.
@@ -1276,9 +1276,9 @@ Respuesta: Para cuidarse y no abandonar la obra
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19326) · [Clase siguiente →](#cl-19328)
+[← Clase anterior](#cl-19342) · [Clase siguiente →](#cl-19344)
 
-### Clase 7 de 7: Esdras enseña la Ley y el pueblo vuelve a Dios {#cl-19328}
+### Clase 7 de 7: Esdras enseña la Ley y el pueblo vuelve a Dios {#cl-19344}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Esdras enseña la Ley y el pueblo vuelve a Dios» (unidad 4, objetivo 3, 6, 8): Esdras, escriba dedicado a estudiar, practicar y enseñar la Ley, viajó confiando en Dios; ante el pueblo reunido la leyó y se explicó; hubo llanto, alegría, ayuda a quien no tenía y un compromiso.
@@ -1480,7 +1480,7 @@ Respuesta: Porque todos necesitaban entender lo leído
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19327) · [Primera clase del OA siguiente →](rel-eva-5b-oar-05.md#cl-19329)
+[← Clase anterior](#cl-19343) · [Primera clase del OA siguiente →](rel-eva-5b-oar-05.md#cl-19345)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

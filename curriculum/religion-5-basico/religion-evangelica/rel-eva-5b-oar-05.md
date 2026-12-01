@@ -52,9 +52,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19329) · [Clase 2](#cl-19330) · [Clase 3](#cl-19331) · [Clase 4](#cl-19332) · [Clase 5](#cl-19333) · [Clase 6](#cl-19334) · [Clase 7](#cl-19335)
+**Clases de este OA:** [Clase 1](#cl-19345) · [Clase 2](#cl-19346) · [Clase 3](#cl-19347) · [Clase 4](#cl-19348) · [Clase 5](#cl-19349) · [Clase 6](#cl-19350) · [Clase 7](#cl-19351)
 
-### Clase 1 de 7: Los profetas mayores y menores {#cl-19329}
+### Clase 1 de 7: Los profetas mayores y menores {#cl-19345}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los profetas mayores y menores» (unidad 5, objetivo 1): en las Biblias evangélicas hay cinco libros de profetas mayores y doce de profetas menores; el nombre indica la extensión de los libros; los profetas eran personas de oficios y épocas distintas llamadas a hablar de parte de Dios.
@@ -256,9 +256,9 @@ Respuesta: En la de los profetas mayores
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-5b-oar-04.md#cl-19328) · [Clase siguiente →](#cl-19330)
+[← Última clase del OA anterior](rel-eva-5b-oar-04.md#cl-19344) · [Clase siguiente →](#cl-19346)
 
-### Clase 2 de 7: La misión del profeta: anunciar y denunciar {#cl-19330}
+### Clase 2 de 7: La misión del profeta: anunciar y denunciar {#cl-19346}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La misión del profeta: anunciar y denunciar» (unidad 5, objetivo 1, 2): según la tradición, el profeta era boca de Dios: denunciaba injusticias, llamaba a volver y anunciaba consuelo, con mensajes ligados a la etapa que vivía el pueblo: antes, durante o después del exilio.
@@ -460,9 +460,9 @@ Respuesta: Después del regreso
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19329) · [Clase siguiente →](#cl-19331)
+[← Clase anterior](#cl-19345) · [Clase siguiente →](#cl-19347)
 
-### Clase 3 de 7: El nacimiento del prometido {#cl-19331}
+### Clase 3 de 7: El nacimiento del prometido {#cl-19347}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El nacimiento del prometido» (unidad 5, objetivo 3): Isaías habla de una señal, un hijo llamado Emanuel, y Miqueas de un gobernante que saldrá de Belén; Mateo relaciona esos anuncios con el nacimiento de Jesús y la visita de unos sabios de Oriente.
@@ -664,9 +664,9 @@ Respuesta: No; nombra a Emanuel y Mateo lo relaciona con Jesús
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19330) · [Clase siguiente →](#cl-19332)
+[← Clase anterior](#cl-19346) · [Clase siguiente →](#cl-19348)
 
-### Clase 4 de 7: Israel en tiempos de Jesús {#cl-19332}
+### Clase 4 de 7: Israel en tiempos de Jesús {#cl-19348}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Israel en tiempos de Jesús» (unidad 5, objetivo 4): Roma gobernaba la región; los evangelios nombran al emperador Augusto, a Tiberio, al rey Herodes y a Pilato, mencionan Galilea, Samaria y Judea, el templo, las sinagogas y la espera del Mesías.
@@ -868,9 +868,9 @@ Respuesta: Se distinguen por el tiempo y el cargo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19331) · [Clase siguiente →](#cl-19333)
+[← Clase anterior](#cl-19347) · [Clase siguiente →](#cl-19349)
 
-### Clase 5 de 7: El sufrimiento del Mesías según Isaías {#cl-19333}
+### Clase 5 de 7: El sufrimiento del Mesías según Isaías {#cl-19349}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El sufrimiento del Mesías según Isaías» (unidad 5, objetivo 3, 5): Isaías describe a un siervo despreciado que carga con las faltas de otros, no responde con violencia y al final es honrado; el libro de Hechos cuenta que Felipe lo relacionó con Jesús, como hace la lectura cristiana.
@@ -1072,9 +1072,9 @@ Respuesta: Le anuncia a Jesús comenzando por ese pasaje
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19332) · [Clase siguiente →](#cl-19334)
+[← Clase anterior](#cl-19348) · [Clase siguiente →](#cl-19350)
 
-### Clase 6 de 7: En qué tiempo aparece el Mesías, según Daniel {#cl-19334}
+### Clase 6 de 7: En qué tiempo aparece el Mesías, según Daniel {#cl-19350}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «En qué tiempo aparece el Mesías, según Daniel» (unidad 5, objetivo 2, 3): Daniel oraba cuando Gabriel le habló de setenta semanas, de reconstruir Jerusalén y de un Mesías Príncipe; la tradición evangélica lee allí un anuncio sobre el tiempo de Cristo.
@@ -1276,9 +1276,9 @@ Respuesta: Es una interpretación que muchos sostienen
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19333) · [Clase siguiente →](#cl-19335)
+[← Clase anterior](#cl-19349) · [Clase siguiente →](#cl-19351)
 
-### Clase 7 de 7: El Mesías salva y reina: Zacarías {#cl-19335}
+### Clase 7 de 7: El Mesías salva y reina: Zacarías {#cl-19351}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El Mesías salva y reina: Zacarías» (unidad 5, objetivo 3, 6): Zacarías anuncia que Dios defenderá a Jerusalén y dará un espíritu de gracia y oración, y que mirarán con dolor a quien hirieron; más adelante afirma que el Señor será rey de toda la tierra, y la tradición lo relaciona con Jesús.
@@ -1480,7 +1480,7 @@ Respuesta: La relaciona con Jesús
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19334)
+[← Clase anterior](#cl-19350)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19490) · [Clase 2](#cl-19491) · [Clase 3](#cl-19492) · [Clase 4](#cl-19493) · [Clase 5](#cl-19494) · [Clase 6](#cl-19495)
+**Clases de este OA:** [Clase 1](#cl-19522) · [Clase 2](#cl-19523) · [Clase 3](#cl-19524) · [Clase 4](#cl-19525) · [Clase 5](#cl-19526) · [Clase 6](#cl-19527)
 
-### Clase 1 de 6: Capacidades distintas para el bien común {#cl-19490}
+### Clase 1 de 6: Capacidades distintas para el bien común {#cl-19522}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los dones del Espíritu Santo y una sociedad mejor» mediante la etapa de experiencia y preguntas de partida: la primera carta a los Corintios enseña que hay diversidad de dones y un mismo Espíritu, y que cada persona recibe una manifestación del Espíritu para provecho de todos.
@@ -251,9 +251,9 @@ Respuesta: No, porque el pasaje presenta los dones orientados al provecho de tod
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-8b-oar-02.md#cl-19501) · [Clase siguiente →](#cl-19491)
+[← Última clase del OA anterior](rel-cat-8b-oar-02.md#cl-19533) · [Clase siguiente →](#cl-19523)
 
-### Clase 2 de 6: Pentecostés: el Espíritu y la Iglesia que nace {#cl-19491}
+### Clase 2 de 6: Pentecostés: el Espíritu y la Iglesia que nace {#cl-19523}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los dones del Espíritu Santo y una sociedad mejor» mediante la etapa de lo que dice la fuente: el libro de los Hechos cuenta que en Pentecostés, estando reunidos, se oyó un ruido como de viento impetuoso, aparecieron lenguas como de fuego y los discípulos hablaron en otras lenguas, de modo que gente de muchos lugares les entendía en la suya.
@@ -457,9 +457,9 @@ Respuesta: Porque personas de distintos lugares los entendían en su lengua prop
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19490) · [Clase siguiente →](#cl-19492)
+[← Clase anterior](#cl-19522) · [Clase siguiente →](#cl-19524)
 
-### Clase 3 de 6: Los siete dones: sabiduría, consejo, fortaleza y más {#cl-19492}
+### Clase 3 de 6: Los siete dones: sabiduría, consejo, fortaleza y más {#cl-19524}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los dones del Espíritu Santo y una sociedad mejor» mediante la etapa de comprensión y vocabulario: el profeta Isaías anuncia un descendiente de Jesé sobre quien reposa un espíritu de sabiduría, inteligencia, consejo, fortaleza, ciencia y temor del Señor; la tradición católica, que añade la piedad desde antiguas traducciones, habla de siete dones.
@@ -663,9 +663,9 @@ Respuesta: La piedad, que la tradición incorpora desde antiguas traducciones de
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19491) · [Clase siguiente →](#cl-19493)
+[← Clase anterior](#cl-19523) · [Clase siguiente →](#cl-19525)
 
-### Clase 4 de 6: Casa común y ecología integral {#cl-19493}
+### Clase 4 de 6: Casa común y ecología integral {#cl-19525}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los dones del Espíritu Santo y una sociedad mejor» mediante la etapa de ejemplo aplicado a la vida: el salmo 104 admira las obras de la creación y dice que el Espíritu renueva la faz de la tierra, y Génesis encarga cultivar y cuidar el jardín; la ecología integral une el cuidado de la naturaleza con el de las personas y la sociedad.
@@ -869,9 +869,9 @@ Respuesta: Como criterio actual para buscar producción que a la vez cuide, sin 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19492) · [Clase siguiente →](#cl-19494)
+[← Clase anterior](#cl-19524) · [Clase siguiente →](#cl-19526)
 
-### Clase 5 de 6: El fruto del Espíritu y la civilización del amor {#cl-19494}
+### Clase 5 de 6: El fruto del Espíritu y la civilización del amor {#cl-19526}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los dones del Espíritu Santo y una sociedad mejor» mediante la etapa de diálogo y reflexión: la carta a los Gálatas nombra como fruto del Espíritu el amor, la alegría, la paz, la paciencia, la amabilidad, la bondad, la fidelidad, la mansedumbre y el dominio de sí; la expresión civilización del amor propone una sociedad ordenada por esos valores.
@@ -1075,9 +1075,9 @@ Respuesta: Cumplir con constancia un compromiso, como abrir la biblioteca vecina
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19493) · [Clase siguiente →](#cl-19495)
+[← Clase anterior](#cl-19525) · [Clase siguiente →](#cl-19527)
 
-### Clase 6 de 6: Repasamos los dones y una sociedad mejor {#cl-19495}
+### Clase 6 de 6: Repasamos los dones y una sociedad mejor {#cl-19527}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los dones del Espíritu Santo y una sociedad mejor» mediante la etapa de cierre y autoevaluación: repasar Pentecostés, los dones y el fruto del Espíritu, y mirar cómo una persona creyente, como san Alberto Hurtado, puso sus capacidades al servicio de otros.
@@ -1281,7 +1281,7 @@ Respuesta: La primera es un hecho y la segunda una interpretación creyente
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19494) · [Primera clase del OA siguiente →](rel-cat-8b-oar-06.md#cl-19502)
+[← Clase anterior](#cl-19526) · [Primera clase del OA siguiente →](rel-cat-8b-oar-06.md#cl-19534)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

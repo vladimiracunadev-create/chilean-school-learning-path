@@ -2470,8 +2470,9 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 |---|---:|---:|---:|
 | religion-catolica | 30 | 64 % | 0 |
 | religion-evangelica | 39 | 41 % | 1 |
+| religion-ortodoxa | 4 | 38 % | 0 |
 
-**Clases marcadas para lectura prioritaria (Religión (optativa) · 1.º básico):** 1 de 69.
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 1.º básico):** 1 de 73.
 
 ### Clases marcadas de Religión (optativa) · 1.º básico
 
@@ -2489,8 +2490,9 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 |---|---:|---:|---:|
 | religion-catolica | 30 | 61 % | 0 |
 | religion-evangelica | 38 | 37 % | 0 |
+| religion-ortodoxa | 3 | 50 % | 0 |
 
-**Clases marcadas para lectura prioritaria (Religión (optativa) · 2.º básico):** 0 de 68.
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 2.º básico):** 0 de 71.
 
 ## Religión (optativa) · 3.º básico
 
@@ -2502,8 +2504,9 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 |---|---:|---:|---:|
 | religion-catolica | 36 | 63 % | 0 |
 | religion-evangelica | 38 | 38 % | 0 |
+| religion-ortodoxa | 4 | 42 % | 0 |
 
-**Clases marcadas para lectura prioritaria (Religión (optativa) · 3.º básico):** 0 de 74.
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 3.º básico):** 0 de 78.
 
 ## Religión (optativa) · 4.º básico
 
@@ -2515,8 +2518,9 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 |---|---:|---:|---:|
 | religion-catolica | 36 | 59 % | 0 |
 | religion-evangelica | 31 | 39 % | 0 |
+| religion-ortodoxa | 5 | 33 % | 0 |
 
-**Clases marcadas para lectura prioritaria (Religión (optativa) · 4.º básico):** 0 de 67.
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 4.º básico):** 0 de 72.
 
 ## Religión (optativa) · 5.º básico
 
@@ -2528,8 +2532,9 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 |---|---:|---:|---:|
 | religion-catolica | 36 | 65 % | 0 |
 | religion-evangelica | 39 | 45 % | 0 |
+| religion-ortodoxa | 5 | 43 % | 0 |
 
-**Clases marcadas para lectura prioritaria (Religión (optativa) · 5.º básico):** 0 de 75.
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 5.º básico):** 0 de 80.
 
 ## Religión (optativa) · 6.º básico
 
@@ -2541,8 +2546,9 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 |---|---:|---:|---:|
 | religion-catolica | 36 | 67 % | 0 |
 | religion-evangelica | 34 | 40 % | 0 |
+| religion-ortodoxa | 5 | 32 % | 0 |
 
-**Clases marcadas para lectura prioritaria (Religión (optativa) · 6.º básico):** 0 de 70.
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 6.º básico):** 0 de 75.
 
 ## Religión (optativa) · 7.º básico
 
@@ -2554,8 +2560,9 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 |---|---:|---:|---:|
 | religion-catolica | 36 | 66 % | 0 |
 | religion-evangelica | 36 | 44 % | 0 |
+| religion-ortodoxa | 6 | 37 % | 0 |
 
-**Clases marcadas para lectura prioritaria (Religión (optativa) · 7.º básico):** 0 de 72.
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 7.º básico):** 0 de 78.
 
 ## Religión (optativa) · 8.º básico
 
@@ -2567,8 +2574,9 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 |---|---:|---:|---:|
 | religion-catolica | 36 | 69 % | 0 |
 | religion-evangelica | 35 | 49 % | 0 |
+| religion-ortodoxa | 5 | 47 % | 0 |
 
-**Clases marcadas para lectura prioritaria (Religión (optativa) · 8.º básico):** 0 de 71.
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 8.º básico):** 0 de 76.
 
 ## Religión (optativa) · 1.º medio
 
@@ -2578,9 +2586,11 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 
 | Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
 |---|---:|---:|---:|
+| religion-bahai | 20 | 39 % | 0 |
 | religion-catolica | 36 | 61 % | 0 |
+| religion-evangelica | 27 | 44 % | 0 |
 
-**Clases marcadas para lectura prioritaria (Religión (optativa) · 1.º medio):** 0 de 36.
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 1.º medio):** 0 de 83.
 
 ## Religión (optativa) · 2.º medio
 
@@ -2590,9 +2600,19 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 
 | Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
 |---|---:|---:|---:|
+| religion-bahai | 15 | 42 % | 0 |
 | religion-catolica | 36 | 62 % | 0 |
+| religion-evangelica | 31 | 50 % | 3 |
 
-**Clases marcadas para lectura prioritaria (Religión (optativa) · 2.º medio):** 0 de 36.
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 2.º medio):** 3 de 82.
+
+### Clases marcadas de Religión (optativa) · 2.º medio
+
+| OA | Clase | Título planificado | Cobertura OA | Cobertura título | Oración media | Señales |
+|---|---:|---|---:|---:|---:|---|
+| REL-EVA-2M-OAR-03 | 9 | La iglesia opuesta al amor al dinero | 41 % | 100 % | 20.9 | — |
+| REL-EVA-2M-OAR-02 | 2 | Obediencia a las autoridades sin dañar los principios | 47 % | 75 % | 20.8 | — |
+| REL-EVA-2M-OAR-01 | 5 | Dios muestra su autoridad para dar testimonio | 54 % | 100 % | 20.9 | — |
 
 ## Religión (optativa) · 3.º medio
 
@@ -2602,9 +2622,11 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 
 | Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
 |---|---:|---:|---:|
+| religion-bahai | 33 | 32 % | 0 |
 | religion-catolica | 36 | 63 % | 0 |
+| religion-evangelica | 29 | 43 % | 0 |
 
-**Clases marcadas para lectura prioritaria (Religión (optativa) · 3.º medio):** 0 de 36.
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 3.º medio):** 0 de 98.
 
 ## Religión (optativa) · 4.º medio
 
@@ -2614,6 +2636,15 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 
 | Asignatura | Clases | Cobertura media del OA y título | Clases marcadas |
 |---|---:|---:|---:|
+| religion-bahai | 37 | 40 % | 0 |
 | religion-catolica | 36 | 64 % | 0 |
+| religion-evangelica | 30 | 52 % | 2 |
 
-**Clases marcadas para lectura prioritaria (Religión (optativa) · 4.º medio):** 0 de 36.
+**Clases marcadas para lectura prioritaria (Religión (optativa) · 4.º medio):** 2 de 103.
+
+### Clases marcadas de Religión (optativa) · 4.º medio
+
+| OA | Clase | Título planificado | Cobertura OA | Cobertura título | Oración media | Señales |
+|---|---:|---|---:|---:|---:|---|
+| REL-EVA-4M-OAR-01 | 1 | Cosmovisión, paradigma y axiomas | 48 % | 100 % | 20.4 | — |
+| REL-EVA-4M-OAR-01 | 3 | Creer en Dios como acto racional | 52 % | 100 % | 22.0 | — |

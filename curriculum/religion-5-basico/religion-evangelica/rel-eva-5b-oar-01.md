@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19301) · [Clase 2](#cl-19302) · [Clase 3](#cl-19303) · [Clase 4](#cl-19304) · [Clase 5](#cl-19305)
+**Clases de este OA:** [Clase 1](#cl-19317) · [Clase 2](#cl-19318) · [Clase 3](#cl-19319) · [Clase 4](#cl-19320) · [Clase 5](#cl-19321)
 
-### Clase 1 de 5: La sabiduría que viene de Dios {#cl-19301}
+### Clase 1 de 5: La sabiduría que viene de Dios {#cl-19317}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La sabiduría que viene de Dios» (unidad 1, objetivo 1): Proverbios enseña que el respeto reverente a Dios es el comienzo del saber y que él da conocimiento y entendimiento; contrasta al sabio, que escucha consejo y mira sus pasos, con el necio, y Santiago describe una sabiduría pacífica y bondadosa.
@@ -254,9 +254,9 @@ Respuesta: La que explica con paciencia
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-5b-oar-00.md#cl-19300) · [Clase siguiente →](#cl-19302)
+[← Última clase del OA anterior](rel-eva-5b-oar-00.md#cl-19316) · [Clase siguiente →](#cl-19318)
 
-### Clase 2 de 5: El rey Salomón y su vida {#cl-19302}
+### Clase 2 de 5: El rey Salomón y su vida {#cl-19318}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El rey Salomón y su vida» (unidad 1, objetivo 2): los libros de Reyes cuentan que Salomón, hijo de David, fue ungido rey, recibió el consejo de obedecer a Dios, construyó el templo de Jerusalén, oró al dedicarlo y reinó cuarenta años.
@@ -458,9 +458,9 @@ Respuesta: Treinta y tres años
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19301) · [Clase siguiente →](#cl-19303)
+[← Clase anterior](#cl-19317) · [Clase siguiente →](#cl-19319)
 
-### Clase 3 de 5: Salomón pide, recibe y desarrolla sabiduría {#cl-19303}
+### Clase 3 de 5: Salomón pide, recibe y desarrolla sabiduría {#cl-19319}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Salomón pide, recibe y desarrolla sabiduría» (unidad 1, objetivo 3, 5): el relato cuenta que Dios le ofreció pedir lo que quisiera, que Salomón pidió un corazón entendido para gobernar y distinguir lo bueno de lo malo, que Dios se lo concedió y que muchos venían a oírlo.
@@ -662,9 +662,9 @@ Respuesta: El que gana poco con honradez
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19302) · [Clase siguiente →](#cl-19304)
+[← Clase anterior](#cl-19318) · [Clase siguiente →](#cl-19320)
 
-### Clase 4 de 5: La confusión y la apostasía de Salomón {#cl-19304}
+### Clase 4 de 5: La confusión y la apostasía de Salomón {#cl-19320}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La confusión y la apostasía de Salomón» (unidad 1, objetivo 4, 6): el relato cuenta que Salomón juntó muchas riquezas y caballos, que de anciano su corazón se fue tras otros dioses y que Dios anunció la división del reino; la tradición lo llama apostasía: alejarse de la fe que se tenía.
@@ -866,9 +866,9 @@ Respuesta: Apartarse es la causa y la división anunciada la consecuencia
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19303) · [Clase siguiente →](#cl-19305)
+[← Clase anterior](#cl-19319) · [Clase siguiente →](#cl-19321)
 
-### Clase 5 de 5: Repaso: Salomón y su sabiduría {#cl-19305}
+### Clase 5 de 5: Repaso: Salomón y su sabiduría {#cl-19321}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Repaso: Salomón y su sabiduría» (unidad 1, objetivo 2, 5, 6): se revisa el camino de Salomón: pidió sabiduría, la usó para gobernar y construyó el templo, y más tarde se apartó; Santiago anima a pedir sabiduría a Dios, que la da con generosidad.
@@ -1070,7 +1070,7 @@ Respuesta: Pedir entendimiento
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19304) · [Primera clase del OA siguiente →](rel-eva-5b-oar-02.md#cl-19306)
+[← Clase anterior](#cl-19320) · [Primera clase del OA siguiente →](rel-eva-5b-oar-02.md#cl-19322)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

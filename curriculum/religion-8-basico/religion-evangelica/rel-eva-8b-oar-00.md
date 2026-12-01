@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19514) · [Clase 2](#cl-19515) · [Clase 3](#cl-19516) · [Clase 4](#cl-19517)
+**Clases de este OA:** [Clase 1](#cl-19546) · [Clase 2](#cl-19547) · [Clase 3](#cl-19548) · [Clase 4](#cl-19549)
 
-### Clase 1 de 4: Introducción: del anuncio en Jerusalén a la tumba vacía {#cl-19514}
+### Clase 1 de 4: Introducción: del anuncio en Jerusalén a la tumba vacía {#cl-19546}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Introducción: del anuncio en Jerusalén a la tumba vacía» (unidad 0, objetivo 1, 2, 3): Mateo narra en orden que Jesús anunció su entrega, celebró la Pascua, oró en Getsemaní, fue arrestado y llevado ante el gobernador, murió, fue sepultado y que unas mujeres oyeron que había resucitado.
@@ -253,9 +253,9 @@ Respuesta: Es una interpretación que enseña la tradición evangélica
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19515)
+[Clase siguiente →](#cl-19547)
 
-### Clase 2 de 4: La Santa Cena: el pan y la copa {#cl-19515}
+### Clase 2 de 4: La Santa Cena: el pan y la copa {#cl-19547}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La Santa Cena: el pan y la copa» (unidad 0, objetivo 1): Mateo cuenta que en la cena de Pascua Jesús repartió pan llamándolo su cuerpo y una copa llamándola su sangre del pacto, derramada para perdón; Pablo agrega que se hace en memoria suya hasta que él venga.
@@ -457,9 +457,9 @@ Respuesta: No: varía la frecuencia, pero comparten el memorial
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19514) · [Clase siguiente →](#cl-19516)
+[← Clase anterior](#cl-19546) · [Clase siguiente →](#cl-19548)
 
-### Clase 3 de 4: El propósito de la muerte de Jesús en la cruz {#cl-19516}
+### Clase 3 de 4: El propósito de la muerte de Jesús en la cruz {#cl-19548}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El propósito de la muerte de Jesús en la cruz» (unidad 0, objetivo 2): Mateo narra que Jesús murió en una cruz fuera de la ciudad; con otros textos, la tradición enseña que entregó su vida voluntariamente, por amor, como rescate y para el perdón de los pecados.
@@ -661,9 +661,9 @@ Respuesta: Narración: la oscuridad; enseñanza: la cruz muestra amor
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19515) · [Clase siguiente →](#cl-19517)
+[← Clase anterior](#cl-19547) · [Clase siguiente →](#cl-19549)
 
-### Clase 4 de 4: La resurrección de Jesús y sus frutos {#cl-19517}
+### Clase 4 de 4: La resurrección de Jesús y sus frutos {#cl-19549}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La resurrección de Jesús y sus frutos» (unidad 0, objetivo 3): Mateo cuenta que unas mujeres encontraron el sepulcro vacío, vieron a Jesús y que él encargó hacer discípulos prometiendo acompañarlos; Pablo escribe que sin resurrección la predicación y la fe serían vanas.
@@ -865,7 +865,7 @@ Respuesta: La compañía de Jesús
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19516) · [Primera clase del OA siguiente →](rel-eva-8b-oar-01.md#cl-19518)
+[← Clase anterior](#cl-19548) · [Primera clase del OA siguiente →](rel-eva-8b-oar-01.md#cl-19550)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

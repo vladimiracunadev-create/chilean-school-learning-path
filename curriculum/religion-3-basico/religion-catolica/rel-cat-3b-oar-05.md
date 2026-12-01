@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19126) · [Clase 2](#cl-19127) · [Clase 3](#cl-19128) · [Clase 4](#cl-19129) · [Clase 5](#cl-19130) · [Clase 6](#cl-19131)
+**Clases de este OA:** [Clase 1](#cl-19133) · [Clase 2](#cl-19134) · [Clase 3](#cl-19135) · [Clase 4](#cl-19136) · [Clase 5](#cl-19137) · [Clase 6](#cl-19138)
 
-### Clase 1 de 6: Acciones de bien que vale la pena imitar {#cl-19126}
+### Clase 1 de 6: Acciones de bien que vale la pena imitar {#cl-19133}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el amor de Dios en la vida diaria, la hermandad y la amistad» mediante la etapa de experiencia y preguntas de partida: en la escuela y en la casa hay acciones de bien que se pueden imitar; Pablo pide un amor sincero, apartarse del mal, aferrarse al bien y quererse como hermanos.
@@ -249,9 +249,9 @@ Respuesta: Devolver la mochila y pedir disculpas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19127)
+[Clase siguiente →](#cl-19134)
 
-### Clase 2 de 6: El relato: Jonatán, amigo de David {#cl-19127}
+### Clase 2 de 6: El relato: Jonatán, amigo de David {#cl-19134}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el amor de Dios en la vida diaria, la hermandad y la amistad» mediante la etapa de lo que dice la fuente: el primer libro de Samuel cuenta que Jonatán quiso a David como a sí mismo, hizo un pacto con él y le regaló su manto y otras cosas; más tarde, en un momento difícil, fue a verlo y lo animó.
@@ -452,9 +452,9 @@ Respuesta: Muestra que lo acompañaba cuando más lo necesitaba
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19126) · [Clase siguiente →](#cl-19128)
+[← Clase anterior](#cl-19133) · [Clase siguiente →](#cl-19135)
 
-### Clase 3 de 6: Palabras para entender: amor, amistad y hermandad {#cl-19128}
+### Clase 3 de 6: Palabras para entender: amor, amistad y hermandad {#cl-19135}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el amor de Dios en la vida diaria, la hermandad y la amistad» mediante la etapa de comprensión y vocabulario: la primera carta de Juan invita a amarse unos a otros porque, según ella, el amor viene de Dios; en esta tradición ese amor se muestra en la amistad y la hermandad.
@@ -655,9 +655,9 @@ Respuesta: Muestra hermandad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19127) · [Clase siguiente →](#cl-19129)
+[← Clase anterior](#cl-19134) · [Clase siguiente →](#cl-19136)
 
-### Clase 4 de 6: Distinguir el bien del mal {#cl-19129}
+### Clase 4 de 6: Distinguir el bien del mal {#cl-19136}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el amor de Dios en la vida diaria, la hermandad y la amistad» mediante la etapa de ejemplo aplicado a la vida: Pablo aconseja examinarlo todo, quedarse con lo bueno y apartarse de lo malo; pensar en las consecuencias ayuda a decidir ante un problema.
@@ -858,9 +858,9 @@ Respuesta: Entregarla a un adulto para que vuelva a su dueño
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19128) · [Clase siguiente →](#cl-19130)
+[← Clase anterior](#cl-19135) · [Clase siguiente →](#cl-19137)
 
-### Clase 5 de 6: La bondad llega a todas las personas {#cl-19130}
+### Clase 5 de 6: La bondad llega a todas las personas {#cl-19137}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el amor de Dios en la vida diaria, la hermandad y la amistad» mediante la etapa de diálogo y reflexión: Jesús enseñó que el Padre hace salir el sol sobre malos y buenos y envía la lluvia sobre justos e injustos; en esta tradición eso invita a tratar con bondad sin distinciones.
@@ -1061,9 +1061,9 @@ Respuesta: Saludándola, explicando las reglas e invitándola sin presionar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19129) · [Clase siguiente →](#cl-19131)
+[← Clase anterior](#cl-19136) · [Clase siguiente →](#cl-19138)
 
-### Clase 6 de 6: Repasamos el amor, la amistad y la hermandad {#cl-19131}
+### Clase 6 de 6: Repasamos el amor, la amistad y la hermandad {#cl-19138}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el amor de Dios en la vida diaria, la hermandad y la amistad» mediante la etapa de cierre y autoevaluación: repasar las acciones de bien, la amistad de Jonatán y David, el amor según la carta de Juan, el discernimiento y la bondad sin distinciones.
@@ -1264,7 +1264,7 @@ Respuesta: El primer libro de Samuel
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19130) · [Primera clase del OA siguiente →](rel-cat-3b-oar-03.md#cl-19132)
+[← Clase anterior](#cl-19137) · [Primera clase del OA siguiente →](rel-cat-3b-oar-03.md#cl-19139)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

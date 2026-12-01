@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19372) · [Clase 2](#cl-19373) · [Clase 3](#cl-19374) · [Clase 4](#cl-19375)
+**Clases de este OA:** [Clase 1](#cl-19393) · [Clase 2](#cl-19394) · [Clase 3](#cl-19395) · [Clase 4](#cl-19396)
 
-### Clase 1 de 4: El significado de la última cena {#cl-19372}
+### Clase 1 de 4: El significado de la última cena {#cl-19393}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El significado de la última cena» (unidad 0, objetivo 1): Lucas cuenta que Jesús celebró la Pascua con sus apóstoles, repartió pan y una copa, habló de un pacto nuevo y pidió recordarlo; Juan lo presenta hablando de sí como pan de vida, y Colosenses une la paz con Dios a su cruz.
@@ -253,9 +253,9 @@ Respuesta: No. Juan lo cuenta en otro momento, anterior a la última cena
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19373)
+[Clase siguiente →](#cl-19394)
 
-### Clase 2 de 4: Jesucristo entregó su vida por amor {#cl-19373}
+### Clase 2 de 4: Jesucristo entregó su vida por amor {#cl-19394}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesucristo entregó su vida por amor» (unidad 0, objetivo 2): Marcos presenta a Jesús como quien vino a servir y a dar su vida en rescate por muchos; Juan escribe que Dios entregó a su Hijo por amor y que no hay amor mayor que dar la vida por los amigos; Pablo dice que Dios mostró así su amor.
@@ -457,9 +457,9 @@ Respuesta: Es grande quien sirve a los demás, no quien manda sobre ellos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19372) · [Clase siguiente →](#cl-19374)
+[← Clase anterior](#cl-19393) · [Clase siguiente →](#cl-19395)
 
-### Clase 3 de 4: El amor de Dios se muestra y se imita {#cl-19374}
+### Clase 3 de 4: El amor de Dios se muestra y se imita {#cl-19395}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El amor de Dios se muestra y se imita» (unidad 0, objetivo 3): Filipenses cuenta que Cristo se humilló y obedeció hasta la cruz, Juan transmite el encargo de amarse unos a otros como él amó, y Gálatas pide ayudarse a llevar las cargas.
@@ -661,9 +661,9 @@ Respuesta: Ofrecerle llevar la mochila, si ella acepta
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19373) · [Clase siguiente →](#cl-19375)
+[← Clase anterior](#cl-19394) · [Clase siguiente →](#cl-19396)
 
-### Clase 4 de 4: La trascendencia de la resurrección de Jesús {#cl-19375}
+### Clase 4 de 4: La trascendencia de la resurrección de Jesús {#cl-19396}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La trascendencia de la resurrección de Jesús» (unidad 0, objetivo 4): los evangelios cuentan que unas mujeres encontraron el sepulcro vacío y que Jesús se apareció a sus seguidores; Pablo escribe que ese anuncio es central y que da esperanza ante la muerte.
@@ -865,7 +865,7 @@ Respuesta: Porque, según esta tradición, muestra el poder de Dios y da esperan
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19374) · [Primera clase del OA siguiente →](rel-eva-6b-oar-01.md#cl-19376)
+[← Clase anterior](#cl-19395) · [Primera clase del OA siguiente →](rel-eva-6b-oar-01.md#cl-19397)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

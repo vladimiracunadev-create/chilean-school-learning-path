@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19597) · [Clase 2](#cl-19598) · [Clase 3](#cl-19599) · [Clase 4](#cl-19600) · [Clase 5](#cl-19601) · [Clase 6](#cl-19602)
+**Clases de este OA:** [Clase 1](#cl-19696) · [Clase 2](#cl-19697) · [Clase 3](#cl-19698) · [Clase 4](#cl-19699) · [Clase 5](#cl-19700) · [Clase 6](#cl-19701)
 
-### Clase 1 de 6: ¿Qué vuelve más humana una convivencia? {#cl-19597}
+### Clase 1 de 6: ¿Qué vuelve más humana una convivencia? {#cl-19696}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el servicio social que humaniza la cultura y cuida la naturaleza» mediante la etapa de experiencia y preguntas de partida: una cultura se vuelve más humana cuando sus prácticas reconocen y cuidan a las personas; en Mateo, Jesús enseña a tratar a los demás como cada uno quiere que lo traten.
@@ -249,9 +249,9 @@ Respuesta: Tratar como quisiera ser tratado incluye preguntar cómo desea saluda
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-2m-oar-03.md#cl-19596) · [Clase siguiente →](#cl-19598)
+[← Última clase del OA anterior](rel-cat-2m-oar-03.md#cl-19695) · [Clase siguiente →](#cl-19697)
 
-### Clase 2 de 6: El lavado de los pies según Juan {#cl-19598}
+### Clase 2 de 6: El lavado de los pies según Juan {#cl-19697}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el servicio social que humaniza la cultura y cuida la naturaleza» mediante la etapa de lo que dice la fuente: el evangelio de Juan cuenta que, durante una cena, Jesús se levantó, tomó una toalla y lavó los pies de sus discípulos; Pedro se resistió, y Jesús les pidió hacer unos con otros lo que él había hecho.
@@ -455,9 +455,9 @@ Respuesta: El relato la invita a ejercer autoridad sirviendo junto al grupo, com
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19597) · [Clase siguiente →](#cl-19599)
+[← Clase anterior](#cl-19696) · [Clase siguiente →](#cl-19698)
 
-### Clase 3 de 6: Asistencia, promoción y solidaridad {#cl-19599}
+### Clase 3 de 6: Asistencia, promoción y solidaridad {#cl-19698}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el servicio social que humaniza la cultura y cuida la naturaleza» mediante la etapa de comprensión y vocabulario: Juan Pablo II enseña en Sollicitudo rei socialis que la solidaridad no es un sentimiento superficial, sino un empeño firme y constante por el bien común; asistir responde a una urgencia y promover fortalece capacidades para que cada persona participe.
@@ -661,9 +661,9 @@ Respuesta: Promover exige participación efectiva, no solo una actividad de larg
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19598) · [Clase siguiente →](#cl-19600)
+[← Clase anterior](#cl-19697) · [Clase siguiente →](#cl-19699)
 
-### Clase 4 de 6: Servir cuidando personas y naturaleza {#cl-19600}
+### Clase 4 de 6: Servir cuidando personas y naturaleza {#cl-19699}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el servicio social que humaniza la cultura y cuida la naturaleza» mediante la etapa de ejemplo aplicado a la vida: Laudato si’ presenta a Francisco de Asís como ejemplo en quien van unidos el cuidado de la naturaleza, la justicia con los pobres, el compromiso con la sociedad y la paz interior; también valora los gestos de cuidado mutuo como un amor social.
@@ -866,9 +866,9 @@ Respuesta: La mejora ambiental debe incluir a quienes afecta para sostener tambi
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19599) · [Clase siguiente →](#cl-19601)
+[← Clase anterior](#cl-19698) · [Clase siguiente →](#cl-19700)
 
-### Clase 5 de 6: Diálogo: servir sin imponer {#cl-19601}
+### Clase 5 de 6: Diálogo: servir sin imponer {#cl-19700}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el servicio social que humaniza la cultura y cuida la naturaleza» mediante la etapa de diálogo y reflexión: Laudato si’ pide cuidar también las culturas de cada lugar y dar protagonismo a las comunidades locales cuando se decide algo que afecta su vida y su entorno.
@@ -1072,9 +1072,9 @@ Respuesta: No basta tomar una autorización como prueba de participación de tod
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19600) · [Clase siguiente →](#cl-19602)
+[← Clase anterior](#cl-19699) · [Clase siguiente →](#cl-19701)
 
-### Clase 6 de 6: Cierre: una propuesta de servicio que humaniza {#cl-19602}
+### Clase 6 de 6: Cierre: una propuesta de servicio que humaniza {#cl-19701}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el servicio social que humaniza la cultura y cuida la naturaleza» mediante la etapa de cierre y autoevaluación: repasar el servicio en el relato de Juan, la solidaridad, la promoción y el cuidado de la creación; la primera carta de Pedro pide poner al servicio de los demás el don recibido.
@@ -1278,7 +1278,7 @@ Respuesta: La propuesta es realizable si empieza resolviendo permisos y deja cla
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19601) · [Primera clase del OA siguiente →](rel-cat-2m-oar-04.md#cl-19603)
+[← Clase anterior](#cl-19700) · [Primera clase del OA siguiente →](rel-cat-2m-oar-04.md#cl-19702)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

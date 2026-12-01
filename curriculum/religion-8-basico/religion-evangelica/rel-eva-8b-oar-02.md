@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19523) · [Clase 2](#cl-19524) · [Clase 3](#cl-19525) · [Clase 4](#cl-19526)
+**Clases de este OA:** [Clase 1](#cl-19555) · [Clase 2](#cl-19556) · [Clase 3](#cl-19557) · [Clase 4](#cl-19558)
 
-### Clase 1 de 4: ¿Tiene tu vida un propósito? {#cl-19523}
+### Clase 1 de 4: ¿Tiene tu vida un propósito? {#cl-19555}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «¿Tiene tu vida un propósito?» (unidad 2, objetivo 1, 7): un salmo invita a alabar a Dios todo el día y lo presenta atento a levantar al pobre; esta tradición enseña que el Creador define para qué vive la persona: amarle, amar al prójimo y hacer el bien.
@@ -253,9 +253,9 @@ Respuesta: Porque, según ella, quien crea conoce y señala la finalidad de lo c
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-8b-oar-01.md#cl-19522) · [Clase siguiente →](#cl-19524)
+[← Última clase del OA anterior](rel-eva-8b-oar-01.md#cl-19554) · [Clase siguiente →](#cl-19556)
 
-### Clase 2 de 4: Saulo en el camino a Damasco: un propósito nuevo {#cl-19524}
+### Clase 2 de 4: Saulo en el camino a Damasco: un propósito nuevo {#cl-19556}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Saulo en el camino a Damasco: un propósito nuevo» (unidad 2, objetivo 1, 7): Hechos cuenta que Saulo perseguía a los seguidores de Jesús, fue detenido por una luz y una voz, quedó sin ver, recibió a Ananías, recuperó la vista, fue bautizado y quedó escogido para anunciar el nombre de Jesús.
@@ -457,9 +457,9 @@ Respuesta: Porque acoge a Saulo y es el puente hacia su nueva etapa
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19523) · [Clase siguiente →](#cl-19525)
+[← Clase anterior](#cl-19555) · [Clase siguiente →](#cl-19557)
 
-### Clase 3 de 4: El pecado, la fuerza que desvía {#cl-19525}
+### Clase 3 de 4: El pecado, la fuerza que desvía {#cl-19557}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El pecado, la fuerza que desvía» (unidad 2, objetivo 2, 4, 6): Santiago llama pecado a saber hacer el bien y no hacerlo, Isaías dice que las maldades separan de Dios y Génesis narra la desconfianza en el huerto; la tradición usa la palabra griega hamartia, errar el blanco.
@@ -661,9 +661,9 @@ Respuesta: Comen del fruto prohibido
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19524) · [Clase siguiente →](#cl-19526)
+[← Clase anterior](#cl-19556) · [Clase siguiente →](#cl-19558)
 
-### Clase 4 de 4: De la tentación a las consecuencias y la salvación {#cl-19526}
+### Clase 4 de 4: De la tentación a las consecuencias y la salvación {#cl-19558}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «De la tentación a las consecuencias y la salvación» (unidad 2, objetivo 3, 5, 6, 7): Santiago describe un deseo que atrae, concibe pecado y termina en muerte; el profeta Natán confronta a David y este reconoce su falta; Zaqueo repara; la tradición enseña que Dios ofrece salida, perdón y salvación.
@@ -865,7 +865,7 @@ Respuesta: No mirar, contestar lo propio y pedir ayuda después
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19525) · [Primera clase del OA siguiente →](rel-eva-8b-oar-03.md#cl-19527)
+[← Clase anterior](#cl-19557) · [Primera clase del OA siguiente →](rel-eva-8b-oar-03.md#cl-19559)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.
