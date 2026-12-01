@@ -31,7 +31,10 @@
   "CAT": {
    "1": "cuidado y respeto de sí mismo, de las personas y del entorno",
    "2": "cultivo de la vida interior para encontrarse mejor consigo y con los demás",
-   "3": "interés por preguntar sobre el origen y el sentido de la vida a la luz de la tradición de la Iglesia"
+   "3": "interés por preguntar sobre el origen y el sentido de la vida a la luz de la tradición de la Iglesia",
+   "6": "interés por plantear ideas y propuestas propias desde la fe católica sobre problemas de la vida, sin respuestas apuradas ni sermones",
+   "7": "respuestas a problemas de justicia y fraternidad del entorno, con una ética para todas las personas y, para quienes creen, con la enseñanza social de la Iglesia",
+   "8": "coherencia entre lo que se cree y lo que se vive, con la vida de Jesús como referente"
   }
  },
  "cursos": {
@@ -1128,6 +1131,3332 @@
         "objetivos": [
          7
         ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "2-basico": {
+   "CAT": {
+    "semanas": 38,
+    "unidades": [
+     {
+      "numero": 1,
+      "titulo": "Dios nos creó junto a las demás personas, en la casa, el barrio y la escuela, para colaborarnos",
+      "oa": [
+       2,
+       3
+      ],
+      "oaa": [
+       1
+      ],
+      "paginas": "69-72"
+     },
+     {
+      "numero": 2,
+      "titulo": "Dios nos creó como parte de la naturaleza: cuidarla ayuda a vivir mejor en la casa común",
+      "oa": [
+       1,
+       4
+      ],
+      "oaa": [
+       7
+      ],
+      "paginas": "72-75"
+     },
+     {
+      "numero": 3,
+      "titulo": "Los hijos de Dios estamos llamados a colaborarnos para que todos podamos estar bien",
+      "oa": [
+       3,
+       4
+      ],
+      "oaa": [
+       2
+      ],
+      "paginas": "76-79"
+     },
+     {
+      "numero": 4,
+      "titulo": "Creer en Dios permite reconocernos como seres humanos y también como hijos de Dios",
+      "oa": [
+       4,
+       5
+      ],
+      "oaa": [
+       8
+      ],
+      "paginas": "79-83"
+     }
+    ],
+    "objetivos": [
+     {
+      "numero": 2,
+      "tema": "Colaborar en la escuela, la casa y el barrio",
+      "descripcion": "Comprender por qué importa que las personas colaboren en la escuela, la casa y el barrio, y cómo esa ayuda, que la tradición católica une al mandamiento del amor, enriquece la vida en común.",
+      "vocabulario": "colaborar, servir, mandamiento, prójimo, barrio, comunidad, costumbre, aportar",
+      "errores": [
+       "creer que colaborar es hacer todo el trabajo de otra persona",
+       "pensar que solo los adultos pueden aportar en un lugar"
+      ],
+      "clases": [
+       {
+        "titulo": "Muchas manos en la sala y en el barrio",
+        "idea": "en la escuela, la casa y el barrio hay tareas que salen mejor cuando varias personas se reparten el trabajo y se ayudan",
+        "referencias": [
+         "Eclesiastés 4,9-10"
+        ],
+        "escena": "en una feria inventada, Pía barre, Tomás ordena cajas y una vecina arma un toldo",
+        "pregunta": "¿Quién hace cada tarea y a quién le sirve?"
+       },
+       {
+        "titulo": "El relato: cuatro personas llevan a su compañero",
+        "idea": "el relato de Marcos cuenta que cuatro personas cargaron a un hombre que no podía caminar, abrieron el techo para acercarlo a Jesús, y Jesús vio su fe, lo perdonó y lo sanó",
+        "referencias": [
+         "Marcos 2,1-12"
+        ],
+        "escena": "un grupo representa el relato con una manta, cuatro estudiantes y un muñeco de trapo",
+        "pregunta": "¿Qué hicieron las cuatro personas para ayudar a su compañero?",
+        "nota": "Un relato de sanación no reemplaza la atención de salud; en clase se mira la colaboración."
+       },
+       {
+        "titulo": "Palabras para entender: colaborar, servir y mandamiento",
+        "idea": "según el programa católico, Jesús dio un mandamiento a sus discípulos: amarse unos a otros como él los amó, y eso se nota al colaborar y servir",
+        "referencias": [
+         "Juan 13,34-35"
+        ],
+        "escena": "Rai pregunta en la sala qué es un mandamiento y su curso busca ejemplos de servicio",
+        "pregunta": "¿Qué pidió Jesús a sus discípulos en este texto?"
+       },
+       {
+        "titulo": "Colaboro donde estoy",
+        "idea": "una forma de vivir la enseñanza es ayudar a llevar lo que a otra persona le pesa, en una tarea adecuada a la edad y avisando a un adulto si hace falta",
+        "referencias": [
+         "Gálatas 6,2"
+        ],
+        "escena": "Sofi ve que un compañero no alcanza a guardar todos los materiales antes del recreo",
+        "pregunta": "¿Cómo puede colaborar Sofi sin hacer todo por su compañero?"
+       },
+       {
+        "titulo": "Muchas costumbres, un mismo barrio",
+        "idea": "las personas aportan juegos, comidas, canciones y trabajos que enriquecen la vida del barrio; en la fe católica se enseña a tratar a los demás como cada uno quiere ser tratado",
+        "referencias": [
+         "Lucas 6,31"
+        ],
+        "escena": "en un barrio inventado, una familia enseña un juego, otra cocina y otra pinta un mural, y no todas creen lo mismo",
+        "pregunta": "¿Qué aporta cada familia y cómo se respeta a quien cree distinto?"
+       },
+       {
+        "titulo": "Repasamos la colaboración",
+        "idea": "repasar el relato de Marcos, el mandamiento del amor y las formas de colaborar en la escuela, la casa y el barrio",
+        "referencias": [
+         "Marcos 2,3-4",
+         "Juan 13,34",
+         "Lucas 6,31"
+        ],
+        "escena": "el curso inventado arma un mapa con tres lugares y una ayuda posible en cada uno",
+        "pregunta": "¿Qué colaboración puedo explicar en cada lugar del mapa?"
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "tema": "Lo que somos y lo que ayuda a construir un lugar mejor",
+      "descripcion": "Describir rasgos de las personas, como convivir, dialogar, amar y crear, que ayudan a construir un lugar mejor y que la tradición católica relaciona con Dios, la familia y la escuela.",
+      "vocabulario": "social, dialogar, amar, crear, cualidad, convivir, cambiar, escuchar",
+      "errores": [
+       "creer que una persona que se equivocó no puede cambiar",
+       "confundir dialogar con hablar sin escuchar"
+      ],
+      "clases": [
+       {
+        "titulo": "Personas que se juntan, conversan, quieren y crean",
+        "idea": "las personas viven con otras, conversan, quieren y crean cosas nuevas, y esos rasgos sirven para preparar algo en común",
+        "referencias": [
+         "Eclesiastés 4,12"
+        ],
+        "escena": "un curso inventado prepara una obra: unos escriben, otros conversan, otros pintan y animan",
+        "pregunta": "¿Qué rasgo de las personas aparece en cada tarea de la obra?",
+        "nota": "Eclesiastés 4,12 usa la imagen de un cordón de tres hilos, que resiste más que uno solo."
+       },
+       {
+        "titulo": "El relato: Zaqueo recibe a Jesús y cambia",
+        "idea": "el relato de Lucas cuenta que Zaqueo subió a un árbol para ver a Jesús, lo recibió en su casa y decidió dar a los pobres y devolver lo cobrado de más",
+        "referencias": [
+         "Lucas 19,1-10"
+        ],
+        "escena": "una maestra cuenta el relato con un árbol de cartón, una puerta y dos bolsas de fichas",
+        "pregunta": "¿Qué hizo Zaqueo antes y después de recibir a Jesús?"
+       },
+       {
+        "titulo": "Palabras para entender: social, dialogante, que ama y que crea",
+        "idea": "el relato de Génesis cuenta que la persona puso nombre a los animales; en esta tradición las capacidades de nombrar, conversar, amar y crear se entienden como parte de lo humano",
+        "referencias": [
+         "Génesis 2,19-20"
+        ],
+        "escena": "Nico inventa un nombre para el rincón de lectura y lo conversa con su grupo",
+        "pregunta": "¿Qué muestra de las personas el gesto de poner un nombre?"
+       },
+       {
+        "titulo": "Lo que ayuda y lo que dificulta convivir",
+        "idea": "las palabras amables, la bondad y el perdón ayudan a convivir; las palabras que hieren y las burlas lo dificultan",
+        "referencias": [
+         "Efesios 4,29-32"
+        ],
+        "escena": "en un trabajo de grupo inventado, Olivia anima, Bruno se burla y Cata propone turnos",
+        "pregunta": "¿Qué acciones ayudan al grupo y cuáles lo dificultan?"
+       },
+       {
+        "titulo": "Escuchar y responder: con Dios y con los demás",
+        "idea": "el relato cuenta que el niño Samuel oyó que lo llamaban, creyó que era Elí y aprendió a responder que escuchaba; esta tradición une el escuchar con la relación con Dios y con los demás",
+        "referencias": [
+         "1 Samuel 3,1-10"
+        ],
+        "escena": "en un curso, cada grupo practica escuchar un recado y repetirlo antes de contestar",
+        "pregunta": "¿Qué hizo Samuel cuando no sabía quién lo llamaba?"
+       },
+       {
+        "titulo": "Repasamos cómo construir un lugar mejor",
+        "idea": "repasar los rasgos de las personas, el cambio de Zaqueo y las acciones que cuidan la convivencia",
+        "referencias": [
+         "Lucas 19,1-10",
+         "Efesios 4,32"
+        ],
+        "escena": "el curso inventado hace una pared de ladrillos de papel con una acción en cada ladrillo",
+        "pregunta": "¿Qué acciones pondrías en la pared para que la sala sea mejor?"
+       }
+      ]
+     },
+     {
+      "numero": 1,
+      "tema": "Responsables de cuidar la naturaleza",
+      "descripcion": "Reconocer que las personas tienen la responsabilidad de cuidar la naturaleza, que la tradición católica entiende como un regalo de Dios, y proponer acciones concretas para el bien de todos.",
+      "vocabulario": "responsabilidad, naturaleza, casa común, bien común, descansar, desperdiciar, proyecto, cuidar",
+      "errores": [
+       "creer que cuidar la naturaleza es tarea de otras personas",
+       "pensar que una acción pequeña no sirve de nada"
+      ],
+      "clases": [
+       {
+        "titulo": "Un lugar cuidado y un lugar descuidado",
+        "idea": "lo que hacen las personas puede cuidar o dañar el entorno, y eso afecta a quienes viven en él, personas, plantas y animales",
+        "referencias": [
+         "Salmo 24,1"
+        ],
+        "escena": "dos dibujos de un mismo estero inventado: uno con árboles y peces, otro con bolsas y botellas",
+        "pregunta": "¿Qué cambia entre un dibujo y otro, y quiénes lo notan?"
+       },
+       {
+        "titulo": "El relato: la tierra también descansa",
+        "idea": "el libro del Levítico cuenta que Dios indicó a Moisés sembrar los campos seis años y dejar descansar la tierra el séptimo",
+        "referencias": [
+         "Levítico 25,1-7"
+        ],
+        "escena": "un curso ordena siete tarjetas de un huerto: seis con trabajo y una con descanso",
+        "pregunta": "¿Qué se pide hacer en el año séptimo?"
+       },
+       {
+        "titulo": "Palabras para entender: responsabilidad, bien común y casa común",
+        "idea": "en esta tradición se llama casa común a la Tierra que todos comparten; ser responsable es hacerse cargo de lo propio para el bien de todos",
+        "referencias": [
+         "Salmo 24,1"
+        ],
+        "escena": "Vale explica a su curso por qué la llave que cierra beneficia a muchas personas",
+        "pregunta": "¿Por qué se puede llamar casa común a la Tierra?"
+       },
+       {
+        "titulo": "Un proyecto para no desperdiciar",
+        "idea": "el relato de Juan cuenta que, después de compartir el pan, Jesús pidió recoger lo que sobró para que nada se perdiera; se puede planear qué hacer, quién y cuándo",
+        "referencias": [
+         "Juan 6,1-13"
+        ],
+        "escena": "el curso inventado nota que sobra agua y pan en la colación y prepara un plan de tres pasos",
+        "pregunta": "¿Qué acción, quién la hace y cuándo, para no desperdiciar?"
+       },
+       {
+        "titulo": "Distintas razones, una tarea compartida",
+        "idea": "para quienes creen, cuidar la naturaleza responde a un regalo de Dios; otras personas la cuidan por otras razones, y todas pueden colaborar",
+        "referencias": [
+         "Salmo 148,7-10"
+        ],
+        "escena": "dos vecinos plantan árboles: uno agradece a Dios y otra quiere sombra para la plaza",
+        "pregunta": "¿Qué comparten los dos vecinos aunque sus razones sean distintas?"
+       },
+       {
+        "titulo": "Repasamos nuestra responsabilidad",
+        "idea": "repasar el descanso de la tierra, la casa común y las acciones concretas que hacen bien al entorno",
+        "referencias": [
+         "Levítico 25,3-4",
+         "Juan 6,12",
+         "Salmo 24,1"
+        ],
+        "escena": "el curso inventado revisa su plan y marca lo cumplido con una hoja verde",
+        "pregunta": "¿Qué acción de cuidado puedo explicar y cumplir?"
+       }
+      ]
+     },
+     {
+      "numero": 4,
+      "tema": "Vivir como hermanos y amigos",
+      "descripcion": "Descubrir qué significa para la tradición católica ser hijos de Dios y por qué esa idea invita a vivir como hermanos y amigos, unidos por su amor y bondad.",
+      "vocabulario": "hijo, hermano, amigo, bondad, perdonar, recibir, servir, paz",
+      "errores": [
+       "creer que ser amigo es hacer todo lo que otro pide, aunque dañe",
+       "pensar que quien no es parte del grupo no merece respeto"
+      ],
+      "clases": [
+       {
+        "titulo": "¿Qué hace un buen amigo?",
+        "idea": "un buen amigo acompaña en los buenos y en los malos momentos y no pide hacer algo que dañe",
+        "referencias": [
+         "Proverbios 17,17"
+        ],
+        "escena": "Lía está triste porque perdió su turno y Manu se sienta a su lado",
+        "pregunta": "¿Qué hizo Manu y por qué es un gesto de amistad?"
+       },
+       {
+        "titulo": "El relato: el padre y sus dos hijos",
+        "idea": "Jesús contó que un hijo se fue y gastó su parte, volvió, y su padre corrió a abrazarlo; el hermano mayor se enojó y el padre salió a hablar con él",
+        "referencias": [
+         "Lucas 15,11-32"
+        ],
+        "escena": "un grupo representa el relato con un camino de papel y tres personajes",
+        "pregunta": "¿Qué hizo el padre con cada uno de sus hijos?"
+       },
+       {
+        "titulo": "Palabras para entender: hijo de Dios y hermano",
+        "idea": "según el programa católico las personas son hijas de Dios y por eso hermanas con la misma dignidad; Gálatas llama hijos de Dios a quienes creen en Cristo",
+        "referencias": [
+         "Mateo 23,8",
+         "Gálatas 3,26-28"
+        ],
+        "escena": "una maestra muestra un árbol de papel con muchas hojas distintas unidas a un mismo tronco",
+        "pregunta": "¿Por qué la idea de ser hermanos habla de respeto igual para todos?"
+       },
+       {
+        "titulo": "Amigos que sirven",
+        "idea": "el relato de Juan cuenta que Jesús lavó los pies a sus discípulos y les pidió hacer lo mismo entre ellos: servir con humildad",
+        "referencias": [
+         "Juan 13,1-15"
+        ],
+        "escena": "en la sala inventada, la encargada de la fila ayuda a limpiar la mesa que otro ensució sin querer",
+        "pregunta": "¿Qué gesto de servicio se puede hacer en la escuela?"
+       },
+       {
+        "titulo": "En paz con quien piensa distinto",
+        "idea": "en esta tradición se enseña a procurar vivir en paz con todos, en cuanto dependa de uno, sin dejar de pedir ayuda si alguien hace daño",
+        "referencias": [
+         "Romanos 12,18"
+        ],
+        "escena": "en un juego dos niñas no se ponen de acuerdo y una propone turnarse para elegir las reglas",
+        "pregunta": "¿Qué depende de cada persona para convivir en paz?"
+       },
+       {
+        "titulo": "Repasamos ser hermanos y amigos",
+        "idea": "repasar el relato del padre y sus hijos, el servicio y la amistad como camino para vivir como hermanos",
+        "referencias": [
+         "Lucas 15,20",
+         "Juan 13,14-15",
+         "Juan 15,12-15"
+        ],
+        "escena": "el curso inventado arma una cadena de papel con un gesto de amistad en cada eslabón",
+        "pregunta": "¿Qué gesto pondrías en la cadena y a quién ayuda?"
+       }
+      ]
+     },
+     {
+      "numero": 5,
+      "tema": "Lo que los relatos cuentan sobre Dios",
+      "descripcion": "Identificar características que los relatos bíblicos atribuyen a Dios, según la tradición católica, y cómo Jesús, llamándolo Padre, muestra una forma de relacionarse con Él.",
+      "vocabulario": "Padre, bondad, compasión, paciencia, fiel, orar, agradecer, relato",
+      "errores": [
+       "presentar una característica de Dios como algo comprobado y no como lo que enseña el relato",
+       "creer que orar solo se hace con palabras aprendidas"
+      ],
+      "clases": [
+       {
+        "titulo": "Conocemos a alguien por lo que hace",
+        "idea": "conocemos a las personas por lo que dicen y hacen; los relatos bíblicos hablan así de Dios, que en esta tradición es bueno y paciente",
+        "referencias": [
+         "Salmo 145,8-9"
+        ],
+        "escena": "un curso adivina quién es un personaje inventado por sus acciones: espera, comparte y consuela",
+        "pregunta": "¿Qué características se descubren por las acciones del personaje?"
+       },
+       {
+        "titulo": "El relato: el bautismo de Jesús",
+        "idea": "Mateo cuenta que Juan bautizó a Jesús en el río Jordán, que el Espíritu descendió como paloma y una voz del cielo lo llamó su Hijo amado",
+        "referencias": [
+         "Mateo 3,13-17"
+        ],
+        "escena": "una maestra cuenta el relato con un río dibujado, dos personajes y una paloma de papel",
+        "pregunta": "¿Qué se cuenta que ocurrió después de que Jesús salió del agua?"
+       },
+       {
+        "titulo": "Palabras para entender: compasión, paciencia y fidelidad",
+        "idea": "el Salmo 103 describe a Dios como compasivo, lento para enojarse y comparable a un padre que se compadece de sus hijos",
+        "referencias": [
+         "Salmo 103,8-13",
+         "Salmo 103,17"
+        ],
+        "escena": "Teo explica con ejemplos qué hace una persona paciente en la fila del comedor",
+        "pregunta": "¿Cuál palabra describe a quien perdona y espera?"
+       },
+       {
+        "titulo": "Jesús se retira a orar",
+        "idea": "Marcos cuenta que Jesús se levantó muy temprano y fue a un lugar apartado a orar; en esta tradición eso muestra su relación con el Padre",
+        "referencias": [
+         "Marcos 1,35"
+        ],
+        "escena": "antes de la jornada, en un curso hay un minuto de silencio: quien quiere ora y quien quiere respira tranquilo",
+        "pregunta": "¿Qué hizo Jesús según el relato y en qué momento del día?"
+       },
+       {
+        "titulo": "Formas de dirigirse a Dios",
+        "idea": "según el programa católico, se puede alabar, agradecer, pedir y pedir perdón; Lucas cuenta que Jesús alabó a su Padre",
+        "referencias": [
+         "Lucas 10,21",
+         "Juan 11,41-42"
+        ],
+        "escena": "un grupo clasifica cuatro frases de personajes en gracias, pedido, alabanza o perdón",
+        "pregunta": "¿A qué forma corresponde cada frase de los personajes?"
+       },
+       {
+        "titulo": "Repasamos lo que cuentan sobre Dios",
+        "idea": "repasar las características que los salmos atribuyen a Dios y los relatos de Jesús y su Padre",
+        "referencias": [
+         "Mateo 3,17",
+         "Salmo 103,8",
+         "Salmo 145,9",
+         "Marcos 1,35",
+         "Lucas 10,21"
+        ],
+        "escena": "el curso inventado completa un sol de papel con una característica en cada rayo",
+        "pregunta": "¿Qué característica puedo explicar y en qué texto aparece?"
+       }
+      ]
+     }
+    ]
+   },
+   "EVA": {
+    "semanas": 38,
+    "unidades": [
+     {
+      "numero": 0,
+      "titulo": "Últimos momentos de la vida terrenal de Jesús",
+      "semanas": 3,
+      "paginas": "36-37",
+      "tema": "La cena, la cruz y la resurrección según esta tradición",
+      "descripcion": "Conocer los elementos de la Última Cena, los hechos que los evangelios cuentan sobre la muerte de Jesús y su resurrección, y el encargo que esta tradición llama gran comisión.",
+      "vocabulario": "Última Cena, pan, copa, discípulo, cruz, resurrección, gran comisión, sacrificio",
+      "errores": [
+       "mezclar el orden de la cena, la cruz y la resurrección",
+       "creer que contar el relato exige describir dolor"
+      ],
+      "objetivos_unidad": [
+       "Conocer los elementos y el sentido de la Última Cena",
+       "Reconocer en los hechos finales de la vida de Jesús una muestra de amor, según esta tradición",
+       "Reconocer la resurrección y el encargo de la gran comisión"
+      ],
+      "clases": [
+       {
+        "titulo": "La Última Cena y sus elementos",
+        "idea": "los evangelios cuentan que Jesús comió la Pascua con sus discípulos, les dio pan y una copa y les explicó su sentido",
+        "referencias": [
+         "Mateo 26:17-29",
+         "Marcos 14:12-25",
+         "Lucas 22:7-23"
+        ],
+        "escena": "un grupo inventado prepara una mesa con pan y jugo de uva para recordar un relato",
+        "pregunta": "¿Qué elementos compartió Jesús y qué dijo sobre ellos?",
+        "objetivos": [
+         1
+        ]
+       },
+       {
+        "titulo": "Arresto, juicio y muerte de Jesús",
+        "idea": "los evangelios cuentan que Jesús fue apresado, juzgado de forma injusta y murió en una cruz; esta tradición enseña que dio su vida por amor",
+        "referencias": [
+         "Mateo 26:47-50",
+         "Mateo 27:11-26",
+         "Mateo 27:45-56",
+         "Juan 15:13",
+         "Juan 18:1"
+        ],
+        "escena": "tres tarjetas sin imágenes de dolor: un huerto, un gobernador y una cruz",
+        "pregunta": "¿En qué orden ocurren los hechos y qué enseña esta tradición sobre ellos?",
+        "objetivos": [
+         2
+        ],
+        "nota": "El programa cita Mateo 26-27:56; se cuenta sin detalles de dolor."
+       },
+       {
+        "titulo": "La resurrección y la gran comisión",
+        "idea": "Mateo cuenta que Jesús resucitó, que unas mujeres lo encontraron y que él envió a sus discípulos a hacer discípulos, bautizar y enseñar",
+        "referencias": [
+         "Mateo 28:1-20"
+        ],
+        "escena": "un curso ordena escenas: amanecer, ángel, mujeres que corren y encuentro en un monte",
+        "pregunta": "¿Qué encargo dio Jesús a sus discípulos?",
+        "objetivos": [
+         3
+        ]
+       }
+      ]
+     },
+     {
+      "numero": 1,
+      "titulo": "Caín y Abel: el conflicto entre religiosidad y fe",
+      "semanas": 5,
+      "paginas": "38-39",
+      "tema": "Caín y Abel: actitudes de fe y de enojo",
+      "descripcion": "Conocer el relato de Caín y Abel, comparar sus actitudes y comprender lo que la tradición evangélica enseña sobre la fe, el cuidado de Dios y el amor al prójimo.",
+      "vocabulario": "ofrenda, labrador, pastor, enojo, fe, religiosidad, egoísmo, prójimo",
+      "errores": [
+       "creer que Dios prefirió a Abel por su oficio",
+       "pensar que sentir enojo da permiso para dañar"
+      ],
+      "objetivos_unidad": [
+       "Conocer la historia de Caín y Abel",
+       "Identificar la actitud de cada hermano",
+       "Diferenciar la religiosidad de Caín y la fe de Abel, según el programa",
+       "Reconocer por qué agradó la ofrenda de Abel",
+       "Comprender cómo, según esta tradición, las personas se acercan a Dios",
+       "Conocer qué es la fe",
+       "Contrastar actitudes de fe y de religiosidad",
+       "Comprender que amar al prójimo muestra el amor a Dios",
+       "Comprender que el egoísmo daña a la familia"
+      ],
+      "clases": [
+       {
+        "titulo": "La historia de Caín y Abel",
+        "idea": "Génesis cuenta que Caín trabajaba la tierra y Abel cuidaba ovejas; ambos presentaron ofrendas, Caín se enojó, hizo un daño muy grave a su hermano y Abel murió",
+        "referencias": [
+         "Génesis 4:1-16"
+        ],
+        "escena": "un grupo ordena dibujos de un campo, un rebaño, dos ofrendas y una pregunta de Dios",
+        "pregunta": "¿Qué oficio tenía cada hermano y qué presentó cada uno?",
+        "objetivos": [
+         1
+        ],
+        "nota": "El relato incluye una muerte; se cuenta en pocas palabras, sin detalles, y se aclara que el enojo no da permiso para dañar."
+       },
+       {
+        "titulo": "La actitud de los dos hermanos",
+        "idea": "Génesis cuenta que Abel trajo lo mejor de su rebaño, que Caín se enojó mucho y que Dios le advirtió que debía dominar lo malo que sentía",
+        "referencias": [
+         "Génesis 4:3-7"
+        ],
+        "escena": "dos carteles: uno con las acciones de Abel y otro con las de Caín",
+        "pregunta": "¿Cómo reaccionó cada hermano y qué advertencia recibió Caín?",
+        "objetivos": [
+         2
+        ]
+       },
+       {
+        "titulo": "Dios cubre al ser humano con su provisión",
+        "idea": "Génesis cuenta que Dios hizo ropa para Adán y Eva y que puso una señal para proteger a Caín; esta tradición lo entiende como cuidado de Dios aun después de una falta",
+        "referencias": [
+         "Génesis 3:21",
+         "Génesis 4:15"
+        ],
+        "escena": "una niña inventada presta su polerón a quien se mojó, aunque habían discutido",
+        "pregunta": "¿Qué cuidados de Dios cuentan estos dos versículos?",
+        "objetivos": [
+         5
+        ],
+        "nota": "El programa no indica referencia para este tema; se usan Génesis 3:21 y 4:15."
+       },
+       {
+        "titulo": "La religiosidad egoísta de Caín y la fe de Abel",
+        "idea": "Hebreos dice que Abel ofreció por fe un sacrificio mejor; el programa contrasta esa fe con la religiosidad egoísta de Caín, que en la lección se explica como cumplir sin amor ni confianza",
+        "referencias": [
+         "Génesis 4:3-5",
+         "Hebreos 11:4",
+         "1 Juan 3:11-12"
+        ],
+        "escena": "dos alumnos de un cuento hacen un regalo: uno por cariño y otro solo para ser premiado",
+        "pregunta": "¿En qué se diferencian las actitudes de los dos personajes?",
+        "objetivos": [
+         3,
+         4,
+         7
+        ],
+        "nota": "La religiosidad se trata como una actitud personal, no como juicio sobre otras religiones."
+       },
+       {
+        "titulo": "Abel, un ejemplo de fe",
+        "idea": "Hebreos recuerda a Abel como persona de fe; en esta tradición la fe es confiar en Dios y se nota en lo que se hace",
+        "referencias": [
+         "Hebreos 11:4",
+         "Génesis 4:4"
+        ],
+        "escena": "Gabi prepara con cuidado un dibujo para su curso aunque nadie lo vaya a premiar",
+        "pregunta": "¿Qué hizo Abel que se recuerda como fe?",
+        "objetivos": [
+         4,
+         6
+        ],
+        "nota": "El título del programa llama joven a Abel; el relato no indica su edad."
+       },
+       {
+        "titulo": "Amar a Dios y al prójimo",
+        "idea": "Jesús enseñó a amar a Dios y al prójimo; la primera carta de Juan dice que quien ama a Dios ame también a su hermano, y el egoísmo daña la convivencia",
+        "referencias": [
+         "Mateo 22:37-39",
+         "1 Juan 4:20-21"
+        ],
+        "escena": "en un hogar inventado, dos personajes pelean por un juguete y luego lo comparten",
+        "pregunta": "¿Cómo se muestra el amor al prójimo y cómo se nota el egoísmo?",
+        "objetivos": [
+         8,
+         9
+        ]
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "titulo": "Noé y el gran diluvio: Dios salva a los que confían en él",
+      "semanas": 10,
+      "paginas": "40-42",
+      "tema": "Noé: justicia, misericordia y pacto",
+      "descripcion": "Conocer el relato de Noé y el diluvio, y lo que la tradición evangélica enseña sobre el mal en la sociedad, la justicia y la misericordia de Dios, y su pacto.",
+      "vocabulario": "arca, diluvio, maldad, justicia, misericordia, salvación, pacto, arco iris",
+      "errores": [
+       "creer que una lluvia fuerte de hoy es un castigo",
+       "mezclar el relato con detalles de películas o canciones"
+      ],
+      "objetivos_unidad": [
+       "Conocer la historia de Noé y el diluvio",
+       "Reconocer la maldad que, según el relato, llevó al diluvio",
+       "Relacionar las conductas del relato con las de la sociedad actual",
+       "Reconocer los efectos del mal en la creación y en la relación con Dios, según esta tradición",
+       "Identificar la justicia de Dios en el relato",
+       "Distinguir la misericordia de Dios con quienes confían",
+       "Conocer cómo esta tradición relaciona a Noé y el arca con Jesús",
+       "Reconocer el arco iris como señal del pacto",
+       "Conocer el pacto que esta tradición anuncia para toda la humanidad en Jesucristo"
+      ],
+      "clases": [
+       {
+        "titulo": "La historia de Noé y el diluvio",
+        "idea": "Génesis cuenta que Noé construyó un arca, que su familia y los animales entraron, que llovió cuarenta días, que después salieron y que Dios puso un arco en las nubes como señal",
+        "referencias": [
+         "Génesis 6:13-22",
+         "Génesis 7:1-24",
+         "Génesis 8:1-22",
+         "Génesis 9:8-17"
+        ],
+        "escena": "un grupo ordena seis tarjetas: arca, animales, lluvia, paloma, tierra seca y arco",
+        "pregunta": "¿Cuál es el orden de los hechos del relato?",
+        "objetivos": [
+         1
+        ],
+        "nota": "El programa cita Génesis 6 al 9."
+       },
+       {
+        "titulo": "Dios ve la maldad en tiempos de Noé",
+        "idea": "Génesis cuenta que la maldad de las personas era grande, que Dios se entristeció y que Noé halló gracia ante él",
+        "referencias": [
+         "Génesis 6:1-8"
+        ],
+        "escena": "un cartel con acciones que hieren y acciones que cuidan, sin nombrar personas reales",
+        "pregunta": "¿Qué sintió Dios, según el relato, y qué se dice de Noé?",
+        "objetivos": [
+         2
+        ],
+        "nota": "Se trabajan los versículos 5 a 8; los primeros no se explican por su dificultad."
+       },
+       {
+        "titulo": "Dios ve cómo actuamos hoy",
+        "idea": "Proverbios dice que Dios observa a quienes hacen el mal y el bien; en esta tradición se revisan conductas actuales que dañan o ayudan, sin señalar a nadie",
+        "referencias": [
+         "Proverbios 15:3",
+         "Génesis 6:5"
+        ],
+        "escena": "en un patio inventado, unos dejan fuera a un niño y otros le hacen espacio",
+        "pregunta": "¿Qué acciones dañan hoy la convivencia y cuáles ayudan?",
+        "objetivos": [
+         3
+        ]
+       },
+       {
+        "titulo": "El mal afecta a las personas y a la creación",
+        "idea": "Génesis cuenta que la tierra estaba llena de violencia; esta tradición enseña que el mal daña a las personas, a la naturaleza y la relación con Dios",
+        "referencias": [
+         "Génesis 6:11-13",
+         "Romanos 8:19-22"
+        ],
+        "escena": "una plaza inventada con ramas quebradas, basura y dos personajes que discuten",
+        "pregunta": "¿A quiénes afecta cada acción dañina de la plaza?",
+        "objetivos": [
+         4
+        ],
+        "nota": "No se presentan desastres naturales como castigo ni como culpa de las niñas y niños."
+       },
+       {
+        "titulo": "La justicia de Dios",
+        "idea": "Deuteronomio dice que los caminos de Dios son justos; Génesis cuenta que Noé era un hombre justo en su tiempo",
+        "referencias": [
+         "Deuteronomio 32:4",
+         "Génesis 6:9"
+        ],
+        "escena": "Rocío reparte las fichas para que cada quien reciba lo que corresponde",
+        "pregunta": "¿Qué se dice de Dios y qué se dice de Noé?",
+        "objetivos": [
+         5
+        ]
+       },
+       {
+        "titulo": "La misericordia alcanzó a Noé",
+        "idea": "Génesis cuenta que Noé halló gracia ante Dios y que Dios se acordó de él y de los animales; misericordia es compasión que ayuda",
+        "referencias": [
+         "Génesis 6:8",
+         "Génesis 8:1"
+        ],
+        "escena": "una profesora da otra oportunidad a un alumno que olvidó su tarea y lo ayuda",
+        "pregunta": "¿Cómo se muestra la compasión en el relato y en la sala?",
+        "objetivos": [
+         6
+        ]
+       },
+       {
+        "titulo": "El arca y la salvación",
+        "idea": "Génesis cuenta que Dios indicó a Noé cómo hacer el arca y Noé obedeció; esta tradición ve en el arca una figura de la salvación que ofrece Jesús",
+        "referencias": [
+         "Génesis 6:14-22",
+         "Génesis 7:16",
+         "Hebreos 11:7"
+        ],
+        "escena": "un curso inventado dibuja un arca grande con puerta, pisos y una familia",
+        "pregunta": "¿Qué hizo Noé y qué relación hace esta tradición con Jesús?",
+        "objetivos": [
+         7
+        ]
+       },
+       {
+        "titulo": "El pacto con Noé y el arco iris",
+        "idea": "Génesis cuenta que Dios hizo un pacto con Noé y los seres vivos: no destruir otra vez la tierra con un diluvio, y puso el arco iris como señal",
+        "referencias": [
+         "Génesis 9:8-17"
+        ],
+        "escena": "después de una llovizna, un grupo inventado mira un arco en el cielo y recuerda el relato",
+        "pregunta": "¿Qué promete el pacto y cuál es su señal?",
+        "objetivos": [
+         8
+        ]
+       },
+       {
+        "titulo": "Un pacto para toda la humanidad",
+        "idea": "esta tradición enseña que en Jesús Dios ofrece un pacto nuevo para toda la humanidad y compara sus señales con las del pacto de Noé",
+        "referencias": [
+         "Lucas 22:20",
+         "Juan 3:16",
+         "Hebreos 9:15"
+        ],
+        "escena": "dos columnas en la pizarra: el pacto del arco y el pacto que recuerda la copa",
+        "pregunta": "¿En qué se parecen los dos pactos según esta tradición?",
+        "objetivos": [
+         9
+        ]
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "titulo": "La gran fe de Abraham",
+      "semanas": 10,
+      "paginas": "43-45",
+      "tema": "Abraham camina confiando",
+      "descripcion": "Conocer la vida de Abraham y las promesas que Dios le hizo, según Génesis, y reconocer actitudes de fe como la obediencia, la generosidad y la valentía.",
+      "vocabulario": "promesa, pacto, descendencia, bendición, generosidad, valentía, obediencia, sacerdote",
+      "errores": [
+       "confundir el nombre Abram con el de otra persona, cuando es el mismo Abraham",
+       "creer que tener fe quita todo miedo"
+      ],
+      "objetivos_unidad": [
+       "Conocer la historia de Abraham y por qué se le llama padre de la fe",
+       "Reconocer el llamado a avanzar y apartarse del mal",
+       "Identificar la promesa de bendecir a todas las familias",
+       "Reconocer la incertidumbre del hambre y el cuidado de Dios",
+       "Reconocer cómo la fe ayuda a ser generoso",
+       "Identificar la valentía de Abram para rescatar a Lot",
+       "Describir la fe que se muestra en la obediencia",
+       "Identificar la bendición que Abram recibe de Melquisedec",
+       "Reconocer el pacto sobre la descendencia",
+       "Identificar el cambio de nombre de Abram y Sarai"
+      ],
+      "clases": [
+       {
+        "titulo": "Panorama de la historia de Abraham",
+        "idea": "Génesis cuenta que Abram salió de Ur con su familia, recibió promesas de Dios, tuvo un hijo llamado Isaac y vivió muchos años",
+        "referencias": [
+         "Génesis 11:27-32",
+         "Génesis 12:1-3",
+         "Génesis 21:1-3",
+         "Génesis 25:7-8"
+        ],
+        "escena": "una línea de tiempo de papel con cuatro momentos dibujados",
+        "pregunta": "¿Cuáles son los grandes momentos de la vida de Abraham?",
+        "objetivos": [
+         1
+        ]
+       },
+       {
+        "titulo": "Abram avanza hacia la tierra",
+        "idea": "Génesis cuenta que Dios pidió a Abram dejar su tierra y que él partió con Sarai, su sobrino Lot y sus bienes hacia Canaán",
+        "referencias": [
+         "Génesis 12:1-5"
+        ],
+        "escena": "un grupo marca en un mapa dibujado el camino desde Harán hasta Canaán",
+        "pregunta": "¿Quiénes viajaron con Abram y hacia dónde iban?",
+        "objetivos": [
+         2
+        ],
+        "nota": "El programa llama primo a Lot en la unidad; Génesis 11:27 y 12:5 lo presentan como sobrino de Abram."
+       },
+       {
+        "titulo": "Las promesas del pacto",
+        "idea": "Génesis cuenta que Dios prometió a Abram hacer de él una gran nación, bendecirlo y que en él serían benditas todas las familias de la tierra",
+        "referencias": [
+         "Génesis 12:2-3"
+        ],
+        "escena": "tres sobres con una promesa dibujada en cada uno",
+        "pregunta": "¿Qué prometió Dios a Abram en estos versículos?",
+        "objetivos": [
+         3
+        ]
+       },
+       {
+        "titulo": "Abram en Egipto",
+        "idea": "Génesis cuenta que hubo hambre y Abram fue a Egipto; por miedo pidió a Sarai que dijera que era su hermana, hubo problemas y luego salieron de allí",
+        "referencias": [
+         "Génesis 12:10-20"
+        ],
+        "escena": "Maxi teme un reto y piensa decir algo falso; su amiga le propone contar la verdad",
+        "pregunta": "¿Qué dificultad vivió Abram y qué pasó por su miedo?",
+        "objetivos": [
+         4
+        ],
+        "nota": "La falta de verdad de Abram no se presenta como ejemplo; si hay miedo, se pide ayuda a un adulto."
+       },
+       {
+        "titulo": "La generosidad: Abram y Lot se separan",
+        "idea": "Génesis cuenta que los pastores de Abram y de Lot discutían, que Abram dejó elegir primero a su sobrino y que Dios le renovó la promesa",
+        "referencias": [
+         "Génesis 13:1-18"
+        ],
+        "escena": "dos niñas con muchas piezas se reparten la mesa y una deja elegir primero a la otra",
+        "pregunta": "¿Cómo resolvió Abram el problema con Lot?",
+        "objetivos": [
+         5
+        ]
+       },
+       {
+        "titulo": "La valentía: Abram rescata a Lot",
+        "idea": "Génesis cuenta que unos reyes se llevaron a Lot y que Abram salió con su gente, lo trajo de vuelta junto con sus bienes",
+        "referencias": [
+         "Génesis 14:1-16"
+        ],
+        "escena": "Dina ve que a un compañero lo molestan y busca enseguida a una persona adulta",
+        "pregunta": "¿Qué hizo Abram al saber que se habían llevado a Lot?",
+        "objetivos": [
+         6
+        ],
+        "nota": "La valentía de un niño o niña consiste en pedir ayuda; no en enfrentar peligros."
+       },
+       {
+        "titulo": "Abram, un hombre de fe",
+        "idea": "Génesis dice que Abram creyó a Dios y Hebreos que por fe obedeció y salió sin saber a dónde iba",
+        "referencias": [
+         "Génesis 15:6",
+         "Hebreos 11:8"
+        ],
+        "escena": "un personaje inventado sigue la indicación de su profesora para llegar a la biblioteca nueva",
+        "pregunta": "¿Cómo se mostró la fe de Abram?",
+        "objetivos": [
+         7
+        ]
+       },
+       {
+        "titulo": "Melquisedec, un rey que bendice",
+        "idea": "Génesis cuenta que Melquisedec, rey de Salem y sacerdote del Dios Altísimo, trajo pan y vino, bendijo a Abram y Abram le dio una parte; Hebreos lo compara con Cristo",
+        "referencias": [
+         "Génesis 14:17-20",
+         "Hebreos 7:1-3"
+        ],
+        "escena": "un grupo dibuja una corona, un pan y una copa para contar el encuentro",
+        "pregunta": "¿Quién era Melquisedec y qué hizo?",
+        "objetivos": [
+         8
+        ],
+        "nota": "El programa cita «Génesis 14:17ss»; la comparación con Cristo es de Hebreos 7."
+       },
+       {
+        "titulo": "Como las estrellas del cielo",
+        "idea": "Génesis cuenta que Dios invitó a Abram a mirar las estrellas y le prometió una descendencia así de numerosa, y Abram le creyó",
+        "referencias": [
+         "Génesis 15:1-6"
+        ],
+        "escena": "de noche, un grupo inventado intenta contar puntos de luz en una cartulina",
+        "pregunta": "¿Qué prometió Dios cuando Abram miró las estrellas?",
+        "objetivos": [
+         9
+        ]
+       },
+       {
+        "titulo": "Nombres nuevos",
+        "idea": "Génesis cuenta que Dios cambió el nombre de Abram por Abraham, que significa padre de muchas naciones, y el de Sarai por Sara",
+        "referencias": [
+         "Génesis 17:1-8",
+         "Génesis 17:15-16"
+        ],
+        "escena": "tarjetas que se dan vuelta: de un lado el nombre antiguo y del otro el nuevo",
+        "pregunta": "¿Qué nombres cambió Dios y qué anunció con ello?",
+        "objetivos": [
+         10
+        ],
+        "nota": "El programa cita Génesis 17:1-14; el cambio del nombre de Sara está en 17:15. No se explican los versículos sobre la señal física del pacto."
+       }
+      ]
+     },
+     {
+      "numero": 4,
+      "titulo": "Abraham: la familia que Dios entrega",
+      "semanas": 10,
+      "paginas": "46-48",
+      "tema": "Esperar, confiar y cuidar a la familia",
+      "descripcion": "Conocer los relatos sobre los hijos de Abraham, Lot e Isaac, y lo que la tradición evangélica enseña sobre la fe que espera, obedece y confía, y sobre las promesas cumplidas.",
+      "vocabulario": "paciencia, promesa, confianza, interceder, pureza, guiar, anciano, fe",
+      "errores": [
+       "creer que Dios quiere que alguien haga daño a un niño",
+       "pensar que esperar con paciencia es no hacer nada"
+      ],
+      "objetivos_unidad": [
+       "Comprender que la fe requiere paciencia y entrega",
+       "Reconocer que el nacimiento de Isaac cumple la promesa",
+       "Identificar la prueba de la fe de Abraham y su obediencia",
+       "Reconocer el deseo de Dios de hallar personas justas",
+       "Analizar las acciones de Lot ante las de la ciudad",
+       "Apreciar la dirección de Dios en decisiones difíciles, según el relato",
+       "Reconocer que la fe y la confianza traen alegría",
+       "Reconocer que esta tradición ve cumplidas las promesas en Jesucristo",
+       "Identificar características de la fe de Abraham",
+       "Reconocer la importancia de la fe en la vida creyente"
+      ],
+      "clases": [
+       {
+        "titulo": "Cuando cuesta esperar: nace Ismael",
+        "idea": "Génesis cuenta, y el programa lo presenta como falta de paciencia, que Sarai y Abram buscaron tener un hijo por medio de Agar, quien servía a Sarai; nació Ismael y hubo conflictos, y Dios escuchó a Agar",
+        "referencias": [
+         "Génesis 16:1-16"
+        ],
+        "escena": "Nina quiere sacar la torta antes de tiempo y la receta pide esperar",
+        "pregunta": "¿Qué pasó cuando no quisieron esperar y cómo cuidó Dios a Agar?",
+        "objetivos": [
+         1
+        ],
+        "nota": "Se cuenta sin detalles sobre la forma en que se buscó el hijo; el maltrato a Agar no se justifica."
+       },
+       {
+        "titulo": "Lo que parecía imposible: nace Isaac",
+        "idea": "Génesis cuenta que tres visitantes anunciaron a Abraham un hijo, que Sara se rio, y que más tarde nació Isaac como Dios había dicho",
+        "referencias": [
+         "Génesis 18:1-15",
+         "Génesis 21:1-7"
+        ],
+        "escena": "un grupo prepara agua y pan para recibir con amabilidad a unas visitas inventadas",
+        "pregunta": "¿Qué se anunció a Abraham y Sara y cómo terminó la espera?",
+        "objetivos": [
+         2
+        ]
+       },
+       {
+        "titulo": "La fe de Abraham es probada",
+        "idea": "Génesis cuenta que Dios probó la fe de Abraham pidiéndole ofrecer a Isaac, que un mensajero lo detuvo para que no le hiciera daño y que Dios proveyó un carnero",
+        "referencias": [
+         "Génesis 22:1-18"
+        ],
+        "escena": "tres tarjetas: el camino al monte, la voz que detiene y el carnero",
+        "pregunta": "¿Qué hizo detenerse a Abraham y qué proveyó Dios?",
+        "objetivos": [
+         3
+        ],
+        "nota": "Relato sensible: se subraya que el daño se detiene; ningún niño debe aceptar que le hagan daño. Requiere revisión de especialista antes de usarlo."
+       },
+       {
+        "titulo": "Abraham pide por una ciudad",
+        "idea": "Génesis cuenta que Abraham pidió a Dios no destruir Sodoma si había personas justas, y fue preguntando desde cincuenta hasta diez",
+        "referencias": [
+         "Génesis 18:16-33"
+        ],
+        "escena": "Samu pide a su profesora que no suspenda el recreo a todo el curso porque varios cumplieron",
+        "pregunta": "¿Qué pidió Abraham y hasta qué número llegó?",
+        "objetivos": [
+         4
+        ]
+       },
+       {
+        "titulo": "Lot sale a tiempo",
+        "idea": "Génesis cuenta que dos mensajeros apuraron a Lot y a su familia para salir de la ciudad antes de su destrucción y que Dios se acordó de Abraham",
+        "referencias": [
+         "Génesis 19:15-17",
+         "Génesis 19:29"
+        ],
+        "escena": "suena la alarma de un simulacro y un curso inventado sale en orden siguiendo a su profesora",
+        "pregunta": "¿Qué se pidió a Lot y por qué se cuenta que fue librado?",
+        "objetivos": [
+         5
+        ],
+        "nota": "El programa cita Génesis 19 completo; solo se usan los versículos aptos para la edad. Pureza se trabaja como corazón limpio: decir la verdad y hacer el bien."
+       },
+       {
+        "titulo": "Una esposa para Isaac",
+        "idea": "Génesis cuenta que un servidor de Abraham pidió una señal a Dios, que Rebeca le dio agua a él y a los camellos, y que ella decidió ir",
+        "referencias": [
+         "Génesis 24:1-67"
+        ],
+        "escena": "Lalo no sabe qué taller elegir, pregunta a quien lo cuida y escucha antes de decidir",
+        "pregunta": "¿Qué señal pidió el servidor y qué respondió Rebeca?",
+        "objetivos": [
+         6
+        ]
+       },
+       {
+        "titulo": "Abraham muere en paz",
+        "idea": "Génesis cuenta que Abraham murió anciano, después de una vida larga, que Isaac e Ismael lo sepultaron y que Dios bendijo a Isaac",
+        "referencias": [
+         "Génesis 25:7-11"
+        ],
+        "escena": "un curso inventado arma un álbum con los buenos recuerdos de una persona mayor del cuento",
+        "pregunta": "¿Qué se cuenta del final de la vida de Abraham?",
+        "objetivos": [
+         7
+        ],
+        "nota": "Tema sobre la muerte: tratar con calma y respetar a quien prefiera solo escuchar."
+       },
+       {
+        "titulo": "Promesas que llegan hasta hoy",
+        "idea": "esta tradición enseña que la promesa de bendecir a todas las familias se cumple en Jesús, y Gálatas relaciona a Abraham con quienes creen",
+        "referencias": [
+         "Génesis 12:3",
+         "Gálatas 3:8-9",
+         "Gálatas 3:29"
+        ],
+        "escena": "un hilo de lana une las tarjetas de Abraham, Isaac y Jesús en la pared",
+        "pregunta": "¿Qué promesa une a Abraham con Jesús según esta tradición?",
+        "objetivos": [
+         8
+        ]
+       },
+       {
+        "titulo": "Cómo era la fe de Abraham",
+        "idea": "los textos muestran una fe que sale, espera y confía; Santiago recuerda que Abraham fue llamado amigo de Dios",
+        "referencias": [
+         "Hebreos 11:8-10",
+         "Santiago 2:23"
+        ],
+        "escena": "un grupo arma un rompecabezas con palabras sacadas de los relatos de Abraham",
+        "pregunta": "¿Qué características de la fe de Abraham puedo nombrar y en qué relato?",
+        "objetivos": [
+         9
+        ]
+       },
+       {
+        "titulo": "Qué es la fe y quiénes creyeron",
+        "idea": "Hebreos describe la fe como confianza en lo que se espera y nombra a Abel, Enoc, Noé y Abraham como ejemplos; el programa la presenta como central para quien cree",
+        "referencias": [
+         "Hebreos 11:1-11"
+        ],
+        "escena": "una galería de cuatro retratos dibujados con una acción bajo cada uno",
+        "pregunta": "¿Qué hizo cada persona nombrada en Hebreos 11?",
+        "objetivos": [
+         10
+        ],
+        "nota": "El programa cita Hebreos 11:1-10 y pide ejemplos de hombres y mujeres; se suma el versículo 11, que nombra a Sara."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "3-basico": {
+   "CAT": {
+    "semanas": 38,
+    "unidades": [
+     {
+      "numero": 1,
+      "titulo": "Cada persona es única y puede complementarse con otras haciendo el bien",
+      "oa": [
+       4,
+       5
+      ],
+      "oaa": [
+       1
+      ],
+      "paginas": "85-88"
+     },
+     {
+      "numero": 2,
+      "titulo": "Dios enseña a vivir las relaciones de un modo que ayuda a crecer a todos",
+      "oa": [
+       3,
+       2
+      ],
+      "oaa": [
+       3
+      ],
+      "paginas": "88-91"
+     },
+     {
+      "numero": 3,
+      "titulo": "Jesús vino al mundo a mostrar el amor de Dios por cada persona",
+      "oa": [
+       6,
+       5
+      ],
+      "oaa": [
+       6
+      ],
+      "paginas": "91-95"
+     },
+     {
+      "numero": 4,
+      "titulo": "Jesús invita a comprometerse en el cuidado de los demás y de la naturaleza",
+      "oa": [
+       1,
+       3
+      ],
+      "oaa": [
+       3
+      ],
+      "paginas": "95-98"
+     }
+    ],
+    "objetivos": [
+     {
+      "numero": 4,
+      "tema": "Personas distintas con responsabilidades",
+      "descripcion": "Reconocer que las personas son diversas en su cuerpo, sus emociones, sus ideas y su conducta, y que cada una tiene responsabilidades que ayudan a crecer a ella y a su grupo.",
+      "vocabulario": "diversidad, único, don, talento, responsabilidad, consecuencia, complementarse, escuchar",
+      "errores": [
+       "creer que ser distinto es valer menos",
+       "pensar que lo que una persona hace no afecta a las demás"
+      ],
+      "clases": [
+       {
+        "titulo": "Cada persona es única",
+        "idea": "las personas se diferencian en su cuerpo, sus emociones, sus ideas y su manera de actuar; el Salmo 139 expresa que Dios conoce a cada una y la formó, y en esta tradición cada persona es única",
+        "referencias": [
+         "Salmo 139,1-4",
+         "Salmo 139,13-14"
+        ],
+        "escena": "en un taller inventado, Amaro, Rocío y Julián responden de tres maneras distintas ante un rompecabezas difícil",
+        "pregunta": "¿En qué se diferencian las tres personas y qué puede aportar cada una?"
+       },
+       {
+        "titulo": "El relato de los talentos",
+        "idea": "Jesús contó que un hombre repartió talentos, que eran dinero, según la capacidad de tres servidores; dos los hicieron rendir y el tercero, por miedo, escondió el suyo; el programa usa el relato para hablar de poner en juego lo recibido",
+        "referencias": [
+         "Mateo 25,14-30"
+        ],
+        "escena": "un grupo representa el relato con ocho fichas repartidas en tres montones de cinco, dos y una",
+        "pregunta": "¿Qué hizo cada servidor con lo que recibió?",
+        "nota": "En el relato el talento es una medida de dinero; el sentido de capacidad es una lectura posterior. El final severo (Mt 25,30) no se narra."
+       },
+       {
+        "titulo": "Palabras para entender: diversidad, don y responsabilidad",
+        "idea": "Pablo compara a la comunidad con un cuerpo de muchos miembros con funciones distintas, y nombra dones diferentes, como servir, enseñar, animar y compartir",
+        "referencias": [
+         "Romanos 12,4-8"
+        ],
+        "escena": "una maestra arma en la pizarra la silueta de un cuerpo y anota una tarea distinta en cada parte",
+        "pregunta": "¿Por qué un grupo necesita capacidades distintas?"
+       },
+       {
+        "titulo": "Soy responsable en lo pequeño",
+        "idea": "Jesús enseñó que quien es fiel en lo muy poco también lo es en lo mucho; cumplir tareas pequeñas tiene consecuencias para uno mismo y para el grupo",
+        "referencias": [
+         "Lucas 16,10"
+        ],
+        "escena": "en un curso inventado, Florencia olvida regar el almácigo y Gaspar cumple su turno de repartir los cuadernos",
+        "pregunta": "¿Qué consecuencia tiene cumplir o no cumplir una tarea?"
+       },
+       {
+        "titulo": "Escuchar antes de responder",
+        "idea": "la carta de Santiago aconseja escuchar con prontitud y no apurarse a hablar ni a enojarse; eso ayuda a conversar entre personas que piensan distinto",
+        "referencias": [
+         "Santiago 1,19"
+        ],
+        "escena": "dos compañeros inventados no están de acuerdo sobre cómo decorar la sala y una tercera propone turnos para hablar",
+        "pregunta": "¿Cómo se conversa con respeto cuando las ideas son distintas?"
+       },
+       {
+        "titulo": "Repasamos la diversidad y la responsabilidad",
+        "idea": "repasar que cada persona es única, el relato de los talentos, la imagen del cuerpo, la fidelidad en lo pequeño y la escucha",
+        "referencias": [
+         "Salmo 139,13-14",
+         "Mateo 25,14-30",
+         "Romanos 12,4-8",
+         "Lucas 16,10",
+         "Santiago 1,19"
+        ],
+        "escena": "el curso inventado arma un mural donde cada tarjeta muestra una capacidad y una tarea",
+        "pregunta": "¿Cómo se complementan las personas del mural?"
+       }
+      ]
+     },
+     {
+      "numero": 5,
+      "tema": "El amor de Dios en la vida diaria, la hermandad y la amistad",
+      "descripcion": "Dar ejemplos de acciones cotidianas de bien en las que, según la tradición católica, se hace presente el amor de Dios, y que invitan a tratarse como hermanos y amigos.",
+      "vocabulario": "bien, mal, amor, amistad, hermandad, pacto, imitar, inclusión",
+      "errores": [
+       "creer que ser amigo es apoyar también una mala acción",
+       "pensar que la bondad es solo para las personas del propio grupo"
+      ],
+      "clases": [
+       {
+        "titulo": "Acciones de bien que vale la pena imitar",
+        "idea": "en la escuela y en la casa hay acciones de bien que se pueden imitar; Pablo pide un amor sincero, apartarse del mal, aferrarse al bien y quererse como hermanos",
+        "referencias": [
+         "Romanos 12,9-10"
+        ],
+        "escena": "en una jornada inventada, Ignacia presta sus tijeras, Bastián corrige sin burlarse y otro niño esconde una mochila",
+        "pregunta": "¿Qué acciones conviene imitar y por qué?"
+       },
+       {
+        "titulo": "El relato: Jonatán, amigo de David",
+        "idea": "el primer libro de Samuel cuenta que Jonatán quiso a David como a sí mismo, hizo un pacto con él y le regaló su manto y otras cosas; más tarde, en un momento difícil, fue a verlo y lo animó",
+        "referencias": [
+         "1 Samuel 18,1-4",
+         "1 Samuel 23,16-18"
+        ],
+        "escena": "dos estudiantes representan el relato con una capa de tela y un camino dibujado",
+        "pregunta": "¿Qué hizo Jonatán para mostrar su amistad?"
+       },
+       {
+        "titulo": "Palabras para entender: amor, amistad y hermandad",
+        "idea": "la primera carta de Juan invita a amarse unos a otros porque, según ella, el amor viene de Dios; en esta tradición ese amor se muestra en la amistad y la hermandad",
+        "referencias": [
+         "1 Juan 4,7-12"
+        ],
+        "escena": "un curso inventado clasifica tarjetas con las palabras amor, amistad y hermandad junto a acciones",
+        "pregunta": "¿Qué acción muestra cada una de las tres palabras?"
+       },
+       {
+        "titulo": "Distinguir el bien del mal",
+        "idea": "Pablo aconseja examinarlo todo, quedarse con lo bueno y apartarse de lo malo; pensar en las consecuencias ayuda a decidir ante un problema",
+        "referencias": [
+         "1 Tesalonicenses 5,21-22"
+        ],
+        "escena": "Maite encuentra una colación que no es suya y un compañero le propone quedársela entre los dos",
+        "pregunta": "¿Qué decisión hace bien a todos y qué consecuencias tiene?"
+       },
+       {
+        "titulo": "La bondad llega a todas las personas",
+        "idea": "Jesús enseñó que el Padre hace salir el sol sobre malos y buenos y envía la lluvia sobre justos e injustos; en esta tradición eso invita a tratar con bondad sin distinciones",
+        "referencias": [
+         "Mateo 5,43-48"
+        ],
+        "escena": "a un curso inventado llega una alumna de otro país con costumbres y creencias distintas",
+        "pregunta": "¿Cómo puede el curso recibirla con bondad y respetar lo que ella cree?"
+       },
+       {
+        "titulo": "Repasamos el amor, la amistad y la hermandad",
+        "idea": "repasar las acciones de bien, la amistad de Jonatán y David, el amor según la carta de Juan, el discernimiento y la bondad sin distinciones",
+        "referencias": [
+         "Romanos 12,9-10",
+         "1 Samuel 18,1-4",
+         "1 Juan 4,7",
+         "1 Tesalonicenses 5,21-22",
+         "Mateo 5,45"
+        ],
+        "escena": "el curso inventado hace un diario mural con noticias inventadas de personas que hacen el bien",
+        "pregunta": "¿Qué noticia muestra amistad y cuál hermandad?"
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "tema": "Crecer en relación con Dios y con los demás",
+      "descripcion": "Explicar de qué manera, en la tradición católica, la cercanía con Dios y la práctica de lo que enseña ayudan a madurar como persona, en los grupos y en la familia.",
+      "vocabulario": "crecer, relación, pertenencia, enseñanza, caridad, perdón, fraternidad, libertad religiosa",
+      "errores": [
+       "creer que crecer es solo ser más alto",
+       "pensar que para convivir todos deben creer lo mismo"
+      ],
+      "clases": [
+       {
+        "titulo": "Crecemos junto a otras personas",
+        "idea": "las personas pertenecen a grupos, como la familia, el curso o un equipo, con señales y costumbres que las unen, y en ellos aprenden; el Salmo 133 celebra que los hermanos vivan unidos",
+        "referencias": [
+         "Salmo 133,1"
+        ],
+        "escena": "en un barrio inventado, Renata está en un coro, usa un pañuelo verde y cuida las partituras",
+        "pregunta": "¿Qué señales muestran que Renata pertenece al grupo y qué aprende allí?"
+       },
+       {
+        "titulo": "El relato: Jesús a los doce años",
+        "idea": "Lucas cuenta que Jesús, a los doce años, fue a Jerusalén, se quedó en el templo escuchando y preguntando a los maestros, volvió a Nazaret con sus padres y crecía en sabiduría, estatura y gracia",
+        "referencias": [
+         "Lucas 2,41-52"
+        ],
+        "escena": "un grupo ordena cuatro viñetas del viaje: la subida, la búsqueda, el encuentro y el regreso",
+        "pregunta": "¿Qué ocurrió en cada momento del viaje?"
+       },
+       {
+        "titulo": "Palabras para entender: caridad, perdón y fraternidad",
+        "idea": "la carta a los Colosenses pide compasión, bondad, humildad, paciencia, perdón y, sobre todo, amor, además de paz y gratitud",
+        "referencias": [
+         "Colosenses 3,12-15"
+        ],
+        "escena": "una maestra pone en un perchero inventado una prenda de papel por cada actitud",
+        "pregunta": "¿Qué actitud ayuda en cada problema de convivencia?"
+       },
+       {
+        "titulo": "Escuchar la enseñanza y vivirla",
+        "idea": "Jesús comparó a quien escucha sus palabras y las pone en práctica con un hombre prudente que construyó su casa sobre roca, y a quien no las practica con uno que la hizo sobre arena",
+        "referencias": [
+         "Mateo 7,24-27"
+        ],
+        "escena": "Emilio escucha en clase que conviene perdonar y luego un compañero le pide disculpas",
+        "pregunta": "¿Qué haría quien, además de escuchar, pone en práctica?"
+       },
+       {
+        "titulo": "Explicar lo que se cree, con respeto",
+        "idea": "la primera carta de Pedro pide a los creyentes dar razón de su esperanza con suavidad y respeto; cada persona es libre de creer y de preguntar",
+        "referencias": [
+         "1 Pedro 3,15-16"
+        ],
+        "escena": "en una ronda inventada, Amanda explica por qué celebra una fiesta y Vicente dice que en su cuento no la celebran",
+        "pregunta": "¿Cómo se explica y se pregunta sin imponer ni burlarse?",
+        "nota": "La libertad religiosa viene del propósito de la unidad 2 del programa; el pasaje solo sostiene explicar con suavidad y respeto."
+       },
+       {
+        "titulo": "Repasamos cómo crecemos",
+        "idea": "repasar los grupos, el relato de Jesús a los doce años, las actitudes de Colosenses, la casa sobre roca y el diálogo respetuoso",
+        "referencias": [
+         "Salmo 133,1",
+         "Lucas 2,52",
+         "Colosenses 3,12-14",
+         "Mateo 7,24-27",
+         "1 Pedro 3,15-16"
+        ],
+        "escena": "el curso inventado dibuja un árbol con tres ramas: crecer como persona, en grupos y en la familia",
+        "pregunta": "¿Qué ejemplo corresponde a cada rama del árbol?"
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "tema": "Actitudes que ayudan a crecer a uno mismo y a los demás",
+      "descripcion": "Describir y analizar, con pasajes del Nuevo Testamento, acciones y actitudes que ayudan a crecer a quien las vive y a los demás, y que fortalecen la comunidad.",
+      "vocabulario": "actitud, prójimo, compasión, comunidad, compartir, solidaridad, reconciliación, verdad",
+      "errores": [
+       "creer que basta con sentir pena sin hacer nada seguro por ayudar",
+       "pensar que reconciliarse es aguantar un daño en silencio"
+      ],
+      "clases": [
+       {
+        "titulo": "Actitudes que ayudan y actitudes que frenan",
+        "idea": "Jesús enseñó a tratar a los demás como uno quiere ser tratado; algunas actitudes ayudan a aprender y convivir y otras lo dificultan",
+        "referencias": [
+         "Mateo 7,12"
+        ],
+        "escena": "en un equipo inventado, Isidora anima, Lucas acapara el balón y Matilde explica las reglas al que llegó tarde",
+        "pregunta": "¿Qué actitudes ayudan al equipo y cuáles lo frenan?"
+       },
+       {
+        "titulo": "El relato del buen samaritano",
+        "idea": "Jesús contó que un hombre quedó herido en el camino; un sacerdote y un levita pasaron de largo, y un samaritano se compadeció, lo curó, lo llevó a una posada y pagó por su cuidado",
+        "referencias": [
+         "Lucas 10,25-37"
+        ],
+        "escena": "un curso representa el relato con un camino de papel, tres viajeros y una posada de cartón",
+        "pregunta": "¿Qué hizo cada viajero al ver al hombre herido?"
+       },
+       {
+        "titulo": "Palabras para entender: comunidad, compartir y solidaridad",
+        "idea": "los Hechos de los Apóstoles cuentan que los primeros cristianos escuchaban la enseñanza, se reunían, partían el pan, oraban, compartían sus bienes con quien necesitaba y vivían con alegría",
+        "referencias": [
+         "Hechos 2,42-47"
+        ],
+        "escena": "una maestra ordena en la pizarra tarjetas con las acciones de aquella comunidad",
+        "pregunta": "¿Qué acciones muestran que compartían entre ellos?"
+       },
+       {
+        "titulo": "Resolver juntos una necesidad",
+        "idea": "los Hechos cuentan que las viudas de un grupo quedaban desatendidas en el reparto diario; los apóstoles pidieron a la comunidad elegir siete hombres para encargarse",
+        "referencias": [
+         "Hechos 6,1-6"
+        ],
+        "escena": "en un curso inventado, algunos niños nunca alcanzan material en el taller y el curso busca una solución",
+        "pregunta": "¿Cuál fue el problema y cómo lo resolvió la comunidad?"
+       },
+       {
+        "titulo": "Conversar para reconciliarse",
+        "idea": "Jesús enseñó que, si un hermano falla contra alguien, se le hable primero a solas; decir la verdad con respeto abre un camino de reconciliación, y ante un daño se pide ayuda a un adulto",
+        "referencias": [
+         "Mateo 18,15"
+        ],
+        "escena": "Clemente rompió sin querer la maqueta de Antonia y todavía no han conversado",
+        "pregunta": "¿Qué pueden decirse para arreglar el problema con verdad y respeto?"
+       },
+       {
+        "titulo": "Repasamos las actitudes que hacen crecer",
+        "idea": "repasar el trato a los demás, el relato del samaritano, la primera comunidad, el reparto a las viudas y la conversación para reconciliarse",
+        "referencias": [
+         "Mateo 7,12",
+         "Lucas 10,30-37",
+         "Hechos 2,44-47",
+         "Hechos 6,1-6",
+         "Mateo 18,15"
+        ],
+        "escena": "el curso inventado construye una escalera de papel con una actitud en cada peldaño",
+        "pregunta": "¿Qué actitud pondrías en un peldaño y a quién ayuda?"
+       }
+      ]
+     },
+     {
+      "numero": 6,
+      "tema": "Gestos y enseñanzas de Jesús sobre el amor de Dios",
+      "descripcion": "Destacar, en pasajes del Nuevo Testamento, gestos, relatos y enseñanzas con los que Jesús muestra, según la tradición católica, el amor de Dios por todas las personas.",
+      "vocabulario": "parábola, milagro, sanar, agradecer, mandamiento, alegría, acoger, prójimo",
+      "errores": [
+       "creer que un relato de sanación reemplaza la atención de salud",
+       "pensar que el amor del que habla el programa excluye a quien se equivoca"
+      ],
+      "clases": [
+       {
+        "titulo": "Gestos que hacen sentir querida a una persona",
+        "idea": "los gestos de acogida hacen que alguien se sienta querido; Marcos cuenta que Jesús recibió a los niños que otros querían apartar, los abrazó y los bendijo",
+        "referencias": [
+         "Marcos 10,13-16"
+        ],
+        "escena": "en una biblioteca inventada, la encargada saluda por su nombre a cada niño y hace un lugar al que llega último",
+        "pregunta": "¿Qué gestos de la escena hacen sentir acogida a una persona?"
+       },
+       {
+        "titulo": "El relato de los diez leprosos",
+        "idea": "Lucas cuenta que diez hombres con una enfermedad de la piel pidieron compasión a Jesús; él los envió a presentarse a los sacerdotes, quedaron sanos en el camino y solo uno, samaritano, volvió a agradecer",
+        "referencias": [
+         "Lucas 17,11-19"
+        ],
+        "escena": "un grupo representa el relato con diez fichas que avanzan por un camino y una que regresa",
+        "pregunta": "¿Qué hizo el hombre que regresó?",
+        "nota": "Un relato de sanación no reemplaza la atención de salud. La palabra lepra de la Biblia incluye varias afecciones de la piel."
+       },
+       {
+        "titulo": "Palabras para entender: parábola, alegría y perdón",
+        "idea": "Jesús contó la parábola de un pastor que deja noventa y nueve ovejas para buscar la perdida, la carga feliz sobre los hombros y celebra; la une a la alegría del cielo por quien cambia",
+        "referencias": [
+         "Lucas 15,3-7"
+        ],
+        "escena": "una maestra cuenta la parábola con cien puntos dibujados y uno de otro color",
+        "pregunta": "¿Qué hace el pastor antes y después de encontrar la oveja?"
+       },
+       {
+        "titulo": "El mandamiento del amor en casos concretos",
+        "idea": "Marcos cuenta que Jesús señaló como mandamientos mayores amar a Dios con todo el ser y amar al prójimo como a uno mismo",
+        "referencias": [
+         "Marcos 12,28-31"
+        ],
+        "escena": "en un curso inventado, a un niño se le cae la bandeja y otros miran sin saber qué hacer",
+        "pregunta": "¿Qué acción concreta expresa el amor al prójimo en este caso?"
+       },
+       {
+        "titulo": "Jesús se sienta a la mesa con quienes otros apartan",
+        "idea": "Lucas cuenta que Jesús llamó a Leví, un cobrador de impuestos, y comió en su casa; algunos criticaron y Jesús respondió que quienes necesitan médico son los enfermos y que venía a llamar a los pecadores",
+        "referencias": [
+         "Lucas 5,27-32"
+        ],
+        "escena": "dos estudiantes inventados opinan distinto sobre invitar al juego a quien ayer hizo trampa",
+        "pregunta": "¿Qué razones da cada uno y cómo se responde sin una respuesta apurada?"
+       },
+       {
+        "titulo": "Repasamos cómo Jesús muestra el amor de Dios",
+        "idea": "repasar la acogida a los niños, los diez leprosos, la oveja perdida, el mandamiento del amor y la comida en casa de Leví",
+        "referencias": [
+         "Marcos 10,13-16",
+         "Lucas 17,11-19",
+         "Lucas 15,3-7",
+         "Marcos 12,28-31",
+         "Lucas 5,27-32"
+        ],
+        "escena": "el curso inventado hace un libro de cinco páginas con un gesto de Jesús en cada una",
+        "pregunta": "¿Qué gesto puedo explicar y en qué texto aparece?"
+       }
+      ]
+     },
+     {
+      "numero": 1,
+      "tema": "Compromiso con el cuidado de la naturaleza",
+      "descripcion": "Dar razones, apoyadas en pasajes bíblicos como los lee la tradición católica y en hechos observables, para comprometerse con el cuidado de la naturaleza e idear campañas sencillas y seguras.",
+      "vocabulario": "ecología, compromiso, argumento, casa común, residuo, recurso, campaña, biodiversidad",
+      "errores": [
+       "creer que una campaña es solo pegar un afiche sin una acción",
+       "pensar que cuidar la naturaleza no tiene relación con las personas"
+      ],
+      "clases": [
+       {
+        "titulo": "Observamos un lugar y sus necesidades",
+        "idea": "observar el agua, las plantas, los animales y los residuos permite reconocer necesidades de un lugar; el Salmo 104 describe aguas que dan de beber a los animales y hierba que los alimenta",
+        "referencias": [
+         "Salmo 104,10-14"
+        ],
+        "escena": "el registro de un patio inventado muestra una llave que gotea, dos nidos y envoltorios junto a un árbol",
+        "pregunta": "¿Qué necesidades tiene el patio y a quiénes afectan?"
+       },
+       {
+        "titulo": "El relato del huerto que hay que cuidar",
+        "idea": "Génesis cuenta que Dios plantó un huerto en Edén, hizo brotar árboles, puso allí agua que lo regaba y dejó al ser humano en él para cultivarlo y cuidarlo",
+        "referencias": [
+         "Génesis 2,8-15"
+        ],
+        "escena": "un grupo arma una maqueta del huerto con árboles de papel, un río azul y una figura con regadera",
+        "pregunta": "¿Qué tarea recibe el ser humano en el relato?"
+       },
+       {
+        "titulo": "Palabras para entender: compromiso, argumento y casa común",
+        "idea": "según el programa, los relatos de la creación confían a las personas una responsabilidad sobre los seres vivos y su ambiente; la carta Laudato si’ del papa Francisco llama casa común a la Tierra",
+        "referencias": [
+         "Génesis 1,28-31",
+         "Génesis 2,15"
+        ],
+        "escena": "Josefa quiere explicar con dos razones por qué su curso debe separar el papel",
+        "pregunta": "¿Cuál es su compromiso y con qué argumento lo defiende?",
+        "nota": "Génesis 1,28 habla de dominar la tierra; la tradición católica actual lo lee junto a Génesis 2,15 como cuidado y no como abuso (Laudato si’, 67)."
+       },
+       {
+        "titulo": "Preparamos una campaña en la escuela",
+        "idea": "una campaña útil nombra un problema, propone una acción segura, reparte tareas y se puede comprobar; el argumento bíblico del programa es la tarea de cultivar y cuidar",
+        "referencias": [
+         "Génesis 2,15"
+        ],
+        "escena": "un curso inventado cuenta hojas a medio usar en la basura durante una semana y prepara un plan",
+        "pregunta": "¿Qué partes necesita la campaña para que se pueda cumplir?"
+       },
+       {
+        "titulo": "Muchas razones para cuidar juntos",
+        "idea": "Jesús invitó a mirar las aves del cielo, alimentadas por el Padre, y la belleza de los lirios del campo; para los creyentes es una razón para cuidar, y otras personas tienen otras razones",
+        "referencias": [
+         "Mateo 6,26-29"
+        ],
+        "escena": "en una junta de vecinos inventada, una persona habla de la creación y otra de la salud del barrio",
+        "pregunta": "¿Qué tienen en común sus propuestas aunque sus razones difieran?"
+       },
+       {
+        "titulo": "Repasamos el compromiso ecológico",
+        "idea": "repasar las necesidades de un lugar, el huerto confiado al ser humano, los argumentos, la campaña y las distintas razones para cuidar",
+        "referencias": [
+         "Salmo 104,10-14",
+         "Génesis 2,8-15",
+         "Mateo 6,26-29"
+        ],
+        "escena": "el curso inventado presenta su campaña con un afiche, un argumento y un registro de avance",
+        "pregunta": "¿Qué razón y qué acción puedo explicar de la campaña?"
+       }
+      ]
+     }
+    ]
+   },
+   "EVA": {
+    "semanas": 40,
+    "unidades": [
+     {
+      "numero": 0,
+      "titulo": "Últimos momentos de la vida terrenal de Jesús",
+      "semanas": 3,
+      "paginas": "50-52",
+      "tema": "Jerusalén, la cena, la cruz y la resurrección",
+      "descripcion": "Conocer, según los evangelios, la llegada de Jesús a Jerusalén, la cena con sus discípulos, su arresto, su muerte y su resurrección, y lo que esta tradición enseña sobre su amor.",
+      "vocabulario": "Jerusalén, hosanna, manto, discípulo, Pascua, pacto, cruz, resurrección",
+      "errores": [
+       "mezclar el orden de la entrada, la cena, la cruz y la resurrección",
+       "creer que contar el relato exige describir dolor"
+      ],
+      "objetivos_unidad": [
+       "Reconocer por qué importa en el relato la llegada de Jesús a Jerusalén",
+       "Identificar momentos principales de la cena de Jesús con sus discípulos",
+       "Comprender cómo los evangelios cuentan su arresto, su muerte y su resurrección"
+      ],
+      "clases": [
+       {
+        "titulo": "Jesús es aclamado como rey en Jerusalén",
+        "idea": "los evangelios cuentan que Jesús entró en Jerusalén montado en un burrito, que la gente puso mantos y ramas en el camino y lo aclamó como el rey que viene de parte de Dios",
+        "referencias": [
+         "Mateo 21:1-11",
+         "Marcos 11:1-11",
+         "Lucas 19:28-40"
+        ],
+        "escena": "un grupo inventado arma un camino de papel con mantos y ramas recortadas",
+        "pregunta": "¿Cómo recibió la gente a Jesús y qué gritaba?",
+        "objetivos": [
+         1
+        ],
+        "nota": "El programa cita «Lucas 19»; se acota a 19:28-40. Las ramas las cuentan Mateo y Marcos; Lucas solo menciona mantos."
+       },
+       {
+        "titulo": "La noche de la Última Cena",
+        "idea": "los evangelios cuentan que Jesús celebró la Pascua con sus discípulos, les dio pan y una copa, habló de su entrega y de un pacto, y pidió recordarlo",
+        "referencias": [
+         "Lucas 22:7-20",
+         "Mateo 26:26-28",
+         "Marcos 14:22-24"
+        ],
+        "escena": "cuatro tarjetas de un curso inventado: una sala, una mesa, un pan y una copa",
+        "pregunta": "¿Qué compartió Jesús esa noche y qué pidió hacer?",
+        "objetivos": [
+         2
+        ],
+        "nota": "El programa cita Lucas 22:1-9, que narra el plan contra Jesús y los preparativos; la cena está en 22:14-20."
+       },
+       {
+        "titulo": "Jesús es tomado prisionero, muere y resucita",
+        "idea": "los evangelios cuentan que Jesús fue apresado en un huerto, que murió en una cruz y que al tercer día resucitó; esta tradición enseña que dio su vida por amor",
+        "referencias": [
+         "Marcos 14:43-52",
+         "Juan 18:1-19",
+         "Lucas 23:44-46",
+         "Lucas 24:1-7",
+         "Lucas 24:46",
+         "Juan 15:13"
+        ],
+        "escena": "tres tarjetas sin imágenes de dolor: un huerto, una cruz y una tumba abierta",
+        "pregunta": "¿En qué orden ocurren los hechos y qué enseña esta tradición sobre ellos?",
+        "objetivos": [
+         3
+        ],
+        "nota": "El programa cita «Lucas 29:46», que no existe (Lucas tiene 24 capítulos); se usan Lucas 23:46 y 24:46. Se cuenta sin detalles de dolor."
+       }
+      ]
+     },
+     {
+      "numero": 1,
+      "titulo": "Dios actúa a través de las personas",
+      "semanas": 7,
+      "paginas": "53-54",
+      "tema": "Isaac, Jacob y Esaú: misericordia, cambios y bendición",
+      "descripcion": "Conocer la historia de Isaac y de sus hijos según Génesis y lo que la tradición evangélica enseña sobre la misericordia, la disciplina y la bendición de Dios.",
+      "vocabulario": "mellizos, pozo, misericordia, carácter, reconciliación, disciplina, bendición, promesa",
+      "errores": [
+       "confundir a Jacob con Esaú",
+       "creer que una dificultad de hoy es un castigo"
+      ],
+      "objetivos_unidad": [
+       "Conocer la historia de Isaac y su familia",
+       "Reconocer qué es la misericordia de Dios según los textos",
+       "Observar qué situaciones llevaron a cambios en Jacob y en Esaú",
+       "Comprender lo que esta tradición llama disciplina de Dios",
+       "Descubrir el sentido de la bendición de Dios",
+       "Reconocer, según el relato, el cuidado de Dios en el regreso de Jacob"
+      ],
+      "clases": [
+       {
+        "titulo": "La historia de Isaac y su familia",
+        "idea": "Génesis cuenta que Isaac y Rebeca tuvieron mellizos, Esaú y Jacob, que Dios prometió estar con Isaac y que él buscó la paz cuando le disputaron los pozos",
+        "referencias": [
+         "Génesis 25:19-28",
+         "Génesis 26:1-6",
+         "Génesis 26:12-31",
+         "Génesis 35:27-29"
+        ],
+        "escena": "un árbol de papel con cuatro nombres: Isaac, Rebeca, Esaú y Jacob",
+        "pregunta": "¿Quiénes formaban la familia de Isaac y cómo actuó él ante el conflicto de los pozos?",
+        "objetivos": [
+         1
+        ],
+        "nota": "El programa cita Génesis 26 al 36; el nacimiento de los mellizos está en el capítulo 25. No se trata Génesis 26:7-11."
+       },
+       {
+        "titulo": "La misericordia de Dios",
+        "idea": "la Biblia habla de la misericordia de Dios, que esta tradición explica como compasión que ayuda; los textos la piden, la agradecen y se alegran en ella",
+        "referencias": [
+         "Deuteronomio 5:10",
+         "Salmo 25:6",
+         "Salmo 31:7",
+         "Génesis 32:9-10"
+        ],
+        "escena": "en un cuento, Elisa ayuda a un compañero que está triste aunque no se lo pida",
+        "pregunta": "¿Qué es la misericordia y cómo aparece en estos textos?",
+        "objetivos": [
+         2
+        ]
+       },
+       {
+        "titulo": "Dios trata con el carácter de Jacob y Esaú",
+        "idea": "Génesis cuenta que Esaú estuvo muy enojado con Jacob y que años después corrió a abrazarlo; Jacob volvió con humildad y ambos sepultaron juntos a su padre",
+        "referencias": [
+         "Génesis 27:35-36",
+         "Génesis 27:41-45",
+         "Génesis 32:3-12",
+         "Génesis 33:1-11",
+         "Génesis 35:29"
+        ],
+        "escena": "dos tarjetas por hermano: cómo actuaba antes y cómo actúa al reencontrarse",
+        "pregunta": "¿Qué cambió entre la huida de Jacob y el abrazo de los hermanos?",
+        "objetivos": [
+         3,
+         6
+        ],
+        "nota": "Los textos no dicen con esas palabras que Dios cambió su carácter: es la lectura del programa. El perdón no obliga a volver con quien hace daño."
+       },
+       {
+        "titulo": "Jacob aprende bajo la disciplina de Dios",
+        "idea": "Génesis cuenta que Jacob, que antes había engañado, trabajó muchos años lejos de su casa y fue engañado por Labán; el programa ve allí una disciplina de Dios, una enseñanza para cambiar",
+        "referencias": [
+         "Génesis 27:41-45",
+         "Génesis 29:15-28",
+         "Génesis 31:38-42",
+         "Hebreos 12:11"
+        ],
+        "escena": "una línea de tiempo inventada con los años de trabajo de Jacob",
+        "pregunta": "¿Qué dificultades vivió Jacob lejos de su casa y cómo las entiende el programa?",
+        "objetivos": [
+         4
+        ],
+        "nota": "El programa cita Génesis 29 y 30; solo se usa el trabajo y el engaño de Labán, sin los matrimonios ni los hijos. Hebreos 12:11 sostiene la idea de disciplina que enseña."
+       },
+       {
+        "titulo": "Dios concede bendiciones a Jacob",
+        "idea": "Génesis cuenta que Dios prometió acompañar a Jacob, que en su regreso lo bendijo y le dio el nombre Israel, y que ya anciano Jacob bendijo a sus nietos",
+        "referencias": [
+         "Génesis 28:10-15",
+         "Génesis 32:24-30",
+         "Génesis 35:9-12",
+         "Génesis 48:11-16",
+         "Deuteronomio 28:3-6"
+        ],
+        "escena": "cinco sobres dibujados, cada uno con un momento de bendición",
+        "pregunta": "¿Qué bendiciones recibió Jacob y qué hizo con ellas?",
+        "objetivos": [
+         5,
+         6
+        ],
+        "nota": "El programa cita además Génesis 31:54-55 y 48:17-20. Deuteronomio 28:3-6 son bendiciones dirigidas a Israel, no a Jacob."
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "titulo": "La soberanía de Dios en el pueblo de Israel",
+      "semanas": 10,
+      "paginas": "55-57",
+      "tema": "José: familia, dificultades, perdón y propósito",
+      "descripcion": "Conocer la historia de José y su familia según Génesis y lo que la tradición evangélica enseña sobre la soberanía, la justicia y el propósito de Dios.",
+      "vocabulario": "túnica, sueño, envidia, soberanía, cárcel, reconciliación, justicia, propósito",
+      "errores": [
+       "pensar que Dios aprueba el daño que los hermanos hicieron",
+       "creer que perdonar obliga a callar un daño"
+      ],
+      "objetivos_unidad": [
+       "Conocer la historia de José y su familia",
+       "Identificar las diferencias que Jacob hacía entre sus hijos",
+       "Identificar por qué los hermanos vendieron a José",
+       "Reconocer lo que José vivió al llegar vendido a Egipto",
+       "Distinguir elementos de la soberanía de Dios según esta tradición",
+       "Comprender que, según el relato, Dios acompaña en lo difícil",
+       "Descubrir cómo se restaura la relación entre José y sus hermanos",
+       "Reconocer la justicia de Dios con José según esta tradición",
+       "Descubrir cómo, según el relato, Dios guía su propósito para el pueblo",
+       "Identificar la importancia de José para Israel",
+       "Conocer por qué la familia de Israel se trasladó a Egipto"
+      ],
+      "clases": [
+       {
+        "titulo": "José en el seno de su familia",
+        "idea": "Génesis cuenta que José era uno de los doce hijos de Jacob, que cuidaba rebaños con sus hermanos y que contó dos sueños que a ellos les molestaron",
+        "referencias": [
+         "Génesis 35:23-26",
+         "Génesis 37:1-11"
+        ],
+        "escena": "un grupo dibuja los dos sueños: gavillas en el campo y estrellas en el cielo",
+        "pregunta": "¿Cómo era la vida de José en su familia y qué soñó?",
+        "objetivos": [
+         1
+        ],
+        "nota": "El programa cita Génesis 37:2."
+       },
+       {
+        "titulo": "El amor desigual de Jacob",
+        "idea": "Génesis cuenta que Jacob amaba a José más que a sus otros hijos, le hizo una túnica especial y que los hermanos le tomaron rabia y no le hablaban en paz",
+        "referencias": [
+         "Génesis 37:3-4"
+        ],
+        "escena": "en una sala inventada, un encargado reparte materiales solo a su compañero favorito",
+        "pregunta": "¿Qué diferencia hizo Jacob y qué efecto tuvo en los hermanos?",
+        "objetivos": [
+         2
+        ],
+        "nota": "No se pide comparar con la familia de nadie."
+       },
+       {
+        "titulo": "José es vendido por sus hermanos",
+        "idea": "Génesis cuenta que los hermanos, llenos de envidia, echaron a José en un pozo vacío y luego lo vendieron a unos mercaderes por veinte piezas de plata",
+        "referencias": [
+         "Génesis 37:12-33"
+        ],
+        "escena": "cuatro tarjetas en desorden: el encargo, el pozo, la caravana y las monedas",
+        "pregunta": "¿Qué motivo llevó a los hermanos a vender a José y en qué orden pasó todo?",
+        "objetivos": [
+         3
+        ],
+        "nota": "Daño entre hermanos: se cuenta sin detalles y se recuerda avisar a un adulto ante un daño."
+       },
+       {
+        "titulo": "José es vendido en Egipto",
+        "idea": "Génesis cuenta que en Egipto Potifar, oficial del faraón, compró a José, que Dios estaba con él y que su amo le confió el cuidado de su casa",
+        "referencias": [
+         "Génesis 37:36",
+         "Génesis 39:1-6"
+        ],
+        "escena": "un mapa dibujado con el camino desde Canaán hasta Egipto",
+        "pregunta": "¿Quién compró a José y qué responsabilidad le dio?",
+        "objetivos": [
+         4
+        ],
+        "nota": "La venta de personas se presenta como una injusticia."
+       },
+       {
+        "titulo": "La soberanía de Dios se manifiesta con José",
+        "idea": "Génesis cuenta que Dios estuvo con José en la casa, en la cárcel y en el gobierno, y José dice que Dios usó lo ocurrido para salvar vidas; esta tradición lo llama soberanía",
+        "referencias": [
+         "Génesis 39:1-4",
+         "Génesis 39:20-23",
+         "Génesis 41:37-41",
+         "Génesis 45:5-8",
+         "Génesis 50:20"
+        ],
+        "escena": "tres paradas dibujadas en un camino: casa, cárcel y palacio",
+        "pregunta": "¿Dónde dice el relato que Dios estuvo con José y qué explicó él?",
+        "objetivos": [
+         5
+        ],
+        "nota": "El programa cita además Génesis 37:16-28, 47 y 48. La soberanía no vuelve bueno el daño."
+       },
+       {
+        "titulo": "José es encarcelado después de resistir la tentación",
+        "idea": "Génesis cuenta que en la casa de su amo le pidieron a José hacer algo malo, que él se negó y se fue, que lo acusaron falsamente y que en la cárcel Dios siguió con él",
+        "referencias": [
+         "Génesis 39:6-23"
+        ],
+        "escena": "en un patio inventado, Nico dice que no a una trampa y avisa a la profesora",
+        "pregunta": "¿Qué hizo José ante lo que le pedían y qué pasó después?",
+        "objetivos": [
+         6
+        ],
+        "nota": "Se omite todo contenido sexual; se enseña a decir que no, alejarse y avisar a un adulto de confianza. Requiere lectura previa del adulto."
+       },
+       {
+        "titulo": "José se reconcilia con sus hermanos",
+        "idea": "Génesis cuenta que José, ya gobernante, dijo a sus hermanos quién era, lloró, les pidió acercarse, los abrazó y conversó con ellos",
+        "referencias": [
+         "Génesis 42:3-8",
+         "Génesis 45:1-15"
+        ],
+        "escena": "dos columnas de papel: la relación antes y la relación después",
+        "pregunta": "¿Cómo se acercó José a sus hermanos y qué cambió entre ellos?",
+        "objetivos": [
+         7
+        ],
+        "nota": "Perdonar no obliga a callar un daño ni a quedarse cerca de quien lastima."
+       },
+       {
+        "titulo": "La justicia de Dios favorece a José",
+        "idea": "Génesis cuenta que José salió de la cárcel, que el faraón le dio un cargo de gran confianza y que volvió a abrazar a su padre; esta tradición ve allí la justicia de Dios",
+        "referencias": [
+         "Génesis 40:9-15",
+         "Génesis 40:23",
+         "Génesis 41:9-16",
+         "Génesis 41:39-43",
+         "Génesis 46:29-30"
+        ],
+        "escena": "una balanza dibujada con lo injusto a un lado y lo que se reparó al otro",
+        "pregunta": "¿Qué situaciones injustas cambiaron en la vida de José?",
+        "objetivos": [
+         8
+        ],
+        "nota": "El programa cita Génesis 46 y 47, que no muestran por sí solos la justicia; se suman capítulos 40 y 41. No se promete que todo daño de hoy se arregle solo."
+       },
+       {
+        "titulo": "Un propósito: preservar al pueblo de Israel",
+        "idea": "Génesis cuenta que la familia de José vivió y creció en Egipto, que él explicó que Dios cambió el mal en bien para mantener con vida a mucha gente y que recordó la promesa de la tierra",
+        "referencias": [
+         "Génesis 47:11-12",
+         "Génesis 47:27",
+         "Génesis 50:15-21",
+         "Génesis 50:24-25"
+        ],
+        "escena": "un hilo de lana une las tarjetas del hambre, el alimento, la familia y la promesa",
+        "pregunta": "¿Cómo se cuidó al pueblo y qué promesa recordó José?",
+        "objetivos": [
+         9
+        ],
+        "nota": "El programa cita Génesis 47 al 50."
+       },
+       {
+        "titulo": "La importancia de José para su pueblo",
+        "idea": "Génesis cuenta que José gobernó con sabiduría, guardó alimento en los años de abundancia, lo repartió en los años de hambre y sostuvo a su familia",
+        "referencias": [
+         "Génesis 41:25-36",
+         "Génesis 41:39-49",
+         "Génesis 41:53-57",
+         "Génesis 47:11-12"
+        ],
+        "escena": "un curso inventado guarda semillas en frascos para una huerta escolar",
+        "pregunta": "¿Por qué fue importante José para Egipto y para su familia?",
+        "objetivos": [
+         10
+        ]
+       },
+       {
+        "titulo": "El viaje de Israel y su asentamiento en Egipto",
+        "idea": "Génesis cuenta que, por el hambre y porque José estaba allí, Jacob viajó a Egipto con su familia, que Dios le dijo que no temiera y que se instalaron en Gosén",
+        "referencias": [
+         "Génesis 46:1-7",
+         "Génesis 46:28-34",
+         "Génesis 47:1-6",
+         "Génesis 47:11"
+        ],
+        "escena": "una línea de viaje con carros dibujados desde Canaán hasta Gosén",
+        "pregunta": "¿Por qué viajó la familia y dónde se instaló?",
+        "objetivos": [
+         11
+        ]
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "titulo": "Dios, libertador de la nación de Israel",
+      "semanas": 7,
+      "paginas": "58-60",
+      "tema": "Moisés, la pascua, la vida nueva y el cruce del mar",
+      "descripcion": "Conocer la salida de Israel de Egipto según Éxodo y lo que la tradición evangélica enseña sobre Moisés como figura de Cristo, la pascua y la vida nueva.",
+      "vocabulario": "esclavitud, tiranía, profeta, líder, ídolo, pascua, vida nueva, libertad",
+      "errores": [
+       "confundir a Moisés con José",
+       "usar el relato para juzgar las creencias de otras personas"
+      ],
+      "objetivos_unidad": [
+       "Conocer la esclavitud de Israel en Egipto",
+       "Distinguir a Moisés como figura que anuncia a Cristo según esta tradición",
+       "Descubrir cómo fue preparado Moisés para guiar al pueblo",
+       "Comparar, según el programa, lo que hicieron los ídolos de Egipto y el Dios de Israel",
+       "Señalar la autoridad que Moisés y Aarón recibieron según el relato",
+       "Valorar el sentido de la primera pascua y su relación con Cristo según esta tradición",
+       "Identificar el sentido del nuevo nacimiento y de la vida nueva",
+       "Distinguir el poder de Dios en el cruce del mar Rojo según el relato"
+      ],
+      "clases": [
+       {
+        "titulo": "La tiranía de Egipto hacia Israel",
+        "idea": "Éxodo cuenta que un nuevo rey de Egipto, que no conocía a José, tuvo miedo del pueblo de Israel y lo obligó a trabajos muy duros, y que aun así el pueblo siguió creciendo",
+        "referencias": [
+         "Éxodo 1:8-14"
+        ],
+        "escena": "un grupo compara una tarea repartida con justicia y otra impuesta a la fuerza",
+        "pregunta": "¿Qué hizo el nuevo rey y cómo vivía el pueblo?",
+        "objetivos": [
+         1
+        ]
+       },
+       {
+        "titulo": "Moisés, un tipo de Cristo",
+        "idea": "esta tradición ve en Moisés una figura que anuncia a Cristo: Moisés habló de un profeta como él, y Jesús comparó la serpiente levantada en el desierto con su propia entrega",
+        "referencias": [
+         "Deuteronomio 18:15",
+         "Hechos 3:22",
+         "Números 21:6-9",
+         "Juan 3:14-15"
+        ],
+        "escena": "un cuadro de dos columnas: Moisés y Jesús",
+        "pregunta": "¿En qué se parecen Moisés y Jesús según esta tradición?",
+        "objetivos": [
+         2
+        ],
+        "nota": "«Tipo» se explica como figura que anticipa. Un relato de sanación no reemplaza la atención de salud."
+       },
+       {
+        "titulo": "Moisés, líder de Israel",
+        "idea": "Éxodo cuenta que Dios llamó a Moisés mientras cuidaba ovejas, le prometió estar con él, le dio como ayuda a su hermano Aarón y los envió a hablar con el faraón",
+        "referencias": [
+         "Éxodo 3:1-12",
+         "Éxodo 4:10-16",
+         "Éxodo 7:1-7"
+        ],
+        "escena": "una escalera dibujada con los pasos de preparación de un líder",
+        "pregunta": "¿Cómo fue preparado Moisés y qué tarea recibió con Aarón?",
+        "objetivos": [
+         3,
+         5
+        ]
+       },
+       {
+        "titulo": "Moisés y Aarón frente a los dioses de Egipto",
+        "idea": "Éxodo cuenta que Moisés y Aarón pidieron al faraón dejar salir al pueblo, que los sabios de Egipto no pudieron igualarlos y que al final el pueblo salió; el programa enseña que los ídolos no tuvieron poder",
+        "referencias": [
+         "Éxodo 5:1-2",
+         "Éxodo 7:8-13",
+         "Éxodo 8:16-19",
+         "Éxodo 12:31-32"
+        ],
+        "escena": "tres tarjetas: el pedido, la negativa y la salida",
+        "pregunta": "¿Qué pidieron Moisés y Aarón y cómo respondió el faraón?",
+        "objetivos": [
+         4,
+         5
+        ],
+        "nota": "El programa cita Éxodo 5 al 14. Las plagas se nombran sin detalles; no se juzgan religiones ni imágenes de hoy."
+       },
+       {
+        "titulo": "La pascua, desde Moisés hasta Cristo",
+        "idea": "Éxodo cuenta que el pueblo comió una cena preparada para salir y que debía recordarla cada año; esta tradición la relaciona con Cristo, a quien Pablo compara con la pascua",
+        "referencias": [
+         "Éxodo 12:1-14",
+         "Lucas 22:7-8",
+         "1 Corintios 5:7-8"
+        ],
+        "escena": "una mesa dibujada con cordero asado, pan sin levadura y hierbas amargas",
+        "pregunta": "¿Qué se comía, cómo se esperaba y qué relación hace esta tradición con Cristo?",
+        "objetivos": [
+         6
+        ],
+        "nota": "No se describen la sangre en las puertas ni muertes; se centra en la comida, la salida y el recuerdo."
+       },
+       {
+        "titulo": "De la vida vieja a la vida nueva",
+        "idea": "las cartas del Nuevo Testamento enseñan que quien está en Cristo recibe una vida nueva, deja la mentira y el maltrato y se viste de verdad, bondad y perdón",
+        "referencias": [
+         "2 Corintios 5:17",
+         "Colosenses 3:9-13",
+         "Efesios 4:22-25",
+         "Efesios 4:32"
+        ],
+        "escena": "un cartel con un abrigo viejo y uno nuevo, y una conducta escrita en cada uno",
+        "pregunta": "¿Qué conductas se dejan y cuáles se practican en la vida nueva?",
+        "objetivos": [
+         7
+        ],
+        "nota": "El nuevo nacimiento se atribuye a la tradición; no se pide ninguna decisión de fe. El programa cita Efesios 4:24."
+       },
+       {
+        "titulo": "El cruce del mar Rojo",
+        "idea": "Éxodo cuenta que el pueblo tuvo miedo frente al mar, que Dios abrió un camino seco con un fuerte viento, que pasaron y que Moisés, Miriam y el pueblo cantaron",
+        "referencias": [
+         "Éxodo 14:5-31",
+         "Éxodo 15:1-21",
+         "Hebreos 11:29"
+        ],
+        "escena": "un grupo ordena escenas: miedo, viento, camino seco y canto",
+        "pregunta": "¿Qué pasó antes, durante y después del cruce?",
+        "objetivos": [
+         8
+        ],
+        "nota": "No se detiene en quienes se ahogan."
+       }
+      ]
+     },
+     {
+      "numero": 4,
+      "titulo": "La obediencia a Dios a través de sus leyes",
+      "semanas": 13,
+      "paginas": "61-63",
+      "tema": "El viaje a Canaán, los mandamientos y el amor",
+      "descripcion": "Conocer momentos del viaje de Israel y la ley recibida en el desierto, y lo que la tradición evangélica enseña sobre los mandamientos, el tabernáculo, la gracia y el Espíritu Santo.",
+      "vocabulario": "desierto, pacto, mandamiento, tabernáculo, gracia, libertad, codicia, rebeldía",
+      "errores": [
+       "creer que una equivocación de hoy es un castigo",
+       "pensar que obedecer exige aceptar algo que hace daño"
+      ],
+      "objetivos_unidad": [
+       "Conocer momentos clave del viaje de Israel hacia Canaán",
+       "Determinar la importancia de los diez mandamientos",
+       "Relacionar principios para convivir contenidos en la ley",
+       "Descubrir el sentido del tabernáculo y su relación con Cristo según esta tradición",
+       "Reconocer la importancia que esta tradición da a la ley",
+       "Identificar la libertad que, según esta tradición, Jesús entrega al cumplir la ley",
+       "Relacionar el amor y el respeto a Dios con los cuatro primeros mandamientos",
+       "Identificar el amor al prójimo desde el quinto hasta el noveno mandamiento",
+       "Comprender lo que el décimo mandamiento dice sobre los deseos",
+       "Reconocer cómo esta tradición entiende la ayuda del Espíritu Santo para obedecer",
+       "Descubrir cómo la desconfianza y la rebeldía afectaron a Israel en el desierto"
+      ],
+      "clases": [
+       {
+        "titulo": "Israel muestra rebeldía y Dios muestra amor",
+        "idea": "Éxodo cuenta que el pueblo caminó tres días sin agua, se quejó en Mara porque el agua era amarga, y que Dios respondió: el agua se volvió dulce y luego llegaron a Elim",
+        "referencias": [
+         "Éxodo 15:22-27"
+        ],
+        "escena": "un grupo inventado se queja en una caminata cuando se acaba el agua y busca soluciones",
+        "pregunta": "¿Cómo reaccionó el pueblo y cómo respondió Dios?",
+        "objetivos": [
+         1,
+         11
+        ],
+        "nota": "El programa cita Éxodo 15:22-28; el capítulo termina en el versículo 27. No beber agua de origen desconocido."
+       },
+       {
+        "titulo": "El pacto de Dios con Israel",
+        "idea": "Éxodo cuenta que en el monte Sinaí Dios propuso un pacto, que el pueblo respondió que haría lo que Dios dijera y que Dios dio diez mandamientos",
+        "referencias": [
+         "Éxodo 19:2-8",
+         "Éxodo 20:1-17"
+        ],
+        "escena": "dos tablas de cartón con los números del uno al diez",
+        "pregunta": "¿Qué es un pacto y qué respondió el pueblo?",
+        "objetivos": [
+         2
+        ]
+       },
+       {
+        "titulo": "Énfasis de Dios: la relación entre personas",
+        "idea": "los textos enseñan que el amor viene de Dios, que amó antes, que el amor al prójimo es un gran mandamiento y que la ley pide ayudar incluso a quien no es amigo",
+        "referencias": [
+         "1 Juan 4:16",
+         "1 Juan 4:19",
+         "Marcos 12:30-31",
+         "Éxodo 23:4-5"
+        ],
+        "escena": "en un recreo inventado, Flora ayuda a recoger las cosas de alguien con quien había discutido",
+        "pregunta": "¿Qué principios para convivir aparecen en estos textos?",
+        "objetivos": [
+         3
+        ],
+        "nota": "Se agrega Éxodo 23:4-5 como principio social de la ley. Ayudar no exige exponerse a quien hace daño."
+       },
+       {
+        "titulo": "Analogía entre el tabernáculo y Cristo",
+        "idea": "Éxodo cuenta que Dios pidió un santuario para habitar en medio del pueblo; esta tradición compara sus objetos y su sentido con Jesús, que según Juan habitó entre las personas",
+        "referencias": [
+         "Éxodo 25:8",
+         "Éxodo 25:23-37",
+         "Éxodo 29:42-46",
+         "Éxodo 33:7-11",
+         "Juan 1:14",
+         "Juan 6:35",
+         "Juan 8:12",
+         "Hebreos 10:19-22"
+        ],
+        "escena": "un grupo arma una carpa de papel con una mesa de panes y una lámpara",
+        "pregunta": "¿Para qué era el tabernáculo y qué relación hace esta tradición con Jesús?",
+        "objetivos": [
+         4
+        ],
+        "nota": "Éxodo 33:7-11 habla de una tienda de reunión anterior a la construcción del tabernáculo; 1 Reyes 8:13 (citado por el programa) se refiere al templo y no se usa."
+       },
+       {
+        "titulo": "La Ley que Dios entrega a su pueblo",
+        "idea": "Éxodo cuenta que Dios dio diez mandamientos y Deuteronomio une guardarlos con amar a Dios, andar en sus caminos y vivir bien",
+        "referencias": [
+         "Éxodo 20:1-17",
+         "Éxodo 31:18",
+         "Deuteronomio 30:16"
+        ],
+        "escena": "un curso inventado compara una regla de patio con la razón por la que existe",
+        "pregunta": "¿Qué pide la ley y para qué se entrega, según estos textos?",
+        "objetivos": [
+         2,
+         5
+        ],
+        "nota": "El programa escribe «Éxodo 20: 1, 17»; se usa 20:1-17."
+       },
+       {
+        "titulo": "La Ley y la gracia",
+        "idea": "Pablo enseña que quienes siguen a Cristo viven bajo la gracia, un regalo que no se gana, y que eso no da permiso para hacer el mal",
+        "referencias": [
+         "Romanos 6:14-15",
+         "Efesios 2:8-9"
+        ],
+        "escena": "una caja de regalo con una tarjeta que dice que no se compra",
+        "pregunta": "¿Qué es la gracia y por qué no permite hacer el mal?",
+        "objetivos": [
+         5,
+         6
+        ],
+        "nota": "El programa cita solo Romanos 6:15."
+       },
+       {
+        "titulo": "Cristo cumple la Ley y da libertad",
+        "idea": "Jesús dijo que vino a cumplir la ley, y las cartas enseñan que él hace libres; esta tradición entiende esa libertad como una vida para amar a Dios y al prójimo",
+        "referencias": [
+         "Mateo 5:17",
+         "Juan 8:36",
+         "Gálatas 5:1",
+         "Lucas 10:25-28",
+         "Salmo 116:1"
+        ],
+        "escena": "una cadena de papel que se abre y se transforma en una ronda de nombres inventados",
+        "pregunta": "¿Qué dijo Jesús sobre la ley y qué libertad enseña esta tradición?",
+        "objetivos": [
+         6
+        ],
+        "nota": "El programa cita Salmo 116:1 y Lucas 10:27, que hablan del amor; se suman Mateo 5:17, Juan 8:36 y Gálatas 5:1 para sostener la idea."
+       },
+       {
+        "titulo": "Dios nos enseña a manifestar amor por Él y por otros",
+        "idea": "Jesús resumió la ley en amar a Dios y al prójimo, Gálatas invita a servirse con amor y los cuatro primeros mandamientos hablan de la relación con Dios",
+        "referencias": [
+         "Mateo 22:37-39",
+         "Gálatas 5:13-14",
+         "Éxodo 20:3-11"
+        ],
+        "escena": "un corazón de papel dividido en dos partes: hacia Dios y hacia las personas",
+        "pregunta": "¿Qué piden los cuatro primeros mandamientos y cómo se sirve con amor?",
+        "objetivos": [
+         7
+        ],
+        "nota": "El mandamiento sobre imágenes se presenta como enseñanza de esta tradición, sin juzgar a nadie."
+       },
+       {
+        "titulo": "El amor al prójimo según los mandamientos",
+        "idea": "desde el quinto hasta el noveno, los mandamientos piden honrar a los padres, cuidar la vida, ser fiel, no robar y no mentir sobre otros; las cartas piden paciencia y amor",
+        "referencias": [
+         "Éxodo 20:12-16",
+         "Efesios 4:2",
+         "Colosenses 3:14"
+        ],
+        "escena": "cinco tarjetas con situaciones de una escuela inventada",
+        "pregunta": "¿Cómo se muestra amor al prójimo en cada mandamiento?",
+        "objetivos": [
+         8
+        ],
+        "nota": "Honrar u obedecer nunca significa aceptar un daño; el séptimo se explica solo como fidelidad."
+       },
+       {
+        "titulo": "El último mandamiento: el pecado del corazón",
+        "idea": "el décimo mandamiento pide no codiciar lo que es de otra persona; la codicia empieza dentro, en el deseo, y Pablo resume la ley en amar al prójimo",
+        "referencias": [
+         "Éxodo 20:17",
+         "Deuteronomio 5:21",
+         "Romanos 13:9"
+        ],
+        "escena": "Teo quiere la caja de colores de una compañera y decide qué hacer con ese deseo",
+        "pregunta": "¿Qué es codiciar y en qué se diferencia de desear algo sin dañar?",
+        "objetivos": [
+         9
+        ],
+        "nota": "El programa cita «Éxodo 20:27», que no existe (el capítulo termina en el 26); se usa 20:17. Sin culpa por sentir deseos."
+       },
+       {
+        "titulo": "El Espíritu Santo ayuda a obedecer",
+        "idea": "las cartas y Hechos enseñan que Dios da su Espíritu Santo, que guía a sus hijos y los ayuda a vivir sus mandamientos; Gálatas nombra frutos como amor, paz y paciencia",
+        "referencias": [
+         "Romanos 8:14",
+         "Hechos 5:32",
+         "1 Juan 3:24",
+         "Gálatas 5:22-23"
+        ],
+        "escena": "un árbol dibujado con una conducta escrita en cada fruto",
+        "pregunta": "¿Cómo se nota la ayuda del Espíritu Santo según esta tradición?",
+        "objetivos": [
+         10
+        ],
+        "nota": "El programa cita Hechos 5:31; la mención del Espíritu está en 5:32. Se atribuye siempre a la tradición."
+       },
+       {
+        "titulo": "Los rebeldes que no alcanzan las promesas",
+        "idea": "los textos cuentan que Israel recibió un guía y advertencias, que muchos se rebelaron y desconfiaron y no entraron en la tierra, y piden a las nuevas generaciones no repetirlo",
+        "referencias": [
+         "Éxodo 23:20-22",
+         "Salmo 78:5-8",
+         "Deuteronomio 31:27",
+         "Hebreos 3:16-19"
+        ],
+        "escena": "un mapa con un camino que se alarga cuando un grupo inventado no escucha la ruta",
+        "pregunta": "¿Qué actitudes alejaron de la promesa y qué consejo reciben los hijos?",
+        "objetivos": [
+         11
+        ],
+        "nota": "Se agrega Hebreos 3:16-19, que sostiene el «no alcanzar»; sin amenazas ni aplicación como castigo a la vida actual. Éxodo 23:21 citado por el programa se amplía a 20-22."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "4-basico": {
+   "CAT": {
+    "semanas": 38,
+    "unidades": [
+     {
+      "numero": 1,
+      "titulo": "La manifestación muestra lo que hay en el interior y se expresa al comunicarse",
+      "oa": [
+       3,
+       4
+      ],
+      "oaa": [
+       3
+      ],
+      "paginas": "102-105"
+     },
+     {
+      "numero": 2,
+      "titulo": "Comunicarse con conciencia distingue a las personas y les permite reconocerse",
+      "oa": [
+       2,
+       4
+      ],
+      "oaa": [
+       2
+      ],
+      "paginas": "106-108"
+     },
+     {
+      "numero": 3,
+      "titulo": "Jesús comunica una buena noticia con la imagen del Reino de Dios",
+      "oa": [
+       5,
+       6
+      ],
+      "oaa": [
+       6
+      ],
+      "paginas": "109-111"
+     },
+     {
+      "numero": 4,
+      "titulo": "Crecer pide equilibrio entre la relación con los demás y con la naturaleza",
+      "oa": [
+       1,
+       2
+      ],
+      "oaa": [
+       1
+      ],
+      "paginas": "112-115"
+     }
+    ],
+    "objetivos": [
+     {
+      "numero": 3,
+      "tema": "Formas de comunicarse con las personas y con Dios",
+      "descripcion": "Comprender distintas formas de comunicación entre las personas y las que, en la tradición católica, permiten relacionarse con Dios, y cómo ayudan a convivir en la familia, la escuela y la sociedad.",
+      "vocabulario": "comunicar, escuchar, gesto, imagen y semejanza, oración, alabanza, petición, comunidad",
+      "errores": [
+       "creer que comunicarse es solo hablar",
+       "pensar que la oración tiene una única forma válida"
+      ],
+      "clases": [
+       {
+        "titulo": "Muchas formas de decir algo",
+        "idea": "las personas comunican lo que piensan y sienten con palabras, gestos, escritura, dibujos, música y silencios",
+        "referencias": [
+         "Eclesiastés 3,7"
+        ],
+        "escena": "en un curso inventado, Antonia explica un juego con palabras, Bruno usa señas y Carla hace un dibujo",
+        "pregunta": "¿De qué formas distintas comunican lo mismo los tres niños?",
+        "nota": "Eclesiastés 3,7 solo menciona un tiempo para callar y otro para hablar; las demás formas de comunicación son conocimientos generales."
+       },
+       {
+        "titulo": "El relato: a imagen de Dios y capaces de responder",
+        "idea": "según el programa católico, Génesis cuenta que Dios creó a las personas a su imagen, les habló, las bendijo y les encargó dominar a los demás seres vivos, encargo que la tradición entiende como cuidarlos",
+        "referencias": [
+         "Génesis 1,26-31"
+        ],
+        "escena": "una profesora inventada lee el relato y el curso separa en tarjetas lo que Dios dice y lo que encarga",
+        "pregunta": "¿Qué dice el relato sobre las personas y qué encargo reciben?",
+        "nota": "El texto no explica en qué consiste ser imagen de Dios; que incluya conocer, amar y comunicarse es enseñanza de la tradición católica y debe atribuirse."
+       },
+       {
+        "titulo": "Lo propio de las personas y lo propio de otros seres vivos",
+        "idea": "los animales también se comunican; las personas, además, crean lenguajes, preguntan por el sentido y, según esta tradición, pueden hablar con su Creador y cuidar a los seres más frágiles",
+        "referencias": [
+         "Salmo 8,4-10",
+         "Génesis 2,19-20"
+        ],
+        "escena": "Darío observa cómo ladra un perro y cómo una niña escribe una carta de agradecimiento",
+        "pregunta": "¿En qué se parecen y en qué se diferencian el perro y la niña al comunicarse?",
+        "nota": "En algunas Biblias estos versículos del Salmo 8 aparecen numerados como 3 a 9. No presentar a las personas como dueñas que pueden maltratar a los animales."
+       },
+       {
+        "titulo": "La oración: agradecer, pedir, perdonar y alabar",
+        "idea": "en la tradición católica la oración es un diálogo con Dios que puede agradecer, pedir ayuda, pedir perdón o alabar",
+        "referencias": [
+         "1 Tesalonicenses 5,16-18",
+         "Filipenses 4,6"
+        ],
+        "escena": "cuatro tarjetas inventadas dicen gracias, ayúdame, perdóname y qué grande es tu obra",
+        "pregunta": "¿Qué tipo de oración representa cada tarjeta según el programa católico?",
+        "nota": "Las referencias hablan de alegría, oración, gratitud y petición; el perdón y la alabanza como tipos de oración son enseñanza del programa católico. No pedir al estudiante que rece; la opción abierta puede ser un mensaje a una persona."
+       },
+       {
+        "titulo": "Escuchar para convivir en la casa, la escuela y la comunidad",
+        "idea": "una buena comunicación pide escuchar antes de responder, hablar con respeto y pensar lo que se va a decir",
+        "referencias": [
+         "Santiago 1,19",
+         "Efesios 4,29"
+        ],
+        "escena": "Elisa quiere contar su idea mientras Franco todavía está hablando en un trabajo de grupo",
+        "pregunta": "¿Qué puede hacer Elisa para que la conversación ayude a todos?",
+        "nota": "Escuchar no significa guardar silencio ante un maltrato: se avisa a un adulto de confianza."
+       },
+       {
+        "titulo": "Repasamos las formas de comunicación",
+        "idea": "repasar las formas de comunicarse, el relato de Génesis, los tipos de oración y las actitudes que ayudan a convivir",
+        "referencias": [
+         "Génesis 1,26-31",
+         "Santiago 1,19"
+        ],
+        "escena": "un curso inventado arma un mural con ejemplos de comunicación en la casa, la escuela y el barrio",
+        "pregunta": "¿Qué formas de comunicación puedo explicar y cuál ayuda en cada lugar?"
+       }
+      ]
+     },
+     {
+      "numero": 4,
+      "tema": "Signos y símbolos para comunicarse con Dios y con los demás",
+      "descripcion": "Descubrir cómo los signos y los símbolos permiten comunicar ideas, sentimientos y creencias entre las personas y, en la tradición católica y otras tradiciones, con Dios.",
+      "vocabulario": "signo, símbolo, significado, rito, liturgia, sacramento, meditación, diálogo interreligioso",
+      "errores": [
+       "confundir un símbolo con la realidad que representa",
+       "creer que dialogar con otra religión obliga a cambiar la propia o a estar de acuerdo en todo"
+      ],
+      "clases": [
+       {
+        "titulo": "Signos y símbolos de cada día",
+        "idea": "un signo entrega un aviso directo y un símbolo representa algo más grande, como un valor, un grupo o un recuerdo",
+        "referencias": [
+         "Josué 4,1-7"
+        ],
+        "escena": "camino al colegio, Gaspar ve un semáforo, una bandera y un anillo de recuerdo en la mano de su vecina inventada",
+        "pregunta": "¿Cuál avisa algo directo y cuál representa algo más grande?",
+        "nota": "Josué 4,1-7 cuenta que doce piedras quedaron como señal para recordar; la diferencia entre signo y símbolo es una explicación general."
+       },
+       {
+        "titulo": "Símbolos en la Biblia: el arcoíris, la paloma y el aceite",
+        "idea": "el libro del Génesis cuenta que el arcoíris es señal de una promesa y que una paloma volvió con una hoja de olivo; en la Biblia el aceite acompaña la elección de una persona para una tarea",
+        "referencias": [
+         "Génesis 9,12-17",
+         "Génesis 8,8-11",
+         "1 Samuel 16,13"
+        ],
+        "escena": "un grupo inventado dibuja tres símbolos y escribe bajo cada uno el relato donde aparece",
+        "pregunta": "¿Qué comunica cada símbolo en su relato?"
+       },
+       {
+        "titulo": "Los signos de la liturgia: agua, luz, pan y vino",
+        "idea": "según el programa católico, en la liturgia se usan signos como el agua en el Bautismo, la luz del cirio y el pan y el vino en la Eucaristía",
+        "referencias": [
+         "Mateo 28,19",
+         "Juan 8,12",
+         "Lucas 22,19-20"
+        ],
+        "escena": "en una visita inventada a un templo, Hilda observa una pila con agua, un cirio y una mesa con pan y copa",
+        "pregunta": "¿Qué comunica cada signo según la tradición católica?",
+        "nota": "Los versículos fundan el Bautismo, el símbolo de la luz y la cena; el uso litúrgico de cada signo es enseñanza de la Iglesia. No describir gestos que el niño deba imitar."
+       },
+       {
+        "titulo": "Distintas maneras de orar en distintas tradiciones",
+        "idea": "personas cristianas, judías, musulmanas y bahá'ís oran con palabras, gestos, tiempos y objetos propios; el diálogo entre religiones busca conocerse y respetarse sin imponerse",
+        "referencias": [
+         "Salmo 150,1-6",
+         "Mateo 7,12"
+        ],
+        "escena": "cuatro vecinos inventados cuentan al curso cómo y cuándo oran, y otro explica que no ora",
+        "pregunta": "¿Qué se puede aprender de cada vecino y cómo se escucha con respeto?",
+        "nota": "Usar solo datos muy conocidos y seguros: sinagoga y sábado (shabat); cinco momentos diarios de oración hacia La Meca; oración diaria bahá'í; no ordenar tradiciones de mejor a peor. Si hay duda sobre un dato, no usarlo."
+       },
+       {
+        "titulo": "Silencio, meditación y salmos",
+        "idea": "la meditación es un momento de calma para pensar con atención; la tradición católica usa salmos, poemas de oración, para expresar admiración, confianza y gratitud",
+        "referencias": [
+         "Salmo 19,2-5",
+         "Salmo 131,2",
+         "Lucas 2,19"
+        ],
+        "escena": "antes de escribir un poema, Ismael inventa un minuto de silencio para mirar el cielo desde la ventana",
+        "pregunta": "¿Qué sentimientos expresa un salmo y para qué ayuda el silencio?",
+        "nota": "En algunas Biblias el Salmo 19 es el 18 y la numeración de versículos cambia. La calma es una actividad opcional y no obliga a orar; no reemplaza apoyo cuando alguien está angustiado."
+       },
+       {
+        "titulo": "Repasamos signos y símbolos",
+        "idea": "repasar la diferencia entre signo y símbolo, símbolos bíblicos y litúrgicos y el respeto en el diálogo entre tradiciones",
+        "referencias": [
+         "Génesis 9,12-17",
+         "Lucas 22,19-20"
+        ],
+        "escena": "el curso inventado arma una exposición con una tarjeta de significado para cada símbolo",
+        "pregunta": "¿Qué símbolos puedo explicar sin confundirlos con lo que representan?"
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "tema": "Símbolos religiosos en la cultura y el entorno",
+      "descripcion": "Descubrir símbolos religiosos presentes en la cultura y el entorno y la importancia que tienen para la identidad y el desarrollo de las personas y de las comunidades.",
+      "vocabulario": "símbolo religioso, cultura, identidad, comunidad, cruz, fiesta, celebración, respeto",
+      "errores": [
+       "pensar que un símbolo religioso es solo un adorno sin significado para quienes lo usan",
+       "creer que se puede burlar un símbolo ajeno porque no se comparte"
+      ],
+      "clases": [
+       {
+        "titulo": "Símbolos que dicen quiénes somos",
+        "idea": "las personas, las familias y los grupos usan signos y símbolos, como nombres, colores, insignias o recuerdos, para expresar su identidad",
+        "referencias": [
+         "Génesis 41,42"
+        ],
+        "escena": "Julia diseña un logo para su equipo inventado con un árbol y dos manos",
+        "pregunta": "¿Qué quiere comunicar Julia sobre su equipo con cada dibujo?",
+        "nota": "Génesis 41,42 cuenta que un anillo, un vestido fino y un collar mostraron el nuevo cargo de José; la identidad de grupos actuales es conocimiento general."
+       },
+       {
+        "titulo": "Los primeros símbolos cristianos: la cruz y el pez",
+        "idea": "en la tradición católica la cruz recuerda la entrega de Jesús, y los primeros cristianos usaron el dibujo de un pez para representar su fe",
+        "referencias": [
+         "1 Corintios 1,18",
+         "Marcos 1,16-18"
+        ],
+        "escena": "en un libro inventado de historia, Kevin encuentra una cruz y un pez dibujados en una pared antigua",
+        "pregunta": "¿Qué recuerda cada símbolo a las personas cristianas?",
+        "nota": "Las referencias no hablan del dibujo del pez; su uso por cristianos antiguos y las letras griegas ichthys son datos históricos. Marcos 1,16-18 habla de pescadores."
+       },
+       {
+        "titulo": "Símbolos religiosos en el barrio y en el país",
+        "idea": "campanas, templos, imágenes, animitas y cruces en cerros o caminos son signos religiosos que se pueden reconocer en el entorno chileno",
+        "referencias": [
+         "Mateo 5,14-16"
+        ],
+        "escena": "durante un paseo inventado, Laura anota una capilla, una sinagoga y una cruz en lo alto de un cerro",
+        "pregunta": "¿Qué comunica cada lugar o signo y para quiénes es importante?",
+        "nota": "Una animita recuerda a una persona fallecida: mencionarla con respeto y sin relatos de accidentes. Mateo 5,14-16 es la imagen de la luz que se ve, no habla de templos."
+       },
+       {
+        "titulo": "Fiestas religiosas chilenas y su mensaje",
+        "idea": "fiestas como la de la Virgen del Carmen en La Tirana, Cuasimodo y San Pedro en las caletas reúnen a comunidades con bailes, caminatas y símbolos que comunican fe y gratitud",
+        "referencias": [
+         "Salmo 149,3",
+         "2 Samuel 6,14-15"
+        ],
+        "escena": "Matías mira fotos inventadas de un baile religioso, de huasos que escoltan a un sacerdote y de botes adornados",
+        "pregunta": "¿Qué mensaje comunica cada fiesta según quienes la celebran?",
+        "nota": "Datos seguros: La Tirana, julio, norte, bailes en honor a la Virgen del Carmen; Cuasimodo, segundo domingo de Pascua, jinetes y ciclistas acompañan al sacerdote que lleva la comunión a enfermos; San Pedro, 29 de junio, pescadores. Presentar como celebraciones católicas."
+       },
+       {
+        "titulo": "El amor comunicado con arte",
+        "idea": "según el programa católico, el amor a Dios, a sí mismo y a los demás puede expresarse con pintura, música, danza o teatro",
+        "referencias": [
+         "Marcos 12,29-31"
+        ],
+        "escena": "un grupo inventado pinta tres cuadros: una persona que se cuida, dos que se ayudan y una que agradece",
+        "pregunta": "¿Qué forma de amor representa cada cuadro?",
+        "nota": "Quien no cree puede representar el amor propio, a los demás y a la naturaleza con la misma exigencia."
+       },
+       {
+        "titulo": "Repasamos los símbolos religiosos",
+        "idea": "repasar identidad, cruz y pez, símbolos del entorno, fiestas chilenas y arte, con respeto por quienes creen distinto",
+        "referencias": [
+         "1 Corintios 1,18",
+         "Mateo 7,12"
+        ],
+        "escena": "el curso inventado hace un mapa de símbolos con una ficha de respeto para cada uno",
+        "pregunta": "¿Qué símbolo puedo describir y cómo se trata con respeto?"
+       }
+      ]
+     },
+     {
+      "numero": 5,
+      "tema": "Jesús comunica el mensaje de su Padre",
+      "descripcion": "Reconocer, en textos del Nuevo Testamento, cómo la tradición católica presenta a Jesús comunicando el mensaje central de Dios Padre con palabras, acciones y oración.",
+      "vocabulario": "Biblia, Nuevo Testamento, evangelio, Palabra, Padre, oración, confianza, misericordia",
+      "errores": [
+       "pensar que el Nuevo Testamento es un solo libro",
+       "creer que confiar es no hacer nada ni pedir ayuda"
+      ],
+      "clases": [
+       {
+        "titulo": "La Biblia comunica un mensaje",
+        "idea": "según el programa católico, la Sagrada Escritura es Palabra de Dios; el Nuevo Testamento reúne 27 libros, entre ellos los cuatro evangelios",
+        "referencias": [
+         "2 Timoteo 3,15-17",
+         "Lucas 1,1-4"
+        ],
+        "escena": "Nora ordena en un estante inventado los libros de una biblioteca bíblica y busca los evangelios",
+        "pregunta": "¿Dónde busca Nora lo que se cuenta sobre Jesús?",
+        "nota": "Lucas 1,1-4 explica que su autor investigó y escribió ordenadamente. 2 Timoteo 3 habla de las Escrituras; aplicar la idea de Palabra de Dios es enseñanza católica."
+       },
+       {
+        "titulo": "El relato: Jesús, la Palabra hecha persona",
+        "idea": "el evangelio de Juan llama Palabra a quien estaba con Dios y se hizo hombre; la tradición católica enseña que Jesús es esa Palabra y que muestra cómo es el Padre",
+        "referencias": [
+         "Juan 1,1.14",
+         "Juan 14,9"
+        ],
+        "escena": "un curso inventado compara enviar un mensaje escrito con llegar en persona a visitar",
+        "pregunta": "¿Qué dice el evangelio de Juan sobre la Palabra?",
+        "nota": "Tema abstracto: explicarlo con frases breves y atribuidas, sin tratarlo como hecho comprobado."
+       },
+       {
+        "titulo": "Jesús ora a su Padre en momentos importantes",
+        "idea": "el evangelio de Lucas cuenta que Jesús oraba en su bautismo, en lugares solitarios, antes de elegir a los Doce y antes de enseñar a orar",
+        "referencias": [
+         "Lucas 3,21",
+         "Lucas 5,16",
+         "Lucas 6,12-13",
+         "Lucas 11,1"
+        ],
+        "escena": "Octavio ordena cuatro tarjetas con momentos en que Jesús ora según Lucas",
+        "pregunta": "¿Qué estaba pasando en cada momento en que Jesús oró?"
+       },
+       {
+        "titulo": "Confiar en el Padre ante un desafío",
+        "idea": "el evangelio cuenta que Jesús confiaba en su Padre, y enseñó a pedir con confianza como a un padre bueno",
+        "referencias": [
+         "Lucas 11,9-13",
+         "Lucas 23,46"
+        ],
+        "escena": "antes de una presentación inventada, Paula está nerviosa, respira, pide ayuda y ensaya con su profesor",
+        "pregunta": "¿Qué hace Paula ante su desafío y en qué confía quien reza según este pasaje?",
+        "nota": "Lucas 23,46 es de la cruz: mencionarlo solo como confianza en el Padre, sin detalles. Confiar no reemplaza pedir ayuda, atención médica ni estudiar."
+       },
+       {
+        "titulo": "El mensaje central: Dios es un Padre misericordioso",
+        "idea": "la parábola del padre y sus dos hijos cuenta que el padre recibe con alegría al hijo que vuelve y sale a hablar con el que está enojado; la tradición católica ve en él la misericordia de Dios",
+        "referencias": [
+         "Lucas 15,11-32"
+        ],
+        "escena": "un grupo inventado representa tres escenas: partir, volver y la fiesta",
+        "pregunta": "¿Qué hace el padre con cada uno de sus hijos?",
+        "nota": "No presentar el maltrato o el abandono como algo que un niño deba aceptar; es una parábola."
+       },
+       {
+        "titulo": "Repasamos el mensaje que Jesús comunica",
+        "idea": "repasar la Biblia y los evangelios, la Palabra, la oración de Jesús, la confianza y la parábola del padre",
+        "referencias": [
+         "Juan 1,14",
+         "Lucas 15,11-32"
+        ],
+        "escena": "el curso inventado prepara un noticiero con las noticias que comunican los textos estudiados",
+        "pregunta": "¿Qué mensaje de Jesús puedo explicar con un texto del Nuevo Testamento?"
+       }
+      ]
+     },
+     {
+      "numero": 6,
+      "tema": "El anuncio del Reino de Dios",
+      "descripcion": "Descubrir el sentido del mensaje de Jesús sobre el Reino de Dios, a través de parábolas, de su oración y de las actitudes que la tradición católica relaciona con ese Reino.",
+      "vocabulario": "Reino de Dios, parábola, buena noticia, justicia, paz, perdón, reconciliación, servicio",
+      "errores": [
+       "imaginar el Reino de Dios como un país con fronteras en un mapa",
+       "creer que pedir perdón borra el deber de reparar el daño"
+      ],
+      "clases": [
+       {
+        "titulo": "Una buena noticia: el Reino de Dios",
+        "idea": "el evangelio cuenta que Jesús anunció que el Reino de Dios estaba cerca; en la tradición católica no es un país con fronteras, sino la vida según el amor de Dios",
+        "referencias": [
+         "Marcos 1,14-15",
+         "Lucas 17,20-21"
+        ],
+        "escena": "Quena anuncia al curso una buena noticia inventada y los demás preguntan de qué trata",
+        "pregunta": "¿Qué buena noticia anunciaba Jesús según el evangelio?"
+       },
+       {
+        "titulo": "Parábolas: la semilla de mostaza y la levadura",
+        "idea": "Jesús comparó el Reino con una semilla pequeña que crece mucho y con levadura que hace subir toda la masa",
+        "referencias": [
+         "Mateo 13,31-33"
+        ],
+        "escena": "Renato amasa pan en un taller inventado y mira cómo crece la masa",
+        "pregunta": "¿Qué enseñan la semilla y la levadura sobre el Reino?"
+       },
+       {
+        "titulo": "La oración de Jesús y sus peticiones",
+        "idea": "según el evangelio, Jesús enseñó a llamar Padre a Dios y a pedir la venida del Reino, el pan de cada día, el perdón y la protección",
+        "referencias": [
+         "Mateo 6,9-13",
+         "Lucas 11,2-4"
+        ],
+        "escena": "un grupo inventado dibuja un símbolo para cada petición: pan, manos, camino y escudo",
+        "pregunta": "¿Qué pide cada parte de la oración que enseñó Jesús?",
+        "nota": "No copiar la oración ni ninguna de sus frases; explicar las peticiones con palabras propias. No pedir que se rece."
+       },
+       {
+        "titulo": "Perdonar y reconciliarse",
+        "idea": "la tradición católica enseña que en el sacramento de la Reconciliación se expresa el perdón y el amor de Dios; reconciliarse pide reconocer la falta y reparar",
+        "referencias": [
+         "Juan 20,21-23",
+         "Mateo 18,21-22"
+        ],
+        "escena": "Sofía rompió sin querer la maqueta de Tomás, lo reconoce y le propone rearmarla juntos",
+        "pregunta": "¿Qué pasos dan Sofía y Tomás para reconciliarse?",
+        "nota": "No pedir confesar faltas propias ni detalles personales. Perdonar no obliga a seguir en una situación que hace daño: se avisa a un adulto de confianza. Mateo 18,21-22 trata del perdón entre hermanos."
+       },
+       {
+        "titulo": "Vivir el amor hoy: señales del Reino",
+        "idea": "dar de comer, acoger, visitar y acompañar son acciones que la tradición católica relaciona con el Reino, y pueden hacerlas personas creyentes y no creyentes",
+        "referencias": [
+         "Mateo 25,35-40",
+         "Romanos 14,17"
+        ],
+        "escena": "en un barrio inventado, un curso organiza con adultos una colecta de libros y una visita a un hogar de mayores",
+        "pregunta": "¿Qué acciones muestran justicia, paz y alegría en ese barrio?",
+        "nota": "Las visitas y ayudas se hacen con adultos responsables."
+       },
+       {
+        "titulo": "Repasamos el Reino de Dios",
+        "idea": "repasar el anuncio, las parábolas, las peticiones de la oración, la reconciliación y las acciones de amor",
+        "referencias": [
+         "Marcos 1,15",
+         "Mateo 13,31-33"
+        ],
+        "escena": "el curso inventado escribe un cuento sobre un pueblo donde se vive como en las parábolas",
+        "pregunta": "¿Qué puedo explicar sobre el Reino que anuncia Jesús?"
+       }
+      ]
+     },
+     {
+      "numero": 1,
+      "tema": "Las personas y la naturaleza: el cuidado de la casa común",
+      "descripcion": "Comprender la relación entre las personas y la naturaleza, el compromiso ecológico y el crecimiento de toda la persona, a partir de relatos de la creación y de la enseñanza social de la Iglesia.",
+      "vocabulario": "ecosistema, casa común, creación, cultivar, cuidar, responsabilidad, encíclica, equilibrio",
+      "errores": [
+       "creer que las personas pueden usar la naturaleza sin ningún límite",
+       "pensar que una acción pequeña nunca cambia nada en el entorno"
+      ],
+      "clases": [
+       {
+        "titulo": "Todo está conectado en el entorno",
+        "idea": "las personas, los animales, las plantas, el agua y el suelo dependen unos de otros, y lo que hace la gente puede dañar o proteger ese equilibrio",
+        "referencias": [
+         "Salmo 104,10-14"
+        ],
+        "escena": "en un estero inventado, la basura tapa el agua y las ranas y las aves se alejan",
+        "pregunta": "¿Qué cambia en el estero cuando se acumula basura y quiénes se afectan?",
+        "nota": "Salmo 104,10-14 describe agua para animales y plantas; los ejemplos de ecosistema son conocimientos de ciencias."
+       },
+       {
+        "titulo": "El relato: cultivar y cuidar el jardín",
+        "idea": "según el programa católico, Génesis cuenta que Dios puso al ser humano en el jardín del Edén para que lo cultivara y lo cuidara",
+        "referencias": [
+         "Génesis 2,4-17"
+        ],
+        "escena": "un curso inventado cuida un huerto: unos siembran, otros riegan y otros protegen los brotes",
+        "pregunta": "¿Qué dos tareas recibe el ser humano en el jardín del relato?",
+        "nota": "Los dos relatos de Génesis 1 y 2 se presentan como relatos de fe, no como explicación científica."
+       },
+       {
+        "titulo": "Dos relatos, un mismo cuidado",
+        "idea": "el primer relato cuenta la creación en siete días y el encargo dado a las personas; el segundo cuenta el jardín; la tradición católica enseña que dominar la tierra significa administrarla con responsabilidad",
+        "referencias": [
+         "Génesis 1,26-31",
+         "Génesis 2,1-3",
+         "Génesis 2,15"
+        ],
+        "escena": "dos grupos inventados comparan las dos narraciones en una tabla con semejanzas y diferencias",
+        "pregunta": "¿En qué se parecen y en qué se diferencian los dos relatos?"
+       },
+       {
+        "titulo": "Laudato si': la casa común",
+        "idea": "en la encíclica Laudato si', publicada en 2015, el papa Francisco llama a la Tierra casa común e invita a todas las personas a cuidarla y a pensar en los más pobres y en las próximas generaciones",
+        "referencias": [
+         "Génesis 2,15",
+         "Salmo 24,1"
+        ],
+        "escena": "un grupo inventado lee un resumen de la encíclica y elige cómo ahorrar agua y reducir basura en la sala",
+        "pregunta": "¿A quiénes invita la encíclica a cuidar la casa común y por qué?",
+        "nota": "No citar frases de la encíclica; resumir con palabras propias."
+       },
+       {
+        "titulo": "Francisco de Asís y la responsabilidad ante los seres vivos",
+        "idea": "la tradición católica recuerda a Francisco de Asís por llamar hermanos a los seres de la creación; tener una mascota exige alimentarla, protegerla y respetar a los vecinos",
+        "referencias": [
+         "Salmo 148,7-10",
+         "Proverbios 12,10"
+        ],
+        "escena": "Úrsula quiere adoptar un perro inventado y su familia revisa tiempo, gastos, salud y reglas del barrio",
+        "pregunta": "¿Qué responsabilidades debe revisar la familia antes de adoptar?",
+        "nota": "El Cántico de las criaturas se menciona sin copiarlo. Los animales silvestres o exóticos no son mascotas; no tocar animales desconocidos."
+       },
+       {
+        "titulo": "Repasamos nuestra relación con la creación",
+        "idea": "repasar la conexión entre seres vivos, los dos relatos, la casa común y las responsabilidades concretas, junto con la relación con los demás",
+        "referencias": [
+         "Génesis 2,15",
+         "Salmo 104,24"
+        ],
+        "escena": "el curso inventado prepara un plan de reciclaje con turnos, lugares y un acuerdo de convivencia",
+        "pregunta": "¿Qué compromisos de cuidado puedo explicar y poner en práctica con otros?"
+       }
+      ]
+     }
+    ]
+   },
+   "EVA": {
+    "semanas": 40,
+    "unidades": [
+     {
+      "numero": 0,
+      "titulo": "Últimos momentos de la vida terrenal de Jesús",
+      "semanas": 3,
+      "paginas": "65-66",
+      "tema": "El rechazo, la muerte y la resurrección de Jesús según esta tradición",
+      "descripcion": "Distinguir cómo fue recibido y rechazado Jesús, reconocer el valor que la tradición evangélica da a su muerte y ubicar lo que los relatos cuentan después de su resurrección.",
+      "vocabulario": "traición, rechazo, humillación, sacrificio, cruz, sepulcro, resurrección, testigo",
+      "errores": [
+       "mezclar lo que pasó antes y después de la resurrección",
+       "creer que hace falta describir el dolor para entender el relato"
+      ],
+      "objetivos_unidad": [
+       "Distinguir actitudes de aceptación y rechazo hacia Jesús",
+       "Reconocer la importancia que la tradición da al sacrificio de Jesús",
+       "Ubicar los hechos que siguen a la resurrección"
+      ],
+      "clases": [
+       {
+        "titulo": "La traición y la humillación de Jesús",
+        "idea": "Mateo cuenta que Judas lo entregó, que sus amigos huyeron, que Pedro dijo no conocerlo y que otros se burlaron de él, mientras algunas personas se mantuvieron cerca",
+        "referencias": [
+         "Mateo 26:14-16",
+         "Mateo 26:47-56",
+         "Mateo 26:69-75",
+         "Mateo 27:27-31",
+         "Mateo 27:55-61"
+        ],
+        "escena": "en un patio inventado, un grupo se burla de un niño y una niña se acerca y busca a un adulto",
+        "pregunta": "¿Qué actitudes de rechazo y de cercanía aparecen en el relato?",
+        "objetivos": [
+         1
+        ],
+        "nota": "El programa cita Mateo 26-27 completos; se usan estos versículos y se omiten golpes, azotes y el final de Judas. Ante burlas se avisa a un adulto."
+       },
+       {
+        "titulo": "El sentido de la muerte de Jesús",
+        "idea": "Marcos cuenta que Jesús murió en la cruz, que la cortina del templo se rasgó y que un centurión lo reconoció como Hijo de Dios; en esta tradición se enseña que entregó su vida una vez y para siempre",
+        "referencias": [
+         "Marcos 15:21-41",
+         "Hebreos 10:10"
+        ],
+        "escena": "un curso inventado mira tres tarjetas: cruz, cortina y un soldado que mira",
+        "pregunta": "Según esta tradición, ¿por qué es importante la muerte de Jesús?",
+        "objetivos": [
+         2
+        ],
+        "nota": "Sin detalles de dolor. Hebreos 10:10 sostiene la idea de una sola entrega para siempre."
+       },
+       {
+        "titulo": "Jesús muestra su poder al resucitar",
+        "idea": "los relatos cuentan que las mujeres hallaron la tumba vacía y recibieron la noticia de la resurrección, y que después Jesús se apareció a sus seguidores",
+        "referencias": [
+         "Marcos 16:1-15",
+         "1 Corintios 15:3-8"
+        ],
+        "escena": "un grupo inventado ordena escenas: perfumes, piedra corrida, noticia y encuentros",
+        "pregunta": "¿Qué ocurrió primero y qué ocurrió después según estos textos?",
+        "objetivos": [
+         3
+        ],
+        "nota": "El programa cita Marcos 16 completo; no usar 16:17-18."
+       }
+      ]
+     },
+     {
+      "numero": 1,
+      "titulo": "La fe que conquista promesas",
+      "semanas": 8,
+      "paginas": "67-69",
+      "tema": "Josué, las promesas de Dios y la fe que obedece según esta tradición",
+      "descripcion": "Identificar enseñanzas del libro de Josué, comprender promesas dadas a Josué y a Israel y reconocer cómo la tradición evangélica relaciona hoy la fe, la obediencia y la confianza en Dios.",
+      "vocabulario": "Josué, promesa, fe, obediencia, valiente, meditar, Jordán, dependencia",
+      "errores": [
+       "creer que una promesa de Dios hace innecesario esforzarse",
+       "pensar que las promesas dadas a Josué son premios que se exigen cuando uno quiere"
+      ],
+      "objetivos_unidad": [
+       "Identificar enseñanzas del libro de Josué",
+       "Comprender las promesas dadas al pueblo de Israel",
+       "Conocer promesas dadas a Josué",
+       "Reconocer la vigencia que esta tradición da a las promesas",
+       "Descubrir la importancia de la fe y la obediencia",
+       "Valorar las promesas en la vida actual",
+       "Valorar la perseverancia en la fe",
+       "Valorar la dependencia de Dios"
+      ],
+      "clases": [
+       {
+        "titulo": "Enseñanzas del libro de Josué",
+        "idea": "el libro cuenta que Dios animó a Josué a ser valiente, a meditar la Ley, y que el pueblo cruzó el río Jordán confiando en su guía",
+        "referencias": [
+         "Josué 1:3-13",
+         "Josué 3:7-17"
+        ],
+        "escena": "Valentina anota en su cuaderno inventado tres enseñanzas mientras escucha el relato",
+        "pregunta": "¿Qué enseñanzas se descubren en el comienzo del libro de Josué?",
+        "objetivos": [
+         1
+        ],
+        "nota": "El programa cita «Josué 1:3.5.8-9.13; 3:7, entre otras»."
+       },
+       {
+        "titulo": "Grandes promesas para el pueblo",
+        "idea": "el libro cuenta que Dios prometió a su pueblo ayuda y una tierra, y que al final se dice que sus buenas promesas se cumplieron",
+        "referencias": [
+         "Josué 21:43-45",
+         "Josué 23:14"
+        ],
+        "escena": "un curso inventado hace una línea de tiempo con una promesa y su cumplimiento",
+        "pregunta": "¿Qué prometió Dios al pueblo según el relato y qué se dice al final?",
+        "objetivos": [
+         2
+        ],
+        "nota": "El programa cita además Josué 10:8, 10:14 y 17:18, ligados a batallas; no se describen combates ni se presenta la guerra como ejemplo para hoy."
+       },
+       {
+        "titulo": "Promesas que recibe Josué",
+        "idea": "Dios prometió dar a Josué y a su pueblo los lugares que pisaran, y a Josué acompañarlo como a Moisés, no dejarlo y estar con él dondequiera que fuera",
+        "referencias": [
+         "Josué 1:3-9"
+        ],
+        "escena": "Walter dibuja cuatro huellas inventadas y escribe una promesa en cada una",
+        "pregunta": "¿Qué promesas recibe Josué y qué se le pide?",
+        "objetivos": [
+         3
+        ]
+       },
+       {
+        "titulo": "Meditar la palabra para vivir las promesas",
+        "idea": "en el relato Dios pide a Josué pensar en el libro de la Ley de día y de noche, cumplirlo y no temer; esta tradición enseña que sus hijos se acercan hoy a la Biblia con ese ejemplo",
+        "referencias": [
+         "Josué 1:8-9"
+        ],
+        "escena": "Ximena separa diez minutos inventados al día para leer, pensar y practicar una enseñanza",
+        "pregunta": "¿Qué pasos pide el pasaje y qué ánimo entrega?",
+        "objetivos": [
+         4
+        ],
+        "nota": "El pasaje habla a Josué; su aplicación actual es enseñanza de la tradición y debe atribuirse. No prometer éxito en notas o juegos."
+       },
+       {
+        "titulo": "Fe y obediencia hasta el final",
+        "idea": "al despedirse, Josué recuerda que no falló ninguna de las buenas promesas y pide al pueblo mantenerse fiel",
+        "referencias": [
+         "Josué 23:6-14"
+        ],
+        "escena": "Yago cumple un encargo inventado de regar hasta el último día, aunque ya nadie lo mira",
+        "pregunta": "¿Qué recuerda Josué y qué pide al pueblo?",
+        "objetivos": [
+         5
+        ],
+        "nota": "Obedecer no significa aceptar algo que hace daño. No usar los versículos como rechazo de personas de otras creencias."
+       },
+       {
+        "titulo": "Las promesas en nuestro tiempo",
+        "idea": "esta tradición relaciona las promesas con hoy: Pedro habla de promesas muy valiosas, Jesús ofrece descanso a los cansados y Esdras se dispuso a estudiar, practicar y enseñar la Ley",
+        "referencias": [
+         "2 Pedro 1:4",
+         "Mateo 11:28-29",
+         "Esdras 7:10"
+        ],
+        "escena": "Zoe ve cansado a un compañero inventado y le ofrece ayuda mientras avisa a su profesora",
+        "pregunta": "¿Qué enseña cada uno de los tres pasajes?",
+        "objetivos": [
+         6
+        ],
+        "nota": "El programa cita 2 Pedro 1:14, que habla de la partida del autor; el texto sobre las promesas es 2 Pedro 1:4. El descanso no reemplaza dormir ni pedir ayuda cuando hace falta."
+       },
+       {
+        "titulo": "La buena batalla de la fe",
+        "idea": "Pablo anima a Timoteo a pelear la buena batalla de la fe: una imagen de perseverar buscando la justicia, el amor, la paciencia y la mansedumbre",
+        "referencias": [
+         "1 Timoteo 6:11-12"
+        ],
+        "escena": "Amaro entrena con paciencia para una carrera inventada y no se rinde ni hace trampa",
+        "pregunta": "¿A qué se llama batalla en este pasaje y cómo se enfrenta?",
+        "objetivos": [
+         7
+        ],
+        "nota": "Es una imagen: no es pelear con personas. El objetivo menciona a la familia: no pedir datos de la familia del estudiante."
+       },
+       {
+        "titulo": "Unidos y dependiendo de Dios",
+        "idea": "en esta tradición se enseña a depender de Dios: Pedro habla de participar de su naturaleza por sus promesas y Juan enseña que quien guarda su palabra permanece unido a él",
+        "referencias": [
+         "2 Pedro 1:4",
+         "1 Juan 2:5"
+        ],
+        "escena": "una cordada inventada sube un cerro con una guía y cada persona avanza sin soltarse del grupo",
+        "pregunta": "¿Qué muestra, según estos pasajes, que alguien está unido a Dios?",
+        "objetivos": [
+         8
+        ],
+        "nota": "El programa escribe «Juan 2:5» (relato de las bodas de Caná); por el tema se usa 1 Juan 2:5. Depender de Dios no excluye pedir ayuda a personas."
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "titulo": "Los jueces de Israel: débiles dirigidos por Dios",
+      "semanas": 9,
+      "paginas": "70-72",
+      "tema": "El libro de Jueces y las personas que Dios usó según esta tradición",
+      "descripcion": "Conocer el panorama del libro de Jueces, el proceso de restauración que cuenta y las historias de Débora, Gedeón, Jefté y Sansón, como las presenta la tradición evangélica.",
+      "vocabulario": "juez, jueza, clamor, restauración, valiente, rechazo, carácter, gracia",
+      "errores": [
+       "imaginar a los jueces de Israel como jueces de un tribunal actual solamente",
+       "creer que la fuerza de Sansón le permitía hacer cualquier cosa sin consecuencias"
+      ],
+      "objetivos_unidad": [
+       "Conocer el panorama del libro de Jueces",
+       "Relacionar el proceso de Israel con la restauración",
+       "Identificar la sabiduría de Débora",
+       "Comprender la transformación de Gedeón",
+       "Analizar la obediencia de Gedeón y su victoria",
+       "Conocer que Jefté fue escogido a pesar del rechazo",
+       "Identificar la importancia de cuidar el carácter",
+       "Sintetizar cómo la gracia supera la debilidad"
+      ],
+      "clases": [
+       {
+        "titulo": "Panorama del libro de Jueces",
+        "idea": "el libro cuenta la época después de Josué, cuando Dios levantaba jueces o líderes para ayudar a Israel; entre ellos están Débora, Gedeón, Jefté y Sansón",
+        "referencias": [
+         "Jueces 2:6-19"
+        ],
+        "escena": "Belén arma en un mural inventado una línea de tiempo con cuatro nombres",
+        "pregunta": "¿Qué hacían los jueces y cuáles se estudian en esta unidad?",
+        "objetivos": [
+         1
+        ],
+        "nota": "El programa cita Jueces 1-21; no usar relatos de violencia ni de los capítulos finales. Jueces 2 no da los nombres: son los que se estudian en la unidad (capítulos 4, 6, 11 y 13)."
+       },
+       {
+        "titulo": "El ciclo: alejarse, clamar y ser restaurado",
+        "idea": "el libro repite un proceso: el pueblo olvida lo recibido, se aleja, pasa por una crisis, clama por ayuda y Dios lo restaura; la tradición lo compara con la vida de una persona creyente",
+        "referencias": [
+         "Jueces 2:11-19",
+         "Jueces 3:7-9"
+        ],
+        "escena": "César descuida un juego compartido, ve el problema, pide ayuda y lo arregla con otros",
+        "pregunta": "¿Cuáles son las etapas del ciclo y en qué orden aparecen?",
+        "objetivos": [
+         2
+        ],
+        "nota": "No decir que toda dificultad actual es castigo; nunca culpar a quien sufre."
+       },
+       {
+        "titulo": "Débora: una jueza sabia y valiente",
+        "idea": "Débora era profetisa y jueza; atendía bajo una palmera, llamó a Barac, lo acompañó y después cantaron para agradecer la victoria",
+        "referencias": [
+         "Jueces 4:4-10",
+         "Jueces 4:14",
+         "Jueces 5:1-3"
+        ],
+        "escena": "Dafne escucha a dos compañeros en un conflicto inventado antes de proponer una salida justa",
+        "pregunta": "¿Qué acciones de Débora muestran sabiduría y valentía?",
+        "objetivos": [
+         3
+        ],
+        "nota": "Omitir la muerte de Sísara y las armas; la valentía hoy no incluye pelear."
+       },
+       {
+        "titulo": "Gedeón: del miedo al valor",
+        "idea": "Gedeón trillaba trigo escondido; recibió el saludo de valiente guerrero, se sentía el menor, pidió una señal y obedeció de noche aunque tenía miedo",
+        "referencias": [
+         "Jueces 6:11-27",
+         "Jueces 6:36-40"
+        ],
+        "escena": "Eloísa teme hablar en público, ensaya con una persona de confianza y da su primer paso",
+        "pregunta": "¿Cómo era Gedeón al principio y qué cambió?",
+        "objetivos": [
+         4
+        ]
+       },
+       {
+        "titulo": "La victoria de Gedeón con trescientos",
+        "idea": "el relato cuenta que Dios redujo el grupo de Gedeón a trescientos y que con cuernos, cántaros y antorchas vencieron, para mostrar que la victoria venía de Dios",
+        "referencias": [
+         "Jueces 7:1-8",
+         "Jueces 7:15-22",
+         "2 Corintios 12:9"
+        ],
+        "escena": "un equipo pequeño inventado sigue las instrucciones y logra terminar un mural grande",
+        "pregunta": "¿Qué usaron los trescientos y qué enseña esta tradición con el relato?",
+        "objetivos": [
+         5,
+         8
+        ],
+        "nota": "El programa cita Jueces 6; la victoria se cuenta en Jueces 7. Omitir muertes. 2 Corintios 12:9 sostiene el título del tema (poder en la debilidad)."
+       },
+       {
+        "titulo": "Jefté: rechazado, pero escogido",
+        "idea": "los hermanos de Jefté lo echaron de la casa; tiempo después los ancianos lo buscaron para guiar al pueblo, y la tradición enseña que Dios tenía un plan para él",
+        "referencias": [
+         "Jueces 11:1-11"
+        ],
+        "escena": "a Franco no lo eligen en un juego inventado, lo conversa con una adulta y luego un grupo lo invita",
+        "pregunta": "¿Qué le ocurrió a Jefté y cómo cambió su situación?",
+        "objetivos": [
+         6
+        ],
+        "nota": "No mencionar el origen de su madre (11:1) ni su voto ni su hija (11:29-40). No pedir experiencias personales de rechazo: usar personajes."
+       },
+       {
+        "titulo": "Sansón: la fuerza necesita carácter",
+        "idea": "Sansón tuvo una gran fuerza y desde antes de nacer fue apartado para Dios; descuidó su compromiso y perdió la fuerza, y al final volvió a clamar a Dios; la tradición relaciona carácter y unción",
+        "referencias": [
+         "Jueces 13:2-5",
+         "Jueces 13:24-25",
+         "Jueces 16:17-22",
+         "Jueces 16:28"
+        ],
+        "escena": "Gloria tiene mucho talento para el fútbol inventado, pero necesita cumplir acuerdos y cuidar a su equipo",
+        "pregunta": "¿Qué compromiso tenía Sansón y qué pasó cuando lo descuidó?",
+        "objetivos": [
+         7
+        ],
+        "nota": "El programa cita Jueces 13-16; omitir relaciones amorosas, engaños íntimos, ceguera, peleas y derrumbe. Explicar «unción» como la capacidad que, según esta tradición, Dios da para una tarea."
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "titulo": "Un hombre conforme al corazón de Dios",
+      "semanas": 8,
+      "paginas": "73-75",
+      "tema": "Saúl y David según los libros de Samuel y los Salmos",
+      "descripcion": "Conocer la historia del rey Saúl y la vida de David, las acciones y actitudes que la tradición evangélica destaca, su adoración y su amistad con Jonatán.",
+      "vocabulario": "rey, ungir, corazón, obedecer, salmo, adoración, amistad, misericordia",
+      "errores": [
+       "creer que David fue elegido por ser el más alto o el más fuerte",
+       "pensar que adorar es solo cantar con palabras difíciles"
+      ],
+      "objetivos_unidad": [
+       "Conocer la historia del rey Saúl",
+       "Distinguir rasgos de David según el corazón de Dios",
+       "Descubrir la relación que la tradición ve entre David y Cristo",
+       "Reconocer consecuencias de desobedecer",
+       "Comprender la misericordia de Dios con David",
+       "Inferir la importancia de la adoración",
+       "Identificar principios de la amistad de David y Jonatán"
+      ],
+      "clases": [
+       {
+        "titulo": "Saúl, un rey como los de otros pueblos",
+        "idea": "el pueblo pidió un rey como las demás naciones; Saúl, alto y de buena presencia, fue ungido, comenzó con humildad y más tarde desobedeció",
+        "referencias": [
+         "1 Samuel 8:4-9",
+         "1 Samuel 9:1-2",
+         "1 Samuel 10:1",
+         "1 Samuel 10:20-24",
+         "1 Samuel 15:10-23"
+        ],
+        "escena": "un curso inventado elige un encargado y piensa si basta con que sea alto o popular",
+        "pregunta": "¿Cómo llegó Saúl a ser rey y qué falló después?",
+        "objetivos": [
+         1,
+         4
+        ],
+        "nota": "El programa cita 1 Samuel 8-15; omitir guerras y muertes. Samuel enseña que obedecer vale más que ofrecer sacrificios."
+       },
+       {
+        "titulo": "David es ungido: Dios mira el corazón",
+        "idea": "Samuel visitó a Isaí; Dios le dijo que no mirara la apariencia, y eligió al menor, David, que cuidaba ovejas",
+        "referencias": [
+         "1 Samuel 16:1-13"
+        ],
+        "escena": "Helena casi no nota al compañero callado que siempre ayuda a ordenar",
+        "pregunta": "¿Qué miraba Samuel al principio y qué mira Dios según el relato?",
+        "objetivos": [
+         2
+        ]
+       },
+       {
+        "titulo": "David y Goliat: la fe ante un gigante",
+        "idea": "el relato cuenta que Goliat desafiaba a Israel y que David, confiando en Dios, rechazó la armadura y venció con su honda y una piedra; esta tradición lo relaciona con la victoria de Cristo",
+        "referencias": [
+         "1 Samuel 17:4-11",
+         "1 Samuel 17:32-50"
+        ],
+        "escena": "Isidro enfrenta un gigante de papel inventado llamado problema difícil y lo divide en pasos",
+        "pregunta": "¿En qué confió David y cómo se preparó?",
+        "objetivos": [
+         2,
+         3
+        ],
+        "nota": "Omitir la espada y la decapitación (17:51). La honda no es un juguete; los conflictos de hoy se resuelven sin golpes y con un adulto."
+       },
+       {
+        "titulo": "David en el palacio: útil y envidiado",
+        "idea": "David tocaba el arpa y servía bien a Saúl; cuando el pueblo lo alabó, Saúl sintió envidia y quiso dañarlo, y David actuó con prudencia",
+        "referencias": [
+         "1 Samuel 16:21-23",
+         "1 Samuel 18:5-16",
+         "1 Samuel 19:9-10"
+        ],
+        "escena": "Josefina recibe aplausos por su dibujo inventado y un compañero se molesta",
+        "pregunta": "¿Por qué sintió envidia Saúl y cómo se comportó David?",
+        "objetivos": [
+         2,
+         4
+        ],
+        "nota": "Mencionar solo que Saúl quiso dañarlo y David se alejó; quien está en peligro sale y avisa a un adulto."
+       },
+       {
+        "titulo": "Los salmos: adorar con poesía",
+        "idea": "los salmos 23, 84 y 91 comparan a Dios con un pastor, expresan alegría por su casa y lo llaman refugio; esta tradición los usa para adorar",
+        "referencias": [
+         "Salmo 23:1-6",
+         "Salmo 84:1-4",
+         "Salmo 91:1-4"
+        ],
+        "escena": "Kevin elige una imagen inventada, pastor, casa o refugio, para cada poema",
+        "pregunta": "¿Qué imagen usa cada salmo y qué sentimiento expresa?",
+        "objetivos": [
+         5,
+         6
+        ],
+        "nota": "El programa atribuye estos salmos a David; en la Biblia, el 84 se presenta como de los hijos de Coré y el 91 no indica autor: decirlo con claridad. En algunas Biblias los números son 22, 83 y 90."
+       },
+       {
+        "titulo": "David y Jonatán: una amistad sincera",
+        "idea": "Jonatán, hijo de Saúl, quiso a David, hizo un pacto con él, le regaló su manto, habló bien de él, lo advirtió del peligro y lo animó",
+        "referencias": [
+         "1 Samuel 18:1-4",
+         "1 Samuel 19:1-7",
+         "1 Samuel 20:41-42",
+         "1 Samuel 23:16-18"
+        ],
+        "escena": "Lorenzo defiende con respeto a una amiga inventada cuando otros hablan mal de ella",
+        "pregunta": "¿Qué acciones muestran la lealtad de Jonatán?",
+        "objetivos": [
+         7
+        ],
+        "nota": "Una amistad sana no pide guardar secretos que ponen en peligro."
+       }
+      ]
+     },
+     {
+      "numero": 4,
+      "titulo": "La Biblia",
+      "semanas": 8,
+      "paginas": "76-78",
+      "tema": "Origen, partes, transmisión y mensaje de la Biblia según esta tradición",
+      "descripcion": "Identificar lo que la tradición evangélica enseña sobre el origen de la Biblia, reconocer las partes del Antiguo y del Nuevo Testamento, conocer cómo se transmitió y descubrir su sabiduría, a Jesús como centro y las parábolas.",
+      "vocabulario": "Biblia, inspiración, Antiguo Testamento, Nuevo Testamento, copista, traducción, sabiduría, parábola",
+      "errores": [
+       "creer que la Biblia es un solo libro escrito en un solo momento",
+       "pensar que la Biblia se escribió originalmente en español"
+      ],
+      "objetivos_unidad": [
+       "Identificar el origen y autor que la tradición reconoce a la Biblia",
+       "Determinar la estructura del Antiguo Testamento",
+       "Ubicar la estructura del Nuevo Testamento",
+       "Conocer cómo se transmitió el texto",
+       "Descubrir la sabiduría de la Biblia",
+       "Reconocer que cada pasaje entrega una enseñanza",
+       "Identificar a Jesús como centro de la Biblia",
+       "Inferir enseñanzas de las parábolas"
+      ],
+      "clases": [
+       {
+        "titulo": "La Biblia, un libro inspirado",
+        "idea": "según la tradición evangélica, Dios es autor de la Biblia porque inspiró a quienes la escribieron; es una colección de 66 libros en sus ediciones evangélicas",
+        "referencias": [
+         "2 Timoteo 3:16-17",
+         "2 Pedro 1:21"
+        ],
+        "escena": "Maite abre una biblioteca inventada de un solo tomo y descubre muchos libros dentro",
+        "pregunta": "¿Qué enseña esta tradición sobre el origen de la Biblia?",
+        "objetivos": [
+         1
+        ],
+        "nota": "Neutral: otras tradiciones cristianas incluyen más libros en el Antiguo Testamento."
+       },
+       {
+        "titulo": "Las partes del Antiguo Testamento",
+        "idea": "en las Biblias evangélicas el Antiguo Testamento tiene 39 libros: 5 de la Ley, 12 históricos, 5 poéticos, 5 profetas mayores y 12 profetas menores",
+        "referencias": [
+         "Salmo 119:14",
+         "Salmo 119:16"
+        ],
+        "escena": "Nicanor ordena fichas inventadas en cinco repisas",
+        "pregunta": "¿En qué repisa va cada grupo de libros y cuántos tiene?",
+        "objetivos": [
+         2
+        ],
+        "nota": "Los versículos expresan alegría por los mandatos de Dios; la clasificación es la usada en las Biblias evangélicas, no está en esos versículos."
+       },
+       {
+        "titulo": "Las partes del Nuevo Testamento",
+        "idea": "el Nuevo Testamento tiene 27 libros: 4 evangelios, Hechos, 13 cartas de Pablo, 8 cartas más (Hebreos y las generales) y Apocalipsis",
+        "referencias": [
+         "Juan 5:39",
+         "Lucas 24:44"
+        ],
+        "escena": "Olivia recorre con un marcador inventado el índice para encontrar cada grupo",
+        "pregunta": "¿Qué grupos forman el Nuevo Testamento y cuál va primero?",
+        "objetivos": [
+         3
+        ],
+        "nota": "Juan 5:39 habla de examinar las Escrituras que dan testimonio de Jesús; no contiene la clasificación."
+       },
+       {
+        "titulo": "Cómo se transmitió la Biblia",
+        "idea": "los relatos se contaron de viva voz, se escribieron en hebreo, arameo y griego, se copiaron a mano, se tradujeron y se imprimieron",
+        "referencias": [
+         "Salmo 119:13-14",
+         "Deuteronomio 6:6-7",
+         "Jeremías 36:4"
+        ],
+        "escena": "Pascual arma una línea de tiempo inventada: voz, rollo, copia, traducción e imprenta",
+        "pregunta": "¿En qué orden se transmitió el texto bíblico?",
+        "objetivos": [
+         4
+        ],
+        "nota": "Datos históricos seguros: traducción griega antigua del Antiguo Testamento (Septuaginta); latín (Vulgata, Jerónimo); imprenta de Gutenberg hacia 1450; Biblia en español de Casiodoro de Reina (1569) revisada por Cipriano de Valera (1602). No copiar texto de ninguna traducción."
+       },
+       {
+        "titulo": "La sabiduría que enseña la Biblia",
+        "idea": "estos pasajes dicen que el respeto a Dios es el comienzo del saber, que es feliz quien halla sabiduría, que la sabiduría fortalece y que el salmista promete guardar las enseñanzas justas",
+        "referencias": [
+         "Proverbios 1:7",
+         "Proverbios 3:13",
+         "Eclesiastés 7:19",
+         "Salmo 119:106"
+        ],
+        "escena": "Quintín duda antes de responder enojado, pide consejo y elige una respuesta sabia",
+        "pregunta": "¿Qué dice cada pasaje sobre la sabiduría?",
+        "objetivos": [
+         5,
+         6
+        ],
+        "nota": "El «temor» de Proverbios 1:7 se explica como respeto, no como miedo."
+       },
+       {
+        "titulo": "Jesús, el centro de la Biblia",
+        "idea": "en esta tradición se enseña que toda la Biblia conduce a Jesús: Juan lo presenta como la Palabra, y Colosenses dice que en él habita la plenitud y que por él llega la paz",
+        "referencias": [
+         "Juan 1:1",
+         "Juan 1:14",
+         "Colosenses 1:19-20",
+         "Lucas 24:27"
+        ],
+        "escena": "Rocío une con hilos inventados distintos relatos a una tarjeta central",
+        "pregunta": "¿Por qué esta tradición pone a Jesús en el centro?",
+        "objetivos": [
+         7
+        ],
+        "nota": "Atribuir siempre como enseñanza de la tradición; mencionar la cruz sin detalles."
+       },
+       {
+        "titulo": "Las parábolas de Jesús",
+        "idea": "las parábolas son relatos con enseñanza: la del padre y sus dos hijos habla de recibir al que vuelve, y las del tesoro, la perla y la red hablan del valor del Reino y de lo que se separa al final",
+        "referencias": [
+         "Lucas 15:11-32",
+         "Mateo 13:44-50"
+        ],
+        "escena": "Simón cuenta una historia inventada sobre algo muy valioso para explicar una idea",
+        "pregunta": "¿Qué enseña cada parábola sobre el Reino de Dios?",
+        "objetivos": [
+         8
+        ],
+        "nota": "El programa cita Mateo 13:20-47 y 13:45-46; se usan 13:44-50. En la red, no amenazar ni detallar el castigo final."
        }
       ]
      }

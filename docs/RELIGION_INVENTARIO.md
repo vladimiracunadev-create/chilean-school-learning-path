@@ -65,22 +65,72 @@ Fecha de lectura de las fuentes: 2026-12-01.
 
 El PDF evangélico trae algunas citas con errores evidentes o que no corresponden al tema. Se usó la referencia que sí lo sostiene y cada caso queda anotado en la [guía](religion/1-basico-religion-evangelica.md): Santa Cena, arresto, resurrección, cristianismo hoy (no se usa Marcos 16:17-18 por la edad), responsabilidad ante la creación («Salmo1:15:16»), situación histórica (Mateo 19:23), milagros («Lucas 1:29-31»), juicio de Jesús, Hechos 4:14 y Juan 5:30 y 47. Una autoridad evangélica debe confirmarlas.
 
+## 5 bis. 2.º básico: cifras confirmadas contando en los textos
+
+| Asignatura | Unidades del programa | Objetivos en el catálogo | Clases | Semanas que declara el programa |
+|---|---:|---:|---:|---:|
+| Religión Católica | 4 | 5 OA | 30 | 38 |
+| Religión Evangélica | 5 (unidades 0 a 4) | 5 (una por unidad; 38 objetivos de unidad) | 38 | 38 (suma de sus unidades) |
+| **Total** | | **10** | **68** | |
+
+- La estimación previa era de unas 65 clases (unas 35 evangélicas). El conteo de temas oficiales por unidad da 3 + 6 + 9 + 10 + 10 = **38**.
+- En el programa católico, el OA 3 aparece en las unidades 1 y 3, y el OA 4 en las unidades 2, 3 y 4; cada OA se publica una vez, con sus 6 clases.
+- Las semanas por unidad evangélica son 3, 5, 10, 10 y 10.
+
+### Referencias y datos de 2.º básico que se ajustaron
+
+Cada caso queda anotado en la [guía evangélica](religion/2-basico-religion-evangelica.md) y requiere confirmación de la autoridad religiosa:
+
+- La unidad 3 llama «primo» a Lot; Génesis 11:27 y 12:5 lo presentan como sobrino de Abram, y así se escribe.
+- «Dios cubre al ser humano con su provisión» no trae referencia: se usan Génesis 3:21 y 4:15.
+- Génesis 19 se usa solo en los versículos 15 a 17 y 29, por la edad; la «pureza» se atribuye al programa y se trabaja como corazón limpio.
+- Génesis 14:17ss se acota a 14:17-20; el cambio de nombre de Sara está en 17:15-16, fuera del rango citado (17:1-14).
+- Hebreos 11:1-10 se amplía al versículo 11 para incluir el ejemplo de Sara, porque el programa pide hombres y mujeres.
+- El programa llama joven a Abel; el relato no indica su edad.
+- Los relatos sensibles (Caín y Abel, el diluvio, la cruz, Génesis 16 y 22) se cuentan sin detalles y requieren revisión de especialista antes del aula.
+
+## 5 ter. 3.º básico: cifras confirmadas contando en los textos
+
+| Asignatura | Unidades del programa | Objetivos en el catálogo | Clases | Semanas que declara el programa |
+|---|---:|---:|---:|---:|
+| Religión Católica | 4 | 6 OA | 36 | 38 |
+| Religión Evangélica | 5 (unidades 0 a 4) | 5 (una por unidad; 39 objetivos de unidad) | 38 | 40 (suma de sus unidades) |
+| **Total** | | **11** | **74** | |
+
+- La estimación previa era de unas 71 clases (unas 35 evangélicas). El conteo de temas oficiales por unidad da 3 + 5 + 11 + 7 + 12 = **38**.
+- En el programa católico, los OA 3 y 5 aparecen en dos unidades; cada OA se publica una vez, con sus 6 clases.
+- El programa evangélico trae citas que no existen o que no corresponden («Lucas 29:46», «Éxodo 20:27», Éxodo 15:22-28, Lucas 22:1-9 para la cena, Hechos 5:31 para el Espíritu). Se usó la referencia que sostiene cada tema y queda anotada en la [guía evangélica](religion/3-basico-religion-evangelica.md).
+- La historia de José omite todo contenido sexual y requiere lectura previa de la persona adulta.
+
+## 5 quater. 4.º básico: cifras confirmadas contando en los textos
+
+| Asignatura | Unidades del programa | Objetivos en el catálogo | Clases | Semanas que declara el programa |
+|---|---:|---:|---:|---:|
+| Religión Católica | 4 | 6 OA | 36 | 38 |
+| Religión Evangélica | 5 (unidades 0 a 4) | 5 (una por unidad; 34 objetivos de unidad) | 31 | 36 (suma de sus unidades) |
+| **Total** | | **11** | **67** | |
+
+- La estimación previa era de unas 64 clases (unas 28 evangélicas). El conteo de temas oficiales por unidad da 3 + 8 + 7 + 6 + 7 = **31**.
+- En el programa católico, los OA 2 y 4 aparecen en dos unidades; cada OA se publica una vez, con sus 6 clases.
+- Referencias ajustadas en la evangélica: «Juan 2:5» se lee como 1 Juan 2:5, «2 Pedro 1:14» como 2 Pedro 1:4 y la victoria de Gedeón está en Jueces 7, no en Jueces 6. El programa atribuye a David salmos que la Biblia presenta de otra autoría. Cada caso queda anotado en la [guía evangélica](religion/4-basico-religion-evangelica.md).
+- Los relatos de Josué, Jueces y David se cuentan sin combates, muertes ni contenido íntimo.
+
 ## 6. Plan de la fase
 
 | Nivel | Religión Católica | Religión Evangélica | Total | Estado |
 |---|---:|---:|---:|---|
 | 1.º básico | 30 | 39 | 69 | publicado |
-| 2.º básico | 30 | ≈35 | ≈65 | pendiente |
-| 3.º básico | 36 | ≈35 | ≈71 | pendiente |
-| 4.º básico | 36 | ≈28 | ≈64 | pendiente |
+| 2.º básico | 30 | 38 | 68 | publicado |
+| 3.º básico | 36 | 38 | 74 | publicado |
+| 4.º básico | 36 | 31 | 67 | publicado |
 | 5.º básico | 36 | ≈39 | ≈75 | pendiente |
 | 6.º básico | 36 | ≈34 | ≈70 | pendiente |
 | 7.º básico | 36 | ≈36 | ≈72 | pendiente |
 | 8.º básico | 36 | ≈34 | ≈70 | pendiente |
 | 1.º a 4.º medio | 36 cada uno | sin programa obtenido | 144 | pendiente |
-| **Total estimado** | **420** | **≈280** | **≈700** | 69 publicadas |
+| **Total estimado** | **420** | **≈289** | **≈709** | 278 publicadas |
 
-Las cifras evangélicas de 2.º a 8.º básico son estimaciones y se confirman contando temas en la sesión de cada nivel.
+Las cifras evangélicas de 5.º a 8.º básico son estimaciones y se confirman contando temas en la sesión de cada nivel.
 
 ## 7. Cómo agregar un nivel
 

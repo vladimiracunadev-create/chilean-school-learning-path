@@ -30,6 +30,23 @@ class ReligionSourceTests(unittest.TestCase):
         self.assertTrue(all(e["count"] == 6 for e in catholic))
         self.assertEqual([e["count"] for e in evangelical], [5, 7, 3, 9, 8, 7])
 
+    def test_second_grade_dosage_follows_programs(self):
+        catholic = [e for e in rel.ENTRIES.values() if e["tag"] == "2B" and e["credo"] == "CAT"]
+        evangelical = sorted((e for e in rel.ENTRIES.values() if e["tag"] == "2B" and e["credo"] == "EVA"), key=lambda e: e["item"]["numero"])
+        self.assertEqual(sorted(e["item"]["numero"] for e in catholic), [1, 2, 3, 4, 5])
+        self.assertTrue(all(e["count"] == 6 for e in catholic))
+        self.assertEqual([e["item"]["numero"] for e in evangelical], [0, 1, 2, 3, 4])
+        self.assertEqual([e["count"] for e in evangelical], [3, 6, 9, 10, 10])
+
+    def test_third_and_fourth_grade_dosage_follows_programs(self):
+        for tag, topics in (("3B", [3, 5, 11, 7, 12]), ("4B", [3, 8, 7, 6, 7])):
+            catholic = [e for e in rel.ENTRIES.values() if e["tag"] == tag and e["credo"] == "CAT"]
+            evangelical = sorted((e for e in rel.ENTRIES.values() if e["tag"] == tag and e["credo"] == "EVA"), key=lambda e: e["item"]["numero"])
+            self.assertEqual(sorted(e["item"]["numero"] for e in catholic), [1, 2, 3, 4, 5, 6], tag)
+            self.assertTrue(all(e["count"] == 6 for e in catholic), tag)
+            self.assertEqual([e["item"]["numero"] for e in evangelical], [0, 1, 2, 3, 4], tag)
+            self.assertEqual([e["count"] for e in evangelical], topics, tag)
+
     def test_every_class_has_references_and_every_unit_objective_is_used(self):
         for code, entry in rel.ENTRIES.items():
             for clase in entry["item"]["clases"]:
