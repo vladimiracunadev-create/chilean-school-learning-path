@@ -7,7 +7,8 @@
   var links = pager.querySelectorAll(".class-steps a");
   function current() {
     var id = decodeURIComponent(location.hash.slice(1));
-    for (var i = 0; i < lessons.length; i++) if (lessons[i].id === id) return i;
+    var target = id && document.getElementById(id);
+    for (var i = 0; i < lessons.length; i++) if (lessons[i] === target || (target && lessons[i].contains(target))) return i;
     return 0;
   }
   function mark(moveFocus) {
@@ -22,6 +23,15 @@
       var top = pager.querySelector(".class-index") || lessons[n]; top.scrollIntoView();
     }
   }
-  window.addEventListener("hashchange", function () { mark(true); });
+  window.addEventListener("hashchange", function () {
+    var id = decodeURIComponent(location.hash.slice(1)), t = id && document.getElementById(id), inner = t && !t.classList.contains("lesson");
+    mark(!inner);
+    if (inner && t.scrollIntoView) t.scrollIntoView();
+  });
+  function openFold() { var t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); var d = t && t.closest && t.closest("details"); if (d) d.open = true; }
+  window.addEventListener("hashchange", openFold); openFold();
+  var folds = document.querySelectorAll("details.lesson-fold, details.source-fold"), reopen = [];
+  window.addEventListener("beforeprint", function () { reopen = []; for (var i = 0; i < folds.length; i++) if (!folds[i].open) { folds[i].open = true; reopen.push(folds[i]); } });
+  window.addEventListener("afterprint", function () { for (var i = 0; i < reopen.length; i++) reopen[i].open = false; reopen = []; });
   mark(false);
 })();

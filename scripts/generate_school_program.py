@@ -1827,7 +1827,43 @@ def documentation_page(objs,classes):
 <section class="level-contract"><div><p class="eyebrow">Lectura honesta</p><h2>Profundidad documental sin inflar el estado.</h2></div><ol><li><strong>Desarrollada</strong><span>La clase contiene decisiones pedagógicas y disciplinares específicas.</span></li><li><strong>Publicada</strong><span>Está disponible y navegable en Markdown y HTML.</span></li><li><strong>Revisada</strong><span>Solo cuando una persona competente registra evidencia de revisión.</span></li><li><strong>Adaptable</strong><span>El docente conserva el OA y ajusta la vía de acceso según su curso.</span></li></ol></section></main>
 <footer class="site-footer"><div><strong>Trayectoria Escolar Chile</strong><span>Documentación abierta y trazable · MIT + CC BY-NC-SA 4.0</span></div><div><a class="star-link" href="https://github.com/vladimiracunadev-create/chilean-school-learning-path/stargazers">⭐ Dar una estrella</a><a href="index.html">Portal</a><a href="docs/licencias.html">Licencias</a></div></footer></body></html>'''
 
-def developed_lesson_html(item,index,code,lesson,status):
+def guided_lesson_html(item,index,code,lesson,status,v):
+ """Misma informacion de la clase de Religion, ordenada por que hacer y en que orden (solo cambia la presentacion)."""
+ esc=v["esc"];cid=code.lower()
+ def tag(kind):return f'<span class="audience audience-{kind}">{"Para el docente" if kind=="teacher" else "Para el estudiante"}</span>'
+ def block(slug,title,kind,body,opener=True,lead=""):
+  if not body.strip():return ""
+  return f'<section class="lesson-block block-{kind}" id="{cid}-{slug}" aria-labelledby="{cid}-{slug}-t"><h3 id="{cid}-{slug}-t">{title} {tag(kind)}</h3>{lead}{body}</section>'
+ def fold(title,body,kind,opened=False,note=""):
+  if not body.strip():return ""
+  return f'<details class="lesson-fold fold-{kind}"{" open" if opened else ""}><summary>{title} <span class="fold-note">{note}</span></summary><div class="fold-body">{body}</div></details>'
+ steps=[("inicio","Inicio","10","opening"),("modelado","Modelado","20","model"),("practica","Práctica guiada","25","guided"),("desempeno","Desempeño individual","25","independent")]
+ essential=(f'<section class="lesson-essential" id="{cid}-esencial" aria-labelledby="{cid}-esencial-t"><p class="eyebrow">Empieza aquí</p><h3 id="{cid}-esencial-t">Lo esencial de esta clase</h3>'
+  f'<div class="essential-grid"><div class="essential-goal"><h4>Meta para estudiantes</h4><p>{esc(lesson["goal"])}</p></div>'
+  f'<div class="essential-steps"><h4>Pasos de la clase, en orden</h4><ol>'+"".join(f'<li><a href="#{cid}-paso-{n}">{name}</a> <span class="step-min">{mins} min</span></li>' for n,(slug,name,mins,key) in enumerate(steps,1))+f'<li><a href="#{cid}-evaluacion">Ticket de salida</a> <span class="step-min">10 min</span></li></ol></div>'
+  f'<div class="essential-exit"><h4>Qué se lleva el estudiante</h4><p><strong>Ticket de salida:</strong> {esc(lesson["ticket"])}</p></div></div>'
+  f'<p class="essential-map">Más abajo: <a href="#{cid}-docente">preparación del docente</a> · <a href="#{cid}-clase">paso a paso</a> · <a href="#{cid}-cuaderno">cuaderno del estudiante</a> · <a href="#{cid}-evaluacion">evaluación</a> · <a href="#{cid}-apoyo">apoyo y profundización</a>.</p></section>')
+ teacher=(f'<p class="lesson-focus"><strong>Propósito docente:</strong> {esc(lesson["purpose"])}</p><div class="material-callout"><h4>Materiales y preparación</h4><p>{esc(lesson["materials"])}</p></div>{v["app_panel"]}{v["quality_pack"]}')
+ inclass='<ol class="lesson-steps">'+"".join(f'<li class="lesson-step" id="{cid}-paso-{n}"><h4><span class="step-n">Paso {n}</span> {name} · {mins} min</h4><p>{esc(lesson[key])}</p></li>' for n,(slug,name,mins,key) in enumerate(steps,1))+'</ol>'
+ notebook=fold("Cuaderno del estudiante: explicación, ejemplos y ejercicios",student_html(lesson["student"]) if lesson.get("student") else "","student",note="para leer en pantalla o imprimir")
+ evaluation=(f'<div class="assessment-grid"><section><h4>Ticket de salida · 10 min</h4><p>{esc(lesson["ticket"])}</p><p><strong>Evidencia:</strong> {esc(lesson["evidence"])}</p></section><section><h4>Criterios observables</h4><ul>{v["criteria"]}</ul></section></div>'
+  +fold("Pauta de evaluación de cuatro niveles",f'<div class="table-scroll"><table><thead><tr><th>Nivel</th><th>Descriptor observable</th></tr></thead><tbody>{v["assessment_rows"]}</tbody></table></div>',"teacher",note="docente") if v["is_developed"] else "")
+ if not v["is_developed"]:
+  evaluation=f'<div class="assessment-grid"><section><h4>Ticket de salida · 10 min</h4><p>{esc(lesson["ticket"])}</p><p><strong>Evidencia:</strong> {esc(lesson["evidence"])}</p></section><section><h4>Criterios observables</h4><ul>{v["criteria"]}</ul></section></div>'
+ evaluation+=f'<p class="next-step"><strong>Decisión posterior:</strong> {esc(lesson["next_step"])}</p>'
+ support=(f'<div class="support-grid"><p><strong>Apoyo:</strong> {esc(lesson["support"])}</p><p><strong>Profundización:</strong> {esc(lesson["extension"])}</p></div><p class="short-version"><strong>Si dispone de 45 minutos:</strong> {esc(lesson["short_version"])}</p>'
+  +(fold("Distribución de 45 minutos",f'<div class="table-scroll"><table><thead><tr><th>Tiempo</th><th>Acción preservada</th></tr></thead><tbody>{v["timing_rows"]}</tbody></table></div>',"teacher",note="si la clase dura menos") if v["is_developed"] else "")
+  +f'<section class="home-task"><p class="eyebrow">Consolidación</p><h4>Tarea breve y flexible</h4><p>{esc(lesson.get("home_task","Consolida el aprendizaje con una evidencia breve sin internet ni materiales comprados."))}</p></section>'
+  +fold("Actividades complementarias (banco opcional)",f'<ul>{v["complementary"]}</ul>',"teacher",note="Banco opcional")
+  +fold("Control de dificultades con acciones",f'<div class="table-scroll"><table><thead><tr><th>Dificultad observable</th><th>Acción inmediata</th><th>Comprobación</th></tr></thead><tbody>{v["difficulties"]}</tbody></table></div><p class="role-note"><strong>Coordinación profesional:</strong> {esc(lesson.get("specialist_coordination","El docente responsable conserva la conducción del OA y acuerda barrera, acción y evidencia con los profesionales de apoyo."))}</p>',"teacher",note="Respuesta durante la clase: qué hacer si algo no sale")
+  +v["transversal_panel"])
+ return (f'<article class="lesson guided {"lesson-developed" if v["is_developed"] else "lesson-draft"}" id="{cid}">'
+  f'<header><span class="lesson-number">{index:02d}</span><div><p>Clase {index} de {len(item["phases"])}</p><h2>{esc(lesson["title"])}</h2></div><span class="status-badge {v["status_class"]}">{v["status_label"]}</span></header>'
+  +essential+block("docente","Preparación y materiales","teacher",teacher)+block("clase","En la clase: paso a paso","student",inclass,lead='<p class="block-lead">Sigue los cuatro pasos en orden; con el ticket de salida suman 90 minutos; la versión de 45 minutos está en «Apoyo y profundización».</p>')
+  +f'<section class="lesson-block block-student" id="{cid}-cuaderno"><h3>Cuaderno del estudiante {tag("student")}</h3>{notebook}</section>'
+  +block("evaluacion","Evaluación: ticket, criterios y pauta","teacher",evaluation)+block("apoyo","Apoyo y profundización","teacher",support)+'</article>')
+
+def developed_lesson_html(item,index,code,lesson,status,guided=False):
  def esc(value): return html.escape(str(value), quote=True)
  is_developed=status=="desarrollada"
  status_label="Desarrollada" if is_developed else "Integración transversal" if status=="integrada" else "Borrador estructurado"
@@ -1849,6 +1885,8 @@ def developed_lesson_html(item,index,code,lesson,status):
  app_panel=(f'<section class="learning-app-panel"><p class="eyebrow">Recurso opcional</p><h3>App de apoyo del aprendizaje</h3><p>La evidencia se obtiene en la actividad del OA, no en el avance dentro de la aplicación.</p><ul>{app_items}</ul></section>' if app_items else "")
  quality_pack=(f'<section class="quality-pack"><p class="eyebrow">Insumo concreto y consigna</p><h3>Recurso listo para usar</h3><p>{esc(lesson["concrete_resource"])}</p><h3>Consigna exacta</h3><p>{esc(lesson["exact_prompt"])}</p><h3>Referencia para modelar y corregir</h3><p>{esc(lesson["response_reference"])}</p><h3>Preparación docente</h3><ul>{teacher_checks}</ul></section>' if is_developed else "")
  quality_tables=(f'<section class="quality-tables"><h3>Pauta de evaluación de cuatro niveles</h3><div class="table-scroll"><table><thead><tr><th>Nivel</th><th>Descriptor observable</th></tr></thead><tbody>{assessment_rows}</tbody></table></div><h3>Distribución de 45 minutos</h3><div class="table-scroll"><table><thead><tr><th>Tiempo</th><th>Acción preservada</th></tr></thead><tbody>{timing_rows}</tbody></table></div></section>' if is_developed else "")
+ if guided:
+  return guided_lesson_html(item,index,code,lesson,status,locals())
  return f'''<article class="lesson {'lesson-developed' if is_developed else 'lesson-draft'}" id="{esc(code.lower())}">
 <header><span class="lesson-number">{index:02d}</span><div><p>Clase {index} de {len(item['phases'])}</p><h2>{esc(lesson['title'])}</h2></div><span class="status-badge {status_class}">{status_label}</span></header>
 <p class="lesson-focus"><strong>Propósito docente:</strong> {esc(lesson['purpose'])}</p><p class="student-goal"><strong>Meta para estudiantes:</strong> {esc(lesson['goal'])}</p>
@@ -1879,7 +1917,7 @@ def lesson_page(item, previous_item=None, next_item=None):
  sessions=[]
  for index,(code,(title,focus)) in enumerate(zip(item["codes"],item["phases"]),1):
   if content:
-   sessions.append(developed_lesson_html(item,index,code,content["lessons"][index-1],content_status))
+   sessions.append(developed_lesson_html(item,index,code,content["lessons"][index-1],content_status,item["course_order"]>=religion.MIN_ORDER))
    continue
   sessions.append(f'''<article class="lesson" id="{esc(code.lower())}">
 <header><span class="lesson-number">{index:02d}</span><div><p>Clase {index} de {len(item['phases'])}</p><h2>{esc(title)}</h2></div><span class="status-badge">Secuenciada</span></header>
@@ -1910,8 +1948,8 @@ def lesson_page(item, previous_item=None, next_item=None):
      f'<a class="nav-prev" href="{_before[0]}"><span>← Clase anterior</span><strong>{esc(_before[1])}</strong></a>' if _before else '<span class="nav-prev is-edge"><span>Primera clase del curso</span></span>',
      f'<a class="nav-guide" href="{_guide}"><span>Guía del curso</span><strong>Ver todas las clases</strong></a>',
      f'<a class="nav-next" href="{_after[0]}"><span>Clase siguiente →</span><strong>{esc(_after[1])}</strong></a>' if _after else f'<a class="nav-next" href="{_guide}"><span>Terminaste el curso</span><strong>Volver a la guía →</strong></a>'])
-    _route=f'<div class="lesson-route"><p class="route-where"><strong>Clase {_g} de {_rel["total"]}</strong> del curso · {esc(unit_label(item))} · objetivo {_rel["oa_n"]} de {_rel["oa_total"]} · clase {_n+1} de {len(sessions)} del objetivo</p><progress value="{_g}" max="{_rel["total"]}" aria-label="Avance en el curso">{_g} de {_rel["total"]}</progress><nav class="class-nav class-nav-rich class-nav-top" aria-label="Clase anterior y siguiente (arriba)">{_nav}</nav>{_arc}</div>'
-    sessions[_n]=sessions[_n].replace("</header>","</header>"+_route,1).replace("</article>",f'<nav class="class-nav class-nav-rich" aria-label="Clase anterior y siguiente (abajo)">{_nav}</nav></article>')
+    _route=f'<div class="lesson-route"><p class="route-where"><strong>Clase {_g} de {_rel["total"]}</strong> del curso · {esc(unit_label(item))} · objetivo {_rel["oa_n"]} de {_rel["oa_total"]} · clase {_n+1} de {len(sessions)} del objetivo</p><progress value="{_g}" max="{_rel["total"]}" aria-label="Avance en el curso">{_g} de {_rel["total"]}</progress><nav class="class-nav class-nav-rich class-nav-top" aria-label="Clase anterior y siguiente (arriba)">{_nav}</nav></div>'
+    sessions[_n]=(sessions[_n].replace('<section class="lesson-essential"',_route+'<section class="lesson-essential"',1).replace('<section class="lesson-block block-teacher"',(f'<div class="lesson-arc">{_arc}</div>' if _arc else "")+'<section class="lesson-block block-teacher"',1) if 'class="lesson-essential"' in sessions[_n] else sessions[_n].replace("</header>","</header>"+_route+_arc,1)).replace("</article>",f'<nav class="class-nav class-nav-rich" aria-label="Clase anterior y siguiente (abajo)">{_nav}</nav></article>')
     continue
    if _n>0:_links.append(f'<a href="#{esc(_codes[_n-1].lower())}">← Clase anterior</a>')
    elif _prev:_links.append(f'<a href="{_name(_prev)}.html#{esc(_prev["codes"][-1].lower())}">← Última clase del OA anterior</a>')
@@ -1924,7 +1962,7 @@ def lesson_page(item, previous_item=None, next_item=None):
   if _prev:_top.append(f'<a href="{_name(_prev)}.html">← OA anterior ({esc(_prev["topic"] if _rel else _prev["oa_code"])})</a>')
   if _next:_top.append(f'<a href="{_name(_next)}.html">OA siguiente ({esc(_next["topic"] if _rel else _next["oa_code"])}) →</a>')
   if _rel:
-   sessions=[f'<div class="lesson-pager" data-lesson-pager><nav class="class-index" aria-label="Clases de este OA"><strong>Clases de este OA:</strong> <span class="class-steps">{_index}</span><span>{" ".join(_top)}</span></nav>'+"".join(sessions)+'</div><noscript><p class="pager-note">Sin JavaScript la navegación sigue funcionando con los botones de cada clase.</p></noscript><script src="../../../lesson-pager.js" defer></script>']
+   sessions=[f'<div class="lesson-pager" data-lesson-pager><nav class="class-index" id="lesson-start" aria-label="Clases de este OA"><strong>Clases de este OA:</strong> <span class="class-steps">{_index}</span></nav>'+"".join(sessions)+f'<nav class="class-more" aria-label="Guía, entrada y objetivos vecinos">{" ".join(_top)}</nav></div><noscript><p class="pager-note">Sin JavaScript la navegación sigue funcionando con los botones de cada clase.</p></noscript><script src="../../../lesson-pager.js" defer></script>']
   else:
    sessions.insert(0,f'<nav class="class-index" aria-label="Clases de este OA"><strong>Clases de este OA:</strong> {_index}<span>{" ".join(_top)}</span></nav>')
  editorial="Desarrollada" if item.get("developed") else "Integración transversal" if item.get("integration") else "Borrador estructurado" if item.get("draft") else "Secuenciada"
@@ -1953,12 +1991,26 @@ def lesson_page(item, previous_item=None, next_item=None):
    "source_link":program["documento"],"source_origin":program["sitio"],
    "footer":"textos de los programas de Religión: derechos de su titular",
   }
+ jump='<p class="jump-lesson"><a href="#lesson-start">Ir directo a la clase ↓</a></p>' if item["oa_code"] in RELFLOW else ''
  crumbs=f'<a href="../../../index.html">Inicio</a><span>›</span><span>{esc(item["course"])}</span><span>›</span><span>{esc(item["subject"])}</span>'
  topbar_links='<a class="back-link" href="../../../index.html">← Volver al explorador</a>'
  if item["oa_code"] in RELFLOW:
   _gd=f'../../../docs/religion/{esc(religion.guide_name(item["course_slug"],item["subject_slug"]))}.html'
   crumbs=f'<a href="../../../index.html">Inicio</a><span>›</span><a href="../../../docs/religion/index.html">Religión (optativa)</a><span>›</span><a href="../../../docs/religion/credo-{credo_slug(item)}.html">{esc(item["subject"])}</a><span>›</span><a href="{_gd}">{esc(item["course"].replace("Religión (optativa) · ",""))}</a><span>›</span><span>{esc(unit_label(item))}</span><span>›</span><span>{esc(item["topic"])}</span>'
   topbar_links=f'<span class="topbar-links"><a class="back-link" href="{_gd}">Guía del curso</a><a class="back-link" href="../../../index.html">← Explorador</a></span>'
+ page_main=(f'''<nav class="breadcrumbs" aria-label="Migas de pan">{crumbs}</nav>{jump}
+<header class="lesson-hero"><div><p class="eyebrow">{esc(item['course'])} · {esc(item['subject'])}</p><h1>{esc(item['topic'])}</h1><p class="oa-code">{esc(item['oa_code'])} · {esc(item['axis'])}</p></div><div class="hero-status"><span>Estado editorial</span><strong>{editorial}</strong><small>{editorial_note}</small></div></header>
+<section class="oa-panel" aria-labelledby="oa-title"><p class="eyebrow">{texts["objective_eyebrow"]}</p><h2 id="oa-title">Qué se espera aprender</h2><p class="oa-help"><strong>OA significa Objetivo de Aprendizaje:</strong> el resultado que debe alcanzar el estudiante. No es una actividad ni una clase; por eso este OA se desarrolla en una secuencia.</p><blockquote>{esc(item['oa_text'])}</blockquote><p class="rights-note">{texts["rights"]}</p><div class="oa-meta"><span>{len(item['phases'])} clases</span><span>Bloques adaptables a 45 o 90 min</span><span>{esc(item['coverage'])}</span></div></section>
+{alignment_html}<section class="content-section"><div class="section-heading"><div><p class="eyebrow">Secuencia propuesta</p><h2>De la activación a la evidencia</h2></div><p>La dosificación responde a la amplitud y demanda cognitiva del OA. El docente ajusta el ritmo según la evidencia.</p></div>{''.join(sessions)}</section>
+<section class="sources-panel"><div><p class="eyebrow">Trazabilidad HTML</p><h2>{texts["source_heading"]}</h2><p>{esc(texts["source_note"])}</p></div><ul><li><a href="../../../docs/formatos.html">Cómo se publican los formatos</a><span>Separación entre navegación HTML y navegación Markdown</span></li>{reading_items}<li><a href="{esc(item['source_url'])}" rel="noopener">{esc(texts["source_link"])}</a><span>{esc(texts["source_origin"])} · consulta {esc(item['verified_at'])}</span></li></ul></section>
+''')
+ if item["oa_code"] in RELFLOW:
+  page_main=(f'''<nav class="breadcrumbs" aria-label="Migas de pan">{crumbs}</nav>
+<header class="lesson-hero lesson-hero-compact"><div><p class="eyebrow">{esc(item['course'])} · {esc(item['subject'])}</p><h1>{esc(item['topic'])}</h1><p class="oa-code">{esc(item['oa_code'])} · {esc(item['axis'])}</p></div><div class="hero-status"><span>Estado editorial</span> <strong>{editorial}</strong> <small>{editorial_note}</small></div></header>
+<section class="content-section">{''.join(sessions)}</section>
+<details class="source-fold" id="fuente"><summary>Sobre este objetivo y su fuente <span class="fold-note">objetivo según el programa, derechos y procedencia, alineación curricular y enlaces</span></summary><div class="fold-body"><section class="oa-panel" aria-labelledby="oa-title"><p class="eyebrow">{texts["objective_eyebrow"]}</p><h2 id="oa-title">Qué se espera aprender</h2><p class="oa-help"><strong>OA significa Objetivo de Aprendizaje:</strong> el resultado que debe alcanzar el estudiante. No es una actividad ni una clase; por eso este OA se desarrolla en una secuencia.</p><blockquote>{esc(item['oa_text'])}</blockquote><p class="rights-note">{texts["rights"]}</p><div class="oa-meta"><span>{len(item['phases'])} clases</span><span>Bloques adaptables a 45 o 90 min</span><span>{esc(item['coverage'])}</span></div></section>
+{alignment_html}<div class="section-heading"><div><p class="eyebrow">Secuencia propuesta</p><h2>De la activación a la evidencia</h2></div><p>La dosificación responde a la amplitud y demanda cognitiva del OA. El docente ajusta el ritmo según la evidencia.</p></div><section class="sources-panel"><div><p class="eyebrow">Trazabilidad HTML</p><h2>{texts["source_heading"]}</h2><p>{esc(texts["source_note"])}</p></div><ul><li><a href="../../../docs/formatos.html">Cómo se publican los formatos</a><span>Separación entre navegación HTML y navegación Markdown</span></li>{reading_items}<li><a href="{esc(item['source_url'])}" rel="noopener">{esc(texts["source_link"])}</a><span>{esc(texts["source_origin"])} · consulta {esc(item['verified_at'])}</span></li></ul></section>
+</div></details>''')
  return f'''<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#071c2c"><meta name="description" content="{esc(description)}">
@@ -1967,11 +2019,7 @@ def lesson_page(item, previous_item=None, next_item=None):
 <title>{esc(item['oa_code'])} · {esc(item['topic'])} | Trayectoria Escolar Chile</title></head>
 <body class="detail-page"><a class="skip-link" href="#contenido">Saltar al contenido</a>
 <header class="detail-topbar"><a class="brand" href="../../../index.html"><span class="brand-mark">TE</span><span>Trayectoria Escolar<small>Currículum chileno abierto</small></span></a>{topbar_links}</header>
-<main id="contenido" class="detail-shell"><nav class="breadcrumbs" aria-label="Migas de pan">{crumbs}</nav>
-<header class="lesson-hero"><div><p class="eyebrow">{esc(item['course'])} · {esc(item['subject'])}</p><h1>{esc(item['topic'])}</h1><p class="oa-code">{esc(item['oa_code'])} · {esc(item['axis'])}</p></div><div class="hero-status"><span>Estado editorial</span><strong>{editorial}</strong><small>{editorial_note}</small></div></header>
-<section class="oa-panel" aria-labelledby="oa-title"><p class="eyebrow">{texts["objective_eyebrow"]}</p><h2 id="oa-title">Qué se espera aprender</h2><p class="oa-help"><strong>OA significa Objetivo de Aprendizaje:</strong> el resultado que debe alcanzar el estudiante. No es una actividad ni una clase; por eso este OA se desarrolla en una secuencia.</p><blockquote>{esc(item['oa_text'])}</blockquote><p class="rights-note">{texts["rights"]}</p><div class="oa-meta"><span>{len(item['phases'])} clases</span><span>Bloques adaptables a 45 o 90 min</span><span>{esc(item['coverage'])}</span></div></section>
-{alignment_html}<section class="content-section"><div class="section-heading"><div><p class="eyebrow">Secuencia propuesta</p><h2>De la activación a la evidencia</h2></div><p>La dosificación responde a la amplitud y demanda cognitiva del OA. El docente ajusta el ritmo según la evidencia.</p></div>{''.join(sessions)}</section>
-<section class="sources-panel"><div><p class="eyebrow">Trazabilidad HTML</p><h2>{texts["source_heading"]}</h2><p>{esc(texts["source_note"])}</p></div><ul><li><a href="../../../docs/formatos.html">Cómo se publican los formatos</a><span>Separación entre navegación HTML y navegación Markdown</span></li>{reading_items}<li><a href="{esc(item['source_url'])}" rel="noopener">{esc(texts["source_link"])}</a><span>{esc(texts["source_origin"])} · consulta {esc(item['verified_at'])}</span></li></ul></section>
+<main id="contenido" class="detail-shell">{page_main}
 <nav class="sequence-nav" aria-label="Objetivos anterior y siguiente">{nav_link(previous_item,'Objetivo anterior')}{nav_link(next_item,'Objetivo siguiente')}</nav></main>
 <footer class="site-footer"><div><strong>Proyecto educativo independiente</strong><span>Elaboración pedagógica original: CC BY-NC-SA 4.0 · {texts["footer"]}</span></div><div><a class="star-link" href="https://github.com/vladimiracunadev-create/chilean-school-learning-path/stargazers">⭐ Dar una estrella</a><a href="../../../docs/licensing.html">Licencias</a></div></footer></body></html>'''
 def changelog_updates(limit=3):
