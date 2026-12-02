@@ -4,6 +4,8 @@
 
 **Religión Evangélica · recorrido:** [← 2.º medio](2-medio-religion-evangelica.md) · [Todos los niveles de Religión Evangélica](credo-evangelica.md) · [4.º medio →](4-medio-religion-evangelica.md)
 
+**[▶ Empezar por la clase 1](../../curriculum/religion-3-medio/religion-evangelica/rel-eva-3m-oar-01.md#cl-19820)**
+
 > **Importante.** La asignatura de Religión es **optativa** (Decreto 924 de 1983 del Ministerio de Educación). Este material **no está aprobado ni revisado por la autoridad religiosa ni por una persona**: antes de usarlo en el aula requiere la revisión de la autoridad religiosa que corresponda y de la persona docente autorizada.
 
 ## De dónde sale

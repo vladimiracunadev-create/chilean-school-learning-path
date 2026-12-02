@@ -133,7 +133,8 @@ class ReligionCatalogTests(unittest.TestCase):
             self.assertIn("lesson-pager.js", page, web)
             self.assertIn("Entrada de", page, web)
         css = (ROOT / "site/styles.css").read_text(encoding="utf-8")
-        self.assertIn(".lesson-pager .lesson:target", css)
+        self.assertIn(".lesson-pager .lesson{display:none}", css)
+        self.assertIn(".lesson-pager .lesson:is(:target,:has(:target))", css)
         self.assertIn("@media print{.lesson-pager .lesson{display:block!important}", css)
 
     def test_guides_exist_and_declare_limits(self):

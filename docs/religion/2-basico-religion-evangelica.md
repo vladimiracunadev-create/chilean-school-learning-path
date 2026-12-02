@@ -4,6 +4,8 @@
 
 **Religión Evangélica · recorrido:** [← 1.º básico](1-basico-religion-evangelica.md) · [Todos los niveles de Religión Evangélica](credo-evangelica.md) · [3.º básico →](3-basico-religion-evangelica.md)
 
+**[▶ Empezar por la clase 1](../../curriculum/religion-2-basico/religion-evangelica/rel-eva-2b-oar-00.md#cl-19086)**
+
 > **Importante.** La asignatura de Religión es **optativa** (Decreto 924 de 1983 del Ministerio de Educación). Este material **no está aprobado ni revisado por la autoridad religiosa ni por una persona**: antes de usarlo en el aula requiere la revisión de la autoridad religiosa que corresponda y de la persona docente autorizada.
 
 ## De dónde sale

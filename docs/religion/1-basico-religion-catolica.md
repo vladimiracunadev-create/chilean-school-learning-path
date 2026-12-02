@@ -4,6 +4,8 @@
 
 **Religión Católica · recorrido:** Primer nivel · [Todos los niveles de Religión Católica](credo-catolica.md) · [2.º básico →](2-basico-religion-catolica.md)
 
+**[▶ Empezar por la clase 1](../../curriculum/religion-1-basico/religion-catolica/rel-cat-1b-oar-03.md#cl-18983)**
+
 > **Importante.** La asignatura de Religión es **optativa** (Decreto 924 de 1983 del Ministerio de Educación). Este material **no está aprobado ni revisado por la autoridad religiosa ni por una persona**: antes de usarlo en el aula requiere la revisión de la autoridad religiosa que corresponda y de la persona docente autorizada.
 
 ## De dónde sale
