@@ -375,17 +375,20 @@ def write_religion_docs(objs):
   for items in courses:
    o,c,w=stats(items);total=[total[0]+o,total[1]+c,total[2]+w]
    guide=religion.guide_name(items[0]["course_slug"],subject_slug)
-   rows.append(f"| {_level_name(items[0])} | {o} | {c} | {w} | [📘 Leer guía]({guide}.md) |")
+   _f=RELFLOW[items[0]["oa_code"]]["ordered"][0]
+   rows.append(f"| {_level_name(items[0])} | {o} | {c} | {w} | [📘 Leer guía]({guide}.md) | [▶ Clase 1](../../{_f['path']}#{_f['codes'][0].lower()}) |")
   grand=[grand[0]+total[0],grand[1]+total[1],grand[2]+total[2]]
   first_level=courses[0][0]
   first=RELFLOW[first_level["oa_code"]]["ordered"][0]
-  table="| Nivel | Objetivos | Clases | Cuaderno escrito | Guía |\n|---|---:|---:|---:|---|\n"+"\n".join(rows)+f"\n| **Total {name}** | **{total[0]}** | **{total[1]}** | **{total[2]}** | |"
+  table="| Nivel | Objetivos | Clases | Cuaderno escrito | Guía | Primera clase |\n|---|---:|---:|---:|---|---|\n"+"\n".join(rows)+f"\n| **Total {name}** | **{total[0]}** | **{total[1]}** | **{total[2]}** | | |"
   levels=f"{_level_name(courses[0][0])} a {_level_name(courses[-1][0])}"
   sections.append((name,hub,table,levels,total))
   recorrido=" → ".join(f"[{_level_name(items[0])}]({religion.guide_name(items[0]['course_slug'],subject_slug)}.md)" for items in courses)
   hub_text=f"""# {name}
 
 [⬅️ Índice de Religión](README.md) · [Inventario de la fase](../RELIGION_INVENTARIO.md)
+
+**[▶ Empezar por la clase 1 de {_level_name(first_level)}](../../{first['path']}#{first['codes'][0].lower()})**
 
 > **Importante.** La asignatura de Religión es **optativa** (Decreto 924 de 1983 del Ministerio de Educación). Este material **no está aprobado ni revisado por la autoridad religiosa ni por una persona**: antes de usarlo en el aula requiere la revisión de la autoridad religiosa que corresponda y de la persona docente autorizada.
 
@@ -415,13 +418,17 @@ Esta página reúne solo **{name}**: tiene sus propios niveles, su propio recorr
    next_l=f"[{_level_name(courses[n+1][0])} →]({religion.guide_name(courses[n+1][0]['course_slug'],subject_slug)}.md)" if n+1<len(courses) else "Último nivel"
    line=f"**{name} · recorrido:** {prev_l} · [Todos los niveles de {name}]({hub}) · {next_l}"
    lines=guide.read_text(encoding="utf-8").split("\n")
+   lines=[l for l in lines if not l.startswith("**[▶ Empezar")]
+   _f=RELFLOW[items[0]["oa_code"]]["ordered"][0]
+   cta=f"**[▶ Empezar por la clase 1](../../{_f['path']}#{_f['codes'][0].lower()})**"
    marker="**"+name+" · recorrido:**"
    while any(l.startswith(marker) for l in lines):
     k=next(k for k,l in enumerate(lines) if l.startswith(marker))
     del lines[k]
     if k and lines[k-1]=="":del lines[k-1]
    at=next((k for k,l in enumerate(lines) if l.startswith("[⬅️ Índice de Religión]")),2)
-   lines[at+1:at+1]=["",line]
+   lines[at+1:at+1]=["",line,"",cta]
+   lines=[l for k,l in enumerate(lines) if not (l=="" and k and lines[k-1]=="")]
    guide.write_text("\n".join(lines),encoding="utf-8")
  readme=docs/"README.md";old=readme.read_text(encoding="utf-8")
  head=old.split("\n| Nivel |")[0].split("\n## Una religión por vez")[0].rstrip()
@@ -430,6 +437,45 @@ Esta página reúne solo **{name}**: tiene sus propios niveles, su propio recorr
  summary="\n".join(f"| {name} | {total[0]} | {total[1]} | {total[2]} |" for name,hub,table,levels,total in sections)
  whole=head+"\n\n## Una religión por vez\n\nCada religión está separada de las demás: sus clases se recorren solo entre sí.\n\n| Religión | Objetivos | Clases | Cuaderno escrito |\n|---|---:|---:|---:|\n"+summary+f"\n| **Total publicado** | **{grand[0]}** | **{grand[1]}** | **{grand[2]}** |\n\n"+boxes+"\n\n"+tail
  readme.write_text(whole,encoding="utf-8")
+def religion_entries(objs):
+ """Una entrada por religion publicada, calculada desde los datos: las nuevas aparecen solas."""
+ programs={v["subject_slug"]:v for v in religion.PROGRAMS.values()}
+ creeds={}
+ for it in objs:
+  if it["course_order"]>=religion.MIN_ORDER:creeds.setdefault(it["subject_slug"],{}).setdefault(it["course_slug"],[]).append(it)
+ out=[]
+ for slug in sorted(creeds,key=lambda k:min(i["course_order"] for c in creeds[k].values() for i in c)):
+  levels=[]
+  for items in sorted(creeds[slug].values(),key=lambda x:x[0]["course_order"]):
+   first=RELFLOW[items[0]["oa_code"]]["ordered"][0]
+   levels.append({"name":_level_name(items[0]),"course":items[0]["course"],"guide":religion.guide_name(items[0]["course_slug"],slug),"start":f"classes/{first['course_slug']}/{first['subject_slug']}/{slugify(first['oa_code'])}.html#{first['codes'][0].lower()}","classes":sum(len(i["codes"]) for i in items)})
+  out.append({"name":programs[slug]["nombre"],"subject":items[0]["subject"],"slug":slug.removeprefix("religion-"),"levels":levels,"classes":sum(l["classes"] for l in levels),"start":levels[0]["start"]})
+ return out
+def patch_religion_entry(objs):
+ """Puerta de entrada a Religion: menu, tarjeta por religion con «Empezar», aviso del explorador y enlace desde la nota de la portada."""
+ entries=religion_entries(objs)
+ path=ROOT/"site"/"index.html";text=path.read_text(encoding="utf-8")
+ text=re.sub(r'<a class="nav-religion"[^>]*>Religión</a>\s*','',text)
+ text=text.replace('        <a href="#explorar">Explorar</a>','        <a class="nav-religion" href="docs/religion/index.html">Religión</a>\n        <a href="#explorar">Explorar</a>',1)
+ cards="".join(f'<article class="religion-card"><h3>{html.escape(e["name"])}</h3><p>{html.escape(e["levels"][0]["name"])} a {html.escape(e["levels"][-1]["name"])} · <strong>{format(e["classes"],",").replace(",",".")} clases</strong> en {len(e["levels"])} niveles</p><div class="religion-card-actions"><a class="button primary" href="{html.escape(e["start"])}">Empezar<span class="sr-only"> {html.escape(e["name"])} por la clase 1</span></a><a href="docs/religion/credo-{e["slug"]}.html">Página de {html.escape(e["name"])}</a></div></article>' for e in entries)
+ section=f'<!-- REL:entry --><section class="religion-entry" id="religion" aria-labelledby="religion-title"><div><p class="eyebrow">Asignatura optativa</p><h2 id="religion-title">Religión (optativa)</h2><p>Elige una religión y pulsa «Empezar»: se abre su primera clase y desde ahí se avanza de una clase a la siguiente. <a href="docs/religion/index.html">Ver todas las religiones y niveles</a>. Material basado en programas de las autoridades religiosas, sin su revisión y sin revisión humana.</p></div><div class="religion-cards">{cards}</div></section><!-- /REL:entry -->\n    '
+ text=re.sub(r'<a class="button primary hero-religion"[^>]*>.*?</a>\s*','',text)
+ _hero_old='<div class="hero-actions">'+chr(10)+'          <a class="button primary" href="evaluaciones/">'
+ _hero_new='<div class="hero-actions">'+chr(10)+'          <a class="button primary hero-religion" href="#religion">Religión (optativa): elegir una religión y empezar <span aria-hidden="true">↓</span></a>'+chr(10)+'          <a class="button primary" href="evaluaciones/">'
+ text=text.replace(_hero_old,_hero_new,1)
+ text=re.sub(r'<!-- REL:entry -->.*?<!-- /REL:entry -->\s*','',text,flags=re.S)
+ text=text.replace('<section class="evaluation-gateway"',section+'<section class="evaluation-gateway"',1)
+ guides=[{"course":l["course"],"subject":e["subject"],"name":e["name"],"level":l["name"],"guide":f"docs/religion/{l['guide']}.html","start":l["start"],"hub":f"docs/religion/credo-{e['slug']}.html"} for e in entries for l in e["levels"]]
+ notice='<!-- REL:notice --><div id="religion-notice" class="religion-notice" role="status" hidden></div><script type="application/json" id="religion-guides">'+json.dumps(guides,ensure_ascii=False).replace("</","<\\/")+'</script><!-- /REL:notice -->\n      '
+ text=re.sub(r'<!-- REL:notice -->.*?<!-- /REL:notice -->\s*','',text,flags=re.S)
+ text=text.replace('<div class="results-toolbar">',notice+'<div class="results-toolbar">',1)
+ text=re.sub(r'(Incluye además )(?:<a href="docs/religion/index.html">)?la asignatura optativa de Religión(?:</a>)?',r'\1<a href="docs/religion/index.html">la asignatura optativa de Religión</a>',text,count=1)
+ path.write_text(text,encoding="utf-8")
+ link='<span class="topbar-links"><a class="back-link nav-religion" href="../docs/religion/index.html">Religión</a><a class="back-link" href="../index.html">← Volver al explorador</a></span>'
+ for page in sorted((ROOT/"site"/"levels").glob("*.html")):
+  t=page.read_text(encoding="utf-8");old='<a class="back-link" href="../index.html">← Volver al explorador</a>'
+  if old in t and "nav-religion" not in t:page.write_text(t.replace(old,link,1),encoding="utf-8")
+
 def lesson_title(item,i):
  content=item.get("developed") or item.get("integration") or item.get("draft")
  return content["lessons"][i]["title"] if content else item["phases"][i][0]
@@ -1164,6 +1210,9 @@ def markdown_body(source,output,mapping):
    while index<len(lines) and re.match(r"^\d+\.\s+",lines[index].strip()):items.append(re.sub(r"^\d+\.\s+","",lines[index].strip()));index+=1
    result.append("<ol>"+"".join(f"<li>{inline_markdown(item,source,output,mapping)}</li>" for item in items)+"</ol>");continue
   if re.match(r"^---+$",line):result.append("<hr>");index+=1;continue
+  cta=re.match(r"^\*\*(\[▶ [^\]]+\]\([^)]+\))\*\*$",line)
+  if cta:
+   result.append('<p class="doc-cta">'+inline_markdown(cta.group(1),source,output,mapping).replace("<a ",'<a class="button primary doc-cta-link" ',1)+'</p>');index+=1;continue
   result.append(f"<p>{inline_markdown(line,source,output,mapping)}</p>");index+=1
  return "\n".join(result)
 
@@ -2336,6 +2385,7 @@ def main():
  else:documentation_pages=[]
  (ROOT/"site"/"catalog.json").write_text(json.dumps(cat,ensure_ascii=False)+"\n",encoding="utf-8")
  (ROOT/"site"/"updates.json").write_text(json.dumps(changelog_updates(),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+ patch_religion_entry(objs)
  version_public_data()
  version_public_data()
  reviews_site=ROOT/"site"/"reviews";reviews_site.mkdir(parents=True,exist_ok=True)

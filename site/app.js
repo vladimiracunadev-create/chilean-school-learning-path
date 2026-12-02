@@ -40,6 +40,20 @@ function card(item) {
   </article>`;
 }
 
+function religionNotice() {
+  const box = $("#religion-notice");
+  const data = $("#religion-guides");
+  if (!box || !data) return;
+  const guides = JSON.parse(data.textContent);
+  const level = controls.level.value;
+  const subject = controls.subject.value;
+  const religionSubject = guides.some((g) => g.subject === subject);
+  const wanted = guides.filter((g) => (!level || g.course === level) && (!subject || g.subject === subject));
+  if (!(level.startsWith("Religión (optativa)") || religionSubject) || !wanted.length) { box.hidden = true; box.innerHTML = ""; return; }
+  box.innerHTML = `<p><strong>Religión (optativa).</strong> Cada religión se recorre una clase por vez, de la clase 1 en adelante. <a href="docs/religion/index.html">Ver todas las religiones</a>.</p><ul>${wanted.map((g) => `<li><strong>${escapeHtml(g.name)} · ${escapeHtml(g.level)}</strong> <a class="button primary" href="${escapeHtml(g.start)}">Empezar por la clase 1</a> <a href="${escapeHtml(g.guide)}">Guía del nivel</a></li>`).join("")}</ul>`;
+  box.hidden = false;
+}
+
 function updateUrl() {
   const params = new URLSearchParams();
   if (controls.query.value.trim()) params.set("q", controls.query.value.trim());
@@ -60,6 +74,7 @@ function render(reset = true) {
   $("#result").textContent = `${state.filtered.length.toLocaleString("es-CL")} ${state.filtered.length === 1 ? "propuesta encontrada" : "propuestas encontradas"}`;
   $("#cards").innerHTML = visible.length ? visible.map(card).join("") : '<div class="empty-state"><h3>Sin coincidencias</h3><p>Prueba una palabra más amplia o limpia los filtros.</p></div>';
   $("#load-more").hidden = visible.length >= state.filtered.length;
+  religionNotice();
   updateUrl();
 }
 

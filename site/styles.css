@@ -170,3 +170,11 @@ main{width:min(1240px,calc(100% - 40px));margin:auto}.level-feature{display:grid
 @media print{.class-more{display:none}}
 .lesson-essential{padding:.7rem 1rem}.lesson-essential h3{font-size:1.1rem;margin:0 0 .5rem}.essential-grid>div{padding:.6rem .8rem}.essential-map{margin:.5rem 0 0}.lesson-route{padding:.6rem .8rem}.lesson-route .route-where{margin:0 0 .3rem}.class-nav-top{margin:.5rem 0 0}.class-nav-top>*{padding:.5rem .8rem}.lesson-arc{margin:.6rem 0}.lesson-arc .route-steps{margin:0}
 @media screen and (max-width:720px){@supports selector(:has(*)){.lesson.guided>.lesson-essential,.lesson.guided>.lesson-route,.lesson.guided>header{order:0}}}
+
+/* Puerta de entrada a Religion */
+.religion-entry{margin:2rem 0;padding:1.5rem;border:2px solid var(--teal);background:var(--mint);display:grid;grid-template-columns:1fr 2fr;gap:1.5rem;align-items:start}.religion-entry h2{margin:.2rem 0 .5rem}.religion-entry p{margin:0;font-size:.9rem}.religion-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}.religion-card{padding:1rem;border:1px solid var(--line);background:var(--surface)}.religion-card h3{margin:0 0 .4rem}.religion-card p{margin:0 0 .8rem;font-size:.85rem}.religion-card-actions{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center}.religion-card-actions a:not(.button){font-size:.82rem}
+.religion-notice{margin:0 0 1rem;padding:1rem 1.2rem;border:2px solid var(--teal);background:var(--mint)}.religion-notice p{margin:0 0 .5rem}.religion-notice ul{margin:0;padding:0;list-style:none;display:grid;gap:.5rem}.religion-notice li{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center}.nav-religion{font-weight:800}
+.doc-cta{margin:1rem 0}.doc-cta-link{display:inline-block;padding:.9rem 1.6rem;font-size:1.1rem;text-decoration:none}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:900px){.religion-entry{grid-template-columns:1fr}}
+@media print{.religion-entry,.religion-notice{display:none}}
