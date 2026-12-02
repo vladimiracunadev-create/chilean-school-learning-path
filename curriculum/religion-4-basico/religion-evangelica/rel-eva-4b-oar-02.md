@@ -44,9 +44,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -69,6 +69,27 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué hacían los jueces y cuáles se estudian en esta unidad?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Panorama del libro de Jueces»; el docente narra Jueces 2:6-19 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Jueces 2:6-19**
+
+> <sup>6</sup> Porque ya Josué había despedido al pueblo, y los hijos de Israel se habían ido cada uno á su heredad para poseerla.  
+> <sup>7</sup> Y el pueblo había servido á Jehová todo el tiempo de Josué, y todo el tiempo de los ancianos que vivieron largos días después de Josué, los cuales habían visto todas las grandes obras de Jehová, que él había hecho por Israel.  
+> <sup>8</sup> Y murió Josué hijo de Nun, siervo de Jehová, siendo de ciento y diez años.  
+> <sup>9</sup> Y enterráronlo en el término de su heredad en Timnath-sera, en el monte de Ephraim, al norte del monte de Gaas.  
+> <sup>10</sup> Y toda aquella generación fué también recogida con sus padres. Y levantóse después de ellos otra generación, que no conocían á Jehová, ni la obra que él había hecho por Israel.  
+> <sup>11</sup> Y los hijos de Israel hicieron lo malo en ojos de Jehová, y sirvieron á los Baales:  
+> <sup>12</sup> Y dejaron á Jehová el Dios de sus padres, que los había sacado de la tierra de Egipto, y fuéronse tras otros dioses, los dioses de los pueblos que estaban en sus alrededores, á los cuales adoraron; y provocaron á ira á Jehová.  
+> <sup>13</sup> Y dejaron á Jehová, y adoraron á Baal y á Astaroth.  
+> <sup>14</sup> Y el furor de Jehová se encendió contra Israel, el cual los entregó en manos de robadores que los despojaron, y los vendió en manos de sus enemigos de alrededor: y no pudieron parar más delante de sus enemigos.  
+> <sup>15</sup> Por donde quiera que salían, la mano de Jehová era contra ellos para mal, como Jehová había dicho, y como Jehová se lo había jurado; así los afligió en gran manera.  
+> <sup>16</sup> Mas Jehová suscitó jueces que los librasen de mano de los que los despojaban.  
+> <sup>17</sup> Y tampoco oyeron á sus jueces, sino que fornicaron tras dioses ajenos, á los cuales adoraron: apartáronse bien presto del camino en que anduvieron sus padres obedeciendo á los mandamientos de Jehová; mas ellos no hicieron así.  
+> <sup>18</sup> Y cuando Jehová les suscitaba jueces, Jehová era con el juez, y librábalos de mano de los enemigos todo el tiempo de aquel juez: porque Jehová se arrepentía por sus gemidos á causa de los que los oprimían y afligían.  
+> <sup>19</sup> Mas en muriendo el juez, ellos se tornaban, y se corrompían más que sus padres, siguiendo dioses ajenos para servirles, é inclinándose delante de ellos; y nada disminuían de sus obras, ni de su duro camino.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -274,6 +295,28 @@ Respuesta: No exactamente: en el libro, el juez también es líder del pueblo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El ciclo: alejarse, clamar y ser restaurado»; el docente narra Jueces 2:11-19; Jueces 3:7-9 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Jueces 2:11-19**
+
+> <sup>11</sup> Y los hijos de Israel hicieron lo malo en ojos de Jehová, y sirvieron á los Baales:  
+> <sup>12</sup> Y dejaron á Jehová el Dios de sus padres, que los había sacado de la tierra de Egipto, y fuéronse tras otros dioses, los dioses de los pueblos que estaban en sus alrededores, á los cuales adoraron; y provocaron á ira á Jehová.  
+> <sup>13</sup> Y dejaron á Jehová, y adoraron á Baal y á Astaroth.  
+> <sup>14</sup> Y el furor de Jehová se encendió contra Israel, el cual los entregó en manos de robadores que los despojaron, y los vendió en manos de sus enemigos de alrededor: y no pudieron parar más delante de sus enemigos.  
+> <sup>15</sup> Por donde quiera que salían, la mano de Jehová era contra ellos para mal, como Jehová había dicho, y como Jehová se lo había jurado; así los afligió en gran manera.  
+> <sup>16</sup> Mas Jehová suscitó jueces que los librasen de mano de los que los despojaban.  
+> <sup>17</sup> Y tampoco oyeron á sus jueces, sino que fornicaron tras dioses ajenos, á los cuales adoraron: apartáronse bien presto del camino en que anduvieron sus padres obedeciendo á los mandamientos de Jehová; mas ellos no hicieron así.  
+> <sup>18</sup> Y cuando Jehová les suscitaba jueces, Jehová era con el juez, y librábalos de mano de los enemigos todo el tiempo de aquel juez: porque Jehová se arrepentía por sus gemidos á causa de los que los oprimían y afligían.  
+> <sup>19</sup> Mas en muriendo el juez, ellos se tornaban, y se corrompían más que sus padres, siguiendo dioses ajenos para servirles, é inclinándose delante de ellos; y nada disminuían de sus obras, ni de su duro camino.  
+
+**Jueces 3:7-9**
+
+> <sup>7</sup> Hicieron, pues, los hijos de Israel lo malo en ojos de Jehová: y olvidados de Jehová su Dios, sirvieron á los Baales, y á los ídolos de los bosques.  
+> <sup>8</sup> Y la saña de Jehová se encendió contra Israel, y vendiólos en manos de Chusan-risathaim, rey de Mesopotamia; y sirvieron los hijos de Israel á Chusan-risathaim ocho años.  
+> <sup>9</sup> Y clamaron los hijos de Israel á Jehová; y Jehová suscitó salvador á los hijos de Israel y librólos; es á saber, á Othoniel hijo de Cenez, hermano menor de Caleb.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Si tienes una Biblia, úsala para ubicar las citas. No necesitas comprar nada.
@@ -477,6 +520,30 @@ Respuesta: Arreglar el juego junto a otros
 | Cierre | 10 min | Ticket: responde «¿Qué acciones de Débora muestran sabiduría y valentía?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Débora: una jueza sabia y valiente»; el docente narra Jueces 4:4-10; Jueces 4:14; Jueces 5:1-3 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Jueces 4:4-10**
+
+> <sup>4</sup> Y gobernaba en aquel tiempo á Israel una mujer, Débora, profetisa, mujer de Lapidoth:  
+> <sup>5</sup> La cual Débora habitaba debajo de una palma entre Rama y Beth-el, en el monte de Ephraim: y los hijos de Israel subían á ella á juicio.  
+> <sup>6</sup> Y ella envió á llamar á Barac hijo de Abinoam, de Cedes de Nephtalí, y díjole: ¿No te ha mandado Jehová Dios de Israel, diciendo: Ve, y haz gente en el monte de Tabor, y toma contigo diez mil hombres de los hijos de Nephtalí, y de los hijos de Zabulón:  
+> <sup>7</sup> Y yo atraeré á ti al arroyo de Cisón á Sísara, capitán del ejército de Jabín, con sus carros y su ejército, y entregarélo en tus manos?  
+> <sup>8</sup> Y Barac le respondió: Si tú fueres conmigo, yo iré: pero si no fueres conmigo, no iré.  
+> <sup>9</sup> Y ella dijo: Iré contigo; mas no será tu honra en el camino que vas; porque en mano de mujer venderá Jehová á Sísara. Y levantándose Débora fué con Barac á Cedes.  
+> <sup>10</sup> Y juntó Barac á Zabulón y á Nephtalí en Cedes, y subió con diez mil hombres á su mando, y Débora subió con él.  
+
+**Jueces 4:14**
+
+> <sup>14</sup> Entonces Débora dijo á Barac: Levántate; porque este es el día en que Jehová ha entregado á Sísara en tus manos. ¿No ha salido Jehová delante de ti? Y Barac descendió del monte de Tabor, y diez mil hombres en pos de él.  
+
+**Jueces 5:1-3**
+
+> <sup>1</sup> Y AQUEL día cantó Débora, con Barac, hijo de Abinoam, diciendo:  
+> <sup>2</sup> Porque ha vengado las injurias de Israel, porque el pueblo se ha ofrecido de su voluntad, load á Jehová.  
+> <sup>3</sup> Oid, reyes; estad, oh príncipes, atentos: yo cantaré á Jehová, cantaré salmos á Jehová Dios de Israel.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -682,6 +749,38 @@ Respuesta: Después
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Gedeón: del miedo al valor»; el docente narra Jueces 6:11-27; Jueces 6:36-40 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Jueces 6:11-27**
+
+> <sup>11</sup> Y vino el ángel de Jehová, y sentóse debajo del alcornoque que está en Ophra, el cual era de Joas Abiezerita; y su hijo Gedeón estaba sacudiendo el trigo en el lagar, para hacerlo esconder de los Madianitas.  
+> <sup>12</sup> Y el ángel de Jehová se le apareció, y díjole: Jehová es contigo, varón esforzado.  
+> <sup>13</sup> Y Gedeón le respondió: Ah, Señor mío, si Jehová es con nosotros, ¿por qué nos ha sobrevenido todo esto? ¿Y dónde están todas sus maravillas, que nuestros padres nos han contado, diciendo: ¿No nos sacó Jehová de Egipto? Y ahora Jehová nos ha desamparado, y nos ha entregado en mano de los Madianitas.  
+> <sup>14</sup> Y mirándole Jehová, díjole: Ve con esta tu fortaleza, y salvarás á Israel de la mano de los Madianitas. ¿No te envío yo?  
+> <sup>15</sup> Entonces le respondió: Ah, Señor mío, ¿con qué tengo de salvar á Israel? He aquí que mi familia es pobre en Manasés, y yo el menor en la casa de mi padre.  
+> <sup>16</sup> Y Jehová le dijo: Porque yo seré contigo, y herirás á los Madianitas como á un solo hombre.  
+> <sup>17</sup> Y él respondió: Yo te ruego, que si he hallado gracia delante de ti, me des señal de que tú has hablado conmigo.  
+> <sup>18</sup> Ruégote que no te vayas de aquí, hasta que á ti vuelva, y saque mi presente, y lo ponga delante de ti. Y él respondió: Yo esperaré hasta que vuelvas.  
+> <sup>19</sup> Y entrándose Gedeón aderezó un cabrito, y panes sin levadura de un epha de harina; y puso la carne en un canastillo, y el caldo en una olla, y sacándolo presentóselo debajo de aquel alcornoque.  
+> <sup>20</sup> Y el ángel de Dios le dijo: Toma la carne, y los panes sin levadura, y ponlo sobre esta peña, y vierte el caldo. Y él lo hizo así.  
+> <sup>21</sup> Y extendiendo el ángel de Jehová el bordón que tenía en su mano, tocó con la punta en la carne y en los panes sin levadura; y subió fuego de la peña, el cual consumió la carne y los panes sin levadura. Y el ángel de Jehová desapareció de delante de él.  
+> <sup>22</sup> Y viendo Gedeón que era el ángel de Jehová, dijo: Ah, Señor Jehová, que he visto el ángel de Jehová cara á cara.  
+> <sup>23</sup> Y Jehová le dijo: Paz á ti; no tengas temor, no morirás.  
+> <sup>24</sup> Y edificó allí Gedeón altar á Jehová, al que llamó Jehová-salom: está hasta hoy en Ophra de los Abiezeritas.  
+> <sup>25</sup> Y aconteció que la misma noche le dijo Jehová: Toma un toro del hato de tu padre, y otro toro de siete años, y derriba el altar de Baal que tu padre tiene, y corta también el bosque que está junto á él:  
+> <sup>26</sup> Y edifica altar á Jehová tu Dios en la cumbre de este peñasco en lugar conveniente; y tomando el segundo toro, sacrifícalo en holocausto sobre la leña del bosque que habrás cortado.  
+> <sup>27</sup> Entonces Gedeón tomó diez hombres de sus siervos, é hizo como Jehová le dijo. Mas temiendo hacerlo de día, por la familia de su padre y por los hombres de la ciudad, hízolo de noche.  
+
+**Jueces 6:36-40**
+
+> <sup>36</sup> Y Gedeón dijo á Dios: Si has de salvar á Israel por mi mano, como has dicho,  
+> <sup>37</sup> He aquí que yo pondré un vellón de lana en la era; y si el rocío estuviere en el vellón solamente, quedando seca toda la otra tierra, entonces entenderé que has de salvar á Israel por mi mano, como lo has dicho.  
+> <sup>38</sup> Y aconteció así: porque como se levantó de mañana, exprimiendo el vellón sacó de él el rocío, un vaso lleno de agua.  
+> <sup>39</sup> Mas Gedeón dijo á Dios: No se encienda tu ira contra mí, si aun hablare esta vez: solamente probaré ahora otra vez con el vellón. Ruégote que la sequedad sea sólo en el vellón, y el rocío sobre la tierra.  
+> <sup>40</sup> Y aquella noche lo hizo Dios así: porque la sequedad fué sólo en el vellón, y en toda la tierra estuvo el rocío.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Si tienes una Biblia, úsala para ubicar las citas. No necesitas comprar nada.
@@ -885,6 +984,36 @@ Respuesta: Temor: actuar de noche. Obediencia: cumplir el encargo
 | Cierre | 10 min | Ticket: responde «¿Qué usaron los trescientos y qué enseña esta tradición con el relato?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La victoria de Gedeón con trescientos»; el docente narra Jueces 7:1-8; Jueces 7:15-22; 2 Corintios 12:9 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Jueces 7:1-8**
+
+> <sup>1</sup> LEVANTÁNDOSE pues de mañana Jerobaal, el cual es Gedeón, y todo el pueblo que estaba con él, asentaron el campo junto á la fuente de Harod: y tenía el campo de los Madianitas al norte, de la otra parte del collado de More, en el valle.  
+> <sup>2</sup> Y Jehová dijo á Gedeón: El pueblo que está contigo es mucho para que yo dé á los Madianitas en su mano: porque no se alabe Israel contra mí, diciendo: Mi mano me ha salvado.  
+> <sup>3</sup> Haz pues ahora pregonar, que lo oiga el pueblo, diciendo: El que teme y se estremece, madrugue y vuélvase desde el monte de Galaad. Y volviéronse de los del pueblo veintidós mil: y quedaron diez mil.  
+> <sup>4</sup> Y Jehová dijo á Gedeón: Aun es mucho el pueblo; llévalos á las aguas, y allí yo te los probaré; y del que yo te dijere: Vaya este contigo, vaya contigo: mas de cualquiera que yo te dijere: Este no vaya contigo, el tal no vaya.  
+> <sup>5</sup> Entonces llevó el pueblo á las aguas: y Jehová dijo á Gedeón: Cualquiera que lamiere las aguas con su lengua como lame el perro, aquél pondrás aparte; asimismo cualquiera que se doblare sobre sus rodillas para beber.  
+> <sup>6</sup> Y fué el número de los que lamieron las aguas, llegándola con la mano á la boca, trescientos hombres: y todo el resto del pueblo se dobló sobre sus rodillas para beber las aguas.  
+> <sup>7</sup> Entonces Jehová dijo á Gedeón: Con estos trescientos hombres que lamieron el agua os salvaré, y entregaré á los Madianitas en tus manos: y váyase toda la gente cada uno á su lugar.  
+> <sup>8</sup> Y tomada provisión para el pueblo en sus manos, y sus bocinas, envió á todos los Israelitas cada uno á su tienda, y retuvo á aquellos trescientos hombres: y tenía el campo de Madián abajo en el valle.  
+
+**Jueces 7:15-22**
+
+> <sup>15</sup> Y como Gedeón oyó la historia del sueño y su interpretación, adoró; y vuelto al campo de Israel, dijo: Levantaos, que Jehová ha entregado el campo de Madián en vuestras manos.  
+> <sup>16</sup> Y repartiendo los trescientos hombres en tres escuadrones, dió á cada uno de ellos bocinas en sus manos, y cántaros vacíos con teas ardiendo dentro de los cántaros.  
+> <sup>17</sup> Y díjoles: Miradme á mí, y haced como yo hiciere; he aquí que cuando yo llegare al principio del campo, como yo hiciere, así haréis vosotros.  
+> <sup>18</sup> Yo tocaré la bocina y todos los que estarán conmigo; y vosotros tocaréis entonces las bocinas alrededor de todo el campo, y diréis: ¡Por Jehová y Gedeón!  
+> <sup>19</sup> Llegó pues Gedeón, y los cien hombres que llevaba consigo, al principio del campo, á la entrada de la vela del medio, cuando acababan de renovar las centinelas; y tocaron las bocinas, y quebraron los cántaros que llevaban en sus manos:  
+> <sup>20</sup> Y los tres escuadrones tocaron las bocinas, y quebrando los cántaros tomaron en las manos izquierdas las teas, y en las derechas los cuernos con que tañían, y dieron grita: ¡La espada de Jehová y de Gedeón!  
+> <sup>21</sup> Y estuviéronse en sus lugares en derredor del campo: y todo el campo fué alborotado, y huyeron gritando.  
+> <sup>22</sup> Mas los trescientos tocaban las bocinas: y Jehová puso la espada de cada uno contra su compañero en todo el campo. Y el ejército huyó hasta Beth-sitta, hacia Cerera, y hasta el término de Abel-mehola en Tabbat.  
+
+**2 Corintios 12:9**
+
+> <sup>9</sup> Y me ha dicho: Bástate mi gracia; porque mi potencia en la flaqueza se perfecciona. Por tanto, de buena gana me gloriaré más bien en mis flaquezas, porque habite en mí la potencia de Cristo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1090,6 +1219,24 @@ Respuesta: Para que no pensaran que se salvaron por su propia fuerza
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jefté: rechazado, pero escogido»; el docente narra Jueces 11:1-11 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Jueces 11:1-11**
+
+> <sup>1</sup> EXISTÍA entonces Jephté, Galaadita, hombre valiente, hijo de una ramera, al cual había engendrado Galaad.  
+> <sup>2</sup> Y la mujer de Galaad también le había parido hijos; los cuales cuando fueron grandes, echaron fuera á Jephté, diciéndole: No heredarás en la casa de nuestro padre, porque eres bastardo.  
+> <sup>3</sup> Huyendo pues Jephté á causa de sus hermanos, habitó en tierra de Tob; y juntáronse con él hombres ociosos, los cuales con él salían.  
+> <sup>4</sup> Y aconteció que después de días los hijos de Ammón hicieron guerra contra Israel:  
+> <sup>5</sup> Y como los hijos de Ammón tenían guerra contra Israel, los ancianos de Galaad fueron para volver á Jephté de tierra de Tob;  
+> <sup>6</sup> Y dijeron á Jephté: Ven, y serás nuestro capitán, para que peleemos con los hijos de Ammón.  
+> <sup>7</sup> Y Jephté respondió á los ancianos de Galaad: ¿No me habéis vosotros aborrecido, y me echasteis de la casa de mi padre? ¿por qué pues venís ahora á mí cuando estáis en aflicción?  
+> <sup>8</sup> Y los ancianos de Galaad respondieron á Jephté: Por esta misma causa tornamos ahora á ti, para que vengas con nosotros, y pelees contra los hijos de Ammón, y nos seas cabeza á todos los que moramos en Galaad.  
+> <sup>9</sup> Jephté entonces dijo á los ancianos de Galaad: Si me volvéis para que pelee contra los hijos de Ammón, y Jehová los entregare delante de mí, ¿seré yo vuestra cabeza?  
+> <sup>10</sup> Y los ancianos de Galaad respondieron á Jephté: Jehová oiga entre nosotros, si no hiciéremos como tú dices.  
+> <sup>11</sup> Entonces Jephté vino con los ancianos de Galaad, y el pueblo lo eligió por su cabeza y príncipe; y Jephté habló todas sus palabras delante de Jehová en Mizpa.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Si tienes una Biblia, úsala para ubicar las citas. No necesitas comprar nada.
@@ -1293,6 +1440,35 @@ Respuesta: No: primero preguntó y luego acordó con ellos
 | Cierre | 10 min | Ticket: responde «¿Qué compromiso tenía Sansón y qué pasó cuando lo descuidó?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Sansón: la fuerza necesita carácter»; el docente narra Jueces 13:2-5; Jueces 13:24-25; Jueces 16:17-22; Jueces 16:28 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Jueces 13:2-5**
+
+> <sup>2</sup> Y había un hombre de Sora, de la tribu de Dan, el cual se llamaba Manoa; y su mujer era estéril, que nunca había parido.  
+> <sup>3</sup> A esta mujer apareció el ángel de Jehová, y díjole: He aquí que tú eres estéril, y no has parido; mas concebirás y parirás un hijo.  
+> <sup>4</sup> Ahora, pues, mira que ahora no bebas vino, ni sidra, ni comas cosa inmunda.  
+> <sup>5</sup> Porque tú te harás embarazada, y parirás un hijo: y no subirá navaja sobre su cabeza, porque aquel niño será Nazareo á Dios desde el vientre, y él comenzará á salvar á Israel de mano de los Filisteos.  
+
+**Jueces 13:24-25**
+
+> <sup>24</sup> Y la mujer parió un hijo, y llamóle por nombre Samsón. Y el niño creció, y Jehová lo bendijo.  
+> <sup>25</sup> Y el espíritu de Jehová comenzó á manifestarse en él en los campamentos de Dan, entre Sora y Esthaol.  
+
+**Jueces 16:17-22**
+
+> <sup>17</sup> Descubrióle pues todo su corazón, y díjole: Nunca á mi cabeza llegó navaja; porque soy Nazareo de Dios desde el vientre de mi madre. Si fuere rapado, mi fuerza se apartará de mí, y seré debilitado, y como todos los hombres.  
+> <sup>18</sup> Y viendo Dalila que él le había descubierto todo su corazón, envió á llamar á los príncipes de los Filisteos, diciendo: Venid esta vez, porque él me ha descubierto todo su corazón. Y los príncipes de los Filisteos vinieron á ella, trayendo en su mano el dinero.  
+> <sup>19</sup> Y ella hizo que él se durmiese sobre sus rodillas; y llamado un hombre, rapóle siete guedejas de su cabeza, y comenzó á afligirlo, pues su fuerza se apartó de él.  
+> <sup>20</sup> Y díjole: ¡Samsón, los Filisteos sobre ti! Y luego que despertó él de su sueño, se dijo: Esta vez saldré como las otras, y me escaparé: no sabiendo que Jehová ya se había de él apartado.  
+> <sup>21</sup> Mas los Filisteos echaron mano de él, y sacáronle los ojos, y le llevaron á Gaza; y le ataron con cadenas, para que moliese en la cárcel.  
+> <sup>22</sup> Y el cabello de su cabeza comenzó á crecer, después que fué rapado.  
+
+**Jueces 16:28**
+
+> <sup>28</sup> Entonces clamó Samsón á Jehová, y dijo: Señor Jehová, acuérdate ahora de mí, y esfuérzame, te ruego, solamente esta vez, oh Dios, para que de una vez tome venganza de los Filisteos, por mis dos ojos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

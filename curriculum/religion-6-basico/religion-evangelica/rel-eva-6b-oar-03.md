@@ -49,9 +49,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -74,6 +74,25 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué significa llamar Cristo a Jesús?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús el Cristo»; el docente narra Marcos 8:27-30; Hechos 18:24-28 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Marcos 8:27-30**
+
+> <sup>27</sup> Y salió Jesús y sus discípulos por las aldeas de Cesarea de Filipo. Y en el camino preguntó á sus discípulos, diciéndoles: ¿Quién dicen los hombres que soy yo?  
+> <sup>28</sup> Y ellos respondieron: Juan Bautista; y otros, Elías; y otros, Alguno de los profetas.  
+> <sup>29</sup> Entonces él les dice: Y vosotros, ¿quién decís que soy yo? Y respondiendo Pedro, le dice: Tú eres el Cristo.  
+> <sup>30</sup> Y les apercibió que no hablasen de él á ninguno.  
+
+**Hechos 18:24-28**
+
+> <sup>24</sup> Llegó entonces á Efeso un Judío, llamado Apolos, natural de Alejandría, varón elocuente, poderoso en las Escrituras.  
+> <sup>25</sup> Este era instruído en el camino del Señor; y ferviente de espíritu, hablaba y enseñaba diligentemente las cosas que son del Señor, enseñando solamente en el bautismo de Juan.  
+> <sup>26</sup> Y comenzó á hablar confiadamente en la sinagoga: al cual como oyeron Priscila y Aquila, le tomaron, y le declararon más particularmente el camino de Dios.  
+> <sup>27</sup> Y queriendo él pasar á Acaya, los hermanos exhortados, escribieron á los discípulos que le recibiesen; y venido él, aprovechó mucho por la gracia á los que habían creído:  
+> <sup>28</sup> Porque con gran vehemencia convencía públicamente á los Judíos, mostrando por las Escrituras que Jesús era el Cristo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -279,6 +298,37 @@ Respuesta: Razones tomadas de las Escrituras
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús profeta y maestro»; el docente narra Lucas 24:19; Juan 4:6-9; Juan 4:16-19; Mateo 8:19; Juan 3:1-2 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 24:19**
+
+> <sup>19</sup> Entonces él les dijo: ¿Qué cosas? Y ellos le dijeron: De Jesús Nazareno, el cual fué varón profeta, poderoso en obra y en palabra delante de Dios y de todo el pueblo;  
+
+**Juan 4:6-9**
+
+> <sup>6</sup> Y estaba allí la fuente de Jacob. Pues Jesús, cansado del camino, así se sentó á la fuente. Era como la hora de sexta.  
+> <sup>7</sup> Vino una mujer de Samaria á sacar agua: y Jesús le dice: Dame de beber.  
+> <sup>8</sup> (Porque sus discípulos habían ido á la ciudad á comprar de comer.)  
+> <sup>9</sup> Y la mujer Samaritana le dice: ¿Cómo tú, siendo Judío, me pides á mí de beber, que soy mujer Samaritana? porque los Judíos no se tratan con los Samaritanos.  
+
+**Juan 4:16-19**
+
+> <sup>16</sup> Jesús le dice: Ve, llama á tu marido, y ven acá.  
+> <sup>17</sup> Respondió la mujer, y dijo: No tengo marido. Dícele Jesús: Bien has dicho, No tengo marido;  
+> <sup>18</sup> Porque cinco maridos has tenido: y el que ahora tienes no es tu marido; esto has dicho con verdad.  
+> <sup>19</sup> Dícele la mujer: Señor, paréceme que tú eres profeta.  
+
+**Mateo 8:19**
+
+> <sup>19</sup> Y llegándose un escriba, le dijo: Maestro, te seguiré á donde quiera que fueres.  
+
+**Juan 3:1-2**
+
+> <sup>1</sup> Y HABÍA un hombre de los Fariseos que se llamaba Nicodemo, príncipe de los Judíos.  
+> <sup>2</sup> Este vino á Jesús de noche, y díjole: Rabbí, sabemos que has venido de Dios por maestro; porque nadie puede hacer estas señales que tú haces, si no fuere Dios con él.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz, regla y lápices de colores. Todos los datos de los relatos están en la clase. No necesitas internet ni comprar materiales.
@@ -482,6 +532,38 @@ Respuesta: Que por sus señales se ve que viene de Dios
 | Cierre | 10 min | Ticket: responde «¿Qué tareas de sacerdote y de rey atribuyen estos textos a Jesús?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús sacerdote y rey»; el docente narra Isaías 9:6-7; Zacarías 6:13; Hebreos 6:20; Hebreos 7:25-27; Hebreos 9:12; Juan 12:12-13 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Isaías 9:6-7**
+
+> <sup>6</sup> Porque un niño nos es nacido, hijo nos es dado; y el principado sobre su hombro: y llamaráse su nombre Admirable, Consejero, Dios fuerte, Padre eterno, Príncipe de paz.  
+> <sup>7</sup> Lo dilatado de su imperio y la paz no tendrán término, sobre el trono de David, y sobre su reino, disponiéndolo y confirmándolo en juicio y en justicia desde ahora para siempre. El celo de Jehová de los ejércitos hará esto.  
+
+**Zacarías 6:13**
+
+> <sup>13</sup> El edificará el templo de Jehová, y él llevará gloria, y se sentará y dominará en su trono, y será sacerdote en su solio; y consejo de paz será entre ambos á dos.  
+
+**Hebreos 6:20**
+
+> <sup>20</sup> Donde entró por nosotros como precursor Jesús, hecho Pontífice eternalmente según el orden de Melchîsedec.  
+
+**Hebreos 7:25-27**
+
+> <sup>25</sup> Por lo cual puede también salvar eternamente á los que por él se allegan á Dios, viviendo siempre para interceder por ellos.  
+> <sup>26</sup> Porque tal pontífice nos convenía: santo, inocente, limpio, apartado de los pecadores, y hecho más sublime que los cielos;  
+> <sup>27</sup> Que no tiene necesidad cada día, como los otros sacerdotes, de ofrecer primero sacrificios por sus pecados, y luego por los del pueblo: porque esto lo hizo una sola vez, ofreciéndose á sí mismo.  
+
+**Hebreos 9:12**
+
+> <sup>12</sup> Y no por sangre de machos cabríos ni de becerros, mas por su propia sangre, entró una sola vez en el santuario, habiendo obtenido eterna redención.  
+
+**Juan 12:12-13**
+
+> <sup>12</sup> El siguiente día, mucha gente que había venido á la fiesta, como oyeron que Jesús venía á Jerusalem,  
+> <sup>13</sup> Tomaron ramos de palmas, y salieron á recibirle, y clamaban: ¡Hosanna, Bendito el que viene en el nombre del Señor, el Rey de Israel!  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -687,6 +769,94 @@ Respuesta: Que su entrega fue única y para siempre
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Ministerio y entrada triunfal de Jesús»; el docente narra Mateo 3:13-17; Mateo 4:1-11; Marcos 1:14-39; Lucas 4:14-21; Marcos 11:1-11; Juan 12:12-16 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 3:13-17**
+
+> <sup>13</sup> Entonces Jesús vino de Galilea á Juan al Jordán, para ser bautizado de él.  
+> <sup>14</sup> Mas Juan lo resistía mucho, diciendo: Yo he menester ser bautizado de ti, ¿y tú vienes á mí?  
+> <sup>15</sup> Empero respondiendo Jesús le dijo: Deja ahora; porque así nos conviene cumplir toda justicia. Entonces le dejó.  
+> <sup>16</sup> Y Jesús, después que fué bautizado, subió luego del agua; y he aquí los cielos le fueron abiertos, y vió al Espíritu de Dios que descendía como paloma, y venía sobre él.  
+> <sup>17</sup> Y he aquí una voz de los cielos que decía: Este es mi Hijo amado, en el cual tengo contentamiento.  
+
+**Mateo 4:1-11**
+
+> <sup>1</sup> ENTONCES Jesús fué llevado del Espíritu al desierto, para ser tentado del diablo.  
+> <sup>2</sup> Y habiendo ayunado cuarenta días y cuarenta noches, después tuvo hambre.  
+> <sup>3</sup> Y llegándose á él el tentador, dijo: Si eres Hijo de Dios, di que estas piedras se hagan pan.  
+> <sup>4</sup> Mas él respondiendo, dijo: Escrito está: No con solo el pan vivirá el hombre, mas con toda palabra que sale de la boca de Dios.  
+> <sup>5</sup> Entonces el diablo le pasa á la santa ciudad, y le pone sobre las almenas del templo,  
+> <sup>6</sup> Y le dice: Si eres Hijo de Dios, échate abajo; que escrito está: A sus ángeles mandará por ti, y te alzarán en las manos, para que nunca tropieces con tu pie en piedra.  
+> <sup>7</sup> Jesús le dijo: Escrito está además: No tentarás al Señor tu Dios.  
+> <sup>8</sup> Otra vez le pasa el diablo á un monte muy alto, y le muestra todos los reinos del mundo, y su gloria,  
+> <sup>9</sup> Y dícele: Todo esto te daré, si postrado me adorares.  
+> <sup>10</sup> Entonces Jesús le dice: Vete, Satanás, que escrito está: Al Señor tu Dios adorarás y á él solo servirás.  
+> <sup>11</sup> El diablo entonces le dejó: y he aquí los ángeles llegaron y le servían.  
+
+**Marcos 1:14-39**
+
+> <sup>14</sup> Mas después que Juan fué encarcelado, Jesús vino á Galilea predicando el evangelio del reino de Dios,  
+> <sup>15</sup> Y diciendo: El tiempo es cumplido, y el reino de Dios está cerca: arrepentíos, y creed al evangelio.  
+> <sup>16</sup> Y pasando junto á la mar de Galilea, vió á Simón, y á Andrés su hermano, que echaban la red en la mar; porque eran pescadores.  
+> <sup>17</sup> Y les dijo Jesús: Venid en pos de mí, y haré que seáis pescadores de hombres.  
+> <sup>18</sup> Y luego, dejadas sus redes, le siguieron.  
+> <sup>19</sup> Y pasando de allí un poco más adelante, vió á Jacobo, hijo de Zebedeo, y á Juan su hermano, también ellos en el navío, que aderezaban las redes.  
+> <sup>20</sup> Y luego los llamó: y dejando á su padre Zebedeo en el barco con los jornaleros, fueron en pos de él.  
+> <sup>21</sup> Y entraron en Capernaum; y luego los sábados, entrando en la sinagoga, enseñaba.  
+> <sup>22</sup> Y se admiraban de su doctrina; porque les enseñaba como quien tiene potestad, y no como los escribas.  
+> <sup>23</sup> Y había en la sinagoga de ellos un hombre con espíritu inmundo, el cual dió voces,  
+> <sup>24</sup> Diciendo: ¡Ah! ¿qué tienes con nosotros, Jesús Nazareno? ¿Has venido á destruirnos? Sé quién eres, el Santo de Dios.  
+> <sup>25</sup> Y Jesús le riñó, diciendo: Enmudece, y sal de él.  
+> <sup>26</sup> Y el espíritu inmundo, haciéndole pedazos, y clamando á gran voz, salió de él.  
+> <sup>27</sup> Y todos se maravillaron, de tal manera que inquirían entre sí, diciendo: ¿Qué es esto? ¿Qué nueva doctrina es ésta, que con potestad aun á los espíritus inmundos manda, y le obedecen?  
+> <sup>28</sup> Y vino luego su fama por toda la provincia alrededor de Galilea.  
+> <sup>29</sup> Y luego saliendo de la sinagoga, vinieron á casa de Simón y de Andrés, con Jacobo y Juan.  
+> <sup>30</sup> Y la suegra de Simón estaba acostada con calentura; y le hablaron luego de ella.  
+> <sup>31</sup> Entonces llegando él, la tomó de su mano y la levantó; y luego la dejó la calentura, y les servía.  
+> <sup>32</sup> Y cuando fué la tarde, luego que el sol se puso, traían á él todos los que tenían mal, y endemoniados;  
+> <sup>33</sup> Y toda la ciudad se juntó á la puerta.  
+> <sup>34</sup> Y sanó á muchos que estaban enfermos de diversas enfermedades, y echó fuera muchos demonios; y no dejaba decir á los demonios que le conocían.  
+> <sup>35</sup> Y levantándose muy de mañana, aun muy de noche, salió y se fué á un lugar desierto, y allí oraba.  
+> <sup>36</sup> Y le siguió Simón, y los que estaban con él;  
+> <sup>37</sup> Y hallándole, le dicen: Todos te buscan.  
+> <sup>38</sup> Y les dice: Vamos á los lugares vecinos, para que predique también allí; porque para esto he venido.  
+> <sup>39</sup> Y predicaba en las sinagogas de ellos en toda Galilea, y echaba fuera los demonios.  
+
+**Lucas 4:14-21**
+
+> <sup>14</sup> Y Jesús volvió en virtud del Espíritu á Galilea, y salió la fama de él por toda la tierra de alrededor.  
+> <sup>15</sup> Y enseñaba en las sinagogas de ellos, y era glorificado de todos.  
+> <sup>16</sup> Y vino á Nazaret, donde había sido criado; y entró, conforme á su costumbre, el día del sábado en la sinagoga, y se levantó á leer.  
+> <sup>17</sup> Y fuéle dado el libro del profeta Isaías; y como abrió el libro, halló el lugar donde estaba escrito:  
+> <sup>18</sup> El Espíritu del Señor es sobre mí, por cuanto me ha ungido para dar buenas nuevas á los pobres: me ha enviado para sanar á los quebrantados de corazón; para pregonar á los cautivos libertad, y á los ciegos vista; para poner en libertad á los quebrantados:  
+> <sup>19</sup> Para predicar el año agradable del Señor.  
+> <sup>20</sup> Y rollando el libro, lo dió al ministro, y sentóse: y los ojos de todos en la sinagoga estaban fijos en él.  
+> <sup>21</sup> Y comenzó á decirles: Hoy se ha cumplido esta Escritura en vuestros oídos.  
+
+**Marcos 11:1-11**
+
+> <sup>1</sup> Y COMO fueron cerca de Jerusalem, de Bethphagé, y de Bethania, al monte de las Olivas, envía dos de sus discípulos,  
+> <sup>2</sup> Y les dice: Id al lugar que está delante de vosotros, y luego entrados en él, hallaréis un pollino atado, sobre el cual ningún hombre ha subido; desatadlo y traedlo.  
+> <sup>3</sup> Y si alguien os dijere: ¿Por qué hacéis eso? decid que el Señor lo ha menester: y luego lo enviará acá.  
+> <sup>4</sup> Y fueron, y hallaron el pollino atado á la puerta fuera, entre dos caminos; y le desataron.  
+> <sup>5</sup> Y unos de los que estaban allí, les dijeron: ¿Qué hacéis desatando el pollino?  
+> <sup>6</sup> Ellos entonces les dijeron como Jesús había mandado: y los dejaron.  
+> <sup>7</sup> Y trajeron el pollino á Jesús, y echaron sobre él sus vestidos, y se sentó sobre él.  
+> <sup>8</sup> Y muchos tendían sus vestidos por el camino, y otros cortaban hojas de los árboles, y las tendían por el camino.  
+> <sup>9</sup> Y los que iban delante, y los que iban detrás, daban voces diciendo: ¡Hosanna! Bendito el que viene en el nombre del Señor.  
+> <sup>10</sup> Bendito el reino de nuestro padre David que viene: ¡Hosanna en las alturas!  
+> <sup>11</sup> Y entró Jesús en Jerusalem, y en el templo: y habiendo mirado alrededor todas las cosas, y siendo ya tarde, salióse á Bethania con los doce.  
+
+**Juan 12:12-16**
+
+> <sup>12</sup> El siguiente día, mucha gente que había venido á la fiesta, como oyeron que Jesús venía á Jerusalem,  
+> <sup>13</sup> Tomaron ramos de palmas, y salieron á recibirle, y clamaban: ¡Hosanna, Bendito el que viene en el nombre del Señor, el Rey de Israel!  
+> <sup>14</sup> Y halló Jesús un asnillo, y se sentó sobre él, como está escrito:  
+> <sup>15</sup> No temas, hija de Sión: he aquí tu Rey viene, sentado sobre un pollino de asna.  
+> <sup>16</sup> Estas cosas no las entendieron sus discípulos de primero: empero cuando Jesús fué glorificado, entonces se acordaron de que estas cosas estaban escritas de él, y que le hicieron estas cosas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz, regla y lápices de colores. Todos los datos de los relatos están en la clase. No necesitas internet ni comprar materiales.
@@ -890,6 +1060,30 @@ Respuesta: En la sinagoga de Nazaret
 | Cierre | 10 min | Ticket: responde «¿Qué actitudes de aprendiz aparecen en estos llamados?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús llama a sus discípulos»; el docente narra Juan 1:35-51 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 1:35-51**
+
+> <sup>35</sup> El siguiente día otra vez estaba Juan, y dos de sus discípulos.  
+> <sup>36</sup> Y mirando á Jesús que andaba por allí, dijo: He aquí el Cordero de Dios.  
+> <sup>37</sup> Y oyéronle los dos discípulos hablar, y siguieron á Jesús.  
+> <sup>38</sup> Y volviéndose Jesús, y viéndolos seguir le, díceles: ¿Qué buscáis? Y ellos le dijeron: Rabbí (que declarado quiere decir Maestro) ¿dónde moras?  
+> <sup>39</sup> Díceles: Venid y ved. Vinieron, y vieron donde moraba, y quedáronse con él aquel día: porque era como la hora de las diez.  
+> <sup>40</sup> Era Andrés, hermano de Simón Pedro, uno de los dos que habían oído de Juan, y le habían seguido.  
+> <sup>41</sup> Este halló primero á su hermano Simón, y díjole: Hemos hallado al Mesías (que declarado es, el Cristo).  
+> <sup>42</sup> Y le trajo á Jesús. Y mirándole Jesús, dijo: Tú eres Simón, hijo de Jonás: tú serás llamado Cephas (que quiere decir, Piedra).  
+> <sup>43</sup> El siguiente día quiso Jesús ir á Galilea, y halla á Felipe, al cual dijo: Sígueme.  
+> <sup>44</sup> Y era Felipe de Bethsaida, la ciudad de Andrés y de Pedro.  
+> <sup>45</sup> Felipe halló á Natanael, y dícele: Hemos hallado á aquel de quien escribió Moisés en la ley, y los profetas: á Jesús, el hijo de José, de Nazaret.  
+> <sup>46</sup> Y díjole Natanael: ¿De Nazaret puede haber algo de bueno? Dícele Felipe: Ven y ve.  
+> <sup>47</sup> Jesús vió venir á sí á Natanael, y dijo de él: He aquí un verdadero Israelita, en el cual no hay engaño.  
+> <sup>48</sup> Dícele Natanael: ¿De dónde me conoces? Respondió Jesús, y díjole: Antes que Felipe te llamara, cuando estabas debajo de la higuera te vi.  
+> <sup>49</sup> Respondió Natanael, y díjole: Rabbí, tú eres el Hijo de Dios; tú eres el Rey de Israel.  
+> <sup>50</sup> Respondió Jesús y díjole: ¿Porque te dije, te vi debajo de la higuera, crees? cosas mayores que éstas verás.  
+> <sup>51</sup> Y dícele: De cierto, de cierto os digo: De aquí adelante veréis el cielo abierto, y los ángeles de Dios que suben y descienden sobre el Hijo del hombre.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1095,6 +1289,39 @@ Respuesta: Disposición a comprobar antes de decidir
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La gran pregunta de Nicodemo»; el docente narra Juan 3:1-21; Números 21:8-9 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 3:1-21**
+
+> <sup>1</sup> Y HABÍA un hombre de los Fariseos que se llamaba Nicodemo, príncipe de los Judíos.  
+> <sup>2</sup> Este vino á Jesús de noche, y díjole: Rabbí, sabemos que has venido de Dios por maestro; porque nadie puede hacer estas señales que tú haces, si no fuere Dios con él.  
+> <sup>3</sup> Respondió Jesús, y díjole: De cierto, de cierto te digo, que el que no naciere otra vez, no puede ver el reino de Dios.  
+> <sup>4</sup> Dícele Nicodemo: ¿Cómo puede el hombre nacer siendo viejo? ¿puede entrar otra vez en el vientre de su madre, y nacer?  
+> <sup>5</sup> Respondió Jesús: De cierto, de cierto te digo, que el que no naciere de agua y del Espíritu, no puede entrar en el reino de Dios.  
+> <sup>6</sup> Lo que es nacido de la carne, carne es; y lo que es nacido del Espíritu, espíritu es.  
+> <sup>7</sup> No te maravilles de que te dije: Os es necesario nacer otra vez.  
+> <sup>8</sup> El viento de donde quiere sopla, y oyes su sonido; mas ni sabes de dónde viene, ni á dónde vaya: así es todo aquel que es nacido del Espíritu.  
+> <sup>9</sup> Respondió Nicodemo, y díjole: ¿Cómo puede esto hacerse?  
+> <sup>10</sup> Respondió Jesús, y díjole: ¿Tú eres el maestro de Israel, y no sabes esto?  
+> <sup>11</sup> De cierto, de cierto te digo, que lo que sabemos hablamos, y lo que hemos visto, testificamos; y no recibís nuestro testimonio.  
+> <sup>12</sup> Si os he dicho cosas terrenas, y no creéis, ¿cómo creeréis si os dijere las celestiales?  
+> <sup>13</sup> Y nadie subió al cielo, sino el que descendió del cielo, el Hijo del hombre, que está en el cielo.  
+> <sup>14</sup> Y como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del hombre sea levantado;  
+> <sup>15</sup> Para que todo aquel que en él creyere, no se pierda, sino que tenga vida eterna.  
+> <sup>16</sup> Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.  
+> <sup>17</sup> Porque no envió Dios á su Hijo al mundo para que condene al mundo, mas para que el mundo sea salvo por él.  
+> <sup>18</sup> El que en él cree, no es condenado; mas el que no cree, ya es condenado, porque no creyó en el nombre del unigénito Hijo de Dios.  
+> <sup>19</sup> Y esta es la condenación: porque la luz vino al mundo, y los hombres amaron más las tinieblas que la luz; porque sus obras eran malas.  
+> <sup>20</sup> Porque todo aquel que hace lo malo, aborrece la luz y no viene á la luz, porque sus obras no sean redargüidas.  
+> <sup>21</sup> Mas el que obra verdad, viene á la luz, para que sus obras sean manifestadas que son hechas en Dios.  
+
+**Números 21:8-9**
+
+> <sup>8</sup> Y Jehová dijo á Moisés: Hazte una serpiente ardiente, y ponla sobre la bandera: y será que cualquiera que fuere mordido y mirare á ella, vivirá.  
+> <sup>9</sup> Y Moisés hizo una serpiente de metal, y púsola sobre la bandera: y fué, que cuando alguna serpiente mordía á alguno, miraba á la serpiente de metal, y vivía.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz, lápices de colores y, si quieres, papel para recortar tarjetas. Los relatos están contados en la clase y no necesitas internet.
@@ -1298,6 +1525,166 @@ Respuesta: La acción del Espíritu, que se nota aunque no se vea de dónde vien
 | Cierre | 10 min | Ticket: responde «¿Qué enseñanzas destacan y por qué importan?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El Sermón del Monte»; el docente narra Mateo 5-7; Lucas 6:17-49 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 5-7**
+
+*Capítulo 5*
+
+> <sup>1</sup> Y VIENDO las gentes, subió al monte; y sentándose, se llegaron á él sus discípulos.  
+> <sup>2</sup> Y abriendo su boca, les enseñaba, diciendo:  
+> <sup>3</sup> Bienaventurados los pobres en espíritu: porque de ellos es el reino de los cielos.  
+> <sup>4</sup> Bienaventurados los que lloran: porque ellos recibirán consolación.  
+> <sup>5</sup> Bienaventurados los mansos: porque ellos recibirán la tierra por heredad.  
+> <sup>6</sup> Bienaventurados los que tienen hambre y sed de justicia: porque ellos serán hartos.  
+> <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
+> <sup>8</sup> Bienaventurados los de limpio corazón: porque ellos verán á Dios.  
+> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
+> <sup>10</sup> Bienaventurados los que padecen persecución por causa de la justicia: porque de ellos es el reino de los cielos.  
+> <sup>11</sup> Bienaventurados sois cuando os vituperaren y os persiguieren, y dijeren de vosotros todo mal por mi causa, mintiendo.  
+> <sup>12</sup> Gozaos y alegraos; porque vuestra merced es grande en los cielos: que así persiguieron á los profetas que fueron antes de vosotros.  
+> <sup>13</sup> Vosotros sois la sal de la tierra: y si la sal se desvaneciere ¿con qué será salada? no vale más para nada, sino para ser echada fuera y hollada de los hombres.  
+> <sup>14</sup> Vosotros sois la luz del mundo: una ciudad asentada sobre un monte no se puede esconder.  
+> <sup>15</sup> Ni se enciende una lámpara y se pone debajo de un almud, mas sobre el candelero, y alumbra á todos los que están en casa.  
+> <sup>16</sup> Así alumbre vuestra luz delante de los hombres, para que vean vuestras obras buenas, y glorifiquen á vuestro Padre que está en los cielos.  
+> <sup>17</sup> No penséis que he venido para abrogar la ley ó los profetas: no he venido para abrogar, sino á cumplir.  
+> <sup>18</sup> Porque de cierto os digo, que hasta que perezca el cielo y la tierra, ni una jota ni un tilde perecerá de la ley, hasta que todas las cosas sean hechas.  
+> <sup>19</sup> De manera que cualquiera que infringiere uno de estos mandamientos muy pequeños, y así enseñare á los hombres, muy pequeño será llamado en el reino de los cielos: mas cualquiera que hiciere y enseñare, éste será llamado grande en el reino de los cielos.  
+> <sup>20</sup> Porque os digo, que si vuestra justicia no fuere mayor que la de los escribas y de los Fariseos, no entraréis en el reino de los cielos.  
+> <sup>21</sup> Oísteis que fué dicho á los antiguos: No matarás; mas cualquiera que matare, será culpado del juicio.  
+> <sup>22</sup> Mas yo os digo, que cualquiera que se enojare locamente con su hermano, será culpado del juicio; y cualquiera que dijere á su hermano, Raca, será culpado del concejo; y cualquiera que dijere, Fatuo, será culpado del infierno del fuego.  
+> <sup>23</sup> Por tanto, si trajeres tu presente al altar, y allí te acordares de que tu hermano tiene algo contra ti,  
+> <sup>24</sup> Deja allí tu presente delante del altar, y vete, vuelve primero en amistad con tu hermano, y entonces ven y ofrece tu presente.  
+> <sup>25</sup> Concíliate con tu adversario presto, entre tanto que estás con él en el camino; porque no acontezca que el adversario te entregue al juez, y el juez te entregue al alguacil, y seas echado en prisión.  
+> <sup>26</sup> De cierto te digo, que no saldrás de allí, hasta que pagues el último cuadrante.  
+> <sup>27</sup> Oísteis que fué dicho: No adulterarás:  
+> <sup>28</sup> Mas yo os digo, que cualquiera que mira á una mujer para codiciarla, ya adulteró con ella en su corazón.  
+> <sup>29</sup> Por tanto, si tu ojo derecho te fuere ocasión de caer, sácalo, y échalo de ti: que mejor te es que se pierda uno de tus miembros, que no que todo tu cuerpo sea echado al infierno.  
+> <sup>30</sup> Y si tu mano derecha te fuere ocasión de caer, córtala, y échala de ti: que mejor te es que se pierda uno de tus miembros, que no que todo tu cuerpo sea echado al infierno.  
+> <sup>31</sup> También fué dicho: Cualquiera que repudiare á su mujer, déle carta de divorcio:  
+> <sup>32</sup> Mas yo os digo, que el que repudiare á su mujer, fuera de causa de fornicación, hace que ella adultere; y el que se casare con la repudiada, comete adulterio.  
+> <sup>33</sup> Además habéis oído que fué dicho á los antiguos: No te perjurarás; mas pagarás al Señor tus juramentos.  
+> <sup>34</sup> Mas yo os digo: No juréis en ninguna manera: ni por el cielo, porque es el trono de Dios;  
+> <sup>35</sup> Ni por la tierra, porque es el estrado de sus pies; ni por Jerusalem, porque es la ciudad del gran Rey.  
+> <sup>36</sup> Ni por tu cabeza jurarás, porque no puedes hacer un cabello blanco ó negro.  
+> <sup>37</sup> Mas sea vuestro hablar: Sí, sí; No, no; porque lo que es más de esto, de mal procede.  
+> <sup>38</sup> Oísteis que fué dicho á los antiguos: Ojo por ojo, y diente por diente.  
+> <sup>39</sup> Mas yo os digo: No resistáis al mal; antes á cualquiera que te hiriere en tu mejilla diestra, vuélvele también la otra;  
+> <sup>40</sup> Y al que quisiere ponerte á pleito y tomarte tu ropa, déjale también la capa;  
+> <sup>41</sup> Y á cualquiera que te cargare por una milla, ve con él dos.  
+> <sup>42</sup> Al que te pidiere, dale; y al que quisiere tomar de ti prestado, no se lo rehuses.  
+> <sup>43</sup> Oísteis que fué dicho: Amarás á tu prójimo, y aborrecerás á tu enemigo.  
+> <sup>44</sup> Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;  
+> <sup>45</sup> Para que seáis hijos de vuestro Padre que está en los cielos: que hace que su sol salga sobre malos y buenos, y llueve sobre justos é injustos.  
+> <sup>46</sup> Porque si amareis á los que os aman, ¿qué recompensa tendréis? ¿no hacen también lo mismo los publicanos?  
+> <sup>47</sup> Y si abrazareis á vuestros hermanos solamente, ¿qué hacéis de más? ¿no hacen también así los Gentiles?  
+> <sup>48</sup> Sed, pues, vosotros perfectos, como vuestro Padre que está en los cielos es perfecto.  
+*Capítulo 6*
+
+> <sup>1</sup> MIRAD que no hagáis vuestra justicia delante de los hombres, para ser vistos de ellos: de otra manera no tendréis merced de vuestro Padre que está en los cielos.  
+> <sup>2</sup> Cuando pues haces limosna, no hagas tocar trompeta delante de ti, como hacen los hipócritas en las sinagogas y en las plazas, para ser estimados de los hombres: de cierto os digo, que ya tienen su recompensa.  
+> <sup>3</sup> Mas cuando tú haces limosna, no sepa tu izquierda lo que hace tu derecha;  
+> <sup>4</sup> Para que sea tu limosna en secreto: y tu Padre que ve en secreto, él te recompensará en público.  
+> <sup>5</sup> Y cuando oras, no seas como los hipócritas; porque ellos aman el orar en las sinagogas, y en los cantones de las calles en pie, para ser vistos de los hombres: de cierto os digo, que ya tienen su pago.  
+> <sup>6</sup> Mas tú, cuando oras, éntrate en tu cámara, y cerrada tu puerta, ora á tu Padre que está en secreto; y tu Padre que ve en secreto, te recompensará en público.  
+> <sup>7</sup> Y orando, no seáis prolijos, como los Gentiles; que piensan que por su parlería serán oídos.  
+> <sup>8</sup> No os hagáis, pues, semejantes á ellos; porque vuestro Padre sabe de qué cosas tenéis necesidad, antes que vosotros le pidáis.  
+> <sup>9</sup> Vosotros pues, oraréis así: Padre nuestro que estás en los cielos, santificado sea tu nombre.  
+> <sup>10</sup> Venga tu reino. Sea hecha tu voluntad, como en el cielo, así también en la tierra.  
+> <sup>11</sup> Danos hoy nuestro pan cotidiano.  
+> <sup>12</sup> Y perdónanos nuestras deudas, como también nosotros perdonamos á nuestros deudores.  
+> <sup>13</sup> Y no nos metas en tentación, mas líbranos del mal: porque tuyo es el reino, y el poder, y la gloria, por todos los siglos. Amén.  
+> <sup>14</sup> Porque si perdonareis á los hombres sus ofensas, os perdonará también á vosotros vuestro Padre celestial.  
+> <sup>15</sup> Mas si no perdonareis á los hombres sus ofensas, tampoco vuestro Padre os perdonará vuestras ofensas.  
+> <sup>16</sup> Y cuando ayunáis, no seáis como los hipócritas, austeros; porque ellos demudan sus rostros para parecer á los hombres que ayunan: de cierto os digo, que ya tienen su pago.  
+> <sup>17</sup> Mas tú, cuando ayunas, unge tu cabeza y lava tu rostro;  
+> <sup>18</sup> Para no parecer á los hombres que ayunas, sino á tu Padre que está en secreto: y tu Padre que ve en secreto, te recompensará en público.  
+> <sup>19</sup> No os hagáis tesoros en la tierra, donde la polilla y el orín corrompe, y donde ladrones minan y hurtan;  
+> <sup>20</sup> Mas haceos tesoros en el cielo, donde ni polilla ni orín corrompe, y donde ladrones no minan ni hurtan:  
+> <sup>21</sup> Porque donde estuviere vuestro tesoro, allí estará vuestro corazón.  
+> <sup>22</sup> La lámpara del cuerpo es el ojo: así que, si tu ojo fuere sincero, todo tu cuerpo será luminoso:  
+> <sup>23</sup> Mas si tu ojo fuere malo, todo tu cuerpo será tenebroso. Así que, si la lumbre que en ti hay son tinieblas, ¿cuántas serán las mismas tinieblas?  
+> <sup>24</sup> Ninguno puede servir á dos señores; porque ó aborrecerá al uno y amará al otro, ó se llegará al uno y menospreciará al otro: no podéis servir á Dios y á Mammón.  
+> <sup>25</sup> Por tanto os digo: No os congojéis por vuestra vida, qué habéis de comer, ó qué habéis de beber; ni por vuestro cuerpo, qué habéis de vestir: ¿no es la vida más que el alimento, y el cuerpo que el vestido?  
+> <sup>26</sup> Mirad las aves del cielo, que no siembran, ni siegan, ni allegan en alfolíes; y vuestro Padre celestial las alimenta. ¿No sois vosotros mucho mejores que ellas?  
+> <sup>27</sup> Mas ¿quién de vosotros podrá, congojándose, añadir á su estatura un codo?  
+> <sup>28</sup> Y por el vestido ¿por qué os congojáis? Reparad los lirios del campo, cómo crecen; no trabajan ni hilan;  
+> <sup>29</sup> Mas os digo, que ni aun Salomón con toda su gloria fué vestido así como uno de ellos.  
+> <sup>30</sup> Y si la hierba del campo que hoy es, y mañana es echada en el horno, Dios la viste así, ¿no hará mucho más á vosotros, hombres de poca fe?  
+> <sup>31</sup> No os congojéis pues, diciendo: ¿Qué comeremos, ó qué beberemos, ó con qué nos cubriremos?  
+> <sup>32</sup> Porque los Gentiles buscan todas estas cosas: que vuestro Padre celestial sabe que de todas estas cosas habéis menester.  
+> <sup>33</sup> Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.  
+> <sup>34</sup> Así que, no os congojéis por el día de mañana; que el día de mañana traerá su fatiga: basta al día su afán.  
+*Capítulo 7*
+
+> <sup>1</sup> NO juzguéis, para que no seáis juzgados.  
+> <sup>2</sup> Porque con el juicio con que juzgáis, seréis juzgados; y con la medida con que medís, os volverán á medir.  
+> <sup>3</sup> Y ¿por qué miras la mota que está en el ojo de tu hermano, y no echas de ver la viga que está en tu ojo?  
+> <sup>4</sup> O ¿cómo dirás á tu hermano: Espera, echaré de tu ojo la mota, y he aquí la viga en tu ojo?  
+> <sup>5</sup> ¡Hipócrita! echa primero la viga de tu ojo, y entonces mirarás en echar la mota del ojo de tu hermano.  
+> <sup>6</sup> No deis lo santo á los perros, ni echéis vuestras perlas delante de los puercos; porque no las rehuellen con sus pies, y vuelvan y os despedacen.  
+> <sup>7</sup> Pedid, y se os dará; buscad, y hallaréis; llamad, y se os abrirá.  
+> <sup>8</sup> Porque cualquiera que pide, recibe; y el que busca, halla; y al que llama, se abrirá.  
+> <sup>9</sup> ¿Qué hombre hay de vosotros, á quien si su hijo pidiere pan, le dará una piedra?  
+> <sup>10</sup> ¿Y si le pidiere un pez, le dará una serpiente?  
+> <sup>11</sup> Pues si vosotros, siendo malos, sabéis dar buenas dádivas á vuestros hijos, ¿cuánto más vuestro Padre que está en los cielos, dará buenas cosas á los que le piden?  
+> <sup>12</sup> Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.  
+> <sup>13</sup> Entrad por la puerta estrecha: porque ancha es la puerta, y espacioso el camino que lleva á perdición, y muchos son los que entran por ella.  
+> <sup>14</sup> Porque estrecha es la puerta, y angosto el camino que lleva á la vida, y pocos son los que la hallan.  
+> <sup>15</sup> Y guardaos de los falsos profetas, que vienen á vosotros con vestidos de ovejas, mas de dentro son lobos rapaces.  
+> <sup>16</sup> Por sus frutos los conoceréis. ¿Cógense uvas de los espinos, ó higos de los abrojos?  
+> <sup>17</sup> Así, todo buen árbol lleva buenos frutos; mas el árbol maleado lleva malos frutos.  
+> <sup>18</sup> No puede el buen árbol llevar malos frutos, ni el árbol maleado llevar frutos buenos.  
+> <sup>19</sup> Todo árbol que no lleva buen fruto, córtase y échase en el fuego.  
+> <sup>20</sup> Así que, por sus frutos los conoceréis.  
+> <sup>21</sup> No todo el que me dice: Señor, Señor, entrará en el reino de los cielos: mas el que hiciere la voluntad de mi Padre que está en los cielos.  
+> <sup>22</sup> Muchos me dirán en aquel día: Señor, Señor, ¿no profetizamos en tu nombre, y en tu nombre lanzamos demonios, y en tu nombre hicimos muchos milagros?  
+> <sup>23</sup> Y entonces les protestaré: Nunca os conocí; apartaos de mí, obradores de maldad.  
+> <sup>24</sup> Cualquiera, pues, que me oye estas palabras, y las hace, le compararé á un hombre prudente, que edificó su casa sobre la peña;  
+> <sup>25</sup> Y descendió lluvia, y vinieron ríos, y soplaron vientos, y combatieron aquella casa; y no cayó: porque estaba fundada sobre la peña.  
+> <sup>26</sup> Y cualquiera que me oye estas palabras, y no las hace, le compararé á un hombre insensato, que edificó su casa sobre la arena;  
+> <sup>27</sup> Y descendió lluvia, y vinieron ríos, y soplaron vientos, é hicieron ímpetu en aquella casa; y cayó, y fué grande su ruina.  
+> <sup>28</sup> Y fué que, como Jesús acabó estas palabras, las gentes se admiraban de su doctrina;  
+> <sup>29</sup> Porque les enseñaba como quien tiene autoridad, y no como los escribas.  
+
+**Lucas 6:17-49**
+
+> <sup>17</sup> Y descendió con ellos, y se paró en un lugar llano, y la compañía de sus discípulos, y una grande multitud de pueblo de toda Judea y de Jerusalem, y de la costa de Tiro y de Sidón, que habían venido á oirle, y para ser sanados de sus enfermedades;  
+> <sup>18</sup> Y los que habían sido atormentados de espíritus inmundos: y estaban curados.  
+> <sup>19</sup> Y toda la gente procuraba tocarle; porque salía de él virtud, y sanaba á todos.  
+> <sup>20</sup> Y alzando él los ojos á sus discípulos, decía: Bienaventurados vosotros los pobres; porque vuestro es el reino de Dios.  
+> <sup>21</sup> Bienaventurados los que ahora tenéis hambre; porque seréis saciados. Bienaventurados los que ahora lloráis, porque reiréis.  
+> <sup>22</sup> Bienaventurados seréis, cuando los hombres os aborrecieren, y cuando os apartaren de sí, y os denostaren, y desecharen vuestro nombre como malo, por el Hijo del hombre.  
+> <sup>23</sup> Gozaos en aquel día, y alegraos; porque he aquí vuestro galardón es grande en los cielos; porque así hacían sus padres á los profetas.  
+> <sup>24</sup> Mas ¡ay de vosotros, ricos! porque tenéis vuestro consuelo.  
+> <sup>25</sup> ¡Ay de vosotros, los que estáis hartos! porque tendréis hambre. ¡Ay de vosotros, los que ahora reís! porque lamentaréis y lloraréis.  
+> <sup>26</sup> ¡Ay de vosotros, cuando todos los hombres dijeren bien de vosotros! porque así hacían sus padres á los falsos profetas.  
+> <sup>27</sup> Mas á vosotros los que oís, digo: Amad á vuestros enemigos, haced bien á los que os aborrecen;  
+> <sup>28</sup> Bendecid á los que os maldicen, y orad por los que os calumnian.  
+> <sup>29</sup> Y al que te hiriere en la mejilla, dale también la otra; y al que te quitare la capa, ni aun el sayo le defiendas.  
+> <sup>30</sup> Y á cualquiera que te pidiere, da; y al que tomare lo que es tuyo, no vuelvas á pedir.  
+> <sup>31</sup> Y como queréis que os hagan los hombres, así hacedles también vosotros:  
+> <sup>32</sup> Porque si amáis á los que os aman, ¿qué gracias tendréis? porque también los pecadores aman á los que los aman.  
+> <sup>33</sup> Y si hiciereis bien á los que os hacen bien, ¿qué gracias tendréis? porque también los pecadores hacen lo mismo.  
+> <sup>34</sup> Y si prestareis á aquellos de quienes esperáis recibir, ¿qué gracias tendréis? porque también los pecadores prestan á los pecadores, para recibir otro tanto.  
+> <sup>35</sup> Amad, pues, á vuestros enemigos, y haced bien, y prestad, no esperando de ello nada; y será vuestro galardón grande, y seréis hijos del Altísimo: porque él es benigno para con los ingratos y malos.  
+> <sup>36</sup> Sed pues misericordiosos, como también vuestro Padre es misericordioso.  
+> <sup>37</sup> No juzguéis, y no seréis juzgados: no condenéis, y no seréis condenados: perdonad, y seréis perdonados.  
+> <sup>38</sup> Dad, y se os dará; medida buena, apretada, remecida, y rebosando darán en vuestro seno: porque con la misma medida que midiereis, os será vuelto á medir.  
+> <sup>39</sup> Y les decía una parábola: ¿Puede el ciego guiar al ciego? ¿No caerán ambos en el hoyo?  
+> <sup>40</sup> El discípulo no es sobre su maestro; mas cualquiera que fuere como el maestro, será perfecto.  
+> <sup>41</sup> ¿Por qué miras la paja que está en el ojo de tu hermano, y la viga que está en tu propio ojo no consideras?  
+> <sup>42</sup> ¿O cómo puedes decir á tu hermano: Hermano, deja, echaré fuera la paja que está en tu ojo, no mirando tú la viga que está en tu ojo? Hipócrita, echa primero fuera de tu ojo la viga, y entonces verás bien para sacar la paja que está en el ojo de tu hermano.  
+> <sup>43</sup> Porque no es buen árbol el que da malos frutos; ni árbol malo el que da buen fruto.  
+> <sup>44</sup> Porque cada árbol por su fruto es conocido: que no cogen higos de los espinos, ni vendimian uvas de las zarzas.  
+> <sup>45</sup> El buen hombre del buen tesoro de su corazón saca bien; y el mal hombre del mal tesoro de su corazón saca mal; porque de la abundancia del corazón habla su boca.  
+> <sup>46</sup> ¿Por qué me llamáis, Señor, Señor, y no hacéis lo que digo?  
+> <sup>47</sup> Todo aquel que viene á mí, y oye mis palabras, y las hace, os enseñaré á quién es semejante:  
+> <sup>48</sup> Semejante es al hombre que edifica una casa, el cual cavó y ahondó, y puso el fundamento sobre la peña; y cuando vino una avenida, el río dió con ímpetu en aquella casa, mas no la pudo menear: porque estaba fundada sobre la peña.  
+> <sup>49</sup> Mas el que oyó y no hizo, semejante es al hombre que edificó su casa sobre tierra, sin fundamento; en la cual el río dió con ímpetu, y luego cayó; y fué grande la ruina de aquella casa.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1503,6 +1890,74 @@ Respuesta: A quien pone en práctica las palabras y queda firme
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La parábola del sembrador»; el docente narra Mateo 13:1-23; Marcos 4:1-20; Lucas 8:4-15 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 13:1-23**
+
+> <sup>1</sup> Y AQUEL día, saliendo Jesús de casa, se sentó junto á la mar.  
+> <sup>2</sup> Y se allegaron á él muchas gentes; y entrándose él en el barco, se sentó, y toda la gente estaba á la ribera.  
+> <sup>3</sup> Y les habló muchas cosas por parábolas, diciendo: He aquí el que sembraba salió á sembrar.  
+> <sup>4</sup> Y sembrando, parte de la simiente cayó junto al camino; y vinieron las aves, y la comieron.  
+> <sup>5</sup> Y parte cayó en pedregales, donde no tenía mucha tierra; y nació luego, porque no tenía profundidad de tierra:  
+> <sup>6</sup> Mas en saliendo el sol, se quemó; y secóse, porque no tenía raíz.  
+> <sup>7</sup> Y parte cayó en espinas; y las espinas crecieron, y la ahogaron.  
+> <sup>8</sup> Y parte cayó en buena tierra, y dió fruto, cuál á ciento, cuál á sesenta, y cuál á treinta.  
+> <sup>9</sup> Quien tiene oídos para oir, oiga.  
+> <sup>10</sup> Entonces, llegándose los discípulos, le dijeron: ¿Por qué les hablas por parábolas?  
+> <sup>11</sup> Y él respondiendo, les dijo: Por que á vosotros es concedido saber los misterios del reino de los cielos; mas á ellos no es concedido.  
+> <sup>12</sup> Porque á cualquiera que tiene, se le dará, y tendrá más; pero al que no tiene, aun lo que tiene le será quitado.  
+> <sup>13</sup> Por eso les hablo por parábolas; porque viendo no ven, y oyendo no oyen, ni entienden.  
+> <sup>14</sup> De manera que se cumple en ellos la profecía de Isaías, que dice: De oído oiréis, y no entenderéis; y viendo veréis, y no miraréis.  
+> <sup>15</sup> Porque el corazón de este pueblo está engrosado, y de los oídos oyen pesadamente, y de sus ojos guiñan: para que no vean de los ojos, y oigan de los oídos, y del corazón entiendan, y se conviertan, y yo los sane.  
+> <sup>16</sup> Mas bienaventurados vuestros ojos, porque ven; y vuestros oídos, porque oyen.  
+> <sup>17</sup> Porque de cierto os digo, que muchos profetas y justos desearon ver lo que veis, y no lo vieron: y oir lo que oís, y no lo oyeron.  
+> <sup>18</sup> Oid, pues, vosotros la parábola del que siembra:  
+> <sup>19</sup> Oyendo cualquiera la palabra del reino, y no entendiéndola, viene el malo, y arrebata lo que fué sembrado en su corazón: éste es el que fué sembrado junto al camino.  
+> <sup>20</sup> Y el que fué sembrado en pedregales, éste es el que oye la palabra, y luego la recibe con gozo.  
+> <sup>21</sup> Mas no tiene raíz en sí, antes es temporal: que venida la aflicción ó la persecución por la palabra, luego se ofende.  
+> <sup>22</sup> Y el que fué sembrado en espinas, éste es el que oye la palabra; pero el afán de este siglo y el engaño de las riquezas, ahogan la palabra, y hácese infructuosa.  
+> <sup>23</sup> Mas el que fué sembrado en buena tierra, éste es el que oye y entiende la palabra, y el que lleva fruto: y lleva uno á ciento, y otro á sesenta, y otro á treinta.  
+
+**Marcos 4:1-20**
+
+> <sup>1</sup> Y OTRA vez comenzó á enseñar junto á la mar, y se juntó á él mucha gente; tanto, que entrándose él en un barco, se sentó en la mar: y toda la gente estaba en tierra junto á la mar.  
+> <sup>2</sup> Y les enseñaba por parábolas muchas cosas, y les decía en su doctrina:  
+> <sup>3</sup> Oid: He aquí, el sembrador salió á sembrar.  
+> <sup>4</sup> Y aconteció sembrando, que una parte cayó junto al camino; y vinieron las aves del cielo, y la tragaron.  
+> <sup>5</sup> Y otra parte cayó en pedregales, donde no tenía mucha tierra; y luego salió, porque no tenía la tierra profunda:  
+> <sup>6</sup> Mas salido el sol, se quemó; y por cuanto no tenía raíz, se secó.  
+> <sup>7</sup> Y otra parte cayó en espinas; y subieron las espinas, y la ahogaron, y no dió fruto.  
+> <sup>8</sup> Y otra parte cayó en buena tierra, y dió fruto, que subió y creció: y llevó uno á treinta, y otro á sesenta, y otro á ciento.  
+> <sup>9</sup> Entonces les dijo: El que tiene oídos para oir, oiga.  
+> <sup>10</sup> Y cuando estuvo solo, le preguntaron los que estaban cerca de él con los doce, sobre la parábola.  
+> <sup>11</sup> Y les dijo: A vosotros es dado saber el misterio del reino de Dios; mas á los que están fuera, por parábolas todas las cosas;  
+> <sup>12</sup> Para que viendo, vean y no echen de ver; y oyendo, oigan y no entiendan: porque no se conviertan, y les sean perdonados los pecados.  
+> <sup>13</sup> Y les dijo: ¿No sabéis esta parábola? ¿Cómo, pues, entenderéis todas las parábolas?  
+> <sup>14</sup> El que siembra es el que siembra la palabra.  
+> <sup>15</sup> Y éstos son los de junto al camino: en los que la palabra es sembrada: mas después que la oyeron, luego viene Satanás, y quita la palabra que fué sembrada en sus corazones.  
+> <sup>16</sup> Y asimismo éstos son los que son sembrados en pedregales: los que cuando han oído la palabra, luego la toman con gozo;  
+> <sup>17</sup> Mas no tienen raíz en sí, antes son temporales, que en levantándose la tribulación ó la persecución por causa de la palabra, luego se escandalizan.  
+> <sup>18</sup> Y éstos son los que son sembrados entre espinas: los que oyen la palabra;  
+> <sup>19</sup> Mas los cuidados de este siglo, y el engaño de las riquezas, y las codicias que hay en las otras cosas, entrando, ahogan la palabra, y se hace infructuosa.  
+> <sup>20</sup> Y éstos son los que fueron sembrados en buena tierra: los que oyen la palabra, y la reciben, y hacen fruto, uno á treinta, otro á sesenta, y otro á ciento.  
+
+**Lucas 8:4-15**
+
+> <sup>4</sup> Y como se juntó una grande compañía, y los que estaban en cada ciudad vinieron á él, dijo por una parábola:  
+> <sup>5</sup> Uno que sembraba, salió á sembrar su simiente; y sembrando, una parte cayó junto al camino, y fué hollada; y las aves del cielo la comieron.  
+> <sup>6</sup> Y otra parte cayó sobre la piedra; y nacida, se secó, porque no tenía humedad.  
+> <sup>7</sup> Y otra parte cayó entre las espinas; y naciendo las espinas juntamente, la ahogaron.  
+> <sup>8</sup> Y otra parte cayó en buena tierra, y cuando fué nacida, llevó fruto á ciento por uno. Diciendo estas cosas clamaba: El que tiene oídos para oir, oiga.  
+> <sup>9</sup> Y sus discípulos le preguntaron, diciendo, qué era esta parábola.  
+> <sup>10</sup> Y él dijo: A vosotros es dado conocer los misterios del reino de Dios; mas á los otros por parábolas, para que viendo no vean, y oyendo no entiendan.  
+> <sup>11</sup> Es pues ésta la parábola: La simiente es la palabra de Dios.  
+> <sup>12</sup> Y los de junto al camino, éstos son los que oyen; y luego viene el diablo, y quita la palabra de su corazón, porque no crean y se salven.  
+> <sup>13</sup> Y los de sobre la piedra, son los que habiendo oído, reciben la palabra con gozo; mas éstos no tienen raíces; que á tiempo creen, y en el tiempo de la tentación se apartan.  
+> <sup>14</sup> Y la que cayó entre las espinas, éstos son los que oyeron; mas yéndose, son ahogados de los cuidados y de las riquezas y de los pasatiempos de la vida, y no llevan fruto.  
+> <sup>15</sup> Mas la que en buena tierra, éstos son los que con corazón bueno y recto retienen la palabra oída, y llevan fruto en paciencia.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz, lápices de colores y, si quieres, papel para recortar tarjetas. Los relatos están contados en la clase y no necesitas internet.
@@ -1706,6 +2161,35 @@ Respuesta: Porque no tenía raíz suficiente
 | Cierre | 10 min | Ticket: responde «¿Qué rasgos de Dios ve la tradición en este padre?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El padre misericordioso»; el docente narra Lucas 15:11-32 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 15:11-32**
+
+> <sup>11</sup> Y dijo: Un hombre tenía dos hijos;  
+> <sup>12</sup> Y el menor de ellos dijo á su padre: Padre, dame la parte de la hacienda que me pertenece: y les repartió la hacienda.  
+> <sup>13</sup> Y no muchos días después, juntándolo todo el hijo menor, partió lejos á una provincia apartada; y allí desperdició su hacienda viviendo perdidamente.  
+> <sup>14</sup> Y cuando todo lo hubo malgastado, vino una grande hambre en aquella provincia, y comenzóle á faltar.  
+> <sup>15</sup> Y fué y se llegó á uno de los ciudadanos de aquella tierra, el cual le envió á su hacienda para que apacentase los puercos.  
+> <sup>16</sup> Y deseaba henchir su vientre de las algarrobas que comían los puercos; mas nadie se las daba.  
+> <sup>17</sup> Y volviendo en sí, dijo: ¡Cuántos jornaleros en casa de mi padre tienen abundancia de pan, y yo aquí perezco de hambre!  
+> <sup>18</sup> Me levantaré, é iré á mi padre, y le diré: Padre, he pecado contra el cielo, y contra ti;  
+> <sup>19</sup> Ya no soy digno de ser llamado tu hijo; hazme como á uno de tus jornaleros.  
+> <sup>20</sup> Y levantándose, vino á su padre. Y como aun estuviese lejos, viólo su padre, y fué movido á misericordia, y corrió, y echóse sobre su cuello, y besóle.  
+> <sup>21</sup> Y el hijo le dijo: Padre, he pecado contra el cielo, y contra ti, y ya no soy digno de ser llamado tu hijo.  
+> <sup>22</sup> Mas el padre dijo á sus siervos: Sacad el principal vestido, y vestidle; y poned un anillo en su mano, y zapatos en sus pies.  
+> <sup>23</sup> Y traed el becerro grueso, y matadlo, y comamos, y hagamos fiesta:  
+> <sup>24</sup> Porque este mi hijo muerto era, y ha revivido; habíase perdido, y es hallado. Y comenzaron á regocijarse.  
+> <sup>25</sup> Y su hijo el mayor estaba en el campo; el cual como vino, y llegó cerca de casa, oyó la sinfonía y las danzas;  
+> <sup>26</sup> Y llamando á uno de los criados, preguntóle qué era aquello.  
+> <sup>27</sup> Y él le dijo: Tu hermano ha venido; y tu padre ha muerto el becerro grueso, por haberle recibido salvo.  
+> <sup>28</sup> Entonces se enojó, y no quería entrar. Salió por tanto su padre, y le rogaba que entrase.  
+> <sup>29</sup> Mas él respondiendo, dijo al padre: He aquí tantos años te sirvo, no habiendo traspasado jamás tu mandamiento, y nunca me has dado un cabrito para gozarme con mis amigos:  
+> <sup>30</sup> Mas cuando vino éste tu hijo, que ha consumido tu hacienda con rameras, has matado para él el becerro grueso.  
+> <sup>31</sup> El entonces le dijo: Hijo, tú siempre estás conmigo, y todas mis cosas son tuyas.  
+> <sup>32</sup> Mas era menester hacer fiesta y holgar nos, porque este tu hermano muerto era, y ha revivido; habíase perdido, y es hallado.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1911,6 +2395,49 @@ Respuesta: El hambre y la reflexión lo llevaron a regresar
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La parábola de los talentos: mis talentos»; el docente narra Mateo 25:14-30; Lucas 19:11-26 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 25:14-30**
+
+> <sup>14</sup> Porque el reino de los cielos es como un hombre que partiéndose lejos llamó á sus siervos, y les entregó sus bienes.  
+> <sup>15</sup> Y á éste dió cinco talentos, y al otro dos, y al otro uno: á cada uno conforme á su facultad; y luego se partió lejos.  
+> <sup>16</sup> Y el que había recibido cinco talentos se fué, y granjeó con ellos, é hizo otros cinco talentos.  
+> <sup>17</sup> Asimismo el que había recibido dos, ganó también él otros dos.  
+> <sup>18</sup> Mas el que había recibido uno, fué y cavó en la tierra, y escondió el dinero de su señor.  
+> <sup>19</sup> Y después de mucho tiempo, vino el señor de aquellos siervos, é hizo cuentas con ellos.  
+> <sup>20</sup> Y llegando el que había recibido cinco talentos, trajo otros cinco talentos, diciendo: Señor, cinco talentos me entregaste; he aquí otros cinco talentos he ganado sobre ellos.  
+> <sup>21</sup> Y su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré: entra en el gozo de tu señor.  
+> <sup>22</sup> Y llegando también el que había recibido dos talentos, dijo: Señor, dos talentos me entregaste; he aquí otros dos talentos he ganado sobre ellos.  
+> <sup>23</sup> Su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré: entra en el gozo de tu señor.  
+> <sup>24</sup> Y llegando también el que había recibido un talento, dijo: Señor, te conocía que eres hombre duro, que siegas donde no sembraste, y recoges donde no esparciste;  
+> <sup>25</sup> Y tuve miedo, y fuí, y escondí tu talento en la tierra: he aquí tienes lo que es tuyo.  
+> <sup>26</sup> Y respondiendo su señor, le dijo: Malo y negligente siervo, sabías que siego donde no sembré y que recojo donde no esparcí;  
+> <sup>27</sup> Por tanto te convenía dar mi dinero á los banqueros, y viniendo yo, hubiera recibido lo que es mío con usura.  
+> <sup>28</sup> Quitadle pues el talento, y dadlo al que tiene diez talentos.  
+> <sup>29</sup> Porque á cualquiera que tuviere, le será dado, y tendrá más; y al que no tuviere, aun lo que tiene le será quitado.  
+> <sup>30</sup> Y al siervo inútil echadle en las tinieblas de afuera: allí será el lloro y el crujir de dientes.  
+
+**Lucas 19:11-26**
+
+> <sup>11</sup> Y oyendo ellos estas cosas, prosiguió Jesús y dijo una parábola, por cuanto estaba cerca de Jerusalem, y porque pensaban que luego había de ser manifestado el reino de Dios.  
+> <sup>12</sup> Dijo pues: Un hombre noble partió á una provincia lejos, para tomar para sí un reino, y volver.  
+> <sup>13</sup> Mas llamados diez siervos suyos, les dió diez minas, y díjoles: Negociad entre tanto que vengo.  
+> <sup>14</sup> Empero sus ciudadanos le aborrecían, y enviaron tras de él una embajada, diciendo: No queremos que éste reine sobre nosotros.  
+> <sup>15</sup> Y aconteció, que vuelto él, habiendo tomado el reino, mandó llamar á sí á aquellos siervos á los cuales había dado el dinero, para saber lo que había negociado cada uno.  
+> <sup>16</sup> Y vino el primero, diciendo: Señor, tu mina ha ganado diez minas.  
+> <sup>17</sup> Y él le dice: Está bien, buen siervo; pues que en lo poco has sido fiel, tendrás potestad sobre diez ciudades.  
+> <sup>18</sup> Y vino otro, diciendo: Señor, tu mina ha hecho cinco minas.  
+> <sup>19</sup> Y también á éste dijo: Tú también sé sobre cinco ciudades.  
+> <sup>20</sup> Y vino otro, diciendo: Señor, he aquí tu mina, la cual he tenido guardada en un pañizuelo:  
+> <sup>21</sup> Porque tuve miedo de ti, que eres hombre recio; tomas lo que no pusiste, y siegas lo que no sembraste.  
+> <sup>22</sup> Entonces él le dijo: Mal siervo, de tu boca te juzgo. Sabías que yo era hombre recio, que tomo lo que no puse, y que siego lo que no sembré;  
+> <sup>23</sup> ¿Por qué, pues, no diste mi dinero al banco, y yo viniendo lo demandara con el logro?  
+> <sup>24</sup> Y dijo á los que estaban presentes: Quitadle la mina, y dadla al que tiene las diez minas.  
+> <sup>25</sup> Y ellos le dijeron: Señor, tiene diez minas.  
+> <sup>26</sup> Pues yo os digo que á cualquiera que tuviere, le será dado; mas al que no tuviere, aun lo que tiene le será quitado.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz, lápices de colores y, si quieres, papel para recortar tarjetas. Los relatos están contados en la clase y no necesitas internet.
@@ -2114,6 +2641,45 @@ Respuesta: Apoyando en un horario acordado a quien necesite repasar
 | Cierre | 10 min | Ticket: responde «¿En qué se parecen y en qué difieren los talentos y los dones?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Mis dones y los talentos»; el docente narra 1 Corintios 12:4-27; Romanos 12:4-8 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Corintios 12:4-27**
+
+> <sup>4</sup> Empero hay repartimiento de dones; mas el mismo Espíritu es.  
+> <sup>5</sup> Y hay repartimiento de ministerios; mas el mismo Señor es.  
+> <sup>6</sup> Y hay repartimiento de operaciones; mas el mismo Dios es el que obra todas las cosas en todos.  
+> <sup>7</sup> Empero á cada uno le es dada manifestación del Espíritu para provecho.  
+> <sup>8</sup> Porque á la verdad, á éste es dada por el Espíritu palabra de sabiduría; á otro, palabra de ciencia según el mismo Espíritu;  
+> <sup>9</sup> A otro, fe por el mismo Espíritu; y á otro, dones de sanidades por el mismo Espíritu;  
+> <sup>10</sup> A otro, operaciones de milagros; y á otro, profecía; y á otro, discreción de espíritus; y á otro, géneros de lenguas; y á otro, interpretación de lenguas.  
+> <sup>11</sup> Mas todas estas cosas obra uno y el mismo Espíritu, repartiendo particularmente á cada uno como quiere.  
+> <sup>12</sup> Porque de la manera que el cuerpo es uno, y tiene muchos miembros, empero todos los miembros del cuerpo, siendo muchos, son un cuerpo, así también Cristo.  
+> <sup>13</sup> Porque por un Espíritu somos todos bautizados en un cuerpo, ora Judíos ó Griegos, ora siervos ó libres; y todos hemos bebido de un mismo Espíritu.  
+> <sup>14</sup> Pues ni tampoco el cuerpo es un miembro, sino muchos.  
+> <sup>15</sup> Si dijere el pie: Porque no soy mano, no soy del cuerpo: ¿por eso no será del cuerpo?  
+> <sup>16</sup> Y si dijere la oreja: Porque no soy ojo, no soy del cuerpo: ¿por eso no será del cuerpo?  
+> <sup>17</sup> Si todo el cuerpo fuese ojo, ¿dónde estaría el oído? Si todo fuese oído, ¿dónde estaría el olfato?  
+> <sup>18</sup> Mas ahora Dios ha colocado los miembros cada uno de ellos en el cuerpo, como quiso.  
+> <sup>19</sup> Que si todos fueran un miembro, ¿dónde estuviera el cuerpo?  
+> <sup>20</sup> Mas ahora muchos miembros son á la verdad, empero un cuerpo.  
+> <sup>21</sup> Ni el ojo puede decir á la mano: No te he menester: ni asimismo la cabeza á los pies: No tengo necesidad de vosotros.  
+> <sup>22</sup> Antes, mucho más los miembros del cuerpo que parecen más flacos, son necesarios;  
+> <sup>23</sup> Y á aquellos del cuerpo que estimamos ser más viles, á éstos vestimos más honrosamente; y los que en nosotros son menos honestos, tienen más compostura.  
+> <sup>24</sup> Porque los que en nosotros son más honestos, no tienen necesidad: mas Dios ordenó el cuerpo, dando más abundante honor al que le faltaba;  
+> <sup>25</sup> Para que no haya desavenencia en el cuerpo, sino que los miembros todos se interesen los unos por los otros.  
+> <sup>26</sup> Por manera que si un miembro padece, todos los miembros á una se duelen; y si un miembro es honrado, todos los miembros á una se gozan.  
+> <sup>27</sup> Pues vosotros sois el cuerpo de Cristo, y miembros en parte.  
+
+**Romanos 12:4-8**
+
+> <sup>4</sup> Porque de la manera que en un cuerpo tenemos muchos miembros, empero todos los miembros no tienen la misma operación;  
+> <sup>5</sup> Así muchos somos un cuerpo en Cristo, mas todos miembros los unos de los otros.  
+> <sup>6</sup> De manera que, teniendo diferentes dones según la gracia que nos es dada, si el de profecía, úsese conforme á la medida de la fe;  
+> <sup>7</sup> O si ministerio, en servir; ó el que enseña, en doctrina;  
+> <sup>8</sup> El que exhorta, en exhortar; el que reparte, hágalo en simplicidad; el que preside, con solicitud; el que hace misericordia, con alegría.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

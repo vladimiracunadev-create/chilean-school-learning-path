@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,14 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿De qué formas distintas comunican lo mismo los tres niños?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Muchas formas de decir algo»; el docente narra Eclesiastés 3,7 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Eclesiastés 3:7**
+
+> <sup>7</sup> Tiempo de romper, y tiempo de coser; tiempo de callar, y tiempo de hablar;  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -267,6 +275,19 @@ Respuesta: Mostrando con un gesto que necesita un lápiz, o con una nota corta
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El relato: a imagen de Dios y capaces de responder»; el docente narra Génesis 1,26-31 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 1:26-31**
+
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
+> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
+> <sup>30</sup> Y á toda bestia de la tierra, y á todas las aves de los cielos, y á todo lo que se mueve sobre la tierra, en que hay vida, toda hierba verde les será para comer: y fué así.  
+> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -469,6 +490,29 @@ Respuesta: La tradición católica enseña que ser imagen incluye poder amar
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Lo propio de las personas y lo propio de otros seres vivos». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Lo propio de las personas y lo propio de otros seres vivos»; el docente narra Salmo 8,4-10; Génesis 2,19-20 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Salmo 8**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Al Músico principal: sobre Gittith: Salmo de David. OH Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra, que has puesto tu gloria sobre los cielos!  
+> <sup>2</sup> De la boca de los chiquitos y de los que maman, fundaste la fortaleza, á causa de tus enemigos, para hacer cesar al enemigo, y al que se venga.  
+> <sup>3</sup> Cuando veo tus cielos, obra de tus dedos, la luna y las estrellas que tú formaste:  
+> <sup>4</sup> Digo: ¿Qué es el hombre, para que tengas de él memoria, y el hijo del hombre, que lo visites?  
+> <sup>5</sup> Pues le has hecho poco menor que los ángeles, y coronástelo de gloria y de lustre.  
+> <sup>6</sup> Hicístelo enseñorear de las obras de tus manos; todo lo pusiste debajo de sus pies:  
+> <sup>7</sup> Ovejas, y bueyes, todo ello; y asimismo las bestias del campo;  
+> <sup>8</sup> Las aves de los cielos, y los peces de la mar; todo cuanto pasa por los senderos de la mar.  
+> <sup>9</sup> Oh Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra!  
+
+**Génesis 2:19-20**
+
+> <sup>19</sup> Formó, pues, Jehová Dios de la tierra toda bestia del campo, y toda ave de los cielos, y trájolas á Adam, para que viese cómo les había de llamar; y todo lo que Adam llamó á los animales vivientes, ese es su nombre.  
+> <sup>20</sup> Y puso Adam nombres á toda bestia y ave de los cielos y á todo animal del campo: mas para Adam no halló ayuda que estuviese idónea para él.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -673,6 +717,20 @@ Respuesta: Pregunta qué es el ser humano para que Dios se acuerde de él
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La oración: agradecer, pedir, perdonar y alabar»; el docente narra 1 Tesalonicenses 5,16-18; Filipenses 4,6 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Tesalonicenses 5:16-18**
+
+> <sup>16</sup> Estad siempre gozosos.  
+> <sup>17</sup> Orad sin cesar.  
+> <sup>18</sup> Dad gracias en todo; porque esta es la voluntad de Dios para con vosotros en Cristo Jesús.  
+
+**Filipenses 4:6**
+
+> <sup>6</sup> Por nada estéis afanosos; sino sean notorias vuestras peticiones delante de Dios en toda oración y ruego, con hacimiento de gracias.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -876,6 +934,18 @@ Respuesta: La primera agradece y la segunda alaba
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Escuchar para convivir en la casa, la escuela y la comunidad»; el docente narra Santiago 1,19; Efesios 4,29 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Santiago 1:19**
+
+> <sup>19</sup> Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:  
+
+**Efesios 4:29**
+
+> <sup>29</sup> Ninguna palabra torpe salga de vuestra boca, sino la que sea buena para edificación, para que dé gracia á los oyentes.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1078,6 +1148,23 @@ Respuesta: «Me gusta el árbol; si agrandas las letras, se leerá mejor»
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos las formas de comunicación» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos las formas de comunicación»; el docente narra Génesis 1,26-31; Santiago 1,19 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:26-31**
+
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
+> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
+> <sup>30</sup> Y á toda bestia de la tierra, y á todas las aves de los cielos, y á todo lo que se mueve sobre la tierra, en que hay vida, toda hierba verde les será para comer: y fué así.  
+> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+
+**Santiago 1:19**
+
+> <sup>19</sup> Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

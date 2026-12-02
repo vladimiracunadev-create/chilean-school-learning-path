@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -64,6 +64,14 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué se pierde cuando se reduce a alguien a una sola de sus dimensiones?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Lucas 2,52 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 2:52**
+
+> <sup>52</sup> Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -269,6 +277,14 @@ Respuesta: El descanso reducido podría influir en la concentración; se necesit
 | Cierre | 10 min | Ticket: responde «¿Qué dice esta tradición sobre la unidad entre el cuerpo y la vida interior?» apoyándose en una idea de la fuente. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 2,7; Gaudium et spes 14 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 2:7**
+
+> <sup>7</sup> Formó, pues, Jehová Dios al hombre del polvo de la tierra, y alentó en su nariz soplo de vida; y fué el hombre en alma viviente.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -679,6 +695,19 @@ Respuesta: Se puede describir como cultivo espiritual para ella, sin atribuirle 
 | Cierre | 10 min | Ticket: nombra el criterio principal de «Discernir cualidades y proyecto de vida» y una acción concreta que lo cumple. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Tesalonicenses 5,21; Gálatas 5,22-23 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Tesalonicenses 5:21**
+
+> <sup>21</sup> Examinadlo todo; retened lo bueno.  
+
+**Gálatas 5:22-23**
+
+> <sup>22</sup> Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,  
+> <sup>23</sup> Mansedumbre, templanza: contra tales cosas no hay ley.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1091,6 +1120,14 @@ Respuesta: La regla puede pedir voz baja y turnos acordados, sin exigir religió
 | Cierre | 10 min | Ticket: explica una idea de «Cierre: promover a la persona entera» con su fuente y marca cómo la domina (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 2,7; Gaudium et spes 26 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 2:7**
+
+> <sup>7</sup> Formó, pues, Jehová Dios al hombre del polvo de la tierra, y alentó en su nariz soplo de vida; y fué el hombre en alma viviente.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,14 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué gesto hace sentir persona a Ignacio y cuál no?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Gestos que humanizan»; el docente narra Gálatas 6,2 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Gálatas 6:2**
+
+> <sup>2</sup> Sobrellevad los unos las cargas de los otros; y cumplid así la ley de Cristo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -267,6 +275,23 @@ Respuesta: Explicándole los pasos y acompañándolo mientras la resuelve
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Zaqueo: un encuentro que cambia una vida»; el docente narra Lucas 19,1-10 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 19:1-10**
+
+> <sup>1</sup> Y HABIENDO entrado Jesús, iba pasando por Jericó;  
+> <sup>2</sup> Y he aquí un varón llamado Zaqueo, el cual era el principal de los publicanos, y era rico;  
+> <sup>3</sup> Y procuraba ver á Jesús quién fuese; mas no podía á causa de la multitud, porque era pequeño de estatura.  
+> <sup>4</sup> Y corriendo delante, subióse á un árbol sicómoro para verle; porque había de pasar por allí.  
+> <sup>5</sup> Y como vino á aquel lugar Jesús, mirando, le vió, y díjole: Zaqueo, date priesa, desciende, porque hoy es necesario que pose en tu casa.  
+> <sup>6</sup> Entonces él descendió apriesa, y le recibió gozoso.  
+> <sup>7</sup> Y viendo esto, todos murmuraban, diciendo que había entrado á posar con un hombre pecador.  
+> <sup>8</sup> Entonces Zaqueo, puesto en pie, dijo al Señor: He aquí, Señor, la mitad de mis bienes doy á los pobres; y si en algo he defraudado á alguno, lo vuelvo con el cuatro tanto.  
+> <sup>9</sup> Y Jesús le dijo: Hoy ha venido la salvación á esta casa; por cuanto él también es hijo de Abraham.  
+> <sup>10</sup> Porque el Hijo del hombre vino á buscar y á salvar lo que se había perdido.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y una hoja. No necesitas comprar nada.
@@ -469,6 +494,18 @@ Respuesta: Devuelve 12 monedas
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Dignidad, solidaridad e inclusión». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Dignidad, solidaridad e inclusión»; el docente narra Génesis 1,27; Gálatas 3,28 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:27**
+
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+
+**Gálatas 3:28**
+
+> <sup>28</sup> No hay Judío, ni Griego; no hay siervo, ni libre; no hay varón, ni hembra: porque todos vosotros sois uno en Cristo Jesús.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -673,6 +710,17 @@ Respuesta: Solidaridad
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Una comunidad que comparte»; el docente narra Hechos 4,32-35 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 4:32-35**
+
+> <sup>32</sup> Y la multitud de los que habían creído era de un corazón y un alma: y ninguno decía ser suyo algo de lo que poseía; mas todas las cosas les eran comunes.  
+> <sup>33</sup> Y los apóstoles daban testimonio de la resurrección del Señor Jesús con gran esfuerzo; y gran gracia era en todos ellos.  
+> <sup>34</sup> Que ningún necesitado había entre ellos: porque todos los que poseían heredades ó casas, vendiéndolas, traían el precio de lo vendido,  
+> <sup>35</sup> Y lo ponían á los pies de los apóstoles; y era repartido á cada uno según que había menester.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y una hoja. No necesitas comprar nada.
@@ -875,6 +923,18 @@ Respuesta: Se acuerda un turno, dando primero a quien la requiere en ese momento
 | Cierre | 10 min | Ticket: dibuja o dice un gesto de respeto que vio o practicó durante el diálogo sobre «Empatía y honestidad en el curso y en casa». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Empatía y honestidad en el curso y en casa»; el docente narra Romanos 12,15; Efesios 4,25 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Romanos 12:15**
+
+> <sup>15</sup> Gozaos con los que se gozan: llorad con los que lloran.  
+
+**Efesios 4:25**
+
+> <sup>25</sup> Por lo cual, dejada la mentira, hablad verdad cada uno con su prójimo; porque somos miembros los unos de los otros.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1079,6 +1139,30 @@ Respuesta: Felicitándolo y preguntándole qué le gustó del cuento
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos y proyectamos valores que humanizan» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos y proyectamos valores que humanizan»; el docente narra Lucas 19,1-10; Hechos 4,32-35 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 19:1-10**
+
+> <sup>1</sup> Y HABIENDO entrado Jesús, iba pasando por Jericó;  
+> <sup>2</sup> Y he aquí un varón llamado Zaqueo, el cual era el principal de los publicanos, y era rico;  
+> <sup>3</sup> Y procuraba ver á Jesús quién fuese; mas no podía á causa de la multitud, porque era pequeño de estatura.  
+> <sup>4</sup> Y corriendo delante, subióse á un árbol sicómoro para verle; porque había de pasar por allí.  
+> <sup>5</sup> Y como vino á aquel lugar Jesús, mirando, le vió, y díjole: Zaqueo, date priesa, desciende, porque hoy es necesario que pose en tu casa.  
+> <sup>6</sup> Entonces él descendió apriesa, y le recibió gozoso.  
+> <sup>7</sup> Y viendo esto, todos murmuraban, diciendo que había entrado á posar con un hombre pecador.  
+> <sup>8</sup> Entonces Zaqueo, puesto en pie, dijo al Señor: He aquí, Señor, la mitad de mis bienes doy á los pobres; y si en algo he defraudado á alguno, lo vuelvo con el cuatro tanto.  
+> <sup>9</sup> Y Jesús le dijo: Hoy ha venido la salvación á esta casa; por cuanto él también es hijo de Abraham.  
+> <sup>10</sup> Porque el Hijo del hombre vino á buscar y á salvar lo que se había perdido.  
+
+**Hechos 4:32-35**
+
+> <sup>32</sup> Y la multitud de los que habían creído era de un corazón y un alma: y ninguno decía ser suyo algo de lo que poseía; mas todas las cosas les eran comunes.  
+> <sup>33</sup> Y los apóstoles daban testimonio de la resurrección del Señor Jesús con gran esfuerzo; y gran gracia era en todos ellos.  
+> <sup>34</sup> Que ningún necesitado había entre ellos: porque todos los que poseían heredades ó casas, vendiéndolas, traían el precio de lo vendido,  
+> <sup>35</sup> Y lo ponían á los pies de los apóstoles; y era repartido á cada uno según que había menester.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

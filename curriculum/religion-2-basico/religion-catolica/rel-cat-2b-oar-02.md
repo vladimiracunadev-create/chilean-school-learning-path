@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,15 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Quién hace cada tarea y a quién le sirve?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Muchas manos en la sala y en el barrio»; el docente narra Eclesiastés 4,9-10 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Eclesiastés 4:9-10**
+
+> <sup>9</sup> Mejores son dos que uno; porque tienen mejor paga de su trabajo.  
+> <sup>10</sup> Porque si cayeren, el uno levantará á su compañero: mas ¡ay del solo! que cuando cayere, no habrá segundo que lo levante.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -267,6 +276,25 @@ Respuesta: Lila guarda los libros y Beto junta las sillas
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El relato: cuatro personas llevan a su compañero»; el docente narra Marcos 2,1-12 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Marcos 2:1-12**
+
+> <sup>1</sup> Y ENTRÓ otra vez en Capernaum después de algunos días, y se oyó que estaba en casa.  
+> <sup>2</sup> Y luego se juntaron á él muchos, que ya no cabían ni aun á la puerta; y les predicaba la palabra.  
+> <sup>3</sup> Entonces vinieron á él unos trayendo un paralítico, que era traído por cuatro.  
+> <sup>4</sup> Y como no podían llegar á él á causa del gentío, descubrieron el techo de donde estaba, y haciendo abertura, bajaron el lecho en que yacía el paralítico.  
+> <sup>5</sup> Y viendo Jesús la fe de ellos, dice al paralítico: Hijo, tus pecados te son perdonados.  
+> <sup>6</sup> Y estaban allí sentados algunos de los escribas, los cuales pensando en sus corazones,  
+> <sup>7</sup> Decían: ¿Por qué habla éste así? Blasfemias dice. ¿Quién puede perdonar pecados, sino solo Dios?  
+> <sup>8</sup> Y conociendo luego Jesús en su espíritu que pensaban así dentro de sí mismos, les dijo: ¿Por qué pensáis estas cosas en vuestros corazones?  
+> <sup>9</sup> ¿Qué es más fácil, decir al paralítico: Tus pecados te son perdonados, ó decirle: Levántate, y toma tu lecho y anda?  
+> <sup>10</sup> Pues para que sepáis que el Hijo del hombre tiene potestad en la tierra de perdonar los pecados, (dice al paralítico):  
+> <sup>11</sup> A ti te digo: Levántate, y toma tu lecho, y vete á tu casa.  
+> <sup>12</sup> Entonces él se levantó luego, y tomando su lecho, se salió delante de todos, de manera que todos se asombraron, y glorificaron á Dios, diciendo: Nunca tal hemos visto.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -469,6 +497,15 @@ Respuesta: Primero abrieron el techo
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Palabras para entender: colaborar, servir y mandamiento». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Palabras para entender: colaborar, servir y mandamiento»; el docente narra Juan 13,34-35 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 13:34-35**
+
+> <sup>34</sup> Un mandamiento nuevo os doy: Que os améis unos á otros: como os he amado, que también os améis los unos á los otros.  
+> <sup>35</sup> En esto conocerán todos que sois mis discípulos, si tuviereis amor los unos con los otros.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -673,6 +710,14 @@ Respuesta: Según Juan, Jesús pidió a sus discípulos quererse unos a otros
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Colaboro donde estoy»; el docente narra Gálatas 6,2 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Gálatas 6:2**
+
+> <sup>2</sup> Sobrellevad los unos las cargas de los otros; y cumplid así la ley de Cristo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -876,6 +921,14 @@ Respuesta: No; avisan a un adulto
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Muchas costumbres, un mismo barrio»; el docente narra Lucas 6,31 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 6:31**
+
+> <sup>31</sup> Y como queréis que os hagan los hombres, así hacedles también vosotros:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1078,6 +1131,23 @@ Respuesta: Lo escucha con atención
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos la colaboración» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos la colaboración»; el docente narra Marcos 2,3-4; Juan 13,34; Lucas 6,31 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Marcos 2:3-4**
+
+> <sup>3</sup> Entonces vinieron á él unos trayendo un paralítico, que era traído por cuatro.  
+> <sup>4</sup> Y como no podían llegar á él á causa del gentío, descubrieron el techo de donde estaba, y haciendo abertura, bajaron el lecho en que yacía el paralítico.  
+
+**Juan 13:34**
+
+> <sup>34</sup> Un mandamiento nuevo os doy: Que os améis unos á otros: como os he amado, que también os améis los unos á los otros.  
+
+**Lucas 6:31**
+
+> <sup>31</sup> Y como queréis que os hagan los hombres, así hacedles también vosotros:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

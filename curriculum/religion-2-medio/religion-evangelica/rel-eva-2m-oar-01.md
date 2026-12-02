@@ -43,9 +43,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,25 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué significa representar a alguien y qué exige hacerlo bien, según el programa?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Juan 17:18; 2 Corintios 5:17-20; Efesios 6:20 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 17:18**
+
+> <sup>18</sup> Como tú me enviaste al mundo, también los he enviado al mundo.  
+
+**2 Corintios 5:17-20**
+
+> <sup>17</sup> De modo que si alguno está en Cristo, nueva criatura es: las cosas viejas pasaron; he aquí todas son hechas nuevas.  
+> <sup>18</sup> Y todo esto es de Dios, el cual nos reconcilió á sí por Cristo; y nos dió el ministerio de la reconciliación.  
+> <sup>19</sup> Porque ciertamente Dios estaba en Cristo reconciliando el mundo á sí, no imputándole sus pecados, y puso en nosotros la palabra de la reconciliación.  
+> <sup>20</sup> Así que, somos embajadores en nombre de Cristo, como si Dios rogase por medio nuestro; os rogamos en nombre de Cristo: Reconciliaos con Dios.  
+
+**Efesios 6:20**
+
+> <sup>20</sup> Por el cual soy embajador en cadenas; que resueltamente hable de él, como debo hablar.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -273,6 +292,27 @@ Respuesta: Según el programa, representar no es imponer; Sofía confunde ambas 
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Hechos 6:3; Colosenses 1:3-4; 2 Corintios 8:21; 3 Juan 1:12 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 6:3**
+
+> <sup>3</sup> Buscad pues, hermanos, siete varones de vosotros de buen testimonio, llenos de Espíritu Santo y de sabiduría, los cuales pongamos en esta obra.  
+
+**Colosenses 1:3-4**
+
+> <sup>3</sup> Damos gracias al Dios y Padre del Señor nuestro Jesucristo, siempre orando por vosotros:  
+> <sup>4</sup> Habiendo oído vuestra fe en Cristo Jesús, y el amor que tenéis á todos los santos,  
+
+**2 Corintios 8:21**
+
+> <sup>21</sup> Procurando las cosas honestas, no sólo delante del Señor, mas aun delante de los hombres.  
+
+**3 Juan 1:12**
+
+> <sup>12</sup> Todos dan testimonio de Demetrio, y aun la misma verdad: y también nosotros damos testimonio; y vosotros habéis conocido que nuestro testimonio es verdadero.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes son inventados.
@@ -476,6 +516,34 @@ Respuesta: 2 Corintios 8:21: administrar con honestidad ante todos
 | Cierre | 10 min | Ticket: responde «¿Qué herramientas menciona el programa y qué pasaje respalda cada una?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Juan 17:17; Hechos 8:25; Hechos 12:24; Hechos 16:32; 1 Pedro 1:25; 2 Timoteo 2:15 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 17:17**
+
+> <sup>17</sup> Santifícalos en tu verdad: tu palabra es verdad.  
+
+**Hechos 8:25**
+
+> <sup>25</sup> Y ellos, habiendo testificado y hablado la palabra de Dios, se volvieron á Jerusalem, y en muchas tierras de los Samaritanos anunciaron el evangelio.  
+
+**Hechos 12:24**
+
+> <sup>24</sup> Mas la palabra del Señor crecía y era multiplicada.  
+
+**Hechos 16:32**
+
+> <sup>32</sup> Y le hablaron la palabra del Señor, y á todos los que estaban en su casa.  
+
+**1 Pedro 1:25**
+
+> <sup>25</sup> Mas la palabra del Señor permanece perpetuamente. Y esta es la palabra que por el evangelio os ha sido anunciada.  
+
+**2 Timoteo 2:15**
+
+> <sup>15</sup> Procura con diligencia presentarte á Dios aprobado, como obrero que no tiene de qué avergonzarse, que traza bien la palabra de verdad.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -682,6 +750,22 @@ Respuesta: Es una interpretación de la tradición evangélica
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Lucas 12:12; Juan 14:26; Efesios 1:17 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 12:12**
+
+> <sup>12</sup> Porque el Espíritu Santo os enseñará en la misma hora lo que será necesario decir.  
+
+**Juan 14:26**
+
+> <sup>26</sup> Mas el Consolador, el Espíritu Santo, al cual el Padre enviará en mi nombre, él os enseñará todas las cosas, y os recordará todas las cosas que os he dicho.  
+
+**Efesios 1:17**
+
+> <sup>17</sup> Que el Dios del Señor nuestro Jesucristo, el Padre de gloria, os dé espíritu de sabiduría y de revelación para su conocimiento;  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes son inventados.
@@ -885,6 +969,23 @@ Respuesta: La afirmación va más allá de los textos: la clase aclara que no el
 | Cierre | 10 min | Ticket: responde «¿Cómo se ejerce, según los textos y la tradición, la autoridad de un enviado?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 28:18-19; Lucas 9:1; Tito 2:15 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 28:18-19**
+
+> <sup>18</sup> Y llegando Jesús, les habló, diciendo: Toda potestad me es dada en el cielo y en la tierra.  
+> <sup>19</sup> Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
+
+**Lucas 9:1**
+
+> <sup>1</sup> Y JUNTANDO á sus doce discípulos, les dió virtud y potestad sobre todos los demonios, y que sanasen enfermedades.  
+
+**Tito 2:15**
+
+> <sup>15</sup> Esto habla y exhorta, y reprende con toda autoridad. Nadie te desprecie.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

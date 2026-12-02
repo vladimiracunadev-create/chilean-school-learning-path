@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,23 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Dónde busca Nora lo que se cuenta sobre Jesús?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La Biblia comunica un mensaje»; el docente narra 2 Timoteo 3,15-17; Lucas 1,1-4 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**2 Timoteo 3:15-17**
+
+> <sup>15</sup> Y que desde la niñez has sabido las Sagradas Escrituras, las cuales te pueden hacer sabio para la salud por la fe que es en Cristo Jesús.  
+> <sup>16</sup> Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,  
+> <sup>17</sup> Para que el hombre de Dios sea perfecto, enteramente instruído para toda buena obra.  
+
+**Lucas 1:1-4**
+
+> <sup>1</sup> HABIENDO muchos tentado á poner en orden la historia de las cosas que entre nosotros han sido ciertísimas,  
+> <sup>2</sup> Como nos lo enseñaron los que desde el principio lo vieron por sus ojos, y fueron ministros de la palabra;  
+> <sup>3</sup> Me ha parecido también á mí, después de haber entendido todas las cosas desde el principio con diligencia, escribírtelas por orden, oh muy buen Teófilo,  
+> <sup>4</sup> Para que conozcas la verdad de las cosas en las cuales has sido enseñado.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -267,6 +284,19 @@ Respuesta: Investigó con cuidado desde el comienzo y escribió en orden
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El relato: Jesús, la Palabra hecha persona»; el docente narra Juan 1,1.14; Juan 14,9 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 1:1.14**
+
+> <sup>1</sup> EN el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios.  
+> <sup>14</sup> Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.  
+
+**Juan 14:9**
+
+> <sup>9</sup> Jesús le dice: ¿Tanto tiempo ha que estoy con vosotros, y no me has conocido, Felipe? El que me ha visto, ha visto al Padre; ¿cómo, pues, dices tú: Muéstranos el Padre?  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -469,6 +499,27 @@ Respuesta: Muestra que llegar en persona comunica de un modo más cercano
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Jesús ora a su Padre en momentos importantes». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús ora a su Padre en momentos importantes»; el docente narra Lucas 3,21; Lucas 5,16; Lucas 6,12-13; Lucas 11,1 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 3:21**
+
+> <sup>21</sup> Y aconteció que, como todo el pueblo se bautizaba, también Jesús fué bautizado; y orando, el cielo se abrió,  
+
+**Lucas 5:16**
+
+> <sup>16</sup> Mas él se apartaba á los desiertos, y oraba.  
+
+**Lucas 6:12-13**
+
+> <sup>12</sup> Y aconteció en aquellos días, que fué al monte á orar, y pasó la noche orando á Dios.  
+> <sup>13</sup> Y como fué de día, llamó á sus discípulos, y escogió doce de ellos, á los cuales también llamó apóstoles:  
+
+**Lucas 11:1**
+
+> <sup>1</sup> Y ACONTECIÓ que estando él orando en un lugar, como acabó, uno de sus discípulos le dijo: Señor, enséñanos á orar, como también Juan enseñó á sus discípulos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -673,6 +724,22 @@ Respuesta: Mucha gente lo buscaba y él se apartaba a orar
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Confiar en el Padre ante un desafío»; el docente narra Lucas 11,9-13; Lucas 23,46 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 11:9-13**
+
+> <sup>9</sup> Y yo os digo: Pedid, y se os dará; buscad, y hallaréis; llamad, y os será abierto.  
+> <sup>10</sup> Porque todo aquel que pide, recibe; y el que busca, halla; y al que llama, se abre.  
+> <sup>11</sup> ¿Y cuál padre de vosotros, si su hijo le pidiere pan, le dará una piedra? ó, si pescado, ¿en lugar de pescado, le dará una serpiente?  
+> <sup>12</sup> O, si le pidiere un huevo, ¿le dará un escorpión?  
+> <sup>13</sup> Pues si vosotros, siendo malos, sabéis dar buenas dádivas á vuestros hijos, ¿cuánto más vuestro Padre celestial dará el Espíritu Santo á los que lo pidieren de él?  
+
+**Lucas 23:46**
+
+> <sup>46</sup> Entonces Jesús, clamando á gran voz, dijo: Padre, en tus manos encomiendo mi espíritu. Y habiendo dicho esto, espiró.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -876,6 +943,35 @@ Respuesta: Que el Padre del cielo da cosas buenas, según Jesús
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El mensaje central: Dios es un Padre misericordioso»; el docente narra Lucas 15,11-32 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 15:11-32**
+
+> <sup>11</sup> Y dijo: Un hombre tenía dos hijos;  
+> <sup>12</sup> Y el menor de ellos dijo á su padre: Padre, dame la parte de la hacienda que me pertenece: y les repartió la hacienda.  
+> <sup>13</sup> Y no muchos días después, juntándolo todo el hijo menor, partió lejos á una provincia apartada; y allí desperdició su hacienda viviendo perdidamente.  
+> <sup>14</sup> Y cuando todo lo hubo malgastado, vino una grande hambre en aquella provincia, y comenzóle á faltar.  
+> <sup>15</sup> Y fué y se llegó á uno de los ciudadanos de aquella tierra, el cual le envió á su hacienda para que apacentase los puercos.  
+> <sup>16</sup> Y deseaba henchir su vientre de las algarrobas que comían los puercos; mas nadie se las daba.  
+> <sup>17</sup> Y volviendo en sí, dijo: ¡Cuántos jornaleros en casa de mi padre tienen abundancia de pan, y yo aquí perezco de hambre!  
+> <sup>18</sup> Me levantaré, é iré á mi padre, y le diré: Padre, he pecado contra el cielo, y contra ti;  
+> <sup>19</sup> Ya no soy digno de ser llamado tu hijo; hazme como á uno de tus jornaleros.  
+> <sup>20</sup> Y levantándose, vino á su padre. Y como aun estuviese lejos, viólo su padre, y fué movido á misericordia, y corrió, y echóse sobre su cuello, y besóle.  
+> <sup>21</sup> Y el hijo le dijo: Padre, he pecado contra el cielo, y contra ti, y ya no soy digno de ser llamado tu hijo.  
+> <sup>22</sup> Mas el padre dijo á sus siervos: Sacad el principal vestido, y vestidle; y poned un anillo en su mano, y zapatos en sus pies.  
+> <sup>23</sup> Y traed el becerro grueso, y matadlo, y comamos, y hagamos fiesta:  
+> <sup>24</sup> Porque este mi hijo muerto era, y ha revivido; habíase perdido, y es hallado. Y comenzaron á regocijarse.  
+> <sup>25</sup> Y su hijo el mayor estaba en el campo; el cual como vino, y llegó cerca de casa, oyó la sinfonía y las danzas;  
+> <sup>26</sup> Y llamando á uno de los criados, preguntóle qué era aquello.  
+> <sup>27</sup> Y él le dijo: Tu hermano ha venido; y tu padre ha muerto el becerro grueso, por haberle recibido salvo.  
+> <sup>28</sup> Entonces se enojó, y no quería entrar. Salió por tanto su padre, y le rogaba que entrase.  
+> <sup>29</sup> Mas él respondiendo, dijo al padre: He aquí tantos años te sirvo, no habiendo traspasado jamás tu mandamiento, y nunca me has dado un cabrito para gozarme con mis amigos:  
+> <sup>30</sup> Mas cuando vino éste tu hijo, que ha consumido tu hacienda con rameras, has matado para él el becerro grueso.  
+> <sup>31</sup> El entonces le dijo: Hijo, tú siempre estás conmigo, y todas mis cosas son tuyas.  
+> <sup>32</sup> Mas era menester hacer fiesta y holgar nos, porque este tu hermano muerto era, y ha revivido; habíase perdido, y es hallado.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1078,6 +1174,39 @@ Respuesta: Sale a hablar con él con cariño
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos el mensaje que Jesús comunica» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos el mensaje que Jesús comunica»; el docente narra Juan 1,14; Lucas 15,11-32 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 1:14**
+
+> <sup>14</sup> Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.  
+
+**Lucas 15:11-32**
+
+> <sup>11</sup> Y dijo: Un hombre tenía dos hijos;  
+> <sup>12</sup> Y el menor de ellos dijo á su padre: Padre, dame la parte de la hacienda que me pertenece: y les repartió la hacienda.  
+> <sup>13</sup> Y no muchos días después, juntándolo todo el hijo menor, partió lejos á una provincia apartada; y allí desperdició su hacienda viviendo perdidamente.  
+> <sup>14</sup> Y cuando todo lo hubo malgastado, vino una grande hambre en aquella provincia, y comenzóle á faltar.  
+> <sup>15</sup> Y fué y se llegó á uno de los ciudadanos de aquella tierra, el cual le envió á su hacienda para que apacentase los puercos.  
+> <sup>16</sup> Y deseaba henchir su vientre de las algarrobas que comían los puercos; mas nadie se las daba.  
+> <sup>17</sup> Y volviendo en sí, dijo: ¡Cuántos jornaleros en casa de mi padre tienen abundancia de pan, y yo aquí perezco de hambre!  
+> <sup>18</sup> Me levantaré, é iré á mi padre, y le diré: Padre, he pecado contra el cielo, y contra ti;  
+> <sup>19</sup> Ya no soy digno de ser llamado tu hijo; hazme como á uno de tus jornaleros.  
+> <sup>20</sup> Y levantándose, vino á su padre. Y como aun estuviese lejos, viólo su padre, y fué movido á misericordia, y corrió, y echóse sobre su cuello, y besóle.  
+> <sup>21</sup> Y el hijo le dijo: Padre, he pecado contra el cielo, y contra ti, y ya no soy digno de ser llamado tu hijo.  
+> <sup>22</sup> Mas el padre dijo á sus siervos: Sacad el principal vestido, y vestidle; y poned un anillo en su mano, y zapatos en sus pies.  
+> <sup>23</sup> Y traed el becerro grueso, y matadlo, y comamos, y hagamos fiesta:  
+> <sup>24</sup> Porque este mi hijo muerto era, y ha revivido; habíase perdido, y es hallado. Y comenzaron á regocijarse.  
+> <sup>25</sup> Y su hijo el mayor estaba en el campo; el cual como vino, y llegó cerca de casa, oyó la sinfonía y las danzas;  
+> <sup>26</sup> Y llamando á uno de los criados, preguntóle qué era aquello.  
+> <sup>27</sup> Y él le dijo: Tu hermano ha venido; y tu padre ha muerto el becerro grueso, por haberle recibido salvo.  
+> <sup>28</sup> Entonces se enojó, y no quería entrar. Salió por tanto su padre, y le rogaba que entrase.  
+> <sup>29</sup> Mas él respondiendo, dijo al padre: He aquí tantos años te sirvo, no habiendo traspasado jamás tu mandamiento, y nunca me has dado un cabrito para gozarme con mis amigos:  
+> <sup>30</sup> Mas cuando vino éste tu hijo, que ha consumido tu hacienda con rameras, has matado para él el becerro grueso.  
+> <sup>31</sup> El entonces le dijo: Hijo, tú siempre estás conmigo, y todas mis cosas son tuyas.  
+> <sup>32</sup> Mas era menester hacer fiesta y holgar nos, porque este tu hermano muerto era, y ha revivido; habíase perdido, y es hallado.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

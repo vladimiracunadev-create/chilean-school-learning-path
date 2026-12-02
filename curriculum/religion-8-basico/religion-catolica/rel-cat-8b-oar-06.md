@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,15 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué huellas religiosas se observan y qué dicen de quienes las crearon?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Huellas religiosas en la vida diaria»; el docente narra Hechos 17,22-23 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 17:22-23**
+
+> <sup>22</sup> Estando pues Pablo en medio del Areópago, dijo: Varones Atenienses, en todo os veo como más supersticiosos;  
+> <sup>23</sup> Porque pasando y mirando vuestros santuarios, hallé también un altar en el cual estaba esta inscripción: AL DIOS NO CONOCIDO. Aquél pues, que vosotros honráis sin conocerle, á éste os anuncio yo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -269,6 +278,19 @@ Respuesta: El altar dedicado a un dios desconocido
 | Cierre | 10 min | Ticket: responde «¿Qué rasgos muestra esta relación y por qué la tradición la toma como modelo?» nombrando una acción o idea que aparece en el relato. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús y su Padre: un modelo de relación»; el docente narra Marcos 1,35; Lucas 11,1-2 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Marcos 1:35**
+
+> <sup>35</sup> Y levantándose muy de mañana, aun muy de noche, salió y se fué á un lugar desierto, y allí oraba.  
+
+**Lucas 11:1-2**
+
+> <sup>1</sup> Y ACONTECIÓ que estando él orando en un lugar, como acabó, uno de sus discípulos le dijo: Señor, enséñanos á orar, como también Juan enseñó á sus discípulos.  
+> <sup>2</sup> Y les dijo: Cuando orareis, decid: Padre nuestro que estás en los cielos; sea tu nombre santificado. Venga tu reino. Sea hecha tu voluntad, como en el cielo, así también en la tierra.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -478,6 +500,15 @@ Respuesta: Una cercanía confiada que otros desean aprender
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Rito, relato sagrado, norma y signo»; el docente narra Hechos 17,26-27 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 17:26-27**
+
+> <sup>26</sup> Y de una sangre ha hecho todo el linaje de los hombres, para que habitasen sobre toda la faz de la tierra; y les ha prefijado el orden de los tiempos, y los términos de la habitación de ellos;  
+> <sup>27</sup> Para que buscasen á Dios, si en alguna manera, palpando, le hallen; aunque cierto no está lejos de cada uno de nosotros:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -683,6 +714,21 @@ Respuesta: Para que lo buscaran, y Pablo agrega que no está lejos de cada perso
 | Cierre | 10 min | Ticket: nombra una acción concreta relacionada con «Comparar religiones: judaísmo, cristianismo e islam» y a quién beneficia. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Comparar religiones: judaísmo, cristianismo e islam»; el docente narra Deuteronomio 6,4-5; Mateo 22,37-39 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Deuteronomio 6:4-5**
+
+> <sup>4</sup> Oye, Israel: Jehová nuestro Dios, Jehová uno es:  
+> <sup>5</sup> Y amarás á Jehová tu Dios de todo tu corazón, y de toda tu alma, y con todo tu poder.  
+
+**Mateo 22:37-39**
+
+> <sup>37</sup> Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.  
+> <sup>38</sup> Este es el primero y el grande mandamiento.  
+> <sup>39</sup> Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -890,6 +936,20 @@ Respuesta: Jesús retoma el mandato de amar a Dios que ya aparece en Deuteronomi
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Ecumenismo, libertad religiosa y tolerancia»; el docente narra Juan 17,21; Marcos 9,38-40 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 17:21**
+
+> <sup>21</sup> Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.  
+
+**Marcos 9:38-40**
+
+> <sup>38</sup> Y respondióle Juan, diciendo: Maestro, hemos visto á uno que en tu nombre echaba fuera los demonios, el cual no nos sigue; y se lo prohibimos, porque no nos sigue.  
+> <sup>39</sup> Y Jesús dijo: No se lo prohibáis; porque ninguno hay que haga milagro en mi nombre que luego pueda decir mal de mí.  
+> <sup>40</sup> Porque el que no es contra nosotros, por nosotros es.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -1095,6 +1155,18 @@ Respuesta: Que impidan hacer algo en su nombre a una persona solo por no pertene
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos la búsqueda de trascendencia» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos la búsqueda de trascendencia»; el docente narra Hechos 17,27; Marcos 1,35 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 17:27**
+
+> <sup>27</sup> Para que buscasen á Dios, si en alguna manera, palpando, le hallen; aunque cierto no está lejos de cada uno de nosotros:  
+
+**Marcos 1:35**
+
+> <sup>35</sup> Y levantándose muy de mañana, aun muy de noche, salió y se fué á un lugar desierto, y allí oraba.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

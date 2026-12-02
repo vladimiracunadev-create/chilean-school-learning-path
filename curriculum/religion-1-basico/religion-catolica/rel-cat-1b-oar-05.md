@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,15 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué gesto de cuidado recibe Sami?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Gestos de cariño que hacen bien»; el docente narra Isaías 49,15-16 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Isaías 49:15-16**
+
+> <sup>15</sup> ¿Olvidaráse la mujer de lo que parió, para dejar de compadecerse del hijo de su vientre? Aunque se olviden ellas, yo no me olvidaré de ti.  
+> <sup>16</sup> He aquí que en las palmas te tengo esculpida: delante de mí están siempre tus muros.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -267,6 +276,17 @@ Respuesta: Pedir permiso antes
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El relato: Jesús recibe a los niños»; el docente narra Marcos 10,13-16 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Marcos 10:13-16**
+
+> <sup>13</sup> Y le presentaban niños para que los tocase; y los discípulos reñían á los que los presentaban.  
+> <sup>14</sup> Y viéndolo Jesús, se enojó, y les dijo: Dejad los niños venir, y no se lo estorbéis; porque de los tales es el reino de Dios.  
+> <sup>15</sup> De cierto os digo, que el que no recibiere el reino de Dios como un niño, no entrará en él.  
+> <sup>16</sup> Y tomándolos en los brazos, poniendo las manos sobre ellos, los bendecía.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -469,6 +489,18 @@ Respuesta: Marcos cuenta que llevaban niños a Jesús
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «La parábola de la oveja perdida». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La parábola de la oveja perdida»; el docente narra Lucas 15,3-7 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 15:3-7**
+
+> <sup>3</sup> Y él les propuso esta parábola, diciendo:  
+> <sup>4</sup> ¿Qué hombre de vosotros, teniendo cien ovejas, si perdiere una de ellas, no deja las noventa y nueve en el desierto, y va á la que se perdió, hasta que la halle?  
+> <sup>5</sup> Y hallada, la pone sobre sus hombros gozoso;  
+> <sup>6</sup> Y viniendo á casa, junta á los amigos y á los vecinos, diciéndoles: Dadme el parabién, porque he hallado mi oveja que se había perdido.  
+> <sup>7</sup> Os digo, que así habrá más gozo en el cielo de un pecador que se arrepiente, que de noventa y nueve justos, que no necesitan arrepentimiento.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -673,6 +705,23 @@ Respuesta: Sale a buscarla
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Confiar: las aves y los lirios»; el docente narra Mateo 6,25-34 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 6:25-34**
+
+> <sup>25</sup> Por tanto os digo: No os congojéis por vuestra vida, qué habéis de comer, ó qué habéis de beber; ni por vuestro cuerpo, qué habéis de vestir: ¿no es la vida más que el alimento, y el cuerpo que el vestido?  
+> <sup>26</sup> Mirad las aves del cielo, que no siembran, ni siegan, ni allegan en alfolíes; y vuestro Padre celestial las alimenta. ¿No sois vosotros mucho mejores que ellas?  
+> <sup>27</sup> Mas ¿quién de vosotros podrá, congojándose, añadir á su estatura un codo?  
+> <sup>28</sup> Y por el vestido ¿por qué os congojáis? Reparad los lirios del campo, cómo crecen; no trabajan ni hilan;  
+> <sup>29</sup> Mas os digo, que ni aun Salomón con toda su gloria fué vestido así como uno de ellos.  
+> <sup>30</sup> Y si la hierba del campo que hoy es, y mañana es echada en el horno, Dios la viste así, ¿no hará mucho más á vosotros, hombres de poca fe?  
+> <sup>31</sup> No os congojéis pues, diciendo: ¿Qué comeremos, ó qué beberemos, ó con qué nos cubriremos?  
+> <sup>32</sup> Porque los Gentiles buscan todas estas cosas: que vuestro Padre celestial sabe que de todas estas cosas habéis menester.  
+> <sup>33</sup> Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.  
+> <sup>34</sup> Así que, no os congojéis por el día de mañana; que el día de mañana traerá su fatiga: basta al día su afán.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -876,6 +925,14 @@ Respuesta: Sí, confiar y ensayar van juntos
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Cada persona imagina y expresa de forma distinta»; el docente narra Lucas 15,20 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 15:20**
+
+> <sup>20</sup> Y levantándose, vino á su padre. Y como aun estuviese lejos, viólo su padre, y fué movido á misericordia, y corrió, y echóse sobre su cuello, y besóle.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1078,6 +1135,29 @@ Respuesta: Con una frase amable
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos el cariño y el cuidado» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos el cariño y el cuidado»; el docente narra Marcos 10,13-16; Lucas 15,3-7; Mateo 6,26 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Marcos 10:13-16**
+
+> <sup>13</sup> Y le presentaban niños para que los tocase; y los discípulos reñían á los que los presentaban.  
+> <sup>14</sup> Y viéndolo Jesús, se enojó, y les dijo: Dejad los niños venir, y no se lo estorbéis; porque de los tales es el reino de Dios.  
+> <sup>15</sup> De cierto os digo, que el que no recibiere el reino de Dios como un niño, no entrará en él.  
+> <sup>16</sup> Y tomándolos en los brazos, poniendo las manos sobre ellos, los bendecía.  
+
+**Lucas 15:3-7**
+
+> <sup>3</sup> Y él les propuso esta parábola, diciendo:  
+> <sup>4</sup> ¿Qué hombre de vosotros, teniendo cien ovejas, si perdiere una de ellas, no deja las noventa y nueve en el desierto, y va á la que se perdió, hasta que la halle?  
+> <sup>5</sup> Y hallada, la pone sobre sus hombros gozoso;  
+> <sup>6</sup> Y viniendo á casa, junta á los amigos y á los vecinos, diciéndoles: Dadme el parabién, porque he hallado mi oveja que se había perdido.  
+> <sup>7</sup> Os digo, que así habrá más gozo en el cielo de un pecador que se arrepiente, que de noventa y nueve justos, que no necesitan arrepentimiento.  
+
+**Mateo 6:26**
+
+> <sup>26</sup> Mirad las aves del cielo, que no siembran, ni siegan, ni allegan en alfolíes; y vuestro Padre celestial las alimenta. ¿No sois vosotros mucho mejores que ellas?  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

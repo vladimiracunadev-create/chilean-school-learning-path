@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,18 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué valor muestra cada acción y es personal, social o ambos?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Valores que se notan en las acciones»; el docente narra Mateo 7,16-20 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 7:16-20**
+
+> <sup>16</sup> Por sus frutos los conoceréis. ¿Cógense uvas de los espinos, ó higos de los abrojos?  
+> <sup>17</sup> Así, todo buen árbol lleva buenos frutos; mas el árbol maleado lleva malos frutos.  
+> <sup>18</sup> No puede el buen árbol llevar malos frutos, ni el árbol maleado llevar frutos buenos.  
+> <sup>19</sup> Todo árbol que no lleva buen fruto, córtase y échase en el fuego.  
+> <sup>20</sup> Así que, por sus frutos los conoceréis.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -267,6 +279,20 @@ Respuesta: Ambos, porque nace de su decisión y sirve a la comunidad
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Ayudar a quien lo necesita»; el docente narra Mateo 25,34-40 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 25:34-40**
+
+> <sup>34</sup> Entonces el Rey dirá á los que estarán á su derecha: Venid, benditos de mi Padre, heredad el reino preparado para vosotros desde la fundación del mundo:  
+> <sup>35</sup> Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;  
+> <sup>36</sup> Desnudo, y me cubristeis; enfermo, y me visitasteis; estuve en la cárcel, y vinisteis á mí.  
+> <sup>37</sup> Entonces los justos le responderán, diciendo: Señor, ¿cuándo te vimos hambriento, y te sustentamos? ¿ó sediento, y te dimos de beber?  
+> <sup>38</sup> ¿Y cuándo te vimos huésped, y te recogimos? ¿ó desnudo, y te cubrimos?  
+> <sup>39</sup> ¿O cuándo te vimos enfermo, ó en la cárcel, y vinimos á ti?  
+> <sup>40</sup> Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y una hoja. No necesitas comprar nada.
@@ -469,6 +495,18 @@ Respuesta: Porque lo hecho a uno de los más pequeños se hizo a él
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Reino de Dios y prioridades». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Reino de Dios y prioridades»; el docente narra Mateo 6,33; Romanos 14,17 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 6:33**
+
+> <sup>33</sup> Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.  
+
+**Romanos 14:17**
+
+> <sup>17</sup> Que el reino de Dios no es comida ni bebida, sino justicia y paz y gozo por el Espíritu Santo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -673,6 +711,15 @@ Respuesta: Justicia, paz y alegría
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Alberto Hurtado: un valor hecho obra»; el docente narra Mateo 25,35-36 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 25:35-36**
+
+> <sup>35</sup> Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;  
+> <sup>36</sup> Desnudo, y me cubristeis; enfermo, y me visitasteis; estuve en la cárcel, y vinisteis á mí.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y una hoja. No necesitas comprar nada.
@@ -876,6 +923,14 @@ Respuesta: Solidaridad, porque se hace cargo de necesidades ajenas de forma esta
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Normas y acuerdos que protegen valores»; el docente narra Romanos 13,10 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Romanos 13:10**
+
+> <sup>10</sup> La caridad no hace mal al prójimo: así que, el cumplimento de la ley es la caridad.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y una hoja. No necesitas comprar nada.
@@ -1078,6 +1133,24 @@ Respuesta: Plantea turnos por tipo de juego con sus razones y pide que el consej
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos los valores hechos acciones» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos los valores hechos acciones»; el docente narra Mateo 25,34-40; Mateo 6,33 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 25:34-40**
+
+> <sup>34</sup> Entonces el Rey dirá á los que estarán á su derecha: Venid, benditos de mi Padre, heredad el reino preparado para vosotros desde la fundación del mundo:  
+> <sup>35</sup> Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;  
+> <sup>36</sup> Desnudo, y me cubristeis; enfermo, y me visitasteis; estuve en la cárcel, y vinisteis á mí.  
+> <sup>37</sup> Entonces los justos le responderán, diciendo: Señor, ¿cuándo te vimos hambriento, y te sustentamos? ¿ó sediento, y te dimos de beber?  
+> <sup>38</sup> ¿Y cuándo te vimos huésped, y te recogimos? ¿ó desnudo, y te cubrimos?  
+> <sup>39</sup> ¿O cuándo te vimos enfermo, ó en la cárcel, y vinimos á ti?  
+> <sup>40</sup> Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.  
+
+**Mateo 6:33**
+
+> <sup>33</sup> Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

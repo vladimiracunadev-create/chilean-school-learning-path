@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -270,6 +270,21 @@ Respuesta: No se sostiene: los relatos muestran aprendizajes en hogares distinto
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 28,19; Juan 17,20-23; Catecismo de la Iglesia Católica 253-255; Catecismo de la Iglesia Católica 2205 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 28:19**
+
+> <sup>19</sup> Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
+
+**Juan 17:20-23**
+
+> <sup>20</sup> Mas no ruego solamente por éstos, sino también por los que han de creer en mí por la palabra de ellos.  
+> <sup>21</sup> Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.  
+> <sup>22</sup> Y yo, la gloria que me diste les he dado; para que sean una cosa, como también nosotros somos una cosa.  
+> <sup>23</sup> Yo en ellos, y tú en mí, para que sean consumadamente una cosa; que el mundo conozca que tú me enviaste, y que los has amado, como también á mí me has amado.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. Todos los casos y datos necesarios están escritos y son ficticios; no necesitas contar nada personal.
@@ -476,6 +491,17 @@ Respuesta: La imagen del coro ilumina la colaboración, pero no explica por comp
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Juan 15,12-15 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 15:12-15**
+
+> <sup>12</sup> Este es mi mandamiento: Que os améis los unos á los otros, como yo os he amado.  
+> <sup>13</sup> Nadie tiene mayor amor que este, que ponga alguno su vida por sus amigos.  
+> <sup>14</sup> Vosotros sois mis amigos, si hiciereis las cosas que yo os mando.  
+> <sup>15</sup> Ya no os llamaré siervos, porque el siervo no sabe lo que hace su señor: mas os he llamado amigos, porque todas las cosas que oí de mi Padre, os he hecho notorias.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. Todos los casos y datos necesarios están escritos y son ficticios; no necesitas contar nada personal.
@@ -681,6 +707,30 @@ Respuesta: No humaniza en este punto: las palabras amables no compensan pedir un
 | Cierre | 10 min | Ticket: nombra el criterio principal de «Jesús y sus apóstoles: aprender a convivir» y una acción concreta que lo cumple. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Marcos 6,30-31; Marcos 9,33-37; Juan 13,12-15 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Marcos 6:30-31**
+
+> <sup>30</sup> Y los apóstoles se juntaron con Jesús, y le contaron todo lo que habían hecho, y lo que habían enseñado.  
+> <sup>31</sup> Y él les dijo: Venid vosotros aparte al lugar desierto, y reposad un poco. Porque eran muchos los que iban y venían, que ni aun tenían lugar de comer.  
+
+**Marcos 9:33-37**
+
+> <sup>33</sup> Y llegó á Capernaum; y así que estuvo en casa, les preguntó: ¿Qué disputabais entre vosotros en el camino?  
+> <sup>34</sup> Mas ellos callaron; porque los unos con los otros habían disputado en el camino quién había de ser el mayor.  
+> <sup>35</sup> Entonces sentándose, llamó á los doce, y les dice: Si alguno quiere ser el primero, será el postrero de todos, y el servidor de todos.  
+> <sup>36</sup> Y tomando un niño, púsolo en medio de ellos; y tomándole en sus brazos, les dice:  
+> <sup>37</sup> El que recibiere en mi nombre uno de los tales niños, á mí recibe; y el que á mí recibe, no recibe á mí, mas al que me envió.  
+
+**Juan 13:12-15**
+
+> <sup>12</sup> Así que, después que les hubo lavado los pies, y tomado su ropa, volviéndose á sentar á la mesa, díjoles: ¿Sabéis lo que os he hecho?  
+> <sup>13</sup> Vosotros me llamáis, Maestro, y, Señor: y decís bien; porque lo soy.  
+> <sup>14</sup> Pues si yo, el Señor y el Maestro, he lavado vuestros pies, vosotros también debéis lavar los pies los unos á los otros.  
+> <sup>15</sup> Porque ejemplo os he dado, para que como yo os he hecho, vosotros también hagáis.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1093,6 +1143,17 @@ Respuesta: Primero devuelve la idea con fidelidad y después formula una objeci�
 | Cierre | 10 min | Ticket: explica una idea de «Cierre: modelos de comunión que humanizan» con su fuente y marca cómo la domina (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Juan 15,12-15; Catecismo de la Iglesia Católica 2205; Familiaris consortio 43 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 15:12-15**
+
+> <sup>12</sup> Este es mi mandamiento: Que os améis los unos á los otros, como yo os he amado.  
+> <sup>13</sup> Nadie tiene mayor amor que este, que ponga alguno su vida por sus amigos.  
+> <sup>14</sup> Vosotros sois mis amigos, si hiciereis las cosas que yo os mando.  
+> <sup>15</sup> Ya no os llamaré siervos, porque el siervo no sabe lo que hace su señor: mas os he llamado amigos, porque todas las cosas que oí de mi Padre, os he hecho notorias.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

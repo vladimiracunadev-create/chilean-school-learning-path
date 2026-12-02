@@ -43,9 +43,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,30 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué enseña el programa sobre la mentira y la verdad?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 2 Corintios 4:4; Juan 8:44; Juan 14:6; Levítico 19:11; Salmos 5:6 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**2 Corintios 4:4**
+
+> <sup>4</sup> En los cuales el dios de este siglo cegó los entendimientos de los incrédulos, para que no les resplandezca la lumbre del evangelio de la gloria de Cristo, el cual es la imagen de Dios.  
+
+**Juan 8:44**
+
+> <sup>44</sup> Vosotros de vuestro padre el diablo sois, y los deseos de vuestro padre queréis cumplir. El, homicida ha sido desde el principio, y no permaneció en la verdad, porque no hay verdad en él. Cuando habla mentira, de suyo habla; porque es mentiroso, y padre de mentira.  
+
+**Juan 14:6**
+
+> <sup>6</sup> Jesús le dice: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.  
+
+**Levítico 19:11**
+
+> <sup>11</sup> No hurtaréis, y no engañaréis, ni mentiréis ninguno á su prójimo.  
+
+**Salmos 5:6**
+
+> <sup>6</sup> Destruirás á los que hablan mentira: al hombre de sangres y de engaño abominará Jehová.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -273,6 +297,33 @@ Respuesta: Que no se debe usar ese texto para acusar a ningún grupo
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Proverbios 12:19-22; Jeremías 9:5; Oseas 4:1; 1 Corintios 4:2; 1 Juan 2:21 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Proverbios 12:19-22**
+
+> <sup>19</sup> El labio de verdad permanecerá para siempre: mas la lengua de mentira por un momento.  
+> <sup>20</sup> Engaño hay en el corazón de los que piensan mal: mas alegría en el de los que piensan bien.  
+> <sup>21</sup> Ninguna adversidad acontecerá al justo: mas los impíos serán llenos de mal.  
+> <sup>22</sup> Los labios mentirosos son abominación á Jehová: mas los obradores de verdad su contentamiento.  
+
+**Jeremías 9:5**
+
+> <sup>5</sup> Y cada uno engaña á su compañero, y no hablan verdad: enseñaron su lengua á hablar mentira, se ocupan de hacer perversamente.  
+
+**Oseas 4:1**
+
+> <sup>1</sup> OID palabra de Jehová, hijos de Israel, porque Jehová pleitea con los moradores de la tierra; porque no hay verdad, ni misericordia, ni conocimiento de Dios en la tierra.  
+
+**1 Corintios 4:2**
+
+> <sup>2</sup> Mas ahora se requiere en los dispensadores, que cada uno sea hallado fiel.  
+
+**1 Juan 2:21**
+
+> <sup>21</sup> No os he escrito como si ignoraseis la verdad, sino como á los que la conocéis, y que ninguna mentira es de la verdad.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y, si la prefieres, calculadora. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes, los medios y los casos son inventados.
@@ -476,6 +527,31 @@ Respuesta: ¿Quién lo dijo?, ¿cómo lo sabe?, ¿otra fuente lo confirma?
 | Cierre | 10 min | Ticket: responde «¿Qué preguntas ayudan a descubrir los intereses detrás de una noticia?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Tesalonicenses 5:21-23; Éxodo 20:16; Salmos 19:7-10; Filipenses 4:8 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Tesalonicenses 5:21-23**
+
+> <sup>21</sup> Examinadlo todo; retened lo bueno.  
+> <sup>22</sup> Apartaos de toda especie de mal.  
+> <sup>23</sup> Y el Dios de paz os santifique en todo; para que vuestro espíritu y alma y cuerpo sea guardado entero sin reprensión para la venida de nuestro Señor Jesucristo.  
+
+**Éxodo 20:16**
+
+> <sup>16</sup> No hablarás contra tu prójimo falso testimonio.  
+
+**Salmos 19:7-10**
+
+> <sup>7</sup> La ley de Jehová es perfecta, que vuelve el alma: el testimonio de Jehová, fiel, que hace sabio al pequeño.  
+> <sup>8</sup> Los mandamientos de Jehová son rectos, que alegran el corazón: el precepto de Jehová, puro, que alumbra los ojos.  
+> <sup>9</sup> El temor de Jehová, limpio, que permanece para siempre; los juicios de Jehová son verdad, todos justos.  
+> <sup>10</sup> Deseables son más que el oro, y más que mucho oro afinado; y dulces más que miel, y que la que destila del panal.  
+
+**Filipenses 4:8**
+
+> <sup>8</sup> Por lo demás, hermanos, todo lo que es verdadero, todo lo honesto, todo lo justo, todo lo puro, todo lo amable, todo lo que es de buen nombre; si hay virtud alguna, si alguna alabanza, en esto pensad.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -681,6 +757,30 @@ Respuesta: Revisar los datos completos y otras fuentes
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Filipenses 4:8; 1 Tesalonicenses 5:21-22; Salmos 15:1-3; Juan 8:31-32 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Filipenses 4:8**
+
+> <sup>8</sup> Por lo demás, hermanos, todo lo que es verdadero, todo lo honesto, todo lo justo, todo lo puro, todo lo amable, todo lo que es de buen nombre; si hay virtud alguna, si alguna alabanza, en esto pensad.  
+
+**1 Tesalonicenses 5:21-22**
+
+> <sup>21</sup> Examinadlo todo; retened lo bueno.  
+> <sup>22</sup> Apartaos de toda especie de mal.  
+
+**Salmos 15:1-3**
+
+> <sup>1</sup> Salmo de David. JEHOVÁ, ¿quién habitará en tu tabernáculo? ¿quién residirá en el monte de tu santidad?  
+> <sup>2</sup> El que anda en integridad, y obra justicia, y habla verdad en su corazón.  
+> <sup>3</sup> El que no detrae con su lengua, ni hace mal á su prójimo, ni contra su prójimo acoge oprobio alguno.  
+
+**Juan 8:31-32**
+
+> <sup>31</sup> Y decía Jesús á los Judíos que le habían creído: Si vosotros permaneciereis en mi palabra, seréis verdaderamente mis discípulos;  
+> <sup>32</sup> Y conoceréis la verdad, y la verdad os libertará.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y, si la prefieres, calculadora. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes, los medios y los casos son inventados.
@@ -885,6 +985,22 @@ Respuesta: ¿Qué emoción intenta provocar?
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Efesios 4:15; 2 Timoteo 2:15; Salmos 34:13 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Efesios 4:15**
+
+> <sup>15</sup> Antes siguiendo la verdad en amor, crezcamos en todas cosas en aquel que es la cabeza, á saber, Cristo;  
+
+**2 Timoteo 2:15**
+
+> <sup>15</sup> Procura con diligencia presentarte á Dios aprobado, como obrero que no tiene de qué avergonzarse, que traza bien la palabra de verdad.  
+
+**Salmos 34:13**
+
+> <sup>13</sup> Guarda tu lengua de mal, y tus labios de hablar engaño.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y, si la prefieres, calculadora. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes, los medios y los casos son inventados.
@@ -1088,6 +1204,26 @@ Respuesta: Difamación
 | Cierre | 10 min | Ticket: responde «¿Qué normas de verdad se esperan de un medio que se dice cristiano?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Juan 8:12; Mateo 5:14-16; 1 Juan 1:5-7 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 8:12**
+
+> <sup>12</sup> Y hablóles Jesús otra vez, diciendo: Yo soy la luz del mundo: el que me sigue, no andará en tinieblas, mas tendrá la lumbre de la vida.  
+
+**Mateo 5:14-16**
+
+> <sup>14</sup> Vosotros sois la luz del mundo: una ciudad asentada sobre un monte no se puede esconder.  
+> <sup>15</sup> Ni se enciende una lámpara y se pone debajo de un almud, mas sobre el candelero, y alumbra á todos los que están en casa.  
+> <sup>16</sup> Así alumbre vuestra luz delante de los hombres, para que vean vuestras obras buenas, y glorifiquen á vuestro Padre que está en los cielos.  
+
+**1 Juan 1:5-7**
+
+> <sup>5</sup> Y este es el mensaje que oímos de él, y os anunciamos: Que Dios es luz, y en él no hay ningunas tinieblas.  
+> <sup>6</sup> Si nosotros dijéremos que tenemos comunión con él, y andamos en tinieblas, mentimos, y no hacemos la verdad;  
+> <sup>7</sup> Mas si andamos en luz, como él está en luz, tenemos comunión entre nosotros, y la sangre de Jesucristo su Hijo nos limpia de todo pecado.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

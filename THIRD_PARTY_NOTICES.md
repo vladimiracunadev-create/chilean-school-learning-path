@@ -33,7 +33,15 @@ Las compilaciones de `output/pdf/` incrustan subconjuntos de Bitstream Vera, dis
 | rel-cat-2020 | Asignatura Religión Católica: Bases Curriculares y Programa de Estudio | Conferencia Episcopal de Chile, Área de Educación | https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf | programa de estudio | derechos de su titular; sin licencia abierta declarada que el proyecto haya verificado | no | solo estructura, títulos breves de unidad, referencias y paráfrasis propia | no verificado | citado como fuente | PDF en sitio de la institución religiosa |
 | rel-eva-2017 | Programa de Religión Evangélica, Enseñanza Básica | CONAEV e Iglesia para la Doctrina Cristiana | https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf | programa de estudio | derechos de su titular; sin licencia abierta declarada que el proyecto haya verificado | no | solo estructura, títulos breves de unidad, temas resumidos, referencias y paráfrasis propia | no verificado | citado como fuente | PDF en sitio de una institución religiosa regional |
 
-No se reproducen traducciones bíblicas: se citan libro, capítulo y versículo.
+## Texto bíblico de las clases de Religión
+
+| id | title | author_or_owner | source_url | resource_type | license | redistributed | modified | commercial_allowed | status | notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| bib-rv1909 | Santa Biblia, Reina-Valera 1909 (spaRV1909) | Cipriano de Valera y Casiodoro de Reina; edición de 1909 | https://ebible.org/spaRV1909/ | traducción bíblica | dominio público (eBible.org: «Public Domain / Dominio Público», Redistributable: True; consultado el 2026-12-01) | sí, solo los versículos citados por las clases | solo recorte por versículo y limpieza de marcas de formato | sí | verificado | `sources/biblia/reina-valera-1909.json`; ver `sources/biblia/README.md` |
+
+Solo se copia texto bíblico de dominio público. No se copian las traducciones modernas de uso común
+(Reina-Valera 1960, Biblia de Jerusalén, Latinoamericana, NVI, DHH, etc.), el Catecismo de la Iglesia
+Católica, los documentos del magisterio traducidos ni los escritos bahá'ís: tienen titular y se citan sin copiarlos.
 
 ## Textos escolares
 

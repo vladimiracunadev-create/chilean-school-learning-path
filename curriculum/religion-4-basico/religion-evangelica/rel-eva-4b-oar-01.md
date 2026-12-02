@@ -45,9 +45,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -70,6 +70,38 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué enseñanzas se descubren en el comienzo del libro de Josué?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Enseñanzas del libro de Josué»; el docente narra Josué 1:3-13; Josué 3:7-17 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Josué 1:3-13**
+
+> <sup>3</sup> Yo os he entregado, como lo había dicho á Moisés, todo lugar que pisare la planta de vuestro pie.  
+> <sup>4</sup> Desde el desierto y este Líbano hasta el gran río Eufrates, toda la tierra de los Hetheos hasta la gran mar del poniente del sol, será vuestro término.  
+> <sup>5</sup> Nadie te podrá hacer frente en todos los días de tu vida: como yo fuí con Moisés, seré contigo; no te dejaré, ni te desampararé.  
+> <sup>6</sup> Esfuérzate y sé valiente: porque tú repartirás á este pueblo por heredad la tierra, de la cual juré á sus padres que la daría á ellos.  
+> <sup>7</sup> Solamente te esfuerces, y seas muy valiente, para cuidar de hacer conforme á toda la ley que mi siervo Moisés te mandó: no te apartes de ella ni á diestra ni á siniestra, para que seas prosperado en todas las cosas que emprendieres.  
+> <sup>8</sup> El libro de aquesta ley nunca se apartará de tu boca: antes de día y de noche meditarás en él, para que guardes y hagas conforme á todo lo que en él está escrito: porque entonces harás prosperar tu camino, y todo te saldrá bien.  
+> <sup>9</sup> Mira que te mando que te esfuerces y seas valiente: no temas ni desmayes, porque Jehová tu Dios será contigo en donde quiera que fueres.  
+> <sup>10</sup> Y Josué mandó á los oficiales del pueblo, diciendo:  
+> <sup>11</sup> Pasad por medio del campo, y mandad al pueblo, diciendo: Preveníos de comida; porque dentro de tres días pasaréis el Jordán, para que entréis á poseer la tierra que Jehová vuestro Dios os da para que la poseáis.  
+> <sup>12</sup> También habló Josué á los Rubenitas y Gaditas, y á la media tribu de Manasés, diciendo:  
+> <sup>13</sup> Acordaos de la palabra que Moisés, siervo de Jehová, os mandó diciendo: Jehová vuestro Dios os ha dado reposo, y os ha dado esta tierra.  
+
+**Josué 3:7-17**
+
+> <sup>7</sup> Entonces Jehová dijo á Josué: Desde aqueste día comenzaré á hacerte grande delante de los ojos de todo Israel, para que entiendan que como fuí con Moisés, así seré contigo.  
+> <sup>8</sup> Tú, pues, mandarás á los sacerdotes que llevan el arca del pacto, diciendo: Cuando hubiereis entrado hasta el borde del agua del Jordán, pararéis en el Jordán.  
+> <sup>9</sup> Y Josué dijo á los hijos de Israel: Llegaos acá, y escuchad las palabras de Jehová vuestro Dios.  
+> <sup>10</sup> Y añadió Josué: En esto conoceréis que el Dios viviente está en medio de vosotros, y que él echará de delante de vosotros al Cananeo, y al Heteo, y al Heveo, y al Pherezeo, y al Gergeseo, y al Amorrheo, y al Jebuseo.  
+> <sup>11</sup> He aquí, el arca del pacto del Señoreador de toda la tierra pasa el Jordán delante de vosotros.  
+> <sup>12</sup> Tomad, pues, ahora doce hombres de las tribus de Israel, de cada tribu uno.  
+> <sup>13</sup> Y cuando las plantas de los pies de los sacerdotes que llevan el arca de Jehová Señoreador de toda la tierra, fueren asentadas sobre las aguas del Jordán, las aguas del Jordán se partirán: porque las aguas que vienen de arriba se detendrán en un montón.  
+> <sup>14</sup> Y aconteció, que partiendo el pueblo de sus tiendas para pasar el Jordán, y los sacerdotes delante del pueblo llevando el arca del pacto,  
+> <sup>15</sup> Cuando los que llevaban el arca entraron en el Jordán, así como los pies de los sacerdotes que llevaban el arca fueron mojados á la orilla del agua, (porque el Jordán suele reverter sobre todos sus bordes todo el tiempo de la siega,)  
+> <sup>16</sup> Las aguas que venían de arriba, se pararon como en un montón bien lejos de la ciudad de Adam, que está al lado de Sarethan; y las que descendían á la mar de los llanos, al mar Salado, se acabaron y fueron partidas; y el pueblo pasó en derecho de Jericó.  
+> <sup>17</sup> Mas los sacerdotes que llevaban el arca del pacto de Jehová, estuvieron en seco, firmes en medio del Jordán, hasta que todo el pueblo hubo acabado de pasar el Jordán; y todo Israel pasó en seco.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -275,6 +307,20 @@ Respuesta: En Josué 3
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Grandes promesas para el pueblo»; el docente narra Josué 21:43-45; Josué 23:14 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Josué 21:43-45**
+
+> <sup>43</sup> Así dió Jehová á Israel toda la tierra que había jurado dar á sus padres; y poseyéronla, y habitaron en ella.  
+> <sup>44</sup> Y Jehová les dió reposo alrededor, conforme á todo lo que había jurado á sus padres: y ninguno de todos los enemigos les paró delante, sino que Jehová entregó en sus manos á todos sus enemigos.  
+> <sup>45</sup> No faltó palabra de todas la buenas que habló Jehová á la casa de Israel; todo se cumplió.  
+
+**Josué 23:14**
+
+> <sup>14</sup> Y he aquí que yo estoy para entrar hoy por el camino de toda la tierra: reconoced, pues, con todo vuestro corazón y con toda vuestra alma, que no se ha perdido una palabra de todas la buenas palabras que Jehová vuestro Dios había dicho de vosotros: todas os han venido, no se ha perdido de ellas ni una.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Si tienes una Biblia, úsala para ubicar las citas. No necesitas comprar nada.
@@ -478,6 +524,20 @@ Respuesta: Josué
 | Cierre | 10 min | Ticket: responde «¿Qué promesas recibe Josué y qué se le pide?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Promesas que recibe Josué»; el docente narra Josué 1:3-9 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Josué 1:3-9**
+
+> <sup>3</sup> Yo os he entregado, como lo había dicho á Moisés, todo lugar que pisare la planta de vuestro pie.  
+> <sup>4</sup> Desde el desierto y este Líbano hasta el gran río Eufrates, toda la tierra de los Hetheos hasta la gran mar del poniente del sol, será vuestro término.  
+> <sup>5</sup> Nadie te podrá hacer frente en todos los días de tu vida: como yo fuí con Moisés, seré contigo; no te dejaré, ni te desampararé.  
+> <sup>6</sup> Esfuérzate y sé valiente: porque tú repartirás á este pueblo por heredad la tierra, de la cual juré á sus padres que la daría á ellos.  
+> <sup>7</sup> Solamente te esfuerces, y seas muy valiente, para cuidar de hacer conforme á toda la ley que mi siervo Moisés te mandó: no te apartes de ella ni á diestra ni á siniestra, para que seas prosperado en todas las cosas que emprendieres.  
+> <sup>8</sup> El libro de aquesta ley nunca se apartará de tu boca: antes de día y de noche meditarás en él, para que guardes y hagas conforme á todo lo que en él está escrito: porque entonces harás prosperar tu camino, y todo te saldrá bien.  
+> <sup>9</sup> Mira que te mando que te esfuerces y seas valiente: no temas ni desmayes, porque Jehová tu Dios será contigo en donde quiera que fueres.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -683,6 +743,15 @@ Respuesta: En Josué 1:3
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Meditar la palabra para vivir las promesas»; el docente narra Josué 1:8-9 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Josué 1:8-9**
+
+> <sup>8</sup> El libro de aquesta ley nunca se apartará de tu boca: antes de día y de noche meditarás en él, para que guardes y hagas conforme á todo lo que en él está escrito: porque entonces harás prosperar tu camino, y todo te saldrá bien.  
+> <sup>9</sup> Mira que te mando que te esfuerces y seas valiente: no temas ni desmayes, porque Jehová tu Dios será contigo en donde quiera que fueres.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Si tienes una Biblia, úsala para ubicar las citas. No necesitas comprar nada.
@@ -886,6 +955,22 @@ Respuesta: Hacer una acción concreta, como preguntar su duda
 | Cierre | 10 min | Ticket: responde «¿Qué recuerda Josué y qué pide al pueblo?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Fe y obediencia hasta el final»; el docente narra Josué 23:6-14 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Josué 23:6-14**
+
+> <sup>6</sup> Esforzaos pues mucho á guardar y hacer todo lo que está escrito en el libro de la ley de Moisés, sin apartaros de ello ni á la diestra ni á la siniestra;  
+> <sup>7</sup> Que cuando entrareis á estas gentes que han quedado con vosotros, no hagáis mención ni juréis por el nombre de sus dioses, ni los sirváis, ni os inclinéis á ellos:  
+> <sup>8</sup> Mas á Jehová vuestro Dios os allegaréis, como habéis hecho hasta hoy;  
+> <sup>9</sup> Pues ha echado Jehová delante de vosotros grandes y fuertes naciones, y hasta hoy nadie ha podido parar delante de vuestro rostro.  
+> <sup>10</sup> Un varón de vosotros perseguirá á mil: porque Jehová vuestro Dios pelea por vosotros, como él os dijo.  
+> <sup>11</sup> Por tanto, cuidad mucho por vuestras almas, que améis á Jehová vuestro Dios.  
+> <sup>12</sup> Porque si os apartareis, y os allegareis á lo que resta de aquestas gentes que han quedado con vosotros, y si concertareis con ellas matrimonios, y entrareis á ellas, y ellas á vosotros;  
+> <sup>13</sup> Sabed que Jehová vuestro Dios no echará más estas gentes delante de vosotros; antes os serán por lazo, y por tropiezo, y por azote para vuestros costados, y por espinas para vuestros ojos, hasta tanto que perezcáis de aquesta buena tierra que Jehová vuestro Dios os ha dado.  
+> <sup>14</sup> Y he aquí que yo estoy para entrar hoy por el camino de toda la tierra: reconoced, pues, con todo vuestro corazón y con toda vuestra alma, que no se ha perdido una palabra de todas la buenas palabras que Jehová vuestro Dios había dicho de vosotros: todas os han venido, no se ha perdido de ellas ni una.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1091,6 +1176,23 @@ Respuesta: Muestra fidelidad a su compromiso
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Las promesas en nuestro tiempo»; el docente narra 2 Pedro 1:4; Mateo 11:28-29; Esdras 7:10 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**2 Pedro 1:4**
+
+> <sup>4</sup> Por las cuales nos son dadas preciosas y grandísimas promesas, para que por ellas fueseis hechos participantes de la naturaleza divina, habiendo huído de la corrupción que está en el mundo por concupiscencia.  
+
+**Mateo 11:28-29**
+
+> <sup>28</sup> Venid á mí todos los que estáis trabajados y cargados, que yo os haré descansar.  
+> <sup>29</sup> Llevad mi yugo sobre vosotros, y aprended de mí, que soy manso y humilde de corazón; y hallaréis descanso para vuestras almas.  
+
+**Esdras 7:10**
+
+> <sup>10</sup> Porque Esdras había preparado su corazón para inquirir la ley de Jehová, y para hacer y enseñar á Israel mandamientos y juicios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Si tienes una Biblia, úsala para ubicar las citas. No necesitas comprar nada.
@@ -1295,6 +1397,15 @@ Respuesta: La tradición evangélica
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La buena batalla de la fe»; el docente narra 1 Timoteo 6:11-12 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Timoteo 6:11-12**
+
+> <sup>11</sup> Mas tú, oh hombre de Dios, huye de estas cosas, y sigue la justicia, la piedad, la fe, la caridad, la paciencia, la mansedumbre.  
+> <sup>12</sup> Pelea la buena batalla de la fe, echa mano de la vida eterna, á la cual asimismo eres llamado, habiendo hecho buena profesión delante de muchos testigos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Si tienes una Biblia, úsala para ubicar las citas. No necesitas comprar nada.
@@ -1498,6 +1609,18 @@ Respuesta: Paciencia
 | Cierre | 10 min | Ticket: responde «¿Qué muestra, según estos pasajes, que alguien está unido a Dios?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Unidos y dependiendo de Dios»; el docente narra 2 Pedro 1:4; 1 Juan 2:5 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**2 Pedro 1:4**
+
+> <sup>4</sup> Por las cuales nos son dadas preciosas y grandísimas promesas, para que por ellas fueseis hechos participantes de la naturaleza divina, habiendo huído de la corrupción que está en el mundo por concupiscencia.  
+
+**1 Juan 2:5**
+
+> <sup>5</sup> Mas el que guarda su palabra, la caridad de Dios está verdaderamente perfecta en él: por esto sabemos que estamos en él.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

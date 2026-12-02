@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,14 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué actitudes ayudan al equipo y cuáles lo frenan?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Actitudes que ayudan y actitudes que frenan»; el docente narra Mateo 7,12 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 7:12**
+
+> <sup>12</sup> Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -267,6 +275,26 @@ Respuesta: Joel puede participar y el equipo suma un jugador
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El relato del buen samaritano»; el docente narra Lucas 10,25-37 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 10:25-37**
+
+> <sup>25</sup> Y he aquí, un doctor de la ley se levantó, tentándole y diciendo: Maestro, ¿haciendo qué cosa poseeré la vida eterna?  
+> <sup>26</sup> Y él le dijo: ¿Qué está escrito en la ley? ¿cómo lees?  
+> <sup>27</sup> Y él respondiendo, dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de todas tus fuerzas, y de todo tu entendimiento; y á tu prójimo como á ti mismo.  
+> <sup>28</sup> Y díjole: Bien has respondido: haz esto, y vivirás.  
+> <sup>29</sup> Mas él, queriéndose justificar á sí mismo, dijo á Jesús: ¿Y quién es mi prójimo?  
+> <sup>30</sup> Y respondiendo Jesús, dijo: Un hombre descendía de Jerusalem á Jericó, y cayó en manos de ladrones, los cuales le despojaron; é hiriéndole, se fueron, dejándole medio muerto.  
+> <sup>31</sup> Y aconteció, que descendió un sacerdote por aquel camino, y viéndole, se pasó de un lado.  
+> <sup>32</sup> Y asimismo un Levita, llegando cerca de aquel lugar, y viéndole, se pasó de un lado.  
+> <sup>33</sup> Mas un Samaritano que transitaba, viniendo cerca de él, y viéndole, fué movido á misericordia;  
+> <sup>34</sup> Y llegándose, vendó sus heridas, echándo les aceite y vino; y poniéndole sobre su cabalgadura, llevóle al mesón, y cuidó de él.  
+> <sup>35</sup> Y otro día al partir, sacó dos denarios, y diólos al huésped, y le dijo: Cuídamele; y todo lo que de más gastares, yo cuando vuelva te lo pagaré.  
+> <sup>36</sup> ¿Quién, pues, de estos tres te parece que fué el prójimo de aquél que cayó en manos de los ladrones?  
+> <sup>37</sup> Y él dijo: El que usó con él de misericordia. Entonces Jesús le dijo: Ve, y haz tú lo mismo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -469,6 +497,19 @@ Respuesta: Lo vendó, lo llevó, lo cuidó y pagó al posadero
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Palabras para entender: comunidad, compartir y solidaridad». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Palabras para entender: comunidad, compartir y solidaridad»; el docente narra Hechos 2,42-47 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 2:42-47**
+
+> <sup>42</sup> Y perseveraban en la doctrina de los apóstoles, y en la comunión, y en el partimiento del pan, y en las oraciones.  
+> <sup>43</sup> Y toda persona tenía temor: y muchas maravillas y señales eran hechas por los apóstoles.  
+> <sup>44</sup> Y todos los que creían estaban juntos; y tenían todas las cosas comunes;  
+> <sup>45</sup> Y vendían las posesiones, y las haciendas, y repartíanlas á todos, como cada uno había menester.  
+> <sup>46</sup> Y perseverando unánimes cada día en el templo, y partiendo el pan en las casas, comían juntos con alegría y con sencillez de corazón,  
+> <sup>47</sup> Alabando á Dios, y teniendo gracia con todo el pueblo. Y el Señor añadía cada día á la iglesia los que habían de ser salvos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -673,6 +714,19 @@ Respuesta: Usándolo juntos y por turnos
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Resolver juntos una necesidad»; el docente narra Hechos 6,1-6 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 6:1-6**
+
+> <sup>1</sup> EN aquellos días, creciendo el número de los discípulos, hubo murmuración de los Griegos contra los Hebreos, de que sus viudas eran menospreciadas en el ministerio cotidiano.  
+> <sup>2</sup> Así que, los doce convocaron la multitud de los discípulos, y dijeron: No es justo que nosotros dejemos la palabra de Dios, y sirvamos á las mesas.  
+> <sup>3</sup> Buscad pues, hermanos, siete varones de vosotros de buen testimonio, llenos de Espíritu Santo y de sabiduría, los cuales pongamos en esta obra.  
+> <sup>4</sup> Y nosotros persistiremos en la oración, y en el ministerio de la palabra.  
+> <sup>5</sup> Y plugo el parecer á toda la multitud; y eligieron á Esteban, varón lleno de fe y de Espíritu Santo, y á Felipe, y á Prócoro, y á Nicanor, y á Timón, y á Parmenas, y á Nicolás, prosélito de Antioquía:  
+> <sup>6</sup> A estos presentaron delante de los apóstoles, los cuales orando les pusieron las manos encima.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -876,6 +930,14 @@ Respuesta: Escuchar el problema, acordar y nombrar encargados
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Conversar para reconciliarse»; el docente narra Mateo 18,15 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 18:15**
+
+> <sup>15</sup> Por tanto, si tu hermano pecare contra ti, ve, y redargúyele entre ti y él solo: si te oyere, has ganado á tu hermano.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1078,6 +1140,45 @@ Respuesta: «Fui yo, sin querer. Perdona. Te ayudo a armarla»
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos las actitudes que hacen crecer» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos las actitudes que hacen crecer»; el docente narra Mateo 7,12; Lucas 10,30-37; Hechos 2,44-47; Hechos 6,1-6; Mateo 18,15 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 7:12**
+
+> <sup>12</sup> Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.  
+
+**Lucas 10:30-37**
+
+> <sup>30</sup> Y respondiendo Jesús, dijo: Un hombre descendía de Jerusalem á Jericó, y cayó en manos de ladrones, los cuales le despojaron; é hiriéndole, se fueron, dejándole medio muerto.  
+> <sup>31</sup> Y aconteció, que descendió un sacerdote por aquel camino, y viéndole, se pasó de un lado.  
+> <sup>32</sup> Y asimismo un Levita, llegando cerca de aquel lugar, y viéndole, se pasó de un lado.  
+> <sup>33</sup> Mas un Samaritano que transitaba, viniendo cerca de él, y viéndole, fué movido á misericordia;  
+> <sup>34</sup> Y llegándose, vendó sus heridas, echándo les aceite y vino; y poniéndole sobre su cabalgadura, llevóle al mesón, y cuidó de él.  
+> <sup>35</sup> Y otro día al partir, sacó dos denarios, y diólos al huésped, y le dijo: Cuídamele; y todo lo que de más gastares, yo cuando vuelva te lo pagaré.  
+> <sup>36</sup> ¿Quién, pues, de estos tres te parece que fué el prójimo de aquél que cayó en manos de los ladrones?  
+> <sup>37</sup> Y él dijo: El que usó con él de misericordia. Entonces Jesús le dijo: Ve, y haz tú lo mismo.  
+
+**Hechos 2:44-47**
+
+> <sup>44</sup> Y todos los que creían estaban juntos; y tenían todas las cosas comunes;  
+> <sup>45</sup> Y vendían las posesiones, y las haciendas, y repartíanlas á todos, como cada uno había menester.  
+> <sup>46</sup> Y perseverando unánimes cada día en el templo, y partiendo el pan en las casas, comían juntos con alegría y con sencillez de corazón,  
+> <sup>47</sup> Alabando á Dios, y teniendo gracia con todo el pueblo. Y el Señor añadía cada día á la iglesia los que habían de ser salvos.  
+
+**Hechos 6:1-6**
+
+> <sup>1</sup> EN aquellos días, creciendo el número de los discípulos, hubo murmuración de los Griegos contra los Hebreos, de que sus viudas eran menospreciadas en el ministerio cotidiano.  
+> <sup>2</sup> Así que, los doce convocaron la multitud de los discípulos, y dijeron: No es justo que nosotros dejemos la palabra de Dios, y sirvamos á las mesas.  
+> <sup>3</sup> Buscad pues, hermanos, siete varones de vosotros de buen testimonio, llenos de Espíritu Santo y de sabiduría, los cuales pongamos en esta obra.  
+> <sup>4</sup> Y nosotros persistiremos en la oración, y en el ministerio de la palabra.  
+> <sup>5</sup> Y plugo el parecer á toda la multitud; y eligieron á Esteban, varón lleno de fe y de Espíritu Santo, y á Felipe, y á Prócoro, y á Nicanor, y á Timón, y á Parmenas, y á Nicolás, prosélito de Antioquía:  
+> <sup>6</sup> A estos presentaron delante de los apóstoles, los cuales orando les pusieron las manos encima.  
+
+**Mateo 18:15**
+
+> <sup>15</sup> Por tanto, si tu hermano pecare contra ti, ve, y redargúyele entre ti y él solo: si te oyere, has ganado á tu hermano.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

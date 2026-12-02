@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -64,6 +64,20 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Cuál avisa algo directo y cuál representa algo más grande?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Signos y símbolos de cada día»; el docente narra Josué 4,1-7 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Josué 4:1-7**
+
+> <sup>1</sup> Y CUANDO toda la gente hubo acabado de pasar el Jordán, Jehová habló á Josué, diciendo:  
+> <sup>2</sup> Tomad del pueblo doce hombres, de cada tribu uno,  
+> <sup>3</sup> Y mandadles, diciendo: Tomaos de aquí del medio del Jordán, del lugar donde están firmes los pies de los sacerdotes, doce piedras, las cuales pasaréis con vosotros, y las asentaréis en el alojamiento donde habéis de tener la noche.  
+> <sup>4</sup> Entonces Josué llamó á los doce hombres, los cuales había él ordenado de entre los hijos de Israel, de cada tribu uno;  
+> <sup>5</sup> Y díjoles Josué: Pasad delante del arca de Jehová vuestro Dios al medio del Jordán; y cada uno de vosotros tome una piedra sobre su hombro, conforme al número de las tribus de los hijos de Israel;  
+> <sup>6</sup> Para que esto sea señal entre vosotros; y cuando vuestros hijos preguntaren á sus padres mañana, diciendo: ¿Qué os significan estas piedras?  
+> <sup>7</sup> Les responderéis: Que las aguas del Jordán fueron partidas delante del arca del pacto de Jehová; cuando ella pasó el Jordán, las aguas del Jordán se partieron: y estas piedras serán por memoria á los hijos de Israel para siempre.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -268,6 +282,30 @@ Respuesta: Para recordar el cruce del río y contarlo a los niños
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Símbolos en la Biblia: el arcoíris, la paloma y el aceite»; el docente narra Génesis 9,12-17; Génesis 8,8-11; 1 Samuel 16,13 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 9:12-17**
+
+> <sup>12</sup> Y dijo Dios: Esta será la señal del pacto que yo establezco entre mí y vosotros y toda alma viviente que está con vosotros, por siglos perpetuos:  
+> <sup>13</sup> Mi arco pondré en las nubes, el cual será por señal de convenio entre mí y la tierra.  
+> <sup>14</sup> Y será que cuando haré venir nubes sobre la tierra, se dejará ver entonces mi arco en las nubes.  
+> <sup>15</sup> Y acordarme he del pacto mío, que hay entre mí y vosotros y toda alma viviente de toda carne; y no serán más las aguas por diluvio para destruir toda carne.  
+> <sup>16</sup> Y estará el arco en las nubes, y verlo he para acordarme del pacto perpetuo entre Dios y toda alma viviente, con toda carne que hay sobre la tierra.  
+> <sup>17</sup> Dijo, pues, Dios á Noé: Esta será la señal del pacto que he establecido entre mí y toda carne que está sobre la tierra.  
+
+**Génesis 8:8-11**
+
+> <sup>8</sup> Envió también de sí á la paloma, para ver si las aguas se habían retirado de sobre la faz de la tierra;  
+> <sup>9</sup> Y no halló la paloma donde sentar la planta de su pie, y volvióse á él al arca, porque las aguas estaban aún sobre la faz de toda la tierra: entonces él extendió su mano, y cogiéndola, hízola entrar consigo en el arca.  
+> <sup>10</sup> Y esperó aún otros siete días, y volvió á enviar la paloma fuera del arca.  
+> <sup>11</sup> Y la paloma volvió á él á la hora de la tarde; y he aquí que traía una hoja de oliva tomada en su pico: y entendió Noé que las aguas se habían retirado de sobre la tierra.  
+
+**1 Samuel 16:13**
+
+> <sup>13</sup> Y Samuel tomó el cuerno del aceite, y ungiólo de entre sus hermanos: y desde aquel día en adelante el espíritu de Jehová tomó á David. Levantóse luego Samuel, y volvióse á Rama.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -470,6 +508,23 @@ Respuesta: Porque la paloma volvió con una hoja de olivo en el pico
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Los signos de la liturgia: agua, luz, pan y vino». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Los signos de la liturgia: agua, luz, pan y vino»; el docente narra Mateo 28,19; Juan 8,12; Lucas 22,19-20 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 28:19**
+
+> <sup>19</sup> Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
+
+**Juan 8:12**
+
+> <sup>12</sup> Y hablóles Jesús otra vez, diciendo: Yo soy la luz del mundo: el que me sigue, no andará en tinieblas, mas tendrá la lumbre de la vida.  
+
+**Lucas 22:19-20**
+
+> <sup>19</sup> Y tomando el pan, habiendo dado gracias, partió, y les dió, diciendo: Esto es mi cuerpo, que por vosotros es dado: haced esto en memoria de mí.  
+> <sup>20</sup> Asimismo también el vaso, después que hubo cenado, diciendo: Este vaso es el nuevo pacto en mi sangre, que por vosotros se derrama.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -674,6 +729,25 @@ Respuesta: No; el versículo habla de la luz y la tradición la expresa con el c
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Distintas maneras de orar en distintas tradiciones»; el docente narra Salmo 150,1-6; Mateo 7,12 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmo 150**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Aleluya. ALABAD á Dios en su santuario: alabadle en la extensión de su fortaleza.  
+> <sup>2</sup> Alabadle por sus proezas: alabadle conforme á la muchedumbre de su grandeza.  
+> <sup>3</sup> Alabadle á son de bocina: alabadle con salterio y arpa.  
+> <sup>4</sup> Alabadle con adufe y flauta: alabadle con cuerdas y órgano.  
+> <sup>5</sup> Alabadle con címbalos resonantes: alabadle con címbalos de júbilo.  
+> <sup>6</sup> Todo lo que respira alabe á JAH. Aleluya.  
+
+**Mateo 7:12**
+
+> <sup>12</sup> Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -877,6 +951,41 @@ Respuesta: Tratarla como uno quiere ser tratado: escuchando sin burlas
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Silencio, meditación y salmos»; el docente narra Salmo 19,2-5; Salmo 131,2; Lucas 2,19 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmo 19**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Al Músico principal: Salmo de David. LOS cielos cuentan la gloria de Dios, y la expansión denuncia la obra de sus manos.  
+> <sup>2</sup> El un día emite palabra al otro día, y la una noche á la otra noche declara sabiduría.  
+> <sup>3</sup> No hay dicho, ni palabras, ni es oída su voz.  
+> <sup>4</sup> Por toda la tierra salió su hilo, y al cabo del mundo sus palabras. En ellos puso tabernáculo para el sol.  
+> <sup>5</sup> Y él, como un novio que sale de su tálamo, alégrase cual gigante para correr el camino.  
+> <sup>6</sup> Del un cabo de los cielos es su salida, y su giro hasta la extremidad de ellos: y no hay quien se esconda de su calor.  
+> <sup>7</sup> La ley de Jehová es perfecta, que vuelve el alma: el testimonio de Jehová, fiel, que hace sabio al pequeño.  
+> <sup>8</sup> Los mandamientos de Jehová son rectos, que alegran el corazón: el precepto de Jehová, puro, que alumbra los ojos.  
+> <sup>9</sup> El temor de Jehová, limpio, que permanece para siempre; los juicios de Jehová son verdad, todos justos.  
+> <sup>10</sup> Deseables son más que el oro, y más que mucho oro afinado; y dulces más que miel, y que la que destila del panal.  
+> <sup>11</sup> Tu siervo es además amonestado con ellos: en guardarlos hay grande galardón.  
+> <sup>12</sup> Los errores, ¿quién los entenderá? Líbrame de los que me son ocultos.  
+> <sup>13</sup> Detén asimismo á tu siervo de las soberbias; que no se enseñoreen de mí: entonces seré íntegro, y estaré limpio de gran rebelión.  
+> <sup>14</sup> Sean gratos los dichos de mi boca y la meditación de mi corazón delante de ti, oh Jehová, roca mía, y redentor mío.  
+
+**Salmo 131**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Cántico gradual: de David. JEHOVÁ, no se ha envanecido mi corazón, ni mis ojos se enaltecieron; ni anduve en grandezas, ni en cosas para mí demasiado sublimes.  
+> <sup>2</sup> En verdad que me he comportado y he acallado mi alma, como un niño destetado de su madre: como un niño destetado está mi alma.  
+> <sup>3</sup> Espera, oh Israel, en Jehová desde ahora y para siempre.  
+
+**Lucas 2:19**
+
+> <sup>19</sup> Mas María guardaba todas estas cosas, confiriéndolas en su corazón.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1079,6 +1188,24 @@ Respuesta: Comunica calma y confianza
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos signos y símbolos» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos signos y símbolos»; el docente narra Génesis 9,12-17; Lucas 22,19-20 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 9:12-17**
+
+> <sup>12</sup> Y dijo Dios: Esta será la señal del pacto que yo establezco entre mí y vosotros y toda alma viviente que está con vosotros, por siglos perpetuos:  
+> <sup>13</sup> Mi arco pondré en las nubes, el cual será por señal de convenio entre mí y la tierra.  
+> <sup>14</sup> Y será que cuando haré venir nubes sobre la tierra, se dejará ver entonces mi arco en las nubes.  
+> <sup>15</sup> Y acordarme he del pacto mío, que hay entre mí y vosotros y toda alma viviente de toda carne; y no serán más las aguas por diluvio para destruir toda carne.  
+> <sup>16</sup> Y estará el arco en las nubes, y verlo he para acordarme del pacto perpetuo entre Dios y toda alma viviente, con toda carne que hay sobre la tierra.  
+> <sup>17</sup> Dijo, pues, Dios á Noé: Esta será la señal del pacto que he establecido entre mí y toda carne que está sobre la tierra.  
+
+**Lucas 22:19-20**
+
+> <sup>19</sup> Y tomando el pan, habiendo dado gracias, partió, y les dió, diciendo: Esto es mi cuerpo, que por vosotros es dado: haced esto en memoria de mí.  
+> <sup>20</sup> Asimismo también el vaso, después que hubo cenado, diciendo: Este vaso es el nuevo pacto en mi sangre, que por vosotros se derrama.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

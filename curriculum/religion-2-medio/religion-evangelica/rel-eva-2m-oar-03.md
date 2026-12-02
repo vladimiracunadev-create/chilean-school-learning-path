@@ -47,9 +47,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -72,6 +72,77 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué es un mayordomo y qué debe hacer con lo que administra?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 1:26-31; Mateo 25:14-30; 1 Timoteo 6:17-19; Mateo 6:19-34; Proverbios 3:9; 2 Tesalonicenses 3:7-12 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:26-31**
+
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
+> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
+> <sup>30</sup> Y á toda bestia de la tierra, y á todas las aves de los cielos, y á todo lo que se mueve sobre la tierra, en que hay vida, toda hierba verde les será para comer: y fué así.  
+> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+
+**Mateo 25:14-30**
+
+> <sup>14</sup> Porque el reino de los cielos es como un hombre que partiéndose lejos llamó á sus siervos, y les entregó sus bienes.  
+> <sup>15</sup> Y á éste dió cinco talentos, y al otro dos, y al otro uno: á cada uno conforme á su facultad; y luego se partió lejos.  
+> <sup>16</sup> Y el que había recibido cinco talentos se fué, y granjeó con ellos, é hizo otros cinco talentos.  
+> <sup>17</sup> Asimismo el que había recibido dos, ganó también él otros dos.  
+> <sup>18</sup> Mas el que había recibido uno, fué y cavó en la tierra, y escondió el dinero de su señor.  
+> <sup>19</sup> Y después de mucho tiempo, vino el señor de aquellos siervos, é hizo cuentas con ellos.  
+> <sup>20</sup> Y llegando el que había recibido cinco talentos, trajo otros cinco talentos, diciendo: Señor, cinco talentos me entregaste; he aquí otros cinco talentos he ganado sobre ellos.  
+> <sup>21</sup> Y su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré: entra en el gozo de tu señor.  
+> <sup>22</sup> Y llegando también el que había recibido dos talentos, dijo: Señor, dos talentos me entregaste; he aquí otros dos talentos he ganado sobre ellos.  
+> <sup>23</sup> Su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré: entra en el gozo de tu señor.  
+> <sup>24</sup> Y llegando también el que había recibido un talento, dijo: Señor, te conocía que eres hombre duro, que siegas donde no sembraste, y recoges donde no esparciste;  
+> <sup>25</sup> Y tuve miedo, y fuí, y escondí tu talento en la tierra: he aquí tienes lo que es tuyo.  
+> <sup>26</sup> Y respondiendo su señor, le dijo: Malo y negligente siervo, sabías que siego donde no sembré y que recojo donde no esparcí;  
+> <sup>27</sup> Por tanto te convenía dar mi dinero á los banqueros, y viniendo yo, hubiera recibido lo que es mío con usura.  
+> <sup>28</sup> Quitadle pues el talento, y dadlo al que tiene diez talentos.  
+> <sup>29</sup> Porque á cualquiera que tuviere, le será dado, y tendrá más; y al que no tuviere, aun lo que tiene le será quitado.  
+> <sup>30</sup> Y al siervo inútil echadle en las tinieblas de afuera: allí será el lloro y el crujir de dientes.  
+
+**1 Timoteo 6:17-19**
+
+> <sup>17</sup> A los ricos de este siglo manda que no sean altivos, ni pongan la esperanza en la incertidumbre de las riquezas, sino en el Dios vivo, que nos da todas las cosas en abundancia de que gocemos:  
+> <sup>18</sup> Que hagan bien, que sean ricos en buenas obras, dadivosos, que con facilidad comuniquen;  
+> <sup>19</sup> Atesorando para sí buen fundamento para lo por venir, que echen mano á la vida eterna.  
+
+**Mateo 6:19-34**
+
+> <sup>19</sup> No os hagáis tesoros en la tierra, donde la polilla y el orín corrompe, y donde ladrones minan y hurtan;  
+> <sup>20</sup> Mas haceos tesoros en el cielo, donde ni polilla ni orín corrompe, y donde ladrones no minan ni hurtan:  
+> <sup>21</sup> Porque donde estuviere vuestro tesoro, allí estará vuestro corazón.  
+> <sup>22</sup> La lámpara del cuerpo es el ojo: así que, si tu ojo fuere sincero, todo tu cuerpo será luminoso:  
+> <sup>23</sup> Mas si tu ojo fuere malo, todo tu cuerpo será tenebroso. Así que, si la lumbre que en ti hay son tinieblas, ¿cuántas serán las mismas tinieblas?  
+> <sup>24</sup> Ninguno puede servir á dos señores; porque ó aborrecerá al uno y amará al otro, ó se llegará al uno y menospreciará al otro: no podéis servir á Dios y á Mammón.  
+> <sup>25</sup> Por tanto os digo: No os congojéis por vuestra vida, qué habéis de comer, ó qué habéis de beber; ni por vuestro cuerpo, qué habéis de vestir: ¿no es la vida más que el alimento, y el cuerpo que el vestido?  
+> <sup>26</sup> Mirad las aves del cielo, que no siembran, ni siegan, ni allegan en alfolíes; y vuestro Padre celestial las alimenta. ¿No sois vosotros mucho mejores que ellas?  
+> <sup>27</sup> Mas ¿quién de vosotros podrá, congojándose, añadir á su estatura un codo?  
+> <sup>28</sup> Y por el vestido ¿por qué os congojáis? Reparad los lirios del campo, cómo crecen; no trabajan ni hilan;  
+> <sup>29</sup> Mas os digo, que ni aun Salomón con toda su gloria fué vestido así como uno de ellos.  
+> <sup>30</sup> Y si la hierba del campo que hoy es, y mañana es echada en el horno, Dios la viste así, ¿no hará mucho más á vosotros, hombres de poca fe?  
+> <sup>31</sup> No os congojéis pues, diciendo: ¿Qué comeremos, ó qué beberemos, ó con qué nos cubriremos?  
+> <sup>32</sup> Porque los Gentiles buscan todas estas cosas: que vuestro Padre celestial sabe que de todas estas cosas habéis menester.  
+> <sup>33</sup> Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.  
+> <sup>34</sup> Así que, no os congojéis por el día de mañana; que el día de mañana traerá su fatiga: basta al día su afán.  
+
+**Proverbios 3:9**
+
+> <sup>9</sup> Honra á Jehová de tu sustancia, y de las primicias de todos tus frutos;  
+
+**2 Tesalonicenses 3:7-12**
+
+> <sup>7</sup> Porque vosotros mismos sabéis de qué manera debéis imitarnos: porque no anduvimos desordenadamente entre vosotros,  
+> <sup>8</sup> Ni comimos el pan de ninguno de balde; antes, obrando con trabajo y fatiga de noche y de día, por no ser gravosos á ninguno de vosotros;  
+> <sup>9</sup> No porque no tuviésemos potestad, sino por daros en nosotros un dechado, para que nos imitaseis.  
+> <sup>10</sup> Porque aun estando con vosotros, os denunciábamos esto: Que si alguno no quisiere trabajar, tampoco coma.  
+> <sup>11</sup> Porque oímos que andan algunos entre vosotros fuera de orden, no trabajando en nada, sino ocupados en curiosear.  
+> <sup>12</sup> Y á los tales requerimos y rogamos por nuestro Señor Jesucristo, que, trabajando con reposo, coman su pan.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -277,6 +348,30 @@ Respuesta: $4.000
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 9:20; Proverbios 3:9; Lucas 14:28; 2 Timoteo 2:6; Hebreos 13:5 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 9:20**
+
+> <sup>20</sup> Y comenzó Noé á labrar la tierra, y plantó una viña:  
+
+**Proverbios 3:9**
+
+> <sup>9</sup> Honra á Jehová de tu sustancia, y de las primicias de todos tus frutos;  
+
+**Lucas 14:28**
+
+> <sup>28</sup> Porque ¿cuál de vosotros, queriendo edificar una torre, no cuenta primero sentado los gastos, si tiene lo que necesita para acabarla?  
+
+**2 Timoteo 2:6**
+
+> <sup>6</sup> El labrador, para recibir los frutos, es menester que trabaje primero.  
+
+**Hebreos 13:5**
+
+> <sup>5</sup> Sean las costumbres vuestras sin avaricia; contentos de lo presente; porque él dijo: No te desampararé, ni te dejaré.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y calculadora si la prefieres. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y las cifras son inventados.
@@ -480,6 +575,22 @@ Respuesta: Planificar antes de gastar
 | Cierre | 10 min | Ticket: responde «¿Qué responsabilidad personal enseña la tradición frente al dinero y al trabajo?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Proverbios 13:11; Proverbios 3:9; 1 Timoteo 6:17 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Proverbios 13:11**
+
+> <sup>11</sup> Disminuiránse las riquezas de vanidad: empero multiplicará el que allega con su mano.  
+
+**Proverbios 3:9**
+
+> <sup>9</sup> Honra á Jehová de tu sustancia, y de las primicias de todos tus frutos;  
+
+**1 Timoteo 6:17**
+
+> <sup>17</sup> A los ricos de este siglo manda que no sean altivos, ni pongan la esperanza en la incertidumbre de las riquezas, sino en el Dios vivo, que nos da todas las cosas en abundancia de que gocemos:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -685,6 +796,22 @@ Respuesta: Prudencia: dudar de ganancias rápidas y sin riesgo
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Eclesiastés 5:10; Proverbios 27:20; Lucas 12:15 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Eclesiastés 5:10**
+
+> <sup>10</sup> El que ama el dinero, no se hartará de dinero; y el que ama el mucho tener, no sacará fruto. También esto es vanidad.  
+
+**Proverbios 27:20**
+
+> <sup>20</sup> El sepulcro y la perdición nunca se hartan: así los ojos del hombre nunca están satisfechos.  
+
+**Lucas 12:15**
+
+> <sup>15</sup> Y díjoles: Mirad, y guardaos de toda avaricia; porque la vida del hombre no consiste en la abundancia de los bienes que posee.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y calculadora si la prefieres. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y las cifras son inventados.
@@ -888,6 +1015,33 @@ Respuesta: La insatisfacción permanente
 | Cierre | 10 min | Ticket: responde «¿Qué efectos negativos atribuye el programa a la avaricia en una sociedad?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Timoteo 6:9-10; Proverbios 21:6; Lucas 16:19-25; Mateo 6:24 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Timoteo 6:9-10**
+
+> <sup>9</sup> Porque los que quieren enriquecerse, caen en tentación y lazo, y en muchas codicias locas y dañosas, que hunden á los hombres en perdición y muerte.  
+> <sup>10</sup> Porque el amor del dinero es la raíz de todos los males: el cual codiciando algunos, se descaminaron de la fe, y fueron traspasados de muchos dolores.  
+
+**Proverbios 21:6**
+
+> <sup>6</sup> Allegar tesoros con lengua de mentira, es vanidad desatentada de aquellos que buscan la muerte.  
+
+**Lucas 16:19-25**
+
+> <sup>19</sup> Había un hombre rico, que se vestía de púrpura y de lino fino, y hacía cada día banquete con esplendidez.  
+> <sup>20</sup> Había también un mendigo llamado Lázaro, el cual estaba echado á la puerta de él, lleno de llagas,  
+> <sup>21</sup> Y deseando hartarse de las migajas que caían de la mesa del rico; y aun los perros venían y le lamían las llagas.  
+> <sup>22</sup> Y aconteció que murió el mendigo, y fué llevado por los ángeles al seno de Abraham: y murió también el rico, y fué sepultado.  
+> <sup>23</sup> Y en el infierno alzó sus ojos, estando en los tormentos, y vió á Abraham de lejos, y á Lázaro en su seno.  
+> <sup>24</sup> Entonces él, dando voces, dijo: Padre Abraham, ten misericordia de mí, y envía á Lázaro que moje la punta de su dedo en agua, y refresque mi lengua; porque soy atormentado en esta llama.  
+> <sup>25</sup> Y díjole Abraham: Hijo, acuérdate que recibiste tus bienes en tu vida, y Lázaro también males; mas ahora éste es consolado aquí, y tú atormentado.  
+
+**Mateo 6:24**
+
+> <sup>24</sup> Ninguno puede servir á dos señores; porque ó aborrecerá al uno y amará al otro, ó se llegará al uno y menospreciará al otro: no podéis servir á Dios y á Mammón.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1093,6 +1247,30 @@ Respuesta: La indiferencia ante quien sufre
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Timoteo 1:12; 1 Corintios 15:58; Lucas 16:10; Colosenses 3:23; Salmos 101:6 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Timoteo 1:12**
+
+> <sup>12</sup> Y doy gracias al que me fortificó, á Cristo Jesús nuestro Señor, de que me tuvo por fiel, poniéndome en el ministerio:  
+
+**1 Corintios 15:58**
+
+> <sup>58</sup> Así que, hermanos míos amados, estad firmes y constantes, creciendo en la obra del Señor siempre, sabiendo que vuestro trabajo en el Señor no es vano.  
+
+**Lucas 16:10**
+
+> <sup>10</sup> El que es fiel en lo muy poco, también en lo más es fiel: y el que en lo muy poco es injusto, también en lo más es injusto.  
+
+**Colosenses 3:23**
+
+> <sup>23</sup> Y todo lo que hagáis, hacedlo de ánimo, como al Señor, y no á los hombres;  
+
+**Salmos 101:6**
+
+> <sup>6</sup> Mis ojos pondré en los fieles de la tierra, para que estén conmigo: el que anduviere en el camino de la perfección, éste me servirá.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y calculadora si la prefieres. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y las cifras son inventados.
@@ -1296,6 +1474,27 @@ Respuesta: No cumple: el perfil pide trabajar bien incluso sin ser observado
 | Cierre | 10 min | Ticket: responde «¿Qué es el materialismo según el programa y qué propone en su lugar?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 6:19-24; Eclesiastés 5:15; Mateo 6:21 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 6:19-24**
+
+> <sup>19</sup> No os hagáis tesoros en la tierra, donde la polilla y el orín corrompe, y donde ladrones minan y hurtan;  
+> <sup>20</sup> Mas haceos tesoros en el cielo, donde ni polilla ni orín corrompe, y donde ladrones no minan ni hurtan:  
+> <sup>21</sup> Porque donde estuviere vuestro tesoro, allí estará vuestro corazón.  
+> <sup>22</sup> La lámpara del cuerpo es el ojo: así que, si tu ojo fuere sincero, todo tu cuerpo será luminoso:  
+> <sup>23</sup> Mas si tu ojo fuere malo, todo tu cuerpo será tenebroso. Así que, si la lumbre que en ti hay son tinieblas, ¿cuántas serán las mismas tinieblas?  
+> <sup>24</sup> Ninguno puede servir á dos señores; porque ó aborrecerá al uno y amará al otro, ó se llegará al uno y menospreciará al otro: no podéis servir á Dios y á Mammón.  
+
+**Eclesiastés 5:15**
+
+> <sup>15</sup> Como salió del vientre de su madre, desnudo, así se vuelve, tornando como vino; y nada tuvo de su trabajo para llevar en su mano.  
+
+**Mateo 6:21**
+
+> <sup>21</sup> Porque donde estuviere vuestro tesoro, allí estará vuestro corazón.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1501,6 +1700,22 @@ Respuesta: Programa: la economía debe servir a las personas. Otra postura: lo c
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Proverbios 11:25; 2 Corintios 9:7; Lucas 6:38 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Proverbios 11:25**
+
+> <sup>25</sup> El alma liberal será engordada: y el que saciare, él también será saciado.  
+
+**2 Corintios 9:7**
+
+> <sup>7</sup> Cada uno dé como propuso en su corazón: no con tristeza, ó por necesidad; porque Dios ama el dador alegre.  
+
+**Lucas 6:38**
+
+> <sup>38</sup> Dad, y se os dará; medida buena, apretada, remecida, y rebosando darán en vuestro seno: porque con la misma medida que midiereis, os será vuelto á medir.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y calculadora si la prefieres. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y las cifras son inventados.
@@ -1705,6 +1920,27 @@ Respuesta: Que dar no es una forma de comprar bendiciones
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Timoteo 6:10; Proverbios 23:4; Hebreos 13:5; Hechos 2:44-45 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Timoteo 6:10**
+
+> <sup>10</sup> Porque el amor del dinero es la raíz de todos los males: el cual codiciando algunos, se descaminaron de la fe, y fueron traspasados de muchos dolores.  
+
+**Proverbios 23:4**
+
+> <sup>4</sup> No trabajes por ser rico; pon coto á tu prudencia.  
+
+**Hebreos 13:5**
+
+> <sup>5</sup> Sean las costumbres vuestras sin avaricia; contentos de lo presente; porque él dijo: No te desampararé, ni te dejaré.  
+
+**Hechos 2:44-45**
+
+> <sup>44</sup> Y todos los que creían estaban juntos; y tenían todas las cosas comunes;  
+> <sup>45</sup> Y vendían las posesiones, y las haciendas, y repartíanlas á todos, como cada uno había menester.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y calculadora si la prefieres. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y las cifras son inventados.
@@ -1908,6 +2144,34 @@ Respuesta: No, porque no hay reparto razonable
 | Cierre | 10 min | Ticket: responde «¿Qué diferencia hace el programa entre depender de Dios y buscar la prosperidad como fin?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 6:26; Filipenses 4:11-13; 1 Timoteo 6:5-11; Efesios 5:5 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 6:26**
+
+> <sup>26</sup> Mirad las aves del cielo, que no siembran, ni siegan, ni allegan en alfolíes; y vuestro Padre celestial las alimenta. ¿No sois vosotros mucho mejores que ellas?  
+
+**Filipenses 4:11-13**
+
+> <sup>11</sup> No lo digo en razón de indigencia, pues he aprendido á contentarme con lo que tengo.  
+> <sup>12</sup> Sé estar humillado, y sé tener abundancia: en todo y por todo estoy enseñado, así para hartura como para hambre, así para tener abundancia como para padecer necesidad.  
+> <sup>13</sup> Todo lo puedo en Cristo que me fortalece.  
+
+**1 Timoteo 6:5-11**
+
+> <sup>5</sup> Porfías de hombres corruptos de entendimiento y privados de la verdad, que tienen la piedad por granjería: apártate de los tales.  
+> <sup>6</sup> Empero grande granjería es la piedad con contentamiento.  
+> <sup>7</sup> Porque nada hemos traído á este mundo, y sin duda nada podremos sacar.  
+> <sup>8</sup> Así que, teniendo sustento y con qué cubrirnos, seamos contentos con esto.  
+> <sup>9</sup> Porque los que quieren enriquecerse, caen en tentación y lazo, y en muchas codicias locas y dañosas, que hunden á los hombres en perdición y muerte.  
+> <sup>10</sup> Porque el amor del dinero es la raíz de todos los males: el cual codiciando algunos, se descaminaron de la fe, y fueron traspasados de muchos dolores.  
+> <sup>11</sup> Mas tú, oh hombre de Dios, huye de estas cosas, y sigue la justicia, la piedad, la fe, la caridad, la paciencia, la mansedumbre.  
+
+**Efesios 5:5**
+
+> <sup>5</sup> Porque sabéis esto, que ningún fornicario, ó inmundo, ó avaro, que es servidor de ídolos, tiene herencia en el reino de Cristo y de Dios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

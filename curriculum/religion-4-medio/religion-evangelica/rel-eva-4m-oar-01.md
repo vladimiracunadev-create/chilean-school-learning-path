@@ -48,9 +48,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -73,6 +73,22 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué son una cosmovisión, un paradigma y un axioma, y por qué influyen en cómo cada persona entiende el mundo?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Job 34:21; Proverbios 14:12; Proverbios 3:31 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Job 34:21**
+
+> <sup>21</sup> Porque sus ojos están sobre los caminos del hombre, y ve todos sus pasos.  
+
+**Proverbios 14:12**
+
+> <sup>12</sup> Hay camino que al hombre parece derecho; empero su fin son caminos de muerte.  
+
+**Proverbios 3:31**
+
+> <sup>31</sup> No envidies al hombre injusto, ni escojas alguno de sus caminos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,6 +294,80 @@ Respuesta: El desacuerdo está en el punto de partida sobre qué cuenta como pre
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Hebreos 11:6; Daniel 2:28; Salmos 90:2; Salmos 19:1; 1 Timoteo 6:16; Génesis 3; Romanos 5:18-21; 1 Corintios 15:22; Efesios 1:7; 1 Corintios 1:30; Marcos 10:45 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hebreos 11:6**
+
+> <sup>6</sup> Empero sin fe es imposible agradar á Dios; porque es menester que el que á Dios se allega, crea que le hay, y que es galardonador de los que le buscan.  
+
+**Daniel 2:28**
+
+> <sup>28</sup> Mas hay un Dios en los cielos, el cual revela los misterios, y él ha hecho saber al rey Nabucodonosor lo que ha de acontecer á cabo de días. Tu sueño, y las visiones de tu cabeza sobre tu cama, es esto:  
+
+**Salmos 90:2**
+
+> <sup>2</sup> Antes que naciesen los montes, y formases la tierra y el mundo, y desde el siglo y hasta el siglo, tú eres Dios.  
+
+**Salmos 19:1**
+
+> <sup>1</sup> Al Músico principal: Salmo de David. LOS cielos cuentan la gloria de Dios, y la expansión denuncia la obra de sus manos.  
+
+**1 Timoteo 6:16**
+
+> <sup>16</sup> Quien sólo tiene inmortalidad, que habita en luz inaccesible; á quien ninguno de los hombres ha visto ni puede ver: al cual sea la honra y el imperio sempiterno. Amén.  
+
+**Génesis 3**
+
+> <sup>1</sup> EMPERO la serpiente era astuta, más que todos los animales del campo que Jehová Dios había hecho; la cual dijo á la mujer: ¿Conque Dios os ha dicho: No comáis de todo árbol del huerto?  
+> <sup>2</sup> Y la mujer respondió á la serpiente: Del fruto de los árboles del huerto comemos;  
+> <sup>3</sup> Mas del fruto del árbol que está en medio del huerto dijo Dios: No comeréis de él, ni le tocaréis, porque no muráis.  
+> <sup>4</sup> Entonces la serpiente dijo á la mujer: No moriréis;  
+> <sup>5</sup> Mas sabe Dios que el día que comiereis de él, serán abiertos vuestros ojos, y seréis como dioses sabiendo el bien y el mal.  
+> <sup>6</sup> Y vió la mujer que el árbol era bueno para comer, y que era agradable á los ojos, y árbol codiciable para alcanzar la sabiduría; y tomó de su fruto, y comió; y dió también á su marido, el cual comió así como ella.  
+> <sup>7</sup> Y fueron abiertos los ojos de entrambos, y conocieron que estaban desnudos: entonces cosieron hojas de higuera, y se hicieron delantales.  
+> <sup>8</sup> Y oyeron la voz de Jehová Dios que se paseaba en el huerto al aire del día: y escondióse el hombre y su mujer de la presencia de Jehová Dios entre los árboles del huerto.  
+> <sup>9</sup> Y llamó Jehová Dios al hombre, y le dijo: ¿Dónde estás tú?  
+> <sup>10</sup> Y él respondió: Oí tu voz en el huerto, y tuve miedo, porque estaba desnudo; y escondíme.  
+> <sup>11</sup> Y díjole: ¿Quién te enseñó que estabas desnudo? ¿Has comido del árbol de que yo te mandé no comieses?  
+> <sup>12</sup> Y el hombre respondió: La mujer que me diste por compañera me dió del árbol, y yo comí.  
+> <sup>13</sup> Entonces Jehová Dios dijo á la mujer: ¿Qué es lo que has hecho? Y dijo la mujer: La serpiente me engañó, y comí.  
+> <sup>14</sup> Y Jehová Dios dijo á la serpiente: Por cuanto esto hiciste, maldita serás entre todas las bestias y entre todos los animales del campo; sobre tu pecho andarás, y polvo comerás todos los días de tu vida:  
+> <sup>15</sup> Y enemistad pondré entre ti y la mujer, y entre tu simiente y la simiente suya; ésta te herirá en la cabeza, y tú le herirás en el calcañar.  
+> <sup>16</sup> A la mujer dijo: Multiplicaré en gran manera tus dolores y tus preñeces; con dolor parirás los hijos; y á tu marido será tu deseo, y él se enseñoreará de ti.  
+> <sup>17</sup> Y al hombre dijo: Por cuanto obedeciste á la voz de tu mujer, y comiste del árbol de que te mandé diciendo, No comerás de él; maldita será la tierra por amor de ti; con dolor comerás de ella todos los días de tu vida;  
+> <sup>18</sup> Espinos y cardos te producirá, y comerás hierba del campo;  
+> <sup>19</sup> En el sudor de tu rostro comerás el pan hasta que vuelvas á la tierra; porque de ella fuiste tomado: pues polvo eres, y al polvo serás tornado.  
+> <sup>20</sup> Y llamó el hombre el nombre de su mujer, Eva; por cuanto ella era madre de todos los vivientes.  
+> <sup>21</sup> Y Jehová Dios hizo al hombre y á su mujer túnicas de pieles, y vistiólos.  
+> <sup>22</sup> Y dijo Jehová Dios: He aquí el hombre es como uno de Nos sabiendo el bien y el mal: ahora, pues, porque no alargue su mano, y tome también del árbol de la vida, y coma, y viva para siempre:  
+> <sup>23</sup> Y sacólo Jehová del huerto de Edén, para que labrase la tierra de que fué tomado.  
+> <sup>24</sup> Echó, pues, fuera al hombre, y puso al oriente del huerto de Edén querubines, y una espada encendida que se revolvía á todos lados, para guardar el camino del árbol de la vida.  
+
+**Romanos 5:18-21**
+
+> <sup>18</sup> Así que, de la manera que por un delito vino la culpa á todos los hombres para condenación, así por una justicia vino la gracia á todos los hombres para justificación de vida.  
+> <sup>19</sup> Porque como por la desobediencia de un hombre los muchos fueron constituídos pecadores, así por la obediencia de uno los muchos serán constituídos justos.  
+> <sup>20</sup> La ley empero entró para que el pecado creciese; mas cuando el pecado creció, sobrepujó la gracia;  
+> <sup>21</sup> Para que, de la manera que el pecado reinó para muerte, así también la gracia reine por la justicia para vida eterna por Jesucristo Señor nuestro.  
+
+**1 Corintios 15:22**
+
+> <sup>22</sup> Porque así como en Adam todos mueren, así también en Cristo todos serán vivificados.  
+
+**Efesios 1:7**
+
+> <sup>7</sup> En el cual tenemos redención por su sangre, la remisión de pecados por las riquezas de su gracia,  
+
+**1 Corintios 1:30**
+
+> <sup>30</sup> Mas de él sois vosotros en Cristo Jesús, el cual nos ha sido hecho por Dios sabiduría, y justificación, y santificación, y redención:  
+
+**Marcos 10:45**
+
+> <sup>45</sup> Porque el Hijo del hombre tampoco vino para ser servido, mas para servir, y dar su vida en rescate por muchos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -481,6 +571,30 @@ Respuesta: Un mundo creado por Dios, dañado por la desobediencia y restaurado, 
 | Cierre | 10 min | Ticket: responde «¿Por qué el programa dice que creer en Dios incluye fe y racionalidad, y qué pide a quien defiende su fe?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Pedro 3:15; Romanos 1:18-20; Filipenses 1:7; Filipenses 1:16-18 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Pedro 3:15**
+
+> <sup>15</sup> Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:  
+
+**Romanos 1:18-20**
+
+> <sup>18</sup> Porque manifiesta es la ira de Dios del cielo contra toda impiedad é injusticia de los hombres, que detienen la verdad con injusticia:  
+> <sup>19</sup> Porque lo que de Dios se conoce, á ellos es manifiesto; porque Dios se lo manifestó.  
+> <sup>20</sup> Porque las cosas invisibles de él, su eterna potencia y divinidad, se echan de ver desde la creación del mundo, siendo entendidas por las cosas que son hechas; de modo que son inexcusables:  
+
+**Filipenses 1:7**
+
+> <sup>7</sup> Como me es justo sentir esto de todos vosotros, por cuanto os tengo en el corazón; y en mis prisiones, y en la defensa y confirmación del evangelio, sois todos vosotros compañeros de mi gracia.  
+
+**Filipenses 1:16-18**
+
+> <sup>16</sup> Los unos anuncian á Cristo por contención, no sinceramente, pensando añadir aflicción á mis prisiones;  
+> <sup>17</sup> Pero los otros por amor, sabiendo que soy puesto por la defensa del evangelio.  
+> <sup>18</sup> ¿Qué pues? Que no obstante, en todas maneras, ó por pretexto ó por verdad, es anunciado Cristo; y en esto me huelgo, y aun me holgaré.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -686,6 +800,31 @@ Respuesta: La forma es válida, pero la primera premisa es falsa, así que la co
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 2 Timoteo 4:3-4; Romanos 1:21-25; Salmos 14:1; Salmos 53:1 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**2 Timoteo 4:3-4**
+
+> <sup>3</sup> Porque vendrá tiempo cuando no sufrirán la sana doctrina; antes, teniendo comezón de oir, se amontonarán maestros conforme á sus concupiscencias,  
+> <sup>4</sup> Y apartarán de la verdad el oído, y se volverán á las fábulas.  
+
+**Romanos 1:21-25**
+
+> <sup>21</sup> Porque habiendo conocido á Dios, no le glorificaron como á Dios, ni dieron gracias; antes se desvanecieron en sus discursos, y el necio corazón de ellos fué entenebrecido.  
+> <sup>22</sup> Diciéndose ser sabios, se hicieron fatuos,  
+> <sup>23</sup> Y trocaron la gloria del Dios incorruptible en semejanza de imagen de hombre corruptible, y de aves, y de animales de cuatro pies, y de serpientes.  
+> <sup>24</sup> Por lo cual también Dios los entregó á inmundicia, en las concupiscencias de sus corazones, de suerte que contaminaron sus cuerpos entre sí mismos:  
+> <sup>25</sup> Los cuales mudaron la verdad de Dios en mentira, honrando y sirviendo á las criaturas antes que al Criador, el cual es bendito por los siglos. Amén.  
+
+**Salmos 14:1**
+
+> <sup>1</sup> Al Músico principal: Salmo de David. DIJO el necio en su corazón: No hay Dios. Corrompiéronse, hicieron obras abominables; no hay quien haga bien.  
+
+**Salmos 53:1**
+
+> <sup>1</sup> Al Músico principal: sobre Mahalath: Masquil de David. DIJO el necio en su corazón: No hay Dios. Corrompiéronse é hicieron abominable maldad: no hay quien haga bien.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -889,6 +1028,37 @@ Respuesta: Mezcla una enseñanza de fe con un juicio sobre el método de la cien
 | Cierre | 10 min | Ticket: responde «¿Cómo funcionan los tres argumentos clásicos y qué objeciones tiene cada uno?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Romanos 1:19-23; Génesis 1:1; Salmos 19:1-4; Hebreos 11:3; Apocalipsis 1:8 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Romanos 1:19-23**
+
+> <sup>19</sup> Porque lo que de Dios se conoce, á ellos es manifiesto; porque Dios se lo manifestó.  
+> <sup>20</sup> Porque las cosas invisibles de él, su eterna potencia y divinidad, se echan de ver desde la creación del mundo, siendo entendidas por las cosas que son hechas; de modo que son inexcusables:  
+> <sup>21</sup> Porque habiendo conocido á Dios, no le glorificaron como á Dios, ni dieron gracias; antes se desvanecieron en sus discursos, y el necio corazón de ellos fué entenebrecido.  
+> <sup>22</sup> Diciéndose ser sabios, se hicieron fatuos,  
+> <sup>23</sup> Y trocaron la gloria del Dios incorruptible en semejanza de imagen de hombre corruptible, y de aves, y de animales de cuatro pies, y de serpientes.  
+
+**Génesis 1:1**
+
+> <sup>1</sup> EN el principio crió Dios los cielos y la tierra.  
+
+**Salmos 19:1-4**
+
+> <sup>1</sup> Al Músico principal: Salmo de David. LOS cielos cuentan la gloria de Dios, y la expansión denuncia la obra de sus manos.  
+> <sup>2</sup> El un día emite palabra al otro día, y la una noche á la otra noche declara sabiduría.  
+> <sup>3</sup> No hay dicho, ni palabras, ni es oída su voz.  
+> <sup>4</sup> Por toda la tierra salió su hilo, y al cabo del mundo sus palabras. En ellos puso tabernáculo para el sol.  
+
+**Hebreos 11:3**
+
+> <sup>3</sup> Por la fe entendemos haber sido compuestos los siglos por la palabra de Dios, siendo hecho lo que se ve, de lo que no se veía.  
+
+**Apocalipsis 1:8**
+
+> <sup>8</sup> Yo soy el Alpha y la Omega, principio y fin, dice el Señor, que es y que era y que ha de venir, el Todopoderoso.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1094,6 +1264,81 @@ Respuesta: Cuestiona la premisa de que el universo comenzó a existir
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Juan 1:3; Génesis 1; Génesis 2; Colosenses 1:16-17 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 1:3**
+
+> <sup>3</sup> Todas las cosas por él fueron hechas; y sin él nada de lo que es hecho, fué hecho.  
+
+**Génesis 1**
+
+> <sup>1</sup> EN el principio crió Dios los cielos y la tierra.  
+> <sup>2</sup> Y la tierra estaba desordenada y vacía, y las tinieblas estaban sobre la haz del abismo, y el Espíritu de Dios se movía sobre la haz de las aguas.  
+> <sup>3</sup> Y dijo Dios: Sea la luz: y fué la luz.  
+> <sup>4</sup> Y vió Dios que la luz era buena: y apartó Dios la luz de las tinieblas.  
+> <sup>5</sup> Y llamó Dios á la luz Día, y á las tinieblas llamó Noche: y fué la tarde y la mañana un día.  
+> <sup>6</sup> Y dijo Dios: Haya expansión en medio de las aguas, y separe las aguas de las aguas.  
+> <sup>7</sup> E hizo Dios la expansión, y apartó las aguas que estaban debajo de la expansión, de las aguas que estaban sobre la expansión: y fué así.  
+> <sup>8</sup> Y llamó Dios á la expansión Cielos: y fué la tarde y la mañana el día segundo.  
+> <sup>9</sup> Y dijo Dios: Júntense las aguas que están debajo de los cielos en un lugar, y descúbrase la seca: y fué así.  
+> <sup>10</sup> Y llamó Dios á la seca Tierra, y á la reunión de las aguas llamó Mares: y vió Dios que era bueno.  
+> <sup>11</sup> Y dijo Dios: Produzca la tierra hierba verde, hierba que dé simiente; árbol de fruto que dé fruto según su género, que su simiente esté en él, sobre la tierra: y fué así.  
+> <sup>12</sup> Y produjo la tierra hierba verde, hierba que da simiente según su naturaleza, y árbol que da fruto, cuya simiente está en él, según su género: y vió Dios que era bueno.  
+> <sup>13</sup> Y fué la tarde y la mañana el día tercero.  
+> <sup>14</sup> Y dijo Dios: Sean lumbreras en la expansión de los cielos para apartar el día y la noche: y sean por señales, y para las estaciones, y para días y años;  
+> <sup>15</sup> Y sean por lumbreras en la expansión de los cielos para alumbrar sobre la tierra: y fué así.  
+> <sup>16</sup> E hizo Dios las dos grandes lumbreras; la lumbrera mayor para que señorease en el día, y la lumbrera menor para que señorease en la noche: hizo también las estrellas.  
+> <sup>17</sup> Y púsolas Dios en la expansión de los cielos, para alumbrar sobre la tierra,  
+> <sup>18</sup> Y para señorear en el día y en la noche, y para apartar la luz y las tinieblas: y vió Dios que era bueno.  
+> <sup>19</sup> Y fué la tarde y la mañana el día cuarto.  
+> <sup>20</sup> Y dijo Dios: Produzcan las aguas reptil de ánima viviente, y aves que vuelen sobre la tierra, en la abierta expansión de los cielos.  
+> <sup>21</sup> Y crió Dios las grandes ballenas, y toda cosa viva que anda arrastrando, que las aguas produjeron según su género, y toda ave alada según su especie: y vió Dios que era bueno.  
+> <sup>22</sup> Y Dios los bendijo diciendo: Fructificad y multiplicad, y henchid las aguas en los mares, y las aves se multipliquen en la tierra.  
+> <sup>23</sup> Y fué la tarde y la mañana el día quinto.  
+> <sup>24</sup> Y dijo Dios: Produzca la tierra seres vivientes según su género, bestias y serpientes y animales de la tierra según su especie: y fué así.  
+> <sup>25</sup> E hizo Dios animales de la tierra según su género, y ganado según su género, y todo animal que anda arrastrando sobre la tierra según su especie: y vió Dios que era bueno.  
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
+> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
+> <sup>30</sup> Y á toda bestia de la tierra, y á todas las aves de los cielos, y á todo lo que se mueve sobre la tierra, en que hay vida, toda hierba verde les será para comer: y fué así.  
+> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+
+**Génesis 2**
+
+> <sup>1</sup> Y FUERON acabados los cielos y la tierra, y todo su ornamento.  
+> <sup>2</sup> Y acabó Dios en el día séptimo su obra que hizo, y reposó el día séptimo de toda su obra que había hecho.  
+> <sup>3</sup> Y bendijo Dios al día séptimo, y santificólo, porque en él reposó de toda su obra que había Dios criado y hecho.  
+> <sup>4</sup> Estos son los orígenes de los cielos y de la tierra cuando fueron criados, el día que Jehová Dios hizo la tierra y los cielos,  
+> <sup>5</sup> Y toda planta del campo antes que fuese en la tierra, y toda hierba del campo antes que naciese: porque aun no había Jehová Dios hecho llover sobre la tierra, ni había hombre para que labrase la tierra;  
+> <sup>6</sup> Mas subía de la tierra un vapor, que regaba toda la faz de la tierra.  
+> <sup>7</sup> Formó, pues, Jehová Dios al hombre del polvo de la tierra, y alentó en su nariz soplo de vida; y fué el hombre en alma viviente.  
+> <sup>8</sup> Y había Jehová Dios plantado un huerto en Edén al oriente, y puso allí al hombre que había formado.  
+> <sup>9</sup> Y había Jehová Dios hecho nacer de la tierra todo árbol delicioso á la vista, y bueno para comer: también el árbol de vida en medio del huerto, y el árbol de ciencia del bien y del mal.  
+> <sup>10</sup> Y salía de Edén un río para regar el huerto, y de allí se repartía en cuatro ramales.  
+> <sup>11</sup> El nombre del uno era Pisón: éste es el que cerca toda la tierra de Havilah, donde hay oro:  
+> <sup>12</sup> Y el oro de aquella tierra es bueno: hay allí también bdelio y piedra cornerina.  
+> <sup>13</sup> El nombre del segundo río es Gihón: éste es el que rodea toda la tierra de Etiopía.  
+> <sup>14</sup> Y el nombre del tercer río es Hiddekel: éste es el que va delante de Asiria. Y el cuarto río es el Eufrates.  
+> <sup>15</sup> Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.  
+> <sup>16</sup> Y mandó Jehová Dios al hombre, diciendo: De todo árbol del huerto comerás;  
+> <sup>17</sup> Mas del árbol de ciencia del bien y del mal no comerás de él; porque el día que de él comieres, morirás.  
+> <sup>18</sup> Y dijo Jehová Dios: No es bueno que el hombre esté solo; haréle ayuda idónea para él.  
+> <sup>19</sup> Formó, pues, Jehová Dios de la tierra toda bestia del campo, y toda ave de los cielos, y trájolas á Adam, para que viese cómo les había de llamar; y todo lo que Adam llamó á los animales vivientes, ese es su nombre.  
+> <sup>20</sup> Y puso Adam nombres á toda bestia y ave de los cielos y á todo animal del campo: mas para Adam no halló ayuda que estuviese idónea para él.  
+> <sup>21</sup> Y Jehová Dios hizo caer sueño sobre Adam, y se quedó dormido: entonces tomó una de sus costillas, y cerró la carne en su lugar;  
+> <sup>22</sup> Y de la costilla que Jehová Dios tomó del hombre, hizo una mujer, y trájola al hombre.  
+> <sup>23</sup> Y dijo Adam: Esto es ahora hueso de mis huesos, y carne de mi carne: ésta será llamada Varona, porque del varón fué tomada.  
+> <sup>24</sup> Por tanto, dejará el hombre á su padre y á su madre, y allegarse ha á su mujer, y serán una sola carne.  
+> <sup>25</sup> Y estaban ambos desnudos, Adam y su mujer, y no se avergonzaban.  
+
+**Colosenses 1:16-17**
+
+> <sup>16</sup> Porque por él fueron criadas todas las cosas que están en los cielos, y que están en la tierra, visibles é invisibles; sean tronos, sean dominios, sean principados, sean potestades; todo fué criado por él y para él.  
+> <sup>17</sup> Y él es antes de todas las cosas, y por él todas las cosas subsisten:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -1297,6 +1542,42 @@ Respuesta: La cuarta se apoya en la autoridad de los textos, así que sirve sobr
 | Cierre | 10 min | Ticket: responde «¿Qué atributos de Dios se deducen de la creación según el programa y cómo se llega a cada uno?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Efesios 1:19; Job 42:1-2; Salmos 147:5; Hebreos 4:13; Salmos 46:1; Isaías 57:15; Salmos 139:7-10 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Efesios 1:19**
+
+> <sup>19</sup> Y cuál aquella supereminente grandeza de su poder para con nosotros los que creemos, por la operación de la potencia de su fortaleza,  
+
+**Job 42:1-2**
+
+> <sup>1</sup> Y RESPONDIÓ Job á Jehová, y dijo:  
+> <sup>2</sup> Yo conozco que todo lo puedes, y que no hay pensamiento que se esconda de ti.  
+
+**Salmos 147:5**
+
+> <sup>5</sup> Grande es el Señor nuestro, y de mucha potencia; y de su entendimiento no hay número.  
+
+**Hebreos 4:13**
+
+> <sup>13</sup> Y no hay cosa criada que no sea manifiesta en su presencia; antes todas las cosas están desnudas y abiertas á los ojos de aquel á quien tenemos que dar cuenta.  
+
+**Salmos 46:1**
+
+> <sup>1</sup> Al Músico principal: de los hijos de Coré: Salmo sobre Alamoth. DIOS es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones.  
+
+**Isaías 57:15**
+
+> <sup>15</sup> Porque así dijo el Alto y Sublime, el que habita la eternidad, y cuyo nombre es el Santo: Yo habito en la altura y la santidad, y con el quebrantado y humilde de espíritu, para hacer vivir el espíritu de los humildes, y para vivificar el corazón de los quebrantados.  
+
+**Salmos 139:7-10**
+
+> <sup>7</sup> ¿Adónde me iré de tu espíritu? ¿y adónde huiré de tu presencia?  
+> <sup>8</sup> Si subiere á los cielos, allí estás tú: y si en abismo hiciere mi estrado, he aquí allí tú estás.  
+> <sup>9</sup> Si tomare las alas del alba, y habitare en el extremo de la mar,  
+> <sup>10</sup> Aun allí me guiará tu mano, y me asirá tu diestra.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1502,6 +1783,26 @@ Respuesta: Es una inferencia, una lectura de la tradición y no una deducción l
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Deuteronomio 10:14; Salmos 47:2; Proverbios 21:2; Romanos 2:6 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Deuteronomio 10:14**
+
+> <sup>14</sup> He aquí, de Jehová tu Dios son los cielos, y los cielos de los cielos: la tierra, y todas las cosas que hay en ella.  
+
+**Salmos 47:2**
+
+> <sup>2</sup> Porque Jehová el Altísimo es terrible; Rey grande sobre toda la tierra.  
+
+**Proverbios 21:2**
+
+> <sup>2</sup> Todo camino del hombre es recto en su opinión: mas Jehová pesa los corazones.  
+
+**Romanos 2:6**
+
+> <sup>6</sup> El cual pagará á cada uno conforme á sus obras:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -1706,6 +2007,51 @@ Respuesta: No: el patio pudo mojarse por otra causa
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Salmos 19:1-4; Romanos 1:19-20; Juan 1:1-14; Hebreos 1:1-3; Filipenses 2:6-8 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmos 19:1-4**
+
+> <sup>1</sup> Al Músico principal: Salmo de David. LOS cielos cuentan la gloria de Dios, y la expansión denuncia la obra de sus manos.  
+> <sup>2</sup> El un día emite palabra al otro día, y la una noche á la otra noche declara sabiduría.  
+> <sup>3</sup> No hay dicho, ni palabras, ni es oída su voz.  
+> <sup>4</sup> Por toda la tierra salió su hilo, y al cabo del mundo sus palabras. En ellos puso tabernáculo para el sol.  
+
+**Romanos 1:19-20**
+
+> <sup>19</sup> Porque lo que de Dios se conoce, á ellos es manifiesto; porque Dios se lo manifestó.  
+> <sup>20</sup> Porque las cosas invisibles de él, su eterna potencia y divinidad, se echan de ver desde la creación del mundo, siendo entendidas por las cosas que son hechas; de modo que son inexcusables:  
+
+**Juan 1:1-14**
+
+> <sup>1</sup> EN el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios.  
+> <sup>2</sup> Este era en el principio con Dios.  
+> <sup>3</sup> Todas las cosas por él fueron hechas; y sin él nada de lo que es hecho, fué hecho.  
+> <sup>4</sup> En él estaba la vida, y la vida era la luz de los hombres.  
+> <sup>5</sup> Y la luz en las tinieblas resplandece; mas las tinieblas no la comprendieron.  
+> <sup>6</sup> Fué un hombre enviado de Dios, el cual se llamaba Juan.  
+> <sup>7</sup> Este vino por testimonio, para que diese testimonio de la luz, para que todos creyesen por él.  
+> <sup>8</sup> No era él la luz, sino para que diese testimonio de la luz.  
+> <sup>9</sup> Aquél era la luz verdadera, que alumbra á todo hombre que viene á este mundo.  
+> <sup>10</sup> En el mundo estaba, y el mundo fué hecho por él; y el mundo no le conoció.  
+> <sup>11</sup> A lo suyo vino, y los suyos no le recibieron.  
+> <sup>12</sup> Mas á todos los que le recibieron, dióles potestad de ser hechos hijos de Dios, á los que creen en su nombre:  
+> <sup>13</sup> Los cuales no son engendrados de sangre, ni de voluntad de carne, ni de voluntad de varón, mas de Dios.  
+> <sup>14</sup> Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.  
+
+**Hebreos 1:1-3**
+
+> <sup>1</sup> DIOS, habiendo hablado muchas veces y en muchas maneras en otro tiempo á los padres por los profetas,  
+> <sup>2</sup> En estos postreros días nos ha hablado por el Hijo, al cual constituyó heredero de todo, por el cual asimismo hizo el universo:  
+> <sup>3</sup> El cual siendo el resplandor de su gloria, y la misma imagen de su sustancia, y sustentando todas las cosas con la palabra de su potencia, habiendo hecho la purgación de nuestros pecados por sí mismo, se sentó á la diestra de la Majestad en las alturas,  
+
+**Filipenses 2:6-8**
+
+> <sup>6</sup> El cual, siendo en forma de Dios, no tuvo por usurpación ser igual á Dios:  
+> <sup>7</sup> Sin embargo, se anonadó á sí mismo, tomando forma de siervo, hecho semejante á los hombres;  
+> <sup>8</sup> Y hallado en la condición como hombre, se humilló á sí mismo, hecho obediente hasta la muerte, y muerte de cruz.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -1909,6 +2255,36 @@ Respuesta: Mirar los cuadros es la revelación general y que él hable de sí es
 | Cierre | 10 min | Ticket: responde «¿Qué quiere decir el programa con «relación personal con Dios» y qué diferencia hay entre conocer sobre alguien y conocerlo?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Juan 14:15-17; Proverbios 9:10; 2 Pedro 1:3-11; Juan 17:3 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 14:15-17**
+
+> <sup>15</sup> Si me amáis, guardad mis mandamientos;  
+> <sup>16</sup> Y yo rogaré al Padre, y os dará otro Consolador, para que esté con vosotros para siempre:  
+> <sup>17</sup> Al Espíritu de verdad, al cual el mundo no puede recibir, porque no le ve, ni le conoce: mas vosotros le conocéis; porque está con vosotros, y será en vosotros.  
+
+**Proverbios 9:10**
+
+> <sup>10</sup> El temor de Jehová es el principio de la sabiduría; y la ciencia de los santos es inteligencia.  
+
+**2 Pedro 1:3-11**
+
+> <sup>3</sup> Como todas las cosas que pertenecen á la vida y á la piedad nos sean dadas de su divina potencia, por el conocimiento de aquel que nos ha llamado por su gloria y virtud:  
+> <sup>4</sup> Por las cuales nos son dadas preciosas y grandísimas promesas, para que por ellas fueseis hechos participantes de la naturaleza divina, habiendo huído de la corrupción que está en el mundo por concupiscencia.  
+> <sup>5</sup> Vosotros también, poniendo toda diligencia por esto mismo, mostrad en vuestra fe virtud, y en la virtud ciencia;  
+> <sup>6</sup> Y en la ciencia templanza, y en la templanza paciencia, y en la paciencia temor de Dios;  
+> <sup>7</sup> Y en el temor de Dios, amor fraternal, y en el amor fraternal caridad.  
+> <sup>8</sup> Porque si en vosotros hay estas cosas, y abundan, no os dejarán estar ociosos, ni estériles en el conocimiento de nuestro Señor Jesucristo.  
+> <sup>9</sup> Mas el que no tiene estas cosas, es ciego, y tiene la vista muy corta, habiendo olvidado la purificación de sus antiguos pecados.  
+> <sup>10</sup> Por lo cual, hermanos, procurad tanto más de hacer firme vuestra vocación y elección; porque haciendo estas cosas, no caeréis jamás.  
+> <sup>11</sup> Porque de esta manera os será abundantemente administrada la entrada en el reino eterno de nuestro Señor y Salvador Jesucristo.  
+
+**Juan 17:3**
+
+> <sup>3</sup> Esta empero es la vida eterna: que te conozcan el solo Dios verdadero, y á Jesucristo, al cual has enviado.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

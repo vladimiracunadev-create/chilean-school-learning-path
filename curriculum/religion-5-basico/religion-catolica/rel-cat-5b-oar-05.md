@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -64,6 +64,20 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué ideas de felicidad duran poco y cuáles ayudan a otros?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «¿Qué nos hace felices?»; el docente narra Mateo 5,1-2; Mateo 5,11-12 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 5:1-2**
+
+> <sup>1</sup> Y VIENDO las gentes, subió al monte; y sentándose, se llegaron á él sus discípulos.  
+> <sup>2</sup> Y abriendo su boca, les enseñaba, diciendo:  
+
+**Mateo 5:11-12**
+
+> <sup>11</sup> Bienaventurados sois cuando os vituperaren y os persiguieren, y dijeren de vosotros todo mal por mi causa, mintiendo.  
+> <sup>12</sup> Gozaos y alegraos; porque vuestra merced es grande en los cielos: que así persiguieron á los profetas que fueron antes de vosotros.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -268,6 +282,23 @@ Respuesta: Sube a un monte y se sienta, y sus discípulos se acercan
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Las bienaventuranzas: felices según Jesús»; el docente narra Mateo 5,3-12 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 5:3-12**
+
+> <sup>3</sup> Bienaventurados los pobres en espíritu: porque de ellos es el reino de los cielos.  
+> <sup>4</sup> Bienaventurados los que lloran: porque ellos recibirán consolación.  
+> <sup>5</sup> Bienaventurados los mansos: porque ellos recibirán la tierra por heredad.  
+> <sup>6</sup> Bienaventurados los que tienen hambre y sed de justicia: porque ellos serán hartos.  
+> <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
+> <sup>8</sup> Bienaventurados los de limpio corazón: porque ellos verán á Dios.  
+> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
+> <sup>10</sup> Bienaventurados los que padecen persecución por causa de la justicia: porque de ellos es el reino de los cielos.  
+> <sup>11</sup> Bienaventurados sois cuando os vituperaren y os persiguieren, y dijeren de vosotros todo mal por mi causa, mintiendo.  
+> <sup>12</sup> Gozaos y alegraos; porque vuestra merced es grande en los cielos: que así persiguieron á los profetas que fueron antes de vosotros.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, una hoja y, si quieres, lápices de colores. No necesitas comprar nada.
@@ -470,6 +501,20 @@ Respuesta: Recuerda a los compasivos, a quienes se promete recibir compasión
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Misericordia, mansedumbre y paz». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Misericordia, mansedumbre y paz»; el docente narra Mateo 5,3-9 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 5:3-9**
+
+> <sup>3</sup> Bienaventurados los pobres en espíritu: porque de ellos es el reino de los cielos.  
+> <sup>4</sup> Bienaventurados los que lloran: porque ellos recibirán consolación.  
+> <sup>5</sup> Bienaventurados los mansos: porque ellos recibirán la tierra por heredad.  
+> <sup>6</sup> Bienaventurados los que tienen hambre y sed de justicia: porque ellos serán hartos.  
+> <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
+> <sup>8</sup> Bienaventurados los de limpio corazón: porque ellos verán á Dios.  
+> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -674,6 +719,22 @@ Respuesta: Sí, pone un límite sin violencia y pide apoyo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La oración de Jesús y la vida diaria»; el docente narra Mateo 6,7-15 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 6:7-15**
+
+> <sup>7</sup> Y orando, no seáis prolijos, como los Gentiles; que piensan que por su parlería serán oídos.  
+> <sup>8</sup> No os hagáis, pues, semejantes á ellos; porque vuestro Padre sabe de qué cosas tenéis necesidad, antes que vosotros le pidáis.  
+> <sup>9</sup> Vosotros pues, oraréis así: Padre nuestro que estás en los cielos, santificado sea tu nombre.  
+> <sup>10</sup> Venga tu reino. Sea hecha tu voluntad, como en el cielo, así también en la tierra.  
+> <sup>11</sup> Danos hoy nuestro pan cotidiano.  
+> <sup>12</sup> Y perdónanos nuestras deudas, como también nosotros perdonamos á nuestros deudores.  
+> <sup>13</sup> Y no nos metas en tentación, mas líbranos del mal: porque tuyo es el reino, y el poder, y la gloria, por todos los siglos. Amén.  
+> <sup>14</sup> Porque si perdonareis á los hombres sus ofensas, os perdonará también á vosotros vuestro Padre celestial.  
+> <sup>15</sup> Mas si no perdonareis á los hombres sus ofensas, tampoco vuestro Padre os perdonará vuestras ofensas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, una hoja y, si quieres, lápices de colores. No necesitas comprar nada.
@@ -877,6 +938,18 @@ Respuesta: No; es un consejo que Jesús da según Mateo antes de proponer la ora
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Mirarse antes de criticar»; el docente narra Mateo 7,1-5 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 7:1-5**
+
+> <sup>1</sup> NO juzguéis, para que no seáis juzgados.  
+> <sup>2</sup> Porque con el juicio con que juzgáis, seréis juzgados; y con la medida con que medís, os volverán á medir.  
+> <sup>3</sup> Y ¿por qué miras la mota que está en el ojo de tu hermano, y no echas de ver la viga que está en tu ojo?  
+> <sup>4</sup> O ¿cómo dirás á tu hermano: Espera, echaré de tu ojo la mota, y he aquí la viga en tu ojo?  
+> <sup>5</sup> ¡Hipócrita! echa primero la viga de tu ojo, y entonces mirarás en echar la mota del ojo de tu hermano.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, una hoja y, si quieres, lápices de colores. No necesitas comprar nada.
@@ -1079,6 +1152,30 @@ Respuesta: «Yo también he gritado; bajemos la voz los dos»
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos el Sermón de la Montaña» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos el Sermón de la Montaña»; el docente narra Mateo 5,3-12; Mateo 7,24-27 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 5:3-12**
+
+> <sup>3</sup> Bienaventurados los pobres en espíritu: porque de ellos es el reino de los cielos.  
+> <sup>4</sup> Bienaventurados los que lloran: porque ellos recibirán consolación.  
+> <sup>5</sup> Bienaventurados los mansos: porque ellos recibirán la tierra por heredad.  
+> <sup>6</sup> Bienaventurados los que tienen hambre y sed de justicia: porque ellos serán hartos.  
+> <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
+> <sup>8</sup> Bienaventurados los de limpio corazón: porque ellos verán á Dios.  
+> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
+> <sup>10</sup> Bienaventurados los que padecen persecución por causa de la justicia: porque de ellos es el reino de los cielos.  
+> <sup>11</sup> Bienaventurados sois cuando os vituperaren y os persiguieren, y dijeren de vosotros todo mal por mi causa, mintiendo.  
+> <sup>12</sup> Gozaos y alegraos; porque vuestra merced es grande en los cielos: que así persiguieron á los profetas que fueron antes de vosotros.  
+
+**Mateo 7:24-27**
+
+> <sup>24</sup> Cualquiera, pues, que me oye estas palabras, y las hace, le compararé á un hombre prudente, que edificó su casa sobre la peña;  
+> <sup>25</sup> Y descendió lluvia, y vinieron ríos, y soplaron vientos, y combatieron aquella casa; y no cayó: porque estaba fundada sobre la peña.  
+> <sup>26</sup> Y cualquiera que me oye estas palabras, y no las hace, le compararé á un hombre insensato, que edificó su casa sobre la arena;  
+> <sup>27</sup> Y descendió lluvia, y vinieron ríos, y soplaron vientos, é hicieron ímpetu en aquella casa; y cayó, y fué grande su ruina.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

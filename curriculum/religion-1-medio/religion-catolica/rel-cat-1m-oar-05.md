@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -64,6 +64,17 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Cuándo una convicción se nota en la vida y cuándo queda en palabras?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Santiago 2,14-17 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Santiago 2:14-17**
+
+> <sup>14</sup> Hermanos míos, ¿qué aprovechará si alguno dice que tiene fe, y no tiene obras? ¿Podrá la fe salvarle?  
+> <sup>15</sup> Y si el hermano ó la hermana están desnudos, y tienen necesidad del mantenimiento de cada día,  
+> <sup>16</sup> Y alguno de vosotros les dice: Id en paz, calentaos y hartaos; pero no les diereis las cosas que son necesarias para el cuerpo: ¿qué aprovechará?  
+> <sup>17</sup> Así también la fe, si no tuviere obras, es muerta en sí misma.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -269,6 +280,25 @@ Respuesta: Entregarle los apuntes y acordar un momento para revisar lo pendiente
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 5,1-12 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 5:1-12**
+
+> <sup>1</sup> Y VIENDO las gentes, subió al monte; y sentándose, se llegaron á él sus discípulos.  
+> <sup>2</sup> Y abriendo su boca, les enseñaba, diciendo:  
+> <sup>3</sup> Bienaventurados los pobres en espíritu: porque de ellos es el reino de los cielos.  
+> <sup>4</sup> Bienaventurados los que lloran: porque ellos recibirán consolación.  
+> <sup>5</sup> Bienaventurados los mansos: porque ellos recibirán la tierra por heredad.  
+> <sup>6</sup> Bienaventurados los que tienen hambre y sed de justicia: porque ellos serán hartos.  
+> <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
+> <sup>8</sup> Bienaventurados los de limpio corazón: porque ellos verán á Dios.  
+> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
+> <sup>10</sup> Bienaventurados los que padecen persecución por causa de la justicia: porque de ellos es el reino de los cielos.  
+> <sup>11</sup> Bienaventurados sois cuando os vituperaren y os persiguieren, y dijeren de vosotros todo mal por mi causa, mintiendo.  
+> <sup>12</sup> Gozaos y alegraos; porque vuestra merced es grande en los cielos: que así persiguieron á los profetas que fueron antes de vosotros.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas internet ni comprar nada: los casos y las ideas de cada referencia están escritos en la clase. Los personajes y situaciones son inventados. No tienes que contar creencias ni experiencias personales, y puedes argumentar desde la fe, sin ella o desde otra convicción.
@@ -472,6 +502,20 @@ Respuesta: No es fiel: el relato promete algo a los perseguidos, pero la clase n
 | Cierre | 10 min | Ticket: define con sus palabras un término trabajado en «Pobreza de espíritu, mansedumbre y misericordia» y da un contraejemplo. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 5,3-9; Gaudete et exsultate 63-64 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 5:3-9**
+
+> <sup>3</sup> Bienaventurados los pobres en espíritu: porque de ellos es el reino de los cielos.  
+> <sup>4</sup> Bienaventurados los que lloran: porque ellos recibirán consolación.  
+> <sup>5</sup> Bienaventurados los mansos: porque ellos recibirán la tierra por heredad.  
+> <sup>6</sup> Bienaventurados los que tienen hambre y sed de justicia: porque ellos serán hartos.  
+> <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
+> <sup>8</sup> Bienaventurados los de limpio corazón: porque ellos verán á Dios.  
+> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -677,6 +721,18 @@ Respuesta: Un rasgo de pobreza de espíritu: reconoce límites y se abre a otras
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 5,6; Mateo 5,9 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 5:6**
+
+> <sup>6</sup> Bienaventurados los que tienen hambre y sed de justicia: porque ellos serán hartos.  
+
+**Mateo 5:9**
+
+> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas internet ni comprar nada: los casos y las ideas de cada referencia están escritos en la clase. Los personajes y situaciones son inventados. No tienes que contar creencias ni experiencias personales, ni rezar, y puedes argumentar desde la fe, sin ella o desde otra convicción.
@@ -881,6 +937,14 @@ Respuesta: Una carta respetuosa, revisada por la profesora, que pida soluciones 
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 5,7; Gaudete et exsultate 80 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 5:7**
+
+> <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas internet ni comprar nada: los casos y las ideas de cada referencia están escritos en la clase. Los personajes y situaciones son inventados. No tienes que contar creencias ni experiencias personales, ni rezar, y puedes argumentar desde la fe, sin ella o desde otra convicción.
@@ -1084,6 +1148,32 @@ Respuesta: Se puede afirmar que ayudó a ese vecino, no que sea la más generosa
 | Cierre | 10 min | Ticket: explica una idea de «Cierre: actualizar las bienaventuranzas» con su fuente y marca cómo la domina (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 5,1-12; Santiago 2,14-17 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 5:1-12**
+
+> <sup>1</sup> Y VIENDO las gentes, subió al monte; y sentándose, se llegaron á él sus discípulos.  
+> <sup>2</sup> Y abriendo su boca, les enseñaba, diciendo:  
+> <sup>3</sup> Bienaventurados los pobres en espíritu: porque de ellos es el reino de los cielos.  
+> <sup>4</sup> Bienaventurados los que lloran: porque ellos recibirán consolación.  
+> <sup>5</sup> Bienaventurados los mansos: porque ellos recibirán la tierra por heredad.  
+> <sup>6</sup> Bienaventurados los que tienen hambre y sed de justicia: porque ellos serán hartos.  
+> <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
+> <sup>8</sup> Bienaventurados los de limpio corazón: porque ellos verán á Dios.  
+> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
+> <sup>10</sup> Bienaventurados los que padecen persecución por causa de la justicia: porque de ellos es el reino de los cielos.  
+> <sup>11</sup> Bienaventurados sois cuando os vituperaren y os persiguieren, y dijeren de vosotros todo mal por mi causa, mintiendo.  
+> <sup>12</sup> Gozaos y alegraos; porque vuestra merced es grande en los cielos: que así persiguieron á los profetas que fueron antes de vosotros.  
+
+**Santiago 2:14-17**
+
+> <sup>14</sup> Hermanos míos, ¿qué aprovechará si alguno dice que tiene fe, y no tiene obras? ¿Podrá la fe salvarle?  
+> <sup>15</sup> Y si el hermano ó la hermana están desnudos, y tienen necesidad del mantenimiento de cada día,  
+> <sup>16</sup> Y alguno de vosotros les dice: Id en paz, calentaos y hartaos; pero no les diereis las cosas que son necesarias para el cuerpo: ¿qué aprovechará?  
+> <sup>17</sup> Así también la fe, si no tuviere obras, es muerta en sí misma.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

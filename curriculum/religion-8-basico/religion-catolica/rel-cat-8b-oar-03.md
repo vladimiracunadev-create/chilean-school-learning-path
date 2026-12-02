@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -64,6 +64,24 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué preguntas apuntan al sentido y en qué hechos cotidianos se nota la dimensión espiritual?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Las preguntas que nacen por dentro»; el docente narra Salmo 8,4-5 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Salmo 8**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Al Músico principal: sobre Gittith: Salmo de David. OH Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra, que has puesto tu gloria sobre los cielos!  
+> <sup>2</sup> De la boca de los chiquitos y de los que maman, fundaste la fortaleza, á causa de tus enemigos, para hacer cesar al enemigo, y al que se venga.  
+> <sup>3</sup> Cuando veo tus cielos, obra de tus dedos, la luna y las estrellas que tú formaste:  
+> <sup>4</sup> Digo: ¿Qué es el hombre, para que tengas de él memoria, y el hijo del hombre, que lo visites?  
+> <sup>5</sup> Pues le has hecho poco menor que los ángeles, y coronástelo de gloria y de lustre.  
+> <sup>6</sup> Hicístelo enseñorear de las obras de tus manos; todo lo pusiste debajo de sus pies:  
+> <sup>7</sup> Ovejas, y bueyes, todo ello; y asimismo las bestias del campo;  
+> <sup>8</sup> Las aves de los cielos, y los peces de la mar; todo cuanto pasa por los senderos de la mar.  
+> <sup>9</sup> Oh Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra!  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -271,6 +289,18 @@ Respuesta: El Salmo 8 expresa el asombro de quien reza y pregunta por el lugar d
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Elías y el susurro suave: aprender a escuchar»; el docente narra 1 Reyes 19,9-13 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Reyes 19:9-13**
+
+> <sup>9</sup> Y allí se metió en una cueva, donde tuvo la noche. Y fué á él palabra de Jehová, el cual le dijo: ¿Qué haces aquí, Elías?  
+> <sup>10</sup> Y él respondió: Sentido he un vivo celo por Jehová Dios de los ejércitos; porque los hijos de Israel han dejado tu alianza, han derribado tus altares, y han muerto á cuchillo tus profetas: y yo solo he quedado, y me buscan para quitarme la vida.  
+> <sup>11</sup> Y él le dijo: Sal fuera, y ponte en el monte delante de Jehová. Y he aquí Jehová que pasaba, y un grande y poderoso viento que rompía los montes, y quebraba las peñas delante de Jehová: mas Jehová no estaba en el viento. Y tras el viento un terremoto: mas Jehová no estaba en el terremoto.  
+> <sup>12</sup> Y tras el terremoto un fuego: mas Jehová no estaba en el fuego. Y tras el fuego un silbo apacible y delicado.  
+> <sup>13</sup> Y cuando lo oyó Elías, cubrió su rostro con su manto, y salió, y paróse á la puerta de la cueva. Y he aquí llegó una voz á él, diciendo: ¿Qué haces aquí, Elías?  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -476,6 +506,17 @@ Respuesta: Es una lectura de la tradición católica a partir del relato
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Interioridad, sentido y trascendencia». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Interioridad, sentido y trascendencia»; el docente narra Lucas 2,16-19 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 2:16-19**
+
+> <sup>16</sup> Y vinieron apriesa, y hallaron á María, y á José, y al niño acostado en el pesebre.  
+> <sup>17</sup> Y viéndolo, hicieron notorio lo que les había sido dicho del niño.  
+> <sup>18</sup> Y todos los que oyeron, se maravillaron de lo que los pastores les decían.  
+> <sup>19</sup> Mas María guardaba todas estas cosas, confiriéndolas en su corazón.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -683,6 +724,16 @@ Respuesta: María guarda los hechos y los medita con calma, además de lo que si
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Del corazón al trato con los demás»; el docente narra Lucas 6,43-45 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 6:43-45**
+
+> <sup>43</sup> Porque no es buen árbol el que da malos frutos; ni árbol malo el que da buen fruto.  
+> <sup>44</sup> Porque cada árbol por su fruto es conocido: que no cogen higos de los espinos, ni vendimian uvas de las zarzas.  
+> <sup>45</sup> El buen hombre del buen tesoro de su corazón saca bien; y el mal hombre del mal tesoro de su corazón saca mal; porque de la abundancia del corazón habla su boca.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -888,6 +939,23 @@ Respuesta: A sus palabras y obras: preguntar con respeto y pedir apoyo
 | Cierre | 10 min | Ticket: dibuja o dice un gesto de respeto que vio o practicó durante el diálogo sobre «Maestros espirituales: interioridad y servicio». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Maestros espirituales: interioridad y servicio»; el docente narra Mateo 6,6; Mateo 25,35-40 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 6:6**
+
+> <sup>6</sup> Mas tú, cuando oras, éntrate en tu cámara, y cerrada tu puerta, ora á tu Padre que está en secreto; y tu Padre que ve en secreto, te recompensará en público.  
+
+**Mateo 25:35-40**
+
+> <sup>35</sup> Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;  
+> <sup>36</sup> Desnudo, y me cubristeis; enfermo, y me visitasteis; estuve en la cárcel, y vinisteis á mí.  
+> <sup>37</sup> Entonces los justos le responderán, diciendo: Señor, ¿cuándo te vimos hambriento, y te sustentamos? ¿ó sediento, y te dimos de beber?  
+> <sup>38</sup> ¿Y cuándo te vimos huésped, y te recogimos? ¿ó desnudo, y te cubrimos?  
+> <sup>39</sup> ¿O cuándo te vimos enfermo, ó en la cárcel, y vinimos á ti?  
+> <sup>40</sup> Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1096,6 +1164,20 @@ Respuesta: Mateo 25,35-40, sobre atender y acoger a quien lo necesita
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos la dimensión espiritual y el encuentro» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos la dimensión espiritual y el encuentro»; el docente narra 1 Reyes 19,11-13; Lucas 6,45 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Reyes 19:11-13**
+
+> <sup>11</sup> Y él le dijo: Sal fuera, y ponte en el monte delante de Jehová. Y he aquí Jehová que pasaba, y un grande y poderoso viento que rompía los montes, y quebraba las peñas delante de Jehová: mas Jehová no estaba en el viento. Y tras el viento un terremoto: mas Jehová no estaba en el terremoto.  
+> <sup>12</sup> Y tras el terremoto un fuego: mas Jehová no estaba en el fuego. Y tras el fuego un silbo apacible y delicado.  
+> <sup>13</sup> Y cuando lo oyó Elías, cubrió su rostro con su manto, y salió, y paróse á la puerta de la cueva. Y he aquí llegó una voz á él, diciendo: ¿Qué haces aquí, Elías?  
+
+**Lucas 6:45**
+
+> <sup>45</sup> El buen hombre del buen tesoro de su corazón saca bien; y el mal hombre del mal tesoro de su corazón saca mal; porque de la abundancia del corazón habla su boca.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

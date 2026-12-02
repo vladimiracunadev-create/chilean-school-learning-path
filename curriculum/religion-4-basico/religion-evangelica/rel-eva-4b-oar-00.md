@@ -41,9 +41,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,6 +66,57 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué actitudes de rechazo y de cercanía aparecen en el relato?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La traición y la humillación de Jesús»; el docente narra Mateo 26:14-16; Mateo 26:47-56; Mateo 26:69-75; Mateo 27:27-31; Mateo 27:55-61 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 26:14-16**
+
+> <sup>14</sup> Entonces uno de los doce, que se llamaba Judas Iscariote, fué á los príncipes de los sacerdotes,  
+> <sup>15</sup> Y les dijo: ¿Qué me queréis dar, y yo os lo entregaré? Y ellos le señalaron treinta piezas de plata.  
+> <sup>16</sup> Y desde entonces buscaba oportunidad para entregarle.  
+
+**Mateo 26:47-56**
+
+> <sup>47</sup> Y hablando aún él, he aquí Judas, uno de los doce, vino, y con él mucha gente con espadas y con palos, de parte de los príncipes de los sacerdotes, y de los ancianos del pueblo.  
+> <sup>48</sup> Y el que le entregaba les había dado señal, diciendo: Al que yo besare, aquél es: prendedle.  
+> <sup>49</sup> Y luego que llegó á Jesús, dijo: Salve, Maestro. Y le besó.  
+> <sup>50</sup> Y Jesús le dijo: Amigo, ¿á qué vienes? Entonces llegaron, y echaron mano á Jesús, y le prendieron.  
+> <sup>51</sup> Y he aquí, uno de los que estaban con Jesús, extendiendo la mano, sacó su espada, é hiriendo á un siervo del pontífice, le quitó la oreja.  
+> <sup>52</sup> Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.  
+> <sup>53</sup> ¿Acaso piensas que no puedo ahora orar á mi Padre, y él me daría más de doce legiones de ángeles?  
+> <sup>54</sup> ¿Cómo, pues, se cumplirían las Escrituras, que así conviene que sea hecho?  
+> <sup>55</sup> En aquella hora dijo Jesús á las gentes: ¿Como á ladrón habéis salido con espadas y con palos á prenderme? Cada día me sentaba con vosotros enseñando en el templo, y no me prendisteis.  
+> <sup>56</sup> Mas todo esto se hace, para que se cumplan las Escrituras de los profetas. Entonces todos los discípulos huyeron, dejándole.  
+
+**Mateo 26:69-75**
+
+> <sup>69</sup> Y Pedro estaba sentado fuera en el patio: y se llegó á él una criada, diciendo: Y tú con Jesús el Galileo estabas.  
+> <sup>70</sup> Mas él negó delante de todos, diciendo: No sé lo que dices.  
+> <sup>71</sup> Y saliendo él á la puerta, le vió otra, y dijo á los que estaban allí: También éste estaba con Jesús Nazareno.  
+> <sup>72</sup> Y negó otra vez con juramento: No conozco al hombre.  
+> <sup>73</sup> Y un poco después llegaron los que estaban por allí, y dijeron á Pedro: Verdaderamente también tú eres de ellos, porque aun tu habla te hace manifiesto.  
+> <sup>74</sup> Entonces comenzó á hacer imprecaciones, y á jurar, diciendo: No conozco al hombre. Y el gallo cantó luego.  
+> <sup>75</sup> Y se acordó Pedro de las palabras de Jesús, que le dijo: Antes que cante el gallo, me negarás tres veces. Y saliéndose fuera, lloró amargamente.  
+
+**Mateo 27:27-31**
+
+> <sup>27</sup> Entonces los soldados del presidente llevaron á Jesús al pretorio, y juntaron á él toda la cuadrilla;  
+> <sup>28</sup> Y desnudándole, le echaron encima un manto de grana;  
+> <sup>29</sup> Y pusieron sobre su cabeza una corona tejida de espinas, y una caña en su mano derecha; é hincando la rodilla delante de él, le burlaban, diciendo: ¡Salve, Rey de los Judíos!  
+> <sup>30</sup> Y escupiendo en él, tomaron la caña, y le herían en la cabeza.  
+> <sup>31</sup> Y después que le hubieron escarnecido, le desnudaron el manto, y le vistieron de sus vestidos, y le llevaron para crucificarle.  
+
+**Mateo 27:55-61**
+
+> <sup>55</sup> Y estaban allí muchas mujeres mirando de lejos, las cuales habían seguido de Galilea á Jesús, sirviéndole:  
+> <sup>56</sup> Entre las cuales estaban María Magdalena, y María la madre de Jacobo y de José, y la madre de los hijos de Zebedeo.  
+> <sup>57</sup> Y como fué la tarde del día, vino un hombre rico de Arimatea, llamado José, el cual también había sido discípulo de Jesús.  
+> <sup>58</sup> Este llegó á Pilato, y pidió el cuerpo de Jesús: entonces Pilato mandó que se le diese el cuerpo.  
+> <sup>59</sup> Y tomando José el cuerpo, lo envolvió en una sábana limpia,  
+> <sup>60</sup> Y lo puso en su sepulcro nuevo, que había labrado en la peña: y revuelta una grande piedra á la puerta del sepulcro, se fué.  
+> <sup>61</sup> Y estaban allí María Magdalena, y la otra María, sentadas delante del sepulcro.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -271,6 +322,38 @@ Respuesta: En Mateo 26:69-75
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El sentido de la muerte de Jesús»; el docente narra Marcos 15:21-41; Hebreos 10:10 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Marcos 15:21-41**
+
+> <sup>21</sup> Y cargaron á uno que pasaba, Simón Cireneo, padre de Alejandro y de Rufo, que venía del campo, para que llevase su cruz.  
+> <sup>22</sup> Y le llevan al lugar de Gólgotha, que declarado quiere decir: Lugar de la Calavera.  
+> <sup>23</sup> Y le dieron á beber vino mezclado con mirra; mas él no lo tomó.  
+> <sup>24</sup> Y cuando le hubieron crucificado, repartieron sus vestidos, echando suertes sobre ellos, qué llevaría cada uno.  
+> <sup>25</sup> Y era la hora de las tres cuando le crucificaron.  
+> <sup>26</sup> Y el título escrito de su causa era: EL REY DE LOS JUDIOS.  
+> <sup>27</sup> Y crucificaron con él dos ladrones, uno á su derecha, y el otro á su izquierda.  
+> <sup>28</sup> Y se cumplió la Escritura, que dice: Y con los inicuos fué contado.  
+> <sup>29</sup> Y los que pasaban le denostaban, meneando sus cabezas, y diciendo: ¡Ah! tú que derribas el templo de Dios, y en tres días lo edificas,  
+> <sup>30</sup> Sálvate á ti mismo, y desciende de la cruz.  
+> <sup>31</sup> Y de esta manera también los príncipes de los sacerdotes escarneciendo, decían unos á otros, con los escribas: A otros salvó, á sí mismo no se puede salvar.  
+> <sup>32</sup> El Cristo, Rey de Israel, descienda ahora de la cruz, para que veamos y creamos. También los que estaban crucificados con él le denostaban.  
+> <sup>33</sup> Y cuando vino la hora de sexta, fueron hechas tinieblas sobre toda la tierra hasta la hora de nona.  
+> <sup>34</sup> Y á la hora de nona, exclamó Jesús á gran voz, diciendo: Eloi, Eloi, ¿lama sabachthani? que declarado, quiere decir: Dios mío, Dios mío, ¿por qué me has desamparado?  
+> <sup>35</sup> Y oyéndole unos de los que estaban allí, decían: He aquí, llama á Elías.  
+> <sup>36</sup> Y corrió uno, y empapando una esponja en vinagre, y poniéndola en una caña, le dió á beber, diciendo: Dejad, veamos si vendrá Elías á quitarle.  
+> <sup>37</sup> Mas Jesús, dando una grande voz, espiró.  
+> <sup>38</sup> Entonces el velo del templo se rasgó en dos, de alto á bajo.  
+> <sup>39</sup> Y el centurión que estaba delante de él, viendo que había espirado así clamando, dijo: Verdaderamente este hombre era el Hijo de Dios.  
+> <sup>40</sup> Y también estaban algunas mujeres mirando de lejos; entre las cuales estaba María Magdalena, y María la madre de Jacobo el menor y de José, y Salomé;  
+> <sup>41</sup> Las cuales, estando aún él en Galilea, le habían seguido, y le servían; y otras muchas que juntamente con él habían subido á Jerusalem.  
+
+**Hebreos 10:10**
+
+> <sup>10</sup> En la cual voluntad somos santificados por la ofrenda del cuerpo de Jesucristo hecha una sola vez.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Si tienes una Biblia, úsala para ubicar las citas. No necesitas comprar nada.
@@ -474,6 +557,37 @@ Respuesta: Un jefe de soldados romanos
 | Cierre | 10 min | Ticket: responde «¿Qué ocurrió primero y qué ocurrió después según estos textos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús muestra su poder al resucitar»; el docente narra Marcos 16:1-15; 1 Corintios 15:3-8 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Marcos 16:1-15**
+
+> <sup>1</sup> Y COMO pasó el sábado, María Magdalena, y María madre de Jacobo, y Salomé, compraron drogas aromáticas, para venir á ungirle.  
+> <sup>2</sup> Y muy de mañana, el primer día de la semana, vienen al sepulcro, ya salido el sol.  
+> <sup>3</sup> Y decían entre sí: ¿Quién nos revolverá la piedra de la puerta del sepulcro?  
+> <sup>4</sup> Y como miraron, ven la piedra revuelta; que era muy grande.  
+> <sup>5</sup> Y entradas en el sepulcro, vieron un mancebo sentado al lado derecho, cubierto de una larga ropa blanca; y se espantaron.  
+> <sup>6</sup> Mas él les dice: No os asustéis: buscáis á Jesús Nazareno, el que fué crucificado; resucitado há, no está aquí; he aquí el lugar en donde le pusieron.  
+> <sup>7</sup> Mas id, decid á sus discípulos y á Pedro, que él va antes que vosotros á Galilea: allí le veréis, como os dijo.  
+> <sup>8</sup> Y ellas se fueron huyendo del sepulcro; porque las había tomado temblor y espanto; ni decían nada á nadie, porque tenían miedo.  
+> <sup>9</sup> Mas como Jesús resucitó por la mañana, el primer día de la semana, apareció primeramente á María Magdalena, de la cual había echado siete demonios.  
+> <sup>10</sup> Yendo ella, lo hizo saber á los que habían estado con él, que estaban tristes y llorando.  
+> <sup>11</sup> Y ellos como oyeron que vivía, y que había sido visto de ella, no lo creyeron.  
+> <sup>12</sup> Mas después apareció en otra forma á dos de ellos que iban caminando, yendo al campo.  
+> <sup>13</sup> Y ellos fueron, y lo hicieron saber á los otros; y ni aun á ellos creyeron.  
+> <sup>14</sup> Finalmente se apareció á los once mismos, estando sentados á la mesa, y censuróles su incredulidad y dureza de corazón, que no hubiesen creído á los que le habían visto resucitado.  
+> <sup>15</sup> Y les dijo: Id por todo el mundo; predicad el evangelio á toda criatura.  
+
+**1 Corintios 15:3-8**
+
+> <sup>3</sup> Porque primeramente os he enseñado lo que asimismo recibí: Que Cristo fué muerto por nuestros pecados, conforme á las Escrituras;  
+> <sup>4</sup> Y que fué sepultado, y que resucitó al tercer día, conforme á las Escrituras;  
+> <sup>5</sup> Y que apareció á Cefas, y después á los doce.  
+> <sup>6</sup> Después apareció á más de quinientos hermanos juntos; de los cuales muchos viven aún, y otros son muertos.  
+> <sup>7</sup> Después apareció á Jacobo; después á todos los apóstoles.  
+> <sup>8</sup> Y el postrero de todos, como á un abortivo, me apareció á mí.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

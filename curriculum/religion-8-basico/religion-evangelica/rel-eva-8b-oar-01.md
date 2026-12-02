@@ -43,9 +43,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,32 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué afirma esta tradición sobre el poder y el amor del Creador?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Introducción: el Todopoderoso que crea por amor»; el docente narra Génesis 1:1-3; Salmo 19:1-4; Romanos 5:8; Mateo 22:37-38 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:1-3**
+
+> <sup>1</sup> EN el principio crió Dios los cielos y la tierra.  
+> <sup>2</sup> Y la tierra estaba desordenada y vacía, y las tinieblas estaban sobre la haz del abismo, y el Espíritu de Dios se movía sobre la haz de las aguas.  
+> <sup>3</sup> Y dijo Dios: Sea la luz: y fué la luz.  
+
+**Salmo 19:1-4**
+
+> <sup>1</sup> Al Músico principal: Salmo de David. LOS cielos cuentan la gloria de Dios, y la expansión denuncia la obra de sus manos.  
+> <sup>2</sup> El un día emite palabra al otro día, y la una noche á la otra noche declara sabiduría.  
+> <sup>3</sup> No hay dicho, ni palabras, ni es oída su voz.  
+> <sup>4</sup> Por toda la tierra salió su hilo, y al cabo del mundo sus palabras. En ellos puso tabernáculo para el sol.  
+
+**Romanos 5:8**
+
+> <sup>8</sup> Mas Dios encarece su caridad para con nosotros, porque siendo aún pecadores, Cristo murió por nosotros.  
+
+**Mateo 22:37-38**
+
+> <sup>37</sup> Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.  
+> <sup>38</sup> Este es el primero y el grande mandamiento.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -273,6 +299,57 @@ Respuesta: Romanos 5:8
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Huellas del poder de Dios en la naturaleza»; el docente narra Génesis 1:1-25; Génesis 1:31; Génesis 2:8-15; Salmo 104:24 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 1:1-25**
+
+> <sup>1</sup> EN el principio crió Dios los cielos y la tierra.  
+> <sup>2</sup> Y la tierra estaba desordenada y vacía, y las tinieblas estaban sobre la haz del abismo, y el Espíritu de Dios se movía sobre la haz de las aguas.  
+> <sup>3</sup> Y dijo Dios: Sea la luz: y fué la luz.  
+> <sup>4</sup> Y vió Dios que la luz era buena: y apartó Dios la luz de las tinieblas.  
+> <sup>5</sup> Y llamó Dios á la luz Día, y á las tinieblas llamó Noche: y fué la tarde y la mañana un día.  
+> <sup>6</sup> Y dijo Dios: Haya expansión en medio de las aguas, y separe las aguas de las aguas.  
+> <sup>7</sup> E hizo Dios la expansión, y apartó las aguas que estaban debajo de la expansión, de las aguas que estaban sobre la expansión: y fué así.  
+> <sup>8</sup> Y llamó Dios á la expansión Cielos: y fué la tarde y la mañana el día segundo.  
+> <sup>9</sup> Y dijo Dios: Júntense las aguas que están debajo de los cielos en un lugar, y descúbrase la seca: y fué así.  
+> <sup>10</sup> Y llamó Dios á la seca Tierra, y á la reunión de las aguas llamó Mares: y vió Dios que era bueno.  
+> <sup>11</sup> Y dijo Dios: Produzca la tierra hierba verde, hierba que dé simiente; árbol de fruto que dé fruto según su género, que su simiente esté en él, sobre la tierra: y fué así.  
+> <sup>12</sup> Y produjo la tierra hierba verde, hierba que da simiente según su naturaleza, y árbol que da fruto, cuya simiente está en él, según su género: y vió Dios que era bueno.  
+> <sup>13</sup> Y fué la tarde y la mañana el día tercero.  
+> <sup>14</sup> Y dijo Dios: Sean lumbreras en la expansión de los cielos para apartar el día y la noche: y sean por señales, y para las estaciones, y para días y años;  
+> <sup>15</sup> Y sean por lumbreras en la expansión de los cielos para alumbrar sobre la tierra: y fué así.  
+> <sup>16</sup> E hizo Dios las dos grandes lumbreras; la lumbrera mayor para que señorease en el día, y la lumbrera menor para que señorease en la noche: hizo también las estrellas.  
+> <sup>17</sup> Y púsolas Dios en la expansión de los cielos, para alumbrar sobre la tierra,  
+> <sup>18</sup> Y para señorear en el día y en la noche, y para apartar la luz y las tinieblas: y vió Dios que era bueno.  
+> <sup>19</sup> Y fué la tarde y la mañana el día cuarto.  
+> <sup>20</sup> Y dijo Dios: Produzcan las aguas reptil de ánima viviente, y aves que vuelen sobre la tierra, en la abierta expansión de los cielos.  
+> <sup>21</sup> Y crió Dios las grandes ballenas, y toda cosa viva que anda arrastrando, que las aguas produjeron según su género, y toda ave alada según su especie: y vió Dios que era bueno.  
+> <sup>22</sup> Y Dios los bendijo diciendo: Fructificad y multiplicad, y henchid las aguas en los mares, y las aves se multipliquen en la tierra.  
+> <sup>23</sup> Y fué la tarde y la mañana el día quinto.  
+> <sup>24</sup> Y dijo Dios: Produzca la tierra seres vivientes según su género, bestias y serpientes y animales de la tierra según su especie: y fué así.  
+> <sup>25</sup> E hizo Dios animales de la tierra según su género, y ganado según su género, y todo animal que anda arrastrando sobre la tierra según su especie: y vió Dios que era bueno.  
+
+**Génesis 1:31**
+
+> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+
+**Génesis 2:8-15**
+
+> <sup>8</sup> Y había Jehová Dios plantado un huerto en Edén al oriente, y puso allí al hombre que había formado.  
+> <sup>9</sup> Y había Jehová Dios hecho nacer de la tierra todo árbol delicioso á la vista, y bueno para comer: también el árbol de vida en medio del huerto, y el árbol de ciencia del bien y del mal.  
+> <sup>10</sup> Y salía de Edén un río para regar el huerto, y de allí se repartía en cuatro ramales.  
+> <sup>11</sup> El nombre del uno era Pisón: éste es el que cerca toda la tierra de Havilah, donde hay oro:  
+> <sup>12</sup> Y el oro de aquella tierra es bueno: hay allí también bdelio y piedra cornerina.  
+> <sup>13</sup> El nombre del segundo río es Gihón: éste es el que rodea toda la tierra de Etiopía.  
+> <sup>14</sup> Y el nombre del tercer río es Hiddekel: éste es el que va delante de Asiria. Y el cuarto río es el Eufrates.  
+> <sup>15</sup> Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.  
+
+**Salmo 104:24**
+
+> <sup>24</sup> ¡Cuán muchas son tus obras, oh Jehová! Hiciste todas ellas con sabiduría: la tierra está llena de tus beneficios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa.
@@ -476,6 +553,32 @@ Respuesta: Las plantas
 | Cierre | 10 min | Ticket: responde «¿Por qué la tradición considera admirable a la persona humana?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Las maravillas del cuerpo humano»; el docente narra Génesis 2:7; Génesis 2:18; Génesis 2:20-23; Salmo 139:13-16 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 2:7**
+
+> <sup>7</sup> Formó, pues, Jehová Dios al hombre del polvo de la tierra, y alentó en su nariz soplo de vida; y fué el hombre en alma viviente.  
+
+**Génesis 2:18**
+
+> <sup>18</sup> Y dijo Jehová Dios: No es bueno que el hombre esté solo; haréle ayuda idónea para él.  
+
+**Génesis 2:20-23**
+
+> <sup>20</sup> Y puso Adam nombres á toda bestia y ave de los cielos y á todo animal del campo: mas para Adam no halló ayuda que estuviese idónea para él.  
+> <sup>21</sup> Y Jehová Dios hizo caer sueño sobre Adam, y se quedó dormido: entonces tomó una de sus costillas, y cerró la carne en su lugar;  
+> <sup>22</sup> Y de la costilla que Jehová Dios tomó del hombre, hizo una mujer, y trájola al hombre.  
+> <sup>23</sup> Y dijo Adam: Esto es ahora hueso de mis huesos, y carne de mi carne: ésta será llamada Varona, porque del varón fué tomada.  
+
+**Salmo 139:13-16**
+
+> <sup>13</sup> Porque tú poseiste mis riñones; cubrísteme en el vientre de mi madre.  
+> <sup>14</sup> Te alabaré; porque formidables, maravillosas son tus obras: estoy maravillado, y mi alma lo conoce mucho.  
+> <sup>15</sup> No fué encubierto de ti mi cuerpo, bien que en oculto fuí formado, y compaginado en lo más bajo de la tierra.  
+> <sup>16</sup> Mi embrión vieron tus ojos, y en tu libro estaban escritas todas aquellas cosas que fueron luego formadas, sin faltar una de ellas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -681,6 +784,27 @@ Respuesta: La expresión de Génesis 2:23
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Creacionismo y evolución: preguntas y métodos»; el docente narra Génesis 1:1; Génesis 1:26-31; Génesis 2:7 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 1:1**
+
+> <sup>1</sup> EN el principio crió Dios los cielos y la tierra.  
+
+**Génesis 1:26-31**
+
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
+> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
+> <sup>30</sup> Y á toda bestia de la tierra, y á todas las aves de los cielos, y á todo lo que se mueve sobre la tierra, en que hay vida, toda hierba verde les será para comer: y fué así.  
+> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+
+**Génesis 2:7**
+
+> <sup>7</sup> Formó, pues, Jehová Dios al hombre del polvo de la tierra, y alentó en su nariz soplo de vida; y fué el hombre en alma viviente.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa.
@@ -884,6 +1008,24 @@ Respuesta: Una es científica y la otra de sentido
 | Cierre | 10 min | Ticket: responde «¿Qué significa ser imagen de Dios según esta tradición?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Imagen de Dios: carácter, cuidado y misión»; el docente narra Génesis 1:26-28; Génesis 2:15; Efesios 2:10 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:26-28**
+
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
+
+**Génesis 2:15**
+
+> <sup>15</sup> Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.  
+
+**Efesios 2:10**
+
+> <sup>10</sup> Porque somos hechura suya, criados en Cristo Jesús para buenas obras, las cuales Dios preparó para que anduviésemos en ellas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

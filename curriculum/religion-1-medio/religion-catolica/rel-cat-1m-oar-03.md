@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,14 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué cambia cuando se mide a una persona por lo que tiene o logra?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 1,27 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:27**
+
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -267,6 +275,19 @@ Respuesta: Respetar es la acción; la imagen de Dios es el fundamento que propon
 | Cierre | 10 min | Ticket: responde «¿Qué acciones nombra el relato y con quién se identifica Jesús en él?» apoyándose en una idea de la fuente. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 25,35-40 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 25:35-40**
+
+> <sup>35</sup> Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;  
+> <sup>36</sup> Desnudo, y me cubristeis; enfermo, y me visitasteis; estuve en la cárcel, y vinisteis á mí.  
+> <sup>37</sup> Entonces los justos le responderán, diciendo: Señor, ¿cuándo te vimos hambriento, y te sustentamos? ¿ó sediento, y te dimos de beber?  
+> <sup>38</sup> ¿Y cuándo te vimos huésped, y te recogimos? ¿ó desnudo, y te cubrimos?  
+> <sup>39</sup> ¿O cuándo te vimos enfermo, ó en la cárcel, y vinimos á ti?  
+> <sup>40</sup> Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -676,6 +697,21 @@ Respuesta: Principalmente bien común; la dignidad explica por qué importa el a
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Lucas 10,30-37; Compendio de la Doctrina Social de la Iglesia 182 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 10:30-37**
+
+> <sup>30</sup> Y respondiendo Jesús, dijo: Un hombre descendía de Jerusalem á Jericó, y cayó en manos de ladrones, los cuales le despojaron; é hiriéndole, se fueron, dejándole medio muerto.  
+> <sup>31</sup> Y aconteció, que descendió un sacerdote por aquel camino, y viéndole, se pasó de un lado.  
+> <sup>32</sup> Y asimismo un Levita, llegando cerca de aquel lugar, y viéndole, se pasó de un lado.  
+> <sup>33</sup> Mas un Samaritano que transitaba, viniendo cerca de él, y viéndole, fué movido á misericordia;  
+> <sup>34</sup> Y llegándose, vendó sus heridas, echándo les aceite y vino; y poniéndole sobre su cabalgadura, llevóle al mesón, y cuidó de él.  
+> <sup>35</sup> Y otro día al partir, sacó dos denarios, y diólos al huésped, y le dijo: Cuídamele; y todo lo que de más gastares, yo cuando vuelva te lo pagaré.  
+> <sup>36</sup> ¿Quién, pues, de estos tres te parece que fué el prójimo de aquél que cayó en manos de los ladrones?  
+> <sup>37</sup> Y él dijo: El que usó con él de misericordia. Entonces Jesús le dijo: Ve, y haz tú lo mismo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y datos están escritos y son ficticios.
@@ -1084,6 +1120,23 @@ Respuesta: Mujeres y hombres pueden postular con las mismas condiciones a la coo
 | Cierre | 10 min | Ticket: explica una idea de «Cierre: la dignidad en acciones concretas» con su fuente y marca cómo la domina (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 1,27; Mateo 25,35-40; Compendio de la Doctrina Social de la Iglesia 160 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:27**
+
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+
+**Mateo 25:35-40**
+
+> <sup>35</sup> Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;  
+> <sup>36</sup> Desnudo, y me cubristeis; enfermo, y me visitasteis; estuve en la cárcel, y vinisteis á mí.  
+> <sup>37</sup> Entonces los justos le responderán, diciendo: Señor, ¿cuándo te vimos hambriento, y te sustentamos? ¿ó sediento, y te dimos de beber?  
+> <sup>38</sup> ¿Y cuándo te vimos huésped, y te recogimos? ¿ó desnudo, y te cubrimos?  
+> <sup>39</sup> ¿O cuándo te vimos enfermo, ó en la cárcel, y vinimos á ti?  
+> <sup>40</sup> Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

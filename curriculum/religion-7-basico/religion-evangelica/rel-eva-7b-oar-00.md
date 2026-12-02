@@ -41,9 +41,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,6 +66,22 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué puede estudiar la historia sobre Jesús y qué afirma la fe?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La existencia histórica de Jesús»; el docente narra Lucas 1:1-4; Lucas 3:1-2 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 1:1-4**
+
+> <sup>1</sup> HABIENDO muchos tentado á poner en orden la historia de las cosas que entre nosotros han sido ciertísimas,  
+> <sup>2</sup> Como nos lo enseñaron los que desde el principio lo vieron por sus ojos, y fueron ministros de la palabra;  
+> <sup>3</sup> Me ha parecido también á mí, después de haber entendido todas las cosas desde el principio con diligencia, escribírtelas por orden, oh muy buen Teófilo,  
+> <sup>4</sup> Para que conozcas la verdad de las cosas en las cuales has sido enseñado.  
+
+**Lucas 3:1-2**
+
+> <sup>1</sup> Y EN el año quince del imperio de Tiberio César, siendo gobernador de Judea Poncio Pilato, y Herodes tetrarca de Galilea, y su hermano Felipe tetrarca de Iturea y de la provincia de Traconite, y Lisanias tetrarca de Abilinia,  
+> <sup>2</sup> Siendo sumos sacerdotes Anás y Caifás, vino palabra del Señor sobre Juan, hijo de Zacarías, en el desierto.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -270,6 +286,34 @@ Respuesta: Tácito menciona la ejecución; que sea el Hijo de Dios lo afirma la 
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El orden político de Israel y la persecución a la iglesia»; el docente narra Lucas 3:1-2; Hechos 4:1-3; Hechos 4:18-20; Hechos 8:1-4 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 3:1-2**
+
+> <sup>1</sup> Y EN el año quince del imperio de Tiberio César, siendo gobernador de Judea Poncio Pilato, y Herodes tetrarca de Galilea, y su hermano Felipe tetrarca de Iturea y de la provincia de Traconite, y Lisanias tetrarca de Abilinia,  
+> <sup>2</sup> Siendo sumos sacerdotes Anás y Caifás, vino palabra del Señor sobre Juan, hijo de Zacarías, en el desierto.  
+
+**Hechos 4:1-3**
+
+> <sup>1</sup> Y HABLANDO ellos al pueblo, sobrevinieron los sacerdotes, y el magistrado del templo, y los Saduceos,  
+> <sup>2</sup> Resentidos de que enseñasen al pueblo, y anunciasen en Jesús la resurrección de los muertos.  
+> <sup>3</sup> Y les echaron mano, y los pusieron en la cárcel hasta el día siguiente; porque era ya tarde.  
+
+**Hechos 4:18-20**
+
+> <sup>18</sup> Y llamándolos, les intimaron que en ninguna manera hablasen ni enseñasen en el nombre de Jesús.  
+> <sup>19</sup> Entonces Pedro y Juan, respondiendo, les dijeron: Juzgad si es justo delante de Dios obedecer antes á vosotros que á Dios:  
+> <sup>20</sup> Porque no podemos dejar de decir lo que hemos visto y oído.  
+
+**Hechos 8:1-4**
+
+> <sup>1</sup> Y SAULO consentía en su muerte. Y en aquel día se hizo una grande persecución en la iglesia que estaba en Jerusalem; y todos fueron esparcidos por las tierras de Judea y de Samaria, salvo los apóstoles.  
+> <sup>2</sup> Y llevaron á enterrar á Esteban varones piadosos, é hicieron gran llanto sobre él.  
+> <sup>3</sup> Entonces Saulo asolaba la iglesia, entrando por las casas: y trayendo hombres y mujeres, los entregaba en la cárcel.  
+> <sup>4</sup> Mas los que fueron esparcidos, iban por todas partes anunciando la palabra.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -473,6 +517,59 @@ Respuesta: Se dispersan y siguen anunciando el mensaje en otros lugares
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Acusaciones contra Jesús y la religiosidad de su época»; el docente narra Mateo 6:1-6; Mateo 23:23-28; Marcos 14:55-64; Marcos 15:1-15 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 6:1-6**
+
+> <sup>1</sup> MIRAD que no hagáis vuestra justicia delante de los hombres, para ser vistos de ellos: de otra manera no tendréis merced de vuestro Padre que está en los cielos.  
+> <sup>2</sup> Cuando pues haces limosna, no hagas tocar trompeta delante de ti, como hacen los hipócritas en las sinagogas y en las plazas, para ser estimados de los hombres: de cierto os digo, que ya tienen su recompensa.  
+> <sup>3</sup> Mas cuando tú haces limosna, no sepa tu izquierda lo que hace tu derecha;  
+> <sup>4</sup> Para que sea tu limosna en secreto: y tu Padre que ve en secreto, él te recompensará en público.  
+> <sup>5</sup> Y cuando oras, no seas como los hipócritas; porque ellos aman el orar en las sinagogas, y en los cantones de las calles en pie, para ser vistos de los hombres: de cierto os digo, que ya tienen su pago.  
+> <sup>6</sup> Mas tú, cuando oras, éntrate en tu cámara, y cerrada tu puerta, ora á tu Padre que está en secreto; y tu Padre que ve en secreto, te recompensará en público.  
+
+**Mateo 23:23-28**
+
+> <sup>23</sup> ¡Ay de vosotros, escribas y Fariseos, hipócritas! porque diezmáis la menta y el eneldo y el comino, y dejasteis lo que es lo más grave de la ley, es á saber, el juicio y la misericordia y la fe: esto era menester hacer, y no dejar lo otro.  
+> <sup>24</sup> ¡Guías ciegos, que coláis el mosquito, mas tragáis el camello!  
+> <sup>25</sup> ¡Ay de vosotros, escribas y Fariseos, hipócritas! porque limpiáis lo que está de fuera del vaso y del plato; mas de dentro están llenos de robo y de injusticia.  
+> <sup>26</sup> ¡Fariseo ciego, limpia primero lo de dentro del vaso y del plato, para que también lo de fuera se haga limpio!  
+> <sup>27</sup> ¡Ay de vosotros, escribas y Fariseos, hipócritas! porque sois semejantes á sepulcros blanqueados, que de fuera, á la verdad, se muestran hermosos, mas de dentro están llenos de huesos de muertos y de toda suciedad.  
+> <sup>28</sup> Así también vosotros de fuera, á la verdad, os mostráis justos á los hombres; mas de dentro, llenos estáis de hipocresía é iniquidad.  
+
+**Marcos 14:55-64**
+
+> <sup>55</sup> Y los príncipes de los sacerdotes y todo el concilio buscaban testimonio contra Jesús, para entregarle á la muerte; mas no lo hallaban.  
+> <sup>56</sup> Porque muchos decían falso testimonio contra él; mas sus testimonios no concertaban.  
+> <sup>57</sup> Entonces levantándose unos, dieron falso testimonio contra él, diciendo:  
+> <sup>58</sup> Nosotros le hemos oído decir: Yo derribaré este templo que es hecho de mano, y en tres días edificaré otro echo sin mano.  
+> <sup>59</sup> Mas ni aun así se concertaba el testimonio de ellos.  
+> <sup>60</sup> Entonces el sumo sacerdote, levantándose en medio, preguntó á Jesús, diciendo: ¿No respondes algo? ¿Qué atestiguan éstos contra ti?  
+> <sup>61</sup> Mas él callaba, y nada respondía. El sumo sacerdote le volvió á preguntar, y le dice: ¿Eres tú el Cristo, el Hijo del Bendito?  
+> <sup>62</sup> Y Jesús le dijo: Yo soy; y veréis al Hijo del hombre sentado á la diestra de la potencia de Dios, y viniendo en las nubes del cielo.  
+> <sup>63</sup> Entonces el sumo sacerdote, rasgando sus vestidos, dijo: ¿Qué más tenemos necesidad de testigos?  
+> <sup>64</sup> Oído habéis la blasfemia: ¿qué os parece? Y ellos todos le condenaron ser culpado de muerte.  
+
+**Marcos 15:1-15**
+
+> <sup>1</sup> Y LUEGO por la mañana, habiendo tenido consejo los príncipes de los sacerdotes con los ancianos, y con los escribas, y con todo el concilio, llevaron á Jesús atado, y le entregaron á Pilato.  
+> <sup>2</sup> Y Pilato le preguntó: ¿Eres tú el Rey de los Judíos? Y respondiendo él, le dijo: Tú lo dices.  
+> <sup>3</sup> Y los príncipes de los sacerdotes le acusaban mucho.  
+> <sup>4</sup> Y le preguntó otra vez Pilato, diciendo: ¿No respondes algo? Mira de cuántas cosas te acusan.  
+> <sup>5</sup> Mas Jesús ni aun con eso respondió; de modo que Pilato se maravillaba.  
+> <sup>6</sup> Empero en el día de la fiesta les soltaba un preso, cualquiera que pidiesen.  
+> <sup>7</sup> Y había uno, que se llamaba Barrabás, preso con sus compañeros de motín que habían hecho muerte en una revuelta.  
+> <sup>8</sup> Y viniendo la multitud, comenzó á pedir hiciese como siempre les había hecho.  
+> <sup>9</sup> Y Pilato les respondió, diciendo: ¿Queréis que os suelte al Rey de los Judíos?  
+> <sup>10</sup> Porque conocía que por envidia le habían entregado los príncipes de los sacerdotes.  
+> <sup>11</sup> Mas los príncipes de los sacerdotes incitaron á la multitud, que les soltase antes á Barrabás.  
+> <sup>12</sup> Y respondiendo Pilato, les dice otra vez: ¿Qué pues queréis que haga del que llamáis Rey de los Judíos?  
+> <sup>13</sup> Y ellos volvieron á dar voces: Crucifícale.  
+> <sup>14</sup> Mas Pilato les decía: ¿Pues qué mal ha hecho? Y ellos daban más voces: Crucifícale.  
+> <sup>15</sup> Y Pilato, queriendo satisfacer al pueblo, les soltó á Barrabás, y entregó á Jesús, después de azotarle, para que fuese crucificado.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -675,6 +772,32 @@ Respuesta: Primero el Concilio busca testimonios
 | Cierre | 10 min | Ticket: responde «¿Qué valores se ven en la conducta y por qué dan testimonio según esta tradición?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El buen testimonio del cristiano ante el mundo»; el docente narra Mateo 5:14-16; Gálatas 5:22-23; Colosenses 3:12-14; 1 Pedro 3:15-16 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 5:14-16**
+
+> <sup>14</sup> Vosotros sois la luz del mundo: una ciudad asentada sobre un monte no se puede esconder.  
+> <sup>15</sup> Ni se enciende una lámpara y se pone debajo de un almud, mas sobre el candelero, y alumbra á todos los que están en casa.  
+> <sup>16</sup> Así alumbre vuestra luz delante de los hombres, para que vean vuestras obras buenas, y glorifiquen á vuestro Padre que está en los cielos.  
+
+**Gálatas 5:22-23**
+
+> <sup>22</sup> Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,  
+> <sup>23</sup> Mansedumbre, templanza: contra tales cosas no hay ley.  
+
+**Colosenses 3:12-14**
+
+> <sup>12</sup> Vestíos pues, como escogidos de Dios, santos y amados, de entrañas de misericordia, de benignidad, de humildad, de mansedumbre, de tolerancia;  
+> <sup>13</sup> Sufriéndoos los unos á los otros, y perdonándoos los unos á los otros si alguno tuviere queja del otro: de la manera que Cristo os perdonó, así también hacedlo vosotros.  
+> <sup>14</sup> Y sobre todas estas cosas vestíos de caridad, la cual es el vínculo de la perfección.  
+
+**1 Pedro 3:15-16**
+
+> <sup>15</sup> Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:  
+> <sup>16</sup> Teniendo buena conciencia, para que en lo que murmuran de vosotros como de malhechores, sean confundidos los que blasfeman vuestra buena conversación en Cristo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

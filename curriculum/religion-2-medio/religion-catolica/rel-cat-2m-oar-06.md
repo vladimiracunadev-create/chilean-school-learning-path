@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,20 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Con qué criterios se examina una respuesta que promete felicidad rápida?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Lucas 12,15-21 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 12:15-21**
+
+> <sup>15</sup> Y díjoles: Mirad, y guardaos de toda avaricia; porque la vida del hombre no consiste en la abundancia de los bienes que posee.  
+> <sup>16</sup> Y refirióles una parábola, diciendo: La heredad de un hombre rico había llevado mucho;  
+> <sup>17</sup> Y él pensaba dentro de sí, diciendo: ¿Qué haré, porque no tengo donde juntar mis frutos?  
+> <sup>18</sup> Y dijo: Esto haré: derribaré mis alfolíes, y los edificaré mayores, y allí juntaré todos mis frutos y mis bienes;  
+> <sup>19</sup> Y diré á mi alma: Alma, muchos bienes tienes almacenados para muchos años; repósate, come, bebe, huélgate.  
+> <sup>20</sup> Y díjole Dios: Necio, esta noche vuelven á pedir tu alma; y lo que has prevenido, ¿de quién será?  
+> <sup>21</sup> Así es el que hace para sí tesoro, y no es rico en Dios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -268,6 +282,25 @@ Respuesta: No: es previsión responsable; la parábola critica la codicia y el v
 | Cierre | 10 min | Ticket: responde «¿Qué respuesta ofrece este relato y qué esperanza expresa según la tradición?» apoyándose en una idea de la fuente. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Juan 11,20-27; Juan 14,6 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 11:20-27**
+
+> <sup>20</sup> Entonces Marta, como oyó que Jesús venía, salió á encontrarle; mas María se estuvo en casa.  
+> <sup>21</sup> Y Marta dijo á Jesús: Señor, si hubieses estado aquí, mi hermano no fuera muerto;  
+> <sup>22</sup> Mas también sé ahora, que todo lo que pidieres de Dios, te dará Dios.  
+> <sup>23</sup> Dícele Jesús: Resucitará tu hermano.  
+> <sup>24</sup> Marta le dice: Yo sé que resucitará en la resurrección en el día postrero.  
+> <sup>25</sup> Dícele Jesús: Yo soy la resurrección y la vida: el que cree en mí, aunque esté muerto, vivirá.  
+> <sup>26</sup> Y todo aquel que vive y cree en mí, no morirá eternamente. ¿Crees esto?  
+> <sup>27</sup> Dícele: Sí, Señor; yo he creído que tú eres el Cristo, el Hijo de Dios, que has venido al mundo.  
+
+**Juan 14:6**
+
+> <sup>6</sup> Jesús le dice: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -679,6 +712,17 @@ Respuesta: Su postura puede ser razonable sin quedar demostrada como un hecho.
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Hechos 4,32-35 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 4:32-35**
+
+> <sup>32</sup> Y la multitud de los que habían creído era de un corazón y un alma: y ninguno decía ser suyo algo de lo que poseía; mas todas las cosas les eran comunes.  
+> <sup>33</sup> Y los apóstoles daban testimonio de la resurrección del Señor Jesús con gran esfuerzo; y gran gracia era en todos ellos.  
+> <sup>34</sup> Que ningún necesitado había entre ellos: porque todos los que poseían heredades ó casas, vendiéndolas, traían el precio de lo vendido,  
+> <sup>35</sup> Y lo ponían á los pies de los apóstoles; y era repartido á cada uno según que había menester.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Papel o cuaderno y algo para escribir. Los textos, datos y casos necesarios vienen en la clase y son ficticios cuando no se citan fuentes; no se requiere internet ni compras.
@@ -1088,6 +1132,32 @@ Respuesta: No: el documento admite que la propia conducta de los creyentes puede
 | Cierre | 10 min | Ticket: explica una idea de «Cierre: preguntas, respuestas y criterios» con su fuente y marca cómo la domina (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Lucas 24,13-31; Gaudium et spes 22 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 24:13-31**
+
+> <sup>13</sup> Y he aquí, dos de ellos iban el mismo día á una aldea que estaba de Jerusalem sesenta estadios, llamada Emmaús.  
+> <sup>14</sup> E iban hablando entre sí de todas aquellas cosas que habían acaecido.  
+> <sup>15</sup> Y aconteció que yendo hablando entre sí, y preguntándose el uno al otro, el mismo Jesús se llegó, é iba con ellos juntamente.  
+> <sup>16</sup> Mas los ojos de ellos estaban embargados, para que no le conociesen.  
+> <sup>17</sup> Y díjoles: ¿Qué pláticas son estas que tratáis entre vosotros andando, y estáis tristes?  
+> <sup>18</sup> Y respondiendo el uno, que se llamaba Cleofas, le dijo: ¿Tú sólo peregrino eres en Jerusalem, y no has sabido las cosas que en ella han acontecido estos días?  
+> <sup>19</sup> Entonces él les dijo: ¿Qué cosas? Y ellos le dijeron: De Jesús Nazareno, el cual fué varón profeta, poderoso en obra y en palabra delante de Dios y de todo el pueblo;  
+> <sup>20</sup> Y cómo le entregaron los príncipes de los sacerdotes y nuestros príncipes á condenación de muerte, y le crucificaron.  
+> <sup>21</sup> Mas nosotros esperábamos que él era el que había de redimir á Israel: y ahora sobre todo esto, hoy es el tercer día que esto ha acontecido.  
+> <sup>22</sup> Aunque también unas mujeres de los nuestros nos han espantado, las cuales antes del día fueron al sepulcro:  
+> <sup>23</sup> Y no hallando su cuerpo, vinieron diciendo que también habían visto visión de ángeles, los cuales dijeron que él vive.  
+> <sup>24</sup> Y fueron algunos de los nuestros al sepulcro, y hallaron así como las mujeres habían dicho; mas á él no le vieron.  
+> <sup>25</sup> Entonces él les dijo: ¡Oh insensatos, y tardos de corazón para creer todo lo que los profetas han dicho!  
+> <sup>26</sup> ¿No era necesario que el Cristo padeciera estas cosas, y que entrara en su gloria?  
+> <sup>27</sup> Y comenzando desde Moisés, y de todos los profetas, declarábales en todas las Escrituras lo que de él decían.  
+> <sup>28</sup> Y llegaron á la aldea á donde iban: y él hizo como que iba más lejos.  
+> <sup>29</sup> Mas ellos le detuvieron por fuerza, diciendo: Quédate con nosotros, porque se hace tarde, y el día ya ha declinado. Entró pues á estarse con ellos.  
+> <sup>30</sup> Y aconteció, que estando sentado con ellos á la mesa, tomando el pan, bendijo, y partió, y dióles.  
+> <sup>31</sup> Entonces fueron abiertos los ojos de ellos, y le conocieron; mas él se desapareció de los ojos de ellos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

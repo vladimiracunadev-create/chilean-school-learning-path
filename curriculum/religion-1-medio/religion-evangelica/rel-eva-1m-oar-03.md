@@ -49,9 +49,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -74,6 +74,22 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué cuentan los textos sobre la creación y qué diseño del matrimonio ve el programa en ellos?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 1:26-28; Mateo 19:4-6 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:26-28**
+
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
+
+**Mateo 19:4-6**
+
+> <sup>4</sup> Y él respondiendo, les dijo: ¿No habéis leído que el que los hizo al principio, macho y hembra los hizo,  
+> <sup>5</sup> Y dijo: Por tanto, el hombre dejará padre y madre, y se unirá á su mujer, y serán dos en una carne?  
+> <sup>6</sup> Así que, no son ya más dos, sino una carne: por tanto, lo que Dios juntó, no lo aparte el hombre.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -281,6 +297,24 @@ Respuesta: Que su familia merece respeto; el programa presenta un ideal y la cla
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 2:18-24; Mateo 19:5 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 2:18-24**
+
+> <sup>18</sup> Y dijo Jehová Dios: No es bueno que el hombre esté solo; haréle ayuda idónea para él.  
+> <sup>19</sup> Formó, pues, Jehová Dios de la tierra toda bestia del campo, y toda ave de los cielos, y trájolas á Adam, para que viese cómo les había de llamar; y todo lo que Adam llamó á los animales vivientes, ese es su nombre.  
+> <sup>20</sup> Y puso Adam nombres á toda bestia y ave de los cielos y á todo animal del campo: mas para Adam no halló ayuda que estuviese idónea para él.  
+> <sup>21</sup> Y Jehová Dios hizo caer sueño sobre Adam, y se quedó dormido: entonces tomó una de sus costillas, y cerró la carne en su lugar;  
+> <sup>22</sup> Y de la costilla que Jehová Dios tomó del hombre, hizo una mujer, y trájola al hombre.  
+> <sup>23</sup> Y dijo Adam: Esto es ahora hueso de mis huesos, y carne de mi carne: ésta será llamada Varona, porque del varón fué tomada.  
+> <sup>24</sup> Por tanto, dejará el hombre á su padre y á su madre, y allegarse ha á su mujer, y serán una sola carne.  
+
+**Mateo 19:5**
+
+> <sup>5</sup> Y dijo: Por tanto, el hombre dejará padre y madre, y se unirá á su mujer, y serán dos en una carne?  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y los datos están escritos y son inventados.
@@ -486,6 +520,22 @@ Respuesta: Se relaciona con unirse a la pareja, que responde a la soledad.
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 2:24; Éxodo 20:12; Mateo 19:5 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 2:24**
+
+> <sup>24</sup> Por tanto, dejará el hombre á su padre y á su madre, y allegarse ha á su mujer, y serán una sola carne.  
+
+**Éxodo 20:12**
+
+> <sup>12</sup> Honra á tu padre y á tu madre, porque tus días se alarguen en la tierra que Jehová tu Dios te da.  
+
+**Mateo 19:5**
+
+> <sup>5</sup> Y dijo: Por tanto, el hombre dejará padre y madre, y se unirá á su mujer, y serán dos en una carne?  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y los datos están escritos y son inventados.
@@ -689,6 +739,34 @@ Respuesta: Avisar con tiempo y agradecer, y acordar cómo mantener contacto.
 | Cierre | 10 min | Ticket: responde «¿Qué es un pacto según el programa y qué compromisos le atribuye en el matrimonio?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 2:24; Malaquías 2:14; Efesios 5:21-33 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 2:24**
+
+> <sup>24</sup> Por tanto, dejará el hombre á su padre y á su madre, y allegarse ha á su mujer, y serán una sola carne.  
+
+**Malaquías 2:14**
+
+> <sup>14</sup> Mas diréis: ¿Por qué? Porque Jehová ha atestiguado entre ti y la mujer de tu mocedad, contra la cual tú has sido desleal, siendo ella tu compañera, y la mujer de tu pacto.  
+
+**Efesios 5:21-33**
+
+> <sup>21</sup> Sujetados los unos á los otros en el temor de Dios.  
+> <sup>22</sup> Las casadas estén sujetas á sus propios maridos, como al Señor.  
+> <sup>23</sup> Porque el marido es cabeza de la mujer, así como Cristo es cabeza de la iglesia; y él es el que da la salud al cuerpo.  
+> <sup>24</sup> Así que, como la iglesia está sujeta á Cristo, así también las casadas lo estén á sus maridos en todo.  
+> <sup>25</sup> Maridos, amad á vuestras mujeres, así como Cristo amó á la iglesia, y se entregó á sí mismo por ella,  
+> <sup>26</sup> Para santificarla limpiándola en el lavacro del agua por la palabra,  
+> <sup>27</sup> Para presentársela gloriosa para sí, una iglesia que no tuviese mancha ni arruga, ni cosa semejante; sino que fuese santa y sin mancha.  
+> <sup>28</sup> Así también los maridos deben amar á sus mujeres como á sus mismos cuerpos. El que ama á su mujer, á sí mismo se ama.  
+> <sup>29</sup> Porque ninguno aborreció jamás á su propia carne, antes la sustenta y regala, como también Cristo á la iglesia;  
+> <sup>30</sup> Porque somos miembros de su cuerpo, de su carne y de sus huesos.  
+> <sup>31</sup> Por esto dejará el hombre á su padre y á su madre, y se allegará á su mujer, y serán dos en una carne.  
+> <sup>32</sup> Este misterio grande es: mas yo digo esto con respecto á Cristo y á la iglesia.  
+> <sup>33</sup> Cada uno empero de vosotros de por sí, ame también á su mujer como á sí mismo; y la mujer reverencie á su marido.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -894,6 +972,27 @@ Respuesta: Pueden usar fidelidad y cuidado del bien del otro; también valdría 
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 1:28; Mateo 19:4-6; Marcos 10:6-9 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 1:28**
+
+> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
+
+**Mateo 19:4-6**
+
+> <sup>4</sup> Y él respondiendo, les dijo: ¿No habéis leído que el que los hizo al principio, macho y hembra los hizo,  
+> <sup>5</sup> Y dijo: Por tanto, el hombre dejará padre y madre, y se unirá á su mujer, y serán dos en una carne?  
+> <sup>6</sup> Así que, no son ya más dos, sino una carne: por tanto, lo que Dios juntó, no lo aparte el hombre.  
+
+**Marcos 10:6-9**
+
+> <sup>6</sup> Pero al principio de la creación, varón y hembra los hizo Dios.  
+> <sup>7</sup> Por esto dejará el hombre á su padre y á su madre, y se juntará á su mujer.  
+> <sup>8</sup> Y los que eran dos, serán hechos una carne: así que no son más dos, sino una carne.  
+> <sup>9</sup> Pues lo que Dios juntó, no lo aparte el hombre.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y los datos están escritos y son inventados.
@@ -1097,6 +1196,21 @@ Respuesta: Decir que no con claridad y avisar a un adulto de confianza.
 | Cierre | 10 min | Ticket: responde «¿Por qué el programa dice que el compromiso de amar va más allá de los sentimientos?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Corintios 13:1-8 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Corintios 13:1-8**
+
+> <sup>1</sup> SI yo hablase lenguas humanas y angélicas, y no tengo caridad, vengo á ser como metal que resuena, ó címbalo que retiñe.  
+> <sup>2</sup> Y si tuviese profecía, y entendiese todos los misterios y toda ciencia; y si tuviese toda la fe, de tal manera que traspasase los montes, y no tengo caridad, nada soy.  
+> <sup>3</sup> Y si repartiese toda mi hacienda para dar de comer á pobres, y si entregase mi cuerpo para ser quemado, y no tengo caridad, de nada me sirve.  
+> <sup>4</sup> La caridad es sufrida, es benigna; la caridad no tiene envidia, la caridad no hace sinrazón, no se ensancha;  
+> <sup>5</sup> No es injuriosa, no busca lo suyo, no se irrita, no piensa el mal;  
+> <sup>6</sup> No se huelga de la injusticia, mas se huelga de la verdad;  
+> <sup>7</sup> Todo lo sufre, todo lo cree, todo lo espera, todo lo soporta.  
+> <sup>8</sup> La caridad nunca deja de ser: mas las profecías se han de acabar, y cesarán las lenguas, y la ciencia ha de ser quitada;  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1302,6 +1416,25 @@ Respuesta: Decir lo que molesta sin insultar y pedir algo concreto.
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Colosenses 3:18-21; Génesis 9:7; Efesios 6:4 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Colosenses 3:18-21**
+
+> <sup>18</sup> Casadas, estad sujetas á vuestros maridos, como conviene en el Señor.  
+> <sup>19</sup> Maridos, amad á vuestras mujeres, y no seáis desapacibles con ellas.  
+> <sup>20</sup> Hijos, obedeced á vuestros padres en todo; porque esto agrada al Señor.  
+> <sup>21</sup> Padres, no irritéis á vuestros hijos, porque no se hagan de poco ánimo.  
+
+**Génesis 9:7**
+
+> <sup>7</sup> Mas vosotros fructificad, y multiplicaos; procread abundantemente en la tierra, y multiplicaos en ella.  
+
+**Efesios 6:4**
+
+> <sup>4</sup> Y vosotros, padres, no provoquéis á ira á vuestros hijos; sino criadlos en disciplina y amonestación del Señor.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y los datos están escritos y son inventados.
@@ -1506,6 +1639,24 @@ Respuesta: Debe avisar a un adulto de confianza, porque obedecer no es aceptar m
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Éxodo 20:12; Efesios 6:1-3; 1 Timoteo 5:8 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Éxodo 20:12**
+
+> <sup>12</sup> Honra á tu padre y á tu madre, porque tus días se alarguen en la tierra que Jehová tu Dios te da.  
+
+**Efesios 6:1-3**
+
+> <sup>1</sup> HIJOS, obedeced en el Señor á vuestros padres; porque esto es justo.  
+> <sup>2</sup> Honra á tu padre y á tu madre, que es el primer mandamiento con promesa,  
+> <sup>3</sup> Para que te vaya bien, y seas de larga vida sobre la tierra.  
+
+**1 Timoteo 5:8**
+
+> <sup>8</sup> Y si alguno no tiene cuidado de los suyos, y mayormente de los de su casa, la fe negó, y es peor que un infiel.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y los datos están escritos y son inventados.
@@ -1709,6 +1860,52 @@ Respuesta: Hablarlo con calma si es seguro y pedir ayuda a un adulto de confianz
 | Cierre | 10 min | Ticket: responde «¿Qué hizo José al reencontrar a sus hermanos y qué enseñanza saca el programa?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 37:3-4; Génesis 45:1-15; Génesis 50:15-21; Colosenses 3:13; Mateo 6:14-15 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 37:3-4**
+
+> <sup>3</sup> Y amaba Israel á José más que á todos sus hijos, porque le había tenido en su vejez: y le hizo una ropa de diversos colores.  
+> <sup>4</sup> Y viendo sus hermanos que su padre lo amaba más que á todos sus hermanos, aborrecíanle, y no le podían hablar pacíficamente.  
+
+**Génesis 45:1-15**
+
+> <sup>1</sup> NO podía ya José contenerse delante de todos los que estaban al lado suyo, y clamó: Haced salir de conmigo á todos. Y no quedó nadie con él, al darse á conocer José á sus hermanos.  
+> <sup>2</sup> Entonces se dió á llorar á voz en grito; y oyeron los Egipcios, y oyó también la casa de Faraón.  
+> <sup>3</sup> Y dijo José á sus hermanos: Yo soy José: ¿vive aún mi padre? Y sus hermanos no pudieron responderle, porque estaban turbados delante de él.  
+> <sup>4</sup> Entonces dijo José á sus hermanos: Llegaos ahora á mí. Y ellos se llegaron. Y él dijo: Yo soy José vuestro hermano el que vendisteis para Egipto.  
+> <sup>5</sup> Ahora pues, no os entristezcáis, ni os pese de haberme vendido acá; que para preservación de vida me envió Dios delante de vosotros:  
+> <sup>6</sup> Que ya ha habido dos años de hambre en medio de la tierra, y aun quedan cinco años en que ni habrá arada ni siega.  
+> <sup>7</sup> Y Dios me envió delante de vosotros, para que vosotros quedaseis en la tierra, y para daros vida por medio de grande salvamento.  
+> <sup>8</sup> Así pues, no me enviasteis vosotros acá, sino Dios, que me ha puesto por padre de Faraón, y por señor de toda su casa, y por gobernador en toda la tierra de Egipto.  
+> <sup>9</sup> Daos priesa, id á mi padre y decidle: Así dice tu hijo José: Dios me ha puesto por señor de todo Egipto; ven á mí, no te detengas:  
+> <sup>10</sup> Y habitarás en la tierra de Gosén, y estarás cerca de mí, tú y tus hijos, y los hijos de tus hijos, tus ganados y tus vacas, y todo lo que tienes.  
+> <sup>11</sup> Y allí te alimentaré, pues aun quedan cinco años de hambre, porque no perezcas de pobreza tú y tu casa, y todo lo que tienes:  
+> <sup>12</sup> Y he aquí, vuestros ojos ven, y los ojos de mi hermano Benjamín, que mi boca os habla.  
+> <sup>13</sup> Haréis pues saber á mi padre toda mi gloria en Egipto, y todo lo que habéis visto: y daos priesa, y traed á mi padre acá.  
+> <sup>14</sup> Y echóse sobre el cuello de Benjamín su hermano, y lloró; y también Benjamín lloró sobre su cuello.  
+> <sup>15</sup> Y besó á todos sus hermanos, y lloró sobre ellos: y después sus hermanos hablaron con él.  
+
+**Génesis 50:15-21**
+
+> <sup>15</sup> Y viendo los hermanos de José que su padre era muerto, dijeron: Quizá nos aborrecerá José, y nos dará el pago de todo el mal que le hicimos.  
+> <sup>16</sup> Y enviaron á decir á José: Tu padre mandó antes de su muerte, diciendo:  
+> <sup>17</sup> Así diréis á José: Ruégote que perdones ahora la maldad de tus hermanos y su pecado, porque mal te trataron: por tanto ahora te rogamos que perdones la maldad de los siervos del Dios de tu padre. Y José lloró mientras hablaban.  
+> <sup>18</sup> Y vinieron también sus hermanos, y postráronse delante de él, y dijeron: Henos aquí por tus siervos.  
+> <sup>19</sup> Y respondióles José: No temáis: ¿estoy yo en lugar de Dios?  
+> <sup>20</sup> Vosotros pensasteis mal sobre mí, mas Dios lo encaminó á bien, para hacer lo que vemos hoy, para mantener en vida á mucho pueblo.  
+> <sup>21</sup> Ahora, pues, no tengáis miedo; yo os sustentaré á vosotros y á vuestros hijos. Así los consoló, y les habló al corazón.  
+
+**Colosenses 3:13**
+
+> <sup>13</sup> Sufriéndoos los unos á los otros, y perdonándoos los unos á los otros si alguno tuviere queja del otro: de la manera que Cristo os perdonó, así también hacedlo vosotros.  
+
+**Mateo 6:14-15**
+
+> <sup>14</sup> Porque si perdonareis á los hombres sus ofensas, os perdonará también á vosotros vuestro Padre celestial.  
+> <sup>15</sup> Mas si no perdonareis á los hombres sus ofensas, tampoco vuestro Padre os perdonará vuestras ofensas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1915,6 +2112,24 @@ Respuesta: Sí: se puede perdonar y reconstruir la confianza de a poco.
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 2 Corintios 6:14-15; Gálatas 5:22-23; Salmo 127:1 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**2 Corintios 6:14-15**
+
+> <sup>14</sup> No os juntéis en yugo con los infieles: porque ¿qué compañía tiene la justicia con la injusticia? ¿y qué comunión la luz con las tinieblas?  
+> <sup>15</sup> ¿Y qué concordia Cristo con Belial? ¿ó qué parte el fiel con el infiel?  
+
+**Gálatas 5:22-23**
+
+> <sup>22</sup> Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,  
+> <sup>23</sup> Mansedumbre, templanza: contra tales cosas no hay ley.  
+
+**Salmo 127:1**
+
+> <sup>1</sup> Cántico gradual: para Salomón. SI Jehová no edificare la casa, en vano trabajan los que la edifican: si Jehová no guardare la ciudad, en vano vela la guarda.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y los datos están escritos y son inventados.
@@ -2119,6 +2334,18 @@ Respuesta: Son señales de alerta; hay que pedir ayuda a un adulto de confianza.
 | Cierre | 10 min | Ticket: responde «¿Qué orientación da el programa para vivir un noviazgo y qué señales de respeto se destacan?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Juan 4:8; Romanos 12:2 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Juan 4:8**
+
+> <sup>8</sup> El que no ama, no conoce á Dios; porque Dios es amor.  
+
+**Romanos 12:2**
+
+> <sup>2</sup> Y no os conforméis á este siglo; mas reformaos por la renovación de vuestro entendimiento, para que experimentéis cuál sea la buena voluntad de Dios, agradable y perfecta.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

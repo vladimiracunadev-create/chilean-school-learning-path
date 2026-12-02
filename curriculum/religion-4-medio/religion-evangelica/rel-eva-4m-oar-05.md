@@ -43,9 +43,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,72 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué muestra y qué no puede mostrar la arqueología, y cómo usa el programa este argumento?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Salmos 85:11; Génesis 11:1-9; Jueces 3:12-30; 2 Samuel 2:12-32 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Salmos 85:11**
+
+> <sup>11</sup> La verdad brotará de la tierra; y la justicia mirará desde los cielos.  
+
+**Génesis 11:1-9**
+
+> <sup>1</sup> ERA entonces toda la tierra de una lengua y unas mismas palabras.  
+> <sup>2</sup> Y aconteció que, como se partieron de oriente, hallaron una vega en la tierra de Shinar, y asentaron allí.  
+> <sup>3</sup> Y dijeron los unos á los otros: Vaya, hagamos ladrillo y cozámoslo con fuego. Y fuéles el ladrillo en lugar de piedra, y el betún en lugar de mezcla.  
+> <sup>4</sup> Y dijeron: Vamos, edifiquémonos una ciudad y una torre, cuya cúspide llegue al cielo; y hagámonos un nombre, por si fuéremos esparcidos sobre la faz de toda la tierra.  
+> <sup>5</sup> Y descendió Jehová para ver la ciudad y la torre que edificaban los hijos de los hombres.  
+> <sup>6</sup> Y dijo Jehová: He aquí el pueblo es uno, y todos éstos tienen un lenguaje: y han comenzado á obrar, y nada les retraerá ahora de lo que han pensando hacer.  
+> <sup>7</sup> Ahora pues, descendamos, y confundamos allí sus lenguas, para que ninguno entienda el habla de su compañero.  
+> <sup>8</sup> Así los esparció Jehová desde allí sobre la faz de toda la tierra, y dejaron de edificar la ciudad.  
+> <sup>9</sup> Por esto fué llamado el nombre de ella Babel, porque allí confundió Jehová el lenguaje de toda la tierra, y desde allí los esparció sobre la faz de toda la tierra.  
+
+**Jueces 3:12-30**
+
+> <sup>12</sup> Y tornaron los hijos de Israel á hacer lo malo ante los ojos de Jehová; y Jehová esforzó á Eglón rey de Moab contra Israel, por cuanto habían hecho lo malo ante los ojos de Jehová.  
+> <sup>13</sup> Y juntó consigo á los hijos de Ammón y de Amalec, y fué, é hirió á Israel, y tomó la ciudad de las palmas.  
+> <sup>14</sup> Y sirvieron los hijos de Israel á Eglón rey de los Moabitas diez y ocho años.  
+> <sup>15</sup> Y clamaron los hijos de Israel á Jehová; y Jehová les suscitó salvador, á Aod, hijo de Gera, Benjamita, el cual tenía cerrada la mano derecha. Y los hijos de Israel enviaron con él un presente á Eglón rey de Moab.  
+> <sup>16</sup> Y Aod se había hecho un puñal de dos filos, de un codo de largo; y ciñósele debajo de sus vestidos á su lado derecho.  
+> <sup>17</sup> Y presentó el presente á Eglón rey de Moab; y era Eglón hombre muy grueso.  
+> <sup>18</sup> Y luego que hubo presentado el don, despidió á la gente que lo había traído.  
+> <sup>19</sup> Mas él se volvió desde los ídolos que están en Gilgal, y dijo: Rey, una palabra secreta tengo que decirte. El entonces dijo: Calla. Y saliéronse de con él todos los que delante de él estaban.  
+> <sup>20</sup> Y llegóse Aod á él, el cual estaba sentado solo en una sala de verano. Y Aod dijo: Tengo palabra de Dios para ti. El entonces se levantó de la silla.  
+> <sup>21</sup> Mas Aod metió su mano izquierda, y tomó el puñal de su lado derecho, y metióselo por el vientre;  
+> <sup>22</sup> De tal manera que la empuñadura entró también tras la hoja, y la grosura encerró la hoja, que él no sacó el puñal de su vientre: y salió el estiércol.  
+> <sup>23</sup> Y saliendo Aod al patio, cerró tras sí las puertas de la sala.  
+> <sup>24</sup> Y salido él, vinieron sus siervos, los cuales viendo las puertas de la sala cerradas, dijeron: Sin duda él cubre sus pies en la sala de verano.  
+> <sup>25</sup> Y habiendo esperado hasta estar confusos, pues que él no abría las puertas de la sala, tomaron la llave y abrieron: y he aquí su señor caído en tierra muerto.  
+> <sup>26</sup> Mas entre tanto que ellos se detuvieron, Aod se escapó, y pasando los ídolos, salvóse en Seirath.  
+> <sup>27</sup> Y como hubo entrado, tocó el cuerno en el monte de Ephraim, y los hijos de Israel descendieron con él del monte, y él iba delante de ellos.  
+> <sup>28</sup> Entonces él les dijo: Seguidme, porque Jehová ha entregado vuestros enemigos los Moabitas en vuestras manos. Y descendieron en pos de él, y tomaron los vados del Jordán á Moab, y no dejaron pasar á ninguno.  
+> <sup>29</sup> Y en aquel tiempo hirieron de los Moabitas como diez mil hombres, todos valientes y todos hombres de guerra; no escapó hombre.  
+> <sup>30</sup> Así quedó Moab sojuzgado aquel día bajo la mano de Israel: y reposó la tierra ochenta años.  
+
+**2 Samuel 2:12-32**
+
+> <sup>12</sup> Y Abner hijo de Ner salió de Mahanaim á Gabaón con los siervos de Is-boseth hijo de Saúl.  
+> <sup>13</sup> Y Joab hijo de Sarvia, y los siervos de David, salieron y encontráronlos junto al estanque de Gabaón: y como se juntaron, paráronse los unos de la una parte del estanque, y los otros de la otra.  
+> <sup>14</sup> Y dijo Abner á Joab: Levántense ahora los mancebos, y maniobren delante de nosotros. Y Joab respondió: Levántense.  
+> <sup>15</sup> Entonces se levantaron, y en número de doce, pasaron de Benjamín de la parte de Is-boseth hijo de Saúl; y doce de los siervos de David.  
+> <sup>16</sup> Y cada uno echó mano de la cabeza de su compañero, y metióle su espada por el costado, cayendo así á una; por lo que fué llamado aquel lugar, Helcath-assurim, el cual está en Gabaón.  
+> <sup>17</sup> Y hubo aquel día una batalla muy recia, y Abner y los hombres de Israel fueron vencidos de los siervos de David.  
+> <sup>18</sup> Y estaban allí los tres hijos de Sarvia: Joab, y Abisai, y Asael. Este Asael era suelto de pies como un corzo del campo.  
+> <sup>19</sup> El cual Asael siguió á Abner, yendo tras de él sin apartarse á diestra ni á siniestra.  
+> <sup>20</sup> Y Abner miró atrás, y dijo: ¿No eres tú Asael? Y él respondió: Sí.  
+> <sup>21</sup> Entonces Abner le dijo: Apártate á la derecha ó á la izquierda, y agárrate alguno de los mancebos, y toma para ti sus despojos. Pero Asael no quiso apartarse de en pos de él.  
+> <sup>22</sup> Y Abner tornó á decir á Asael: Apártate de en pos de mí, porque te heriré derribándote en tierra, y después ¿cómo levantaré mi rostro á tu hermano Joab?  
+> <sup>23</sup> Y no queriendo él irse, hiriólo Abner con el regatón de la lanza por la quinta costilla, y salióle la lanza por las espaldas, y cayó allí, y murió en aquel mismo sitio. Y todos los que venían por aquel lugar donde Asael había caído y estaba muerto, se paraban.  
+> <sup>24</sup> Mas Joab y Abisai siguieron á Abner; y púsoseles el sol cuando llegaron al collado de Amma, que está delante de Gía, junto al camino del desierto de Gabaón.  
+> <sup>25</sup> Y juntáronse los hijos de Benjamín en un escuadrón con Abner, y paráronse en la cumbre del collado.  
+> <sup>26</sup> Y Abner dió voces á Joab, diciendo: ¿Consumirá la espada perpetuamente? ¿no sabes tú que al cabo se sigue amargura? ¿hasta cuándo no has de decir al pueblo que se vuelvan de seguir á sus hermanos?  
+> <sup>27</sup> Y Joab respondió: Vive Dios que si no hubieras hablado, ya desde esta mañana el pueblo hubiera dejado de seguir á sus hermanos.  
+> <sup>28</sup> Entonces Joab tocó el cuerno, y todo el pueblo se detuvo, y no siguió más á los de Israel, ni peleó más.  
+> <sup>29</sup> Y Abner y los suyos caminaron por la campiña toda aquella noche, y pasando el Jordán cruzaron por todo Bitrón, y llegaron á Mahanaim.  
+> <sup>30</sup> Joab también volvió de seguir á Abner, y juntando todo el pueblo, faltaron de los siervos de David diecinueve hombres, y Asael.  
+> <sup>31</sup> Mas los siervos de David hirieron de los de Benjamín y de los de Abner, trescientos y sesenta hombres, que murieron. Tomaron luego á Asael, y sepultáronlo en el sepulcro de su padre en Beth-lehem.  
+> <sup>32</sup> Y caminaron toda aquella noche Joab y los suyos, y amanecióles en Hebrón.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -273,6 +339,39 @@ Respuesta: Describir qué se halló, indicar qué relato se relaciona y señalar
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Reyes 21:23; 2 Reyes 9:30-37; Miqueas 5:2; Mateo 2:1; Isaías 53:3-5 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Reyes 21:23**
+
+> <sup>23</sup> De Jezabel también ha hablado Jehová, diciendo: Los perros comerán á Jezabel en la barbacana de Jezreel.  
+
+**2 Reyes 9:30-37**
+
+> <sup>30</sup> Vino después Jehú á Jezreel: y como Jezabel lo oyó, adornó sus ojos con alcohol, y atavió su cabeza, y asomóse á una ventana.  
+> <sup>31</sup> Y como entraba Jehú por la puerta, ella dijo: ¿Sucedió bien á Zimri, que mató á su señor?  
+> <sup>32</sup> Alzando él entonces su rostro hacia la ventana, dijo: ¿Quién es conmigo? ¿quién? Y miraron hacia él dos ó tres eunucos.  
+> <sup>33</sup> Y él les dijo: Echadla abajo. Y ellos la echaron: y parte de su sangre fué salpicada en la pared, y en los caballos; y él la atropelló.  
+> <sup>34</sup> Entró luego, y después que comió y bebió, dijo: Id ahora á ver aquella maldita, y sepultadla; que es hija de rey.  
+> <sup>35</sup> Empero cuando fueron para sepultarla, no hallaron de ella más que la calavera, y los pies, y las palmas de las manos.  
+> <sup>36</sup> Y volvieron, y dijéronselo. Y él dijo: La palabra de Dios es ésta, la cual él habló por mano de su siervo Elías Thisbita, diciendo: En la heredad de Jezreel comerán los perros las carnes de Jezabel.  
+> <sup>37</sup> Y el cuerpo de Jezabel fué cual estiércol sobre la faz de la tierra en la heredad de Jezreel; de manera que nadie pueda decir: Esta es Jezabel.  
+
+**Miqueas 5:2**
+
+> <sup>2</sup> Mas tú, Beth-lehem Ephrata, pequeña para ser en los millares de Judá, de ti me saldrá el que será Señor en Israel; y sus salidas son desde el principio, desde los días del siglo.  
+
+**Mateo 2:1**
+
+> <sup>1</sup> Y COMO fué nacido Jesús en Bethlehem de Judea en días del rey Herodes, he aquí unos magos vinieron del oriente á Jerusalem,  
+
+**Isaías 53:3-5**
+
+> <sup>3</sup> Despreciado y desechado entre los hombres, varón de dolores, experimentado en quebranto: y como que escondimos de él el rostro, fué menospreciado, y no lo estimamos.  
+> <sup>4</sup> Ciertamente llevó él nuestras enfermedades, y sufrió nuestros dolores; y nosotros le tuvimos por azotado, por herido de Dios y abatido.  
+> <sup>5</sup> Mas él herido fué por nuestras rebeliones, molido por nuestros pecados: el castigo de nuestra paz sobre él; y por su llaga fuimos nosotros curados.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -476,6 +575,23 @@ Respuesta: No: es tan general que casi cualquier hecho la cumpliría
 | Cierre | 10 min | Ticket: responde «¿Qué es la unidad de la Biblia para el programa y qué dicen quienes la discuten?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 2 Timoteo 3:16-17; 2 Pedro 1:21; Isaías 55:9 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**2 Timoteo 3:16-17**
+
+> <sup>16</sup> Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,  
+> <sup>17</sup> Para que el hombre de Dios sea perfecto, enteramente instruído para toda buena obra.  
+
+**2 Pedro 1:21**
+
+> <sup>21</sup> Porque la profecía no fué en los tiempos pasados traída por voluntad humana, sino los santos hombres de Dios hablaron siendo inspirados del Espíritu Santo.  
+
+**Isaías 55:9**
+
+> <sup>9</sup> Como son más altos los cielos que la tierra, así son mis caminos más altos que vuestros caminos, y mis pensamientos más que vuestros pensamientos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -681,6 +797,22 @@ Respuesta: Si la unidad es de tema, de relato o de autoría
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Timoteo 5:18; Deuteronomio 25:4; Lucas 10:7 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Timoteo 5:18**
+
+> <sup>18</sup> Porque la Escritura dice: No embozarás al buey que trilla; y: Digno es el obrero de su jornal.  
+
+**Deuteronomio 25:4**
+
+> <sup>4</sup> No pondrás bozal al buey cuando trillare.  
+
+**Lucas 10:7**
+
+> <sup>7</sup> Y posad en aquella misma casa, comiendo y bebiendo lo que os dieren; porque el obrero digno es de su salario. No os paséis de casa en casa.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -884,6 +1016,40 @@ Respuesta: Las listas católica y ortodoxa incluyen más libros
 | Cierre | 10 min | Ticket: responde «¿Qué efecto atribuye el programa a la Biblia y cómo se distingue un testimonio de una evidencia?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Hebreos 4:12; 2 Timoteo 3:16-17; Salmos 119:105; Romanos 15:4; Isaías 40:8; Juan 1:14; Juan 8:31-32 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hebreos 4:12**
+
+> <sup>12</sup> Porque la palabra de Dios es viva y eficaz, y más penetrante que toda espada de dos filos: y que alcanza hasta partir el alma, y aun el espíritu, y las coyunturas y tuétanos, y discierne los pensamientos y las intenciones del corazón.  
+
+**2 Timoteo 3:16-17**
+
+> <sup>16</sup> Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,  
+> <sup>17</sup> Para que el hombre de Dios sea perfecto, enteramente instruído para toda buena obra.  
+
+**Salmos 119:105**
+
+> <sup>105</sup> NUN. Lámpara es á mis pies tu palabra, y lumbrera á mi camino.  
+
+**Romanos 15:4**
+
+> <sup>4</sup> Porque las cosas que antes fueron escritas, para nuestra enseñanza fueron escritas; para que por la paciencia, y por la consolación de las Escrituras, tengamos esperanza.  
+
+**Isaías 40:8**
+
+> <sup>8</sup> Sécase la hierba, cáese la flor: mas la palabra del Dios nuestro permanece para siempre.  
+
+**Juan 1:14**
+
+> <sup>14</sup> Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.  
+
+**Juan 8:31-32**
+
+> <sup>31</sup> Y decía Jesús á los Judíos que le habían creído: Si vosotros permaneciereis en mi palabra, seréis verdaderamente mis discípulos;  
+> <sup>32</sup> Y conoceréis la verdad, y la verdad os libertará.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

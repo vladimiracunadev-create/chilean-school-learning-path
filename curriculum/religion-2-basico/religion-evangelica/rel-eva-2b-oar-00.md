@@ -39,9 +39,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -64,6 +64,63 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué elementos compartió Jesús y qué dijo sobre ellos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La Última Cena y sus elementos»; el docente narra Mateo 26:17-29; Marcos 14:12-25; Lucas 22:7-23 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 26:17-29**
+
+> <sup>17</sup> Y el primer día de la fiesta de los panes sin levadura, vinieron los discípulos á Jesús, diciéndole: ¿Dónde quieres que aderecemos para ti para comer la pascua?  
+> <sup>18</sup> Y él dijo: Id á la ciudad á cierto hombre, y decidle: El Maestro dice: Mi tiempo está cerca; en tu casa haré la pascua con mis discípulos.  
+> <sup>19</sup> Y los discípulos hicieron como Jesús les mandó, y aderezaron la pascua.  
+> <sup>20</sup> Y como fué la tarde del día, se sentó á la mesa con los doce.  
+> <sup>21</sup> Y comiendo ellos, dijo: De cierto os digo, que uno de vosotros me ha de entregar.  
+> <sup>22</sup> Y entristecidos ellos en gran manera, comenzó cada uno de ellos á decirle: ¿Soy yo, Señor?  
+> <sup>23</sup> Entonces él respondiendo, dijo: El que mete la mano conmigo en el plato, ése me ha de entregar.  
+> <sup>24</sup> A la verdad el Hijo del hombre va, como está escrito de él; mas ¡ay de aquel hombre por quien el Hijo del hombre es entregado! bueno le fuera al tal hombre no haber nacido.  
+> <sup>25</sup> Entonces respondiendo Judas, que le entregaba, dijo: ¿Soy yo, Maestro? Dícele: Tú lo has dicho.  
+> <sup>26</sup> Y comiendo ellos, tomó Jesús el pan, y bendijo, y lo partió, y dió á sus discípulos, y dijo: Tomad, comed: esto es mi cuerpo.  
+> <sup>27</sup> Y tomando el vaso, y hechas gracias, les dió, diciendo: Bebed de él todos;  
+> <sup>28</sup> Porque esto es mi sangre del nuevo pacto, la cual es derramada por muchos para remisión de los pecados.  
+> <sup>29</sup> Y os digo, que desde ahora no beberé más de este fruto de la vid, hasta aquel día, cuando lo tengo de beber nuevo con vosotros en el reino de mi Padre.  
+
+**Marcos 14:12-25**
+
+> <sup>12</sup> Y el primer día de los panes sin levadura, cuando sacrificaban la pascua, sus discípulos le dicen: ¿Dónde quieres que vayamos á disponer para que comas la pascua?  
+> <sup>13</sup> Y envía dos de sus discípulos, y les dice: Id á la ciudad, y os encontrará un hombre que lleva un cántaro de agua; seguidle;  
+> <sup>14</sup> Y donde entrare, decid al señor de la casa: El Maestro dice: ¿Dónde está el aposento donde he de comer la pascua con mis discípulos?  
+> <sup>15</sup> Y él os mostrará un gran cenáculo ya preparado: aderezad para nosotros allí.  
+> <sup>16</sup> Y fueron sus discípulos, y vinieron á la ciudad, y hallaron como les había dicho; y aderezaron la pascua.  
+> <sup>17</sup> Y llegada la tarde, fué con los doce.  
+> <sup>18</sup> Y como se sentaron á la mesa y comiesen, dice Jesús: De cierto os digo que uno de vosotros, que come conmigo, me ha de entregar.  
+> <sup>19</sup> Entonces ellos comenzaron á entristecerse, y á decirle cada uno por sí: ¿ Seré yo? Y el otro: ¿ Seré yo?  
+> <sup>20</sup> Y él respondiendo les dijo: Es uno de los doce que moja conmigo en el plato.  
+> <sup>21</sup> A la verdad el Hijo del hombre va, como está de él escrito; mas ¡ay de aquel hombre por quien el Hijo del hombre es entregado! bueno le fuera á aquel hombre si nunca hubiera nacido.  
+> <sup>22</sup> Y estando ellos comiendo, tomó Jesús pan, y bendiciendo, partió y les dió, y dijo: Tomad, esto es mi cuerpo.  
+> <sup>23</sup> Y tomando el vaso, habiendo hecho gracias, les dió: y bebieron de él todos.  
+> <sup>24</sup> Y les dice: Esto es mi sangre del nuevo pacto, que por muchos es derramada.  
+> <sup>25</sup> De cierto os digo que no beberé más del fruto de la vid, hasta aquel día cuando lo beberé nuevo en el reino de Dios.  
+
+**Lucas 22:7-23**
+
+> <sup>7</sup> Y vino el día de los ázimos, en el cual era necesario matar la pascua.  
+> <sup>8</sup> Y envió á Pedro y á Juan, diciendo: Id, aparejadnos la pascua para que comamos.  
+> <sup>9</sup> Y ellos le dijeron: ¿Dónde quieres que aparejemos?  
+> <sup>10</sup> Y él les dijo: He aquí cuando entrareis en la ciudad, os encontrará un hombre que lleva un cántaro de agua: seguidle hasta la casa donde entrare,  
+> <sup>11</sup> Y decid al padre de la familia de la casa: El Maestro te dice: ¿Dónde está el aposento donde tengo de comer la pascua con mis discípulos?  
+> <sup>12</sup> Entonces él os mostrará un gran cenáculo aderezado; aparejad allí.  
+> <sup>13</sup> Fueron pues, y hallaron como les había dicho; y aparejaron la pascua.  
+> <sup>14</sup> Y como fué hora, sentóse á la mesa, y con él los apóstoles.  
+> <sup>15</sup> Y les dijo: En gran manera he deseado comer con vosotros esta pascua antes que padezca;  
+> <sup>16</sup> Porque os digo que no comeré más de ella, hasta que se cumpla en el reino de Dios.  
+> <sup>17</sup> Y tomando el vaso, habiendo dado gracias, dijo: Tomad esto, y partidlo entre vosotros;  
+> <sup>18</sup> Porque os digo, que no beberé más del fruto de la vid, hasta que el reino de Dios venga.  
+> <sup>19</sup> Y tomando el pan, habiendo dado gracias, partió, y les dió, diciendo: Esto es mi cuerpo, que por vosotros es dado: haced esto en memoria de mí.  
+> <sup>20</sup> Asimismo también el vaso, después que hubo cenado, diciendo: Este vaso es el nuevo pacto en mi sangre, que por vosotros se derrama.  
+> <sup>21</sup> Con todo eso, he aquí la mano del que me entrega, conmigo en la mesa.  
+> <sup>22</sup> Y á la verdad el Hijo del hombre va, según lo que está determinado; empero ¡ay de aquel hombre por el cual es entregado!  
+> <sup>23</sup> Ellos entonces comenzaron á preguntar entre sí, cuál de ellos sería el que había de hacer esto.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -269,6 +326,59 @@ Respuesta: Lo partió, lo repartió y dijo que era su cuerpo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Arresto, juicio y muerte de Jesús»; el docente narra Mateo 26:47-50; Mateo 27:11-26; Mateo 27:45-56; Juan 15:13; Juan 18:1 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 26:47-50**
+
+> <sup>47</sup> Y hablando aún él, he aquí Judas, uno de los doce, vino, y con él mucha gente con espadas y con palos, de parte de los príncipes de los sacerdotes, y de los ancianos del pueblo.  
+> <sup>48</sup> Y el que le entregaba les había dado señal, diciendo: Al que yo besare, aquél es: prendedle.  
+> <sup>49</sup> Y luego que llegó á Jesús, dijo: Salve, Maestro. Y le besó.  
+> <sup>50</sup> Y Jesús le dijo: Amigo, ¿á qué vienes? Entonces llegaron, y echaron mano á Jesús, y le prendieron.  
+
+**Mateo 27:11-26**
+
+> <sup>11</sup> Y Jesús estuvo delante del presidente; y el presidente le preguntó, diciendo: ¿Eres tú el Rey de los judíos? Y Jesús le dijo: Tú lo dices.  
+> <sup>12</sup> Y siendo acusado por los príncipes de los sacerdotes, y por los ancianos, nada respondió.  
+> <sup>13</sup> Pilato entonces le dice: ¿No oyes cuántas cosas testifican contra ti?  
+> <sup>14</sup> Y no le respondió ni una palabra; de tal manera que el presidente se maravillaba mucho.  
+> <sup>15</sup> Y en el día de la fiesta acostumbraba el presidente soltar al pueblo un preso, cual quisiesen.  
+> <sup>16</sup> Y tenían entonces un preso famoso que se llamaba Barrabás.  
+> <sup>17</sup> Y juntos ellos, les dijo Pilato: ¿Cuál queréis que os suelte? ¿á Barrabás, ó á Jesús que se dice el Cristo?  
+> <sup>18</sup> Porque sabía que por envidia le habían entregado.  
+> <sup>19</sup> Y estando él sentado en el tribunal, su mujer envió á él, diciendo: No tengas que ver con aquel justo; porque hoy he padecido muchas cosas en sueños por causa de él.  
+> <sup>20</sup> Mas los príncipes de los sacerdotes y los ancianos, persuadieron al pueblo que pidiese á Barrabás, y á Jesús matase.  
+> <sup>21</sup> Y respondiendo el presidente les dijo: ¿Cuál de los dos queréis que os suelte? Y ellos dijeron: A Barrabás.  
+> <sup>22</sup> Pilato les dijo: ¿Qué pues haré de Jesús que se dice el Cristo? Dícenle todos: Sea crucificado.  
+> <sup>23</sup> Y el presidente les dijo: Pues ¿qué mal ha hecho? Mas ellos gritaban más, diciendo: Sea crucificado.  
+> <sup>24</sup> Y viendo Pilato que nada adelantaba, antes se hacía más alboroto, tomando agua se lavó las manos delante del pueblo, diciendo: Inocente soy yo de la sangre de este justo: veréis lo vosotros.  
+> <sup>25</sup> Y respondiendo todo el pueblo, dijo: Su sangre sea sobre nosotros, y sobre nuestros hijos.  
+> <sup>26</sup> Entonces les soltó á Barrabás: y habiendo azotado á Jesús, le entregó para ser crucificado.  
+
+**Mateo 27:45-56**
+
+> <sup>45</sup> Y desde la hora de sexta fueron tinieblas sobre toda la tierra hasta la hora de nona.  
+> <sup>46</sup> Y cerca de la hora de nona, Jesús exclamó con grande voz, diciendo: Eli, Eli, ¿lama sabachtani? Esto es: Dios mío, Dios mío, ¿por qué me has desamparado?  
+> <sup>47</sup> Y algunos de los que estaban allí, oyéndolo, decían: A Elías llama éste.  
+> <sup>48</sup> Y luego, corriendo uno de ellos, tomó una esponja, y la hinchió de vinagre, y poniéndola en una caña, dábale de beber.  
+> <sup>49</sup> Y los otros decían: Deja, veamos si viene Elías á librarle.  
+> <sup>50</sup> Mas Jesús, habiendo otra vez exclamado con grande voz, dió el espíritu.  
+> <sup>51</sup> Y he aquí, el velo del templo se rompió en dos, de alto á bajo: y la tierra tembló, y las piedras se hendieron;  
+> <sup>52</sup> Y abriéronse los sepulcros, y muchos cuerpos de santos que habían dormido, se levantaron;  
+> <sup>53</sup> Y salidos de los sepulcros, después de su resurrección, vinieron á la santa ciudad, y aparecieron á muchos.  
+> <sup>54</sup> Y el centurión, y los que estaban con él guardando á Jesús, visto el terremoto, y las cosas que habían sido hechas, temieron en gran manera, diciendo: Verdaderamente Hijo de Dios era éste.  
+> <sup>55</sup> Y estaban allí muchas mujeres mirando de lejos, las cuales habían seguido de Galilea á Jesús, sirviéndole:  
+> <sup>56</sup> Entre las cuales estaban María Magdalena, y María la madre de Jacobo y de José, y la madre de los hijos de Zebedeo.  
+
+**Juan 15:13**
+
+> <sup>13</sup> Nadie tiene mayor amor que este, que ponga alguno su vida por sus amigos.  
+
+**Juan 18:1**
+
+> <sup>1</sup> COMO Jesús hubo dicho estas cosas, salióse con sus discípulos tras el arroyo de Cedrón, donde estaba un huerto, en el cual entró Jesús y sus discípulos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y hojas usadas. No necesitas comprar nada.
@@ -472,6 +582,33 @@ Respuesta: Lo condenaron sin mostrar un mal que él hubiera hecho
 | Cierre | 10 min | Ticket: responde «¿Qué encargo dio Jesús a sus discípulos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La resurrección y la gran comisión»; el docente narra Mateo 28:1-20 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 28:1-20**
+
+> <sup>1</sup> Y LA víspera de sábado, que amanece para el primer día de la semana, vino María Magdalena, y la otra María, á ver el sepulcro.  
+> <sup>2</sup> Y he aquí, fué hecho un gran terremoto: porque el ángel del Señor, descendiendo del cielo y llegando, había revuelto la piedra, y estaba sentado sobre ella.  
+> <sup>3</sup> Y su aspecto era como un relámpago, y su vestido blanco como la nieve.  
+> <sup>4</sup> Y de miedo de él los guardas se asombraron, y fueron vueltos como muertos.  
+> <sup>5</sup> Y respondiendo el ángel, dijo á las mujeres: No temáis vosotras; porque yo sé que buscáis á Jesús, que fué crucificado.  
+> <sup>6</sup> No está aquí; porque ha resucitado, como dijo. Venid, ved el lugar donde fué puesto el Señor.  
+> <sup>7</sup> E id presto, decid á sus discípulos que ha resucitado de los muertos: y he aquí va delante de vosotros á Galilea; allí le veréis; he aquí, os lo he dicho.  
+> <sup>8</sup> Entonces ellas, saliendo del sepulcro con temor y gran gozo, fueron corriendo á dar las nuevas á sus discípulos. Y mientras iban á dar las nuevas á sus discípulos,  
+> <sup>9</sup> He aquí, Jesús les sale al encuentro, diciendo: Salve. Y ellas se llegaron y abrazaron sus pies, y le adoraron.  
+> <sup>10</sup> Entonces Jesús les dice: No temáis: id, dad las nuevas á mis hermanos, para que vayan á Galilea, y allí me verán.  
+> <sup>11</sup> Y yendo ellas, he aquí unos de la guardia vinieron á la ciudad, y dieron aviso á los príncipes de los sacerdotes de todas las cosas que habían acontecido.  
+> <sup>12</sup> Y juntados con los ancianos, y habido consejo, dieron mucho dinero á los soldados,  
+> <sup>13</sup> Diciendo: Decid: Sus discípulos vinieron de noche, y le hurtaron, durmiendo nosotros.  
+> <sup>14</sup> Y si esto fuere oído del presidente, nosotros le persuadiremos, y os haremos seguros.  
+> <sup>15</sup> Y ellos, tomando el dinero, hicieron como estaban instruídos: y este dicho fué divulgado entre los Judíos hasta el día de hoy.  
+> <sup>16</sup> Mas los once discípulos se fueron á Galilea, al monte donde Jesús les había ordenado.  
+> <sup>17</sup> Y como le vieron, le adoraron: mas algunos dudaban.  
+> <sup>18</sup> Y llegando Jesús, les habló, diciendo: Toda potestad me es dada en el cielo y en la tierra.  
+> <sup>19</sup> Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
+> <sup>20</sup> Enseñándoles que guarden todas las cosas que os he mandado: y he aquí, yo estoy con vosotros todos los días, hasta el fin del mundo. Amén.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

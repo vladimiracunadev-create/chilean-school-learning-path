@@ -39,9 +39,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -64,6 +64,24 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué dice el relato sobre cómo comenzó todo?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Dios, el poderoso Creador del universo»; el docente narra Génesis 1:1-3; Salmo 8:3; Hebreos 11:3 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:1-3**
+
+> <sup>1</sup> EN el principio crió Dios los cielos y la tierra.  
+> <sup>2</sup> Y la tierra estaba desordenada y vacía, y las tinieblas estaban sobre la haz del abismo, y el Espíritu de Dios se movía sobre la haz de las aguas.  
+> <sup>3</sup> Y dijo Dios: Sea la luz: y fué la luz.  
+
+**Salmo 8:3**
+
+> <sup>3</sup> Cuando veo tus cielos, obra de tus dedos, la luna y las estrellas que tú formaste:  
+
+**Hebreos 11:3**
+
+> <sup>3</sup> Por la fe entendemos haber sido compuestos los siglos por la palabra de Dios, siendo hecho lo que se ve, de lo que no se veía.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -269,6 +287,42 @@ Respuesta: Decir «Hebreos enseña que el universo fue formado por la palabra de
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Los seis días de la creación»; el docente narra Génesis 1:3-31 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 1:3-31**
+
+> <sup>3</sup> Y dijo Dios: Sea la luz: y fué la luz.  
+> <sup>4</sup> Y vió Dios que la luz era buena: y apartó Dios la luz de las tinieblas.  
+> <sup>5</sup> Y llamó Dios á la luz Día, y á las tinieblas llamó Noche: y fué la tarde y la mañana un día.  
+> <sup>6</sup> Y dijo Dios: Haya expansión en medio de las aguas, y separe las aguas de las aguas.  
+> <sup>7</sup> E hizo Dios la expansión, y apartó las aguas que estaban debajo de la expansión, de las aguas que estaban sobre la expansión: y fué así.  
+> <sup>8</sup> Y llamó Dios á la expansión Cielos: y fué la tarde y la mañana el día segundo.  
+> <sup>9</sup> Y dijo Dios: Júntense las aguas que están debajo de los cielos en un lugar, y descúbrase la seca: y fué así.  
+> <sup>10</sup> Y llamó Dios á la seca Tierra, y á la reunión de las aguas llamó Mares: y vió Dios que era bueno.  
+> <sup>11</sup> Y dijo Dios: Produzca la tierra hierba verde, hierba que dé simiente; árbol de fruto que dé fruto según su género, que su simiente esté en él, sobre la tierra: y fué así.  
+> <sup>12</sup> Y produjo la tierra hierba verde, hierba que da simiente según su naturaleza, y árbol que da fruto, cuya simiente está en él, según su género: y vió Dios que era bueno.  
+> <sup>13</sup> Y fué la tarde y la mañana el día tercero.  
+> <sup>14</sup> Y dijo Dios: Sean lumbreras en la expansión de los cielos para apartar el día y la noche: y sean por señales, y para las estaciones, y para días y años;  
+> <sup>15</sup> Y sean por lumbreras en la expansión de los cielos para alumbrar sobre la tierra: y fué así.  
+> <sup>16</sup> E hizo Dios las dos grandes lumbreras; la lumbrera mayor para que señorease en el día, y la lumbrera menor para que señorease en la noche: hizo también las estrellas.  
+> <sup>17</sup> Y púsolas Dios en la expansión de los cielos, para alumbrar sobre la tierra,  
+> <sup>18</sup> Y para señorear en el día y en la noche, y para apartar la luz y las tinieblas: y vió Dios que era bueno.  
+> <sup>19</sup> Y fué la tarde y la mañana el día cuarto.  
+> <sup>20</sup> Y dijo Dios: Produzcan las aguas reptil de ánima viviente, y aves que vuelen sobre la tierra, en la abierta expansión de los cielos.  
+> <sup>21</sup> Y crió Dios las grandes ballenas, y toda cosa viva que anda arrastrando, que las aguas produjeron según su género, y toda ave alada según su especie: y vió Dios que era bueno.  
+> <sup>22</sup> Y Dios los bendijo diciendo: Fructificad y multiplicad, y henchid las aguas en los mares, y las aves se multipliquen en la tierra.  
+> <sup>23</sup> Y fué la tarde y la mañana el día quinto.  
+> <sup>24</sup> Y dijo Dios: Produzca la tierra seres vivientes según su género, bestias y serpientes y animales de la tierra según su especie: y fué así.  
+> <sup>25</sup> E hizo Dios animales de la tierra según su género, y ganado según su género, y todo animal que anda arrastrando sobre la tierra según su especie: y vió Dios que era bueno.  
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
+> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
+> <sup>30</sup> Y á toda bestia de la tierra, y á todas las aves de los cielos, y á todo lo que se mueve sobre la tierra, en que hay vida, toda hierba verde les será para comer: y fué así.  
+> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hoja, lápiz y lápices de colores. Puedes responder escribiendo, dibujando o hablando. No necesitas internet ni comprar materiales.
@@ -472,6 +526,24 @@ Respuesta: El auto
 | Cierre | 10 min | Ticket: responde «Según esta tradición, ¿qué muestra la naturaleza?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La creación habla de su Creador»; el docente narra Génesis 1:31; Génesis 2:7-9; Romanos 1:20 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:31**
+
+> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+
+**Génesis 2:7-9**
+
+> <sup>7</sup> Formó, pues, Jehová Dios al hombre del polvo de la tierra, y alentó en su nariz soplo de vida; y fué el hombre en alma viviente.  
+> <sup>8</sup> Y había Jehová Dios plantado un huerto en Edén al oriente, y puso allí al hombre que había formado.  
+> <sup>9</sup> Y había Jehová Dios hecho nacer de la tierra todo árbol delicioso á la vista, y bueno para comer: también el árbol de vida en medio del huerto, y el árbol de ciencia del bien y del mal.  
+
+**Romanos 1:20**
+
+> <sup>20</sup> Porque las cosas invisibles de él, su eterna potencia y divinidad, se echan de ver desde la creación del mundo, siendo entendidas por las cosas que son hechas; de modo que son inexcusables:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -678,6 +750,19 @@ Respuesta: Polvo de la tierra, aliento y jardín
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Cada persona tiene valor»; el docente narra Génesis 1:26-27; 1 Corintios 6:20 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 1:26-27**
+
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+
+**1 Corintios 6:20**
+
+> <sup>20</sup> Porque comprados sois por precio: glorificad pues á Dios en vuestro cuerpo y en vuestro espíritu, los cuales son de Dios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hoja, lápiz y lápices de colores. Puedes responder escribiendo, dibujando o hablando. No necesitas internet ni comprar materiales.
@@ -881,6 +966,18 @@ Respuesta: Preguntarle y lanzar desde una distancia que le sirva
 | Cierre | 10 min | Ticket: responde «¿Cómo presenta este pasaje el amor de Dios?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Dios quiere relacionarse porque ama»; el docente narra 1 Juan 3:1; Romanos 5:8 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Juan 3:1**
+
+> <sup>1</sup> MIRAD cuál amor nos ha dado el Padre, que seamos llamados hijos de Dios: por esto el mundo no nos conoce, porque no le conoce á él.  
+
+**Romanos 5:8**
+
+> <sup>8</sup> Mas Dios encarece su caridad para con nosotros, porque siendo aún pecadores, Cristo murió por nosotros.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1086,6 +1183,28 @@ Respuesta: La de querer estar cerca de quien se ama
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Responsables de cuidar lo creado»; el docente narra Génesis 1:27-28; Salmo 8:4-9; Salmo 115:16 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 1:27-28**
+
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
+
+**Salmo 8:4-9**
+
+> <sup>4</sup> Digo: ¿Qué es el hombre, para que tengas de él memoria, y el hijo del hombre, que lo visites?  
+> <sup>5</sup> Pues le has hecho poco menor que los ángeles, y coronástelo de gloria y de lustre.  
+> <sup>6</sup> Hicístelo enseñorear de las obras de tus manos; todo lo pusiste debajo de sus pies:  
+> <sup>7</sup> Ovejas, y bueyes, todo ello; y asimismo las bestias del campo;  
+> <sup>8</sup> Las aves de los cielos, y los peces de la mar; todo cuanto pasa por los senderos de la mar.  
+> <sup>9</sup> Oh Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra!  
+
+**Salmo 115:16**
+
+> <sup>16</sup> Los cielos son los cielos de Jehová: y ha dado la tierra á los hijos de los hombres.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hoja, lápiz y lápices de colores. Puedes responder escribiendo, dibujando o hablando. No necesitas internet ni comprar materiales.
@@ -1289,6 +1408,27 @@ Respuesta: Sí, porque cuida algo que tiene a cargo
 | Cierre | 10 min | Ticket: responde «¿Qué cualidad de Dios se menciona en cada pasaje?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Cómo describe la Biblia a Dios»; el docente narra 1 Juan 4:16; Romanos 11:33; Deuteronomio 33:27; Efesios 1:11-12 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Juan 4:16**
+
+> <sup>16</sup> Y nosotros hemos conocido y creído el amor que Dios tiene para con nosotros. Dios es amor; y el que vive en amor, vive en Dios, y Dios en él.  
+
+**Romanos 11:33**
+
+> <sup>33</sup> ¡Oh profundidad de las riquezas de la sabiduría y de la ciencia de Dios! ¡Cuán incomprensibles son sus juicios, é inescrutables sus caminos!  
+
+**Deuteronomio 33:27**
+
+> <sup>27</sup> El eterno Dios es tu refugio, y acá abajo los brazos eternos; él echará de delante de ti al enemigo, y dirá: Destruye.  
+
+**Efesios 1:11-12**
+
+> <sup>11</sup> En él digo, en quien asimismo tuvimos suerte, habiendo sido predestinados conforme al propósito del que hace todas las cosas según el consejo de su voluntad,  
+> <sup>12</sup> Para que seamos para alabanza de su gloria, nosotros que antes esperamos en Cristo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -43,9 +43,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,36 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué enseña la tradición sobre a quién pertenece la creación y qué consecuencia tiene?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 1:26-31; Génesis 2:5; Salmos 24:1-2; Salmos 8:6; Salmos 89:11 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:26-31**
+
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
+> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
+> <sup>30</sup> Y á toda bestia de la tierra, y á todas las aves de los cielos, y á todo lo que se mueve sobre la tierra, en que hay vida, toda hierba verde les será para comer: y fué así.  
+> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+
+**Génesis 2:5**
+
+> <sup>5</sup> Y toda planta del campo antes que fuese en la tierra, y toda hierba del campo antes que naciese: porque aun no había Jehová Dios hecho llover sobre la tierra, ni había hombre para que labrase la tierra;  
+
+**Salmos 24:1-2**
+
+> <sup>1</sup> Salmo de David. DE Jehová es la tierra y su plenitud; el mundo, y los que en él habitan.  
+> <sup>2</sup> Porque él la fundó sobre los mares, y afirmóla sobre los ríos.  
+
+**Salmos 8:6**
+
+> <sup>6</sup> Hicístelo enseñorear de las obras de tus manos; todo lo pusiste debajo de sus pies:  
+
+**Salmos 89:11**
+
+> <sup>11</sup> Tuyos los cielos, tuya también la tierra: el mundo y su plenitud, tú lo fundaste.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -273,6 +303,24 @@ Respuesta: Texto
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Levítico 25:1-7; Génesis 2:15 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Levítico 25:1-7**
+
+> <sup>1</sup> Y JEHOVÁ habló á Moisés en el monte de Sinaí, diciendo:  
+> <sup>2</sup> Habla á los hijos de Israel, y diles: Cuando hubiereis entrado en la tierra que yo os doy, la tierra hará sábado á Jehová.  
+> <sup>3</sup> Seis años sembrarás tu tierra, y seis años podarás tu viña, y cogerás sus frutos;  
+> <sup>4</sup> Y el séptimo año la tierra tendrá sábado de holganza, sábado á Jehová: no sembrarás tu tierra, ni podarás tu viña.  
+> <sup>5</sup> Lo que de suyo se naciere en tu tierra segada, no lo segarás; y las uvas de tu viñedo no vendimiarás: año de holganza será á la tierra.  
+> <sup>6</sup> Mas el sábado de la tierra os será para comer á ti, y á tu siervo, y á tu sierva, y á tu criado, y á tu extranjero que morare contigo:  
+> <sup>7</sup> Y á tu animal, y á la bestia que hubiere en tu tierra, será todo el fruto de ella para comer.  
+
+**Génesis 2:15**
+
+> <sup>15</sup> Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y, si la prefieres, calculadora. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes, los medios y los casos son inventados.
@@ -476,6 +524,40 @@ Respuesta: El descanso de la tierra
 | Cierre | 10 min | Ticket: responde «¿Qué mandatos concretos protegen a la tierra y a los animales en la Biblia?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Éxodo 23:10-12; Levítico 25:1-7; Deuteronomio 25:4; Salmos 36:6; Salmos 104:14-16 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Éxodo 23:10-12**
+
+> <sup>10</sup> Seis años sembrarás tu tierra, y allegarás su cosecha:  
+> <sup>11</sup> Mas el séptimo la dejarás vacante y soltarás, para que coman los pobres de tu pueblo; y de lo que quedare comerán las bestias del campo; así harás de tu viña y de tu olivar.  
+> <sup>12</sup> Seis días harás tus negocios, y al séptimo día holgarás, á fin que descanse tu buey y tu asno, y tome refrigerio el hijo de tu sierva, y el extranjero.  
+
+**Levítico 25:1-7**
+
+> <sup>1</sup> Y JEHOVÁ habló á Moisés en el monte de Sinaí, diciendo:  
+> <sup>2</sup> Habla á los hijos de Israel, y diles: Cuando hubiereis entrado en la tierra que yo os doy, la tierra hará sábado á Jehová.  
+> <sup>3</sup> Seis años sembrarás tu tierra, y seis años podarás tu viña, y cogerás sus frutos;  
+> <sup>4</sup> Y el séptimo año la tierra tendrá sábado de holganza, sábado á Jehová: no sembrarás tu tierra, ni podarás tu viña.  
+> <sup>5</sup> Lo que de suyo se naciere en tu tierra segada, no lo segarás; y las uvas de tu viñedo no vendimiarás: año de holganza será á la tierra.  
+> <sup>6</sup> Mas el sábado de la tierra os será para comer á ti, y á tu siervo, y á tu sierva, y á tu criado, y á tu extranjero que morare contigo:  
+> <sup>7</sup> Y á tu animal, y á la bestia que hubiere en tu tierra, será todo el fruto de ella para comer.  
+
+**Deuteronomio 25:4**
+
+> <sup>4</sup> No pondrás bozal al buey cuando trillare.  
+
+**Salmos 36:6**
+
+> <sup>6</sup> Tu justicia como los montes de Dios, tus juicios abismo grande: oh Jehová, al hombre y al animal conservas.  
+
+**Salmos 104:14-16**
+
+> <sup>14</sup> El que hace producir el heno para las bestias, y la hierba para el servicio del hombre; sacando el pan de la tierra.  
+> <sup>15</sup> Y el vino que alegra el corazón del hombre, y el aceite que hace lucir el rostro, y el pan que sustenta el corazón del hombre.  
+> <sup>16</sup> Llénanse de jugo los árboles de Jehová, los cedros del Líbano que él plantó.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -681,6 +763,36 @@ Respuesta: Deuteronomio 25:4
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 3:17-19; Hebreos 6:7-8; Romanos 8:19-22; Isaías 40:11; Apocalipsis 4:11 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 3:17-19**
+
+> <sup>17</sup> Y al hombre dijo: Por cuanto obedeciste á la voz de tu mujer, y comiste del árbol de que te mandé diciendo, No comerás de él; maldita será la tierra por amor de ti; con dolor comerás de ella todos los días de tu vida;  
+> <sup>18</sup> Espinos y cardos te producirá, y comerás hierba del campo;  
+> <sup>19</sup> En el sudor de tu rostro comerás el pan hasta que vuelvas á la tierra; porque de ella fuiste tomado: pues polvo eres, y al polvo serás tornado.  
+
+**Hebreos 6:7-8**
+
+> <sup>7</sup> Porque la tierra que embebe el agua que muchas veces vino sobre ella, y produce hierba provechosa á aquellos de los cuales es labrada, recibe bendición de Dios:  
+> <sup>8</sup> Mas la que produce espinas y abrojos, es reprobada, y cercana de maldición; cuyo fin será el ser abrasada.  
+
+**Romanos 8:19-22**
+
+> <sup>19</sup> Porque el continuo anhelar de las criaturas espera la manifestación de los hijos de Dios.  
+> <sup>20</sup> Porque las criaturas sujetas fueron á vanidad, no de grado, mas por causa del que las sujetó con esperanza,  
+> <sup>21</sup> Que también las mismas criaturas serán libradas de la servidumbre de corrupción en la libertad gloriosa de los hijos de Dios.  
+> <sup>22</sup> Porque sabemos que todas las criaturas gimen á una, y á una están de parto hasta ahora.  
+
+**Isaías 40:11**
+
+> <sup>11</sup> Como pastor apacentará su rebaño; en su brazo cogerá los corderos, y en su seno los llevará; pastoreará suavemente las paridas.  
+
+**Apocalipsis 4:11**
+
+> <sup>11</sup> Señor, digno eres de recibir gloria y honra y virtud: porque tú criaste todas las cosas, y por tu voluntad tienen ser y fueron criadas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y, si la prefieres, calculadora. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes, los medios y los casos son inventados.
@@ -884,6 +996,37 @@ Respuesta: Creencia de la tradición
 | Cierre | 10 min | Ticket: responde «¿Qué esperanza plantean los textos para la creación y qué acciones inspira?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Romanos 8:19-20; Isaías 11:6-9; Isaías 40:11; Génesis 9:1-3; Génesis 9:9-10 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Romanos 8:19-20**
+
+> <sup>19</sup> Porque el continuo anhelar de las criaturas espera la manifestación de los hijos de Dios.  
+> <sup>20</sup> Porque las criaturas sujetas fueron á vanidad, no de grado, mas por causa del que las sujetó con esperanza,  
+
+**Isaías 11:6-9**
+
+> <sup>6</sup> Morará el lobo con el cordero, y el tigre con el cabrito se acostará: el becerro y el león y la bestia doméstica andarán juntos, y un niño los pastoreará.  
+> <sup>7</sup> La vaca y la osa pacerán, sus crías se echarán juntas; y el león como el buey comerá paja.  
+> <sup>8</sup> Y el niño de teta se entretendrá sobre la cueva del áspid, y el recién destetado extenderá su mano sobre la caverna del basilisco.  
+> <sup>9</sup> No harán mal ni dañarán en todo mi santo monte; porque la tierra será llena del conocimiento de Jehová, como cubren la mar las aguas.  
+
+**Isaías 40:11**
+
+> <sup>11</sup> Como pastor apacentará su rebaño; en su brazo cogerá los corderos, y en su seno los llevará; pastoreará suavemente las paridas.  
+
+**Génesis 9:1-3**
+
+> <sup>1</sup> Y BENDIJO Dios á Noé y á sus hijos, y díjoles: Fructificad, y multiplicad, y henchid la tierra:  
+> <sup>2</sup> Y vuestro temor y vuestro pavor será sobre todo animal de la tierra, y sobre toda ave de los cielos, en todo lo que se moverá en la tierra, y en todos los peces del mar: en vuestra mano son entregados.  
+> <sup>3</sup> Todo lo que se mueve y vive, os será para mantenimiento: así como las legumbres y hierbas, os lo he dado todo.  
+
+**Génesis 9:9-10**
+
+> <sup>9</sup> Yo, he aquí que yo establezco mi pacto con vosotros, y con vuestra simiente después de vosotros;  
+> <sup>10</sup> Y con toda alma viviente que está con vosotros, de aves, de animales, y de toda bestia de la tierra que está con vosotros; desde todos los que salieron del arca hasta todo animal de la tierra.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

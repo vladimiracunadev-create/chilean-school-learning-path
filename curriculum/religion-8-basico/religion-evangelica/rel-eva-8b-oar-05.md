@@ -44,9 +44,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -69,6 +69,39 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué prácticas y actitudes asocia esta tradición a la comunión con Dios?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Cómo mantener la comunión con Dios»; el docente narra Romanos 8:1-17; 1 Crónicas 28:9; Juan 15:4-5 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Romanos 8:1-17**
+
+> <sup>1</sup> AHORA pues, ninguna condenación hay para los que están en Cristo Jesús, los que no andan conforme á la carne, mas conforme al espíritu.  
+> <sup>2</sup> Porque la ley del Espíritu de vida en Cristo Jesús me ha librado de la ley del pecado y de la muerte.  
+> <sup>3</sup> Porque lo que era imposible á la ley, por cuanto era débil por la carne, Dios enviando á su Hijo en semejanza de carne de pecado, y á causa del pecado, condenó al pecado en la carne;  
+> <sup>4</sup> Para que la justicia de la ley fuese cumplida en nosotros, que no andamos conforme á la carne, mas conforme al espíritu.  
+> <sup>5</sup> Porque los que viven conforme á la carne, de las cosas que son de la carne se ocupan; mas los que conforme al espíritu, de las cosas del espíritu.  
+> <sup>6</sup> Porque la intención de la carne es muerte; mas la intención del espíritu, vida y paz:  
+> <sup>7</sup> Por cuanto la intención de la carne es enemistad contra Dios; porque no se sujeta á la ley de Dios, ni tampoco puede.  
+> <sup>8</sup> Así que, los que están en la carne no pueden agradar á Dios.  
+> <sup>9</sup> Mas vosotros no estáis en la carne, sino en el espíritu, si es que el Espíritu de Dios mora en vosotros. Y si alguno no tiene el Espíritu de Cristo, el tal no es de él.  
+> <sup>10</sup> Empero si Cristo está en vosotros, el cuerpo á la verdad está muerto á causa del pecado; mas el espíritu vive á causa de la justicia.  
+> <sup>11</sup> Y si el Espíritu de aquel que levantó de los muertos á Jesús mora en vosotros, el que levantó á Cristo Jesús de los muertos, vivificará también vuestros cuerpos mortales por su Espíritu que mora en vosotros.  
+> <sup>12</sup> Así que, hermanos, deudores somos, no á la carne, para que vivamos conforme á la carne:  
+> <sup>13</sup> Porque si viviereis conforme á la carne, moriréis; mas si por el espíritu mortificáis las obras de la carne, viviréis.  
+> <sup>14</sup> Porque todos los que son guiados por el Espíritu de Dios, los tales son hijos de Dios.  
+> <sup>15</sup> Porque no habéis recibido el espíritu de servidumbre para estar otra vez en temor; mas habéis recibido el espíritu de adopción, por el cual clamamos, Abba, Padre.  
+> <sup>16</sup> Porque el mismo Espíritu da testimonio á nuestro espíritu que somos hijos de Dios.  
+> <sup>17</sup> Y si hijos, también herederos; herederos de Dios, y coherederos de Cristo; si empero padecemos juntamente con él, para que juntamente con él seamos glorificados.  
+
+**1 Crónicas 28:9**
+
+> <sup>9</sup> Y tú, Salomón, hijo mío, conoce al Dios de tu padre, y sírvele con corazón perfecto, y con ánimo voluntario; porque Jehová escudriña los corazones de todos, y entiende toda imaginación de los pensamientos. Si tú le buscares, lo hallarás; mas si lo dejares, él te desechará para siempre.  
+
+**Juan 15:4-5**
+
+> <sup>4</sup> Estad en mí, y yo en vosotros. Como el pámpano no puede llevar fruto de sí mismo, si no estuviere en la vid; así ni vosotros, si no estuviereis en mí.  
+> <sup>5</sup> Yo soy la vid, vosotros los pámpanos: el que está en mí, y yo en él, éste lleva mucho fruto; porque sin mí nada podéis hacer.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -274,6 +307,58 @@ Respuesta: Conocer, servir de corazón y buscar
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El Espíritu Santo: quién es, qué hace y cómo se recibe»; el docente narra Juan 14:16-18; Mateo 28:18-20; Hechos 1:4-8; Hechos 2:1-4; Hechos 2:38; Hebreos 9:14; Salmo 139:7; 1 Corintios 2:10-11; Job 33:4 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 14:16-18**
+
+> <sup>16</sup> Y yo rogaré al Padre, y os dará otro Consolador, para que esté con vosotros para siempre:  
+> <sup>17</sup> Al Espíritu de verdad, al cual el mundo no puede recibir, porque no le ve, ni le conoce: mas vosotros le conocéis; porque está con vosotros, y será en vosotros.  
+> <sup>18</sup> No os dejaré huérfanos: vendré á vosotros.  
+
+**Mateo 28:18-20**
+
+> <sup>18</sup> Y llegando Jesús, les habló, diciendo: Toda potestad me es dada en el cielo y en la tierra.  
+> <sup>19</sup> Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
+> <sup>20</sup> Enseñándoles que guarden todas las cosas que os he mandado: y he aquí, yo estoy con vosotros todos los días, hasta el fin del mundo. Amén.  
+
+**Hechos 1:4-8**
+
+> <sup>4</sup> Y estando juntos, les mandó que no se fuesen de Jerusalem, sino que esperasen la promesa del Padre, que oísteis, dijo, de mí.  
+> <sup>5</sup> Porque Juan á la verdad bautizó con agua, mas vosotros seréis bautizados con el Espíritu Santo no muchos días después de estos.  
+> <sup>6</sup> Entonces los que se habían juntado le preguntaron, diciendo: Señor, ¿restituirás el reino á Israel en este tiempo?  
+> <sup>7</sup> Y les dijo: No toca á vosotros saber los tiempos ó las sazones que el Padre puso en su sola potestad;  
+> <sup>8</sup> Mas recibiréis la virtud del Espíritu Santo que vendrá sobre vosotros; y me sereís testigos en Jerusalem, y en toda Judea, y Samaria, y hasta lo último de la tierra.  
+
+**Hechos 2:1-4**
+
+> <sup>1</sup> Y COMO se cumplieron los días de Pentecostés, estaban todos unánimes juntos;  
+> <sup>2</sup> Y de repente vino un estruendo del cielo como de un viento recio que corría, el cual hinchió toda la casa donde estaban sentados;  
+> <sup>3</sup> Y se les aparecieron lenguas repartidas, como de fuego, que se asentó sobre cada uno de ellos.  
+> <sup>4</sup> Y fueron todos llenos del Espíritu Santo, y comenzaron á hablar en otras lenguas, como el Espíritu les daba que hablasen.  
+
+**Hechos 2:38**
+
+> <sup>38</sup> Y Pedro les dice: Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo para perdón de los pecados; y recibiréis el don del Espíritu Santo.  
+
+**Hebreos 9:14**
+
+> <sup>14</sup> ¿Cuánto más la sangre de Cristo, el cual por el Espíritu eterno se ofreció á sí mismo sin mancha á Dios, limpiará vuestras conciencias de las obras de muerte para que sirváis al Dios vivo?  
+
+**Salmo 139:7**
+
+> <sup>7</sup> ¿Adónde me iré de tu espíritu? ¿y adónde huiré de tu presencia?  
+
+**1 Corintios 2:10-11**
+
+> <sup>10</sup> Empero Dios nos lo reveló á nosotros por el Espíritu: porque el Espíritu todo lo escudriña, aun lo profundo de Dios.  
+> <sup>11</sup> Porque ¿quién de los hombres sabe las cosas del hombre, sino el espíritu del hombre que está en él? Así tampoco nadie conoció las cosas de Dios, sino el Espíritu de Dios.  
+
+**Job 33:4**
+
+> <sup>4</sup> El espíritu de Dios me hizo, y la inspiración del Omnipotente me dió vida.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa.
@@ -477,6 +562,31 @@ Respuesta: Responde qué hace
 | Cierre | 10 min | Ticket: responde «¿Cómo describe esta tradición la lucha entre carne y Espíritu?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El Espíritu frente a la carne»; el docente narra Gálatas 5:16-17; Romanos 8:1-9; Mateo 26:41 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Gálatas 5:16-17**
+
+> <sup>16</sup> Digo pues: Andad en el Espíritu, y no satisfagáis la concupiscencia de la carne.  
+> <sup>17</sup> Porque la carne codicia contra el Espíritu, y el Espíritu contra la carne: y estas cosas se oponen la una á la otra, para que no hagáis lo que quisiereis.  
+
+**Romanos 8:1-9**
+
+> <sup>1</sup> AHORA pues, ninguna condenación hay para los que están en Cristo Jesús, los que no andan conforme á la carne, mas conforme al espíritu.  
+> <sup>2</sup> Porque la ley del Espíritu de vida en Cristo Jesús me ha librado de la ley del pecado y de la muerte.  
+> <sup>3</sup> Porque lo que era imposible á la ley, por cuanto era débil por la carne, Dios enviando á su Hijo en semejanza de carne de pecado, y á causa del pecado, condenó al pecado en la carne;  
+> <sup>4</sup> Para que la justicia de la ley fuese cumplida en nosotros, que no andamos conforme á la carne, mas conforme al espíritu.  
+> <sup>5</sup> Porque los que viven conforme á la carne, de las cosas que son de la carne se ocupan; mas los que conforme al espíritu, de las cosas del espíritu.  
+> <sup>6</sup> Porque la intención de la carne es muerte; mas la intención del espíritu, vida y paz:  
+> <sup>7</sup> Por cuanto la intención de la carne es enemistad contra Dios; porque no se sujeta á la ley de Dios, ni tampoco puede.  
+> <sup>8</sup> Así que, los que están en la carne no pueden agradar á Dios.  
+> <sup>9</sup> Mas vosotros no estáis en la carne, sino en el espíritu, si es que el Espíritu de Dios mora en vosotros. Y si alguno no tiene el Espíritu de Cristo, el tal no es de él.  
+
+**Mateo 26:41**
+
+> <sup>41</sup> Velad y orad, para que no entréis en tentación: el espíritu á la verdad está presto, mas la carne enferma.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -682,6 +792,36 @@ Respuesta: No; el cuerpo es valioso y merece cuidado
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Vivir en el Espíritu: el carácter de Cristo»; el docente narra Hechos 1:8; Juan 16:13; Joel 2:28; Ezequiel 36:26-27; Juan 14:16-17; 2 Corintios 3:18 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 1:8**
+
+> <sup>8</sup> Mas recibiréis la virtud del Espíritu Santo que vendrá sobre vosotros; y me sereís testigos en Jerusalem, y en toda Judea, y Samaria, y hasta lo último de la tierra.  
+
+**Juan 16:13**
+
+> <sup>13</sup> Pero cuando viniere aquel Espíritu de verdad, él os guiará á toda verdad; porque no hablará de sí mismo, sino que hablará todo lo que oyere, y os hará saber las cosas que han de venir.  
+
+**Joel 2:28**
+
+> <sup>28</sup> Y será que después de esto, derramaré mi Espíritu sobre toda carne, y profetizarán vuestros hijos y vuestras hijas; vuestros viejos soñarán sueños, y vuestros mancebos verán visiones.  
+
+**Ezequiel 36:26-27**
+
+> <sup>26</sup> Y os daré corazón nuevo, y pondré espíritu nuevo dentro de vosotros; y quitaré de vuestra carne el corazón de piedra, y os daré corazón de carne.  
+> <sup>27</sup> Y pondré dentro de vosotros mi espíritu, y haré que andéis en mis mandamientos, y guardéis mis derechos, y los pongáis por obra.  
+
+**Juan 14:16-17**
+
+> <sup>16</sup> Y yo rogaré al Padre, y os dará otro Consolador, para que esté con vosotros para siempre:  
+> <sup>17</sup> Al Espíritu de verdad, al cual el mundo no puede recibir, porque no le ve, ni le conoce: mas vosotros le conocéis; porque está con vosotros, y será en vosotros.  
+
+**2 Corintios 3:18**
+
+> <sup>18</sup> Por tanto, nosotros todos, mirando á cara descubierta como en un espejo la gloria del Señor, somos transformados de gloria en gloria en la misma semejanza, como por el Espíritu del Señor.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa.
@@ -886,6 +1026,38 @@ Respuesta: Sí, avanza paso a paso
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La oración guiada por el Espíritu Santo»; el docente narra 1 Corintios 14:15; Efesios 6:10-18; Judas 20; Romanos 8:26; 1 Juan 5:14 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Corintios 14:15**
+
+> <sup>15</sup> ¿Qué pues? Oraré con el espíritu, mas oraré también con entendimiento; cantaré con el espíritu, mas cantaré también con entendimiento.  
+
+**Efesios 6:10-18**
+
+> <sup>10</sup> Por lo demás, hermanos míos, confortaos en el Señor, y en la potencia de su fortaleza.  
+> <sup>11</sup> Vestíos de toda la armadura de Dios, para que podáis estar firmes contra las asechanzas del diablo.  
+> <sup>12</sup> Porque no tenemos lucha contra sangre y carne; sino contra principados, contra potestades, contra señores del mundo, gobernadores de estas tinieblas, contra malicias espirituales en los aires.  
+> <sup>13</sup> Por tanto, tomad toda la armadura de Dios, para que podáis resistir en el día malo, y estar firmes, habiendo acabado todo.  
+> <sup>14</sup> Estad pues firmes, ceñidos vuestros lomos de verdad, y vestidos de la cota de justicia,  
+> <sup>15</sup> Y calzados los pies con el apresto del evangelio de paz;  
+> <sup>16</sup> Sobre todo, tomando el escudo de la fe, con que podáis apagar todos los dardos de fuego del maligno.  
+> <sup>17</sup> Y tomad el yelmo de salud, y la espada del Espíritu; que es la palabra de Dios;  
+> <sup>18</sup> Orando en todo tiempo con toda deprecación y súplica en el Espíritu, y velando en ello con toda instancia y suplicación por todos los santos,  
+
+**Judas 20**
+
+> <sup>20</sup> Mas vosotros, oh amados, edificándoos sobre vuestra santísima fe, orando por el Espíritu Santo,  
+
+**Romanos 8:26**
+
+> <sup>26</sup> Y asimismo también el Espíritu ayuda nuestra flaqueza: porque qué hemos de pedir como conviene, no lo sabemos; sino que el mismo Espíritu pide por nosotros con gemidos indecibles.  
+
+**1 Juan 5:14**
+
+> <sup>14</sup> Y esta es la confianza que tenemos en él, que si demandáremos alguna cosa conforme á su voluntad, él nos oye.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa.
@@ -1089,6 +1261,26 @@ Respuesta: La fe
 | Cierre | 10 min | Ticket: responde «¿Cómo se diferencian el fruto del Espíritu y las obras de la carne en lo cotidiano?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El fruto del Espíritu y las obras de la carne»; el docente narra Gálatas 5:19-23; Mateo 7:16-20 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Gálatas 5:19-23**
+
+> <sup>19</sup> Y manifiestas son las obras de la carne, que son: adulterio, fornicación, inmundicia, disolución,  
+> <sup>20</sup> Idolatría, hechicerías, enemistades, pleitos, celos, iras, contiendas, disensiones, herejías,  
+> <sup>21</sup> Envidias, homicidios, borracheras, banqueteos, y cosas semejantes á éstas: de las cuales os denuncio, como ya os he anunciado, que los que hacen tales cosas no heredarán el reino de Dios.  
+> <sup>22</sup> Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,  
+> <sup>23</sup> Mansedumbre, templanza: contra tales cosas no hay ley.  
+
+**Mateo 7:16-20**
+
+> <sup>16</sup> Por sus frutos los conoceréis. ¿Cógense uvas de los espinos, ó higos de los abrojos?  
+> <sup>17</sup> Así, todo buen árbol lleva buenos frutos; mas el árbol maleado lleva malos frutos.  
+> <sup>18</sup> No puede el buen árbol llevar malos frutos, ni el árbol maleado llevar frutos buenos.  
+> <sup>19</sup> Todo árbol que no lleva buen fruto, córtase y échase en el fuego.  
+> <sup>20</sup> Así que, por sus frutos los conoceréis.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

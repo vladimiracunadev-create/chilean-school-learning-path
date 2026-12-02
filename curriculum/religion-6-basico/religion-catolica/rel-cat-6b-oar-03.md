@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -64,6 +64,14 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿En qué aspectos puede crecer una persona además de su estatura?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Crecer es más que ganar estatura»; el docente narra Lucas 2,52 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 2:52**
+
+> <sup>52</sup> Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -268,6 +276,17 @@ Respuesta: El crecimiento afectivo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús llama amigos a sus discípulos»; el docente narra Juan 15,12-15 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 15:12-15**
+
+> <sup>12</sup> Este es mi mandamiento: Que os améis los unos á los otros, como yo os he amado.  
+> <sup>13</sup> Nadie tiene mayor amor que este, que ponga alguno su vida por sus amigos.  
+> <sup>14</sup> Vosotros sois mis amigos, si hiciereis las cosas que yo os mando.  
+> <sup>15</sup> Ya no os llamaré siervos, porque el siervo no sabe lo que hace su señor: mas os he llamado amigos, porque todas las cosas que oí de mi Padre, os he hecho notorias.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -470,6 +489,15 @@ Respuesta: No; conviene negarse y contar lo ocurrido a un adulto de confianza
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Afectivo, social y espiritual: tres palabras». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Afectivo, social y espiritual: tres palabras»; el docente narra Gálatas 5,22-23 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Gálatas 5:22-23**
+
+> <sup>22</sup> Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,  
+> <sup>23</sup> Mansedumbre, templanza: contra tales cosas no hay ley.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -675,6 +703,16 @@ Respuesta: La paciencia
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Una pausa para descansar y ordenar lo que se siente»; el docente narra Marcos 6,30-32 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Marcos 6:30-32**
+
+> <sup>30</sup> Y los apóstoles se juntaron con Jesús, y le contaron todo lo que habían hecho, y lo que habían enseñado.  
+> <sup>31</sup> Y él les dijo: Venid vosotros aparte al lugar desierto, y reposad un poco. Porque eran muchos los que iban y venían, que ni aun tenían lugar de comer.  
+> <sup>32</sup> Y se fueron en un barco al lugar desierto aparte.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -878,6 +916,14 @@ Respuesta: Detenerse, respirar y volver a conversar cuando esté más tranquila
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Acompañar la alegría y la pena de otros»; el docente narra Romanos 12,15 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Romanos 12:15**
+
+> <sup>15</sup> Gozaos con los que se gozan: llorad con los que lloran.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1080,6 +1126,26 @@ Respuesta: Acompañarla en calma y ofrecer ayuda sin presionar
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos cómo crece una persona» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos cómo crece una persona»; el docente narra Lucas 2,52; Juan 15,12-15; Gálatas 5,22-23 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 2:52**
+
+> <sup>52</sup> Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres.  
+
+**Juan 15:12-15**
+
+> <sup>12</sup> Este es mi mandamiento: Que os améis los unos á los otros, como yo os he amado.  
+> <sup>13</sup> Nadie tiene mayor amor que este, que ponga alguno su vida por sus amigos.  
+> <sup>14</sup> Vosotros sois mis amigos, si hiciereis las cosas que yo os mando.  
+> <sup>15</sup> Ya no os llamaré siervos, porque el siervo no sabe lo que hace su señor: mas os he llamado amigos, porque todas las cosas que oí de mi Padre, os he hecho notorias.  
+
+**Gálatas 5:22-23**
+
+> <sup>22</sup> Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,  
+> <sup>23</sup> Mansedumbre, templanza: contra tales cosas no hay ley.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

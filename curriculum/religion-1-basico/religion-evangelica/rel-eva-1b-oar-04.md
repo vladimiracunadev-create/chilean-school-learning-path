@@ -39,9 +39,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -64,6 +64,27 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Cómo explica Hebreos la palabra fe?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «¿Qué es la fe?»; el docente narra Hebreos 11:1; Hebreos 11:6; 2 Corintios 5:7; Efesios 2:8-9 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hebreos 11:1**
+
+> <sup>1</sup> ES pues la fe la sustancia de las cosas que se esperan, la demostración de las cosas que no se ven.  
+
+**Hebreos 11:6**
+
+> <sup>6</sup> Empero sin fe es imposible agradar á Dios; porque es menester que el que á Dios se allega, crea que le hay, y que es galardonador de los que le buscan.  
+
+**2 Corintios 5:7**
+
+> <sup>7</sup> (Porque por fe andamos, no por vista;)  
+
+**Efesios 2:8-9**
+
+> <sup>8</sup> Porque por gracia sois salvos por la fe; y esto no de vosotros, pues es don de Dios:  
+> <sup>9</sup> No por obras, para que nadie se gloríe.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -269,6 +290,27 @@ Respuesta: «Pablo escribe a los corintios que viven por fe»
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús, el camino al Padre»; el docente narra Juan 14:1-6; Hechos 4:8-12 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 14:1-6**
+
+> <sup>1</sup> NO se turbe vuestro corazón: creéis en Dios, creed también en mí.  
+> <sup>2</sup> En la casa de mi Padre muchas moradas hay: de otra manera os lo hubiera dicho: voy, pues, á preparar lugar para vosotros.  
+> <sup>3</sup> Y si me fuere, y os aparejare lugar, vendré otra vez, y os tomaré á mí mismo: para que donde yo estoy, vosotros también estéis.  
+> <sup>4</sup> Y sabéis á dónde yo voy; y sabéis el camino.  
+> <sup>5</sup> Dícele Tomás: Señor, no sabemos á dónde vas: ¿cómo, pues, podemos saber el camino?  
+> <sup>6</sup> Jesús le dice: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.  
+
+**Hechos 4:8-12**
+
+> <sup>8</sup> Entonces Pedro, lleno del Espíritu Santo, les dijo: Príncipes del pueblo, y ancianos de Israel:  
+> <sup>9</sup> Pues que somos hoy demandados acerca del beneficio hecho á un hombre enfermo, de qué manera éste haya sido sanado,  
+> <sup>10</sup> Sea notorio á todos vosotros, y á todo el pueblo de Israel, que en el nombre de Jesucristo de Nazaret, al que vosotros crucificasteis y Dios le resucitó de los muertos, por él este hombre está en vuestra presencia sano.  
+> <sup>11</sup> Este es la piedra reprobada de vosotros los edificadores, la cual es puesta por cabeza del ángulo.  
+> <sup>12</sup> Y en ningún otro hay salud; porque no hay otro nombre debajo del cielo, dado á los hombres, en que podamos ser salvos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hoja, lápiz y lápices de colores. Puedes responder escribiendo, dibujando o hablando. No necesitas internet ni comprar materiales.
@@ -472,6 +514,18 @@ Respuesta: Ayuda a pensar que un camino lleva a un lugar
 | Cierre | 10 min | Ticket: responde «¿Qué muestra que Leo quiere cambiar?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Arrepentirse y cambiar»; el docente narra 1 Juan 1:9; Hechos 3:19 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Juan 1:9**
+
+> <sup>9</sup> Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.  
+
+**Hechos 3:19**
+
+> <sup>19</sup> Así que, arrepentíos y convertíos, para que sean borrados vuestros pecados; pues que vendrán los tiempos del refrigerio de la presencia del Señor,  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -677,6 +731,22 @@ Respuesta: Que quiere cambiar y cuidar el trabajo de otros
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La Biblia, Palabra de Dios para esta fe»; el docente narra Salmo 119:105; Hebreos 4:12; Lucas 11:28 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmo 119:105**
+
+> <sup>105</sup> NUN. Lámpara es á mis pies tu palabra, y lumbrera á mi camino.  
+
+**Hebreos 4:12**
+
+> <sup>12</sup> Porque la palabra de Dios es viva y eficaz, y más penetrante que toda espada de dos filos: y que alcanza hasta partir el alma, y aun el espíritu, y las coyunturas y tuétanos, y discierne los pensamientos y las intenciones del corazón.  
+
+**Lucas 11:28**
+
+> <sup>28</sup> Y él dijo: Antes bienaventurados los que oyen la palabra de Dios, y la guardan.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hoja, lápiz y lápices de colores. Puedes responder escribiendo, dibujando o hablando. No necesitas internet ni comprar materiales.
@@ -880,6 +950,18 @@ Respuesta: Nico, porque escucha y practica
 | Cierre | 10 min | Ticket: responde «Según Juan, ¿qué hacen los amigos de Jesús?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Escuchar y obedecer a Jesús»; el docente narra Juan 15:14; Hechos 5:32 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 15:14**
+
+> <sup>14</sup> Vosotros sois mis amigos, si hiciereis las cosas que yo os mando.  
+
+**Hechos 5:32**
+
+> <sup>32</sup> Y nosotros somos testigos suyos de estas cosas, y también el Espíritu Santo, el cual ha dado Dios á los que le obedecen.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1085,6 +1167,39 @@ Respuesta: Guardar lápices junto con su equipo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús enseña sobre la fe»; el docente narra Mateo 15:22-28; Marcos 10:46-52; Juan 11:39-40; Lucas 18:27 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 15:22-28**
+
+> <sup>22</sup> Y he aquí una mujer Cananea, que había salido de aquellos términos, clamaba, diciéndole: Señor, Hijo de David, ten misericordia de mí; mi hija es malamente atormentada del demonio.  
+> <sup>23</sup> Mas él no le respondió palabra. Entonces llegándose sus discípulos, le rogaron, diciendo: Despáchala, pues da voces tras nosotros.  
+> <sup>24</sup> Y él respondiendo, dijo: No soy enviado sino á las ovejas perdidas de la casa de Israel.  
+> <sup>25</sup> Entonces ella vino, y le adoró, diciendo: Señor, socórreme.  
+> <sup>26</sup> Y respondiendo él, dijo: No es bien tomar el pan de los hijos, y echarlo á los perrillos.  
+> <sup>27</sup> Y ella dijo: Sí, Señor; mas los perrillos comen de las migajas que caen de la mesa de sus señores.  
+> <sup>28</sup> Entonces respondiendo Jesús, dijo: Oh mujer, grande es tu fe; sea hecho contigo como quieres. Y fué sana su hija desde aquella hora.  
+
+**Marcos 10:46-52**
+
+> <sup>46</sup> Entonces vienen á Jericó: y saliendo él de Jericó y sus discípulos y una gran compañía, Bartimeo el ciego, hijo de Timeo, estaba sentado junto al camino mendigando.  
+> <sup>47</sup> Y oyendo que era Jesús el Nazareno, comenzó á dar voces y decir: Jesús, Hijo de David, ten misericordia de mí.  
+> <sup>48</sup> Y muchos le reñían, que callase: mas él daba mayores voces: Hijo de David, ten misericordia de mí.  
+> <sup>49</sup> Entonces Jesús parándose, mandó llamarle: y llaman al ciego, diciéndole: Ten confianza: levántate, te llama.  
+> <sup>50</sup> El entonces, echando su capa, se levantó, y vino á Jesús.  
+> <sup>51</sup> Y respondiendo Jesús, le dice: ¿Qué quieres que te haga? Y el ciego le dice: Maestro, que cobre la vista.  
+> <sup>52</sup> Y Jesús le dijo: Ve, tu fe te ha salvado. Y luego cobró la vista, y seguía á Jesús en el camino.  
+
+**Juan 11:39-40**
+
+> <sup>39</sup> Dice Jesús: Quitad la piedra. Marta, la hermana del que se había muerto, le dice: Señor, hiede ya, que es de cuatro días.  
+> <sup>40</sup> Jesús le dice: ¿No te he dicho que, si creyeres, verás la gloria de Dios?  
+
+**Lucas 18:27**
+
+> <sup>27</sup> Y él les dijo: Lo que es imposible para con los hombres, posible es para Dios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hoja, lápiz y lápices de colores. Puedes responder escribiendo, dibujando o hablando. No necesitas internet ni comprar materiales.
@@ -1289,6 +1404,26 @@ Respuesta: Pedir ayuda a una persona adulta
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Personas de fe en la Biblia»; el docente narra Hebreos 11:4; Hebreos 11:8; Números 14:24; Juan 1:49 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hebreos 11:4**
+
+> <sup>4</sup> Por la fe Abel ofreció á Dios mayor sacrificio que Caín, por la cual alcanzó testimonio de que era justo, dando Dios testimonio á sus presentes; y difunto, aun habla por ella.  
+
+**Hebreos 11:8**
+
+> <sup>8</sup> Por la fe Abraham, siendo llamado, obedeció para salir al lugar que había de recibir por heredad; y salió sin saber dónde iba.  
+
+**Números 14:24**
+
+> <sup>24</sup> Empero mi siervo Caleb, por cuanto hubo en él otro espíritu, y cumplió de ir en pos de mí, yo le meteré en la tierra donde entró, y su simiente la recibirá en heredad.  
+
+**Juan 1:49**
+
+> <sup>49</sup> Respondió Natanael, y díjole: Rabbí, tú eres el Hijo de Dios; tú eres el Rey de Israel.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hoja, lápiz y lápices de colores. Puedes responder escribiendo, dibujando o hablando. No necesitas internet ni comprar materiales.
@@ -1492,6 +1627,23 @@ Respuesta: Natanael
 | Cierre | 10 min | Ticket: responde «¿Qué aconseja el salmo cuando hay miedo?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Confiar en Dios cada día»; el docente narra Proverbios 3:5-6; Salmo 56:3; Salmo 143:8 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Proverbios 3:5-6**
+
+> <sup>5</sup> Fíate de Jehová de todo tu corazón, y no estribes en tu prudencia.  
+> <sup>6</sup> Reconócelo en todos tus caminos, y él enderezará tus veredas.  
+
+**Salmo 56:3**
+
+> <sup>3</sup> En el día que temo, yo en ti confío.  
+
+**Salmo 143:8**
+
+> <sup>8</sup> Hazme oir por la mañana tu misericordia, porque en ti he confiado: hazme saber el camino por donde ande, porque á ti he alzado mi alma.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

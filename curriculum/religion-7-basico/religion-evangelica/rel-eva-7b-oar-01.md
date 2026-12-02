@@ -44,9 +44,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -69,6 +69,52 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué ocurrió en Pentecostés y cómo vivía la nueva comunidad?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Pentecostés y el nacimiento de la iglesia»; el docente narra Hechos 2:1-14; Hechos 2:36-47; 1 Corintios 12:27; Efesios 5:25-27 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 2:1-14**
+
+> <sup>1</sup> Y COMO se cumplieron los días de Pentecostés, estaban todos unánimes juntos;  
+> <sup>2</sup> Y de repente vino un estruendo del cielo como de un viento recio que corría, el cual hinchió toda la casa donde estaban sentados;  
+> <sup>3</sup> Y se les aparecieron lenguas repartidas, como de fuego, que se asentó sobre cada uno de ellos.  
+> <sup>4</sup> Y fueron todos llenos del Espíritu Santo, y comenzaron á hablar en otras lenguas, como el Espíritu les daba que hablasen.  
+> <sup>5</sup> Moraban entonces en Jerusalem Judíos, varones religiosos, de todas las naciones debajo del cielo.  
+> <sup>6</sup> Y hecho este estruendo, juntóse la multitud; y estaban confusos, porque cada uno les oía hablar su propia lengua.  
+> <sup>7</sup> Y estaban atónitos y maravillados, diciendo: He aquí ¿no son Galileos todos estos que hablan?  
+> <sup>8</sup> ¿Cómo, pues, les oímos nosotros hablar cada uno en nuestra lengua en que somos nacidos?  
+> <sup>9</sup> Partos y Medos, y Elamitas, y los que habitamos en Mesopotamia, en Judea y en Capadocia, en el Ponto y en Asia,  
+> <sup>10</sup> En Phrygia y Pamphylia, en Egipto y en las partes de Africa que está de la otra parte de Cirene, y Romanos extranjeros, tanto Judíos como convertidos,  
+> <sup>11</sup> Cretenses y Arabes, les oímos hablar en nuestras lenguas las maravillas de Dios.  
+> <sup>12</sup> Y estaban todos atónitos y perplejos, diciendo los unos á los otros: ¿Qué quiere ser esto?  
+> <sup>13</sup> Mas otros burlándose, decían: Que están llenos de mosto.  
+> <sup>14</sup> Entonces Pedro, poniéndose en pie con los once, alzó su voz, y hablóles diciendo: Varones Judíos, y todos los que habitáis en Jerusalem, esto os sea notorio, y oid mis palabras.  
+
+**Hechos 2:36-47**
+
+> <sup>36</sup> Sepa pues ciertísimamente toda la casa de Israel, que á éste Jesús que vosotros crucificasteis, Dios ha hecho Señor y Cristo.  
+> <sup>37</sup> Entonces oído esto, fueron compungidos de corazón, y dijeron á Pedro y á los otros apóstoles: Varones hermanos, ¿qué haremos?  
+> <sup>38</sup> Y Pedro les dice: Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo para perdón de los pecados; y recibiréis el don del Espíritu Santo.  
+> <sup>39</sup> Porque para vosotros es la promesa, y para vuestros hijos, y para todos los que están lejos; para cuantos el Señor nuestro Dios llamare.  
+> <sup>40</sup> Y con otras muchas palabras testificaba y exhortaba, diciendo: Sed salvos de esta perversa generación.  
+> <sup>41</sup> Así que, los que recibieron su palabra, fueron bautizados: y fueron añadidas á ellos aquel día como tres mil personas.  
+> <sup>42</sup> Y perseveraban en la doctrina de los apóstoles, y en la comunión, y en el partimiento del pan, y en las oraciones.  
+> <sup>43</sup> Y toda persona tenía temor: y muchas maravillas y señales eran hechas por los apóstoles.  
+> <sup>44</sup> Y todos los que creían estaban juntos; y tenían todas las cosas comunes;  
+> <sup>45</sup> Y vendían las posesiones, y las haciendas, y repartíanlas á todos, como cada uno había menester.  
+> <sup>46</sup> Y perseverando unánimes cada día en el templo, y partiendo el pan en las casas, comían juntos con alegría y con sencillez de corazón,  
+> <sup>47</sup> Alabando á Dios, y teniendo gracia con todo el pueblo. Y el Señor añadía cada día á la iglesia los que habían de ser salvos.  
+
+**1 Corintios 12:27**
+
+> <sup>27</sup> Pues vosotros sois el cuerpo de Cristo, y miembros en parte.  
+
+**Efesios 5:25-27**
+
+> <sup>25</sup> Maridos, amad á vuestras mujeres, así como Cristo amó á la iglesia, y se entregó á sí mismo por ella,  
+> <sup>26</sup> Para santificarla limpiándola en el lavacro del agua por la palabra,  
+> <sup>27</sup> Para presentársela gloriosa para sí, una iglesia que no tuviese mancha ni arruga, ni cosa semejante; sino que fuese santa y sin mancha.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -273,6 +319,33 @@ Respuesta: Que los creyentes son distintos y forman una sola unidad en Cristo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La promesa del Espíritu Santo»; el docente narra Juan 14:15-17; Juan 14:26; Hechos 1:4-8; Hechos 2:38-39 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 14:15-17**
+
+> <sup>15</sup> Si me amáis, guardad mis mandamientos;  
+> <sup>16</sup> Y yo rogaré al Padre, y os dará otro Consolador, para que esté con vosotros para siempre:  
+> <sup>17</sup> Al Espíritu de verdad, al cual el mundo no puede recibir, porque no le ve, ni le conoce: mas vosotros le conocéis; porque está con vosotros, y será en vosotros.  
+
+**Juan 14:26**
+
+> <sup>26</sup> Mas el Consolador, el Espíritu Santo, al cual el Padre enviará en mi nombre, él os enseñará todas las cosas, y os recordará todas las cosas que os he dicho.  
+
+**Hechos 1:4-8**
+
+> <sup>4</sup> Y estando juntos, les mandó que no se fuesen de Jerusalem, sino que esperasen la promesa del Padre, que oísteis, dijo, de mí.  
+> <sup>5</sup> Porque Juan á la verdad bautizó con agua, mas vosotros seréis bautizados con el Espíritu Santo no muchos días después de estos.  
+> <sup>6</sup> Entonces los que se habían juntado le preguntaron, diciendo: Señor, ¿restituirás el reino á Israel en este tiempo?  
+> <sup>7</sup> Y les dijo: No toca á vosotros saber los tiempos ó las sazones que el Padre puso en su sola potestad;  
+> <sup>8</sup> Mas recibiréis la virtud del Espíritu Santo que vendrá sobre vosotros; y me sereís testigos en Jerusalem, y en toda Judea, y Samaria, y hasta lo último de la tierra.  
+
+**Hechos 2:38-39**
+
+> <sup>38</sup> Y Pedro les dice: Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo para perdón de los pecados; y recibiréis el don del Espíritu Santo.  
+> <sup>39</sup> Porque para vosotros es la promesa, y para vuestros hijos, y para todos los que están lejos; para cuantos el Señor nuestro Dios llamare.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -475,6 +548,72 @@ Respuesta: Jerusalén, Judea, Samaria y lo último de la tierra
 | Cierre | 10 min | Ticket: responde «¿Qué cambió en Cornelio y qué aprendió Pedro?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La conversión de un oficial romano»; el docente narra Hechos 10:1-48; Juan 3:1-8 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 10:1-48**
+
+> <sup>1</sup> Y HABÍA un varón en Cesarea llamado Cornelio, centurión de la compañía que se llamaba la Italiana,  
+> <sup>2</sup> Pío y temeroso de Dios con toda su casa, y que hacía muchas limosnas al pueblo, y oraba á Dios siempre.  
+> <sup>3</sup> Este vió en visión manifiestamente, como á la hora nona del día, que un ángel de Dios entraba á él, y le decía: Cornelio.  
+> <sup>4</sup> Y él, puestos en él los ojos, espantado, dijo: ¿Qué es, Señor? Y díjole: Tus oraciones y tus limosnas han subido en memoria á la presencia de Dios.  
+> <sup>5</sup> Envía pues ahora hombres á Joppe, y haz venir á un Simón, que tiene por sobrenombre Pedro.  
+> <sup>6</sup> Este posa en casa de un Simón, curtidor, que tiene su casa junto á la mar: él te dirá lo que te conviene hacer.  
+> <sup>7</sup> E ido el ángel que hablaba con Cornelio, llamó dos de sus criados, y un devoto soldado de los que le asistían;  
+> <sup>8</sup> A los cuales, después de habérselo contado todo, los envió á Joppe.  
+> <sup>9</sup> Y al día siguiente, yendo ellos su camino, y llegando cerca de la ciudad, Pedro subió á la azotea á orar, cerca de la hora de sexta;  
+> <sup>10</sup> Y aconteció que le vino una grande hambre, y quiso comer; pero mientras disponían, sobrevínole un éxtasis;  
+> <sup>11</sup> Y vió el cielo abierto, y que descendía un vaso, como un gran lienzo, que atado de los cuatro cabos era bajado á la tierra;  
+> <sup>12</sup> En el cual había de todos los animales cuadrúpedos de la tierra, y reptiles, y aves del cielo.  
+> <sup>13</sup> Y le vino una voz: Levántate, Pedro, mata y come.  
+> <sup>14</sup> Entonces Pedro dijo: Señor, no; porque ninguna cosa común é inmunda he comido jamás.  
+> <sup>15</sup> Y volvió la voz hacia él la segunda vez: Lo que Dios limpió, no lo llames tú común.  
+> <sup>16</sup> Y esto fué hecho por tres veces; y el vaso volvió á ser recogido en el cielo.  
+> <sup>17</sup> Y estando Pedro dudando dentro de sí qué sería la visión que había visto, he aquí, los hombres que habían sido enviados por Cornelio, que, preguntando por la casa de Simón, llegaron á la puerta.  
+> <sup>18</sup> Y llamando, preguntaron si un Simón que tenía por sobrenombre Pedro, posaba allí.  
+> <sup>19</sup> Y estando Pedro pensando en la visión, le dijo el Espíritu: He aquí, tres hombres te buscan.  
+> <sup>20</sup> Levántate, pues, y desciende, y no dudes ir con ellos; porque yo los he enviado.  
+> <sup>21</sup> Entonces Pedro, descendiendo á los hombres que eran enviados por Cornelio, dijo: He aquí, yo soy el que buscáis: ¿cuál es la causa por la que habéis venido?  
+> <sup>22</sup> Y ellos dijeron: Cornelio, el centurión, varón justo y temeroso de Dios, y que tiene testimonio de toda la nación de los Judíos, ha recibido respuesta por un santo ángel, de hacerte venir á su casa, y oir de ti palabras.  
+> <sup>23</sup> Entonces metiéndolos dentro, los hospedó. Y al día siguiente, levantándose, se fué con ellos; y le acompañaron algunos de los hermanos de Joppe.  
+> <sup>24</sup> Y al otro día entraron en Cesarea. Y Cornelio los estaba esperando, habiendo llamado á sus parientes y los amigos más familiares.  
+> <sup>25</sup> Y como Pedro entró, salió Cornelio á recibirle; y derribándose á sus pies, adoró.  
+> <sup>26</sup> Mas Pedro le levantó, diciendo: Levántate; yo mismo también soy hombre.  
+> <sup>27</sup> Y hablando con él, entró, y halló á muchos que se habían juntado.  
+> <sup>28</sup> Y les dijo: Vosotros sabéis que es abominable á un varón Judío juntarse ó llegarse á extranjero; mas me ha mostrado Dios que á ningún hombre llame común ó inmundo;  
+> <sup>29</sup> Por lo cual, llamado, he venido sin dudar. Así que pregunto: ¿por qué causa me habéis hecho venir?  
+> <sup>30</sup> Entonces Cornelio dijo: Cuatro días ha que á esta hora yo estaba ayuno; y á la hora de nona estando orando en mi casa, he aquí, un varón se puso delante de mí en vestido resplandeciente.  
+> <sup>31</sup> Y dijo: Cornelio, tu oración es oída, y tus limosnas han venido en memoria en la presencia de Dios.  
+> <sup>32</sup> Envía pues á Joppe, y haz venir á un Simón, que tiene por sobrenombre Pedro; éste posa en casa de Simón, curtidor, junto á la mar; el cual venido, te hablará.  
+> <sup>33</sup> Así que, luego envié á ti; y tú has hecho bien en venir. Ahora pues, todos nosotros estamos aquí en la presencia de Dios, para oir todo lo que Dios te ha mandado.  
+> <sup>34</sup> Entonces Pedro, abriendo su boca, dijo: Por verdad hallo que Dios no hace acepción de personas;  
+> <sup>35</sup> Sino que de cualquiera nación que le teme y obra justicia, se agrada.  
+> <sup>36</sup> Envió palabra Dios á los hijos de Israel, anunciando la paz por Jesucristo; éste es el Señor de todos.  
+> <sup>37</sup> Vosotros sabéis lo que fué divulgado por toda Judea; comenzando desde Galilea después del bautismo que Juan predicó,  
+> <sup>38</sup> Cuanto á Jesús de Nazaret; cómo le ungió Dios de Espíritu Santo y de potencia; el cual anduvo haciendo bienes, y sanando á todos los oprimidos del diablo; porque Dios era con él.  
+> <sup>39</sup> Y nosotros somos testigos de todas las cosas que hizo en la tierra de Judea, y en Jerusalem; al cual mataron colgándole en un madero.  
+> <sup>40</sup> A éste levantó Dios al tercer día, é hizo que apareciese manifiesto,  
+> <sup>41</sup> No á todo el pueblo, sino á los testigos que Dios antes había ordenado, es á saber, á nosotros que comimos y bebimos con él, después que resucitó de los muertos.  
+> <sup>42</sup> Y nos mandó que predicásemos al pueblo, y testificásemos que él es el que Dios ha puesto por Juez de vivos y muertos.  
+> <sup>43</sup> A éste dan testimonio todos los profetas, de que todos los que en él creyeren, recibirán perdón de pecados por su nombre.  
+> <sup>44</sup> Estando aún hablando Pedro estas palabras, el Espíritu Santo cayó sobre todos los que oían el sermón.  
+> <sup>45</sup> Y se espantaron los fieles que eran de la circuncisión, que habían venido con Pedro, de que también sobre los Gentiles se derramase el don del Espíritu Santo.  
+> <sup>46</sup> Porque los oían que hablaban en lenguas, y que magnificaban á Dios.  
+> <sup>47</sup> Entonces respondió Pedro: ¿Puede alguno impedir el agua, para que no sean bautizados éstos que han recibido el Espíritu Santo también como nosotros?  
+> <sup>48</sup> Y les mandó bautizar en el nombre del Señor Jesús. Entonces le rogaron que se quedase por algunos días.  
+
+**Juan 3:1-8**
+
+> <sup>1</sup> Y HABÍA un hombre de los Fariseos que se llamaba Nicodemo, príncipe de los Judíos.  
+> <sup>2</sup> Este vino á Jesús de noche, y díjole: Rabbí, sabemos que has venido de Dios por maestro; porque nadie puede hacer estas señales que tú haces, si no fuere Dios con él.  
+> <sup>3</sup> Respondió Jesús, y díjole: De cierto, de cierto te digo, que el que no naciere otra vez, no puede ver el reino de Dios.  
+> <sup>4</sup> Dícele Nicodemo: ¿Cómo puede el hombre nacer siendo viejo? ¿puede entrar otra vez en el vientre de su madre, y nacer?  
+> <sup>5</sup> Respondió Jesús: De cierto, de cierto te digo, que el que no naciere de agua y del Espíritu, no puede entrar en el reino de Dios.  
+> <sup>6</sup> Lo que es nacido de la carne, carne es; y lo que es nacido del Espíritu, espíritu es.  
+> <sup>7</sup> No te maravilles de que te dije: Os es necesario nacer otra vez.  
+> <sup>8</sup> El viento de donde quiere sopla, y oyes su sonido; mas ni sabes de dónde viene, ni á dónde vaya: así es todo aquel que es nacido del Espíritu.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -679,6 +818,62 @@ Respuesta: No; esa frase pertenece a la conversación con Nicodemo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La iglesia en Jerusalén: verdad y valentía»; el docente narra Hechos 5:1-42; Mateo 6:1-4 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 5:1-42**
+
+> <sup>1</sup> MAS un varón llamado Ananías, con Safira su mujer, vendió una posesión,  
+> <sup>2</sup> Y defraudó del precio, sabiéndolo también su mujer; y trayendo una parte, púsola á los pies de los apóstoles.  
+> <sup>3</sup> Y dijo Pedro: Ananías, ¿por qué ha llenado Satanás tu corazón á que mintieses al Espíritu Santo, y defraudases del precio de la heredad?  
+> <sup>4</sup> Reteniéndola, ¿no se te quedaba á ti? y vendida, ¿no estaba en tu potestad? ¿Por qué pusiste esto en tu corazón? No has mentido á los hombres, sino á Dios.  
+> <sup>5</sup> Entonces Ananías, oyendo estas palabras, cayó y espiró. Y vino un gran temor sobre todos los que lo oyeron.  
+> <sup>6</sup> Y levantándose los mancebos, le tomaron, y sacándolo, sepultáronlo.  
+> <sup>7</sup> Y pasado espacio como de tres horas, sucedió que entró su mujer, no sabiendo lo que había acontecido.  
+> <sup>8</sup> Entonces Pedro le dijo: Dime: ¿vendisteis en tanto la heredad? Y ella dijo: Sí, en tanto.  
+> <sup>9</sup> Y Pedro le dijo: ¿Por qué os concertasteis para tentar al Espíritu del Señor? He aquí á la puerta los pies de los que han sepultado á tu marido, y te sacarán.  
+> <sup>10</sup> Y luego cayó á los pies de él, y espiró: y entrados los mancebos, la hallaron muerta; y la sacaron, y la sepultaron junto á su marido.  
+> <sup>11</sup> Y vino un gran temor en toda la iglesia, y en todos los que oyeron estas cosas.  
+> <sup>12</sup> Y por las manos de los apóstoles eran hechos muchos milagros y prodigios en el pueblo; y estaban todos unánimes en el pórtico de Salomón.  
+> <sup>13</sup> Y de los otros, ninguno osaba juntarse con ellos; mas el pueblo los alababa grandemente.  
+> <sup>14</sup> Y los que creían en el Señor se aumentaban más, gran número así de hombres como de mujeres;  
+> <sup>15</sup> Tanto que echaban los enfermos por las calles, y los ponían en camas y en lechos, para que viniendo Pedro, á lo menos su sombra tocase á alguno de ellos.  
+> <sup>16</sup> Y aun de las ciudades vecinas concurría multitud á Jerusalem, trayendo enfermos y atormentados de espíritus inmundos; los cuales todos eran curados.  
+> <sup>17</sup> Entonces levantándose el príncipe de los sacerdotes, y todos los que estaban con él, que es la secta de los Saduceos, se llenaron de celo;  
+> <sup>18</sup> Y echaron mano á los apóstoles, y pusiéronlos en la cárcel pública.  
+> <sup>19</sup> Mas el ángel del Señor, abriendo de noche las puertas de la cárcel, y sacándolos, dijo:  
+> <sup>20</sup> Id, y estando en el templo, hablad al pueblo todas las palabras de esta vida.  
+> <sup>21</sup> Y oído que hubieron esto, entraron de mañana en el templo, y enseñaban. Entre tanto, viniendo el príncipe de los sacerdotes, y los que eran con él, convocaron el concilio, y á todos los ancianos de los hijos de Israel, y enviaron á la cárcel para que fuesen traídos.  
+> <sup>22</sup> Mas como llegaron los ministros, y no los hallaron en la cárcel, volvieron, y dieron aviso,  
+> <sup>23</sup> Diciendo: Por cierto, la cárcel hemos hallado cerrada con toda seguridad, y los guardas que estaban delante de las puertas; mas cuando abrimos, á nadie hallamos dentro.  
+> <sup>24</sup> Y cuando oyeron estas palabras el pontífice y el magistrado del templo y los príncipes de los sacerdotes, dudaban en qué vendría á parar aquello.  
+> <sup>25</sup> Pero viniendo uno, dióles esta noticia: He aquí, los varones que echasteis en la cárcel, están en el templo, y enseñan al pueblo.  
+> <sup>26</sup> Entonces fué el magistrado con los ministros, y trájolos sin violencia; porque temían del pueblo ser apedreados.  
+> <sup>27</sup> Y como los trajeron, los presentaron en el concilio: y el príncipe de los sacerdotes les preguntó,  
+> <sup>28</sup> Diciendo: ¿No os denunciamos estrechamente, que no enseñaseis en este nombre? y he aquí, habéis llenado á Jerusalem de vuestra doctrina, y queréis echar sobre nosotros la sangre de este hombre.  
+> <sup>29</sup> Y respondiendo Pedro y los apóstoles, dijeron: Es menester obedecer á Dios antes que á los hombres.  
+> <sup>30</sup> El Dios de nuestros padres levantó á Jesús, al cual vosotros matasteis colgándole en un madero.  
+> <sup>31</sup> A éste ha Dios ensalzado con su diestra por Príncipe y Salvador, para dar á Israel arrepentimiento y remisión de pecados.  
+> <sup>32</sup> Y nosotros somos testigos suyos de estas cosas, y también el Espíritu Santo, el cual ha dado Dios á los que le obedecen.  
+> <sup>33</sup> Ellos, oyendo esto, regañaban, y consultaban matarlos.  
+> <sup>34</sup> Entonces levantándose en el concilio un Fariseo llamado Gamaliel, doctor de la ley, venerable á todo el pueblo, mandó que sacasen fuera un poco á los apóstoles.  
+> <sup>35</sup> Y les dijo: Varones Israelitas, mirad por vosotros acerca de estos hombres en lo que habéis de hacer.  
+> <sup>36</sup> Porque antes de estos días se levantó Teudas, diciendo que era alguien; al que se agregó un número de hombres como cuatrocientos: el cual fué matado; y todos los que le creyeron fueron dispersos, y reducidos á nada.  
+> <sup>37</sup> Después de éste, se levantó Judas el Galileo en los días del empadronamiento, y llevó mucho pueblo tras sí. Pereció también aquél; y todos los que consintieron con él, fueron derramados.  
+> <sup>38</sup> Y ahora os digo: Dejaos de estos hombres, y dejadlos; porque si este consejo ó esta obra es de los hombres, se desvanecerá:  
+> <sup>39</sup> Mas si es de Dios, no la podréis deshacer; no seáis tal vez hallados resistiendo á Dios.  
+> <sup>40</sup> Y convinieron con él: y llamando á los apóstoles, después de azotados, les intimaron que no hablasen en el nombre de Jesús, y soltáronlos.  
+> <sup>41</sup> Y ellos partieron de delante del concilio, gozosos de que fuesen tenidos por dignos de padecer afrenta por el Nombre.  
+> <sup>42</sup> Y todos los días, en el templo y por las casas, no cesaban de enseñar y predicar á Jesucristo.  
+
+**Mateo 6:1-4**
+
+> <sup>1</sup> MIRAD que no hagáis vuestra justicia delante de los hombres, para ser vistos de ellos: de otra manera no tendréis merced de vuestro Padre que está en los cielos.  
+> <sup>2</sup> Cuando pues haces limosna, no hagas tocar trompeta delante de ti, como hacen los hipócritas en las sinagogas y en las plazas, para ser estimados de los hombres: de cierto os digo, que ya tienen su recompensa.  
+> <sup>3</sup> Mas cuando tú haces limosna, no sepa tu izquierda lo que hace tu derecha;  
+> <sup>4</sup> Para que sea tu limosna en secreto: y tu Padre que ve en secreto, él te recompensará en público.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -881,6 +1076,37 @@ Respuesta: Dejarlos, porque el tiempo mostraría el origen de la obra
 | Cierre | 10 min | Ticket: responde «¿Cómo respondió Esteban a las acusaciones y por qué se le llama mártir?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Esteban, el primer mártir»; el docente narra Hechos 6:8-15; Hechos 7:48-60 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 6:8-15**
+
+> <sup>8</sup> Empero Esteban, lleno de gracia y de potencia, hacía prodigios y milagros grandes en el pueblo.  
+> <sup>9</sup> Levantáronse entonces unos de la sinagoga que se llama de los Libertinos, y Cireneos, y Alejandrinos, y de los de Cilicia, y de Asia, disputando con Esteban.  
+> <sup>10</sup> Mas no podían resistir á la sabiduría y al Espíritu con que hablaba.  
+> <sup>11</sup> Entonces sobornaron á unos que dijesen que le habían oído hablar palabras blasfemas contra Moisés y Dios.  
+> <sup>12</sup> Y conmovieron al pueblo, y á los ancianos, y á los escribas; y arremetiendo le arrebataron, y le trajeron al concilio.  
+> <sup>13</sup> Y pusieron testigos falsos, que dijesen: Este hombre no cesa de hablar palabras blasfemas contra este lugar santo y la ley:  
+> <sup>14</sup> Porque le hemos oído decir, que este Jesús de Nazaret destruirá este lugar, y mudará las ordenanzas que nos dió Moisés.  
+> <sup>15</sup> Entonces todos los que estaban sentados en el concilio, puestos los ojos en él, vieron su rostro como el rostro de un ángel.  
+
+**Hechos 7:48-60**
+
+> <sup>48</sup> Si bien el Altísimo no habita en templos hechos de mano; como el profeta dice:  
+> <sup>49</sup> El cielo es mi trono, y la tierra es el estrado de mis pies. ¿Qué casa me edificaréis? dice el Señor; ¿ó cuál es el lugar de mi reposo?  
+> <sup>50</sup> ¿No hizo mi mano todas estas cosas?  
+> <sup>51</sup> Duros de cerviz, é incircuncisos de corazón y de oídos, vosotros resistís siempre al Espíritu Santo: como vuestros padres, así también vosotros.  
+> <sup>52</sup> ¿A cuál de los profetas no persiguieron vuestros padres? y mataron á los que antes anunciaron la venida del Justo, del cual vosotros ahora habéis sido entregadores y matadores;  
+> <sup>53</sup> Que recibisteis la ley por disposición de ángeles, y no la guardasteis.  
+> <sup>54</sup> Y oyendo estas cosas, regañaban de sus corazones, y crujían los dientes contra él.  
+> <sup>55</sup> Mas él, estando lleno de Espíritu Santo, puestos los ojos en el cielo, vió la gloria de Dios, y á Jesús que estaba á la diestra de Dios,  
+> <sup>56</sup> Y dijo: He aquí, veo los cielos abiertos, y al Hijo del hombre que está á la diestra de Dios.  
+> <sup>57</sup> Entonces dando grandes voces, se taparon sus oídos, y arremetieron unánimes contra él;  
+> <sup>58</sup> Y echándolo fuera de la ciudad, le apedreaban: y los testigos pusieron sus vestidos á los pies de un mancebo que se llamaba Saulo.  
+> <sup>59</sup> Y apedrearon á Esteban, invocando él y diciendo: Señor Jesús, recibe mi espíritu.  
+> <sup>60</sup> Y puesto de rodillas, clamó á gran voz: Señor, no les imputes este pecado. Y habiendo dicho esto, durmió.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1085,6 +1311,38 @@ Respuesta: Pide que no se les tome en cuenta ese pecado
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Avivamiento en Samaria»; el docente narra Hechos 8:1-25 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 8:1-25**
+
+> <sup>1</sup> Y SAULO consentía en su muerte. Y en aquel día se hizo una grande persecución en la iglesia que estaba en Jerusalem; y todos fueron esparcidos por las tierras de Judea y de Samaria, salvo los apóstoles.  
+> <sup>2</sup> Y llevaron á enterrar á Esteban varones piadosos, é hicieron gran llanto sobre él.  
+> <sup>3</sup> Entonces Saulo asolaba la iglesia, entrando por las casas: y trayendo hombres y mujeres, los entregaba en la cárcel.  
+> <sup>4</sup> Mas los que fueron esparcidos, iban por todas partes anunciando la palabra.  
+> <sup>5</sup> Entonces Felipe, descendiendo á la ciudad de Samaria, les predicaba á Cristo.  
+> <sup>6</sup> Y las gentes escuchaban atentamente unánimes las cosas que decía Felipe, oyendo y viendo las señales que hacía.  
+> <sup>7</sup> Porque de muchos que tenían espíritus inmundos, salían éstos dando grandes voces; y muchos paralíticos y cojos eran sanados:  
+> <sup>8</sup> Así que había gran gozo en aquella ciudad.  
+> <sup>9</sup> Y había un hombre llamado Simón, el cual había sido antes mágico en aquella ciudad, y había engañado la gente de Samaria, diciéndose ser algún grande:  
+> <sup>10</sup> Al cual oían todos atentamente desde el más pequeño hasta el más grande, diciendo: Este es la gran virtud de Dios.  
+> <sup>11</sup> Y le estaban atentos, porque con sus artes mágicas los había embelesado mucho tiempo.  
+> <sup>12</sup> Mas cuando creyeron á Felipe, que anunciaba el evangelio del reino de Dios y el nombre de Jesucristo, se bautizaban hombres y mujeres.  
+> <sup>13</sup> El mismo Simón creyó también entonces, y bautizándose, se llegó á Felipe: y viendo los milagros y grandes maravillas que se hacían, estaba atónito.  
+> <sup>14</sup> Y los apóstoles que estaban en Jerusalem, habiendo oído que Samaria había recibido la palabra de Dios, les enviaron á Pedro y á Juan:  
+> <sup>15</sup> Los cuales venidos, oraron por ellos, para que recibiesen el Espíritu Santo;  
+> <sup>16</sup> (Porque aun no había descendido sobre ninguno de ellos, mas solamente eran bautizados en el nombre de Jesús.)  
+> <sup>17</sup> Entonces les impusieron las manos, y recibieron el Espíritu Santo.  
+> <sup>18</sup> Y como vió Simón que por la imposición de las manos de los apóstoles se daba el Espíritu Santo, les ofreció dinero,  
+> <sup>19</sup> Diciendo: Dadme también á mí esta potestad, que á cualquiera que pusiere las manos encima, reciba el Espíritu Santo.  
+> <sup>20</sup> Entonces Pedro le dijo: Tu dinero perezca contigo, que piensas que el don de Dios se gane por dinero.  
+> <sup>21</sup> No tienes tú parte ni suerte en este negocio; porque tu corazón no es recto delante de Dios.  
+> <sup>22</sup> Arrepiéntete pues de esta tu maldad, y ruega á Dios, si quizás te será perdonado el pensamiento de tu corazón.  
+> <sup>23</sup> Porque en hiel de amargura y en prisión de maldad veo que estás.  
+> <sup>24</sup> Respondiendo entonces Simón, dijo: Rogad vosotros por mí al Señor, que ninguna cosa de estas que habéis dicho, venga sobre mí.  
+> <sup>25</sup> Y ellos, habiendo testificado y hablado la palabra de Dios, se volvieron á Jerusalem, y en muchas tierras de los Samaritanos anunciaron el evangelio.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -1288,6 +1546,28 @@ Respuesta: Que el don de Dios no se compra y su intención no era recta
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Cómo el evangelio llegó a un viajero de Etiopía»; el docente narra Hechos 8:26-40 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 8:26-40**
+
+> <sup>26</sup> Empero el ángel del Señor habló á Felipe, diciendo: Levántate y ve hacia el mediodía, al camino que desciende de Jerusalem á Gaza, el cual es desierto.  
+> <sup>27</sup> Entonces él se levantó, y fué: y he aquí un Etiope, eunuco, gobernador de Candace, reina de los Etiopes, el cual era puesto sobre todos sus tesoros, y había venido á adorar á Jerusalem,  
+> <sup>28</sup> Se volvía sentado en su carro, y leyendo el profeta Isaías.  
+> <sup>29</sup> Y el Espíritu dijo á Felipe: Llégate, y júntate á este carro.  
+> <sup>30</sup> Y acudiendo Felipe, le oyó que leía el profeta Isaías, y dijo: Mas ¿entiendes lo que lees?  
+> <sup>31</sup> Y él dijo: ¿Y cómo podré, si alguno no me enseñare? Y rogó á Felipe que subiese, y se sentase con él.  
+> <sup>32</sup> Y el lugar de la Escritura que leía, era éste: Como oveja á la muerte fué llevado; y como cordero mudo delante del que le trasquila, así no abrió su boca:  
+> <sup>33</sup> En su humillación su juicio fué quitado: mas su generación, ¿quién la contará? porque es quitada de la tierra su vida.  
+> <sup>34</sup> Y respondiendo el eunuco á Felipe, dijo: Ruégote ¿de quién el profeta dice esto? ¿de sí, ó de otro alguno?  
+> <sup>35</sup> Entonces Felipe, abriendo su boca, y comenzando desde esta escritura, le anunció el evangelio de Jesús.  
+> <sup>36</sup> Y yendo por el camino, llegaron á cierta agua; y dijo el eunuco: He aquí agua; ¿qué impide que yo sea bautizado?  
+> <sup>37</sup> Y Felipe dijo: Si crees de todo corazón, bien puedes. Y respondiendo, dijo: Creo que Jesucristo es el Hijo de Dios.  
+> <sup>38</sup> Y mandó parar el carro: y descendieron ambos al agua, Felipe y el eunuco; y bautizóle.  
+> <sup>39</sup> Y como subieron del agua, el Espíritu del Señor arrebató á Felipe; y no le vió más el eunuco, y se fué por su camino gozoso.  
+> <sup>40</sup> Felipe empero se halló en Azoto: y pasando, anunciaba el evangelio en todas las ciudades, hasta que llegó á Cesarea.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -1490,6 +1770,73 @@ Respuesta: No está; el relato termina cuando continúa el viaje
 | Cierre | 10 min | Ticket: responde «¿Qué consecuencias tuvo la predicación para las personas y para la iglesia?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Avivamiento y persecución desde la puerta Hermosa»; el docente narra Hechos 3:1-26; Hechos 4:1-31 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 3:1-26**
+
+> <sup>1</sup> PEDRO y Juan subían juntos al templo á la hora de oración, la de nona.  
+> <sup>2</sup> Y un hombre que era cojo desde el vientre de su madre, era traído; al cual ponían cada día á la puerta del templo que se llama la Hermosa, para que pidiese limosna de los que entraban en el templo.  
+> <sup>3</sup> Este, como vió á Pedro y á Juan que iban á entrar en el templo, rogaba que le diesen limosna.  
+> <sup>4</sup> Y Pedro, con Juan, fijando los ojos en él, dijo: Mira á nosotros.  
+> <sup>5</sup> Entonces él estuvo atento á ellos, esperando recibir de ellos algo.  
+> <sup>6</sup> Y Pedro dijo: Ni tengo plata ni oro; mas lo que tengo te doy: en el nombre de Jesucristo de Nazaret, levántate y anda.  
+> <sup>7</sup> Y tomándole por la mano derecha le levantó: y luego fueron afirmados sus pies y tobillos;  
+> <sup>8</sup> Y saltando, se puso en pie, y anduvo; y entró con ellos en el templo, andando, y saltando, y alabando á Dios.  
+> <sup>9</sup> Y todo el pueblo le vió andar y alabar á Dios.  
+> <sup>10</sup> Y conocían que él era el que se sentaba á la limosna á la puerta del templo, la Hermosa: y fueron llenos de asombro y de espanto por lo que le había acontecido.  
+> <sup>11</sup> Y teniendo á Pedro y á Juan el cojo que había sido sanado, todo el pueblo concurrió á ellos al pórtico que se llama de Salomón, atónitos.  
+> <sup>12</sup> Y viendo esto Pedro, respondió al pueblo: Varones Israelitas, ¿por qué os maravilláis de esto? ó ¿por qué ponéis los ojos en nosotros, como si con nuestra virtud ó piedad hubiésemos hecho andar á éste?  
+> <sup>13</sup> El Dios de Abraham, y de Isaac, y de Jacob, el Dios de nuestros padres ha glorificado á su Hijo Jesús, al cual vosotros entregasteis, y negasteis delante de Pilato, juzgando él que había de ser suelto.  
+> <sup>14</sup> Mas vosotros al Santo y al Justo negasteis, y pedisteis que se os diese un homicida;  
+> <sup>15</sup> Y matasteis al Autor de la vida, al cual Dios ha resucitado de los muertos; de lo que nosotros somos testigos.  
+> <sup>16</sup> Y en la fe de su nombre, á éste que vosotros veis y conocéis, ha confirmado su nombre: y la fe que por él es, ha dado á éste esta completa sanidad en presencia de todos vosotros.  
+> <sup>17</sup> Mas ahora, hermanos, sé que por ignorancia lo habéis hecho, como también vuestros príncipes.  
+> <sup>18</sup> Empero Dios ha cumplido así lo que había antes anunciado por boca de todos sus profetas, que su Cristo había de padecer.  
+> <sup>19</sup> Así que, arrepentíos y convertíos, para que sean borrados vuestros pecados; pues que vendrán los tiempos del refrigerio de la presencia del Señor,  
+> <sup>20</sup> Y enviará á Jesucristo, que os fué antes anunciado:  
+> <sup>21</sup> Al cual de cierto es menester que el cielo tenga hasta los tiempos de la restauración de todas las cosas, que habló Dios por boca de sus santos profetas que han sido desde el siglo.  
+> <sup>22</sup> Porque Moisés dijo á los padres: El Señor vuestro Dios os levantará profeta de vuestros hermanos, como yo; á él oiréis en todas las cosas que os hablare.  
+> <sup>23</sup> Y será, que cualquiera alma que no oyere á aquel profeta, será desarraigada del pueblo.  
+> <sup>24</sup> Y todos los profetas desde Samuel y en adelante, todos los que han hablado, han anunciado estos días.  
+> <sup>25</sup> Vosotros sois los hijos de los profetas, y del pacto que Dios concertó con nuestros padres, diciendo á Abraham: Y en tu simiente serán benditas todas las familias de la tierra.  
+> <sup>26</sup> A vosotros primeramente, Dios, habiendo levantado á su Hijo, le envió para que os bendijese, á fin de que cada uno se convierta de su maldad.  
+
+**Hechos 4:1-31**
+
+> <sup>1</sup> Y HABLANDO ellos al pueblo, sobrevinieron los sacerdotes, y el magistrado del templo, y los Saduceos,  
+> <sup>2</sup> Resentidos de que enseñasen al pueblo, y anunciasen en Jesús la resurrección de los muertos.  
+> <sup>3</sup> Y les echaron mano, y los pusieron en la cárcel hasta el día siguiente; porque era ya tarde.  
+> <sup>4</sup> Mas muchos de los que habían oído la palabra, creyeron; y fué el número de los varones como cinco mil.  
+> <sup>5</sup> Y aconteció al día siguiente, que se juntaron en Jerusalem los príncipes de ellos, y los ancianos, y los escribas;  
+> <sup>6</sup> Y Anás, príncipe de los sacerdotes, y Caifás, y Juan y Alejandro, y todos los que eran del linaje sacerdotal;  
+> <sup>7</sup> Y haciéndolos presentar en medio, les preguntaron: ¿Con qué potestad, ó en qué nombre, habéis hecho vosotros esto?  
+> <sup>8</sup> Entonces Pedro, lleno del Espíritu Santo, les dijo: Príncipes del pueblo, y ancianos de Israel:  
+> <sup>9</sup> Pues que somos hoy demandados acerca del beneficio hecho á un hombre enfermo, de qué manera éste haya sido sanado,  
+> <sup>10</sup> Sea notorio á todos vosotros, y á todo el pueblo de Israel, que en el nombre de Jesucristo de Nazaret, al que vosotros crucificasteis y Dios le resucitó de los muertos, por él este hombre está en vuestra presencia sano.  
+> <sup>11</sup> Este es la piedra reprobada de vosotros los edificadores, la cual es puesta por cabeza del ángulo.  
+> <sup>12</sup> Y en ningún otro hay salud; porque no hay otro nombre debajo del cielo, dado á los hombres, en que podamos ser salvos.  
+> <sup>13</sup> Entonces viendo la constancia de Pedro y de Juan, sabido que eran hombres sin letras é ignorantes, se maravillaban; y les conocían que habían estado con Jesús.  
+> <sup>14</sup> Y viendo al hombre que había sido sanado, que estaba con ellos, no podían decir nada en contra.  
+> <sup>15</sup> Mas les mandaron que se saliesen fuera del concilio; y conferían entre sí,  
+> <sup>16</sup> Diciendo: ¿Qué hemos de hacer á estos hombres? porque de cierto, señal manifiesta ha sido hecha por ellos, notoria á todos los que moran en Jerusalem, y no lo podemos negar.  
+> <sup>17</sup> Todavía, porque no se divulgue más por el pueblo, amenacémoslos que no hablen de aquí adelante á hombre alguno en este nombre.  
+> <sup>18</sup> Y llamándolos, les intimaron que en ninguna manera hablasen ni enseñasen en el nombre de Jesús.  
+> <sup>19</sup> Entonces Pedro y Juan, respondiendo, les dijeron: Juzgad si es justo delante de Dios obedecer antes á vosotros que á Dios:  
+> <sup>20</sup> Porque no podemos dejar de decir lo que hemos visto y oído.  
+> <sup>21</sup> Ellos entonces los despacharon amenazándolos, no hallando ningún modo de castigarlos, por causa del pueblo; porque todos glorificaban á Dios de lo que había sido hecho.  
+> <sup>22</sup> Porque el hombre en quien había sido hecho este milagro de sanidad, era de más de cuarenta años.  
+> <sup>23</sup> Y sueltos, vinieron á los suyos, y contaron todo lo que los príncipes de los sacerdotes y los ancianos les habían dicho.  
+> <sup>24</sup> Y ellos, habiéndolo oído, alzaron unánimes la voz á Dios, y dijeron: Señor, tú eres el Dios que hiciste el cielo y la tierra, la mar, y todo lo que en ellos hay;  
+> <sup>25</sup> Que por boca de David, tu siervo, dijiste: ¿Por qué han bramado las gentes, y los pueblos han pensado cosas vanas?  
+> <sup>26</sup> Asistieron los reyes de la tierra, y los príncipes se juntaron en uno contra el Señor, y contra su Cristo.  
+> <sup>27</sup> Porque verdaderamente se juntaron en esta ciudad contra tu santo Hijo Jesús, al cual ungiste, Herodes y Poncio Pilato, con los Gentiles y los pueblos de Israel,  
+> <sup>28</sup> Para hacer lo que tu mano y tu consejo habían antes determinado que había de ser hecho.  
+> <sup>29</sup> Y ahora, Señor, mira sus amenazas, y da á tus siervos que con toda confianza hablen tu palabra;  
+> <sup>30</sup> Que extiendas tu mano á que sanidades, y milagros, y prodigios sean hechos por el nombre de tu santo Hijo Jesús.  
+> <sup>31</sup> Y como hubieron orado, el lugar en que estaban congregados tembló; y todos fueron llenos del Espíritu Santo, y hablaron la palabra de Dios con confianza.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

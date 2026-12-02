@@ -48,9 +48,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -73,6 +73,34 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué criterios usa el programa para comparar las enseñanzas apostólicas con creencias que considera falsas?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Gálatas 1:8-9; 2 Timoteo 2:16-18; Hebreos 13:9; 2 Pedro 3:17; Romanos 16:17-18 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Gálatas 1:8-9**
+
+> <sup>8</sup> Mas aun si nosotros ó un ángel del cielo os anunciare otro evangelio del que os hemos anunciado, sea anatema.  
+> <sup>9</sup> Como antes hemos dicho, también ahora decimos otra vez: Si alguno os anunciare otro evangelio del que habéis recibido, sea anatema.  
+
+**2 Timoteo 2:16-18**
+
+> <sup>16</sup> Mas evita profanas y vanas parlerías; porque muy adelante irán en la impiedad.  
+> <sup>17</sup> Y la palabra de ellos carcomerá como gangrena: de los cuales es Himeneo y Fileto;  
+> <sup>18</sup> Que se han descaminado de la verdad, diciendo que la resurrección es ya hecha, y trastornan la fe de algunos.  
+
+**Hebreos 13:9**
+
+> <sup>9</sup> No seáis llevados de acá para allá por doctrinas diversas y extrañas; porque buena cosa es afirmar el corazón en la gracia, no en viandas, que nunca aprovecharon á los que anduvieron en ellas.  
+
+**2 Pedro 3:17**
+
+> <sup>17</sup> Así que vosotros, oh amados, pues estáis amonestados, guardaos que por el error de los abominables no seáis juntamente extraviados, y caigáis de vuestra firmeza.  
+
+**Romanos 16:17-18**
+
+> <sup>17</sup> Y os ruego hermanos, que miréis los que causan disensiones y escándalos contra la doctrina que vosotros habéis aprendido; y apartaos de ellos.  
+> <sup>18</sup> Porque los tales no sirven al Señor nuestro Jesucristo, sino á sus vientres; y con suaves palabras y bendiciones engañan los corazones de los simples.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,6 +306,35 @@ Respuesta: Fue una enseñanza surgida en el siglo III que hablaba de dos fuerzas
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Éxodo 34:6; Números 23:19; Lamentaciones 3:22-23; 2 Timoteo 2:13; Eclesiastés 7:20; Salmos 130:3 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Éxodo 34:6**
+
+> <sup>6</sup> Y pasando Jehová por delante de él, proclamó: Jehová, Jehová, fuerte, misericordioso, y piadoso; tardo para la ira, y grande en benignidad y verdad;  
+
+**Números 23:19**
+
+> <sup>19</sup> Dios no es hombre, para que mienta; ni hijo de hombre para que se arrepienta: el dijo, ¿y no hará?; habló, ¿y no lo ejecutará?  
+
+**Lamentaciones 3:22-23**
+
+> <sup>22</sup> Es por la misericordia de Jehová que no somos consumidos, porque nunca decayeron sus misericordias.  
+> <sup>23</sup> Nuevas son cada mañana; grande es tu fidelidad.  
+
+**2 Timoteo 2:13**
+
+> <sup>13</sup> Si fuéremos infieles, él permanece fiel: no se puede negar á sí mismo.  
+
+**Eclesiastés 7:20**
+
+> <sup>20</sup> Ciertamente no hay hombre justo en la tierra, que haga bien y nunca peque.  
+
+**Salmos 130:3**
+
+> <sup>3</sup> JAH, si mirares á los pecados, ¿quién, oh Señor, podrá mantenerse?  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados; los datos históricos son generales y sin fechas dudosas.
@@ -481,6 +538,34 @@ Respuesta: El texto habla de misericordias que se renuevan cada mañana; el prog
 | Cierre | 10 min | Ticket: responde «¿Qué eventos y rasgos destaca el programa en la transición de la iglesia primitiva?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Hechos 2:47; 1 Corintios 3:11; Efesios 2:20; Hechos 4:33; 1 Juan 5:2; Mateo 23:9 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 2:47**
+
+> <sup>47</sup> Alabando á Dios, y teniendo gracia con todo el pueblo. Y el Señor añadía cada día á la iglesia los que habían de ser salvos.  
+
+**1 Corintios 3:11**
+
+> <sup>11</sup> Porque nadie puede poner otro fundamento que el que está puesto, el cual es Jesucristo.  
+
+**Efesios 2:20**
+
+> <sup>20</sup> Edificados sobre el fundamento de los apóstoles y profetas, siendo la principal piedra del ángulo Jesucristo mismo;  
+
+**Hechos 4:33**
+
+> <sup>33</sup> Y los apóstoles daban testimonio de la resurrección del Señor Jesús con gran esfuerzo; y gran gracia era en todos ellos.  
+
+**1 Juan 5:2**
+
+> <sup>2</sup> En esto conocemos que amamos á los hijos de Dios, cuando amamos á Dios, y guardamos sus mandamientos.  
+
+**Mateo 23:9**
+
+> <sup>9</sup> Y vuestro padre no llaméis á nadie en la tierra; porque uno es vuestro Padre, el cual está en los cielos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -686,6 +771,34 @@ Respuesta: El texto habla de un edificio sobre el fundamento de los apóstoles; 
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 2 Timoteo 1:13; 1 Timoteo 4:6; Proverbios 4:2; Lucas 1:4; 1 Timoteo 6:3; 2 Timoteo 4:3 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**2 Timoteo 1:13**
+
+> <sup>13</sup> Retén la forma de las sanas palabras que de mí oíste, en la fe y amor que es en Cristo Jesús.  
+
+**1 Timoteo 4:6**
+
+> <sup>6</sup> Si esto propusieres á los hermanos, serás buen ministro de Jesucristo, criado en las palabras de la fe y de la buena doctrina, la cual has alcanzado.  
+
+**Proverbios 4:2**
+
+> <sup>2</sup> Porque os doy buena enseñanza; no desamparéis mi ley.  
+
+**Lucas 1:4**
+
+> <sup>4</sup> Para que conozcas la verdad de las cosas en las cuales has sido enseñado.  
+
+**1 Timoteo 6:3**
+
+> <sup>3</sup> Si alguno enseña otra cosa, y no asiente á sanas palabras de nuestro Señor Jesucristo, y á la doctrina que es conforme á la piedad;  
+
+**2 Timoteo 4:3**
+
+> <sup>3</sup> Porque vendrá tiempo cuando no sufrirán la sana doctrina; antes, teniendo comezón de oir, se amontonarán maestros conforme á sus concupiscencias,  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados; los datos históricos son generales y sin fechas dudosas.
@@ -889,6 +1002,31 @@ Respuesta: Según el programa evangélico, la Biblia es la base de la sana doctr
 | Cierre | 10 min | Ticket: responde «¿Cómo compara el programa la santidad en la vida cotidiana con la vida monástica y qué reconocen otras tradiciones del monacato?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Levítico 19:2; 1 Pedro 1:15-16; Hebreos 10:19-22; Lucas 1:74-75 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Levítico 19:2**
+
+> <sup>2</sup> Habla á toda la congregación de los hijos de Israel, y diles: Santos seréis, porque santo soy yo Jehová vuestro Dios.  
+
+**1 Pedro 1:15-16**
+
+> <sup>15</sup> Sino como aquel que os ha llamado es santo, sed también vosotros santos en toda conversación:  
+> <sup>16</sup> Porque escrito está: Sed santos, porque yo soy santo.  
+
+**Hebreos 10:19-22**
+
+> <sup>19</sup> Así que, hermanos, teniendo libertad para entrar en el santuario por la sangre de Jesucristo,  
+> <sup>20</sup> Por el camino que él nos consagró nuevo y vivo, por el velo, esto es, por su carne;  
+> <sup>21</sup> Y teniendo un gran sacerdote sobre la casa de Dios,  
+> <sup>22</sup> Lleguémonos con corazón verdadero, en plena certidumbre de fe, purificados los corazones de mala conciencia, y lavados los cuerpos con agua limpia.  
+
+**Lucas 1:74-75**
+
+> <sup>74</sup> Que sin temor librados de nuestros enemigos, le serviríamos  
+> <sup>75</sup> En santidad y en justicia delante de él, todos los días nuestros.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1094,6 +1232,26 @@ Respuesta: Según el programa evangélico, la santidad no exige apartarse de la 
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 16:16-19; Efesios 2:20-21; Juan 14:6 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 16:16-19**
+
+> <sup>16</sup> Y respondiendo Simón Pedro, dijo: Tú eres el Cristo, el Hijo del Dios viviente.  
+> <sup>17</sup> Entonces, respondiendo Jesús, le dijo: Bienaventurado eres, Simón, hijo de Jonás; porque no te lo reveló carne ni sangre, mas mi Padre que está en los cielos.  
+> <sup>18</sup> Mas yo también te digo, que tú eres Pedro, y sobre esta piedra edificaré mi iglesia; y las puertas del infierno no prevalecerán contra ella.  
+> <sup>19</sup> Y á ti daré las llaves del reino de los cielos; y todo lo que ligares en la tierra será ligado en los cielos; y todo lo que desatares en la tierra será desatado en los cielos.  
+
+**Efesios 2:20-21**
+
+> <sup>20</sup> Edificados sobre el fundamento de los apóstoles y profetas, siendo la principal piedra del ángulo Jesucristo mismo;  
+> <sup>21</sup> En el cual, compaginado todo el edificio, va creciendo para ser un templo santo en el Señor:  
+
+**Juan 14:6**
+
+> <sup>6</sup> Jesús le dice: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados; los datos históricos son generales y sin fechas dudosas.
@@ -1297,6 +1455,35 @@ Respuesta: Según el programa evangélico, la roca es la confesión de Pedro de 
 | Cierre | 10 min | Ticket: responde «¿Qué razones llevaron a la cristianización de los germanos y qué aspectos positivos y negativos destaca el programa?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Corintios 1:17; Jonás 1:1-2; Hechos 1:8; Proverbios 16:8; Santiago 5:4; Proverbios 22:16 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Corintios 1:17**
+
+> <sup>17</sup> Porque no me envió Cristo á bautizar, sino á predicar el evangelio: no en sabiduría de palabras, porque no sea hecha vana la cruz de Cristo.  
+
+**Jonás 1:1-2**
+
+> <sup>1</sup> Y FUÉ palabra de Jehová á Jonás, hijo de Amittai, diciendo:  
+> <sup>2</sup> Levántate, y ve á Nínive, ciudad grande, y pregona contra ella; porque su maldad ha subido delante de mí.  
+
+**Hechos 1:8**
+
+> <sup>8</sup> Mas recibiréis la virtud del Espíritu Santo que vendrá sobre vosotros; y me sereís testigos en Jerusalem, y en toda Judea, y Samaria, y hasta lo último de la tierra.  
+
+**Proverbios 16:8**
+
+> <sup>8</sup> Mejor es lo poco con justicia, que la muchedumbre de frutos sin derecho.  
+
+**Santiago 5:4**
+
+> <sup>4</sup> He aquí, el jornal de los obreros que han segado vuestras tierras, el cual por engaño no les ha sido pagado de vosotros, clama; y los clamores de los que habían segado, han entrado en los oídos del Señor de los ejércitos.  
+
+**Proverbios 22:16**
+
+> <sup>16</sup> El que oprime al pobre para aumentarse él, y que da al rico, ciertamente será pobre.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1502,6 +1689,31 @@ Respuesta: Según el programa evangélico, es negativo cuando hubo presiones o i
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Hechos 13:47; Mateo 28:19-20; Hechos 1:8; Salmos 105:1; Tito 2:1 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 13:47**
+
+> <sup>47</sup> Porque así nos ha mandado el Señor, diciendo: Te he puesto para luz de los Gentiles, para que seas salud hasta lo postrero de la tierra.  
+
+**Mateo 28:19-20**
+
+> <sup>19</sup> Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
+> <sup>20</sup> Enseñándoles que guarden todas las cosas que os he mandado: y he aquí, yo estoy con vosotros todos los días, hasta el fin del mundo. Amén.  
+
+**Hechos 1:8**
+
+> <sup>8</sup> Mas recibiréis la virtud del Espíritu Santo que vendrá sobre vosotros; y me sereís testigos en Jerusalem, y en toda Judea, y Samaria, y hasta lo último de la tierra.  
+
+**Salmos 105:1**
+
+> <sup>1</sup> ALABAD á Jehová, invocad su nombre: haced notorias sus obras en los pueblos.  
+
+**Tito 2:1**
+
+> <sup>1</sup> EMPERO tú, habla lo que conviene á la sana doctrina:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados; los datos históricos son generales y sin fechas dudosas.
@@ -1706,6 +1918,45 @@ Respuesta: Según el programa evangélico, el verdadero fin es dar a conocer el 
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 2 Pedro 2:1; 1 Juan 4:1; Proverbios 3:31; Santiago 1:19-20; Tito 1:7; Proverbios 21:7; Salmos 5:4-6; Proverbios 6:18 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**2 Pedro 2:1**
+
+> <sup>1</sup> PERO hubo también falsos profetas en el pueblo, como habrá entre vosotros falsos doctores, que introducirán encubiertamente herejías de perdición, y negarán al Señor que los rescató, atrayendo sobre sí mismos perdición acelerada.  
+
+**1 Juan 4:1**
+
+> <sup>1</sup> AMADOS, no creáis á todo espíritu, sino probad los espíritus si son de Dios: porque muchos falsos profetas son salidos en el mundo.  
+
+**Proverbios 3:31**
+
+> <sup>31</sup> No envidies al hombre injusto, ni escojas alguno de sus caminos.  
+
+**Santiago 1:19-20**
+
+> <sup>19</sup> Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:  
+> <sup>20</sup> Porque la ira del hombre no obra la justicia de Dios.  
+
+**Tito 1:7**
+
+> <sup>7</sup> Porque es menester que el obispo sea sin crimen, como dispensador de Dios; no soberbio, no iracundo, no amador del vino, no heridor, no codicioso de torpes ganancias;  
+
+**Proverbios 21:7**
+
+> <sup>7</sup> La rapiña de los impíos los destruirá; por cuanto no quisieron hacer juicio.  
+
+**Salmos 5:4-6**
+
+> <sup>4</sup> Porque tú no eres un Dios que ame la maldad: el malo no habitará junto á ti.  
+> <sup>5</sup> No estarán los insensatos delante de tus ojos: aborreces á todos los que obran iniquidad.  
+> <sup>6</sup> Destruirás á los que hablan mentira: al hombre de sangres y de engaño abominará Jehová.  
+
+**Proverbios 6:18**
+
+> <sup>18</sup> El corazón que maquina pensamientos inicuos, los pies presurosos para correr al mal,  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados; los datos históricos son generales y sin fechas dudosas.
@@ -1909,6 +2160,33 @@ Respuesta: Según el programa evangélico, la escolástica puede desplazar a la 
 | Cierre | 10 min | Ticket: responde «¿Qué causas de la pre-reforma presenta el programa y cómo responde la tradición católica a algunas de ellas?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Timoteo 6:9-10; Lucas 12:21; Romanos 3:23-24; Éxodo 20:4-5; Jeremías 6:13 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Timoteo 6:9-10**
+
+> <sup>9</sup> Porque los que quieren enriquecerse, caen en tentación y lazo, y en muchas codicias locas y dañosas, que hunden á los hombres en perdición y muerte.  
+> <sup>10</sup> Porque el amor del dinero es la raíz de todos los males: el cual codiciando algunos, se descaminaron de la fe, y fueron traspasados de muchos dolores.  
+
+**Lucas 12:21**
+
+> <sup>21</sup> Así es el que hace para sí tesoro, y no es rico en Dios.  
+
+**Romanos 3:23-24**
+
+> <sup>23</sup> Por cuanto todos pecaron, y están destituídos de la gloria de Dios;  
+> <sup>24</sup> Siendo justificados gratuitamente por su gracia, por la redención que es en Cristo Jesús;  
+
+**Éxodo 20:4-5**
+
+> <sup>4</sup> No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra, ni en las aguas debajo de la tierra:  
+> <sup>5</sup> No te inclinarás á ellas, ni las honrarás; porque yo soy Jehová tu Dios, fuerte, celoso, que visito la maldad de los padres sobre los hijos, sobre los terceros y sobre los cuartos, á los que me aborrecen,  
+
+**Jeremías 6:13**
+
+> <sup>13</sup> Porque desde el más chico de ellos hasta el más grande de ellos, cada uno sigue la avaricia; y desde el profeta hasta el sacerdote, todos son engañadores.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

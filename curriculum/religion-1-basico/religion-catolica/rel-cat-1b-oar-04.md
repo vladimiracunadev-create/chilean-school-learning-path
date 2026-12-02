@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -64,6 +64,50 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué cosas de la ventana fabricaron las personas y cuáles no?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Miramos la vida que nos rodea»; el docente narra Salmo 104,24 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Salmo 104**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> BENDICE, alma mía, á Jehová. Jehová, Dios mío, mucho te has engrandecido; haste vestido de gloria y de magnificencia.  
+> <sup>2</sup> El que se cubre de luz como de vestidura, que extiende los cielos como una cortina;  
+> <sup>3</sup> Que establece sus aposentos entre las aguas; el que pone las nubes por su carroza, el que anda sobre las alas del viento;  
+> <sup>4</sup> El que hace á sus ángeles espíritus, sus ministros al fuego flameante.  
+> <sup>5</sup> El fundó la tierra sobre sus basas; no será jamás removida.  
+> <sup>6</sup> Con el abismo, como con vestido, la cubriste; sobre los montes estaban las aguas.  
+> <sup>7</sup> A tu reprensión huyeron; al sonido de tu trueno se apresuraron;  
+> <sup>8</sup> Subieron los montes, descendieron los valles, al lugar que tú les fundaste.  
+> <sup>9</sup> Pusísteles término, el cual no traspasarán; ni volverán á cubrir la tierra.  
+> <sup>10</sup> Tú eres el que envías las fuentes por los arroyos; van entre los montes.  
+> <sup>11</sup> Abrevan á todas las bestias del campo: quebrantan su sed los asnos montaraces.  
+> <sup>12</sup> Junto á aquellos habitarán las aves de los cielos; entre las ramas dan voces.  
+> <sup>13</sup> El que riega los montes desde sus aposentos: del fruto de sus obras se sacia la tierra.  
+> <sup>14</sup> El que hace producir el heno para las bestias, y la hierba para el servicio del hombre; sacando el pan de la tierra.  
+> <sup>15</sup> Y el vino que alegra el corazón del hombre, y el aceite que hace lucir el rostro, y el pan que sustenta el corazón del hombre.  
+> <sup>16</sup> Llénanse de jugo los árboles de Jehová, los cedros del Líbano que él plantó.  
+> <sup>17</sup> Allí anidan las aves; en las hayas hace su casa la cigüeña.  
+> <sup>18</sup> Los montes altos para las cabras monteses; las peñas, madrigueras para los conejos.  
+> <sup>19</sup> Hizo la luna para los tiempos: el sol conoce su ocaso.  
+> <sup>20</sup> Pone las tinieblas, y es la noche: en ella corretean todas las bestias de la selva.  
+> <sup>21</sup> Los leoncillos braman á la presa, y para buscar de Dios su comida.  
+> <sup>22</sup> Sale el sol, recógense, y échanse en sus cuevas.  
+> <sup>23</sup> Sale el hombre á su hacienda, y á su labranza hasta la tarde.  
+> <sup>24</sup> ¡Cuán muchas son tus obras, oh Jehová! Hiciste todas ellas con sabiduría: la tierra está llena de tus beneficios.  
+> <sup>25</sup> Asimismo esta gran mar y ancha de términos: en ella pescados sin número, animales pequeños y grandes.  
+> <sup>26</sup> Allí andan navíos; allí este leviathán que hiciste para que jugase en ella.  
+> <sup>27</sup> Todos ellos esperan en ti, para que les des su comida á su tiempo.  
+> <sup>28</sup> Les das, recogen; abres tu mano, hártanse de bien.  
+> <sup>29</sup> Escondes tu rostro, túrbanse: les quitas el espíritu, dejan de ser, y tórnanse en su polvo.  
+> <sup>30</sup> Envías tu espíritu, críanse: y renuevas la haz de la tierra.  
+> <sup>31</sup> Sea la gloria de Jehová para siempre; alégrese Jehová en sus obras;  
+> <sup>32</sup> El cual mira á la tierra, y ella tiembla; toca los montes, y humean.  
+> <sup>33</sup> A Jehová cantaré en mi vida: á mi Dios salmearé mientras viviere.  
+> <sup>34</sup> Serme ha suave hablar de él: yo me alegraré en Jehová.  
+> <sup>35</sup> Sean consumidos de la tierra los pecadores, y los impíos dejen de ser. Bendice, alma mía, á Jehová. Aleluya.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -268,6 +312,50 @@ Respuesta: Sí, es un ser vivo de la naturaleza
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El relato de la creación: seis días y un descanso»; el docente narra Génesis 1,1-31; Génesis 2,1-3 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 1:1-31**
+
+> <sup>1</sup> EN el principio crió Dios los cielos y la tierra.  
+> <sup>2</sup> Y la tierra estaba desordenada y vacía, y las tinieblas estaban sobre la haz del abismo, y el Espíritu de Dios se movía sobre la haz de las aguas.  
+> <sup>3</sup> Y dijo Dios: Sea la luz: y fué la luz.  
+> <sup>4</sup> Y vió Dios que la luz era buena: y apartó Dios la luz de las tinieblas.  
+> <sup>5</sup> Y llamó Dios á la luz Día, y á las tinieblas llamó Noche: y fué la tarde y la mañana un día.  
+> <sup>6</sup> Y dijo Dios: Haya expansión en medio de las aguas, y separe las aguas de las aguas.  
+> <sup>7</sup> E hizo Dios la expansión, y apartó las aguas que estaban debajo de la expansión, de las aguas que estaban sobre la expansión: y fué así.  
+> <sup>8</sup> Y llamó Dios á la expansión Cielos: y fué la tarde y la mañana el día segundo.  
+> <sup>9</sup> Y dijo Dios: Júntense las aguas que están debajo de los cielos en un lugar, y descúbrase la seca: y fué así.  
+> <sup>10</sup> Y llamó Dios á la seca Tierra, y á la reunión de las aguas llamó Mares: y vió Dios que era bueno.  
+> <sup>11</sup> Y dijo Dios: Produzca la tierra hierba verde, hierba que dé simiente; árbol de fruto que dé fruto según su género, que su simiente esté en él, sobre la tierra: y fué así.  
+> <sup>12</sup> Y produjo la tierra hierba verde, hierba que da simiente según su naturaleza, y árbol que da fruto, cuya simiente está en él, según su género: y vió Dios que era bueno.  
+> <sup>13</sup> Y fué la tarde y la mañana el día tercero.  
+> <sup>14</sup> Y dijo Dios: Sean lumbreras en la expansión de los cielos para apartar el día y la noche: y sean por señales, y para las estaciones, y para días y años;  
+> <sup>15</sup> Y sean por lumbreras en la expansión de los cielos para alumbrar sobre la tierra: y fué así.  
+> <sup>16</sup> E hizo Dios las dos grandes lumbreras; la lumbrera mayor para que señorease en el día, y la lumbrera menor para que señorease en la noche: hizo también las estrellas.  
+> <sup>17</sup> Y púsolas Dios en la expansión de los cielos, para alumbrar sobre la tierra,  
+> <sup>18</sup> Y para señorear en el día y en la noche, y para apartar la luz y las tinieblas: y vió Dios que era bueno.  
+> <sup>19</sup> Y fué la tarde y la mañana el día cuarto.  
+> <sup>20</sup> Y dijo Dios: Produzcan las aguas reptil de ánima viviente, y aves que vuelen sobre la tierra, en la abierta expansión de los cielos.  
+> <sup>21</sup> Y crió Dios las grandes ballenas, y toda cosa viva que anda arrastrando, que las aguas produjeron según su género, y toda ave alada según su especie: y vió Dios que era bueno.  
+> <sup>22</sup> Y Dios los bendijo diciendo: Fructificad y multiplicad, y henchid las aguas en los mares, y las aves se multipliquen en la tierra.  
+> <sup>23</sup> Y fué la tarde y la mañana el día quinto.  
+> <sup>24</sup> Y dijo Dios: Produzca la tierra seres vivientes según su género, bestias y serpientes y animales de la tierra según su especie: y fué así.  
+> <sup>25</sup> E hizo Dios animales de la tierra según su género, y ganado según su género, y todo animal que anda arrastrando sobre la tierra según su especie: y vió Dios que era bueno.  
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
+> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
+> <sup>30</sup> Y á toda bestia de la tierra, y á todas las aves de los cielos, y á todo lo que se mueve sobre la tierra, en que hay vida, toda hierba verde les será para comer: y fué así.  
+> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+
+**Génesis 2:1-3**
+
+> <sup>1</sup> Y FUERON acabados los cielos y la tierra, y todo su ornamento.  
+> <sup>2</sup> Y acabó Dios en el día séptimo su obra que hizo, y reposó el día séptimo de toda su obra que había hecho.  
+> <sup>3</sup> Y bendijo Dios al día séptimo, y santificólo, porque en él reposó de toda su obra que había Dios criado y hecho.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -470,6 +558,24 @@ Respuesta: Las plantas aparecen antes
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Palabras para entender: Creador, regalo y agradecer». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Palabras para entender: Creador, regalo y agradecer»; el docente narra Salmo 8,4-10 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Salmo 8**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Al Músico principal: sobre Gittith: Salmo de David. OH Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra, que has puesto tu gloria sobre los cielos!  
+> <sup>2</sup> De la boca de los chiquitos y de los que maman, fundaste la fortaleza, á causa de tus enemigos, para hacer cesar al enemigo, y al que se venga.  
+> <sup>3</sup> Cuando veo tus cielos, obra de tus dedos, la luna y las estrellas que tú formaste:  
+> <sup>4</sup> Digo: ¿Qué es el hombre, para que tengas de él memoria, y el hijo del hombre, que lo visites?  
+> <sup>5</sup> Pues le has hecho poco menor que los ángeles, y coronástelo de gloria y de lustre.  
+> <sup>6</sup> Hicístelo enseñorear de las obras de tus manos; todo lo pusiste debajo de sus pies:  
+> <sup>7</sup> Ovejas, y bueyes, todo ello; y asimismo las bestias del campo;  
+> <sup>8</sup> Las aves de los cielos, y los peces de la mar; todo cuanto pasa por los senderos de la mar.  
+> <sup>9</sup> Oh Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra!  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -674,6 +780,19 @@ Respuesta: En esta tradición se dice que Dios, el Creador, lo hizo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Regalos que se pueden tocar y regalos que se sienten»; el docente narra Génesis 1,11-12; Gálatas 5,22 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 1:11-12**
+
+> <sup>11</sup> Y dijo Dios: Produzca la tierra hierba verde, hierba que dé simiente; árbol de fruto que dé fruto según su género, que su simiente esté en él, sobre la tierra: y fué así.  
+> <sup>12</sup> Y produjo la tierra hierba verde, hierba que da simiente según su naturaleza, y árbol que da fruto, cuya simiente está en él, según su género: y vió Dios que era bueno.  
+
+**Gálatas 5:22**
+
+> <sup>22</sup> Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -877,6 +996,41 @@ Respuesta: En gestos como esperar y compartir
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Gracias por la vida: cada uno a su manera»; el docente narra Salmo 136,1-9 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmo 136**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> ALABAD á Jehová, porque es bueno; porque para siempre es su misericordia.  
+> <sup>2</sup> Alabad al Dios de los dioses, porque para siempre es su misericordia.  
+> <sup>3</sup> Alabad al Señor de los señores, porque para siempre es su misericordia.  
+> <sup>4</sup> Al solo que hace grandes maravillas, porque para siempre es su misericordia.  
+> <sup>5</sup> Al que hizo los cielos con entendimiento, porque para siempre es su misericordia.  
+> <sup>6</sup> Al que tendió la tierra sobre las aguas, porque para siempre es su misericordia;  
+> <sup>7</sup> Al que hizo las grandes luminarias, porque para siempre es su misericordia;  
+> <sup>8</sup> El sol para que dominase en el día, porque para siempre es su misericordia;  
+> <sup>9</sup> La luna y las estrellas para que dominasen en la noche, porque para siempre es su misericordia.  
+> <sup>10</sup> Al que hirió á Egipto en sus primogénitos, porque para siempre es su misericordia.  
+> <sup>11</sup> Al que sacó á Israel de en medio de ellos, porque para siempre es su misericordia;  
+> <sup>12</sup> Con mano fuerte, y brazo extendido, porque para siempre es su misericordia.  
+> <sup>13</sup> Al que dividió el mar Bermejo en partes, porque para siempre es su misericordia;  
+> <sup>14</sup> E hizo pasar á Israel por medio de él, porque para siempre es su misericordia;  
+> <sup>15</sup> Y arrojó á Faraón y á su ejército en el mar Bermejo, porque para siempre es su misericordia.  
+> <sup>16</sup> Al que pastoreó á su pueblo por el desierto, porque para siempre es su misericordia.  
+> <sup>17</sup> Al que hirió grandes reyes, porque para siempre es su misericordia;  
+> <sup>18</sup> Y mató reyes poderosos, porque para siempre es su misericordia;  
+> <sup>19</sup> A Sehón rey Amorrheo, porque para siempre es su misericordia;  
+> <sup>20</sup> Y á Og rey de Basán, porque para siempre es su misericordia;  
+> <sup>21</sup> Y dió la tierra de ellos en heredad, porque para siempre es su misericordia;  
+> <sup>22</sup> En heredad á Israel su siervo, porque para siempre es su misericordia.  
+> <sup>23</sup> El es el que en nuestro abatimiento se acordó de nosotros, porque para siempre es su misericordia;  
+> <sup>24</sup> Y nos rescató de nuestros enemigos, porque para siempre es su misericordia.  
+> <sup>25</sup> El da mantenimiento á toda carne, porque para siempre es su misericordia.  
+> <sup>26</sup> Alabad al Dios de los cielos: porque para siempre es su misericordia.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1079,6 +1233,90 @@ Respuesta: Con un dibujo y un agradecimiento dicho a esa persona
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos la vida como regalo» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos la vida como regalo»; el docente narra Génesis 1,1-31; Génesis 2,1-3; Salmo 104,24 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:1-31**
+
+> <sup>1</sup> EN el principio crió Dios los cielos y la tierra.  
+> <sup>2</sup> Y la tierra estaba desordenada y vacía, y las tinieblas estaban sobre la haz del abismo, y el Espíritu de Dios se movía sobre la haz de las aguas.  
+> <sup>3</sup> Y dijo Dios: Sea la luz: y fué la luz.  
+> <sup>4</sup> Y vió Dios que la luz era buena: y apartó Dios la luz de las tinieblas.  
+> <sup>5</sup> Y llamó Dios á la luz Día, y á las tinieblas llamó Noche: y fué la tarde y la mañana un día.  
+> <sup>6</sup> Y dijo Dios: Haya expansión en medio de las aguas, y separe las aguas de las aguas.  
+> <sup>7</sup> E hizo Dios la expansión, y apartó las aguas que estaban debajo de la expansión, de las aguas que estaban sobre la expansión: y fué así.  
+> <sup>8</sup> Y llamó Dios á la expansión Cielos: y fué la tarde y la mañana el día segundo.  
+> <sup>9</sup> Y dijo Dios: Júntense las aguas que están debajo de los cielos en un lugar, y descúbrase la seca: y fué así.  
+> <sup>10</sup> Y llamó Dios á la seca Tierra, y á la reunión de las aguas llamó Mares: y vió Dios que era bueno.  
+> <sup>11</sup> Y dijo Dios: Produzca la tierra hierba verde, hierba que dé simiente; árbol de fruto que dé fruto según su género, que su simiente esté en él, sobre la tierra: y fué así.  
+> <sup>12</sup> Y produjo la tierra hierba verde, hierba que da simiente según su naturaleza, y árbol que da fruto, cuya simiente está en él, según su género: y vió Dios que era bueno.  
+> <sup>13</sup> Y fué la tarde y la mañana el día tercero.  
+> <sup>14</sup> Y dijo Dios: Sean lumbreras en la expansión de los cielos para apartar el día y la noche: y sean por señales, y para las estaciones, y para días y años;  
+> <sup>15</sup> Y sean por lumbreras en la expansión de los cielos para alumbrar sobre la tierra: y fué así.  
+> <sup>16</sup> E hizo Dios las dos grandes lumbreras; la lumbrera mayor para que señorease en el día, y la lumbrera menor para que señorease en la noche: hizo también las estrellas.  
+> <sup>17</sup> Y púsolas Dios en la expansión de los cielos, para alumbrar sobre la tierra,  
+> <sup>18</sup> Y para señorear en el día y en la noche, y para apartar la luz y las tinieblas: y vió Dios que era bueno.  
+> <sup>19</sup> Y fué la tarde y la mañana el día cuarto.  
+> <sup>20</sup> Y dijo Dios: Produzcan las aguas reptil de ánima viviente, y aves que vuelen sobre la tierra, en la abierta expansión de los cielos.  
+> <sup>21</sup> Y crió Dios las grandes ballenas, y toda cosa viva que anda arrastrando, que las aguas produjeron según su género, y toda ave alada según su especie: y vió Dios que era bueno.  
+> <sup>22</sup> Y Dios los bendijo diciendo: Fructificad y multiplicad, y henchid las aguas en los mares, y las aves se multipliquen en la tierra.  
+> <sup>23</sup> Y fué la tarde y la mañana el día quinto.  
+> <sup>24</sup> Y dijo Dios: Produzca la tierra seres vivientes según su género, bestias y serpientes y animales de la tierra según su especie: y fué así.  
+> <sup>25</sup> E hizo Dios animales de la tierra según su género, y ganado según su género, y todo animal que anda arrastrando sobre la tierra según su especie: y vió Dios que era bueno.  
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
+> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
+> <sup>30</sup> Y á toda bestia de la tierra, y á todas las aves de los cielos, y á todo lo que se mueve sobre la tierra, en que hay vida, toda hierba verde les será para comer: y fué así.  
+> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+
+**Génesis 2:1-3**
+
+> <sup>1</sup> Y FUERON acabados los cielos y la tierra, y todo su ornamento.  
+> <sup>2</sup> Y acabó Dios en el día séptimo su obra que hizo, y reposó el día séptimo de toda su obra que había hecho.  
+> <sup>3</sup> Y bendijo Dios al día séptimo, y santificólo, porque en él reposó de toda su obra que había Dios criado y hecho.  
+
+**Salmo 104**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> BENDICE, alma mía, á Jehová. Jehová, Dios mío, mucho te has engrandecido; haste vestido de gloria y de magnificencia.  
+> <sup>2</sup> El que se cubre de luz como de vestidura, que extiende los cielos como una cortina;  
+> <sup>3</sup> Que establece sus aposentos entre las aguas; el que pone las nubes por su carroza, el que anda sobre las alas del viento;  
+> <sup>4</sup> El que hace á sus ángeles espíritus, sus ministros al fuego flameante.  
+> <sup>5</sup> El fundó la tierra sobre sus basas; no será jamás removida.  
+> <sup>6</sup> Con el abismo, como con vestido, la cubriste; sobre los montes estaban las aguas.  
+> <sup>7</sup> A tu reprensión huyeron; al sonido de tu trueno se apresuraron;  
+> <sup>8</sup> Subieron los montes, descendieron los valles, al lugar que tú les fundaste.  
+> <sup>9</sup> Pusísteles término, el cual no traspasarán; ni volverán á cubrir la tierra.  
+> <sup>10</sup> Tú eres el que envías las fuentes por los arroyos; van entre los montes.  
+> <sup>11</sup> Abrevan á todas las bestias del campo: quebrantan su sed los asnos montaraces.  
+> <sup>12</sup> Junto á aquellos habitarán las aves de los cielos; entre las ramas dan voces.  
+> <sup>13</sup> El que riega los montes desde sus aposentos: del fruto de sus obras se sacia la tierra.  
+> <sup>14</sup> El que hace producir el heno para las bestias, y la hierba para el servicio del hombre; sacando el pan de la tierra.  
+> <sup>15</sup> Y el vino que alegra el corazón del hombre, y el aceite que hace lucir el rostro, y el pan que sustenta el corazón del hombre.  
+> <sup>16</sup> Llénanse de jugo los árboles de Jehová, los cedros del Líbano que él plantó.  
+> <sup>17</sup> Allí anidan las aves; en las hayas hace su casa la cigüeña.  
+> <sup>18</sup> Los montes altos para las cabras monteses; las peñas, madrigueras para los conejos.  
+> <sup>19</sup> Hizo la luna para los tiempos: el sol conoce su ocaso.  
+> <sup>20</sup> Pone las tinieblas, y es la noche: en ella corretean todas las bestias de la selva.  
+> <sup>21</sup> Los leoncillos braman á la presa, y para buscar de Dios su comida.  
+> <sup>22</sup> Sale el sol, recógense, y échanse en sus cuevas.  
+> <sup>23</sup> Sale el hombre á su hacienda, y á su labranza hasta la tarde.  
+> <sup>24</sup> ¡Cuán muchas son tus obras, oh Jehová! Hiciste todas ellas con sabiduría: la tierra está llena de tus beneficios.  
+> <sup>25</sup> Asimismo esta gran mar y ancha de términos: en ella pescados sin número, animales pequeños y grandes.  
+> <sup>26</sup> Allí andan navíos; allí este leviathán que hiciste para que jugase en ella.  
+> <sup>27</sup> Todos ellos esperan en ti, para que les des su comida á su tiempo.  
+> <sup>28</sup> Les das, recogen; abres tu mano, hártanse de bien.  
+> <sup>29</sup> Escondes tu rostro, túrbanse: les quitas el espíritu, dejan de ser, y tórnanse en su polvo.  
+> <sup>30</sup> Envías tu espíritu, críanse: y renuevas la haz de la tierra.  
+> <sup>31</sup> Sea la gloria de Jehová para siempre; alégrese Jehová en sus obras;  
+> <sup>32</sup> El cual mira á la tierra, y ella tiembla; toca los montes, y humean.  
+> <sup>33</sup> A Jehová cantaré en mi vida: á mi Dios salmearé mientras viviere.  
+> <sup>34</sup> Serme ha suave hablar de él: yo me alegraré en Jehová.  
+> <sup>35</sup> Sean consumidos de la tierra los pecadores, y los impíos dejen de ser. Bendice, alma mía, á Jehová. Aleluya.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

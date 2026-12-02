@@ -43,9 +43,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,20 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué hizo el nuevo rey y cómo vivía el pueblo?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La tiranía de Egipto hacia Israel»; el docente narra Éxodo 1:8-14 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Éxodo 1:8-14**
+
+> <sup>8</sup> Levantóse entretanto un nuevo rey sobre Egipto, que no conocía á José; el cual dijo á su pueblo:  
+> <sup>9</sup> He aquí, el pueblo de los hijos de Israel es mayor y más fuerte que nosotros:  
+> <sup>10</sup> Ahora, pues, seamos sabios para con él, porque no se multiplique, y acontezca que viniendo guerra, él también se junte con nuestros enemigos, y pelee contra nosotros, y se vaya de la tierra.  
+> <sup>11</sup> Entonces pusieron sobre él comisarios de tributos que los molestasen con sus cargas; y edificaron á Faraón las ciudades de los bastimentos, Phithom y Raamses.  
+> <sup>12</sup> Empero cuanto más los oprimían, tanto más se multiplicaban y crecían: así que estaban ellos fastidiados de los hijos de Israel.  
+> <sup>13</sup> Y los Egipcios hicieron servir á los hijos de Israel con dureza:  
+> <sup>14</sup> Y amargaron su vida con dura servidumbre, en hacer barro y ladrillo, y en toda labor del campo, y en todo su servicio, al cual los obligaban con rigorismo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -273,6 +287,30 @@ Respuesta: Tenían capataces y eran obligados a construir ciudades
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Moisés, un tipo de Cristo»; el docente narra Deuteronomio 18:15; Hechos 3:22; Números 21:6-9; Juan 3:14-15 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Deuteronomio 18:15**
+
+> <sup>15</sup> Profeta de en medio de ti, de tus hermanos, como yo, te levantará Jehová tu Dios: á él oiréis:  
+
+**Hechos 3:22**
+
+> <sup>22</sup> Porque Moisés dijo á los padres: El Señor vuestro Dios os levantará profeta de vuestros hermanos, como yo; á él oiréis en todas las cosas que os hablare.  
+
+**Números 21:6-9**
+
+> <sup>6</sup> Y Jehová envió entre el pueblo serpientes ardientes, que mordían al pueblo: y murió mucho pueblo de Israel.  
+> <sup>7</sup> Entonces el pueblo vino á Moisés, y dijeron: Pecado hemos por haber hablado contra Jehová, y contra ti: ruega á Jehová que quite de nosotros estas serpientes. Y Moisés oró por el pueblo.  
+> <sup>8</sup> Y Jehová dijo á Moisés: Hazte una serpiente ardiente, y ponla sobre la bandera: y será que cualquiera que fuere mordido y mirare á ella, vivirá.  
+> <sup>9</sup> Y Moisés hizo una serpiente de metal, y púsola sobre la bandera: y fué, que cuando alguna serpiente mordía á alguno, miraba á la serpiente de metal, y vivía.  
+
+**Juan 3:14-15**
+
+> <sup>14</sup> Y como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del hombre sea levantado;  
+> <sup>15</sup> Para que todo aquel que en él creyere, no se pierda, sino que tenga vida eterna.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -476,6 +514,45 @@ Respuesta: En Números, una serpiente de bronce; en Juan, Jesús mismo
 | Cierre | 10 min | Ticket: responde «¿Cómo fue preparado Moisés y qué tarea recibió con Aarón?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Moisés, líder de Israel»; el docente narra Éxodo 3:1-12; Éxodo 4:10-16; Éxodo 7:1-7 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Éxodo 3:1-12**
+
+> <sup>1</sup> Y APACENTANDO Moisés las ovejas de Jethro su suegro, sacerdote de Madián, llevó las ovejas detrás del desierto, y vino á Horeb, monte de Dios.  
+> <sup>2</sup> Y apareciósele el Angel de Jehová en una llama de fuego en medio de una zarza: y él miró, y vió que la zarza ardía en fuego, y la zarza no se consumía.  
+> <sup>3</sup> Entonces Moisés dijo: Iré yo ahora, y veré esta grande visión, por qué causa la zarza no se quema.  
+> <sup>4</sup> Y viendo Jehová que iba á ver, llamólo Dios de en medio de la zarza, y dijo: ¡Moisés, Moisés! Y él respondió: Heme aquí.  
+> <sup>5</sup> Y dijo: No te llegues acá: quita tus zapatos de tus pies, porque el lugar en que tú estás, tierra santa es.  
+> <sup>6</sup> Y dijo: Yo soy el Dios de tu padre, Dios de Abraham, Dios de Isaac, Dios de Jacob. Entonces Moisés cubrió su rostro, porque tuvo miedo de mirar á Dios.  
+> <sup>7</sup> Y dijo Jehová: Bien he visto la aflicción de mi pueblo que está en Egipto, y he oído su clamor á causa de sus exactores; pues tengo conocidas sus angustias:  
+> <sup>8</sup> Y he descendido para librarlos de mano de los Egipcios, y sacarlos de aquella tierra á una tierra buena y ancha, á tierra que fluye leche y miel, á los lugares del Cananeo, del Hetheo, del Amorrheo, del Pherezeo, del Heveo, y del Jebuseo.  
+> <sup>9</sup> El clamor, pues, de los hijos de Israel ha venido delante de mí, y también he visto la opresión con que los Egipcios los oprimen.  
+> <sup>10</sup> Ven por tanto ahora, y enviarte he á Faraón, para que saques á mi pueblo, los hijos de Israel, de Egipto.  
+> <sup>11</sup> Entonces Moisés respondió á Dios: ¿Quién soy yo, para que vaya á Faraón, y saque de Egipto á los hijos de Israel?  
+> <sup>12</sup> Y él le respondió: Ve, porque yo seré contigo; y esto te será por señal de que yo te he enviado: luego que hubieres sacado este pueblo de Egipto, serviréis á Dios sobre este monte.  
+
+**Éxodo 4:10-16**
+
+> <sup>10</sup> Entonces dijo Moisés á Jehová: ¡Ay Señor! yo no soy hombre de palabras de ayer ni de anteayer, ni aun desde que tú hablas á tu siervo; porque soy tardo en el habla y torpe de lengua.  
+> <sup>11</sup> Y Jehová le respondió: ¿Quién dió la boca al hombre? ¿ó quién hizo al mudo y al sordo, al que ve y al ciego? ¿no soy yo Jehová?  
+> <sup>12</sup> Ahora pues, ve, que yo seré en tu boca, y te enseñaré lo que hayas de hablar.  
+> <sup>13</sup> Y él dijo: ¡Ay Señor! envía por mano del que has de enviar.  
+> <sup>14</sup> Entonces Jehová se enojó contra Moisés, y dijo: ¿No conozco yo á tu hermano Aarón, Levita, y que él hablará? Y aun he aquí que él te saldrá á recibir, y en viéndote, se alegrará en su corazón.  
+> <sup>15</sup> Tú hablarás á él, y pondrás en su boca las palabras, y yo seré en tu boca y en la suya, y os enseñaré lo que hayáis de hacer.  
+> <sup>16</sup> Y él hablará por ti al pueblo; y él te será á ti en lugar de boca, y tú serás para él en lugar de Dios.  
+
+**Éxodo 7:1-7**
+
+> <sup>1</sup> Y JEHOVÁ dijo á Moisés: Mira, yo te he constituído dios para Faraón, y tu hermano Aarón será tu profeta.  
+> <sup>2</sup> Tú dirás todas las cosas que yo te mandaré, y Aarón tu hermano hablará á Faraón, para que deje ir de su tierra á los hijos de Israel.  
+> <sup>3</sup> Y yo endureceré el corazón de Faraón, y multiplicaré en la tierra de Egipto mis señales y mis maravillas.  
+> <sup>4</sup> Y Faraón no os oirá; mas yo pondré mi mano sobre Egipto, y sacaré á mis ejércitos, mi pueblo, los hijos de Israel, de la tierra de Egipto, con grandes juicios.  
+> <sup>5</sup> Y sabrán los Egipcios que yo soy Jehová, cuando extenderé mi mano sobre Egipto, y sacaré los hijos de Israel de en medio de ellos.  
+> <sup>6</sup> E hizo Moisés y Aarón como Jehová les mandó: hiciéronlo así.  
+> <sup>7</sup> Y era Moisés de edad de ochenta años, y Aarón de edad de ochenta y tres, cuando hablaron á Faraón.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -681,6 +758,36 @@ Respuesta: Moisés lo recibe y Aarón lo comunica
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Moisés y Aarón frente a los dioses de Egipto»; el docente narra Éxodo 5:1-2; Éxodo 7:8-13; Éxodo 8:16-19; Éxodo 12:31-32 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Éxodo 5:1-2**
+
+> <sup>1</sup> DESPUÉS entraron Moisés y Aarón á Faraón, y le dijeron: Jehová, el Dios de Israel, dice así: Deja ir á mi pueblo á celebrarme fiesta en el desierto.  
+> <sup>2</sup> Y Faraón respondió: ¿Quién es Jehová, para que yo oiga su voz y deje ir á Israel? Yo no conozco á Jehová, ni tampoco dejaré ir á Israel.  
+
+**Éxodo 7:8-13**
+
+> <sup>8</sup> Y habló Jehová á Moisés y á Aarón, diciendo:  
+> <sup>9</sup> Si Faraón os respondiere diciendo, Mostrad milagro; dirás á Aarón: Toma tu vara, y échala delante de Faraón, para que se torne culebra.  
+> <sup>10</sup> Vinieron, pues, Moisés y Aarón á Faraón, é hicieron como Jehová lo había mandado: y echó Aarón su vara delante de Faraón y de sus siervos, y tornóse culebra.  
+> <sup>11</sup> Entonces llamó también Faraón sabios y encantadores; é hicieron también lo mismo los encantadores de Egipto con sus encantamientos;  
+> <sup>12</sup> Pues echó cada uno su vara, las cuales se volvieron culebras: mas la vara de Aarón devoró las varas de ellos.  
+> <sup>13</sup> Y el corazón de Faraón se endureció, y no los escuchó; como Jehová lo había dicho.  
+
+**Éxodo 8:16-19**
+
+> <sup>16</sup> Entonces Jehová dijo á Moisés: Di á Aarón: Extiende tu vara, y hiere el polvo de la tierra, para que se vuelva piojos por todo el país de Egipto.  
+> <sup>17</sup> Y ellos lo hicieron así; y Aarón extendió su mano con su vara, é hirió el polvo de la tierra, el cual se volvió piojos, así en los hombres como en las bestias: todo el polvo de la tierra se volvió piojos en todo el país de Egipto.  
+> <sup>18</sup> Y los encantadores hicieron así también, para sacar piojos con sus encantamientos; mas no pudieron. Y había piojos así en los hombres como en las bestias.  
+> <sup>19</sup> Entonces los magos dijeron á Faraón: Dedo de Dios es este. Mas el corazón de Faraón se endureció, y no los escuchó; como Jehová lo había dicho.  
+
+**Éxodo 12:31-32**
+
+> <sup>31</sup> E hizo llamar á Moisés y á Aarón de noche, y díjoles: Salid de en medio de mi pueblo vosotros, y los hijos de Israel; é id, servid á Jehová, como habéis dicho.  
+> <sup>32</sup> Tomad también vuestras ovejas y vuestras vacas, como habéis dicho, é idos; y bendecidme también á mí.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -884,6 +991,37 @@ Respuesta: Cuando aparecieron los insectos pequeños
 | Cierre | 10 min | Ticket: responde «¿Qué se comía, cómo se esperaba y qué relación hace esta tradición con Cristo?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La pascua, desde Moisés hasta Cristo»; el docente narra Éxodo 12:1-14; Lucas 22:7-8; 1 Corintios 5:7-8 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Éxodo 12:1-14**
+
+> <sup>1</sup> Y HABLÓ Jehová á Moisés y á Aarón en la tierra de Egipto, diciendo:  
+> <sup>2</sup> Este mes os será principio de los meses; será este para vosotros el primero en los meses del año.  
+> <sup>3</sup> Hablad á toda la congregación de Israel, diciendo: En el diez de aqueste mes tómese cada uno un cordero por las familias de los padres, un cordero por familia:  
+> <sup>4</sup> Mas si la familia fuere pequeña que no baste á comer el cordero, entonces tomará á su vecino inmediato á su casa, y según el número de las personas, cada uno conforme á su comer, echaréis la cuenta sobre el cordero.  
+> <sup>5</sup> El cordero será sin defecto, macho de un año: tomaréislo de las ovejas ó de las cabras:  
+> <sup>6</sup> Y habéis de guardarlo hasta el día catorce de este mes; y lo inmolará toda la congregación del pueblo de Israel entre las dos tardes.  
+> <sup>7</sup> Y tomarán de la sangre, y pondrán en los dos postes y en el dintel de las casas en que lo han de comer.  
+> <sup>8</sup> Y aquella noche comerán la carne asada al fuego, y panes sin levadura: con hierbas amargas lo comerán.  
+> <sup>9</sup> Ninguna cosa comeréis de él cruda, ni cocida en agua, sino asada al fuego; su cabeza con sus pies y sus intestinos.  
+> <sup>10</sup> Ninguna cosa dejaréis de él hasta la mañana; y lo que habrá quedado hasta la mañana, habéis de quemarlo en el fuego.  
+> <sup>11</sup> Y así habéis de comerlo: ceñidos vuestros lomos, vuestros zapatos en vuestros pies, y vuestro bordón en vuestra mano; y lo comeréis apresuradamente: es la Pascua de Jehová.  
+> <sup>12</sup> Pues yo pasaré aquella noche por la tierra de Egipto, y heriré á todo primogénito en la tierra de Egipto, así en los hombres como en las bestias: y haré juicios en todos los dioses de Egipto. Yo JEHOVÁ.  
+> <sup>13</sup> Y la sangre os será por señal en las casas donde vosotros estéis; y veré la sangre, y pasaré de vosotros, y no habrá en vosotros plaga de mortandad, cuando heriré la tierra de Egipto.  
+> <sup>14</sup> Y este día os ha de ser en memoria, y habéis de celebrarlo como solemne á Jehová durante vuestras generaciones: por estatuto perpetuo lo celebraréis.  
+
+**Lucas 22:7-8**
+
+> <sup>7</sup> Y vino el día de los ázimos, en el cual era necesario matar la pascua.  
+> <sup>8</sup> Y envió á Pedro y á Juan, diciendo: Id, aparejadnos la pascua para que comamos.  
+
+**1 Corintios 5:7-8**
+
+> <sup>7</sup> Limpiad pues la vieja levadura, para que seáis nueva masa, como sois sin levadura: porque nuestra pascua, que es Cristo, fué sacrificada por nosotros.  
+> <sup>8</sup> Así que hagamos fiesta, no en la vieja levadura, ni en la levadura de malicia y de maldad, sino en ázimos de sinceridad y de verdad.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1089,6 +1227,33 @@ Respuesta: La pascua
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «De la vida vieja a la vida nueva»; el docente narra 2 Corintios 5:17; Colosenses 3:9-13; Efesios 4:22-25; Efesios 4:32 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**2 Corintios 5:17**
+
+> <sup>17</sup> De modo que si alguno está en Cristo, nueva criatura es: las cosas viejas pasaron; he aquí todas son hechas nuevas.  
+
+**Colosenses 3:9-13**
+
+> <sup>9</sup> No mintáis los unos á los otros, habiéndoos despojado del viejo hombre con sus hechos,  
+> <sup>10</sup> Y revestídoos del nuevo, el cual por el conocimiento es renovado conforme á la imagen del que lo crió;  
+> <sup>11</sup> Donde no hay Griego ni Judío, circuncisión ni incircuncisión, bárbaro ni Scytha, siervo ni libre; mas Cristo es el todo, y en todos.  
+> <sup>12</sup> Vestíos pues, como escogidos de Dios, santos y amados, de entrañas de misericordia, de benignidad, de humildad, de mansedumbre, de tolerancia;  
+> <sup>13</sup> Sufriéndoos los unos á los otros, y perdonándoos los unos á los otros si alguno tuviere queja del otro: de la manera que Cristo os perdonó, así también hacedlo vosotros.  
+
+**Efesios 4:22-25**
+
+> <sup>22</sup> A que dejéis, cuanto á la pasada manera de vivir, el viejo hombre que está viciado conforme á los deseos de error;  
+> <sup>23</sup> Y á renovaros en el espíritu de vuestra mente,  
+> <sup>24</sup> Y vestir el nuevo hombre que es criado conforme á Dios en justicia y en santidad de verdad.  
+> <sup>25</sup> Por lo cual, dejada la mentira, hablad verdad cada uno con su prójimo; porque somos miembros los unos de los otros.  
+
+**Efesios 4:32**
+
+> <sup>32</sup> Antes sed los unos con los otros benignos, misericordiosos, perdonándoos los unos á los otros, como también Dios os perdonó en Cristo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1292,6 +1457,68 @@ Respuesta: Con cambiarse de ropa
 | Cierre | 10 min | Ticket: responde «¿Qué pasó antes, durante y después del cruce?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El cruce del mar Rojo»; el docente narra Éxodo 14:5-31; Éxodo 15:1-21; Hebreos 11:29 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Éxodo 14:5-31**
+
+> <sup>5</sup> Y fué dado aviso al rey de Egipto cómo el pueblo se huía: y el corazón de Faraón y de sus siervos se volvió contra el pueblo, y dijeron: ¿Cómo hemos hecho esto de haber dejado ir á Israel, para que no nos sirva?  
+> <sup>6</sup> Y unció su carro, y tomó consigo su pueblo;  
+> <sup>7</sup> Y tomó seiscientos carros escogidos, y todos los carros de Egipto, y los capitanes sobre ellos.  
+> <sup>8</sup> Y endureció Jehová el corazón de Faraón rey de Egipto, y siguió á los hijos de Israel; pero los hijos de Israel habían salido con mano poderosa.  
+> <sup>9</sup> Siguiéndolos, pues, los Egipcios, con toda la caballería y carros de Faraón, su gente de á caballo, y todo su ejército, alcanzáronlos asentando el campo junto á la mar, al lado de Pihahiroth, delante de Baalzephón.  
+> <sup>10</sup> Y cuando Faraón se hubo acercado, los hijos de Israel alzaron sus ojos, y he aquí los Egipcios que venían tras ellos; por lo que temieron en gran manera, y clamaron los hijos de Israel á Jehová.  
+> <sup>11</sup> Y dijeron á Moisés: ¿No había sepulcros en Egipto, que nos has sacado para que muramos en el desierto? ¿Por qué lo has hecho así con nosotros, que nos has sacado de Egipto?  
+> <sup>12</sup> ¿No es esto lo que te hablamos en Egipto, diciendo: Déjanos servir á los Egipcios? Que mejor nos fuera servir á los Egipcios, que morir nosotros en el desierto.  
+> <sup>13</sup> Y Moisés dijo al pueblo: No temáis; estáos quedos, y ved la salud de Jehová, que él hará hoy con vosotros; porque los Egipcios que hoy habéis visto, nunca más para siempre los veréis.  
+> <sup>14</sup> Jehová peleará por vosotros, y vosotros estaréis quedos.  
+> <sup>15</sup> Entonces Jehová dijo á Moisés: ¿Por qué clamas á mí? di á los hijos de Israel que marchen:  
+> <sup>16</sup> Y tú alza tu vara, y extiende tu mano sobre la mar, y divídela; y entren los hijos de Israel por medio de la mar en seco.  
+> <sup>17</sup> Y yo, he aquí yo endureceré el corazón de los Egipcios, para que los sigan: y yo me glorificaré en Faraón, y en todo su ejército, y en sus carros, y en su caballería;  
+> <sup>18</sup> Y sabrán los Egipcios que yo soy Jehová, cuando me glorificaré en Faraón, en sus carros, y en su gente de á caballo.  
+> <sup>19</sup> Y el ángel de Dios que iba delante del campo de Israel, se apartó, é iba en pos de ellos; y asimismo la columna de nube que iba delante de ellos, se apartó, y púsose á sus espaldas:  
+> <sup>20</sup> E iba entre el campo de los Egipcios y el campo de Israel; y era nube y tinieblas para aquéllos, y alumbraba á Israel de noche: y en toda aquella noche nunca llegaron los unos á los otros.  
+> <sup>21</sup> Y extendió Moisés su mano sobre la mar, é hizo Jehová que la mar se retirase por recio viento oriental toda aquella noche; y tornó la mar en seco, y las aguas quedaron divididas.  
+> <sup>22</sup> Entonces los hijos de Israel entraron por medio de la mar en seco, teniendo las aguas como muro á su diestra y á su siniestra:  
+> <sup>23</sup> Y siguiéndolos los Egipcios, entraron tras ellos hasta el medio de la mar, toda la caballería de Faraón, sus carros, y su gente de á caballo.  
+> <sup>24</sup> Y aconteció á la vela de la mañana, que Jehová miró al campo de los Egipcios desde la columna de fuego y nube, y perturbó el campo de los Egipcios.  
+> <sup>25</sup> Y quitóles las ruedas de sus carros, y trastornólos gravemente. Entonces los Egipcios dijeron: Huyamos de delante de Israel, porque Jehová pelea por ellos contra los Egipcios.  
+> <sup>26</sup> Y Jehová dijo á Moisés: Extiende tu mano sobre la mar, para que las aguas vuelvan sobre los Egipcios, sobre sus carros, y sobre su caballería.  
+> <sup>27</sup> Y Moisés extendió su mano sobre la mar, y la mar se volvió en su fuerza cuando amanecía; y los Egipcios iban hacia ella: y Jehová derribó á los Egipcios en medio de la mar.  
+> <sup>28</sup> Y volvieron las aguas, y cubrieron los carros y la caballería, y todo el ejército de Faraón que había entrado tras ellos en la mar; no quedó de ellos ni uno.  
+> <sup>29</sup> Y los hijos de Israel fueron por medio de la mar en seco, teniendo las aguas por muro á su diestra y á su siniestra.  
+> <sup>30</sup> Así salvó Jehová aquel día á Israel de mano de los Egipcios; é Israel vió á los Egipcios muertos á la orilla de la mar.  
+> <sup>31</sup> Y vió Israel aquel grande hecho que Jehová ejecutó contra los Egipcios: y el pueblo temió á Jehová, y creyeron á Jehová y á Moisés su siervo.  
+
+**Éxodo 15:1-21**
+
+> <sup>1</sup> ENTONCES cantó Moisés y los hijos de Israel este cántico á Jehová, y dijeron: Cantaré yo á Jehová, porque se ha magnificado grandemente, echando en la mar al caballo y al que en él subía.  
+> <sup>2</sup> Jehová es mi fortaleza, y mi canción, y hame sido por salud: éste es mi Dios, y á éste engrandeceré; Dios de mi padre, y á éste ensalzaré.  
+> <sup>3</sup> Jehová, varón de guerra; Jehová es su nombre.  
+> <sup>4</sup> Los carros de Faraón y á su ejército echó en la mar; y sus escogidos príncipes fueron hundidos en el mar Bermejo.  
+> <sup>5</sup> Los abismos los cubrieron; como piedra descendieron á los profundos.  
+> <sup>6</sup> Tu diestra, oh Jehová, ha sido magnificada en fortaleza; tu diestra, oh Jehová, ha quebrantado al enemigo.  
+> <sup>7</sup> Y con la grandeza de tu poder has trastornado á los que se levantaron contra ti: enviaste tu furor; los tragó como á hojarasca.  
+> <sup>8</sup> Con el soplo de tus narices se amontonaron las aguas; paráronse las corrientes como en un montón; los abismos se cuajaron en medio de la mar.  
+> <sup>9</sup> El enemigo dijo: Perseguiré, prenderé, repartiré despojos; mi alma se henchirá de ellos; sacaré mi espada, destruirlos ha mi mano.  
+> <sup>10</sup> Soplaste con tu viento, cubriólos la mar: hundiéronse como plomo en las impetuosas aguas.  
+> <sup>11</sup> ¿Quién como tú, Jehová, entre los dioses? ¿quién como tú, magnífico en santidad, terrible en loores, hacedor de maravillas?  
+> <sup>12</sup> Extendiste tu diestra; la tierra los tragó.  
+> <sup>13</sup> Condujiste en tu misericordia á este pueblo, al cual salvaste; llevástelo con tu fortaleza á la habitación de tu santuario.  
+> <sup>14</sup> Oiránlo los pueblos, y temblarán; apoderarse ha dolor de los moradores de Palestina.  
+> <sup>15</sup> Entonces los príncipes de Edom se turbarán; á los robustos de Moab los ocupará temblor; abatirse han todos los moradores de Canaán.  
+> <sup>16</sup> Caiga sobre ellos temblor y espanto; á la grandeza de tu brazo enmudezcan como una piedra; hasta que haya pasado tu pueblo, oh Jehová, hasta que haya pasado este pueblo que tú rescataste.  
+> <sup>17</sup> Tú los introducirás y los plantarás en el monte de tu heredad, en el lugar de tu morada, que tú has aparejado, oh Jehová; en el santuario del Señor, que han afirmado tus manos.  
+> <sup>18</sup> Jehová reinará por los siglos de los siglos.  
+> <sup>19</sup> Porque Faraón entró cabalgando con sus carros y su gente de á caballo en la mar, y Jehová volvió á traer las aguas de la mar sobre ellos; mas los hijos de Israel fueron en seco por medio de la mar.  
+> <sup>20</sup> Y María la profetisa, hermana de Aarón, tomó un pandero en su mano, y todas las mujeres salieron en pos de ella con panderos y danzas;  
+> <sup>21</sup> Y María les respondía: Cantad á Jehová; porque en extremo se ha engrandecido, echando en la mar al caballo, y al que en él subía.  
+
+**Hebreos 11:29**
+
+> <sup>29</sup> Por fe pasaron el mar Bermejo como por tierra seca: lo cual probando los Egipcios, fueron sumergidos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

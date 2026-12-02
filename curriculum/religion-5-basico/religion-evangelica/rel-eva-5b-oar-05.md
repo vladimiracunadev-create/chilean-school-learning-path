@@ -45,9 +45,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -70,6 +70,29 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué libros hay en cada grupo y por qué se llaman así?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Los profetas mayores y menores»; el docente narra Hebreos 1:1-2; Amós 7:14-15; Jeremías 1:4-9 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hebreos 1:1-2**
+
+> <sup>1</sup> DIOS, habiendo hablado muchas veces y en muchas maneras en otro tiempo á los padres por los profetas,  
+> <sup>2</sup> En estos postreros días nos ha hablado por el Hijo, al cual constituyó heredero de todo, por el cual asimismo hizo el universo:  
+
+**Amós 7:14-15**
+
+> <sup>14</sup> Entonces respondió Amós, y dijo á Amasías: No soy profeta, ni soy hijo de profeta, sino que soy boyero, y cogedor de cabrahigos:  
+> <sup>15</sup> Y Jehová me tomó de tras el ganado, y díjome Jehová: Ve, y profetiza á mi pueblo Israel.  
+
+**Jeremías 1:4-9**
+
+> <sup>4</sup> Fué pues palabra de Jehová á mí, diciendo:  
+> <sup>5</sup> Antes que te formase en el vientre te conocí, y antes que salieses de la matriz te santifiqué, te dí por profeta á las gentes.  
+> <sup>6</sup> Y yo dije: ¡Ah! ¡ah! ¡Señor Jehová! He aquí, no sé hablar, porque soy niño.  
+> <sup>7</sup> Y díjome Jehová: No digas, soy niño; porque á todo lo que te enviaré irás tú, y dirás todo lo que te mandaré.  
+> <sup>8</sup> No temas delante de ellos, porque contigo soy para librarte, dice Jehová.  
+> <sup>9</sup> Y extendió Jehová su mano, y tocó sobre mi boca; y díjome Jehová: He aquí he puesto mis palabras en tu boca.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -275,6 +298,36 @@ Respuesta: En la de los profetas mayores
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La misión del profeta: anunciar y denunciar»; el docente narra Jeremías 1:7-9; Ezequiel 3:17; Amós 8:4-6; Isaías 40:1-2; Hageo 1:7-8 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Jeremías 1:7-9**
+
+> <sup>7</sup> Y díjome Jehová: No digas, soy niño; porque á todo lo que te enviaré irás tú, y dirás todo lo que te mandaré.  
+> <sup>8</sup> No temas delante de ellos, porque contigo soy para librarte, dice Jehová.  
+> <sup>9</sup> Y extendió Jehová su mano, y tocó sobre mi boca; y díjome Jehová: He aquí he puesto mis palabras en tu boca.  
+
+**Ezequiel 3:17**
+
+> <sup>17</sup> Hijo del hombre, yo te he puesto por atalaya á la casa de Israel: oirás pues tú la palabra de mi boca, y amonestarlos has de mi parte.  
+
+**Amós 8:4-6**
+
+> <sup>4</sup> Oid esto, los que tragáis á los menesterosos, y arruináis los pobres de la tierra,  
+> <sup>5</sup> Diciendo: ¿Cuándo pasará el mes, y venderemos el trigo; y la semana, y abriremos los alfolíes del pan, y achicaremos la medida, y engrandeceremos el precio, y falsearemos el peso engañoso;  
+> <sup>6</sup> Para comprar los pobres por dinero, y los necesitados por un par de zapatos, y venderemos las aechaduras del trigo?  
+
+**Isaías 40:1-2**
+
+> <sup>1</sup> CONSOLAOS, consolaos, pueblo mío, dice vuestro Dios.  
+> <sup>2</sup> Hablad al corazón de Jerusalem: decidle á voces que su tiempo es ya cumplido, que su pecado es perdonado; que doble ha recibido de la mano de Jehová por todos sus pecados.  
+
+**Hageo 1:7-8**
+
+> <sup>7</sup> Así ha dicho Jehová de los ejércitos: Meditad sobre vuestros caminos.  
+> <sup>8</sup> Subid al monte, y traed madera, y reedificad la casa; y pondré en ella mi voluntad, y seré honrado, ha dicho Jehová.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y una hoja para hacer cuadros. Una Biblia es opcional: la clase trae lo necesario.
@@ -478,6 +531,42 @@ Respuesta: Después del regreso
 | Cierre | 10 min | Ticket: responde «¿Qué anuncios cita Mateo y cómo los relaciona con Jesús?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El nacimiento del prometido»; el docente narra Isaías 7:14; Miqueas 5:2; Mateo 1:18-23; Mateo 2:1-12 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Isaías 7:14**
+
+> <sup>14</sup> Por tanto el mismo Señor os dará señal: He aquí que la virgen concebirá, y parirá hijo, y llamará su nombre Emmanuel.  
+
+**Miqueas 5:2**
+
+> <sup>2</sup> Mas tú, Beth-lehem Ephrata, pequeña para ser en los millares de Judá, de ti me saldrá el que será Señor en Israel; y sus salidas son desde el principio, desde los días del siglo.  
+
+**Mateo 1:18-23**
+
+> <sup>18</sup> Y el nacimiento de Jesucristo fué así: Que siendo María su madre desposada con José, antes que se juntasen, se halló haber concebido del Espíritu Santo.  
+> <sup>19</sup> Y José su marido, como era justo, y no quisiese infamarla, quiso dejarla secretamente.  
+> <sup>20</sup> Y pensando él en esto, he aquí el ángel del Señor le aparece en sueños, diciendo: José, hijo de David, no temas de recibir á María tu mujer, porque lo que en ella es engendrado, del Espíritu Santo es.  
+> <sup>21</sup> Y parirá un hijo, y llamarás su nombre JESUS, porque él salvará á su pueblo de sus pecados.  
+> <sup>22</sup> Todo esto aconteció para que se cumpliese lo que fué dicho por el Señor, por el profeta que dijo:  
+> <sup>23</sup> He aquí la virgen concebirá y parirá un hijo, y llamarás su nombre Emmanuel, que declarado, es: Con nosotros Dios.  
+
+**Mateo 2:1-12**
+
+> <sup>1</sup> Y COMO fué nacido Jesús en Bethlehem de Judea en días del rey Herodes, he aquí unos magos vinieron del oriente á Jerusalem,  
+> <sup>2</sup> Diciendo: ¿Dónde está el Rey de los Judíos, que ha nacido? porque su estrella hemos visto en el oriente, y venimos á adorarle.  
+> <sup>3</sup> Y oyendo esto el rey Herodes, se turbó, y toda Jerusalem con él.  
+> <sup>4</sup> Y convocados todos los príncipes de los sacerdotes, y los escribas del pueblo, les preguntó dónde había de nacer el Cristo.  
+> <sup>5</sup> Y ellos le dijeron: En Bethlehem de Judea; porque así está escrito por el profeta:  
+> <sup>6</sup> Y tú, Bethlehem, de tierra de Judá, no eres muy pequeña entre los príncipes de Judá; porque de ti saldrá un guiador, que apacentará á mi pueblo Israel.  
+> <sup>7</sup> Entonces Herodes, llamando en secreto á los magos, entendió de ellos diligentemente el tiempo del aparecimiento de la estrella;  
+> <sup>8</sup> Y enviándolos á Bethlehem, dijo: Andad allá, y preguntad con diligencia por el niño; y después que le hallareis, hacédmelo saber, para que yo también vaya y le adore.  
+> <sup>9</sup> Y ellos, habiendo oído al rey, se fueron: y he aquí la estrella que habían visto en el oriente, iba delante de ellos, hasta que llegando, se puso sobre donde estaba el niño.  
+> <sup>10</sup> Y vista la estrella, se regocijaron con muy grande gozo.  
+> <sup>11</sup> Y entrando en la casa, vieron al niño con su madre María, y postrándose, le adoraron; y abriendo sus tesoros, le ofrecieron dones, oro é incienso y mirra.  
+> <sup>12</sup> Y siendo avisados por revelación en sueños que no volviesen á Herodes, se volvieron á su tierra por otro camino.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -683,6 +772,39 @@ Respuesta: No; nombra a Emanuel y Mateo lo relaciona con Jesús
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Israel en tiempos de Jesús»; el docente narra Lucas 2:1-5; Lucas 3:1-2; Lucas 3:15; Lucas 4:16; Juan 4:9; Mateo 2:1 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 2:1-5**
+
+> <sup>1</sup> Y ACONTECIÓ en aquellos días que salió edicto de parte de Augusto César, que toda la tierra fuese empadronada.  
+> <sup>2</sup> Este empadronamiento primero fué hecho siendo Cirenio gobernador de la Siria.  
+> <sup>3</sup> E iban todos para ser empadronados, cada uno á su ciudad.  
+> <sup>4</sup> Y subió José de Galilea, de la ciudad de Nazaret, á Judea, á la ciudad de David, que se llama Bethlehem, por cuanto era de la casa y familia de David;  
+> <sup>5</sup> Para ser empadronado con María su mujer, desposada con él, la cual estaba en cinta.  
+
+**Lucas 3:1-2**
+
+> <sup>1</sup> Y EN el año quince del imperio de Tiberio César, siendo gobernador de Judea Poncio Pilato, y Herodes tetrarca de Galilea, y su hermano Felipe tetrarca de Iturea y de la provincia de Traconite, y Lisanias tetrarca de Abilinia,  
+> <sup>2</sup> Siendo sumos sacerdotes Anás y Caifás, vino palabra del Señor sobre Juan, hijo de Zacarías, en el desierto.  
+
+**Lucas 3:15**
+
+> <sup>15</sup> Y estando el pueblo esperando, y pensando todos de Juan en sus corazones, si él fuese el Cristo,  
+
+**Lucas 4:16**
+
+> <sup>16</sup> Y vino á Nazaret, donde había sido criado; y entró, conforme á su costumbre, el día del sábado en la sinagoga, y se levantó á leer.  
+
+**Juan 4:9**
+
+> <sup>9</sup> Y la mujer Samaritana le dice: ¿Cómo tú, siendo Judío, me pides á mí de beber, que soy mujer Samaritana? porque los Judíos no se tratan con los Samaritanos.  
+
+**Mateo 2:1**
+
+> <sup>1</sup> Y COMO fué nacido Jesús en Bethlehem de Judea en días del rey Herodes, he aquí unos magos vinieron del oriente á Jerusalem,  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y una hoja para hacer cuadros. Una Biblia es opcional: la clase trae lo necesario.
@@ -886,6 +1008,50 @@ Respuesta: Se distinguen por el tiempo y el cargo
 | Cierre | 10 min | Ticket: responde «¿Cómo es el siervo y por qué esta tradición lo relaciona con Jesús?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El sufrimiento del Mesías según Isaías»; el docente narra Isaías 52:13-15; Isaías 53:1-12; Hechos 8:26-35; 1 Pedro 2:22-24 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Isaías 52:13-15**
+
+> <sup>13</sup> He aquí que mi siervo será prosperado, será engrandecido y ensalzado, y será muy sublimado.  
+> <sup>14</sup> Como se pasmaron de ti muchos, en tanta manera fué desfigurado de los hombres su parecer; y su hermosura más que la de los hijos de los hombres.  
+> <sup>15</sup> Empero él rociará muchas gentes: los reyes cerrarán sobre él sus bocas; porque verán lo que nunca les fué contado, y entenderán lo que jamás habían oído.  
+
+**Isaías 53:1-12**
+
+> <sup>1</sup> ¿QUIÉN ha creído á nuestro anuncio? ¿y sobre quién se ha manifestado el brazo de Jehová?  
+> <sup>2</sup> Y subirá cual renuevo delante de él, y como raíz de tierra seca: no hay parecer en él, ni hermosura: verlo hemos, mas sin atractivo para que le deseemos.  
+> <sup>3</sup> Despreciado y desechado entre los hombres, varón de dolores, experimentado en quebranto: y como que escondimos de él el rostro, fué menospreciado, y no lo estimamos.  
+> <sup>4</sup> Ciertamente llevó él nuestras enfermedades, y sufrió nuestros dolores; y nosotros le tuvimos por azotado, por herido de Dios y abatido.  
+> <sup>5</sup> Mas él herido fué por nuestras rebeliones, molido por nuestros pecados: el castigo de nuestra paz sobre él; y por su llaga fuimos nosotros curados.  
+> <sup>6</sup> Todos nosotros nos descarriamos como ovejas, cada cual se apartó por su camino: mas Jehová cargó en él el pecado de todos nosotros.  
+> <sup>7</sup> Angustiado él, y afligido, no abrió su boca: como cordero fué llevado al matadero; y como oveja delante de sus trasquiladores, enmudeció, y no abrió su boca.  
+> <sup>8</sup> De la cárcel y del juicio fué quitado; y su generación ¿quién la contará? Porque cortado fué de la tierra de los vivientes; por la rebelión de mi pueblo fué herido.  
+> <sup>9</sup> Y dispúsose con los impíos su sepultura, mas con los ricos fué en su muerte; porque nunca hizo él maldad, ni hubo engaño en su boca.  
+> <sup>10</sup> Con todo eso Jehová quiso quebrantarlo, sujetándole á padecimiento. Cuando hubiere puesto su vida en expiación por el pecado, verá linaje, vivirá por largos días, y la voluntad de Jehová será en su mano prosperada.  
+> <sup>11</sup> Del trabajo de su alma verá y será saciado; con su conocimiento justificará mi siervo justo á muchos, y él llevará las iniquidades de ellos.  
+> <sup>12</sup> Por tanto yo le daré parte con los grandes, y con los fuertes repartirá despojos; por cuanto derramó su vida hasta la muerte, y fué contado con los perversos, habiendo él llevado el pecado de muchos, y orado por los transgresores.  
+
+**Hechos 8:26-35**
+
+> <sup>26</sup> Empero el ángel del Señor habló á Felipe, diciendo: Levántate y ve hacia el mediodía, al camino que desciende de Jerusalem á Gaza, el cual es desierto.  
+> <sup>27</sup> Entonces él se levantó, y fué: y he aquí un Etiope, eunuco, gobernador de Candace, reina de los Etiopes, el cual era puesto sobre todos sus tesoros, y había venido á adorar á Jerusalem,  
+> <sup>28</sup> Se volvía sentado en su carro, y leyendo el profeta Isaías.  
+> <sup>29</sup> Y el Espíritu dijo á Felipe: Llégate, y júntate á este carro.  
+> <sup>30</sup> Y acudiendo Felipe, le oyó que leía el profeta Isaías, y dijo: Mas ¿entiendes lo que lees?  
+> <sup>31</sup> Y él dijo: ¿Y cómo podré, si alguno no me enseñare? Y rogó á Felipe que subiese, y se sentase con él.  
+> <sup>32</sup> Y el lugar de la Escritura que leía, era éste: Como oveja á la muerte fué llevado; y como cordero mudo delante del que le trasquila, así no abrió su boca:  
+> <sup>33</sup> En su humillación su juicio fué quitado: mas su generación, ¿quién la contará? porque es quitada de la tierra su vida.  
+> <sup>34</sup> Y respondiendo el eunuco á Felipe, dijo: Ruégote ¿de quién el profeta dice esto? ¿de sí, ó de otro alguno?  
+> <sup>35</sup> Entonces Felipe, abriendo su boca, y comenzando desde esta escritura, le anunció el evangelio de Jesús.  
+
+**1 Pedro 2:22-24**
+
+> <sup>22</sup> El cual no hizo pecado; ni fué hallado engaño en su boca:  
+> <sup>23</sup> Quien cuando le maldecían, no retornaba maldición; cuando padecía, no amenazaba, sino remitía la causa al que juzga justamente:  
+> <sup>24</sup> El cual mismo llevó nuestros pecados en su cuerpo sobre el madero, para que nosotros siendo muertos á los pecados, vivamos á la justicia: por la herida del cual habéis sido sanados.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1091,6 +1257,25 @@ Respuesta: Le anuncia a Jesús comenzando por ese pasaje
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «En qué tiempo aparece el Mesías, según Daniel»; el docente narra Daniel 9:20-27; Gálatas 4:4 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Daniel 9:20-27**
+
+> <sup>20</sup> Aun estaba hablando, y orando, y confesando mi pecado y el pecado de mi pueblo Israel, y derramaba mi ruego delante de Jehová mi Dios por el monte santo de mi Dios;  
+> <sup>21</sup> Aun estaba hablando en oración, y aquel varón Gabriel, al cual había visto en visión al principio, volando con presteza, me tocó como á la hora del sacrificio de la tarde.  
+> <sup>22</sup> E hízome entender, y habló conmigo, y dijo: Daniel, ahora he salido para hacerte entender la declaración.  
+> <sup>23</sup> Al principio de tus ruegos salió la palabra, y yo he venido para enseñártela, porque tú eres varón de deseos. Entiende pues la palabra, y entiende la visión.  
+> <sup>24</sup> Setenta semanas están determinadas sobre tu pueblo y sobre tu santa ciudad, para acabar la prevaricación, y concluir el pecado, y expiar la iniquidad; y para traer la justicia de los siglos, y sellar la visión y la profecía, y ungir al Santo de los santos.  
+> <sup>25</sup> Sepas pues y entiendas, que desde la salida de la palabra para restaurar y edificar á Jerusalem hasta el Mesías Príncipe, habrá siete semanas, y sesenta y dos semanas; tornaráse á edificar la plaza y el muro en tiempos angustiosos.  
+> <sup>26</sup> Y después de las sesenta y dos semanas se quitará la vida al Mesías, y no por sí: y el pueblo de un príncipe que ha de venir, destruirá á la ciudad y el santuario; con inundación será el fin de ella, y hasta el fin de la guerra será talada con asolamientos.  
+> <sup>27</sup> Y en otra semana confirmará el pacto á muchos, y á la mitad de la semana hará cesar el sacrificio y la ofrenda: después con la muchedumbre de las abominaciones será el desolar, y esto hasta una entera consumación; y derramaráse la ya determinada sobre el pueblo asolado.  
+
+**Gálatas 4:4**
+
+> <sup>4</sup> Mas venido el cumplimiento del tiempo, Dios envió su Hijo, hecho de mujer, hecho súbdito á la ley,  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y una hoja para hacer cuadros. Una Biblia es opcional: la clase trae lo necesario.
@@ -1294,6 +1479,29 @@ Respuesta: Es una interpretación que muchos sostienen
 | Cierre | 10 min | Ticket: responde «¿Qué promete Zacarías y cómo lo entiende esta tradición?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El Mesías salva y reina: Zacarías»; el docente narra Zacarías 12:7-10; Zacarías 14:9; Juan 19:37; Apocalipsis 11:15 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Zacarías 12:7-10**
+
+> <sup>7</sup> Y librará Jehová las tiendas de Judá primero, porque la gloria de la casa de David y del morador de Jerusalem no se engrandezca sobre Judá.  
+> <sup>8</sup> En aquel día Jehová defenderá al morador de Jerusalem: y el que entre ellos fuere flaco, en aquel tiempo será como David; y la casa de David como ángeles, como el ángel de Jehová delante de ellos.  
+> <sup>9</sup> Y será que en aquel día yo procuraré quebrantar todas las gentes que vinieren contra Jerusalem.  
+> <sup>10</sup> Y derramaré sobre la casa de David, y sobre los moradores de Jerusalem, espíritu de gracia y de oración; y mirarán á mí, á quien traspasaron, y harán llanto sobre él, como llanto sobre unigénito, afligiéndose sobre él como quien se aflige sobre primogénito.  
+
+**Zacarías 14:9**
+
+> <sup>9</sup> Y Jehová será rey sobre toda la tierra. En aquel día Jehová será uno, y uno su nombre.  
+
+**Juan 19:37**
+
+> <sup>37</sup> Y también otra Escritura dice: Mirarán al que traspasaron.  
+
+**Apocalipsis 11:15**
+
+> <sup>15</sup> Y el séptimo ángel tocó la trompeta, y fueron hechas grandes voces en el cielo, que decían: Los reinos del mundo han venido á ser los reinos de nuestro Señor, y de su Cristo: y reinará para siempre jamás.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -48,9 +48,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -73,6 +73,21 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Quiénes gobernaban y qué regiones nombran estos textos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Palestina en tiempo de Jesús»; el docente narra Mateo 4:23-25; Lucas 3:1-2 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 4:23-25**
+
+> <sup>23</sup> Y rodeó Jesús toda Galilea, enseñando en las sinagogas de ellos, y predicando el evangelio del reino, y sanando toda enfermedad y toda dolencia en el pueblo.  
+> <sup>24</sup> Y corría su fama por toda la Siria; y le trajeron todos los que tenían mal: los tomados de diversas enfermedades y tormentos, y los endemoniados, y lunáticos, y paralíticos, y los sanó.  
+> <sup>25</sup> Y le siguieron muchas gentes de Galilea y de Decápolis y de Jerusalem y de Judea y de la otra parte del Jordán.  
+
+**Lucas 3:1-2**
+
+> <sup>1</sup> Y EN el año quince del imperio de Tiberio César, siendo gobernador de Judea Poncio Pilato, y Herodes tetrarca de Galilea, y su hermano Felipe tetrarca de Iturea y de la provincia de Traconite, y Lisanias tetrarca de Abilinia,  
+> <sup>2</sup> Siendo sumos sacerdotes Anás y Caifás, vino palabra del Señor sobre Juan, hijo de Zacarías, en el desierto.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,6 +293,32 @@ Respuesta: Galilea
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El Sanedrín y Jesús»; el docente narra Mateo 26:57-75 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 26:57-75**
+
+> <sup>57</sup> Y ellos, prendido Jesús, le llevaron á Caifás pontífice, donde los escribas y los ancianos estaban juntos.  
+> <sup>58</sup> Mas Pedro le seguía de lejos hasta el patio del pontífice; y entrando dentro, estábase sentado con los criados, para ver el fin.  
+> <sup>59</sup> Y los príncipes de los sacerdotes, y los ancianos, y todo el consejo, buscaban falso testimonio contra Jesús, para entregarle á la muerte;  
+> <sup>60</sup> Y no lo hallaron, aunque muchos testigos falsos se llegaban; mas á la postre vinieron dos testigos falsos,  
+> <sup>61</sup> Que dijeron: Este dijo: Puedo derribar el templo de Dios, y en tres días reedificarlo.  
+> <sup>62</sup> Y levantándose el pontífice, le dijo: ¿No respondes nada? ¿qué testifican éstos contra ti?  
+> <sup>63</sup> Mas Jesús callaba. Respondiendo el pontífice, le dijo: Te conjuro por el Dios viviente, que nos digas si eres tú el Cristo, Hijo de Dios.  
+> <sup>64</sup> Jesús le dijo: Tú lo has dicho: y aun os digo, que desde ahora habéis de ver al Hijo del hombre sentado á la diestra de la potencia de Dios, y que viene en las nubes del cielo.  
+> <sup>65</sup> Entonces el pontífice rasgó sus vestidos, diciendo: Blasfemado ha: ¿qué más necesidad tenemos de testigos? He aquí, ahora habéis oído su blasfemia.  
+> <sup>66</sup> ¿Qué os parece? Y respondiendo ellos, dijeron: Culpado es de muerte.  
+> <sup>67</sup> Entonces le escupieron en el rostro, y le dieron de bofetadas; y otros le herían con mojicones,  
+> <sup>68</sup> Diciendo: Profetízanos tú, Cristo, quién es el que te ha herido.  
+> <sup>69</sup> Y Pedro estaba sentado fuera en el patio: y se llegó á él una criada, diciendo: Y tú con Jesús el Galileo estabas.  
+> <sup>70</sup> Mas él negó delante de todos, diciendo: No sé lo que dices.  
+> <sup>71</sup> Y saliendo él á la puerta, le vió otra, y dijo á los que estaban allí: También éste estaba con Jesús Nazareno.  
+> <sup>72</sup> Y negó otra vez con juramento: No conozco al hombre.  
+> <sup>73</sup> Y un poco después llegaron los que estaban por allí, y dijeron á Pedro: Verdaderamente también tú eres de ellos, porque aun tu habla te hace manifiesto.  
+> <sup>74</sup> Entonces comenzó á hacer imprecaciones, y á jurar, diciendo: No conozco al hombre. Y el gallo cantó luego.  
+> <sup>75</sup> Y se acordó Pedro de las palabras de Jesús, que le dijo: Antes que cante el gallo, me negarás tres veces. Y saliéndose fuera, lloró amargamente.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz, regla y lápices de colores. Los datos necesarios vienen escritos en la clase. No necesitas internet ni materiales comprados.
@@ -481,6 +522,39 @@ Respuesta: Ante Caifás, ropa rasgada y llanto de Pedro
 | Cierre | 10 min | Ticket: responde «¿Qué sentido da esta tradición al sacrificio de Jesús?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El sacrificio de Jesús»; el docente narra Isaías 53:3-6; Job 19:25; 1 Juan 2:2; Gálatas 2:20; Filipenses 2:6-8; Efesios 1:7 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Isaías 53:3-6**
+
+> <sup>3</sup> Despreciado y desechado entre los hombres, varón de dolores, experimentado en quebranto: y como que escondimos de él el rostro, fué menospreciado, y no lo estimamos.  
+> <sup>4</sup> Ciertamente llevó él nuestras enfermedades, y sufrió nuestros dolores; y nosotros le tuvimos por azotado, por herido de Dios y abatido.  
+> <sup>5</sup> Mas él herido fué por nuestras rebeliones, molido por nuestros pecados: el castigo de nuestra paz sobre él; y por su llaga fuimos nosotros curados.  
+> <sup>6</sup> Todos nosotros nos descarriamos como ovejas, cada cual se apartó por su camino: mas Jehová cargó en él el pecado de todos nosotros.  
+
+**Job 19:25**
+
+> <sup>25</sup> Yo sé que mi Redentor vive, y al fin se levantará sobre el polvo:  
+
+**1 Juan 2:2**
+
+> <sup>2</sup> Y él es la propiciación por nuestros pecados: y no solamente por los nuestros, sino también por los de todo el mundo.  
+
+**Gálatas 2:20**
+
+> <sup>20</sup> Con Cristo estoy juntamente crucificado, y vivo, no ya yo, mas vive Cristo en mí: y lo que ahora vivo en la carne, lo vivo en la fe del Hijo de Dios, el cual me amó, y se entregó á sí mismo por mí.  
+
+**Filipenses 2:6-8**
+
+> <sup>6</sup> El cual, siendo en forma de Dios, no tuvo por usurpación ser igual á Dios:  
+> <sup>7</sup> Sin embargo, se anonadó á sí mismo, tomando forma de siervo, hecho semejante á los hombres;  
+> <sup>8</sup> Y hallado en la condición como hombre, se humilló á sí mismo, hecho obediente hasta la muerte, y muerte de cruz.  
+
+**Efesios 1:7**
+
+> <sup>7</sup> En el cual tenemos redención por su sangre, la remisión de pecados por las riquezas de su gracia,  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -686,6 +760,53 @@ Respuesta: Que la entrega de Cristo se relaciona con el perdón
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Muerte y resurrección de Jesús»; el docente narra Mateo 16:21; Juan 1:29; Juan 11:25; Juan 19:17-18; Romanos 1:4; Romanos 6:23; Efesios 1:7; 1 Pedro 1:18-19; 1 Tesalonicenses 4:13-18 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 16:21**
+
+> <sup>21</sup> Desde aquel tiempo comenzó Jesús á declarar á sus discípulos que le convenía ir á Jerusalem, y padecer mucho de los ancianos, y de los príncipes de los sacerdotes, y de los escribas; y ser muerto, y resucitar al tercer día.  
+
+**Juan 1:29**
+
+> <sup>29</sup> El siguiente día ve Juan á Jesús que venía á él, y dice: He aquí el Cordero de Dios, que quita el pecado del mundo.  
+
+**Juan 11:25**
+
+> <sup>25</sup> Dícele Jesús: Yo soy la resurrección y la vida: el que cree en mí, aunque esté muerto, vivirá.  
+
+**Juan 19:17-18**
+
+> <sup>17</sup> Y llevando su cruz, salió al lugar que se dice de la Calavera, y en hebreo, Gólgotha;  
+> <sup>18</sup> Donde le crucificaron, y con él otros dos, uno á cada lado, y Jesús en medio.  
+
+**Romanos 1:4**
+
+> <sup>4</sup> El cual fué declarado Hijo de Dios con potencia, según el espíritu de santidad, por la resurrección de los muertos), de Jesucristo Señor nuestro,  
+
+**Romanos 6:23**
+
+> <sup>23</sup> Porque la paga del pecado es muerte: mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro.  
+
+**Efesios 1:7**
+
+> <sup>7</sup> En el cual tenemos redención por su sangre, la remisión de pecados por las riquezas de su gracia,  
+
+**1 Pedro 1:18-19**
+
+> <sup>18</sup> Sabiendo que habéis sido rescatados de vuestra vana conversación, la cual recibisteis de vuestros padres, no con cosas corruptibles, como oro ó plata;  
+> <sup>19</sup> Sino con la sangre preciosa de Cristo, como de un cordero sin mancha y sin contaminación:  
+
+**1 Tesalonicenses 4:13-18**
+
+> <sup>13</sup> Tampoco, hermanos, queremos que ignoréis acerca de los que duermen, que no os entristezcáis como los otros que no tienen esperanza.  
+> <sup>14</sup> Porque si creemos que Jesús murió y resucitó, así también traerá Dios con él á los que durmieron en Jesús.  
+> <sup>15</sup> Por lo cual, os decimos esto en palabra del Señor: que nosotros que vivimos, que habremos quedado hasta la venida del Señor, no seremos delanteros á los que durmieron.  
+> <sup>16</sup> Porque el mismo Señor con aclamación, con voz de arcángel, y con trompeta de Dios, descenderá del cielo; y los muertos en Cristo resucitarán primero:  
+> <sup>17</sup> Luego nosotros, los que vivimos, los que quedamos, juntamente con ellos seremos arrebatados en las nubes á recibir al Señor en el aire, y así estaremos siempre con el Señor.  
+> <sup>18</sup> Por tanto, consolaos los unos á los otros en estas palabras.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz, regla y lápices de colores. Los datos necesarios vienen escritos en la clase. No necesitas internet ni materiales comprados.
@@ -889,6 +1010,38 @@ Respuesta: El regalo de Dios, que es vida eterna
 | Cierre | 10 min | Ticket: responde «¿Qué apoyan estas razones y qué no pueden demostrar?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La historicidad de la resurrección»; el docente narra 1 Corintios 15:3-8; 1 Corintios 15:14-18; Lucas 1:1-4; 2 Pedro 1:16 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Corintios 15:3-8**
+
+> <sup>3</sup> Porque primeramente os he enseñado lo que asimismo recibí: Que Cristo fué muerto por nuestros pecados, conforme á las Escrituras;  
+> <sup>4</sup> Y que fué sepultado, y que resucitó al tercer día, conforme á las Escrituras;  
+> <sup>5</sup> Y que apareció á Cefas, y después á los doce.  
+> <sup>6</sup> Después apareció á más de quinientos hermanos juntos; de los cuales muchos viven aún, y otros son muertos.  
+> <sup>7</sup> Después apareció á Jacobo; después á todos los apóstoles.  
+> <sup>8</sup> Y el postrero de todos, como á un abortivo, me apareció á mí.  
+
+**1 Corintios 15:14-18**
+
+> <sup>14</sup> Y si Cristo no resucitó, vana es entonces nuestra predicación, vana es también vuestra fe.  
+> <sup>15</sup> Y aun somos hallados falsos testigos de Dios; porque hemos testificado de Dios que él haya levantado á Cristo; al cual no levantó, si en verdad los muertos no resucitan.  
+> <sup>16</sup> Porque si los muertos no resucitan, tampoco Cristo resucitó:  
+> <sup>17</sup> Y si Cristo no resucitó, vuestra fe es vana; aun estáis en vuestros pecados.  
+> <sup>18</sup> Entonces también los que durmieron en Cristo son perdidos.  
+
+**Lucas 1:1-4**
+
+> <sup>1</sup> HABIENDO muchos tentado á poner en orden la historia de las cosas que entre nosotros han sido ciertísimas,  
+> <sup>2</sup> Como nos lo enseñaron los que desde el principio lo vieron por sus ojos, y fueron ministros de la palabra;  
+> <sup>3</sup> Me ha parecido también á mí, después de haber entendido todas las cosas desde el principio con diligencia, escribírtelas por orden, oh muy buen Teófilo,  
+> <sup>4</sup> Para que conozcas la verdad de las cosas en las cuales has sido enseñado.  
+
+**2 Pedro 1:16**
+
+> <sup>16</sup> Porque no os hemos dado á conocer la potencia y la venida de nuestro Señor Jesucristo, siguiendo fábulas por arte compuestas; sino como habiendo con nuestros propios ojos visto su majestad.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1094,6 +1247,45 @@ Respuesta: Que un autor no cristiano menciona la ejecución, no que demuestre la
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesucristo subió al cielo»; el docente narra Hechos 1:1-11; Lucas 24:46-53; Efesios 1:17-23 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 1:1-11**
+
+> <sup>1</sup> EN el primer tratado, oh Teófilo, he hablado de todas las cosas que Jesús comenzó á hacer y á enseñar,  
+> <sup>2</sup> Hasta el día en que, habiendo dado mandamientos por el Espíritu Santo á los apóstoles que escogió, fué recibido arriba;  
+> <sup>3</sup> A los cuales, después de haber padecido, se presentó vivo con muchas pruebas indubitables, apareciéndoles por cuarenta días, y hablándo les del reino de Dios.  
+> <sup>4</sup> Y estando juntos, les mandó que no se fuesen de Jerusalem, sino que esperasen la promesa del Padre, que oísteis, dijo, de mí.  
+> <sup>5</sup> Porque Juan á la verdad bautizó con agua, mas vosotros seréis bautizados con el Espíritu Santo no muchos días después de estos.  
+> <sup>6</sup> Entonces los que se habían juntado le preguntaron, diciendo: Señor, ¿restituirás el reino á Israel en este tiempo?  
+> <sup>7</sup> Y les dijo: No toca á vosotros saber los tiempos ó las sazones que el Padre puso en su sola potestad;  
+> <sup>8</sup> Mas recibiréis la virtud del Espíritu Santo que vendrá sobre vosotros; y me sereís testigos en Jerusalem, y en toda Judea, y Samaria, y hasta lo último de la tierra.  
+> <sup>9</sup> Y habiendo dicho estas cosas, viéndo lo ellos, fué alzado; y una nube le recibió y le quitó de sus ojos.  
+> <sup>10</sup> Y estando con los ojos puestos en el cielo, entre tanto que él iba, he aquí dos varones se pusieron junto á ellos en vestidos blancos;  
+> <sup>11</sup> Los cuales también les dijeron: Varones Galileos, ¿qué estáis mirando al cielo? este mismo Jesús que ha sido tomado desde vosotros arriba en el cielo, así vendrá como le habéis visto ir al cielo.  
+
+**Lucas 24:46-53**
+
+> <sup>46</sup> Y díjoles: Así está escrito, y así fué necesario que el Cristo padeciese, y resucitase de los muertos al tercer día;  
+> <sup>47</sup> Y que se predicase en su nombre el arrepentimiento y la remisión de pecados en todas las naciones, comenzando de Jerusalem.  
+> <sup>48</sup> Y vosotros sois testigos de estas cosas.  
+> <sup>49</sup> Y he aquí, yo enviaré la promesa de mi Padre sobre vosotros: mas vosotros asentad en la ciudad de Jerusalem, hasta que seáis investidos de potencia de lo alto.  
+> <sup>50</sup> Y sacólos fuera hasta Bethania, y alzando sus manos, los bendijo.  
+> <sup>51</sup> Y aconteció que bendiciéndolos, se fué de ellos; y era llevado arriba al cielo.  
+> <sup>52</sup> Y ellos, después de haberle adorado, se volvieron á Jerusalem con gran gozo;  
+> <sup>53</sup> Y estaban siempre en el templo, alabando y bendiciendo á Dios. Amén.  
+
+**Efesios 1:17-23**
+
+> <sup>17</sup> Que el Dios del Señor nuestro Jesucristo, el Padre de gloria, os dé espíritu de sabiduría y de revelación para su conocimiento;  
+> <sup>18</sup> Alumbrando los ojos de vuestro entendimiento, para que sepáis cuál sea la esperanza de su vocación, y cuáles las riquezas de la gloria de su herencia en los santos,  
+> <sup>19</sup> Y cuál aquella supereminente grandeza de su poder para con nosotros los que creemos, por la operación de la potencia de su fortaleza,  
+> <sup>20</sup> La cual obró en Cristo, resucitándole de los muertos, y colocándole á su diestra en los cielos,  
+> <sup>21</sup> Sobre todo principado, y potestad, y potencia, y señorío, y todo nombre que se nombra, no sólo en este siglo, mas aun en el venidero:  
+> <sup>22</sup> Y sometió todas las cosas debajo de sus pies, y diólo por cabeza sobre todas las cosas á la iglesia,  
+> <sup>23</sup> La cual es su cuerpo, la plenitud de Aquel que hinche todas las cosas en todos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz, regla y lápices de colores. Los datos necesarios vienen escritos en la clase. No necesitas internet ni materiales comprados.
@@ -1297,6 +1489,71 @@ Respuesta: Que la tradición le reconoce honor y autoridad
 | Cierre | 10 min | Ticket: responde «¿Qué cambios muestran los relatos y cómo afectan a otras personas?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El poder transformador de Cristo»; el docente narra Hechos 22:4-16; Juan 4:1-42 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 22:4-16**
+
+> <sup>4</sup> Que he perseguido este camino hasta la muerte, prendiendo y entregando en cárceles hombres y mujeres:  
+> <sup>5</sup> Como también el príncipe de los sacerdotes me es testigo, y todos los ancianos; de los cuales también tomando letras á los hermanos, iba á Damasco para traer presos á Jerusalem aun á los que estuviesen allí, para que fuesen castigados.  
+> <sup>6</sup> Mas aconteció que yendo yo, y llegando cerca de Damasco, como á medio día, de repente me rodeó mucha luz del cielo:  
+> <sup>7</sup> Y caí en el suelo, y oí una voz que me decía: Saulo, Saulo, ¿por qué me persigues?  
+> <sup>8</sup> Yo entonces respondí: ¿Quién eres, Señor? Y me dijo: Yo soy Jesús de Nazaret, á quien tú persigues.  
+> <sup>9</sup> Y los que estaban conmigo vieron á la verdad la luz, y se espantaron; mas no oyeron la voz del que hablaba conmigo.  
+> <sup>10</sup> Y dije: ¿Qué haré, Señor? Y el Señor me dijo: Levántate, y ve á Damasco, y allí te será dicho todo lo que te está señalado hacer.  
+> <sup>11</sup> Y como yo no viese por causa de la claridad de la luz, llevado de la mano por los que estaban conmigo, vine á Damasco.  
+> <sup>12</sup> Entonces un Ananías, varón pío conforme á la ley, que tenía buen testimonio de todos los Judíos que allí moraban,  
+> <sup>13</sup> Viniendo á mí, y acercándose, me dijo: Hermano Saulo, recibe la vista. Y yo en aquella hora le miré.  
+> <sup>14</sup> Y él dijo: El Dios de nuestros padres te ha predestinado para que conocieses su voluntad, y vieses á aquel Justo, y oyeses la voz de su boca.  
+> <sup>15</sup> Porque has de ser testigo suyo á todos los hombres, de lo que has visto y oído.  
+> <sup>16</sup> Ahora pues, ¿por qué te detienes? Levántate, y bautízate, y lava tus pecados, invocando su nombre.  
+
+**Juan 4:1-42**
+
+> <sup>1</sup> DE manera que como Jesús entendió que los Fariseos habían oído que Jesús hacía y bautizaba más discípulos que Juan,  
+> <sup>2</sup> (Aunque Jesús no bautizaba, sino sus discípulos),  
+> <sup>3</sup> Dejó á Judea, y fuése otra vez á Galilea.  
+> <sup>4</sup> Y era menester que pasase por Samaria.  
+> <sup>5</sup> Vino, pues, á una ciudad de Samaria que se llamaba Sichâr, junto á la heredad que Jacob dió á José su hijo.  
+> <sup>6</sup> Y estaba allí la fuente de Jacob. Pues Jesús, cansado del camino, así se sentó á la fuente. Era como la hora de sexta.  
+> <sup>7</sup> Vino una mujer de Samaria á sacar agua: y Jesús le dice: Dame de beber.  
+> <sup>8</sup> (Porque sus discípulos habían ido á la ciudad á comprar de comer.)  
+> <sup>9</sup> Y la mujer Samaritana le dice: ¿Cómo tú, siendo Judío, me pides á mí de beber, que soy mujer Samaritana? porque los Judíos no se tratan con los Samaritanos.  
+> <sup>10</sup> Respondió Jesús y díjole: Si conocieses el don de Dios, y quién es el que te dice: Dame de beber: tú pedirías de él, y él te daría agua viva.  
+> <sup>11</sup> La mujer le dice: Señor, no tienes con qué sacar la, y el pozo es hondo: ¿de dónde, pues, tienes el agua viva?  
+> <sup>12</sup> ¿Eres tú mayor que nuestro padre Jacob, que nos dió este pozo, del cual él bebió, y sus hijos, y sus ganados?  
+> <sup>13</sup> Respondió Jesús y díjole: Cualquiera que bebiere de esta agua, volverá á tener sed;  
+> <sup>14</sup> Mas el que bebiere del agua que yo le daré, para siempre no tendrá sed: mas el agua que yo le daré, será en él una fuente de agua que salte para vida eterna.  
+> <sup>15</sup> La mujer le dice: Señor, dame esta agua, para que no tenga sed, ni venga acá á sacar la.  
+> <sup>16</sup> Jesús le dice: Ve, llama á tu marido, y ven acá.  
+> <sup>17</sup> Respondió la mujer, y dijo: No tengo marido. Dícele Jesús: Bien has dicho, No tengo marido;  
+> <sup>18</sup> Porque cinco maridos has tenido: y el que ahora tienes no es tu marido; esto has dicho con verdad.  
+> <sup>19</sup> Dícele la mujer: Señor, paréceme que tú eres profeta.  
+> <sup>20</sup> Nuestros padres adoraron en este monte, y vosotros decís que en Jerusalem es el lugar donde es necesario adorar.  
+> <sup>21</sup> Dícele Jesús: Mujer, créeme, que la hora viene, cuando ni en este monte, ni en Jerusalem adoraréis al Padre.  
+> <sup>22</sup> Vosotros adoráis lo que no sabéis; nosotros adoramos lo que sabemos: porque la salud viene de los Judíos.  
+> <sup>23</sup> Mas la hora viene, y ahora es, cuando los verdaderos adoradores adorarán al Padre en espíritu y en verdad; porque también el Padre tales adoradores busca que le adoren.  
+> <sup>24</sup> Dios es Espíritu; y los que le adoran, en espíritu y en verdad es necesario que adoren.  
+> <sup>25</sup> Dícele la mujer: Sé que el Mesías ha de venir, el cual se dice el Cristo: cuando él viniere nos declarará todas las cosas.  
+> <sup>26</sup> Dícele Jesús: Yo soy, que hablo contigo.  
+> <sup>27</sup> Y en esto vinieron sus discípulos, y maravilláronse de que hablaba con mujer; mas ninguno dijo: ¿Qué preguntas? ó, ¿Qué hablas con ella?  
+> <sup>28</sup> Entonces la mujer dejó su cántaro, y fué á la ciudad, y dijo á aquellos hombres:  
+> <sup>29</sup> Venid, ved un hombre que me ha dicho todo lo que he hecho: ¿si quizás es éste el Cristo?  
+> <sup>30</sup> Entonces salieron de la ciudad, y vinieron á él.  
+> <sup>31</sup> Entre tanto los discípulos le rogaban, diciendo: Rabbí, come.  
+> <sup>32</sup> Y él les dijo: Yo tengo una comida que comer, que vosotros no sabéis.  
+> <sup>33</sup> Entonces los discípulos decían el uno al otro: ¿Si le habrá traído alguien de comer?  
+> <sup>34</sup> Díceles Jesús: Mi comida es que haga la voluntad del que me envió, y que acabe su obra.  
+> <sup>35</sup> ¿No decís vosotros: Aun hay cuatro meses hasta que llegue la siega? He aquí os digo: Alzad vuestros ojos, y mirad las regiones, porque ya están blancas para la siega.  
+> <sup>36</sup> Y el que siega, recibe salario, y allega fruto para vida eterna; para que el que siembra también goce, y el que siega.  
+> <sup>37</sup> Porque en esto es el dicho verdadero: Que uno es el que siembra, y otro es el que siega.  
+> <sup>38</sup> Yo os he enviado á segar lo que vosotros no labrasteis: otros labraron, y vosotros habéis entrado en sus labores.  
+> <sup>39</sup> Y muchos de los Samaritanos de aquella ciudad creyeron en él por la palabra de la mujer, que daba testimonio, diciendo: Que me dijo todo lo que he hecho.  
+> <sup>40</sup> Viniendo pues los Samaritanos á él, rogáronle que se quedase allí: y se quedó allí dos días.  
+> <sup>41</sup> Y creyeron muchos más por la palabra de él.  
+> <sup>42</sup> Y decían á la mujer: Ya no creemos por tu dicho; porque nosotros mismos hemos oído, y sabemos que verdaderamente éste es el Salvador del mundo, el Cristo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1502,6 +1759,59 @@ Respuesta: Muchos samaritanos se acercaron y creyeron en él
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesucristo, Señor y Salvador»; el docente narra Juan 1:12; Juan 10:10; Juan 14:6; Hechos 4:12; Hechos 16:31; Romanos 5:8; Romanos 6:23; 1 Corintios 15:3-4; 1 Timoteo 1:15; 1 Timoteo 2:5; 1 Pedro 3:18; Lucas 19:10 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 1:12**
+
+> <sup>12</sup> Mas á todos los que le recibieron, dióles potestad de ser hechos hijos de Dios, á los que creen en su nombre:  
+
+**Juan 10:10**
+
+> <sup>10</sup> El ladrón no viene sino para hurtar, y matar, y destruir: yo he venido para que tengan vida, y para que la tengan en abundancia.  
+
+**Juan 14:6**
+
+> <sup>6</sup> Jesús le dice: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.  
+
+**Hechos 4:12**
+
+> <sup>12</sup> Y en ningún otro hay salud; porque no hay otro nombre debajo del cielo, dado á los hombres, en que podamos ser salvos.  
+
+**Hechos 16:31**
+
+> <sup>31</sup> Y ellos dijeron: Cree en el Señor Jesucristo, y serás salvo tú, y tu casa.  
+
+**Romanos 5:8**
+
+> <sup>8</sup> Mas Dios encarece su caridad para con nosotros, porque siendo aún pecadores, Cristo murió por nosotros.  
+
+**Romanos 6:23**
+
+> <sup>23</sup> Porque la paga del pecado es muerte: mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro.  
+
+**1 Corintios 15:3-4**
+
+> <sup>3</sup> Porque primeramente os he enseñado lo que asimismo recibí: Que Cristo fué muerto por nuestros pecados, conforme á las Escrituras;  
+> <sup>4</sup> Y que fué sepultado, y que resucitó al tercer día, conforme á las Escrituras;  
+
+**1 Timoteo 1:15**
+
+> <sup>15</sup> Palabra fiel y digna de ser recibida de todos: que Cristo Jesús vino al mundo para salvar á los pecadores, de los cuales yo soy el primero.  
+
+**1 Timoteo 2:5**
+
+> <sup>5</sup> Porque hay un Dios, asimismo un mediador entre Dios y los hombres, Jesucristo hombre;  
+
+**1 Pedro 3:18**
+
+> <sup>18</sup> Porque también Cristo padeció una vez por los pecados, el justo por los injustos, para llevarnos á Dios, siendo á la verdad muerto en la carne, pero vivificado en espíritu;  
+
+**Lucas 19:10**
+
+> <sup>10</sup> Porque el Hijo del hombre vino á buscar y á salvar lo que se había perdido.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz, regla y lápices de colores. Los textos están contados en la clase. No necesitas internet; cualquier actividad con otras personas se acuerda con un adulto.
@@ -1705,6 +2015,48 @@ Respuesta: Que, según esta tradición, acerca a las personas a Dios
 | Cierre | 10 min | Ticket: responde «¿Qué fundamentos tiene la Gran Comisión en estos textos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La Gran Comisión»; el docente narra Mateo 28:16-20; Marcos 16:14-15; Lucas 24:36-49; Juan 20:19-23 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 28:16-20**
+
+> <sup>16</sup> Mas los once discípulos se fueron á Galilea, al monte donde Jesús les había ordenado.  
+> <sup>17</sup> Y como le vieron, le adoraron: mas algunos dudaban.  
+> <sup>18</sup> Y llegando Jesús, les habló, diciendo: Toda potestad me es dada en el cielo y en la tierra.  
+> <sup>19</sup> Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
+> <sup>20</sup> Enseñándoles que guarden todas las cosas que os he mandado: y he aquí, yo estoy con vosotros todos los días, hasta el fin del mundo. Amén.  
+
+**Marcos 16:14-15**
+
+> <sup>14</sup> Finalmente se apareció á los once mismos, estando sentados á la mesa, y censuróles su incredulidad y dureza de corazón, que no hubiesen creído á los que le habían visto resucitado.  
+> <sup>15</sup> Y les dijo: Id por todo el mundo; predicad el evangelio á toda criatura.  
+
+**Lucas 24:36-49**
+
+> <sup>36</sup> Y entre tanto que ellos hablaban estas cosas, él se puso en medio de ellos, y les dijo: Paz á vosotros.  
+> <sup>37</sup> Entonces ellos espantados y asombrados, pensaban que veían espíritu.  
+> <sup>38</sup> Mas él les dice: ¿Por qué estáis turbados, y suben pensamientos á vuestros corazones?  
+> <sup>39</sup> Mirad mis manos y mis pies, que yo mismo soy: palpad, y ved; que el espíritu ni tiene carne ni huesos, como veis que yo tengo.  
+> <sup>40</sup> Y en diciendo esto, les mostró las manos y los pies.  
+> <sup>41</sup> Y no creyéndolo aún ellos de gozo, y maravillados, díjoles: ¿Tenéis aquí algo de comer?  
+> <sup>42</sup> Entonces ellos le presentaron parte de un pez asado, y un panal de miel.  
+> <sup>43</sup> Y él tomó, y comió delante de ellos.  
+> <sup>44</sup> Y él les dijo: Estas son las palabras que os hablé, estando aún con vosotros: que era necesario que se cumpliesen todas las cosas que están escritas de mí en la ley de Moisés, y en los profetas, y en los salmos.  
+> <sup>45</sup> Entonces les abrió el sentido, para que entendiesen las Escrituras;  
+> <sup>46</sup> Y díjoles: Así está escrito, y así fué necesario que el Cristo padeciese, y resucitase de los muertos al tercer día;  
+> <sup>47</sup> Y que se predicase en su nombre el arrepentimiento y la remisión de pecados en todas las naciones, comenzando de Jerusalem.  
+> <sup>48</sup> Y vosotros sois testigos de estas cosas.  
+> <sup>49</sup> Y he aquí, yo enviaré la promesa de mi Padre sobre vosotros: mas vosotros asentad en la ciudad de Jerusalem, hasta que seáis investidos de potencia de lo alto.  
+
+**Juan 20:19-23**
+
+> <sup>19</sup> Y como fué tarde aquel día, el primero de la semana, y estando las puertas cerradas donde los discípulos estaban juntos por miedo de los Judíos, vino Jesús, y púsose en medio, y díjoles: Paz á vosotros.  
+> <sup>20</sup> Y como hubo dicho esto, mostróles las manos y el costado. Y los discípulos se gozaron viendo al Señor.  
+> <sup>21</sup> Entonces les dijo Jesús otra vez: Paz á vosotros; como me envió el Padre, así también yo os envío.  
+> <sup>22</sup> Y como hubo dicho esto, sopló, y díjoles: Tomad el Espíritu Santo:  
+> <sup>23</sup> A los que remitiereis los pecados, les son remitidos: á quienes los retuviereis, serán retenidos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1910,6 +2262,35 @@ Respuesta: Juan
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Proclamemos el mensaje de salvación: proyecto»; el docente narra Hechos 2:38; Hechos 4:12; Romanos 1:4; Romanos 5:8; Romanos 10:12; 1 Juan 5:11-12 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 2:38**
+
+> <sup>38</sup> Y Pedro les dice: Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo para perdón de los pecados; y recibiréis el don del Espíritu Santo.  
+
+**Hechos 4:12**
+
+> <sup>12</sup> Y en ningún otro hay salud; porque no hay otro nombre debajo del cielo, dado á los hombres, en que podamos ser salvos.  
+
+**Romanos 1:4**
+
+> <sup>4</sup> El cual fué declarado Hijo de Dios con potencia, según el espíritu de santidad, por la resurrección de los muertos), de Jesucristo Señor nuestro,  
+
+**Romanos 5:8**
+
+> <sup>8</sup> Mas Dios encarece su caridad para con nosotros, porque siendo aún pecadores, Cristo murió por nosotros.  
+
+**Romanos 10:12**
+
+> <sup>12</sup> Porque no hay diferencia de Judío y de Griego: porque el mismo que es Señor de todos, rico es para con todos los que le invocan:  
+
+**1 Juan 5:11-12**
+
+> <sup>11</sup> Y este es el testimonio: Que Dios nos ha dado vida eterna; y esta vida está en su Hijo.  
+> <sup>12</sup> El que tiene al Hijo, tiene la vida: el que no tiene al Hijo de Dios, no tiene la vida.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz, regla y lápices de colores. Los textos están contados en la clase. No necesitas internet; cualquier actividad con otras personas se acuerda con un adulto.
@@ -2113,6 +2494,43 @@ Respuesta: No; es viable hacer un mural de papel reutilizado
 | Cierre | 10 min | Ticket: responde «¿Cómo se pone en práctica un anuncio de buenas noticias respetando a todos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Las buenas nuevas de salvación»; el docente narra Isaías 61:1-2; Mateo 3:2; Mateo 5:3-10; Mateo 24:14; Romanos 10:15; Lucas 9:1-2 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Isaías 61:1-2**
+
+> <sup>1</sup> EL espíritu del Señor Jehová es sobre mí, porque me ungió Jehová; hame enviado á predicar buenas nuevas á los abatidos, á vendar á los quebrantados de corazón, á publicar libertad á los cautivos, y á los presos abertura de la cárcel;  
+> <sup>2</sup> A promulgar año de la buena voluntad de Jehová, y día de venganza del Dios nuestro; á consolar á todos los enlutados;  
+
+**Mateo 3:2**
+
+> <sup>2</sup> Y diciendo: Arrepentíos, que el reino de los cielos se ha acercado.  
+
+**Mateo 5:3-10**
+
+> <sup>3</sup> Bienaventurados los pobres en espíritu: porque de ellos es el reino de los cielos.  
+> <sup>4</sup> Bienaventurados los que lloran: porque ellos recibirán consolación.  
+> <sup>5</sup> Bienaventurados los mansos: porque ellos recibirán la tierra por heredad.  
+> <sup>6</sup> Bienaventurados los que tienen hambre y sed de justicia: porque ellos serán hartos.  
+> <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
+> <sup>8</sup> Bienaventurados los de limpio corazón: porque ellos verán á Dios.  
+> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
+> <sup>10</sup> Bienaventurados los que padecen persecución por causa de la justicia: porque de ellos es el reino de los cielos.  
+
+**Mateo 24:14**
+
+> <sup>14</sup> Y será predicado este evangelio del reino en todo el mundo, por testimonio á todos los Gentiles; y entonces vendrá el fin.  
+
+**Romanos 10:15**
+
+> <sup>15</sup> ¿Y cómo predicarán si no fueren enviados? Como está escrito: ¡Cuán hermosos son los pies de los que anuncian el evangelio de la paz, de los que anuncian el evangelio de los bienes!  
+
+**Lucas 9:1-2**
+
+> <sup>1</sup> Y JUNTANDO á sus doce discípulos, les dió virtud y potestad sobre todos los demonios, y que sanasen enfermedades.  
+> <sup>2</sup> Y los envió á que predicasen el reino de Dios, y que sanasen á los enfermos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

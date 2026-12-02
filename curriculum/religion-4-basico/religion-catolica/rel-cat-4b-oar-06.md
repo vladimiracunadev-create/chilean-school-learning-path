@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,20 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué buena noticia anunciaba Jesús según el evangelio?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Una buena noticia: el Reino de Dios»; el docente narra Marcos 1,14-15; Lucas 17,20-21 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Marcos 1:14-15**
+
+> <sup>14</sup> Mas después que Juan fué encarcelado, Jesús vino á Galilea predicando el evangelio del reino de Dios,  
+> <sup>15</sup> Y diciendo: El tiempo es cumplido, y el reino de Dios está cerca: arrepentíos, y creed al evangelio.  
+
+**Lucas 17:20-21**
+
+> <sup>20</sup> Y preguntado por los Fariseos, cuándo había de venir el reino de Dios, les respondió y dijo: El reino de Dios no vendrá con advertencia;  
+> <sup>21</sup> Ni dirán: Helo aquí, ó helo allí: porque he aquí el reino de Dios entre vosotros está.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -267,6 +281,16 @@ Respuesta: Que no es un país con fronteras, sino una vida según el amor de Dio
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Parábolas: la semilla de mostaza y la levadura»; el docente narra Mateo 13,31-33 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 13:31-33**
+
+> <sup>31</sup> Otra parábola les propuso, diciendo: El reino de los cielos es semejante al grano de mostaza, que tomándolo alguno lo sembró en su campo:  
+> <sup>32</sup> El cual á la verdad es la más pequeña de todas las simientes; mas cuando ha crecido, es la mayor de las hortalizas, y se hace árbol, que vienen las aves del cielo y hacen nidos en sus ramas.  
+> <sup>33</sup> Otra parábola les dijo: El reino de los cielos es semejante á la levadura que tomó una mujer, y escondió en tres medidas de harina, hasta que todo quedó leudo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -469,6 +493,24 @@ Respuesta: Porque actúa desde adentro y cambia el conjunto
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «La oración de Jesús y sus peticiones». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La oración de Jesús y sus peticiones»; el docente narra Mateo 6,9-13; Lucas 11,2-4 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 6:9-13**
+
+> <sup>9</sup> Vosotros pues, oraréis así: Padre nuestro que estás en los cielos, santificado sea tu nombre.  
+> <sup>10</sup> Venga tu reino. Sea hecha tu voluntad, como en el cielo, así también en la tierra.  
+> <sup>11</sup> Danos hoy nuestro pan cotidiano.  
+> <sup>12</sup> Y perdónanos nuestras deudas, como también nosotros perdonamos á nuestros deudores.  
+> <sup>13</sup> Y no nos metas en tentación, mas líbranos del mal: porque tuyo es el reino, y el poder, y la gloria, por todos los siglos. Amén.  
+
+**Lucas 11:2-4**
+
+> <sup>2</sup> Y les dijo: Cuando orareis, decid: Padre nuestro que estás en los cielos; sea tu nombre santificado. Venga tu reino. Sea hecha tu voluntad, como en el cielo, así también en la tierra.  
+> <sup>3</sup> El pan nuestro de cada día, dános lo hoy.  
+> <sup>4</sup> Y perdónanos nuestros pecados, porque también nosotros perdonamos á todos los que nos deben. Y no nos metas en tentación, mas líbranos del malo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -673,6 +715,21 @@ Respuesta: La de Mateo es más larga que la de Lucas
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Perdonar y reconciliarse»; el docente narra Juan 20,21-23; Mateo 18,21-22 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 20:21-23**
+
+> <sup>21</sup> Entonces les dijo Jesús otra vez: Paz á vosotros; como me envió el Padre, así también yo os envío.  
+> <sup>22</sup> Y como hubo dicho esto, sopló, y díjoles: Tomad el Espíritu Santo:  
+> <sup>23</sup> A los que remitiereis los pecados, les son remitidos: á quienes los retuviereis, serán retenidos.  
+
+**Mateo 18:21-22**
+
+> <sup>21</sup> Entonces Pedro, llegándose á él, dijo: Señor, ¿cuántas veces perdonaré á mi hermano que pecare contra mí? ¿hasta siete?  
+> <sup>22</sup> Jesús le dice: No te digo hasta siete, mas aun hasta setenta veces siete.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -876,6 +933,23 @@ Respuesta: Que el perdón entre hermanos no tiene un tope fijo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Vivir el amor hoy: señales del Reino»; el docente narra Mateo 25,35-40; Romanos 14,17 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 25:35-40**
+
+> <sup>35</sup> Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;  
+> <sup>36</sup> Desnudo, y me cubristeis; enfermo, y me visitasteis; estuve en la cárcel, y vinisteis á mí.  
+> <sup>37</sup> Entonces los justos le responderán, diciendo: Señor, ¿cuándo te vimos hambriento, y te sustentamos? ¿ó sediento, y te dimos de beber?  
+> <sup>38</sup> ¿Y cuándo te vimos huésped, y te recogimos? ¿ó desnudo, y te cubrimos?  
+> <sup>39</sup> ¿O cuándo te vimos enfermo, ó en la cárcel, y vinimos á ti?  
+> <sup>40</sup> Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.  
+
+**Romanos 14:17**
+
+> <sup>17</sup> Que el reino de Dios no es comida ni bebida, sino justicia y paz y gozo por el Espíritu Santo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1078,6 +1152,20 @@ Respuesta: Paz y justicia, mediante un acuerdo equitativo
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos el Reino de Dios» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos el Reino de Dios»; el docente narra Marcos 1,15; Mateo 13,31-33 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Marcos 1:15**
+
+> <sup>15</sup> Y diciendo: El tiempo es cumplido, y el reino de Dios está cerca: arrepentíos, y creed al evangelio.  
+
+**Mateo 13:31-33**
+
+> <sup>31</sup> Otra parábola les propuso, diciendo: El reino de los cielos es semejante al grano de mostaza, que tomándolo alguno lo sembró en su campo:  
+> <sup>32</sup> El cual á la verdad es la más pequeña de todas las simientes; mas cuando ha crecido, es la mayor de las hortalizas, y se hace árbol, que vienen las aves del cielo y hacen nidos en sus ramas.  
+> <sup>33</sup> Otra parábola les dijo: El reino de los cielos es semejante á la levadura que tomó una mujer, y escondió en tres medidas de harina, hasta que todo quedó leudo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

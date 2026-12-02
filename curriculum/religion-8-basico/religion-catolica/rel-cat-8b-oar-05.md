@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -64,6 +64,17 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué gestos expresan fe y qué comunican a quien observa?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Fiestas y gestos de fe de un pueblo»; el docente narra 2 Samuel 6,12-15 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**2 Samuel 6:12-15**
+
+> <sup>12</sup> Y fué dado aviso al rey David, diciendo: Jehová ha bendecido la casa de Obed-edom, y todo lo que tiene, á causa del arca de Dios. Entonces David fué, y trajo el arca de Dios de casa de Obed-edom á la ciudad de David con alegría.  
+> <sup>13</sup> Y como los que llevaban el arca de Dios habían andado seis pasos, sacrificaban un buey y un carnero grueso.  
+> <sup>14</sup> Y David saltaba con toda su fuerza delante de Jehová; y tenía vestido David un ephod de lino.  
+> <sup>15</sup> Así David y toda la casa de Israel llevaban el arca de Jehová con júbilo y sonido de trompeta.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -271,6 +282,29 @@ Respuesta: El baile, que en ambos casos expresa alegría religiosa en medio del 
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Subir a Jerusalén: la fuente de la peregrinación»; el docente narra Lucas 2,41-42; Salmo 122,1-4 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 2:41-42**
+
+> <sup>41</sup> E iban sus padres todos los años á Jerusalem en la fiesta de la Pascua.  
+> <sup>42</sup> Y cuando fué de doce años, subieron ellos á Jerusalem conforme á la costumbre del día de la fiesta.  
+
+**Salmo 122**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Cántico gradual: de David. YO me alegré con los que me decían: A la casa de Jehová iremos.  
+> <sup>2</sup> Nuestros pies estuvieron en tus puertas, oh Jerusalem;  
+> <sup>3</sup> Jerusalem, que se ha edificado como una ciudad que está bien unida entre sí.  
+> <sup>4</sup> Y allá subieron las tribus, las tribus de JAH, conforme al testimonio dado á Israel, para alabar el nombre de Jehová.  
+> <sup>5</sup> Porque allá están las sillas del juicio, las sillas de la casa de David.  
+> <sup>6</sup> Pedid la paz de Jerusalem: sean prosperados los que te aman.  
+> <sup>7</sup> Haya paz en tu antemuro, y descanso en tus palacios.  
+> <sup>8</sup> Por amor de mis hermanos y mis compañeros hablaré ahora paz de ti.  
+> <sup>9</sup> A causa de la casa de Jehová nuestro Dios, buscaré bien para ti.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -477,6 +511,21 @@ Respuesta: Iban a Jerusalén cada año por la Pascua, y en este viaje Jesús ten
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Santuario, peregrinación, promesa y baile religioso»; el docente narra Salmo 150,3-5 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmo 150**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Aleluya. ALABAD á Dios en su santuario: alabadle en la extensión de su fortaleza.  
+> <sup>2</sup> Alabadle por sus proezas: alabadle conforme á la muchedumbre de su grandeza.  
+> <sup>3</sup> Alabadle á son de bocina: alabadle con salterio y arpa.  
+> <sup>4</sup> Alabadle con adufe y flauta: alabadle con cuerdas y órgano.  
+> <sup>5</sup> Alabadle con címbalos resonantes: alabadle con címbalos de júbilo.  
+> <sup>6</sup> Todo lo que respira alabe á JAH. Aleluya.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -680,6 +729,15 @@ Respuesta: Cuasimodo: domingo siguiente a Resurrección; jinetes y ciclistas aco
 | Cierre | 10 min | Ticket: nombra una acción concreta relacionada con «Analizar una fiesta: origen, símbolos y valores» y a quién beneficia. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Analizar una fiesta: origen, símbolos y valores»; el docente narra Mateo 21,8-9 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 21:8-9**
+
+> <sup>8</sup> Y la compañía, que era muy numerosa, tendía sus mantos en el camino: y otros cortaban ramos de los árboles, y los tendían por el camino.  
+> <sup>9</sup> Y las gentes que iban delante, y las que iban detrás, aclamaban diciendo: ¡Hosanna al Hijo de David! ¡Bendito el que viene en el nombre del Señor! ¡Hosanna en las alturas!  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -887,6 +945,20 @@ Respuesta: La solidaridad, apoyada en el hecho de compartir la comida
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Fe auténtica: gestos que van con la vida»; el docente narra Mateo 6,1; Santiago 2,15-17 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 6:1**
+
+> <sup>1</sup> MIRAD que no hagáis vuestra justicia delante de los hombres, para ser vistos de ellos: de otra manera no tendréis merced de vuestro Padre que está en los cielos.  
+
+**Santiago 2:15-17**
+
+> <sup>15</sup> Y si el hermano ó la hermana están desnudos, y tienen necesidad del mantenimiento de cada día,  
+> <sup>16</sup> Y alguno de vosotros les dice: Id en paz, calentaos y hartaos; pero no les diereis las cosas que son necesarias para el cuerpo: ¿qué aprovechará?  
+> <sup>17</sup> Así también la fe, si no tuviere obras, es muerta en sí misma.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -1092,6 +1164,20 @@ Respuesta: Se puede afirmar que entregó alimentos, pero no que lo hizo para luc
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos la religiosidad popular y la vida en comunidad» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos la religiosidad popular y la vida en comunidad»; el docente narra Hechos 2,46-47; 2 Samuel 6,14-15 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 2:46-47**
+
+> <sup>46</sup> Y perseverando unánimes cada día en el templo, y partiendo el pan en las casas, comían juntos con alegría y con sencillez de corazón,  
+> <sup>47</sup> Alabando á Dios, y teniendo gracia con todo el pueblo. Y el Señor añadía cada día á la iglesia los que habían de ser salvos.  
+
+**2 Samuel 6:14-15**
+
+> <sup>14</sup> Y David saltaba con toda su fuerza delante de Jehová; y tenía vestido David un ephod de lino.  
+> <sup>15</sup> Así David y toda la casa de Israel llevaban el arca de Jehová con júbilo y sonido de trompeta.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -43,9 +43,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,22 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué anunciaron los profetas según estos textos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Un salvador anunciado»; el docente narra Isaías 9:6; Isaías 7:14; Miqueas 5:2 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Isaías 9:6**
+
+> <sup>6</sup> Porque un niño nos es nacido, hijo nos es dado; y el principado sobre su hombro: y llamaráse su nombre Admirable, Consejero, Dios fuerte, Padre eterno, Príncipe de paz.  
+
+**Isaías 7:14**
+
+> <sup>14</sup> Por tanto el mismo Señor os dará señal: He aquí que la virgen concebirá, y parirá hijo, y llamará su nombre Emmanuel.  
+
+**Miqueas 5:2**
+
+> <sup>2</sup> Mas tú, Beth-lehem Ephrata, pequeña para ser en los millares de Judá, de ti me saldrá el que será Señor en Israel; y sus salidas son desde el principio, desde los días del siglo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -272,6 +288,35 @@ Respuesta: Primero el anuncio y después el nacimiento
 | Cierre | 10 min | Ticket: responde «¿Qué pasó cuando María llegó a la casa de Elisabet?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Elisabet se alegra con María»; el docente narra Lucas 1:36; Lucas 1:39-56 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 1:36**
+
+> <sup>36</sup> Y he aquí, Elisabet tu parienta, también ella ha concebido hijo en su vejez; y este es el sexto mes á ella que es llamada la estéril:  
+
+**Lucas 1:39-56**
+
+> <sup>39</sup> En aquellos días levantándose María, fué á la montaña con priesa, á una ciudad de Judá;  
+> <sup>40</sup> Y entró en casa de Zacarías, y saludó á Elisabet.  
+> <sup>41</sup> Y aconteció, que como oyó Elisabet la salutación de María, la criatura saltó en su vientre; y Elisabet fué llena del Espíritu Santo,  
+> <sup>42</sup> Y exclamó á gran voz, y dijo: Bendita tú entre las mujeres, y bendito el fruto de tu vientre.  
+> <sup>43</sup> ¿Y de dónde esto á mí, que la madre de mi Señor venga á mí?  
+> <sup>44</sup> Porque he aquí, como llegó la voz de tu salutación á mis oídos, la criatura saltó de alegría en mi vientre.  
+> <sup>45</sup> Y bienaventurada la que creyó, porque se cumplirán las cosas que le fueron dichas de parte del Señor.  
+> <sup>46</sup> Entonces María dijo: engrandece mi alma al Señor;  
+> <sup>47</sup> Y mi espíritu se alegró en Dios mi Salvador.  
+> <sup>48</sup> Porque ha mirado á la bajeza de su criada; porque he aquí, desde ahora me dirán bienaventurada todas las generaciones.  
+> <sup>49</sup> Porque me ha hecho grandes cosas el Poderoso; y santo es su nombre.  
+> <sup>50</sup> Y su misericordia de generación á generación á los que le temen.  
+> <sup>51</sup> Hizo valentía con su brazo: esparció los soberbios del pensamiento de su corazón.  
+> <sup>52</sup> Quitó los poderosos de los tronos, y levantó á los humildes.  
+> <sup>53</sup> A los hambrientos hinchió de bienes; y á los ricos envió vacíos.  
+> <sup>54</sup> Recibió á Israel su siervo, acordándose de la misericordia,  
+> <sup>55</sup> Como habló á nuestros padres á Abraham y á su simiente para siempre.  
+> <sup>56</sup> Y se quedó María con ella como tres meses: después se volvió á su casa.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -478,6 +523,31 @@ Respuesta: Con un canto de alegría y alabanza a Dios
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La tierra donde vivió Jesús»; el docente narra Lucas 1:26-27; Lucas 2:4-5; Mateo 4:23-25; Lucas 2:51-52 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 1:26-27**
+
+> <sup>26</sup> Y al sexto mes, el ángel Gabriel fué enviado de Dios á una ciudad de Galilea, llamada Nazaret,  
+> <sup>27</sup> A una virgen desposada con un varón que se llamaba José, de la casa de David: y el nombre de la virgen era María.  
+
+**Lucas 2:4-5**
+
+> <sup>4</sup> Y subió José de Galilea, de la ciudad de Nazaret, á Judea, á la ciudad de David, que se llama Bethlehem, por cuanto era de la casa y familia de David;  
+> <sup>5</sup> Para ser empadronado con María su mujer, desposada con él, la cual estaba en cinta.  
+
+**Mateo 4:23-25**
+
+> <sup>23</sup> Y rodeó Jesús toda Galilea, enseñando en las sinagogas de ellos, y predicando el evangelio del reino, y sanando toda enfermedad y toda dolencia en el pueblo.  
+> <sup>24</sup> Y corría su fama por toda la Siria; y le trajeron todos los que tenían mal: los tomados de diversas enfermedades y tormentos, y los endemoniados, y lunáticos, y paralíticos, y los sanó.  
+> <sup>25</sup> Y le siguieron muchas gentes de Galilea y de Decápolis y de Jerusalem y de Judea y de la otra parte del Jordán.  
+
+**Lucas 2:51-52**
+
+> <sup>51</sup> Y descendió con ellos, y vino á Nazaret, y estaba sujeto á ellos. Y su madre guardaba todas estas cosas en su corazón.  
+> <sup>52</sup> Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hoja, lápiz y lápices de colores. Puedes responder escribiendo, dibujando o hablando. No necesitas internet ni comprar materiales.
@@ -681,6 +751,44 @@ Respuesta: Judea
 | Cierre | 10 min | Ticket: responde «¿Quiénes aparecen en el relato del nacimiento y qué hacen?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El nacimiento de Jesús»; el docente narra Mateo 1:18-25; Lucas 2:1-20 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 1:18-25**
+
+> <sup>18</sup> Y el nacimiento de Jesucristo fué así: Que siendo María su madre desposada con José, antes que se juntasen, se halló haber concebido del Espíritu Santo.  
+> <sup>19</sup> Y José su marido, como era justo, y no quisiese infamarla, quiso dejarla secretamente.  
+> <sup>20</sup> Y pensando él en esto, he aquí el ángel del Señor le aparece en sueños, diciendo: José, hijo de David, no temas de recibir á María tu mujer, porque lo que en ella es engendrado, del Espíritu Santo es.  
+> <sup>21</sup> Y parirá un hijo, y llamarás su nombre JESUS, porque él salvará á su pueblo de sus pecados.  
+> <sup>22</sup> Todo esto aconteció para que se cumpliese lo que fué dicho por el Señor, por el profeta que dijo:  
+> <sup>23</sup> He aquí la virgen concebirá y parirá un hijo, y llamarás su nombre Emmanuel, que declarado, es: Con nosotros Dios.  
+> <sup>24</sup> Y despertando José del sueño, hizo como el ángel del Señor le había mandado, y recibió á su mujer.  
+> <sup>25</sup> Y no la conoció hasta que parió á su hijo primogénito: y llamó su nombre JESUS.  
+
+**Lucas 2:1-20**
+
+> <sup>1</sup> Y ACONTECIÓ en aquellos días que salió edicto de parte de Augusto César, que toda la tierra fuese empadronada.  
+> <sup>2</sup> Este empadronamiento primero fué hecho siendo Cirenio gobernador de la Siria.  
+> <sup>3</sup> E iban todos para ser empadronados, cada uno á su ciudad.  
+> <sup>4</sup> Y subió José de Galilea, de la ciudad de Nazaret, á Judea, á la ciudad de David, que se llama Bethlehem, por cuanto era de la casa y familia de David;  
+> <sup>5</sup> Para ser empadronado con María su mujer, desposada con él, la cual estaba en cinta.  
+> <sup>6</sup> Y aconteció que estando ellos allí, se cumplieron los días en que ella había de parir.  
+> <sup>7</sup> Y parió á su hijo primogénito, y le envolvió en pañales, y acostóle en un pesebre, porque no había lugar para ellos en el mesón.  
+> <sup>8</sup> Y había pastores en la misma tierra, que velaban y guardaban las vigilias de la noche sobre su ganado.  
+> <sup>9</sup> Y he aquí el ángel del Señor vino sobre ellos, y la claridad de Dios los cercó de resplandor; y tuvieron gran temor.  
+> <sup>10</sup> Mas el ángel les dijo: No temáis; porque he aquí os doy nuevas de gran gozo, que será para todo el pueblo:  
+> <sup>11</sup> Que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor.  
+> <sup>12</sup> Y esto os será por señal: hallaréis al niño envuelto en pañales, echado en un pesebre.  
+> <sup>13</sup> Y repentinamente fué con el ángel una multitud de los ejércitos celestiales, que alababan á Dios, y decían:  
+> <sup>14</sup> Gloria en las alturas á Dios, y en la tierra paz, buena voluntad para con los hombres.  
+> <sup>15</sup> Y aconteció que como los ángeles se fueron de ellos al cielo, los pastores dijeron los unos á los otros: Pasemos pues hasta Bethlehem, y veamos esto que ha sucedido, que el Señor nos ha manifestado.  
+> <sup>16</sup> Y vinieron apriesa, y hallaron á María, y á José, y al niño acostado en el pesebre.  
+> <sup>17</sup> Y viéndolo, hicieron notorio lo que les había sido dicho del niño.  
+> <sup>18</sup> Y todos los que oyeron, se maravillaron de lo que los pastores les decían.  
+> <sup>19</sup> Mas María guardaba todas estas cosas, confiriéndolas en su corazón.  
+> <sup>20</sup> Y se volvieron los pastores glorificando y alabando á Dios de todas las cosas que habían oído y visto, como les había sido dicho.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -886,6 +994,29 @@ Respuesta: Recibió a María e hizo lo que el ángel le dijo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús llama discípulos»; el docente narra Mateo 10:1-2; Marcos 6:7; Lucas 9:1-2; Hechos 1:13-14 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 10:1-2**
+
+> <sup>1</sup> ENTONCES llamando á sus doce discípulos, les dió potestad contra los espíritus inmundos, para que los echasen fuera, y sanasen toda enfermedad y toda dolencia.  
+> <sup>2</sup> Y los nombres de los doce apóstoles son estos: el primero, Simón, que es dicho Pedro, y Andrés su hermano; Jacobo, hijo de Zebedeo, y Juan su hermano;  
+
+**Marcos 6:7**
+
+> <sup>7</sup> Y llamó á los doce, y comenzó á enviarlos de dos en dos: y les dió potestad sobre los espíritus inmundos.  
+
+**Lucas 9:1-2**
+
+> <sup>1</sup> Y JUNTANDO á sus doce discípulos, les dió virtud y potestad sobre todos los demonios, y que sanasen enfermedades.  
+> <sup>2</sup> Y los envió á que predicasen el reino de Dios, y que sanasen á los enfermos.  
+
+**Hechos 1:13-14**
+
+> <sup>13</sup> Y entrados, subieron al aposento alto, donde moraban Pedro y Jacobo, y Juan y Andrés, Felipe y Tomás, Bartolomé y Mateo, Jacobo hijo de Alfeo, y Simón Zelotes, y Judas hermano de Jacobo.  
+> <sup>14</sup> Todos éstos perseveraban unánimes en oración y ruego, con las mujeres, y con María la madre de Jesús, y con sus hermanos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hoja, lápiz y lápices de colores. Puedes responder escribiendo, dibujando o hablando. No necesitas internet ni comprar materiales.
@@ -1089,6 +1220,54 @@ Respuesta: Autoridad para repartir las hojas
 | Cierre | 10 min | Ticket: responde «¿Qué hizo Jesús en cada relato?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Los milagros de Jesús»; el docente narra Lucas 5:1-11; Marcos 1:29-31; Mateo 9:1-8; Lucas 7:1-10 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 5:1-11**
+
+> <sup>1</sup> Y ACONTECIÓ, que estando él junto al lago de Genezaret, las gentes se agolpaban sobre él para oir la palabra de Dios.  
+> <sup>2</sup> Y vió dos barcos que estaban cerca de la orilla del lago: y los pescadores, habiendo descendido de ellos, lavaban sus redes.  
+> <sup>3</sup> Y entrado en uno de estos barcos, el cual era de Simón, le rogó que lo desviase de tierra un poco; y sentándose, enseñaba desde el barco á las gentes.  
+> <sup>4</sup> Y como cesó de hablar, dijo á Simón: Tira á alta mar, y echad vuestras redes para pescar.  
+> <sup>5</sup> Y respondiendo Simón, le dijo: Maestro, habiendo trabajado toda la noche, nada hemos tomado; mas en tu palabra echaré la red.  
+> <sup>6</sup> Y habiéndolo hecho, encerraron gran multitud de pescado, que su red se rompía.  
+> <sup>7</sup> E hicieron señas á los compañeros que estaban en el otro barco, que viniesen á ayudarles; y vinieron, y llenaron ambos barcos, de tal manera que se anegaban.  
+> <sup>8</sup> Lo cual viendo Simón Pedro, se derribó de rodillas á Jesús, diciendo: Apártate de mí, Señor, porque soy hombre pecador.  
+> <sup>9</sup> Porque temor le había rodeado, y á todos los que estaban con él, de la presa de los peces que habían tomado;  
+> <sup>10</sup> Y asimismo á Jacobo y á Juan, hijos de Zebedeo, que eran compañeros de Simón. Y Jesús dijo á Simón: No temas: desde ahora pescarás hombres.  
+> <sup>11</sup> Y como llegaron á tierra los barcos, dejándolo todo, le siguieron.  
+
+**Marcos 1:29-31**
+
+> <sup>29</sup> Y luego saliendo de la sinagoga, vinieron á casa de Simón y de Andrés, con Jacobo y Juan.  
+> <sup>30</sup> Y la suegra de Simón estaba acostada con calentura; y le hablaron luego de ella.  
+> <sup>31</sup> Entonces llegando él, la tomó de su mano y la levantó; y luego la dejó la calentura, y les servía.  
+
+**Mateo 9:1-8**
+
+> <sup>1</sup> ENTONCES entrando en el barco, pasó á la otra parte, y vino á su ciudad.  
+> <sup>2</sup> Y he aquí le trajeron un paralítico, echado en una cama: y viendo Jesús la fe de ellos, dijo al paralítico: Confía, hijo; tus pecados te son perdonados.  
+> <sup>3</sup> Y he aquí, algunos de los escribas decían dentro de sí: Este blasfema.  
+> <sup>4</sup> Y viendo Jesús sus pensamientos, dijo: ¿Por qué pensáis mal en vuestros corazones?  
+> <sup>5</sup> Porque, ¿qué es más fácil, decir: Los pecados te son perdonados; ó decir: Levántate, y anda?  
+> <sup>6</sup> Pues para que sepáis que el Hijo del hombre tiene potestad en la tierra de perdonar pecados, (dice entonces al paralítico): Levántate, toma tu cama, y vete á tu casa.  
+> <sup>7</sup> Entonces él se levantó y se fué á su casa.  
+> <sup>8</sup> Y las gentes, viéndolo, se maravillaron, y glorificaron á Dios, que había dado tal potestad á los hombres.  
+
+**Lucas 7:1-10**
+
+> <sup>1</sup> Y COMO acabó todas sus palabras oyéndole el pueblo, entró en Capernaum.  
+> <sup>2</sup> Y el siervo de un centurión, al cual tenía él en estima, estaba enfermo y á punto de morir.  
+> <sup>3</sup> Y como oyó hablar de Jesús, envió á él los ancianos de los Judíos, rogándole que viniese y librase á su siervo.  
+> <sup>4</sup> Y viniendo ellos á Jesús, rogáronle con diligencia, diciéndole: Porque es digno de concederle esto;  
+> <sup>5</sup> Que ama nuestra nación, y él nos edificó una sinagoga.  
+> <sup>6</sup> Y Jesús fué con ellos. Mas como ya no estuviesen lejos de su casa, envió el centurión amigos á él, diciéndole: Señor, no te incomodes, que no soy digno que entres debajo de mi tejado;  
+> <sup>7</sup> Por lo cual ni aun me tuve por digno de venir á ti; mas di la palabra, y mi siervo será sano.  
+> <sup>8</sup> Porque también yo soy hombre puesto en potestad, que tengo debajo de mí soldados; y digo á éste: Ve, y va; y al otro: Ven, y viene; y á mi siervo: Haz esto, y lo hace.  
+> <sup>9</sup> Lo cual oyendo Jesús, se maravilló de él, y vuelto, dijo á las gentes que le seguían: Os digo que ni aun en Israel he hallado tanta fe.  
+> <sup>10</sup> Y vueltos á casa los que habían sido enviados, hallaron sano al siervo que había estado enfermo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1294,6 +1473,49 @@ Respuesta: Avisar a un adulto y acompañar al compañero a enfermería
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús es juzgado»; el docente narra Mateo 26:47-56; Marcos 14:43-65 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 26:47-56**
+
+> <sup>47</sup> Y hablando aún él, he aquí Judas, uno de los doce, vino, y con él mucha gente con espadas y con palos, de parte de los príncipes de los sacerdotes, y de los ancianos del pueblo.  
+> <sup>48</sup> Y el que le entregaba les había dado señal, diciendo: Al que yo besare, aquél es: prendedle.  
+> <sup>49</sup> Y luego que llegó á Jesús, dijo: Salve, Maestro. Y le besó.  
+> <sup>50</sup> Y Jesús le dijo: Amigo, ¿á qué vienes? Entonces llegaron, y echaron mano á Jesús, y le prendieron.  
+> <sup>51</sup> Y he aquí, uno de los que estaban con Jesús, extendiendo la mano, sacó su espada, é hiriendo á un siervo del pontífice, le quitó la oreja.  
+> <sup>52</sup> Entonces Jesús le dice: Vuelve tu espada á su lugar; porque todos los que tomaren espada, á espada perecerán.  
+> <sup>53</sup> ¿Acaso piensas que no puedo ahora orar á mi Padre, y él me daría más de doce legiones de ángeles?  
+> <sup>54</sup> ¿Cómo, pues, se cumplirían las Escrituras, que así conviene que sea hecho?  
+> <sup>55</sup> En aquella hora dijo Jesús á las gentes: ¿Como á ladrón habéis salido con espadas y con palos á prenderme? Cada día me sentaba con vosotros enseñando en el templo, y no me prendisteis.  
+> <sup>56</sup> Mas todo esto se hace, para que se cumplan las Escrituras de los profetas. Entonces todos los discípulos huyeron, dejándole.  
+
+**Marcos 14:43-65**
+
+> <sup>43</sup> Y luego, aun hablando él, vino Judas, que era uno de los doce, y con él una compañía con espadas y palos, de parte de los príncipes de los sacerdotes, y de los escribas y de los ancianos.  
+> <sup>44</sup> Y el que le entregaba les había dado señal común, diciendo: Al que yo besare, aquél es: prendedle, y llevadle con seguridad.  
+> <sup>45</sup> Y como vino, se acercó luego á él, y le dice: Maestro, Maestro. Y le besó.  
+> <sup>46</sup> Entonces ellos echaron en él sus manos, y le prendieron.  
+> <sup>47</sup> Y uno de los que estaban allí, sacando la espada, hirió al siervo del sumo sacerdote, y le cortó la oreja.  
+> <sup>48</sup> Y respondiendo Jesús, les dijo: ¿Como á ladrón habéis salido con espadas y con palos á tomarme?  
+> <sup>49</sup> Cada día estaba con vosotros enseñando en el templo, y no me tomasteis; pero es así, para que se cumplan las Escrituras.  
+> <sup>50</sup> Entonces dejándole todos sus discípulos, huyeron.  
+> <sup>51</sup> Empero un mancebillo le seguía cubierto de una sábana sobre el cuerpo desnudo; y los mancebos le prendieron:  
+> <sup>52</sup> Mas él, dejando la sábana, se huyó de ellos desnudo.  
+> <sup>53</sup> Y trajeron á Jesús al sumo sacerdote; y se juntaron á él todos los príncipes de los sacerdotes y los ancianos y los escribas.  
+> <sup>54</sup> Empero Pedro le siguió de lejos hasta dentro del patio del sumo sacerdote; y estaba sentado con los servidores, y calentándose al fuego.  
+> <sup>55</sup> Y los príncipes de los sacerdotes y todo el concilio buscaban testimonio contra Jesús, para entregarle á la muerte; mas no lo hallaban.  
+> <sup>56</sup> Porque muchos decían falso testimonio contra él; mas sus testimonios no concertaban.  
+> <sup>57</sup> Entonces levantándose unos, dieron falso testimonio contra él, diciendo:  
+> <sup>58</sup> Nosotros le hemos oído decir: Yo derribaré este templo que es hecho de mano, y en tres días edificaré otro echo sin mano.  
+> <sup>59</sup> Mas ni aun así se concertaba el testimonio de ellos.  
+> <sup>60</sup> Entonces el sumo sacerdote, levantándose en medio, preguntó á Jesús, diciendo: ¿No respondes algo? ¿Qué atestiguan éstos contra ti?  
+> <sup>61</sup> Mas él callaba, y nada respondía. El sumo sacerdote le volvió á preguntar, y le dice: ¿Eres tú el Cristo, el Hijo del Bendito?  
+> <sup>62</sup> Y Jesús le dijo: Yo soy; y veréis al Hijo del hombre sentado á la diestra de la potencia de Dios, y viniendo en las nubes del cielo.  
+> <sup>63</sup> Entonces el sumo sacerdote, rasgando sus vestidos, dijo: ¿Qué más tenemos necesidad de testigos?  
+> <sup>64</sup> Oído habéis la blasfemia: ¿qué os parece? Y ellos todos le condenaron ser culpado de muerte.  
+> <sup>65</sup> Y algunos comenzaron á escupir en él, y cubrir su rostro, y á darle bofetadas, y decirle: Profetiza. Y los servidores le herían de bofetadas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hoja, lápiz y lápices de colores. Puedes responder escribiendo, dibujando o hablando. No necesitas internet ni comprar materiales.
@@ -1498,6 +1720,49 @@ Respuesta: Pedir que Beni cuente y revisar qué pasó
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La muerte de Jesús»; el docente narra Juan 19:16-30; Lucas 23:33-46; Mateo 27:2 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 19:16-30**
+
+> <sup>16</sup> Así que entonces lo entregó á ellos para que fuese crucificado. Y tomaron á Jesús, y le llevaron.  
+> <sup>17</sup> Y llevando su cruz, salió al lugar que se dice de la Calavera, y en hebreo, Gólgotha;  
+> <sup>18</sup> Donde le crucificaron, y con él otros dos, uno á cada lado, y Jesús en medio.  
+> <sup>19</sup> Y escribió también Pilato un título, que puso encima de la cruz. Y el escrito era: JESUS NAZARENO, REY DE LOS JUDIOS.  
+> <sup>20</sup> Y muchos de los Judíos leyeron este título: porque el lugar donde estaba crucificado Jesús era cerca de la ciudad: y estaba escrito en hebreo, en griego, y en latín.  
+> <sup>21</sup> Y decían á Pilato los pontífices de los Judíos: No escribas, Rey de los Judíos: sino, que él dijo: Rey soy de los Judíos.  
+> <sup>22</sup> Respondió Pilato: Lo que he escrito, he escrito.  
+> <sup>23</sup> Y como los soldados hubieron crucificado á Jesús, tomaron sus vestidos, é hicieron cuatro partes (para cada soldado una parte); y la túnica; mas la túnica era sin costura, toda tejida desde arriba.  
+> <sup>24</sup> Y dijeron entre ellos: No la partamos, sino echemos suertes sobre ella, de quién será; para que se cumpliese la Escritura, que dice: Partieron para sí mis vestidos, y sobre mi vestidura echaron suertes. Y los soldados hicieron esto.  
+> <sup>25</sup> Y estaban junto á la cruz de Jesús su madre, y la hermana de su madre, María mujer de Cleofas, y María Magdalena.  
+> <sup>26</sup> Y como vió Jesús á la madre, y al discípulo que él amaba, que estaba presente, dice á su madre: Mujer, he ahí tu hijo.  
+> <sup>27</sup> Después dice al discípulo: He ahí tu madre. Y desde aquella hora el discípulo la recibió consigo.  
+> <sup>28</sup> Después de esto, sabiendo Jesús que todas las cosas eran ya cumplidas, para que la Escritura se cumpliese, dijo: Sed tengo.  
+> <sup>29</sup> Y estaba allí un vaso lleno de vinagre: entonces ellos hinchieron una esponja de vinagre, y rodeada á un hisopo, se la llegaron á la boca.  
+> <sup>30</sup> Y como Jesús tomó el vinagre, dijo: Consumado es. Y habiendo inclinado la cabeza, dió el espíritu.  
+
+**Lucas 23:33-46**
+
+> <sup>33</sup> Y como vinieron al lugar que se llama de la Calavera, le crucificaron allí, y á los malhechores, uno á la derecha, y otro á la izquierda.  
+> <sup>34</sup> Y Jesús decía: Padre, perdónalos, porque no saben lo que hacen. Y partiendo sus vestidos, echaron suertes.  
+> <sup>35</sup> Y el pueblo estaba mirando; y se burlaban de él los príncipes con ellos, diciendo: A otros hizo salvos: sálvese á sí, si éste es el Mesías, el escogido de Dios.  
+> <sup>36</sup> Escarnecían de él también los soldados, llegándose y presentándole vinagre,  
+> <sup>37</sup> Y diciendo: Si tú eres el Rey de los Judíos, sálvate á ti mismo.  
+> <sup>38</sup> Y había también sobre él un título escrito con letras griegas, y latinas, y hebraicas: ESTE ES EL REY DE LOS JUDIOS.  
+> <sup>39</sup> Y uno de los malhechores que estaban colgados, le injuriaba, diciendo: Si tú eres el Cristo, sálvate á ti mismo y á nosotros.  
+> <sup>40</sup> Y respondiendo el otro, reprendióle, diciendo: ¿Ni aun tú temes á Dios, estando en la misma condenación?  
+> <sup>41</sup> Y nosotros, á la verdad, justamente padecemos; porque recibimos lo que merecieron nuestros hechos: mas éste ningún mal hizo.  
+> <sup>42</sup> Y dijo á Jesús: Acuérdate de mí cuando vinieres á tu reino.  
+> <sup>43</sup> Entonces Jesús le dijo: De cierto te digo, que hoy estarás conmigo en el paraíso.  
+> <sup>44</sup> Y cuando era como la hora de sexta, fueron hechas tinieblas sobre toda la tierra hasta la hora de nona.  
+> <sup>45</sup> Y el sol se obscureció: y el velo del templo se rompió por medio.  
+> <sup>46</sup> Entonces Jesús, clamando á gran voz, dijo: Padre, en tus manos encomiendo mi espíritu. Y habiendo dicho esto, espiró.  
+
+**Mateo 27:2**
+
+> <sup>2</sup> Y le llevaron atado, y le entregaron á Poncio Pilato presidente.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hoja, lápiz y lápices de colores. Puedes responder escribiendo, dibujando o hablando. No necesitas internet ni comprar materiales.
@@ -1701,6 +1966,27 @@ Respuesta: «Murió para salvar»
 | Cierre | 10 min | Ticket: responde «¿Qué noticia reciben los seguidores de Jesús?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús vence la muerte»; el docente narra Mateo 28:1-10; Marcos 16:9 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 28:1-10**
+
+> <sup>1</sup> Y LA víspera de sábado, que amanece para el primer día de la semana, vino María Magdalena, y la otra María, á ver el sepulcro.  
+> <sup>2</sup> Y he aquí, fué hecho un gran terremoto: porque el ángel del Señor, descendiendo del cielo y llegando, había revuelto la piedra, y estaba sentado sobre ella.  
+> <sup>3</sup> Y su aspecto era como un relámpago, y su vestido blanco como la nieve.  
+> <sup>4</sup> Y de miedo de él los guardas se asombraron, y fueron vueltos como muertos.  
+> <sup>5</sup> Y respondiendo el ángel, dijo á las mujeres: No temáis vosotras; porque yo sé que buscáis á Jesús, que fué crucificado.  
+> <sup>6</sup> No está aquí; porque ha resucitado, como dijo. Venid, ved el lugar donde fué puesto el Señor.  
+> <sup>7</sup> E id presto, decid á sus discípulos que ha resucitado de los muertos: y he aquí va delante de vosotros á Galilea; allí le veréis; he aquí, os lo he dicho.  
+> <sup>8</sup> Entonces ellas, saliendo del sepulcro con temor y gran gozo, fueron corriendo á dar las nuevas á sus discípulos. Y mientras iban á dar las nuevas á sus discípulos,  
+> <sup>9</sup> He aquí, Jesús les sale al encuentro, diciendo: Salve. Y ellas se llegaron y abrazaron sus pies, y le adoraron.  
+> <sup>10</sup> Entonces Jesús les dice: No temáis: id, dad las nuevas á mis hermanos, para que vayan á Galilea, y allí me verán.  
+
+**Marcos 16:9**
+
+> <sup>9</sup> Mas como Jesús resucitó por la mañana, el primer día de la semana, apareció primeramente á María Magdalena, de la cual había echado siete demonios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

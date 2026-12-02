@@ -42,9 +42,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,6 +67,48 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué profecías relacionan los evangelios con este nacimiento?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El nacimiento de Jesús y las profecías»; el docente narra Mateo 1:18-25; Isaías 7:14; Miqueas 5:2; Mateo 2:1-6; Lucas 2:1-7 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 1:18-25**
+
+> <sup>18</sup> Y el nacimiento de Jesucristo fué así: Que siendo María su madre desposada con José, antes que se juntasen, se halló haber concebido del Espíritu Santo.  
+> <sup>19</sup> Y José su marido, como era justo, y no quisiese infamarla, quiso dejarla secretamente.  
+> <sup>20</sup> Y pensando él en esto, he aquí el ángel del Señor le aparece en sueños, diciendo: José, hijo de David, no temas de recibir á María tu mujer, porque lo que en ella es engendrado, del Espíritu Santo es.  
+> <sup>21</sup> Y parirá un hijo, y llamarás su nombre JESUS, porque él salvará á su pueblo de sus pecados.  
+> <sup>22</sup> Todo esto aconteció para que se cumpliese lo que fué dicho por el Señor, por el profeta que dijo:  
+> <sup>23</sup> He aquí la virgen concebirá y parirá un hijo, y llamarás su nombre Emmanuel, que declarado, es: Con nosotros Dios.  
+> <sup>24</sup> Y despertando José del sueño, hizo como el ángel del Señor le había mandado, y recibió á su mujer.  
+> <sup>25</sup> Y no la conoció hasta que parió á su hijo primogénito: y llamó su nombre JESUS.  
+
+**Isaías 7:14**
+
+> <sup>14</sup> Por tanto el mismo Señor os dará señal: He aquí que la virgen concebirá, y parirá hijo, y llamará su nombre Emmanuel.  
+
+**Miqueas 5:2**
+
+> <sup>2</sup> Mas tú, Beth-lehem Ephrata, pequeña para ser en los millares de Judá, de ti me saldrá el que será Señor en Israel; y sus salidas son desde el principio, desde los días del siglo.  
+
+**Mateo 2:1-6**
+
+> <sup>1</sup> Y COMO fué nacido Jesús en Bethlehem de Judea en días del rey Herodes, he aquí unos magos vinieron del oriente á Jerusalem,  
+> <sup>2</sup> Diciendo: ¿Dónde está el Rey de los Judíos, que ha nacido? porque su estrella hemos visto en el oriente, y venimos á adorarle.  
+> <sup>3</sup> Y oyendo esto el rey Herodes, se turbó, y toda Jerusalem con él.  
+> <sup>4</sup> Y convocados todos los príncipes de los sacerdotes, y los escribas del pueblo, les preguntó dónde había de nacer el Cristo.  
+> <sup>5</sup> Y ellos le dijeron: En Bethlehem de Judea; porque así está escrito por el profeta:  
+> <sup>6</sup> Y tú, Bethlehem, de tierra de Judá, no eres muy pequeña entre los príncipes de Judá; porque de ti saldrá un guiador, que apacentará á mi pueblo Israel.  
+
+**Lucas 2:1-7**
+
+> <sup>1</sup> Y ACONTECIÓ en aquellos días que salió edicto de parte de Augusto César, que toda la tierra fuese empadronada.  
+> <sup>2</sup> Este empadronamiento primero fué hecho siendo Cirenio gobernador de la Siria.  
+> <sup>3</sup> E iban todos para ser empadronados, cada uno á su ciudad.  
+> <sup>4</sup> Y subió José de Galilea, de la ciudad de Nazaret, á Judea, á la ciudad de David, que se llama Bethlehem, por cuanto era de la casa y familia de David;  
+> <sup>5</sup> Para ser empadronado con María su mujer, desposada con él, la cual estaba en cinta.  
+> <sup>6</sup> Y aconteció que estando ellos allí, se cumplieron los días en que ella había de parir.  
+> <sup>7</sup> Y parió á su hijo primogénito, y le envolvió en pañales, y acostóle en un pesebre, porque no había lugar para ellos en el mesón.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -272,6 +314,39 @@ Respuesta: Lucas habla del censo y Mateo del sueño de José
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La preexistencia y divinidad de Cristo»; el docente narra Juan 1:1-18; Juan 17:5; Juan 8:58 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 1:1-18**
+
+> <sup>1</sup> EN el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios.  
+> <sup>2</sup> Este era en el principio con Dios.  
+> <sup>3</sup> Todas las cosas por él fueron hechas; y sin él nada de lo que es hecho, fué hecho.  
+> <sup>4</sup> En él estaba la vida, y la vida era la luz de los hombres.  
+> <sup>5</sup> Y la luz en las tinieblas resplandece; mas las tinieblas no la comprendieron.  
+> <sup>6</sup> Fué un hombre enviado de Dios, el cual se llamaba Juan.  
+> <sup>7</sup> Este vino por testimonio, para que diese testimonio de la luz, para que todos creyesen por él.  
+> <sup>8</sup> No era él la luz, sino para que diese testimonio de la luz.  
+> <sup>9</sup> Aquél era la luz verdadera, que alumbra á todo hombre que viene á este mundo.  
+> <sup>10</sup> En el mundo estaba, y el mundo fué hecho por él; y el mundo no le conoció.  
+> <sup>11</sup> A lo suyo vino, y los suyos no le recibieron.  
+> <sup>12</sup> Mas á todos los que le recibieron, dióles potestad de ser hechos hijos de Dios, á los que creen en su nombre:  
+> <sup>13</sup> Los cuales no son engendrados de sangre, ni de voluntad de carne, ni de voluntad de varón, mas de Dios.  
+> <sup>14</sup> Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.  
+> <sup>15</sup> Juan dió testimonio de él, y clamó diciendo: Este es del que yo decía: El que viene tras mí, es antes de mí: porque es primero que yo.  
+> <sup>16</sup> Porque de su plenitud tomamos todos, y gracia por gracia.  
+> <sup>17</sup> Porque la ley por Moisés fué dada: mas la gracia y la verdad por Jesucristo fué hecha.  
+> <sup>18</sup> A Dios nadie le vió jamás: el unigénito Hijo, que está en el seno del Padre, él le declaró.  
+
+**Juan 17:5**
+
+> <sup>5</sup> Ahora pues, Padre, glorifícame tú cerca de ti mismo con aquella gloria que tuve cerca de ti antes que el mundo fuese.  
+
+**Juan 8:58**
+
+> <sup>58</sup> Díjoles Jesús: De cierto, de cierto os digo: Antes que Abraham fuese, yo soy.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz, regla y lápices de colores. Todos los datos de los relatos están en la clase. No necesitas internet ni comprar materiales.
@@ -476,6 +551,84 @@ Respuesta: Ambos hablan de una existencia anterior a su vida en la tierra
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Los primeros años de Jesús»; el docente narra Lucas 2:8-52; Mateo 2:1-15; Mateo 2:19-23 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 2:8-52**
+
+> <sup>8</sup> Y había pastores en la misma tierra, que velaban y guardaban las vigilias de la noche sobre su ganado.  
+> <sup>9</sup> Y he aquí el ángel del Señor vino sobre ellos, y la claridad de Dios los cercó de resplandor; y tuvieron gran temor.  
+> <sup>10</sup> Mas el ángel les dijo: No temáis; porque he aquí os doy nuevas de gran gozo, que será para todo el pueblo:  
+> <sup>11</sup> Que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor.  
+> <sup>12</sup> Y esto os será por señal: hallaréis al niño envuelto en pañales, echado en un pesebre.  
+> <sup>13</sup> Y repentinamente fué con el ángel una multitud de los ejércitos celestiales, que alababan á Dios, y decían:  
+> <sup>14</sup> Gloria en las alturas á Dios, y en la tierra paz, buena voluntad para con los hombres.  
+> <sup>15</sup> Y aconteció que como los ángeles se fueron de ellos al cielo, los pastores dijeron los unos á los otros: Pasemos pues hasta Bethlehem, y veamos esto que ha sucedido, que el Señor nos ha manifestado.  
+> <sup>16</sup> Y vinieron apriesa, y hallaron á María, y á José, y al niño acostado en el pesebre.  
+> <sup>17</sup> Y viéndolo, hicieron notorio lo que les había sido dicho del niño.  
+> <sup>18</sup> Y todos los que oyeron, se maravillaron de lo que los pastores les decían.  
+> <sup>19</sup> Mas María guardaba todas estas cosas, confiriéndolas en su corazón.  
+> <sup>20</sup> Y se volvieron los pastores glorificando y alabando á Dios de todas las cosas que habían oído y visto, como les había sido dicho.  
+> <sup>21</sup> Y pasados los ocho días para circuncidar al niño, llamaron su nombre JESÚS; el cual le fué puesto por el ángel antes que él fuese concebido en el vientre.  
+> <sup>22</sup> Y como se cumplieron los días de la purificación de ella, conforme á la ley de Moisés, le trajeron á Jerusalem para presentarle al Señor,  
+> <sup>23</sup> (Como está escrito en la ley del Señor: Todo varón que abriere la matriz, será llamado santo al Señor),  
+> <sup>24</sup> Y para dar la ofrenda, conforme á lo que está dicho en la ley del Señor: un par de tórtolas, ó dos palominos.  
+> <sup>25</sup> Y he aquí, había un hombre en Jerusalem, llamado Simeón, y este hombre, justo y pío, esperaba la consolación de Israel: y el Espíritu Santo era sobre él.  
+> <sup>26</sup> Y había recibido respuesta del Espíritu Santo, que no vería la muerte antes que viese al Cristo del Señor.  
+> <sup>27</sup> Y vino por Espíritu al templo. Y cuando metieron al niño Jesús sus padres en el templo, para hacer por él conforme á la costumbre de la ley,  
+> <sup>28</sup> Entonces él le tomó en sus brazos, y bendijo á Dios, y dijo:  
+> <sup>29</sup> Ahora despides, Señor, á tu siervo, conforme á tu palabra, en paz;  
+> <sup>30</sup> Porque han visto mis ojos tu salvación,  
+> <sup>31</sup> La cual has aparejado en presencia de todos los pueblos;  
+> <sup>32</sup> Luz para ser revelada á los Gentiles, y la gloria de tu pueblo Israel.  
+> <sup>33</sup> Y José y su madre estaban maravillados de las cosas que se decían de él.  
+> <sup>34</sup> Y los bendijo Simeón, y dijo á su madre María: He aquí, éste es puesto para caída y para levantamiento de muchos en Israel; y para señal á la que será contradicho;  
+> <sup>35</sup> Y una espada traspasará tu alma de ti misma, para que sean manifestados los pensamientos de muchos corazones.  
+> <sup>36</sup> Estaba también allí Ana, profetisa, hija de Phanuel, de la tribu de Aser; la cual había venido en grande edad, y había vivido con su marido siete años desde su virginidad;  
+> <sup>37</sup> Y era viuda de hasta ochenta y cuatro años, que no se apartaba del templo, sirviendo de noche y de día con ayunos y oraciones.  
+> <sup>38</sup> Y ésta, sobreviniendo en la misma hora, juntamente confesaba al Señor, y hablaba de él á todos los que esperaban la redención en Jerusalem.  
+> <sup>39</sup> Mas como cumplieron todas las cosas según la ley del Señor, se volvieron á Galilea, á su ciudad de Nazaret.  
+> <sup>40</sup> Y el niño crecía, y fortalecíase, y se henchía de sabiduría; y la gracia de Dios era sobre él.  
+> <sup>41</sup> E iban sus padres todos los años á Jerusalem en la fiesta de la Pascua.  
+> <sup>42</sup> Y cuando fué de doce años, subieron ellos á Jerusalem conforme á la costumbre del día de la fiesta.  
+> <sup>43</sup> Y acabados los días, volviendo ellos, se quedó el niño Jesús en Jerusalem, sin saberlo José y su madre.  
+> <sup>44</sup> Y pensando que estaba en la compañía, anduvieron camino de un día; y le buscaban entre los parientes y entre los conocidos:  
+> <sup>45</sup> Mas como no le hallasen, volvieron á Jerusalem buscándole.  
+> <sup>46</sup> Y aconteció, que tres días después le hallaron en el templo, sentado en medio de los doctores, oyéndoles y preguntándoles.  
+> <sup>47</sup> Y todos los que le oían, se pasmaban de su entendimiento y de sus respuestas.  
+> <sup>48</sup> Y cuando le vieron, se maravillaron; y díjole su madre: Hijo, ¿por qué nos has hecho así? He aquí, tu padre y yo te hemos buscado con dolor.  
+> <sup>49</sup> Entonces él les dice: ¿Qué hay? ¿por qué me buscabais? ¿No sabíais que en los negocios de mi Padre me conviene estar?  
+> <sup>50</sup> Mas ellos no entendieron las palabras que les habló.  
+> <sup>51</sup> Y descendió con ellos, y vino á Nazaret, y estaba sujeto á ellos. Y su madre guardaba todas estas cosas en su corazón.  
+> <sup>52</sup> Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres.  
+
+**Mateo 2:1-15**
+
+> <sup>1</sup> Y COMO fué nacido Jesús en Bethlehem de Judea en días del rey Herodes, he aquí unos magos vinieron del oriente á Jerusalem,  
+> <sup>2</sup> Diciendo: ¿Dónde está el Rey de los Judíos, que ha nacido? porque su estrella hemos visto en el oriente, y venimos á adorarle.  
+> <sup>3</sup> Y oyendo esto el rey Herodes, se turbó, y toda Jerusalem con él.  
+> <sup>4</sup> Y convocados todos los príncipes de los sacerdotes, y los escribas del pueblo, les preguntó dónde había de nacer el Cristo.  
+> <sup>5</sup> Y ellos le dijeron: En Bethlehem de Judea; porque así está escrito por el profeta:  
+> <sup>6</sup> Y tú, Bethlehem, de tierra de Judá, no eres muy pequeña entre los príncipes de Judá; porque de ti saldrá un guiador, que apacentará á mi pueblo Israel.  
+> <sup>7</sup> Entonces Herodes, llamando en secreto á los magos, entendió de ellos diligentemente el tiempo del aparecimiento de la estrella;  
+> <sup>8</sup> Y enviándolos á Bethlehem, dijo: Andad allá, y preguntad con diligencia por el niño; y después que le hallareis, hacédmelo saber, para que yo también vaya y le adore.  
+> <sup>9</sup> Y ellos, habiendo oído al rey, se fueron: y he aquí la estrella que habían visto en el oriente, iba delante de ellos, hasta que llegando, se puso sobre donde estaba el niño.  
+> <sup>10</sup> Y vista la estrella, se regocijaron con muy grande gozo.  
+> <sup>11</sup> Y entrando en la casa, vieron al niño con su madre María, y postrándose, le adoraron; y abriendo sus tesoros, le ofrecieron dones, oro é incienso y mirra.  
+> <sup>12</sup> Y siendo avisados por revelación en sueños que no volviesen á Herodes, se volvieron á su tierra por otro camino.  
+> <sup>13</sup> Y partidos ellos, he aquí el ángel del Señor aparece en sueños á José, diciendo: Levántate, y toma al niño y á su madre, y huye á Egipto, y estáte allá hasta que yo te lo diga; porque ha de acontecer, que Herodes buscará al niño para matarlo.  
+> <sup>14</sup> Y él despertando, tomó al niño y á su madre de noche, y se fué á Egipto;  
+> <sup>15</sup> Y estuvo allá hasta la muerte de Herodes: para que se cumpliese lo que fué dicho por el Señor, por el profeta que dijo: De Egipto llamé á mi Hijo.  
+
+**Mateo 2:19-23**
+
+> <sup>19</sup> Mas muerto Herodes, he aquí el ángel del Señor aparece en sueños á José en Egipto,  
+> <sup>20</sup> Diciendo: Levántate, y toma al niño y á su madre, y vete á tierra de Israel; que muertos son los que procuraban la muerte del niño.  
+> <sup>21</sup> Entonces él se levantó, y tomó al niño y á su madre, y se vino á tierra de Israel.  
+> <sup>22</sup> Y oyendo que Archelao reinaba en Judea en lugar de Herodes su padre, temió ir allá: mas amonestado por revelación en sueños, se fué á las partes de Galilea.  
+> <sup>23</sup> Y vino, y habitó en la ciudad que se llama Nazaret: para que se cumpliese lo que fué dicho por los profetas, que había de ser llamado Nazareno.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz, regla y lápices de colores. Todos los datos de los relatos están en la clase. No necesitas internet ni comprar materiales.
@@ -679,6 +832,62 @@ Respuesta: Huyó para proteger al niño y luego regresó a vivir en Nazaret
 | Cierre | 10 min | Ticket: responde «¿Qué rasgos y roles muestra cada integrante según los textos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La familia terrenal de Jesús»; el docente narra Lucas 1:26-38; Mateo 1:18-24; Mateo 13:55-56; Marcos 6:3; Lucas 2:39-52 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 1:26-38**
+
+> <sup>26</sup> Y al sexto mes, el ángel Gabriel fué enviado de Dios á una ciudad de Galilea, llamada Nazaret,  
+> <sup>27</sup> A una virgen desposada con un varón que se llamaba José, de la casa de David: y el nombre de la virgen era María.  
+> <sup>28</sup> Y entrando el ángel á donde estaba, dijo, ¡Salve, muy favorecida! el Señor es contigo: bendita tú entre las mujeres.  
+> <sup>29</sup> Mas ella, cuando le vió, se turbó de sus palabras, y pensaba qué salutación fuese ésta.  
+> <sup>30</sup> Entonces el ángel le dijo: María, no temas, porque has hallado gracia cerca de Dios.  
+> <sup>31</sup> Y he aquí, concebirás en tu seno, y parirás un hijo, y llamarás su nombre JESUS.  
+> <sup>32</sup> Este será grande, y será llamado Hijo del Altísimo: y le dará el Señor Dios el trono de David su padre:  
+> <sup>33</sup> Y reinará en la casa de Jacob por siempre; y de su reino no habrá fin.  
+> <sup>34</sup> Entonces María dijo al ángel: ¿Cómo será esto? porque no conozco varón.  
+> <sup>35</sup> Y respondiendo el ángel le dijo: El Espíritu Santo vendrá sobre ti, y la virtud del Altísimo te hará sombra; por lo cual también lo Santo que nacerá, será llamado Hijo de Dios.  
+> <sup>36</sup> Y he aquí, Elisabet tu parienta, también ella ha concebido hijo en su vejez; y este es el sexto mes á ella que es llamada la estéril:  
+> <sup>37</sup> Porque ninguna cosa es imposible para Dios.  
+> <sup>38</sup> Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.  
+
+**Mateo 1:18-24**
+
+> <sup>18</sup> Y el nacimiento de Jesucristo fué así: Que siendo María su madre desposada con José, antes que se juntasen, se halló haber concebido del Espíritu Santo.  
+> <sup>19</sup> Y José su marido, como era justo, y no quisiese infamarla, quiso dejarla secretamente.  
+> <sup>20</sup> Y pensando él en esto, he aquí el ángel del Señor le aparece en sueños, diciendo: José, hijo de David, no temas de recibir á María tu mujer, porque lo que en ella es engendrado, del Espíritu Santo es.  
+> <sup>21</sup> Y parirá un hijo, y llamarás su nombre JESUS, porque él salvará á su pueblo de sus pecados.  
+> <sup>22</sup> Todo esto aconteció para que se cumpliese lo que fué dicho por el Señor, por el profeta que dijo:  
+> <sup>23</sup> He aquí la virgen concebirá y parirá un hijo, y llamarás su nombre Emmanuel, que declarado, es: Con nosotros Dios.  
+> <sup>24</sup> Y despertando José del sueño, hizo como el ángel del Señor le había mandado, y recibió á su mujer.  
+
+**Mateo 13:55-56**
+
+> <sup>55</sup> ¿No es éste el hijo del carpintero? ¿no se llama su madre María, y sus hermanos Jacobo y José, y Simón, y Judas?  
+> <sup>56</sup> ¿Y no están todas sus hermanas con nosotros? ¿De dónde, pues, tiene éste todas estas cosas?  
+
+**Marcos 6:3**
+
+> <sup>3</sup> ¿No es éste el carpintero, hijo de María, hermano de Jacobo, y de José, y de Judas, y de Simón? ¿No están también aquí con nosotros, sus hermanas? Y se escandalizaban en él.  
+
+**Lucas 2:39-52**
+
+> <sup>39</sup> Mas como cumplieron todas las cosas según la ley del Señor, se volvieron á Galilea, á su ciudad de Nazaret.  
+> <sup>40</sup> Y el niño crecía, y fortalecíase, y se henchía de sabiduría; y la gracia de Dios era sobre él.  
+> <sup>41</sup> E iban sus padres todos los años á Jerusalem en la fiesta de la Pascua.  
+> <sup>42</sup> Y cuando fué de doce años, subieron ellos á Jerusalem conforme á la costumbre del día de la fiesta.  
+> <sup>43</sup> Y acabados los días, volviendo ellos, se quedó el niño Jesús en Jerusalem, sin saberlo José y su madre.  
+> <sup>44</sup> Y pensando que estaba en la compañía, anduvieron camino de un día; y le buscaban entre los parientes y entre los conocidos:  
+> <sup>45</sup> Mas como no le hallasen, volvieron á Jerusalem buscándole.  
+> <sup>46</sup> Y aconteció, que tres días después le hallaron en el templo, sentado en medio de los doctores, oyéndoles y preguntándoles.  
+> <sup>47</sup> Y todos los que le oían, se pasmaban de su entendimiento y de sus respuestas.  
+> <sup>48</sup> Y cuando le vieron, se maravillaron; y díjole su madre: Hijo, ¿por qué nos has hecho así? He aquí, tu padre y yo te hemos buscado con dolor.  
+> <sup>49</sup> Entonces él les dice: ¿Qué hay? ¿por qué me buscabais? ¿No sabíais que en los negocios de mi Padre me conviene estar?  
+> <sup>50</sup> Mas ellos no entendieron las palabras que les habló.  
+> <sup>51</sup> Y descendió con ellos, y vino á Nazaret, y estaba sujeto á ellos. Y su madre guardaba todas estas cosas en su corazón.  
+> <sup>52</sup> Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

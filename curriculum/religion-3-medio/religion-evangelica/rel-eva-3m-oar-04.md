@@ -48,9 +48,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -73,6 +73,31 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Cuáles son las cinco solas, qué texto respalda cada una y en qué difiere de ellas la tradición católica?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 2 Timoteo 3:16; Romanos 3:28; Efesios 2:8-9; Hechos 4:12; Romanos 16:27 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**2 Timoteo 3:16**
+
+> <sup>16</sup> Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,  
+
+**Romanos 3:28**
+
+> <sup>28</sup> Así que, concluímos ser el hombre justificado por fe sin las obras de la ley.  
+
+**Efesios 2:8-9**
+
+> <sup>8</sup> Porque por gracia sois salvos por la fe; y esto no de vosotros, pues es don de Dios:  
+> <sup>9</sup> No por obras, para que nadie se gloríe.  
+
+**Hechos 4:12**
+
+> <sup>12</sup> Y en ningún otro hay salud; porque no hay otro nombre debajo del cielo, dado á los hombres, en que podamos ser salvos.  
+
+**Romanos 16:27**
+
+> <sup>27</sup> Al solo Dios sabio, sea gloria por Jesucristo para siempre. Amén. Fué escrita de Corinto á los Romanos, enviada por medio de Febe, diaconisa de la iglesia de Cencreas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,6 +303,35 @@ Respuesta: Según la tradición católica, la Biblia se valora junto con la trad
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 2 Timoteo 3:16; 2 Pedro 1:20-21; Mateo 7:29; Mateo 28:18; Hechos 4:12; Hebreos 13:4 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**2 Timoteo 3:16**
+
+> <sup>16</sup> Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,  
+
+**2 Pedro 1:20-21**
+
+> <sup>20</sup> Entendiendo primero esto, que ninguna profecía de la Escritura es de particular interpretación;  
+> <sup>21</sup> Porque la profecía no fué en los tiempos pasados traída por voluntad humana, sino los santos hombres de Dios hablaron siendo inspirados del Espíritu Santo.  
+
+**Mateo 7:29**
+
+> <sup>29</sup> Porque les enseñaba como quien tiene autoridad, y no como los escribas.  
+
+**Mateo 28:18**
+
+> <sup>18</sup> Y llegando Jesús, les habló, diciendo: Toda potestad me es dada en el cielo y en la tierra.  
+
+**Hechos 4:12**
+
+> <sup>12</sup> Y en ningún otro hay salud; porque no hay otro nombre debajo del cielo, dado á los hombres, en que podamos ser salvos.  
+
+**Hebreos 13:4**
+
+> <sup>4</sup> Honroso es en todos el matrimonio, y el lecho sin mancilla; mas á los fornicarios y á los adúlteros juzgará Dios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados; los datos históricos son generales y sin cifras dudosas.
@@ -481,6 +535,35 @@ Respuesta: La tradición reformada lo lee como una enseñanza sobre el propósit
 | Cierre | 10 min | Ticket: responde «¿Qué razones políticas y doctrinales dieron origen a la Iglesia de Inglaterra según el programa y qué debate hay entre historiadores?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 2 Corintios 5:17; Colosenses 2:6-7; 1 Corintios 3:11; Efesios 2:20; 1 Pedro 2:5; Colosenses 1:18 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**2 Corintios 5:17**
+
+> <sup>17</sup> De modo que si alguno está en Cristo, nueva criatura es: las cosas viejas pasaron; he aquí todas son hechas nuevas.  
+
+**Colosenses 2:6-7**
+
+> <sup>6</sup> Por tanto, de la manera que habéis recibido al Señor Jesucristo, andad en él:  
+> <sup>7</sup> Arraigados y sobreedificados en él, y confirmados en la fe, así como habéis aprendido, creciendo en ella con hacimiento de gracias.  
+
+**1 Corintios 3:11**
+
+> <sup>11</sup> Porque nadie puede poner otro fundamento que el que está puesto, el cual es Jesucristo.  
+
+**Efesios 2:20**
+
+> <sup>20</sup> Edificados sobre el fundamento de los apóstoles y profetas, siendo la principal piedra del ángulo Jesucristo mismo;  
+
+**1 Pedro 2:5**
+
+> <sup>5</sup> Vosotros también, como piedras vivas, sed edificados una casa espiritual, y un sacerdocio santo, para ofrecer sacrificios espirituales, agradables á Dios por Jesucristo.  
+
+**Colosenses 1:18**
+
+> <sup>18</sup> Y él es la cabeza del cuerpo que es la iglesia; él que es el principio, el primogénito de los muertos, para que en todo tenga el primado.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -686,6 +769,41 @@ Respuesta: Según el programa evangélico, importa si Cristo ocupa el centro de 
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Hechos 2:38; Hechos 2:41; Gálatas 5:13; Isaías 9:6; Mateo 5:9; Mateo 22:15-22 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 2:38**
+
+> <sup>38</sup> Y Pedro les dice: Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo para perdón de los pecados; y recibiréis el don del Espíritu Santo.  
+
+**Hechos 2:41**
+
+> <sup>41</sup> Así que, los que recibieron su palabra, fueron bautizados: y fueron añadidas á ellos aquel día como tres mil personas.  
+
+**Gálatas 5:13**
+
+> <sup>13</sup> Porque vosotros, hermanos, á libertad habéis sido llamados; solamente que no uséis la libertad como ocasión á la carne, sino servíos por amor los unos á los otros.  
+
+**Isaías 9:6**
+
+> <sup>6</sup> Porque un niño nos es nacido, hijo nos es dado; y el principado sobre su hombro: y llamaráse su nombre Admirable, Consejero, Dios fuerte, Padre eterno, Príncipe de paz.  
+
+**Mateo 5:9**
+
+> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
+
+**Mateo 22:15-22**
+
+> <sup>15</sup> Entonces, idos los Fariseos, consultaron cómo le tomarían en alguna palabra.  
+> <sup>16</sup> Y envían á él los discípulos de ellos, con los Herodianos, diciendo: Maestro, sabemos que eres amador de la verdad, y que enseñas con verdad el camino de Dios, y que no te curas de nadie, porque no tienes acepción de persona de hombres.  
+> <sup>17</sup> Dinos pues, ¿qué te parece? ¿es lícito dar tributo á César, ó no?  
+> <sup>18</sup> Mas Jesús, entendida la malicia de ellos, les dice: ¿Por qué me tentáis, hipócritas?  
+> <sup>19</sup> Mostradme la moneda del tributo. Y ellos le presentaron un denario.  
+> <sup>20</sup> Entonces les dice: ¿Cúya es esta figura, y lo que está encima escrito?  
+> <sup>21</sup> Dícenle: De César. Y díceles: Pagad pues á César lo que es de César, y á Dios lo que es de Dios.  
+> <sup>22</sup> Y oyendo esto, se maravillaron; y dejándole se fueron.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados; los datos históricos son generales y sin cifras dudosas.
@@ -889,6 +1007,47 @@ Respuesta: Las tradiciones que bautizan a niños, como la católica y la luteran
 | Cierre | 10 min | Ticket: responde «¿Qué aportes del pietismo y del puritanismo destaca el programa y cómo se describen sin pedir adhesión?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Isaías 1:16; Santiago 4:8; 2 Corintios 7:1; Salmos 51:1-10; Juan 5:39; Filipenses 3:10; 2 Corintios 5:17 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Isaías 1:16**
+
+> <sup>16</sup> Lavad, limpiaos; quitad la iniquidad de vuestras obras de ante mis ojos; dejad de hacer lo malo:  
+
+**Santiago 4:8**
+
+> <sup>8</sup> Allegaos á Dios, y él se allegará á vosotros. Pecadores, limpiad las manos; y vosotros de doblado ánimo, purificad los corazones.  
+
+**2 Corintios 7:1**
+
+> <sup>1</sup> ASÍ que, amados, pues tenemos tales promesas, limpiémonos de toda inmundicia de carne y de espíritu, perfeccionando la santificación en temor de Dios.  
+
+**Salmos 51:1-10**
+
+> <sup>1</sup> Al Músico principal: Salmo de David, cuando después que entró á Bathsebah, vino á él Nathán el profeta. TEN piedad de mí, oh Dios, conforme á tu misericordia: conforme á la multitud de tus piedades borra mis rebeliones.  
+> <sup>2</sup> Lávame más y más de mi maldad, y límpiame de mi pecado.  
+> <sup>3</sup> Porque yo reconozco mis rebeliones; y mi pecado está siempre delante de mí.  
+> <sup>4</sup> A ti, á ti solo he pecado, y he hecho lo malo delante de tus ojos: porque seas reconocido justo en tu palabra, y tenido por puro en tu juicio.  
+> <sup>5</sup> He aquí, en maldad he sido formado, y en pecado me concibió mi madre.  
+> <sup>6</sup> He aquí, tú amas la verdad en lo íntimo: y en lo secreto me has hecho comprender sabiduría.  
+> <sup>7</sup> Purifícame con hisopo, y seré limpio: lávame, y seré emblanquecido más que la nieve.  
+> <sup>8</sup> Hazme oir gozo y alegría; y se recrearán los huesos que has abatido.  
+> <sup>9</sup> Esconde tu rostro de mis pecados, y borra todas mis maldades.  
+> <sup>10</sup> Crea en mí, oh Dios, un corazón limpio; y renueva un espíritu recto dentro de mí.  
+
+**Juan 5:39**
+
+> <sup>39</sup> Escudriñad las Escrituras, porque á vosotros os parece que en ellas tenéis la vida eterna; y ellas son las que dan testimonio de mí.  
+
+**Filipenses 3:10**
+
+> <sup>10</sup> A fin de conocerle, y la virtud de su resurrección, y la participación de sus padecimientos, en conformidad á su muerte,  
+
+**2 Corintios 5:17**
+
+> <sup>17</sup> De modo que si alguno está en Cristo, nueva criatura es: las cosas viejas pasaron; he aquí todas son hechas nuevas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1094,6 +1253,31 @@ Respuesta: Según el programa evangélico, ambos movimientos destacaron una vida
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Proverbios 19:21; Romanos 1:21; Isaías 55:8-9; Filipenses 3:8; 1 Corintios 1:25 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Proverbios 19:21**
+
+> <sup>21</sup> Muchos pensamientos hay en el corazón del hombre; mas el consejo de Jehová permanecerá.  
+
+**Romanos 1:21**
+
+> <sup>21</sup> Porque habiendo conocido á Dios, no le glorificaron como á Dios, ni dieron gracias; antes se desvanecieron en sus discursos, y el necio corazón de ellos fué entenebrecido.  
+
+**Isaías 55:8-9**
+
+> <sup>8</sup> Porque mis pensamientos no son vuestros pensamientos, ni vuestros caminos mis caminos, dijo Jehová.  
+> <sup>9</sup> Como son más altos los cielos que la tierra, así son mis caminos más altos que vuestros caminos, y mis pensamientos más que vuestros pensamientos.  
+
+**Filipenses 3:8**
+
+> <sup>8</sup> Y ciertamente, aun reputo todas las cosas pérdida por el eminente conocimiento de Cristo Jesús, mi Señor, por amor del cual lo he perdido todo, y téngolo por estiércol, para ganar á Cristo,  
+
+**1 Corintios 1:25**
+
+> <sup>25</sup> Porque lo loco de Dios es más sabio que los hombres; y lo flaco de Dios es más fuerte que los hombres.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados; los datos históricos son generales y sin cifras dudosas.
@@ -1297,6 +1481,37 @@ Respuesta: Según el programa evangélico, la razón es un don limitado
 | Cierre | 10 min | Ticket: responde «¿Cómo llegó el protestantismo a América Latina, qué oposición enfrentó según el programa y cómo se evalúa esa historia?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Lucas 24:47-48; Salmos 96:2-3; Hechos 1:8; 2 Timoteo 3:12; Mateo 5:10-11; Mateo 5:44 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 24:47-48**
+
+> <sup>47</sup> Y que se predicase en su nombre el arrepentimiento y la remisión de pecados en todas las naciones, comenzando de Jerusalem.  
+> <sup>48</sup> Y vosotros sois testigos de estas cosas.  
+
+**Salmos 96:2-3**
+
+> <sup>2</sup> Cantad á Jehová, bendecid su nombre: anunciad de día en día su salud.  
+> <sup>3</sup> Contad entre las gentes su gloria, en todos los pueblos sus maravillas.  
+
+**Hechos 1:8**
+
+> <sup>8</sup> Mas recibiréis la virtud del Espíritu Santo que vendrá sobre vosotros; y me sereís testigos en Jerusalem, y en toda Judea, y Samaria, y hasta lo último de la tierra.  
+
+**2 Timoteo 3:12**
+
+> <sup>12</sup> Y también todos los que quieren vivir píamente en Cristo Jesús, padecerán persecución.  
+
+**Mateo 5:10-11**
+
+> <sup>10</sup> Bienaventurados los que padecen persecución por causa de la justicia: porque de ellos es el reino de los cielos.  
+> <sup>11</sup> Bienaventurados sois cuando os vituperaren y os persiguieren, y dijeren de vosotros todo mal por mi causa, mintiendo.  
+
+**Mateo 5:44**
+
+> <sup>44</sup> Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1502,6 +1717,39 @@ Respuesta: Según el programa evangélico, Mateo 5:44 pide amar a los enemigos y
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Habacuc 3:2; 2 Timoteo 1:6; Hechos 3:7-11; Joel 2:17; Hechos 19:1-6 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Habacuc 3:2**
+
+> <sup>2</sup> Oh Jehová, oído he tu palabra, y temí: oh Jehová, aviva tu obra en medio de los tiempos, en medio de los tiempos hazla conocer; en la ira acuérdate de la misericordia.  
+
+**2 Timoteo 1:6**
+
+> <sup>6</sup> Por lo cual te aconsejo que despiertes el don de Dios, que está en ti por la imposición de mis manos.  
+
+**Hechos 3:7-11**
+
+> <sup>7</sup> Y tomándole por la mano derecha le levantó: y luego fueron afirmados sus pies y tobillos;  
+> <sup>8</sup> Y saltando, se puso en pie, y anduvo; y entró con ellos en el templo, andando, y saltando, y alabando á Dios.  
+> <sup>9</sup> Y todo el pueblo le vió andar y alabar á Dios.  
+> <sup>10</sup> Y conocían que él era el que se sentaba á la limosna á la puerta del templo, la Hermosa: y fueron llenos de asombro y de espanto por lo que le había acontecido.  
+> <sup>11</sup> Y teniendo á Pedro y á Juan el cojo que había sido sanado, todo el pueblo concurrió á ellos al pórtico que se llama de Salomón, atónitos.  
+
+**Joel 2:17**
+
+> <sup>17</sup> Entre la entrada y el altar, lloren los sacerdotes, ministros de Jehová, y digan: Perdona, oh Jehová, á tu pueblo, y no pongas en oprobio tu heredad, para que las gentes se enseñoreen de ella. ¿Por qué han de decir entre los pueblos: Dónde está su Dios?  
+
+**Hechos 19:1-6**
+
+> <sup>1</sup> Y ACONTECIÓ que entre tanto que Apolos estaba en Corinto, Pablo, andadas las regiones superiores, vino á Efeso, y hallando ciertos discípulos,  
+> <sup>2</sup> Díjoles: ¿Habéis recibido el Espíritu Santo después que creísteis? Y ellos le dijeron: Antes ni aun hemos oído si hay Espíritu Santo.  
+> <sup>3</sup> Entonces dijo: ¿En qué pues sois bautizados? Y ellos dijeron: En el bautismo de Juan.  
+> <sup>4</sup> Y dijo Pablo: Juan bautizó con bautismo de arrepentimiento, diciendo al pueblo que creyesen en el que había de venir después de él, es á saber, en Jesús el Cristo.  
+> <sup>5</sup> Oído que hubieron esto, fueron bautizados en el nombre del Señor Jesús.  
+> <sup>6</sup> Y habiéndoles impuesto Pablo las manos, vino sobre ellos el Espíritu Santo; y hablaban en lenguas, y profetizaban.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados; los datos históricos son generales y sin cifras dudosas.
@@ -1706,6 +1954,47 @@ Respuesta: El texto habla de avivar un don; el programa lo lee como imagen de re
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Hechos 2:1-13; Salmos 7:17; Salmos 86:9; Juan 4:23-24; 1 Corintios 2:4; Hechos 1:8 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 2:1-13**
+
+> <sup>1</sup> Y COMO se cumplieron los días de Pentecostés, estaban todos unánimes juntos;  
+> <sup>2</sup> Y de repente vino un estruendo del cielo como de un viento recio que corría, el cual hinchió toda la casa donde estaban sentados;  
+> <sup>3</sup> Y se les aparecieron lenguas repartidas, como de fuego, que se asentó sobre cada uno de ellos.  
+> <sup>4</sup> Y fueron todos llenos del Espíritu Santo, y comenzaron á hablar en otras lenguas, como el Espíritu les daba que hablasen.  
+> <sup>5</sup> Moraban entonces en Jerusalem Judíos, varones religiosos, de todas las naciones debajo del cielo.  
+> <sup>6</sup> Y hecho este estruendo, juntóse la multitud; y estaban confusos, porque cada uno les oía hablar su propia lengua.  
+> <sup>7</sup> Y estaban atónitos y maravillados, diciendo: He aquí ¿no son Galileos todos estos que hablan?  
+> <sup>8</sup> ¿Cómo, pues, les oímos nosotros hablar cada uno en nuestra lengua en que somos nacidos?  
+> <sup>9</sup> Partos y Medos, y Elamitas, y los que habitamos en Mesopotamia, en Judea y en Capadocia, en el Ponto y en Asia,  
+> <sup>10</sup> En Phrygia y Pamphylia, en Egipto y en las partes de Africa que está de la otra parte de Cirene, y Romanos extranjeros, tanto Judíos como convertidos,  
+> <sup>11</sup> Cretenses y Arabes, les oímos hablar en nuestras lenguas las maravillas de Dios.  
+> <sup>12</sup> Y estaban todos atónitos y perplejos, diciendo los unos á los otros: ¿Qué quiere ser esto?  
+> <sup>13</sup> Mas otros burlándose, decían: Que están llenos de mosto.  
+
+**Salmos 7:17**
+
+> <sup>17</sup> Alabaré yo á Jehová conforme á su justicia, y cantaré al nombre de Jehová el Altísimo.  
+
+**Salmos 86:9**
+
+> <sup>9</sup> Todas las gentes que hiciste vendrán y se humillarán delante de ti, Señor; y glorificarán tu nombre.  
+
+**Juan 4:23-24**
+
+> <sup>23</sup> Mas la hora viene, y ahora es, cuando los verdaderos adoradores adorarán al Padre en espíritu y en verdad; porque también el Padre tales adoradores busca que le adoren.  
+> <sup>24</sup> Dios es Espíritu; y los que le adoran, en espíritu y en verdad es necesario que adoren.  
+
+**1 Corintios 2:4**
+
+> <sup>4</sup> Y ni mi palabra ni mi predicación fué con palabras persuasivas de humana sabiduría, mas con demostración del Espíritu y de poder;  
+
+**Hechos 1:8**
+
+> <sup>8</sup> Mas recibiréis la virtud del Espíritu Santo que vendrá sobre vosotros; y me sereís testigos en Jerusalem, y en toda Judea, y Samaria, y hasta lo último de la tierra.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados; los datos históricos son generales y sin cifras dudosas.
@@ -1909,6 +2198,34 @@ Respuesta: Según el programa evangélico, el movimiento pentecostal enfatiza la
 | Cierre | 10 min | Ticket: responde «¿Qué es el movimiento ecuménico, qué razones da el programa para su cautela y qué razones dan quienes lo apoyan?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Josué 23:6-9; Éxodo 23:32-33; Oseas 4:17; Salmos 97:7; Juan 17:21 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Josué 23:6-9**
+
+> <sup>6</sup> Esforzaos pues mucho á guardar y hacer todo lo que está escrito en el libro de la ley de Moisés, sin apartaros de ello ni á la diestra ni á la siniestra;  
+> <sup>7</sup> Que cuando entrareis á estas gentes que han quedado con vosotros, no hagáis mención ni juréis por el nombre de sus dioses, ni los sirváis, ni os inclinéis á ellos:  
+> <sup>8</sup> Mas á Jehová vuestro Dios os allegaréis, como habéis hecho hasta hoy;  
+> <sup>9</sup> Pues ha echado Jehová delante de vosotros grandes y fuertes naciones, y hasta hoy nadie ha podido parar delante de vuestro rostro.  
+
+**Éxodo 23:32-33**
+
+> <sup>32</sup> No harás alianza con ellos, ni con sus dioses.  
+> <sup>33</sup> En tu tierra no habitarán, no sea que te hagan pecar contra mí sirviendo á sus dioses: porque te será de tropiezo.  
+
+**Oseas 4:17**
+
+> <sup>17</sup> Ephraim es dado á ídolos; déjalo.  
+
+**Salmos 97:7**
+
+> <sup>7</sup> Avergüéncense todos los que sirven á las imágenes de talla, los que se alaban de los ídolos: los dioses todos á él se encorven.  
+
+**Juan 17:21**
+
+> <sup>21</sup> Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

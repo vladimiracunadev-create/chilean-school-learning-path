@@ -43,9 +43,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,49 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué quiere decir el programa con mirar la realidad «desde la verdad de Cristo» y cómo se relaciona con el trabajo de la ciencia?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Colosenses 1:15-20; Colosenses 2:1-7; Proverbios 8:22-30; Juan 1:1-5 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Colosenses 1:15-20**
+
+> <sup>15</sup> El cual es la imagen del Dios invisible, el primogénito de toda criatura.  
+> <sup>16</sup> Porque por él fueron criadas todas las cosas que están en los cielos, y que están en la tierra, visibles é invisibles; sean tronos, sean dominios, sean principados, sean potestades; todo fué criado por él y para él.  
+> <sup>17</sup> Y él es antes de todas las cosas, y por él todas las cosas subsisten:  
+> <sup>18</sup> Y él es la cabeza del cuerpo que es la iglesia; él que es el principio, el primogénito de los muertos, para que en todo tenga el primado.  
+> <sup>19</sup> Por cuanto agradó al Padre que en él habitase toda plenitud,  
+> <sup>20</sup> Y por él reconciliar todas las cosas á sí, pacificando por la sangre de su cruz, así lo que está en la tierra como lo que está en los cielos.  
+
+**Colosenses 2:1-7**
+
+> <sup>1</sup> PORQUE quiero que sepáis cuán gran solicitud tengo por vosotros, y por los que están en Laodicea, y por todos los que nunca vieron mi rostro en carne;  
+> <sup>2</sup> Para que sean confortados sus corazones, unidos en amor, y en todas riquezas de cumplido entendimiento para conocer el misterio de Dios, y del Padre, y de Cristo;  
+> <sup>3</sup> En el cual están escondidos todos los tesoros de sabiduría y conocimiento.  
+> <sup>4</sup> Y esto digo, para que nadie os engañe con palabras persuasivas.  
+> <sup>5</sup> Porque aunque estoy ausente con el cuerpo, no obstante con el espíritu estoy con vosotros, gozándome y mirando vuestro concierto, y la firmeza de vuestra fe en Cristo.  
+> <sup>6</sup> Por tanto, de la manera que habéis recibido al Señor Jesucristo, andad en él:  
+> <sup>7</sup> Arraigados y sobreedificados en él, y confirmados en la fe, así como habéis aprendido, creciendo en ella con hacimiento de gracias.  
+
+**Proverbios 8:22-30**
+
+> <sup>22</sup> Jehová me poseía en el principio de su camino, ya de antiguo, antes de sus obras.  
+> <sup>23</sup> Eternalmente tuve el principado, desde el principio, antes de la tierra.  
+> <sup>24</sup> Antes de los abismos fuí engendrada; antes que fuesen las fuentes de las muchas aguas.  
+> <sup>25</sup> Antes que los montes fuesen fundados, antes de los collados, era yo engendrada:  
+> <sup>26</sup> No había aún hecho la tierra, ni las campiñas, ni el principio del polvo del mundo.  
+> <sup>27</sup> Cuando formaba los cielos, allí estaba yo; cuando señalaba por compás la sobrefaz del abismo;  
+> <sup>28</sup> Cuando afirmaba los cielos arriba, cuando afirmaba las fuentes del abismo;  
+> <sup>29</sup> Cuando ponía á la mar su estatuto, y á las aguas, que no pasasen su mandamiento; cuando establecía los fundamentos de la tierra;  
+> <sup>30</sup> Con él estaba yo ordenándolo todo; y fuí su delicia todos los días, teniendo solaz delante de él en todo tiempo.  
+
+**Juan 1:1-5**
+
+> <sup>1</sup> EN el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios.  
+> <sup>2</sup> Este era en el principio con Dios.  
+> <sup>3</sup> Todas las cosas por él fueron hechas; y sin él nada de lo que es hecho, fué hecho.  
+> <sup>4</sup> En él estaba la vida, y la vida era la luz de los hombres.  
+> <sup>5</sup> Y la luz en las tinieblas resplandece; mas las tinieblas no la comprendieron.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -273,6 +316,30 @@ Respuesta: Que la idea no reemplaza el método ni los resultados de la ciencia
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Colosenses 3:17; Filipenses 4:9; Salmos 119:11; Deuteronomio 11:18; Santiago 1:22 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Colosenses 3:17**
+
+> <sup>17</sup> Y todo lo que hacéis, sea de palabra, ó de hecho, hacedlo todo en el nombre del Señor Jesús, dando gracias á Dios Padre por él.  
+
+**Filipenses 4:9**
+
+> <sup>9</sup> Lo que aprendisteis y recibisteis y oísteis y visteis en mí, esto haced; y el Dios de paz será con vosotros.  
+
+**Salmos 119:11**
+
+> <sup>11</sup> En mi corazón he guardado tus dichos, para no pecar contra ti.  
+
+**Deuteronomio 11:18**
+
+> <sup>18</sup> Por tanto, pondréis estas mis palabras en vuestro corazón y en vuestra alma, y las ataréis por señal en vuestra mano, y serán por frontales entre vuestros ojos.  
+
+**Santiago 1:22**
+
+> <sup>22</sup> Mas sed hacedores de la palabra, y no tan solamente oidores, engañándoos á vosotros mismos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -476,6 +543,22 @@ Respuesta: Que integrar no es mezclar explicaciones de planos distintos
 | Cierre | 10 min | Ticket: responde «¿Qué es examinar el conocimiento con criterio según el programa y qué exige hacerlo con honestidad intelectual?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Tesalonicenses 5:21; Lamentaciones 3:40; Hechos 17:11 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Tesalonicenses 5:21**
+
+> <sup>21</sup> Examinadlo todo; retened lo bueno.  
+
+**Lamentaciones 3:40**
+
+> <sup>40</sup> Escudriñemos nuestros caminos, y busquemos, y volvámonos á Jehová.  
+
+**Hechos 17:11**
+
+> <sup>11</sup> Y fueron éstos más nobles que los que estaban en Tesalónica, pues recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras, si estas cosas eran así.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -681,6 +764,29 @@ Respuesta: El criterio del tercer paso: la Palabra de Dios, según el programa
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Efesios 4:22-23; 2 Pedro 1:3-8; Romanos 12:1-2 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Efesios 4:22-23**
+
+> <sup>22</sup> A que dejéis, cuanto á la pasada manera de vivir, el viejo hombre que está viciado conforme á los deseos de error;  
+> <sup>23</sup> Y á renovaros en el espíritu de vuestra mente,  
+
+**2 Pedro 1:3-8**
+
+> <sup>3</sup> Como todas las cosas que pertenecen á la vida y á la piedad nos sean dadas de su divina potencia, por el conocimiento de aquel que nos ha llamado por su gloria y virtud:  
+> <sup>4</sup> Por las cuales nos son dadas preciosas y grandísimas promesas, para que por ellas fueseis hechos participantes de la naturaleza divina, habiendo huído de la corrupción que está en el mundo por concupiscencia.  
+> <sup>5</sup> Vosotros también, poniendo toda diligencia por esto mismo, mostrad en vuestra fe virtud, y en la virtud ciencia;  
+> <sup>6</sup> Y en la ciencia templanza, y en la templanza paciencia, y en la paciencia temor de Dios;  
+> <sup>7</sup> Y en el temor de Dios, amor fraternal, y en el amor fraternal caridad.  
+> <sup>8</sup> Porque si en vosotros hay estas cosas, y abundan, no os dejarán estar ociosos, ni estériles en el conocimiento de nuestro Señor Jesucristo.  
+
+**Romanos 12:1-2**
+
+> <sup>1</sup> ASÍ que, hermanos, os ruego por las misericordias de Dios, que presentéis vuestros cuerpos en sacrificio vivo, santo, agradable á Dios, que es vuestro racional culto.  
+> <sup>2</sup> Y no os conforméis á este siglo; mas reformaos por la renovación de vuestro entendimiento, para que experimentéis cuál sea la buena voluntad de Dios, agradable y perfecta.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -884,6 +990,40 @@ Respuesta: Ilumina el pasado
 | Cierre | 10 min | Ticket: responde «¿Qué significa confesar con valentía según el programa, qué costos describe y cómo se hace respetando a los demás?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Romanos 1:16; Romanos 10:9; Mateo 10:32; Filipenses 2:11; Mateo 16:16; Juan 11:27; Daniel 3:16-18 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Romanos 1:16**
+
+> <sup>16</sup> Porque no me avergüenzo del evangelio: porque es potencia de Dios para salud á todo aquel que cree; al Judío primeramente y también al Griego.  
+
+**Romanos 10:9**
+
+> <sup>9</sup> Que si confesares con tu boca al Señor Jesús, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo.  
+
+**Mateo 10:32**
+
+> <sup>32</sup> Cualquiera pues, que me confesare delante de los hombres, le confesaré yo también delante de mi Padre que está en los cielos.  
+
+**Filipenses 2:11**
+
+> <sup>11</sup> Y toda lengua confiese que Jesucristo es el Señor, á la gloria de Dios Padre.  
+
+**Mateo 16:16**
+
+> <sup>16</sup> Y respondiendo Simón Pedro, dijo: Tú eres el Cristo, el Hijo del Dios viviente.  
+
+**Juan 11:27**
+
+> <sup>27</sup> Dícele: Sí, Señor; yo he creído que tú eres el Cristo, el Hijo de Dios, que has venido al mundo.  
+
+**Daniel 3:16-18**
+
+> <sup>16</sup> Sadrach, Mesach, y Abed-nego respondieron y dijeron al rey Nabucodonosor: No cuidamos de responderte sobre este negocio.  
+> <sup>17</sup> He aquí nuestro Dios á quien honramos, puede librarnos del horno de fuego ardiendo; y de tu mano, oh rey, nos librará.  
+> <sup>18</sup> Y si no, sepas, oh rey, que tu dios no adoraremos, ni tampoco honraremos la estatua que has levantado.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

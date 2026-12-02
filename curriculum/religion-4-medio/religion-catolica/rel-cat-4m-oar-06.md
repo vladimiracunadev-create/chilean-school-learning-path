@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,14 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué diferencia a quien se queja de quien habla para que algo mejore?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Amós 5,24 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Amós 5:24**
+
+> <sup>24</sup> Antes corra el juicio como las aguas, y la justicia como impetuoso arroyo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -269,6 +277,37 @@ Respuesta: La imagen pide una justicia permanente y abundante, no un acto aislad
 | Cierre | 10 min | Ticket: responde «¿A quién se dirige cada profeta y qué reclama o recibe?» apoyándose en una idea de la fuente. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 2 Samuel 12,1-7; Amós 5,21-24; Jeremías 1,4-10 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**2 Samuel 12:1-7**
+
+> <sup>1</sup> Y ENVIÓ Jehová á Nathán á David, el cual viniendo á él, díjole: Había dos hombres en una ciudad, el uno rico, y el otro pobre.  
+> <sup>2</sup> El rico tenía numerosas ovejas y vacas:  
+> <sup>3</sup> Mas el pobre no tenía más que una sola cordera, que él había comprado y criado, y que había crecido con él y con sus hijos juntamente, comiendo de su bocado, y bebiendo de su vaso, y durmiendo en su seno: y teníala como á una hija.  
+> <sup>4</sup> Y vino uno de camino al hombre rico; y él no quiso tomar de sus ovejas y de sus vacas, para guisar al caminante que le había venido, sino que tomó la oveja de aquel hombre pobre, y aderezóla para aquél que le había venido.  
+> <sup>5</sup> Entonces se encendió el furor de David en gran manera contra aquel hombre, y dijo á Nathán: Vive Jehová, que el que tal hizo es digno de muerte.  
+> <sup>6</sup> Y que él debe pagar la cordera con cuatro tantos, porque hizo esta tal cosa, y no tuvo misericordia.  
+> <sup>7</sup> Entonces dijo Nathán á David: Tú eres aquel hombre. Así ha dicho Jehová, Dios de Israel: Yo te ungí por rey sobre Israel, y te libré de la mano de Saúl;  
+
+**Amós 5:21-24**
+
+> <sup>21</sup> Aborrecí, abominé vuestras solemnidades, y no me darán buen olor vuestras asambleas.  
+> <sup>22</sup> Y si me ofreciereis holocaustos y vuestros presentes, no los recibiré; ni miraré á los pacíficos de vuestros engordados.  
+> <sup>23</sup> Quita de mí la multitud de tus cantares, que no escucharé las salmodias de tus instrumentos.  
+> <sup>24</sup> Antes corra el juicio como las aguas, y la justicia como impetuoso arroyo.  
+
+**Jeremías 1:4-10**
+
+> <sup>4</sup> Fué pues palabra de Jehová á mí, diciendo:  
+> <sup>5</sup> Antes que te formase en el vientre te conocí, y antes que salieses de la matriz te santifiqué, te dí por profeta á las gentes.  
+> <sup>6</sup> Y yo dije: ¡Ah! ¡ah! ¡Señor Jehová! He aquí, no sé hablar, porque soy niño.  
+> <sup>7</sup> Y díjome Jehová: No digas, soy niño; porque á todo lo que te enviaré irás tú, y dirás todo lo que te mandaré.  
+> <sup>8</sup> No temas delante de ellos, porque contigo soy para librarte, dice Jehová.  
+> <sup>9</sup> Y extendió Jehová su mano, y tocó sobre mi boca; y díjome Jehová: He aquí he puesto mis palabras en tu boca.  
+> <sup>10</sup> Mira que te he puesto en este día sobre gentes y sobre reinos, para arrancar y para destruir, y para arruinar y para derribar, y para edificar y para plantar.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -681,6 +720,20 @@ Respuesta: El hecho no se aplaude ni se condena de antemano: primero se examina 
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Éxodo 23,1; Mateo 18,15-17; Laudato si’ 139 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Éxodo 23:1**
+
+> <sup>1</sup> NO admitirás falso rumor. No te concertarás con el impío para ser testigo falso.  
+
+**Mateo 18:15-17**
+
+> <sup>15</sup> Por tanto, si tu hermano pecare contra ti, ve, y redargúyele entre ti y él solo: si te oyere, has ganado á tu hermano.  
+> <sup>16</sup> Mas si no te oyere, toma aún contigo uno ó dos, para que en boca de dos ó de tres testigos conste toda palabra.  
+> <sup>17</sup> Y si no oyere á ellos, dilo á la iglesia: y si no oyere á la iglesia, tenle por étnico y publicano.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y datos están escritos y son ficticios.
@@ -887,6 +940,16 @@ Respuesta: El aviso llega a quien puede investigar, sin acusaciones públicas ni
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Tesalonicenses 5,19-21; Evangelii nuntiandi 41 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Tesalonicenses 5:19-21**
+
+> <sup>19</sup> No apaguéis el Espíritu.  
+> <sup>20</sup> No menospreciéis las profecías.  
+> <sup>21</sup> Examinadlo todo; retened lo bueno.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y datos están escritos y son ficticios.
@@ -1092,6 +1155,14 @@ Respuesta: La emoción no suple las faltas; conviene pedir pruebas antes de apoy
 | Cierre | 10 min | Ticket: explica una idea de «Cierre: un discurso con compromiso» con su fuente y marca cómo la domina (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Miqueas 6,8; Gaudium et spes 4 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Miqueas 6:8**
+
+> <sup>8</sup> Oh hombre, él te ha declarado qué sea lo bueno, y qué pida de ti Jehová: solamente hacer juicio, y amar misericordia, y humillarte para andar con tu Dios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

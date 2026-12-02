@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -64,6 +64,15 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué partes de un día corriente son creación humana y quién contribuyó a ellas?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 2,19-20 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 2:19-20**
+
+> <sup>19</sup> Formó, pues, Jehová Dios de la tierra toda bestia del campo, y toda ave de los cielos, y trájolas á Adam, para que viese cómo les había de llamar; y todo lo que Adam llamó á los animales vivientes, ese es su nombre.  
+> <sup>20</sup> Y puso Adam nombres á toda bestia y ave de los cielos y á todo animal del campo: mas para Adam no halló ayuda que estuviese idónea para él.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -681,6 +690,37 @@ Respuesta: Puede considerarse patrimonio de ese grupo, ya que lo valora y procur
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 25,14-30; 1 Corintios 12,4-7 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 25:14-30**
+
+> <sup>14</sup> Porque el reino de los cielos es como un hombre que partiéndose lejos llamó á sus siervos, y les entregó sus bienes.  
+> <sup>15</sup> Y á éste dió cinco talentos, y al otro dos, y al otro uno: á cada uno conforme á su facultad; y luego se partió lejos.  
+> <sup>16</sup> Y el que había recibido cinco talentos se fué, y granjeó con ellos, é hizo otros cinco talentos.  
+> <sup>17</sup> Asimismo el que había recibido dos, ganó también él otros dos.  
+> <sup>18</sup> Mas el que había recibido uno, fué y cavó en la tierra, y escondió el dinero de su señor.  
+> <sup>19</sup> Y después de mucho tiempo, vino el señor de aquellos siervos, é hizo cuentas con ellos.  
+> <sup>20</sup> Y llegando el que había recibido cinco talentos, trajo otros cinco talentos, diciendo: Señor, cinco talentos me entregaste; he aquí otros cinco talentos he ganado sobre ellos.  
+> <sup>21</sup> Y su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré: entra en el gozo de tu señor.  
+> <sup>22</sup> Y llegando también el que había recibido dos talentos, dijo: Señor, dos talentos me entregaste; he aquí otros dos talentos he ganado sobre ellos.  
+> <sup>23</sup> Su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré: entra en el gozo de tu señor.  
+> <sup>24</sup> Y llegando también el que había recibido un talento, dijo: Señor, te conocía que eres hombre duro, que siegas donde no sembraste, y recoges donde no esparciste;  
+> <sup>25</sup> Y tuve miedo, y fuí, y escondí tu talento en la tierra: he aquí tienes lo que es tuyo.  
+> <sup>26</sup> Y respondiendo su señor, le dijo: Malo y negligente siervo, sabías que siego donde no sembré y que recojo donde no esparcí;  
+> <sup>27</sup> Por tanto te convenía dar mi dinero á los banqueros, y viniendo yo, hubiera recibido lo que es mío con usura.  
+> <sup>28</sup> Quitadle pues el talento, y dadlo al que tiene diez talentos.  
+> <sup>29</sup> Porque á cualquiera que tuviere, le será dado, y tendrá más; y al que no tuviere, aun lo que tiene le será quitado.  
+> <sup>30</sup> Y al siervo inútil echadle en las tinieblas de afuera: allí será el lloro y el crujir de dientes.  
+
+**1 Corintios 12:4-7**
+
+> <sup>4</sup> Empero hay repartimiento de dones; mas el mismo Espíritu es.  
+> <sup>5</sup> Y hay repartimiento de ministerios; mas el mismo Señor es.  
+> <sup>6</sup> Y hay repartimiento de operaciones; mas el mismo Dios es el que obra todas las cosas en todos.  
+> <sup>7</sup> Empero á cada uno le es dada manifestación del Espíritu para provecho.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. Los textos y casos necesarios están escritos en la clase y los personajes son ficticios; no hace falta conexión ni gastar dinero.
@@ -885,6 +925,14 @@ Respuesta: La frase debe decir que el relato habla de dinero y que, por interpre
 | Cierre | 10 min | Ticket: registra un punto de acuerdo y un desacuerdo legítimo sobre «Diálogo: fe cristiana y culturas distintas». |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Gaudium et spes 58; Hechos 17,28 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 17:28**
+
+> <sup>28</sup> Porque en él vivimos, y nos movemos, y somos; como también algunos de vuestros poetas dijeron: Porque linaje de éste somos también.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1091,6 +1139,17 @@ Respuesta: Según los datos, el encuentro cumple los tres criterios, aunque falt
 | Cierre | 10 min | Ticket: explica una idea de «Cierre: una cultura inclusiva y corresponsable» con su fuente y marca cómo la domina (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Gaudium et spes 55; 1 Corintios 12,4-7 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Corintios 12:4-7**
+
+> <sup>4</sup> Empero hay repartimiento de dones; mas el mismo Espíritu es.  
+> <sup>5</sup> Y hay repartimiento de ministerios; mas el mismo Señor es.  
+> <sup>6</sup> Y hay repartimiento de operaciones; mas el mismo Dios es el que obra todas las cosas en todos.  
+> <sup>7</sup> Empero á cada uno le es dada manifestación del Espíritu para provecho.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

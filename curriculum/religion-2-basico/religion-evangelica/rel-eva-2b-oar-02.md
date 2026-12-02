@@ -41,9 +41,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,6 +66,88 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Cuál es el orden de los hechos del relato?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La historia de Noé y el diluvio»; el docente narra Génesis 6:13-22; Génesis 7:1-24; Génesis 8:1-22; Génesis 9:8-17 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 6:13-22**
+
+> <sup>13</sup> Y dijo Dios á Noé: El fin de toda carne ha venido delante de mí; porque la tierra está llena de violencia á causa de ellos; y he aquí que yo los destruiré con la tierra.  
+> <sup>14</sup> Hazte un arca de madera de Gopher: harás aposentos en el arca, y la embetunarás con brea por dentro y por fuera.  
+> <sup>15</sup> Y de esta manera la harás: de trescientos codos la longitud del arca, de cincuenta codos su anchura, y de treinta codos su altura.  
+> <sup>16</sup> Una ventana harás al arca, y la acabarás á un codo de elevación por la parte de arriba: y pondrás la puerta del arca á su lado; y le harás piso bajo, segundo y tercero.  
+> <sup>17</sup> Y yo, he aquí que yo traigo un diluvio de aguas sobre la tierra, para destruir toda carne en que haya espíritu de vida debajo del cielo; todo lo que hay en la tierra morirá.  
+> <sup>18</sup> Mas estableceré mi pacto contigo, y entrarás en el arca tú, y tus hijos y tu mujer, y las mujeres de tus hijos contigo.  
+> <sup>19</sup> Y de todo lo que vive, de toda carne, dos de cada especie meterás en el arca, para que tengan vida contigo; macho y hembra serán.  
+> <sup>20</sup> De las aves según su especie, y de las bestias según su especie, de todo reptil de la tierra según su especie, dos de cada especie entrarán contigo para que hayan vida.  
+> <sup>21</sup> Y toma contigo de toda vianda que se come, y allégala á ti; servirá de alimento para ti y para ellos.  
+> <sup>22</sup> E hízolo así Noé; hizo conforme á todo lo que Dios le mandó.  
+
+**Génesis 7:1-24**
+
+> <sup>1</sup> Y JEHOVÁ dijo á Noé: Entra tú y toda tu casa en el arca; porque á ti he visto justo delante de mí en esta generación.  
+> <sup>2</sup> De todo animal limpio te tomarás de siete en siete, macho y su hembra; mas de los animales que no son limpios, dos, macho y su hembra.  
+> <sup>3</sup> También de las aves de los cielos de siete en siete, macho y hembra; para guardar en vida la casta sobre la faz de toda la tierra.  
+> <sup>4</sup> Porque pasados aún siete días, yo haré llover sobre la tierra cuarenta días y cuarenta noches; y raeré toda sustancia que hice de sobre la faz de la tierra.  
+> <sup>5</sup> E hizo Noé conforme á todo lo que le mandó Jehová.  
+> <sup>6</sup> Y siendo Noé de seiscientos años, el diluvio de las aguas fué sobre la tierra.  
+> <sup>7</sup> Y vino Noé, y sus hijos, y su mujer, y las mujeres de sus hijos con él al arca, por las aguas del diluvio.  
+> <sup>8</sup> De los animales limpios, y de los animales que no eran limpios, y de las aves, y de todo lo que anda arrastrando sobre la tierra,  
+> <sup>9</sup> De dos en dos entraron á Noé en el arca: macho y hembra, como mandó Dios á Noé.  
+> <sup>10</sup> Y sucedió que al séptimo día las aguas del diluvio fueron sobre la tierra.  
+> <sup>11</sup> El año seiscientos de la vida de Noé, en el mes segundo, á diecisiete días del mes, aquel día fueron rotas todas las fuentes del grande abismo, y las cataratas de los cielos fueron abiertas;  
+> <sup>12</sup> Y hubo lluvia sobre la tierra cuarenta días y cuarenta noches.  
+> <sup>13</sup> En este mismo día entró Noé, y Sem y Châm y Japhet, hijos de Noé, la mujer de Noé, y las tres mujeres de sus hijos con él en el arca;  
+> <sup>14</sup> Ellos, y todos los animales silvestres según sus especies, y todos los animales mansos según sus especies, y todo reptil que anda arrastrando sobre la tierra según su especie, y toda ave según su especie, todo pájaro, toda especie de volátil.  
+> <sup>15</sup> Y vinieron á Noé al arca, de dos en dos de toda carne en que había espíritu de vida.  
+> <sup>16</sup> Y los que vinieron, macho y hembra de toda carne vinieron, como le había mandado Dios: y Jehová le cerró la puerta.  
+> <sup>17</sup> Y fué el diluvio cuarenta días sobre la tierra; y las aguas crecieron, y alzaron el arca, y se elevó sobre la tierra.  
+> <sup>18</sup> Y prevalecieron las aguas, y crecieron en gran manera sobre la tierra; y andaba el arca sobre la faz de las aguas.  
+> <sup>19</sup> Y las aguas prevalecieron mucho en extremo sobre la tierra; y todos los montes altos que había debajo de todos los cielos, fueron cubiertos.  
+> <sup>20</sup> Quince codos en alto prevalecieron las aguas; y fueron cubiertos los montes.  
+> <sup>21</sup> Y murió toda carne que se mueve sobre la tierra, así de aves como de ganados, y de bestias, y de todo reptil que anda arrastrando sobre la tierra, y todo hombre:  
+> <sup>22</sup> Todo lo que tenía aliento de espíritu de vida en sus narices, de todo lo que había en la tierra, murió.  
+> <sup>23</sup> Así fué destruída toda sustancia que vivía sobre la faz de la tierra, desde el hombre hasta la bestia, y los reptiles, y las aves del cielo; y fueron raídos de la tierra; y quedó solamente Noé, y lo que con él estaba en el arca.  
+> <sup>24</sup> Y prevalecieron las aguas sobre la tierra ciento y cincuenta días.  
+
+**Génesis 8:1-22**
+
+> <sup>1</sup> Y ACORDÓSE Dios de Noé, y de todos los animales, y de todas las bestias que estaban con él en el arca; é hizo pasar Dios un viento sobre la tierra, y disminuyeron las aguas.  
+> <sup>2</sup> Y se cerraron las fuentes del abismo, y las cataratas de los cielos; y la lluvia de los cielos fué detenida.  
+> <sup>3</sup> Y tornáronse las aguas de sobre la tierra, yendo y volviendo: y decrecieron las aguas al cabo de ciento y cincuenta días.  
+> <sup>4</sup> Y reposó el arca en el mes séptimo, á diecisiete días del mes, sobre los montes de Armenia.  
+> <sup>5</sup> Y las aguas fueron decreciendo hasta el mes décimo: en el décimo, al primero del mes, se descubrieron las cimas de los montes.  
+> <sup>6</sup> Y sucedió que, al cabo de cuarenta días, abrió Noé la ventana del arca que había hecho,  
+> <sup>7</sup> Y envió al cuervo, el cual salió, y estuvo yendo y tornando hasta que las aguas se secaron de sobre la tierra.  
+> <sup>8</sup> Envió también de sí á la paloma, para ver si las aguas se habían retirado de sobre la faz de la tierra;  
+> <sup>9</sup> Y no halló la paloma donde sentar la planta de su pie, y volvióse á él al arca, porque las aguas estaban aún sobre la faz de toda la tierra: entonces él extendió su mano, y cogiéndola, hízola entrar consigo en el arca.  
+> <sup>10</sup> Y esperó aún otros siete días, y volvió á enviar la paloma fuera del arca.  
+> <sup>11</sup> Y la paloma volvió á él á la hora de la tarde; y he aquí que traía una hoja de oliva tomada en su pico: y entendió Noé que las aguas se habían retirado de sobre la tierra.  
+> <sup>12</sup> Y esperó aún otros siete días, y envió la paloma, la cual no volvió ya más á él.  
+> <sup>13</sup> Y sucedió que en el año seiscientos y uno de Noé, en el mes primero, al primero del mes, las aguas se enjugaron de sobre la tierra; y quitó Noé la cubierta del arca, y miró, y he aquí que la faz de la tierra estaba enjuta.  
+> <sup>14</sup> Y en el mes segundo, á los veintisiete días del mes, se secó la tierra.  
+> <sup>15</sup> Y habló Dios á Noé diciendo:  
+> <sup>16</sup> Sal del arca tú, y tu mujer, y tus hijos, y las mujeres de tus hijos contigo.  
+> <sup>17</sup> Todos los animales que están contigo de toda carne, de aves y de bestias y de todo reptil que anda arrastrando sobre la tierra, sacarás contigo; y vayan por la tierra, y fructifiquen, y multiplíquense sobre la tierra.  
+> <sup>18</sup> Entonces salió Noé, y sus hijos, y su mujer, y las mujeres de sus hijos con él.  
+> <sup>19</sup> Todos los animales, y todo reptil y toda ave, todo lo que se mueve sobre la tierra según sus especies, salieron del arca.  
+> <sup>20</sup> Y edificó Noé un altar á Jehová, y tomó de todo animal limpio y de toda ave limpia, y ofreció holocausto en el altar.  
+> <sup>21</sup> Y percibió Jehová olor de suavidad; y dijo Jehová en su corazón: No tornaré más á maldecir la tierra por causa del hombre; porque el intento del corazón del hombre es malo desde su juventud: ni volveré más á destruir todo viviente, como he hecho.  
+> <sup>22</sup> Todavía serán todos los tiempos de la tierra; la sementera y la siega, y el frío y calor, verano é invierno, y día y noche, no cesarán.  
+
+**Génesis 9:8-17**
+
+> <sup>8</sup> Y habló Dios á Noé y á sus hijos con él, diciendo:  
+> <sup>9</sup> Yo, he aquí que yo establezco mi pacto con vosotros, y con vuestra simiente después de vosotros;  
+> <sup>10</sup> Y con toda alma viviente que está con vosotros, de aves, de animales, y de toda bestia de la tierra que está con vosotros; desde todos los que salieron del arca hasta todo animal de la tierra.  
+> <sup>11</sup> Estableceré mi pacto con vosotros, y no fenecerá ya más toda carne con aguas de diluvio; ni habrá más diluvio para destruir la tierra.  
+> <sup>12</sup> Y dijo Dios: Esta será la señal del pacto que yo establezco entre mí y vosotros y toda alma viviente que está con vosotros, por siglos perpetuos:  
+> <sup>13</sup> Mi arco pondré en las nubes, el cual será por señal de convenio entre mí y la tierra.  
+> <sup>14</sup> Y será que cuando haré venir nubes sobre la tierra, se dejará ver entonces mi arco en las nubes.  
+> <sup>15</sup> Y acordarme he del pacto mío, que hay entre mí y vosotros y toda alma viviente de toda carne; y no serán más las aguas por diluvio para destruir toda carne.  
+> <sup>16</sup> Y estará el arco en las nubes, y verlo he para acordarme del pacto perpetuo entre Dios y toda alma viviente, con toda carne que hay sobre la tierra.  
+> <sup>17</sup> Dijo, pues, Dios á Noé: Esta será la señal del pacto que he establecido entre mí y toda carne que está sobre la tierra.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -271,6 +353,21 @@ Respuesta: Que el agua había bajado
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Dios ve la maldad en tiempos de Noé»; el docente narra Génesis 6:1-8 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 6:1-8**
+
+> <sup>1</sup> Y ACAECIÓ que, cuando comenzaron los hombres á multiplicarse sobre la faz de la tierra, y les nacieron hijas,  
+> <sup>2</sup> Viendo los hijos de Dios que las hijas de los hombres eran hermosas, tomáronse mujeres, escogiendo entre todas.  
+> <sup>3</sup> Y dijo Jehová: No contenderá mi espíritu con el hombre para siempre, porque ciertamente él es carne: mas serán sus días ciento y veinte años.  
+> <sup>4</sup> Había gigantes en la tierra en aquellos días, y también después que entraron los hijos de Dios á las hijas de los hombres, y les engendraron hijos: éstos fueron los valientes que desde la antigüedad fueron varones de nombre.  
+> <sup>5</sup> Y vió Jehová que la malicia de los hombres era mucha en la tierra, y que todo designio de los pensamientos del corazón de ellos era de continuo solamente el mal.  
+> <sup>6</sup> Y arrepintióse Jehová de haber hecho hombre en la tierra, y pesóle en su corazón.  
+> <sup>7</sup> Y dijo Jehová: Raeré los hombres que he criado de sobre la faz de la tierra, desde el hombre hasta la bestia, y hasta el reptil y las aves del cielo: porque me arrepiento de haberlos hecho.  
+> <sup>8</sup> Empero Noé halló gracia en los ojos de Jehová.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y papel usado para hacer tarjetas.
@@ -474,6 +571,18 @@ Respuesta: El relato cuenta que Dios se entristeció
 | Cierre | 10 min | Ticket: responde «¿Qué acciones dañan hoy la convivencia y cuáles ayudan?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Dios ve cómo actuamos hoy»; el docente narra Proverbios 15:3; Génesis 6:5 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Proverbios 15:3**
+
+> <sup>3</sup> Los ojos de Jehová están en todo lugar, mirando á los malos y á los buenos.  
+
+**Génesis 6:5**
+
+> <sup>5</sup> Y vió Jehová que la malicia de los hombres era mucha en la tierra, y que todo designio de los pensamientos del corazón de ellos era de continuo solamente el mal.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -679,6 +788,23 @@ Respuesta: Hablar con calma y pedir disculpas
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El mal afecta a las personas y a la creación»; el docente narra Génesis 6:11-13; Romanos 8:19-22 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 6:11-13**
+
+> <sup>11</sup> Y corrompióse la tierra delante de Dios, y estaba la tierra llena de violencia.  
+> <sup>12</sup> Y miró Dios la tierra, y he aquí que estaba corrompida; porque toda carne había corrompido su camino sobre la tierra.  
+> <sup>13</sup> Y dijo Dios á Noé: El fin de toda carne ha venido delante de mí; porque la tierra está llena de violencia á causa de ellos; y he aquí que yo los destruiré con la tierra.  
+
+**Romanos 8:19-22**
+
+> <sup>19</sup> Porque el continuo anhelar de las criaturas espera la manifestación de los hijos de Dios.  
+> <sup>20</sup> Porque las criaturas sujetas fueron á vanidad, no de grado, mas por causa del que las sujetó con esperanza,  
+> <sup>21</sup> Que también las mismas criaturas serán libradas de la servidumbre de corrupción en la libertad gloriosa de los hijos de Dios.  
+> <sup>22</sup> Porque sabemos que todas las criaturas gimen á una, y á una están de parto hasta ahora.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y papel usado para hacer tarjetas.
@@ -882,6 +1008,18 @@ Respuesta: No colgarse de las ramas y avisar a un adulto
 | Cierre | 10 min | Ticket: responde «¿Qué se dice de Dios y qué se dice de Noé?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La justicia de Dios»; el docente narra Deuteronomio 32:4; Génesis 6:9 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Deuteronomio 32:4**
+
+> <sup>4</sup> El es la Roca, cuya obra es perfecta, porque todos sus caminos son rectitud: Dios de verdad, y ninguna iniquidad en él: es justo y recto.  
+
+**Génesis 6:9**
+
+> <sup>9</sup> Estas son las generaciones de Noé: Noé, varón justo, perfecto fué en sus generaciones; con Dios caminó Noé.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1087,6 +1225,18 @@ Respuesta: A Noé
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La misericordia alcanzó a Noé»; el docente narra Génesis 6:8; Génesis 8:1 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 6:8**
+
+> <sup>8</sup> Empero Noé halló gracia en los ojos de Jehová.  
+
+**Génesis 8:1**
+
+> <sup>1</sup> Y ACORDÓSE Dios de Noé, y de todos los animales, y de todas las bestias que estaban con él en el arca; é hizo pasar Dios un viento sobre la tierra, y disminuyeron las aguas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y papel usado para hacer tarjetas.
@@ -1290,6 +1440,30 @@ Respuesta: La que ofrece ayuda
 | Cierre | 10 min | Ticket: responde «¿Qué hizo Noé y qué relación hace esta tradición con Jesús?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El arca y la salvación»; el docente narra Génesis 6:14-22; Génesis 7:16; Hebreos 11:7 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 6:14-22**
+
+> <sup>14</sup> Hazte un arca de madera de Gopher: harás aposentos en el arca, y la embetunarás con brea por dentro y por fuera.  
+> <sup>15</sup> Y de esta manera la harás: de trescientos codos la longitud del arca, de cincuenta codos su anchura, y de treinta codos su altura.  
+> <sup>16</sup> Una ventana harás al arca, y la acabarás á un codo de elevación por la parte de arriba: y pondrás la puerta del arca á su lado; y le harás piso bajo, segundo y tercero.  
+> <sup>17</sup> Y yo, he aquí que yo traigo un diluvio de aguas sobre la tierra, para destruir toda carne en que haya espíritu de vida debajo del cielo; todo lo que hay en la tierra morirá.  
+> <sup>18</sup> Mas estableceré mi pacto contigo, y entrarás en el arca tú, y tus hijos y tu mujer, y las mujeres de tus hijos contigo.  
+> <sup>19</sup> Y de todo lo que vive, de toda carne, dos de cada especie meterás en el arca, para que tengan vida contigo; macho y hembra serán.  
+> <sup>20</sup> De las aves según su especie, y de las bestias según su especie, de todo reptil de la tierra según su especie, dos de cada especie entrarán contigo para que hayan vida.  
+> <sup>21</sup> Y toma contigo de toda vianda que se come, y allégala á ti; servirá de alimento para ti y para ellos.  
+> <sup>22</sup> E hízolo así Noé; hizo conforme á todo lo que Dios le mandó.  
+
+**Génesis 7:16**
+
+> <sup>16</sup> Y los que vinieron, macho y hembra de toda carne vinieron, como le había mandado Dios: y Jehová le cerró la puerta.  
+
+**Hebreos 11:7**
+
+> <sup>7</sup> Por la fe Noé, habiendo recibido respuesta de cosas que aun no se veían, con temor aparejó el arca en que su casa se salvase: por la cual fe condenó al mundo, y fué hecho heredero de la justicia que es por la fe.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1495,6 +1669,23 @@ Respuesta: El programa evangélico
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El pacto con Noé y el arco iris»; el docente narra Génesis 9:8-17 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 9:8-17**
+
+> <sup>8</sup> Y habló Dios á Noé y á sus hijos con él, diciendo:  
+> <sup>9</sup> Yo, he aquí que yo establezco mi pacto con vosotros, y con vuestra simiente después de vosotros;  
+> <sup>10</sup> Y con toda alma viviente que está con vosotros, de aves, de animales, y de toda bestia de la tierra que está con vosotros; desde todos los que salieron del arca hasta todo animal de la tierra.  
+> <sup>11</sup> Estableceré mi pacto con vosotros, y no fenecerá ya más toda carne con aguas de diluvio; ni habrá más diluvio para destruir la tierra.  
+> <sup>12</sup> Y dijo Dios: Esta será la señal del pacto que yo establezco entre mí y vosotros y toda alma viviente que está con vosotros, por siglos perpetuos:  
+> <sup>13</sup> Mi arco pondré en las nubes, el cual será por señal de convenio entre mí y la tierra.  
+> <sup>14</sup> Y será que cuando haré venir nubes sobre la tierra, se dejará ver entonces mi arco en las nubes.  
+> <sup>15</sup> Y acordarme he del pacto mío, que hay entre mí y vosotros y toda alma viviente de toda carne; y no serán más las aguas por diluvio para destruir toda carne.  
+> <sup>16</sup> Y estará el arco en las nubes, y verlo he para acordarme del pacto perpetuo entre Dios y toda alma viviente, con toda carne que hay sobre la tierra.  
+> <sup>17</sup> Dijo, pues, Dios á Noé: Esta será la señal del pacto que he establecido entre mí y toda carne que está sobre la tierra.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y papel usado para hacer tarjetas.
@@ -1698,6 +1889,22 @@ Respuesta: El arco
 | Cierre | 10 min | Ticket: responde «¿En qué se parecen los dos pactos según esta tradición?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Un pacto para toda la humanidad»; el docente narra Lucas 22:20; Juan 3:16; Hebreos 9:15 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 22:20**
+
+> <sup>20</sup> Asimismo también el vaso, después que hubo cenado, diciendo: Este vaso es el nuevo pacto en mi sangre, que por vosotros se derrama.  
+
+**Juan 3:16**
+
+> <sup>16</sup> Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.  
+
+**Hebreos 9:15**
+
+> <sup>15</sup> Así que, por eso es mediador del nuevo testamento, para que interviniendo muerte para la remisión de las rebeliones que había bajo del primer testamento, los que son llamados reciban la promesa de la herencia eterna.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

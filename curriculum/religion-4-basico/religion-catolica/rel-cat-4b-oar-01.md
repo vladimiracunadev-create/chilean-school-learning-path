@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,50 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué cambia en el estero cuando se acumula basura y quiénes se afectan?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Todo está conectado en el entorno»; el docente narra Salmo 104,10-14 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Salmo 104**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> BENDICE, alma mía, á Jehová. Jehová, Dios mío, mucho te has engrandecido; haste vestido de gloria y de magnificencia.  
+> <sup>2</sup> El que se cubre de luz como de vestidura, que extiende los cielos como una cortina;  
+> <sup>3</sup> Que establece sus aposentos entre las aguas; el que pone las nubes por su carroza, el que anda sobre las alas del viento;  
+> <sup>4</sup> El que hace á sus ángeles espíritus, sus ministros al fuego flameante.  
+> <sup>5</sup> El fundó la tierra sobre sus basas; no será jamás removida.  
+> <sup>6</sup> Con el abismo, como con vestido, la cubriste; sobre los montes estaban las aguas.  
+> <sup>7</sup> A tu reprensión huyeron; al sonido de tu trueno se apresuraron;  
+> <sup>8</sup> Subieron los montes, descendieron los valles, al lugar que tú les fundaste.  
+> <sup>9</sup> Pusísteles término, el cual no traspasarán; ni volverán á cubrir la tierra.  
+> <sup>10</sup> Tú eres el que envías las fuentes por los arroyos; van entre los montes.  
+> <sup>11</sup> Abrevan á todas las bestias del campo: quebrantan su sed los asnos montaraces.  
+> <sup>12</sup> Junto á aquellos habitarán las aves de los cielos; entre las ramas dan voces.  
+> <sup>13</sup> El que riega los montes desde sus aposentos: del fruto de sus obras se sacia la tierra.  
+> <sup>14</sup> El que hace producir el heno para las bestias, y la hierba para el servicio del hombre; sacando el pan de la tierra.  
+> <sup>15</sup> Y el vino que alegra el corazón del hombre, y el aceite que hace lucir el rostro, y el pan que sustenta el corazón del hombre.  
+> <sup>16</sup> Llénanse de jugo los árboles de Jehová, los cedros del Líbano que él plantó.  
+> <sup>17</sup> Allí anidan las aves; en las hayas hace su casa la cigüeña.  
+> <sup>18</sup> Los montes altos para las cabras monteses; las peñas, madrigueras para los conejos.  
+> <sup>19</sup> Hizo la luna para los tiempos: el sol conoce su ocaso.  
+> <sup>20</sup> Pone las tinieblas, y es la noche: en ella corretean todas las bestias de la selva.  
+> <sup>21</sup> Los leoncillos braman á la presa, y para buscar de Dios su comida.  
+> <sup>22</sup> Sale el sol, recógense, y échanse en sus cuevas.  
+> <sup>23</sup> Sale el hombre á su hacienda, y á su labranza hasta la tarde.  
+> <sup>24</sup> ¡Cuán muchas son tus obras, oh Jehová! Hiciste todas ellas con sabiduría: la tierra está llena de tus beneficios.  
+> <sup>25</sup> Asimismo esta gran mar y ancha de términos: en ella pescados sin número, animales pequeños y grandes.  
+> <sup>26</sup> Allí andan navíos; allí este leviathán que hiciste para que jugase en ella.  
+> <sup>27</sup> Todos ellos esperan en ti, para que les des su comida á su tiempo.  
+> <sup>28</sup> Les das, recogen; abres tu mano, hártanse de bien.  
+> <sup>29</sup> Escondes tu rostro, túrbanse: les quitas el espíritu, dejan de ser, y tórnanse en su polvo.  
+> <sup>30</sup> Envías tu espíritu, críanse: y renuevas la haz de la tierra.  
+> <sup>31</sup> Sea la gloria de Jehová para siempre; alégrese Jehová en sus obras;  
+> <sup>32</sup> El cual mira á la tierra, y ella tiembla; toca los montes, y humean.  
+> <sup>33</sup> A Jehová cantaré en mi vida: á mi Dios salmearé mientras viviere.  
+> <sup>34</sup> Serme ha suave hablar de él: yo me alegraré en Jehová.  
+> <sup>35</sup> Sean consumidos de la tierra los pecadores, y los impíos dejen de ser. Bendice, alma mía, á Jehová. Aleluya.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -267,6 +311,27 @@ Respuesta: Animales del campo, aves, ganado y personas que cultivan
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El relato: cultivar y cuidar el jardín»; el docente narra Génesis 2,4-17 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 2:4-17**
+
+> <sup>4</sup> Estos son los orígenes de los cielos y de la tierra cuando fueron criados, el día que Jehová Dios hizo la tierra y los cielos,  
+> <sup>5</sup> Y toda planta del campo antes que fuese en la tierra, y toda hierba del campo antes que naciese: porque aun no había Jehová Dios hecho llover sobre la tierra, ni había hombre para que labrase la tierra;  
+> <sup>6</sup> Mas subía de la tierra un vapor, que regaba toda la faz de la tierra.  
+> <sup>7</sup> Formó, pues, Jehová Dios al hombre del polvo de la tierra, y alentó en su nariz soplo de vida; y fué el hombre en alma viviente.  
+> <sup>8</sup> Y había Jehová Dios plantado un huerto en Edén al oriente, y puso allí al hombre que había formado.  
+> <sup>9</sup> Y había Jehová Dios hecho nacer de la tierra todo árbol delicioso á la vista, y bueno para comer: también el árbol de vida en medio del huerto, y el árbol de ciencia del bien y del mal.  
+> <sup>10</sup> Y salía de Edén un río para regar el huerto, y de allí se repartía en cuatro ramales.  
+> <sup>11</sup> El nombre del uno era Pisón: éste es el que cerca toda la tierra de Havilah, donde hay oro:  
+> <sup>12</sup> Y el oro de aquella tierra es bueno: hay allí también bdelio y piedra cornerina.  
+> <sup>13</sup> El nombre del segundo río es Gihón: éste es el que rodea toda la tierra de Etiopía.  
+> <sup>14</sup> Y el nombre del tercer río es Hiddekel: éste es el que va delante de Asiria. Y el cuarto río es el Eufrates.  
+> <sup>15</sup> Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.  
+> <sup>16</sup> Y mandó Jehová Dios al hombre, diciendo: De todo árbol del huerto comerás;  
+> <sup>17</sup> Mas del árbol de ciencia del bien y del mal no comerás de él; porque el día que de él comieres, morirás.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -469,6 +534,29 @@ Respuesta: Una cultiva y el otro cuida
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Dos relatos, un mismo cuidado». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Dos relatos, un mismo cuidado»; el docente narra Génesis 1,26-31; Génesis 2,1-3; Génesis 2,15 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:26-31**
+
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
+> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
+> <sup>30</sup> Y á toda bestia de la tierra, y á todas las aves de los cielos, y á todo lo que se mueve sobre la tierra, en que hay vida, toda hierba verde les será para comer: y fué así.  
+> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+
+**Génesis 2:1-3**
+
+> <sup>1</sup> Y FUERON acabados los cielos y la tierra, y todo su ornamento.  
+> <sup>2</sup> Y acabó Dios en el día séptimo su obra que hizo, y reposó el día séptimo de toda su obra que había hecho.  
+> <sup>3</sup> Y bendijo Dios al día séptimo, y santificólo, porque en él reposó de toda su obra que había Dios criado y hecho.  
+
+**Génesis 2:15**
+
+> <sup>15</sup> Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -673,6 +761,29 @@ Respuesta: Como administrar la tierra sin dañarla, cuidándola
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Laudato si': la casa común»; el docente narra Génesis 2,15; Salmo 24,1 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 2:15**
+
+> <sup>15</sup> Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.  
+
+**Salmo 24**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Salmo de David. DE Jehová es la tierra y su plenitud; el mundo, y los que en él habitan.  
+> <sup>2</sup> Porque él la fundó sobre los mares, y afirmóla sobre los ríos.  
+> <sup>3</sup> ¿Quién subirá al monte de Jehová? ¿y quién estará en el lugar de su santidad?  
+> <sup>4</sup> El limpio de manos, y puro de corazón: el que no ha elevado su alma á la vanidad, ni jurado con engaño.  
+> <sup>5</sup> El recibirá bendición de Jehová, y justicia del Dios de salud.  
+> <sup>6</sup> Tal es la generación de los que le buscan, de los que buscan tu rostro, oh Dios de Jacob. (Selah.)  
+> <sup>7</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
+> <sup>8</sup> ¿Quién es este Rey de gloria? Jehová el fuerte y valiente, Jehová el poderoso en batalla.  
+> <sup>9</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
+> <sup>10</sup> ¿Quién es este Rey de gloria? Jehová de los ejércitos, él es el Rey de la gloria. (Selah.)  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -876,6 +987,33 @@ Respuesta: A otras personas y a las próximas generaciones
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Francisco de Asís y la responsabilidad ante los seres vivos»; el docente narra Salmo 148,7-10; Proverbios 12,10 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmo 148**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Aleluya. ALABAD á Jehová desde los cielos: alabadle en las alturas.  
+> <sup>2</sup> Alabadle, vosotros todos sus ángeles: alabadle, vosotros todos sus ejércitos.  
+> <sup>3</sup> Alabadle, sol y luna: alabadle, vosotras todas, lucientes estrellas.  
+> <sup>4</sup> Alabadle, cielos de los cielos, y las aguas que están sobre los cielos.  
+> <sup>5</sup> Alaben el nombre de Jehová; porque él mandó, y fueron criadas.  
+> <sup>6</sup> Y las hizo ser para siempre por los siglos; púso les ley que no será quebrantada.  
+> <sup>7</sup> Alabad á Jehová, de la tierra los dragones y todos los abismos;  
+> <sup>8</sup> El fuego y el granizo, la nieve y el vapor, el viento de tempestad que ejecuta su palabra;  
+> <sup>9</sup> Los montes y todos los collados; el árbol de fruto, y todos los cedros;  
+> <sup>10</sup> La bestia y todo animal; reptiles y volátiles;  
+> <sup>11</sup> Los reyes de la tierra y todos los pueblos; los príncipes y todos los jueces de la tierra;  
+> <sup>12</sup> Los mancebos y también las doncellas; los viejos y los niños,  
+> <sup>13</sup> Alaben el nombre de Jehová, porque sólo su nombre es elevado; su gloria es sobre tierra y cielos.  
+> <sup>14</sup> El ensalzó el cuerno de su pueblo; aláben le todos sus santos, los hijos de Israel, el pueblo á él cercano. Aleluya.  
+
+**Proverbios 12:10**
+
+> <sup>10</sup> El justo atiende á la vida de su bestia: mas las entrañas de los impíos son crueles.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1078,6 +1216,54 @@ Respuesta: Preocuparse de verdad por el bienestar del animal
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos nuestra relación con la creación» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos nuestra relación con la creación»; el docente narra Génesis 2,15; Salmo 104,24 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 2:15**
+
+> <sup>15</sup> Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.  
+
+**Salmo 104**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> BENDICE, alma mía, á Jehová. Jehová, Dios mío, mucho te has engrandecido; haste vestido de gloria y de magnificencia.  
+> <sup>2</sup> El que se cubre de luz como de vestidura, que extiende los cielos como una cortina;  
+> <sup>3</sup> Que establece sus aposentos entre las aguas; el que pone las nubes por su carroza, el que anda sobre las alas del viento;  
+> <sup>4</sup> El que hace á sus ángeles espíritus, sus ministros al fuego flameante.  
+> <sup>5</sup> El fundó la tierra sobre sus basas; no será jamás removida.  
+> <sup>6</sup> Con el abismo, como con vestido, la cubriste; sobre los montes estaban las aguas.  
+> <sup>7</sup> A tu reprensión huyeron; al sonido de tu trueno se apresuraron;  
+> <sup>8</sup> Subieron los montes, descendieron los valles, al lugar que tú les fundaste.  
+> <sup>9</sup> Pusísteles término, el cual no traspasarán; ni volverán á cubrir la tierra.  
+> <sup>10</sup> Tú eres el que envías las fuentes por los arroyos; van entre los montes.  
+> <sup>11</sup> Abrevan á todas las bestias del campo: quebrantan su sed los asnos montaraces.  
+> <sup>12</sup> Junto á aquellos habitarán las aves de los cielos; entre las ramas dan voces.  
+> <sup>13</sup> El que riega los montes desde sus aposentos: del fruto de sus obras se sacia la tierra.  
+> <sup>14</sup> El que hace producir el heno para las bestias, y la hierba para el servicio del hombre; sacando el pan de la tierra.  
+> <sup>15</sup> Y el vino que alegra el corazón del hombre, y el aceite que hace lucir el rostro, y el pan que sustenta el corazón del hombre.  
+> <sup>16</sup> Llénanse de jugo los árboles de Jehová, los cedros del Líbano que él plantó.  
+> <sup>17</sup> Allí anidan las aves; en las hayas hace su casa la cigüeña.  
+> <sup>18</sup> Los montes altos para las cabras monteses; las peñas, madrigueras para los conejos.  
+> <sup>19</sup> Hizo la luna para los tiempos: el sol conoce su ocaso.  
+> <sup>20</sup> Pone las tinieblas, y es la noche: en ella corretean todas las bestias de la selva.  
+> <sup>21</sup> Los leoncillos braman á la presa, y para buscar de Dios su comida.  
+> <sup>22</sup> Sale el sol, recógense, y échanse en sus cuevas.  
+> <sup>23</sup> Sale el hombre á su hacienda, y á su labranza hasta la tarde.  
+> <sup>24</sup> ¡Cuán muchas son tus obras, oh Jehová! Hiciste todas ellas con sabiduría: la tierra está llena de tus beneficios.  
+> <sup>25</sup> Asimismo esta gran mar y ancha de términos: en ella pescados sin número, animales pequeños y grandes.  
+> <sup>26</sup> Allí andan navíos; allí este leviathán que hiciste para que jugase en ella.  
+> <sup>27</sup> Todos ellos esperan en ti, para que les des su comida á su tiempo.  
+> <sup>28</sup> Les das, recogen; abres tu mano, hártanse de bien.  
+> <sup>29</sup> Escondes tu rostro, túrbanse: les quitas el espíritu, dejan de ser, y tórnanse en su polvo.  
+> <sup>30</sup> Envías tu espíritu, críanse: y renuevas la haz de la tierra.  
+> <sup>31</sup> Sea la gloria de Jehová para siempre; alégrese Jehová en sus obras;  
+> <sup>32</sup> El cual mira á la tierra, y ella tiembla; toca los montes, y humean.  
+> <sup>33</sup> A Jehová cantaré en mi vida: á mi Dios salmearé mientras viviere.  
+> <sup>34</sup> Serme ha suave hablar de él: yo me alegraré en Jehová.  
+> <sup>35</sup> Sean consumidos de la tierra los pecadores, y los impíos dejen de ser. Bendice, alma mía, á Jehová. Aleluya.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

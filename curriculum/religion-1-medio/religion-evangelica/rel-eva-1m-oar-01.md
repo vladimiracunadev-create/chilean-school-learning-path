@@ -43,9 +43,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,46 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué afirman los textos sobre la autoridad de Cristo y qué alcance le da el programa?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 7:28-29; Mateo 21:23-27; Marcos 1:21-28; Juan 5:26-27; Efesios 1:20-23 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 7:28-29**
+
+> <sup>28</sup> Y fué que, como Jesús acabó estas palabras, las gentes se admiraban de su doctrina;  
+> <sup>29</sup> Porque les enseñaba como quien tiene autoridad, y no como los escribas.  
+
+**Mateo 21:23-27**
+
+> <sup>23</sup> Y como vino al templo, llegáronse á él cuando estaba enseñando, los príncipes de los sacerdotes y los ancianos del pueblo, diciendo: ¿Con qué autoridad haces esto? ¿y quién te dió esta autoridad?  
+> <sup>24</sup> Y respondiendo Jesús, les dijo: Yo también os preguntaré una palabra, la cual si me dijereis, también yo os diré con qué autoridad hago esto.  
+> <sup>25</sup> El bautismo de Juan, ¿de dónde era? ¿del cielo, ó de los hombres? Ellos entonces pensaron entre sí, diciendo: Si dijéremos, del cielo, nos dirá: ¿Por qué pues no le creísteis?  
+> <sup>26</sup> Y si dijéremos, de los hombres, tememos al pueblo; porque todos tienen á Juan por profeta.  
+> <sup>27</sup> Y respondiendo á Jesús, dijeron: No sabemos. Y él también les dijo: Ni yo os digo con qué autoridad hago esto.  
+
+**Marcos 1:21-28**
+
+> <sup>21</sup> Y entraron en Capernaum; y luego los sábados, entrando en la sinagoga, enseñaba.  
+> <sup>22</sup> Y se admiraban de su doctrina; porque les enseñaba como quien tiene potestad, y no como los escribas.  
+> <sup>23</sup> Y había en la sinagoga de ellos un hombre con espíritu inmundo, el cual dió voces,  
+> <sup>24</sup> Diciendo: ¡Ah! ¿qué tienes con nosotros, Jesús Nazareno? ¿Has venido á destruirnos? Sé quién eres, el Santo de Dios.  
+> <sup>25</sup> Y Jesús le riñó, diciendo: Enmudece, y sal de él.  
+> <sup>26</sup> Y el espíritu inmundo, haciéndole pedazos, y clamando á gran voz, salió de él.  
+> <sup>27</sup> Y todos se maravillaron, de tal manera que inquirían entre sí, diciendo: ¿Qué es esto? ¿Qué nueva doctrina es ésta, que con potestad aun á los espíritus inmundos manda, y le obedecen?  
+> <sup>28</sup> Y vino luego su fama por toda la provincia alrededor de Galilea.  
+
+**Juan 5:26-27**
+
+> <sup>26</sup> Porque como el Padre tiene vida en sí mismo, así dió también al Hijo que tuviese vida en sí mismo:  
+> <sup>27</sup> Y también le dió poder de hacer juicio, en cuanto es el Hijo del hombre.  
+
+**Efesios 1:20-23**
+
+> <sup>20</sup> La cual obró en Cristo, resucitándole de los muertos, y colocándole á su diestra en los cielos,  
+> <sup>21</sup> Sobre todo principado, y potestad, y potencia, y señorío, y todo nombre que se nombra, no sólo en este siglo, mas aun en el venidero:  
+> <sup>22</sup> Y sometió todas las cosas debajo de sus pies, y diólo por cabeza sobre todas las cosas á la iglesia,  
+> <sup>23</sup> La cual es su cuerpo, la plenitud de Aquel que hinche todas las cosas en todos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -275,6 +315,30 @@ Respuesta: Primero una afirmación, luego una pregunta de los dirigentes y al fi
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Corintios 4:1-2; Juan 12:26; Juan 13:3-5; Colosenses 3:23-24 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Corintios 4:1-2**
+
+> <sup>1</sup> TÉNGANNOS los hombres por ministros de Cristo, y dispensadores de los misterios de Dios.  
+> <sup>2</sup> Mas ahora se requiere en los dispensadores, que cada uno sea hallado fiel.  
+
+**Juan 12:26**
+
+> <sup>26</sup> Si alguno me sirve, sígame: y donde yo estuviere, allí también estará mi servidor. Si alguno me sirviere, mi Padre le honrará.  
+
+**Juan 13:3-5**
+
+> <sup>3</sup> Sabiendo Jesús que el Padre le había dado todas las cosas en las manos, y que había salido de Dios, y á Dios iba,  
+> <sup>4</sup> Levántase de la cena, y quítase su ropa, y tomando una toalla, ciñóse.  
+> <sup>5</sup> Luego puso agua en un lebrillo, y comenzó á lavar los pies de los discípulos, y á limpiarlos con la toalla con que estaba ceñido.  
+
+**Colosenses 3:23-24**
+
+> <sup>23</sup> Y todo lo que hagáis, hacedlo de ánimo, como al Señor, y no á los hombres;  
+> <sup>24</sup> Sabiendo que del Señor recibiréis la compensación de la herencia: porque al Señor Cristo servís.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y los datos están escritos y son inventados.
@@ -481,6 +545,46 @@ Respuesta: No: servir no obliga a aceptar un reparto injusto, y se pide ayuda si
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Juan 3:1-15; 2 Corintios 5:17; Efesios 4:22-24; Romanos 14:17; 1 Tesalonicenses 2:12 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 3:1-15**
+
+> <sup>1</sup> Y HABÍA un hombre de los Fariseos que se llamaba Nicodemo, príncipe de los Judíos.  
+> <sup>2</sup> Este vino á Jesús de noche, y díjole: Rabbí, sabemos que has venido de Dios por maestro; porque nadie puede hacer estas señales que tú haces, si no fuere Dios con él.  
+> <sup>3</sup> Respondió Jesús, y díjole: De cierto, de cierto te digo, que el que no naciere otra vez, no puede ver el reino de Dios.  
+> <sup>4</sup> Dícele Nicodemo: ¿Cómo puede el hombre nacer siendo viejo? ¿puede entrar otra vez en el vientre de su madre, y nacer?  
+> <sup>5</sup> Respondió Jesús: De cierto, de cierto te digo, que el que no naciere de agua y del Espíritu, no puede entrar en el reino de Dios.  
+> <sup>6</sup> Lo que es nacido de la carne, carne es; y lo que es nacido del Espíritu, espíritu es.  
+> <sup>7</sup> No te maravilles de que te dije: Os es necesario nacer otra vez.  
+> <sup>8</sup> El viento de donde quiere sopla, y oyes su sonido; mas ni sabes de dónde viene, ni á dónde vaya: así es todo aquel que es nacido del Espíritu.  
+> <sup>9</sup> Respondió Nicodemo, y díjole: ¿Cómo puede esto hacerse?  
+> <sup>10</sup> Respondió Jesús, y díjole: ¿Tú eres el maestro de Israel, y no sabes esto?  
+> <sup>11</sup> De cierto, de cierto te digo, que lo que sabemos hablamos, y lo que hemos visto, testificamos; y no recibís nuestro testimonio.  
+> <sup>12</sup> Si os he dicho cosas terrenas, y no creéis, ¿cómo creeréis si os dijere las celestiales?  
+> <sup>13</sup> Y nadie subió al cielo, sino el que descendió del cielo, el Hijo del hombre, que está en el cielo.  
+> <sup>14</sup> Y como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del hombre sea levantado;  
+> <sup>15</sup> Para que todo aquel que en él creyere, no se pierda, sino que tenga vida eterna.  
+
+**2 Corintios 5:17**
+
+> <sup>17</sup> De modo que si alguno está en Cristo, nueva criatura es: las cosas viejas pasaron; he aquí todas son hechas nuevas.  
+
+**Efesios 4:22-24**
+
+> <sup>22</sup> A que dejéis, cuanto á la pasada manera de vivir, el viejo hombre que está viciado conforme á los deseos de error;  
+> <sup>23</sup> Y á renovaros en el espíritu de vuestra mente,  
+> <sup>24</sup> Y vestir el nuevo hombre que es criado conforme á Dios en justicia y en santidad de verdad.  
+
+**Romanos 14:17**
+
+> <sup>17</sup> Que el reino de Dios no es comida ni bebida, sino justicia y paz y gozo por el Espíritu Santo.  
+
+**1 Tesalonicenses 2:12**
+
+> <sup>12</sup> Y os protestábamos que anduvieseis como es digno de Dios, que os llamó á su reino y gloria.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y los datos están escritos y son inventados.
@@ -686,6 +790,57 @@ Respuesta: La primera es la imagen del texto y la segunda es la interpretación 
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Éxodo 20:1-17; Mateo 5:1-20; 1 Corintios 3:9 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Éxodo 20:1-17**
+
+> <sup>1</sup> Y HABLÓ Dios todas estas palabras, diciendo:  
+> <sup>2</sup> Yo soy JEHOVÁ tu Dios, que te saqué de la tierra de Egipto, de casa de siervos.  
+> <sup>3</sup> No tendrás dioses ajenos delante de mí.  
+> <sup>4</sup> No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra, ni en las aguas debajo de la tierra:  
+> <sup>5</sup> No te inclinarás á ellas, ni las honrarás; porque yo soy Jehová tu Dios, fuerte, celoso, que visito la maldad de los padres sobre los hijos, sobre los terceros y sobre los cuartos, á los que me aborrecen,  
+> <sup>6</sup> Y que hago misericordia en millares á los que me aman, y guardan mis mandamientos.  
+> <sup>7</sup> No tomarás el nombre de Jehová tu Dios en vano; porque no dará por inocente Jehová al que tomare su nombre en vano.  
+> <sup>8</sup> Acordarte has del día del reposo, para santificarlo:  
+> <sup>9</sup> Seis días trabajarás, y harás toda tu obra;  
+> <sup>10</sup> Mas el séptimo día será reposo para Jehová tu Dios: no hagas en él obra alguna, tú, ni tu hijo, ni tu hija, ni tu siervo, ni tu criada ni tu bestia, ni tu extranjero que está dentro de tus puertas:  
+> <sup>11</sup> Porque en seis días hizo Jehová los cielos y la tierra, la mar y todas las cosas que en ellos hay, y reposó en el séptimo día: por tanto Jehová bendijo el día del reposo y lo santificó.  
+> <sup>12</sup> Honra á tu padre y á tu madre, porque tus días se alarguen en la tierra que Jehová tu Dios te da.  
+> <sup>13</sup> No matarás.  
+> <sup>14</sup> No cometerás adulterio.  
+> <sup>15</sup> No hurtarás.  
+> <sup>16</sup> No hablarás contra tu prójimo falso testimonio.  
+> <sup>17</sup> No codiciarás la casa de tu prójimo, no codiciarás la mujer de tu prójimo, ni su siervo, ni su criada, ni su buey, ni su asno, ni cosa alguna de tu prójimo.  
+
+**Mateo 5:1-20**
+
+> <sup>1</sup> Y VIENDO las gentes, subió al monte; y sentándose, se llegaron á él sus discípulos.  
+> <sup>2</sup> Y abriendo su boca, les enseñaba, diciendo:  
+> <sup>3</sup> Bienaventurados los pobres en espíritu: porque de ellos es el reino de los cielos.  
+> <sup>4</sup> Bienaventurados los que lloran: porque ellos recibirán consolación.  
+> <sup>5</sup> Bienaventurados los mansos: porque ellos recibirán la tierra por heredad.  
+> <sup>6</sup> Bienaventurados los que tienen hambre y sed de justicia: porque ellos serán hartos.  
+> <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
+> <sup>8</sup> Bienaventurados los de limpio corazón: porque ellos verán á Dios.  
+> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
+> <sup>10</sup> Bienaventurados los que padecen persecución por causa de la justicia: porque de ellos es el reino de los cielos.  
+> <sup>11</sup> Bienaventurados sois cuando os vituperaren y os persiguieren, y dijeren de vosotros todo mal por mi causa, mintiendo.  
+> <sup>12</sup> Gozaos y alegraos; porque vuestra merced es grande en los cielos: que así persiguieron á los profetas que fueron antes de vosotros.  
+> <sup>13</sup> Vosotros sois la sal de la tierra: y si la sal se desvaneciere ¿con qué será salada? no vale más para nada, sino para ser echada fuera y hollada de los hombres.  
+> <sup>14</sup> Vosotros sois la luz del mundo: una ciudad asentada sobre un monte no se puede esconder.  
+> <sup>15</sup> Ni se enciende una lámpara y se pone debajo de un almud, mas sobre el candelero, y alumbra á todos los que están en casa.  
+> <sup>16</sup> Así alumbre vuestra luz delante de los hombres, para que vean vuestras obras buenas, y glorifiquen á vuestro Padre que está en los cielos.  
+> <sup>17</sup> No penséis que he venido para abrogar la ley ó los profetas: no he venido para abrogar, sino á cumplir.  
+> <sup>18</sup> Porque de cierto os digo, que hasta que perezca el cielo y la tierra, ni una jota ni un tilde perecerá de la ley, hasta que todas las cosas sean hechas.  
+> <sup>19</sup> De manera que cualquiera que infringiere uno de estos mandamientos muy pequeños, y así enseñare á los hombres, muy pequeño será llamado en el reino de los cielos: mas cualquiera que hiciere y enseñare, éste será llamado grande en el reino de los cielos.  
+> <sup>20</sup> Porque os digo, que si vuestra justicia no fuere mayor que la de los escribas y de los Fariseos, no entraréis en el reino de los cielos.  
+
+**1 Corintios 3:9**
+
+> <sup>9</sup> Porque nosotros, coadjutores somos de Dios; y vosotros labranza de Dios sois, edificio de Dios sois.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y los datos están escritos y son inventados.
@@ -890,6 +1045,25 @@ Respuesta: Respetar a quienes cuidan y educan mejora la convivencia aunque se va
 | Cierre | 10 min | Ticket: responde «¿Qué encargo describen los textos y cómo lo explica el programa, respetando a quienes piensan distinto?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 28:18-20; Hechos 1:8; Colosenses 1:27-28 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 28:18-20**
+
+> <sup>18</sup> Y llegando Jesús, les habló, diciendo: Toda potestad me es dada en el cielo y en la tierra.  
+> <sup>19</sup> Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
+> <sup>20</sup> Enseñándoles que guarden todas las cosas que os he mandado: y he aquí, yo estoy con vosotros todos los días, hasta el fin del mundo. Amén.  
+
+**Hechos 1:8**
+
+> <sup>8</sup> Mas recibiréis la virtud del Espíritu Santo que vendrá sobre vosotros; y me sereís testigos en Jerusalem, y en toda Judea, y Samaria, y hasta lo último de la tierra.  
+
+**Colosenses 1:27-28**
+
+> <sup>27</sup> A los cuales quiso Dios hacer notorias las riquezas de la gloria de este misterio entre los Gentiles; que es Cristo en vosotros la esperanza de gloria:  
+> <sup>28</sup> El cual nosotros anunciamos, amonestando á todo hombre, y enseñando en toda sabiduría, para que presentemos á todo hombre perfecto en Cristo Jesús:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

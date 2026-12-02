@@ -43,9 +43,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,53 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Cómo llegó Saúl a ser rey y qué falló después?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Saúl, un rey como los de otros pueblos»; el docente narra 1 Samuel 8:4-9; 1 Samuel 9:1-2; 1 Samuel 10:1; 1 Samuel 10:20-24; 1 Samuel 15:10-23 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Samuel 8:4-9**
+
+> <sup>4</sup> Entonces todos los ancianos de Israel se juntaron, y vinieron á Samuel en Rama,  
+> <sup>5</sup> Y dijéronle: He aquí tú has envejecido, y tus hijos no van por tus caminos: por tanto, constitúyenos ahora un rey que nos juzgue, como todas las gentes.  
+> <sup>6</sup> Y descontentó á Samuel esta palabra que dijeron: Danos rey que nos juzgue. Y Samuel oró á Jehová.  
+> <sup>7</sup> Y dijo Jehová á Samuel: Oye la voz del pueblo en todo lo que te dijeren: porque no te han desechado á ti, sino á mí me han desechado, para que no reine sobre ellos.  
+> <sup>8</sup> Conforme á todas las obras que han hecho desde el día que los saqué de Egipto hasta hoy, que me han dejado y han servido á dioses ajenos, así hacen también contigo.  
+> <sup>9</sup> Ahora pues, oye su voz: mas protesta contra ellos declarándoles el derecho del rey que ha de reinar sobre ellos.  
+
+**1 Samuel 9:1-2**
+
+> <sup>1</sup> Y HABÍA un varón de Benjamín, hombre valeroso, el cual se llamaba Cis, hijo de Abiel, hijo de Seor, hijo de Bechôra, hijo de Aphia, hijo de un hombre de Benjamín.  
+> <sup>2</sup> Y tenía él un hijo que se llamaba Saúl, mancebo y hermoso, que entre los hijos de Israel no había otro más hermoso que él; del hombro arriba sobrepujaba á cualquiera del pueblo.  
+
+**1 Samuel 10:1**
+
+> <sup>1</sup> TOMANDO entonces Samuel una ampolla de aceite, derramóla sobre su cabeza, y besólo, y díjole: ¿No te ha ungido Jehová por capitán sobre su heredad?  
+
+**1 Samuel 10:20-24**
+
+> <sup>20</sup> Y haciendo allegar Samuel todas las tribus de Israel, fué tomada la tribu de Benjamín.  
+> <sup>21</sup> E hizo llegar la tribu de Benjamín por sus linajes, y fué tomada la familia de Matri; y de ella fué tomado Saúl hijo de Cis. Y le buscaron, mas no fué hallado.  
+> <sup>22</sup> Preguntaron pues otra vez á Jehová, si había aún de venir allí aquel varón. Y respondió Jehová: He aquí que él está escondido entre el bagaje.  
+> <sup>23</sup> Entonces corrieron, y tomáronlo de allí, y puesto en medio del pueblo, desde el hombro arriba era más alto que todo el pueblo.  
+> <sup>24</sup> Y Samuel dijo á todo el pueblo: ¿Habéis visto al que ha elegido Jehová, que no hay semejante á él en todo el pueblo? Entonces el pueblo clamó con alegría, diciendo: Viva el rey.  
+
+**1 Samuel 15:10-23**
+
+> <sup>10</sup> Y fué palabra de Jehová á Samuel, diciendo:  
+> <sup>11</sup> Pésame de haber puesto por rey á Saúl, porque se ha vuelto de en pos de mí, y no ha cumplido mis palabras. Y apesadumbróse Samuel, y clamó á Jehová toda aquella noche.  
+> <sup>12</sup> Madrugó luego Samuel para ir á encontrar á Saúl por la mañana; y fué dado aviso á Samuel, diciendo: Saúl ha venido al Carmel, y he aquí él se ha levantado un trofeo, y después volviendo, ha pasado y descendido á Gilgal.  
+> <sup>13</sup> Vino pues Samuel á Saúl, y Saúl le dijo: Bendito seas tú de Jehová; yo he cumplido la palabra de Jehová.  
+> <sup>14</sup> Samuel entonces dijo: ¿Pues qué balido de ganados y bramido de bueyes es este que yo oigo con mis oídos?  
+> <sup>15</sup> Y Saúl respondió: De Amalec los han traído; porque el pueblo perdonó á lo mejor de las ovejas y de las vacas, para sacrificarlas á Jehová tu Dios; pero lo demás lo destruimos.  
+> <sup>16</sup> Entonces dijo Samuel á Saúl: Déjame declararte lo que Jehová me ha dicho esta noche. Y él le respondió: Di.  
+> <sup>17</sup> Y dijo Samuel: Siendo tú pequeño en tus ojos ¿no has sido hecho cabeza á las tribus de Israel, y Jehová te ha ungido por rey sobre Israel?  
+> <sup>18</sup> Y envióte Jehová en jornada, y dijo: Ve, y destruye los pecadores de Amalec, y hazles guerra hasta que los acabes.  
+> <sup>19</sup> ¿Por qué pues no has oído la voz de Jehová, sino que vuelto al despojo, has hecho lo malo en los ojos de Jehová?  
+> <sup>20</sup> Y Saúl respondió á Samuel: Antes he oído la voz de Jehová, y fuí á la jornada que Jehová me envió, y he traído á Agag rey de Amalec, y he destruído á los Amalecitas:  
+> <sup>21</sup> Mas el pueblo tomó del despojo ovejas y vacas, las primicias del anatema, para sacrificarlas á Jehová tu Dios en Gilgal.  
+> <sup>22</sup> Y Samuel dijo: ¿Tiene Jehová tanto contentamiento con los holocaustos y víctimas, como en obedecer á las palabras de Jehová? Ciertamente el obedecer es mejor que los sacrificios; y el prestar atención que el sebo de los carneros:  
+> <sup>23</sup> Porque como pecado de adivinación es la rebelión, y como ídolos é idolatría el infringir. Por cuanto tú desechaste la palabra de Jehová, él también te ha desechado para que no seas rey.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -273,6 +320,26 @@ Respuesta: No: seguía sin cumplir lo que se le pidió
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «David es ungido: Dios mira el corazón»; el docente narra 1 Samuel 16:1-13 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Samuel 16:1-13**
+
+> <sup>1</sup> Y DIJO Jehová á Samuel: ¿Hasta cuándo has tú de llorar á Saúl, habiéndolo yo desechado para que no reine sobre Israel? Hinche tu cuerno de aceite, y ven, te enviaré á Isaí de Beth-lehem: porque de sus hijos me he provisto de rey.  
+> <sup>2</sup> Y dijo Samuel: ¿Cómo iré? Si Saúl lo entendiere, me matará. Jehová respondió: Toma contigo una becerra de la vacada, y di: A sacrificar á Jehová he venido.  
+> <sup>3</sup> Y llama á Isaí al sacrificio, y yo te enseñaré lo que has de hacer; y ungirme has al que yo te dijere.  
+> <sup>4</sup> Hizo pues Samuel como le dijo Jehová: y luego que él llegó á Beth-lehem, los ancianos de la ciudad le salieron á recibir con miedo, y dijeron: ¿Es pacífica tu venida?  
+> <sup>5</sup> Y él respondió: Sí, vengo á sacrificar á Jehová; santificaos, y venid conmigo al sacrificio. Y santificando él á Isaí y á sus hijos, llamólos al sacrificio.  
+> <sup>6</sup> Y aconteció que como ellos vinieron, él vió á Eliab, y dijo: De cierto delante de Jehová está su ungido.  
+> <sup>7</sup> Y Jehová respondió á Samuel: No mires á su parecer, ni á lo grande de su estatura, porque yo lo desecho; porque Jehová mira no lo que el hombre mira; pues que el hombre mira lo que está delante de sus ojos, mas Jehová mira el corazón.  
+> <sup>8</sup> Entonces llamó Isaí á Abinadab, é hízole pasar delante de Samuel, el cual dijo: Ni á éste ha elegido Jehová.  
+> <sup>9</sup> Hizo luego pasar Isaí á Samma. Y él dijo: Tampoco á éste ha elegido Jehová.  
+> <sup>10</sup> E hizo pasar Isaí sus siete hijos delante de Samuel; mas Samuel dijo á Isaí: Jehová no ha elegido á éstos.  
+> <sup>11</sup> Entonces dijo Samuel á Isaí: ¿Hanse acabado los mozos? Y él respondió: Aun queda el menor, que apacienta las ovejas. Y dijo Samuel á Isaí: Envía por él, porque no nos asentaremos á la mesa hasta que él venga aquí.  
+> <sup>12</sup> Envió pues por él, é introdújolo; el cual era rubio, de hermoso parecer y de bello aspecto. Entonces Jehová dijo: Levántate y úngelo, que éste es.  
+> <sup>13</sup> Y Samuel tomó el cuerno del aceite, y ungiólo de entre sus hermanos: y desde aquel día en adelante el espíritu de Jehová tomó á David. Levantóse luego Samuel, y volvióse á Rama.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Si tienes una Biblia, úsala para ubicar las citas. No necesitas comprar nada.
@@ -476,6 +543,43 @@ Respuesta: Pregunta si falta algún hijo
 | Cierre | 10 min | Ticket: responde «¿En qué confió David y cómo se preparó?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «David y Goliat: la fe ante un gigante»; el docente narra 1 Samuel 17:4-11; 1 Samuel 17:32-50 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Samuel 17:4-11**
+
+> <sup>4</sup> Salió entonces un varón del campo de los Filisteos que se puso entre los dos campos, el cual se llamaba Goliath, de Gath, y tenía de altura seis codos y un palmo.  
+> <sup>5</sup> Y traía un almete de acero en su cabeza, é iba vestido con corazas de planchas: y era el peso de la coraza cinco mil siclos de metal:  
+> <sup>6</sup> Y sobre sus piernas traía grebas de hierro, y escudo de acero á sus hombros.  
+> <sup>7</sup> El asta de su lanza era como un enjullo de telar, y tenía el hierro de su lanza seiscientos siclos de hierro: é iba su escudero delante de él.  
+> <sup>8</sup> Y paróse, y dió voces á los escuadrones de Israel, diciéndoles: ¿Para qué salís á dar batalla? ¿no soy yo el Filisteo, y vosotros los siervos de Saúl? Escoged de entre vosotros un hombre que venga contra mí:  
+> <sup>9</sup> Si él pudiere pelear conmigo, y me venciere, nosotros seremos vuestros siervos: y si yo pudiere más que él, y lo venciere, vosotros seréis nuestros siervos y nos serviréis.  
+> <sup>10</sup> Y añadió el Filisteo: Hoy yo he desafiado el campo de Israel; dadme un hombre que pelee conmigo.  
+> <sup>11</sup> Y oyendo Saúl y todo Israel estas palabras del Filisteo, conturbáronse, y tuvieron gran miedo.  
+
+**1 Samuel 17:32-50**
+
+> <sup>32</sup> Y dijo David á Saúl: No desmaye ninguno á causa de él; tu siervo irá y peleará con este Filisteo.  
+> <sup>33</sup> Y dijo Saúl á David: No podrás tú ir contra aquel Filisteo, para pelear con él; porque tú eres mozo, y él un hombre de guerra desde su juventud.  
+> <sup>34</sup> Y David respondió á Saúl: Tu siervo era pastor en las ovejas de su padre, y venía un león, ó un oso, y tomaba algún cordero de la manada,  
+> <sup>35</sup> Y salía yo tras él, y heríalo, y librábale de su boca: y si se levantaba contra mí, yo le echaba mano de la quijada, y lo hería y mataba.  
+> <sup>36</sup> Fuese león, fuese oso, tu siervo lo mataba; pues este Filisteo incircunciso será como uno de ellos, porque ha provocado al ejército del Dios viviente.  
+> <sup>37</sup> Y añadió David: Jehová que me ha librado de las garras del león y de las garras del oso, él también me librará de la mano de este Filisteo. Y dijo Saúl á David: Ve, y Jehová sea contigo.  
+> <sup>38</sup> Y Saúl vistió á David de sus ropas, y puso sobre su cabeza un almete de acero, y armóle de coraza.  
+> <sup>39</sup> Y ciñó David su espada sobre sus vestidos, y probó á andar, porque nunca había probado. Y dijo David á Saúl: Yo no puedo andar con esto, porque nunca lo practiqué. Y echando de sí David aquellas cosas,  
+> <sup>40</sup> Tomó su cayado en su mano, y escogióse cinco piedras lisas del arroyo, y púsolas en el saco pastoril y en el zurrón que traía, y con su honda en su mano vase hacia el Filisteo.  
+> <sup>41</sup> Y el Filisteo venía andando y acercándose á David, y su escudero delante de él.  
+> <sup>42</sup> Y como el Filisteo miró y vió á David túvole en poco; porque era mancebo, y rubio, y de hermoso parecer.  
+> <sup>43</sup> Y dijo el Filisteo á David: ¿Soy yo perro para que vengas á mí con palos? Y maldijo á David por sus dioses.  
+> <sup>44</sup> Dijo luego el Filisteo á David: Ven á mí, y daré tu carne á las aves del cielo, y á las bestias del campo.  
+> <sup>45</sup> Entonces dijo David al Filisteo: Tú vienes á mí con espada y lanza y escudo; mas yo vengo á ti en el nombre de Jehová de los ejércitos, el Dios de los escuadrones de Israel, que tú has provocado.  
+> <sup>46</sup> Jehová te entregará hoy en mi mano, y yo te venceré, y quitaré tu cabeza de ti: y daré hoy los cuerpos de los Filisteos á las aves del cielo y á las bestias de la tierra: y sabrá la tierra toda que hay Dios en Israel.  
+> <sup>47</sup> Y sabrá toda esta congregación que Jehová no salva con espada y lanza; porque de Jehová es la guerra, y él os entregará en nuestras manos.  
+> <sup>48</sup> Y aconteció que, como el Filisteo se levantó para ir y llegarse contra David, David se dió priesa, y corrió al combate contra el Filisteo.  
+> <sup>49</sup> Y metiendo David su mano en el saco, tomó de allí una piedra, y tirósela con la honda, é hirió al Filisteo en la frente: y la piedra quedó hincada en la frente, y cayó en tierra sobre su rostro.  
+> <sup>50</sup> Así venció David al Filisteo con honda y piedra; é hirió al Filisteo y matólo, sin tener David espada en su mano.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -681,6 +785,36 @@ Respuesta: Porque no estaba acostumbrado y no podía moverse bien
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «David en el palacio: útil y envidiado»; el docente narra 1 Samuel 16:21-23; 1 Samuel 18:5-16; 1 Samuel 19:9-10 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Samuel 16:21-23**
+
+> <sup>21</sup> Y viniendo David á Saúl, estuvo delante de él: y amólo él mucho, y fué hecho su escudero.  
+> <sup>22</sup> Y Saúl envió á decir á Isaí: Yo te ruego que esté David conmigo; porque ha hallado gracia en mis ojos.  
+> <sup>23</sup> Y cuando el espíritu malo de parte de Dios era sobre Saúl, David tomaba el arpa, y tañía con su mano; y Saúl tenía refrigerio, y estaba mejor, y el espíritu malo se apartaba de él.  
+
+**1 Samuel 18:5-16**
+
+> <sup>5</sup> Y salía David á donde quiera que Saúl le enviaba, y portábase prudentemente. Hízolo por tanto Saúl capitán de gente de guerra, y era acepto en los ojos de todo el pueblo, y en los ojos de los criados de Saúl.  
+> <sup>6</sup> Y aconteció que como volvían ellos, cuando David tornó de matar al Filisteo, salieron las mujeres de todas las ciudades de Israel cantando, y con danzas, con tamboriles, y con alegrías y sonajas, á recibir al rey Saúl.  
+> <sup>7</sup> Y cantaban las mujeres que danzaba, y decían: Saúl hirió sus miles, y David sus diez miles.  
+> <sup>8</sup> Y enojóse Saúl en gran manera, y desagradó esta palabra en sus ojos, y dijo: A David dieron diez miles, y á mí miles; no le falta más que el reino.  
+> <sup>9</sup> Y desde aquel día Saúl miró de través á David.  
+> <sup>10</sup> Otro día aconteció que el espíritu malo de parte de Dios tomó á Saúl, y mostrábase en su casa con trasportes de profeta: y David tañía con su mano como los otros días; y estaba una lanza á mano de Saúl.  
+> <sup>11</sup> Y arrojó Saúl la lanza, diciendo: Enclavaré á David en la pared. Y dos veces se apartó de él David.  
+> <sup>12</sup> Mas Saúl se temía de David, por cuanto Jehová era con él, y se había apartado de Saúl.  
+> <sup>13</sup> Apartólo pues Saúl de sí, é hízole capitán de mil; y salía y entraba delante del pueblo.  
+> <sup>14</sup> Y David se conducía prudentemente en todos sus negocios, y Jehová era con él.  
+> <sup>15</sup> Y viendo Saúl que se portaba tan prudentemente, temíase de él.  
+> <sup>16</sup> Mas todo Israel y Judá amaba á David, porque él salía y entraba delante de ellos.  
+
+**1 Samuel 19:9-10**
+
+> <sup>9</sup> Y el espíritu malo de parte de Jehová fué sobre Saúl: y estando sentado en su casa tenía una lanza á mano, mientras David estaba tañendo con su mano.  
+> <sup>10</sup> Y Saúl procuró enclavar á David con la lanza en la pared; mas él se apartó de delante de Saúl, el cual hirió con la lanza en la pared; y David huyó, y escapóse aquella noche.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Si tienes una Biblia, úsala para ubicar las citas. No necesitas comprar nada.
@@ -885,6 +1019,33 @@ Respuesta: Se aparta del peligro y escapa
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Los salmos: adorar con poesía»; el docente narra Salmo 23:1-6; Salmo 84:1-4; Salmo 91:1-4 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmo 23:1-6**
+
+> <sup>1</sup> Salmo de David. JEHOVÁ es mi pastor; nada me faltará.  
+> <sup>2</sup> En lugares de delicados pastos me hará yacer: junto á aguas de reposo me pastoreará.  
+> <sup>3</sup> Confortará mi alma; guiaráme por sendas de justicia por amor de su nombre.  
+> <sup>4</sup> Aunque ande en valle de sombra de muerte, no temeré mal alguno; porque tú estarás conmigo: tu vara y tu cayado me infundirán aliento.  
+> <sup>5</sup> Aderezarás mesa delante de mí, en presencia de mis angustiadores: ungiste mi cabeza con aceite: mi copa está rebosando.  
+> <sup>6</sup> Ciertamente el bien y la misericordia me seguirán todos los días de mi vida: y en la casa de Jehová moraré por largos días.  
+
+**Salmo 84:1-4**
+
+> <sup>1</sup> Al Músico principal: sobre Gittith: Salmo para los hijos de Coré. ¡CUÁN amables son tus moradas, oh Jehová de los ejércitos!  
+> <sup>2</sup> Codicia y aun ardientemente desea mi alma los atrios de Jehová: mi corazón y mi carne cantan al Dios vivo.  
+> <sup>3</sup> Aun el gorrión halla casa, y la golondrina nido para sí, donde ponga sus pollos en tus altares, oh Jehová de los ejércitos, rey mío, y Dios mío.  
+> <sup>4</sup> Bienaventurados los que habitan en tu casa: perpetuamente te alabarán. (Selah.)  
+
+**Salmo 91:1-4**
+
+> <sup>1</sup> EL que habita al abrigo del Altísimo, morará bajo la sombra del Omnipotente.  
+> <sup>2</sup> Diré yo á Jehová: Esperanza mía, y castillo mío; mi Dios, en él confiaré.  
+> <sup>3</sup> Y él te librará del lazo del cazador: de la peste destruidora.  
+> <sup>4</sup> Con sus plumas te cubrirá, y debajo de sus alas estarás seguro: escudo y adarga es su verdad.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Si tienes una Biblia, úsala para ubicar las citas. No necesitas comprar nada.
@@ -1088,6 +1249,38 @@ Respuesta: No: se presenta como de los hijos de Coré
 | Cierre | 10 min | Ticket: responde «¿Qué acciones muestran la lealtad de Jonatán?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «David y Jonatán: una amistad sincera»; el docente narra 1 Samuel 18:1-4; 1 Samuel 19:1-7; 1 Samuel 20:41-42; 1 Samuel 23:16-18 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Samuel 18:1-4**
+
+> <sup>1</sup> Y ASÍ que él hubo acabado de hablar con Saúl, el alma de Jonathán fué ligada con la de David, y amólo Jonathán como á su alma.  
+> <sup>2</sup> Y Saúl le tomó aquel día, y no le dejó volver á casa de su padre.  
+> <sup>3</sup> E hicieron alianza Jonathán y David, porque él le amaba como á su alma.  
+> <sup>4</sup> Y Jonathán se desnudó la ropa que tenía sobre sí, y dióla á David, y otras ropas suyas, hasta su espada, y su arco, y su talabarte.  
+
+**1 Samuel 19:1-7**
+
+> <sup>1</sup> Y HABLÓ Saúl á Jonathán su hijo, y á todos sus criados, para que matasen á David; mas Jonathán hijo de Saúl amaba á David en gran manera.  
+> <sup>2</sup> Y dió aviso á David, diciendo: Saúl mi padre procura matarte; por tanto mira ahora por ti hasta la mañana, y estáte en paraje oculto, y escóndete:  
+> <sup>3</sup> Y yo saldré y estaré junto á mi padre en el campo donde estuvieres: y hablaré de ti á mi padre, y te haré saber lo que notare.  
+> <sup>4</sup> Y Jonathán habló bien de David á Saúl su padre, y díjole: No peque el rey contra su siervo David, pues que ninguna cosa ha cometido contra ti: antes sus obras te han sido muy buenas;  
+> <sup>5</sup> Porque él puso su alma en su palma, é hirió al Filisteo, y Jehová hizo una gran salud á todo Israel. Tú lo viste, y te holgaste: ¿por qué pues pecarás contra la sangre inocente, matando á David sin causa?  
+> <sup>6</sup> Y oyendo Saúl la voz de Jonathán, juró: Vive Jehová, que no morirá.  
+> <sup>7</sup> Llamando entonces Jonathán á David, declaróle todas estas palabras; y él mismo presentó á David á Saúl, y estuvo delante de él como antes.  
+
+**1 Samuel 20:41-42**
+
+> <sup>41</sup> Y luego que el muchacho se hubo ido, se levantó David de la parte del mediodía, é inclinóse tres veces postrándose hasta la tierra: y besándose el uno al otro, lloraron el uno con el otro, aunque David lloró más.  
+> <sup>42</sup> Y Jonathán dijo á David: Vete en paz, que ambos hemos jurado por el nombre de Jehová, diciendo: Jehová sea entre mí y ti, entre mi simiente y la simiente tuya, para siempre. Y él se levantó y fuése: y Jonathán se entró en la ciudad.  
+
+**1 Samuel 23:16-18**
+
+> <sup>16</sup> Entonces se levantó Jonathán hijo de Saúl, y vino á David en el bosque, y confortó su mano en Dios.  
+> <sup>17</sup> Y díjole: No temas, que no te hallará la mano de Saúl mi padre, y tú reinarás sobre Israel, y yo seré segundo después de ti; y aun Saúl mi padre así lo sabe.  
+> <sup>18</sup> Y entrambos hicieron alianza delante de Jehová: y David se quedó en el bosque, y Jonathán se volvió á su casa.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

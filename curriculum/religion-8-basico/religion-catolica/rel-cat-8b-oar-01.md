@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,25 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué relación entre persona y naturaleza expresa cada mirada?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La tierra en la mirada de pueblos originarios»; el docente narra Salmo 24,1 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Salmo 24**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Salmo de David. DE Jehová es la tierra y su plenitud; el mundo, y los que en él habitan.  
+> <sup>2</sup> Porque él la fundó sobre los mares, y afirmóla sobre los ríos.  
+> <sup>3</sup> ¿Quién subirá al monte de Jehová? ¿y quién estará en el lugar de su santidad?  
+> <sup>4</sup> El limpio de manos, y puro de corazón: el que no ha elevado su alma á la vanidad, ni jurado con engaño.  
+> <sup>5</sup> El recibirá bendición de Jehová, y justicia del Dios de salud.  
+> <sup>6</sup> Tal es la generación de los que le buscan, de los que buscan tu rostro, oh Dios de Jacob. (Selah.)  
+> <sup>7</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
+> <sup>8</sup> ¿Quién es este Rey de gloria? Jehová el fuerte y valiente, Jehová el poderoso en batalla.  
+> <sup>9</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
+> <sup>10</sup> ¿Quién es este Rey de gloria? Jehová de los ejércitos, él es el Rey de la gloria. (Selah.)  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -270,6 +289,14 @@ Respuesta: Respeto y gratitud hacia la tierra que sostiene la vida
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Mirada mapuche: persona, naturaleza y divinidad»; el docente narra Génesis 2,15 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 2:15**
+
+> <sup>15</sup> Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -475,6 +502,14 @@ Respuesta: Ambas incluyen relación con lo divino, pero una es una ceremonia map
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Cosmovisión, reciprocidad y buen vivir». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Cosmovisión, reciprocidad y buen vivir»; el docente narra Hechos 20,35 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 20:35**
+
+> <sup>35</sup> En todo os he enseñado que, trabajando así, es necesario sobrellevar á los enfermos, y tener presente las palabras del Señor Jesús, el cual dijo: Más bienaventurada cosa es dar que recibir.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -682,6 +717,16 @@ Respuesta: No es lo mismo, porque la fruta se da sin esperar retorno y el ayni e
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Pueblos aymara y rapanui: naturaleza y antepasados»; el docente narra Hechos 14,15-17 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 14:15-17**
+
+> <sup>15</sup> Y diciendo: Varones, ¿por qué hacéis esto? Nosotros también somos hombres semejantes á vosotros, que os anunciamos que de estas vanidades os convirtáis al Dios vivo, que hizo el cielo y la tierra, y la mar, y todo lo que está en ellos:  
+> <sup>16</sup> El cual en las edades pasadas ha dejado á todas las gentes andar en sus caminos;  
+> <sup>17</sup> Si bien no se dejó á sí mismo sin testimonio, haciendo bien, dándonos lluvias del cielo y tiempos fructíferos, hinchiendo de mantenimiento y de alegría nuestros corazones.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -888,6 +933,15 @@ Respuesta: Lluvias y cosechas, leídas desde la fe cristiana como testimonio de 
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Encuentro de culturas: daño, respeto y diálogo»; el docente narra Hechos 10,34-35 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 10:34-35**
+
+> <sup>34</sup> Entonces Pedro, abriendo su boca, dijo: Por verdad hallo que Dios no hace acepción de personas;  
+> <sup>35</sup> Sino que de cualquiera nación que le teme y obra justicia, se agrada.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -1093,6 +1147,34 @@ Respuesta: Según este texto, Dios no hace diferencias entre naciones
 | Cierre | 10 min | Ticket: explica una idea de «Semejanzas y diferencias con la enseñanza de la Iglesia» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Semejanzas y diferencias con la enseñanza de la Iglesia»; el docente narra Génesis 1,26-27; Salmo 24,1; Hechos 14,17 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:26-27**
+
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+
+**Salmo 24**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Salmo de David. DE Jehová es la tierra y su plenitud; el mundo, y los que en él habitan.  
+> <sup>2</sup> Porque él la fundó sobre los mares, y afirmóla sobre los ríos.  
+> <sup>3</sup> ¿Quién subirá al monte de Jehová? ¿y quién estará en el lugar de su santidad?  
+> <sup>4</sup> El limpio de manos, y puro de corazón: el que no ha elevado su alma á la vanidad, ni jurado con engaño.  
+> <sup>5</sup> El recibirá bendición de Jehová, y justicia del Dios de salud.  
+> <sup>6</sup> Tal es la generación de los que le buscan, de los que buscan tu rostro, oh Dios de Jacob. (Selah.)  
+> <sup>7</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
+> <sup>8</sup> ¿Quién es este Rey de gloria? Jehová el fuerte y valiente, Jehová el poderoso en batalla.  
+> <sup>9</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
+> <sup>10</sup> ¿Quién es este Rey de gloria? Jehová de los ejércitos, él es el Rey de la gloria. (Selah.)  
+
+**Hechos 14:17**
+
+> <sup>17</sup> Si bien no se dejó á sí mismo sin testimonio, haciendo bien, dándonos lluvias del cielo y tiempos fructíferos, hinchiendo de mantenimiento y de alegría nuestros corazones.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

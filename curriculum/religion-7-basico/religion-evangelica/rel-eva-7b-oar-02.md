@@ -45,9 +45,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -70,6 +70,58 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué cambió en Saulo y cómo lo explica él mismo?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La conversión de Saulo»; el docente narra Hechos 7:58-8:1; Hechos 9:1-19; Filipenses 3:3-14 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 7:58-8:1**
+
+*Capítulo 7*
+
+> <sup>58</sup> Y echándolo fuera de la ciudad, le apedreaban: y los testigos pusieron sus vestidos á los pies de un mancebo que se llamaba Saulo.  
+> <sup>59</sup> Y apedrearon á Esteban, invocando él y diciendo: Señor Jesús, recibe mi espíritu.  
+> <sup>60</sup> Y puesto de rodillas, clamó á gran voz: Señor, no les imputes este pecado. Y habiendo dicho esto, durmió.  
+*Capítulo 8*
+
+> <sup>1</sup> Y SAULO consentía en su muerte. Y en aquel día se hizo una grande persecución en la iglesia que estaba en Jerusalem; y todos fueron esparcidos por las tierras de Judea y de Samaria, salvo los apóstoles.  
+
+**Hechos 9:1-19**
+
+> <sup>1</sup> Y SAULO, respirando aún amenazas y muerte contra los discípulos del Señor, vino al príncipe de los sacerdotes,  
+> <sup>2</sup> Y demandó de él letras para Damasco á las sinagogas, para que si hallase algunos hombres ó mujeres de esta secta, los trajese presos á Jerusalem.  
+> <sup>3</sup> Y yendo por el camino, aconteció que llegando cerca de Damasco, súbitamente le cercó un resplandor de luz del cielo;  
+> <sup>4</sup> Y cayendo en tierra, oyó una voz que le decía: Saulo, Saulo, ¿por qué me persigues?  
+> <sup>5</sup> Y él dijo: ¿Quién eres, Señor? Y él dijo: Yo soy Jesús á quien tú persigues: dura cosa te es dar coces contra el aguijón.  
+> <sup>6</sup> El, temblando y temeroso, dijo: Señor, ¿qué quieres que haga? Y el Señor le dice: Levántate y entra en la ciudad, y se te dirá lo que te conviene hacer.  
+> <sup>7</sup> Y los hombres que iban con Saulo, se pararon atónitos, oyendo á la verdad la voz, mas no viendo á nadie.  
+> <sup>8</sup> Entonces Saulo se levantó de tierra, y abriendo los ojos, no veía á nadie: así que, llevándole por la mano, metiéronle en Damasco;  
+> <sup>9</sup> Donde estuvo tres días sin ver, y no comió, ni bebió.  
+> <sup>10</sup> Había entonces un discípulo en Damasco llamado Ananías, al cual el Señor dijo en visión: Ananías. Y él respondió: Heme aquí, Señor.  
+> <sup>11</sup> Y el Señor le dijo: Levántate, y ve á la calle que se llama la Derecha, y busca en casa de Judas á uno llamado Saulo, de Tarso: porque he aquí, él ora;  
+> <sup>12</sup> Y ha visto en visión un varón llamado Ananías, que entra y le pone la mano encima, para que reciba la vista.  
+> <sup>13</sup> Entonces Ananías respondió: Señor, he oído á muchos acerca de este hombre, cuántos males ha hecho á tus santos en Jerusalem:  
+> <sup>14</sup> Y aun aquí tiene facultad de los príncipes de los sacerdotes de prender á todos los que invocan tu nombre.  
+> <sup>15</sup> Y le dijo el Señor: Ve: porque instrumento escogido me es éste, para que lleve mi nombre en presencia de los Gentiles, y de reyes, y de los hijos de Israel:  
+> <sup>16</sup> Porque yo le mostraré cuánto le sea menester que padezca por mi nombre.  
+> <sup>17</sup> Ananías entonces fué, y entró en la casa, y poniéndole las manos encima, dijo: Saulo hermano, el Señor Jesús, que te apareció en el camino por donde venías, me ha enviado para que recibas la vista y seas lleno de Espíritu Santo.  
+> <sup>18</sup> Y luego le cayeron de los ojos como escamas, y recibió al punto la vista: y levantándose, fué bautizado.  
+> <sup>19</sup> Y como comió, fué confortado. Y estuvo Saulo por algunos días con los discípulos que estaban en Damasco.  
+
+**Filipenses 3:3-14**
+
+> <sup>3</sup> Porque nosotros somos la circuncisión, los que servimos en espíritu á Dios, y nos gloriamos en Cristo Jesús, no teniendo confianza en la carne.  
+> <sup>4</sup> Aunque yo tengo también de qué confiar en la carne. Si alguno parece que tiene de qué confiar en la carne, yo más:  
+> <sup>5</sup> Circuncidado al octavo día, del linaje de Israel, de la tribu de Benjamín, Hebreo de Hebreos; cuanto á la ley, Fariseo;  
+> <sup>6</sup> Cuanto al celo, perseguidor de la iglesia; cuanto á la justicia que es en la ley, irreprensible.  
+> <sup>7</sup> Pero las cosas que para mí eran ganancias, helas reputado pérdidas por amor de Cristo.  
+> <sup>8</sup> Y ciertamente, aun reputo todas las cosas pérdida por el eminente conocimiento de Cristo Jesús, mi Señor, por amor del cual lo he perdido todo, y téngolo por estiércol, para ganar á Cristo,  
+> <sup>9</sup> Y ser hallado en él, no teniendo mi justicia, que es por la ley, sino la que es por la fe de Cristo, la justicia que es de Dios por la fe;  
+> <sup>10</sup> A fin de conocerle, y la virtud de su resurrección, y la participación de sus padecimientos, en conformidad á su muerte,  
+> <sup>11</sup> Si en alguna manera llegase á la resurrección de los muertos.  
+> <sup>12</sup> No que ya haya alcanzado, ni que ya sea perfecto; sino que prosigo, por ver si alcanzo aquello para lo cual fuí también alcanzado de Cristo Jesús.  
+> <sup>13</sup> Hermanos, yo mismo no hago cuenta de haber lo ya alcanzado; pero una cosa hago: olvidando ciertamente lo que queda atrás, y extendiéndome á lo que está delante,  
+> <sup>14</sup> Prosigo al blanco, al premio de la soberana vocación de Dios en Cristo Jesús.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -274,6 +326,40 @@ Respuesta: Su propia explicación de lo que ahora considera valioso
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La preparación de Saulo para el ministerio»; el docente narra Hechos 9:20-31; Hechos 11:25-30; Hechos 13:1-3 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 9:20-31**
+
+> <sup>20</sup> Y luego en las sinagogas predicaba á Cristo, diciendo que éste era el Hijo de Dios.  
+> <sup>21</sup> Y todos los que le oían estaban atónitos, y decían: ¿No es éste el que asolaba en Jerusalem á los que invocaban este nombre, y á eso vino acá, para llevarlos presos á los príncipes de los sacerdotes?  
+> <sup>22</sup> Empero Saulo mucho más se esforzaba, y confundía á los Judíos que moraban en Damasco, afirmando que éste es el Cristo.  
+> <sup>23</sup> Y como pasaron muchos días, los Judíos hicieron entre sí consejo de matarle;  
+> <sup>24</sup> Mas las asechanzas de ellos fueron entendidas de Saulo. Y ellos guardaban las puertas de día y de noche para matarle.  
+> <sup>25</sup> Entonces los discípulos, tomándole de noche, le bajaron por el muro en una espuerta.  
+> <sup>26</sup> Y como vino á Jerusalem, tentaba de juntarse con los discípulos; mas todos tenían miedo de él, no creyendo que era discípulo.  
+> <sup>27</sup> Entonces Bernabé, tomándole, lo trajo á los apóstoles, y contóles cómo había visto al Señor en el camino, y que le había hablado, y cómo en Damasco había hablado confiadamente en el nombre de Jesús.  
+> <sup>28</sup> Y entraba y salía con ellos en Jerusalem;  
+> <sup>29</sup> Y hablaba confiadamente en el nombre del Señor: y disputaba con los Griegos; mas ellos procuraban matarle.  
+> <sup>30</sup> Lo cual, como los hermanos entendieron, le acompañaron hasta Cesarea, y le enviaron á Tarso.  
+> <sup>31</sup> Las iglesias entonces tenían paz por toda Judea y Galilea y Samaria, y eran edificadas, andando en el temor del Señor; y con consuelo del Espíritu Santo eran multiplicadas.  
+
+**Hechos 11:25-30**
+
+> <sup>25</sup> Después partió Bernabé á Tarso á buscar á Saulo; y hallado, le trajo á Antioquía.  
+> <sup>26</sup> Y conversaron todo un año allí con la iglesia, y enseñaron á mucha gente; y los discípulos fueron llamados Cristianos primeramente en Antioquía.  
+> <sup>27</sup> Y en aquellos días descendieron de Jerusalem profetas á Antioquía.  
+> <sup>28</sup> Y levantándose uno de ellos, llamado Agabo, daba á entender por Espíritu, que había de haber una grande hambre en toda la tierra habitada: la cual hubo en tiempo de Claudio.  
+> <sup>29</sup> Entonces los discípulos, cada uno conforme á lo que tenía, determinaron enviar subsidio á los hermanos que habitaban en Judea:  
+> <sup>30</sup> Lo cual asimismo hicieron, enviándolo á los ancianos por mano de Bernabé y de Saulo.  
+
+**Hechos 13:1-3**
+
+> <sup>1</sup> HABÍA entonces en la iglesia que estaba en Antioquía, profetas y doctores: Bernabé, y Simón el que se llamaba Niger, y Lucio Cireneo, y Manahén, que había sido criado con Herodes el tetrarca, y Saulo.  
+> <sup>2</sup> Ministrando pues éstos al Señor, y ayunando, dijo el Espíritu Santo: Apartadme á Bernabé y á Saulo para la obra para la cual los he llamado.  
+> <sup>3</sup> Entonces habiendo ayunado y orado, y puesto las manos encima de ellos, despidiéronlos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -476,6 +562,96 @@ Respuesta: Damasco, Tarso, Antioquía
 | Cierre | 10 min | Ticket: responde «¿Qué características tuvo el primer viaje y qué hicieron al regresar?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El primer viaje misionero»; el docente narra Hechos 13:2-14:28 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 13:2-14:28**
+
+*Capítulo 13*
+
+> <sup>2</sup> Ministrando pues éstos al Señor, y ayunando, dijo el Espíritu Santo: Apartadme á Bernabé y á Saulo para la obra para la cual los he llamado.  
+> <sup>3</sup> Entonces habiendo ayunado y orado, y puesto las manos encima de ellos, despidiéronlos.  
+> <sup>4</sup> Y ellos, enviados así por el Espíritu Santo, descendieron á Seleucia; y de allí navegaron á Cipro.  
+> <sup>5</sup> Y llegados á Salamina, anunciaban la palabra de Dios en las sinagogas de los Judíos: y tenían también á Juan en el ministerio.  
+> <sup>6</sup> Y habiendo atravesado toda la isla hasta Papho, hallaron un hombre mago, falso profeta, Judío, llamado Barjesús;  
+> <sup>7</sup> El cual estaba con el procónsul Sergio Paulo, varón prudente. Este, llamando á Bernabé y á Saulo, deseaba oir la palabra de Dios.  
+> <sup>8</sup> Mas les resistía Elimas el encantador (que así se interpreta su nombre), procurando apartar de la fe al procónsul.  
+> <sup>9</sup> Entonces Saulo, que también es Pablo, lleno del Espíritu Santo, poniendo en él los ojos,  
+> <sup>10</sup> Dijo: Oh, lleno de todo engaño y de toda maldad, hijo del diablo, enemigo de toda justicia, ¿no cesarás de trastornar los caminos rectos del Señor?  
+> <sup>11</sup> Ahora pues, he aquí la mano del Señor es contra ti, y serás ciego, que no veas el sol por tiempo. Y luego cayeron en él obscuridad y tinieblas; y andando alrededor, buscaba quién le condujese por la mano.  
+> <sup>12</sup> Entonces el procónsul, viendo lo que había sido hecho, creyó, maravillado de la doctrina del Señor.  
+> <sup>13</sup> Y partidos de Papho, Pablo y sus compañeros arribaron á Perge de Pamphylia: entonces Juan, apartándose de ellos, se volvió á Jerusalem.  
+> <sup>14</sup> Y ellos pasando de Perge, llegaron á Antioquía de Pisidia, y entrando en la sinagoga un día de sábado, sentáronse.  
+> <sup>15</sup> Y después de la lectura de la ley y de los profetas, los príncipes de la sinagoga enviaron á ellos, diciendo: Varones hermanos, si tenéis alguna palabra de exhortación para el pueblo, hablad.  
+> <sup>16</sup> Entonces Pablo, levantándose, hecha señal de silencio con la mano, dice: Varones Israelitas, y los que teméis á Dios, oid:  
+> <sup>17</sup> El Dios del pueblo de Israel escogió á nuestros padres, y ensalzó al pueblo, siendo ellos extranjeros en la tierra de Egipto, y con brazo levantado los sacó de ella.  
+> <sup>18</sup> Y por tiempo como de cuarenta años soportó sus costumbres en el desierto;  
+> <sup>19</sup> Y destruyendo siete naciones en la tierra de Canaán, les repartió por suerte la tierra de ellas.  
+> <sup>20</sup> Y después, como por cuatrocientos y cincuenta años, dió les jueces hasta el profeta Samuel.  
+> <sup>21</sup> Y entonces demandaron rey; y les dió Dios á Saúl, hijo de Cis, varón de la tribu de Benjamín, por cuarenta años.  
+> <sup>22</sup> Y quitado aquél, levantóles por rey á David, al que dió también testimonio, diciendo: He hallado á David, hijo de Jessé, varón conforme á mi corazón, el cual hará todo lo que yo quiero.  
+> <sup>23</sup> De la simiente de éste, Dios, conforme á la promesa, levantó á Jesús por Salvador á Israel;  
+> <sup>24</sup> Predicando Juan delante de la faz de su venida el bautismo de arrepentimiento á todo el pueblo de Israel.  
+> <sup>25</sup> Mas como Juan cumpliese su carrera, dijo: ¿Quién pensáis que soy? No soy yo él; mas he aquí, viene tras mí uno, cuyo calzado de los pies no soy digno de desatar.  
+> <sup>26</sup> Varones hermanos, hijos del linaje de Abraham, y los que entre vosotros temen á Dios, á vosotros es enviada la palabra de esta salud.  
+> <sup>27</sup> Porque los que habitaban en Jerusalem, y sus príncipes, no conociendo á éste, y las voces de los profetas que se leen todos los sábados, condenándo le, las cumplieron.  
+> <sup>28</sup> Y sin hallar en él causa de muerte, pidieron á Pilato que le matasen.  
+> <sup>29</sup> Y habiendo cumplido todas las cosas que de él estaban escritas, quitándolo del madero, lo pusieron en el sepulcro.  
+> <sup>30</sup> Mas Dios le levantó de los muertos.  
+> <sup>31</sup> Y él fué visto por muchos días de los que habían subido juntamente con él de Galilea á Jerusalem, los cuales son sus testigos al pueblo.  
+> <sup>32</sup> Y nosotros también os anunciamos el evangelio de aquella promesa que fué hecha á los padres,  
+> <sup>33</sup> La cual Dios ha cumplido á los hijos de ellos, á nosotros, resucitando á Jesús: como también en el salmo segundo está escrito: Mi hijo eres tú, yo te he engendrado hoy.  
+> <sup>34</sup> Y que le levantó de los muertos para nunca más volver á corrupción, así lo dijo: Os daré las misericordias fieles de David.  
+> <sup>35</sup> Por eso dice también en otro lugar: No permitirás que tu Santo vea corrupción.  
+> <sup>36</sup> Porque á la verdad David, habiendo servido en su edad á la voluntad de Dios, durmió, y fué juntado con sus padres, y vió corrupción:  
+> <sup>37</sup> Mas aquel que Dios levantó, no vió corrupción.  
+> <sup>38</sup> Séaos pues notorio, varones hermanos, que por éste os es anunciada remisión de pecados;  
+> <sup>39</sup> Y de todo lo que por la ley de Moisés no pudisteis ser justificados, en éste es justificado todo aquel que creyere.  
+> <sup>40</sup> Mirad, pues, que no venga sobre vosotros lo que está dicho en los profetas;  
+> <sup>41</sup> Mirad, oh menospreciadores, y entonteceos, y desvaneceos; porque yo obro una obra en vuestros días, obra que no creeréis, si alguien os la contare.  
+> <sup>42</sup> Y saliendo ellos de la sinagoga de los Judíos, los Gentiles les rogaron que el sábado siguiente les hablasen estas palabras.  
+> <sup>43</sup> Y despedida la congregación, muchos de los Judíos y de los religiosos prosélitos siguieron á Pablo y á Bernabé; los cuales hablándoles, les persuadían que permaneciesen en la gracia de Dios.  
+> <sup>44</sup> Y el sábado siguiente se juntó casi toda la ciudad á oir la palabra de Dios.  
+> <sup>45</sup> Mas los Judíos, visto el gentío, llenáronse de celo, y se oponían á lo que Pablo decía, contradiciendo y blasfemando.  
+> <sup>46</sup> Entonces Pablo y Bernabé, usando de libertad, dijeron: A vosotros á la verdad era menester que se os hablase la palabra de Dios; mas pues que la desecháis, y os juzgáis indignos de la vida eterna, he aquí, nos volvemos á los Gentiles.  
+> <sup>47</sup> Porque así nos ha mandado el Señor, diciendo: Te he puesto para luz de los Gentiles, para que seas salud hasta lo postrero de la tierra.  
+> <sup>48</sup> Y los Gentiles oyendo esto, fueron gozosos, y glorificaban la palabra del Señor: y creyeron todos los que estaban ordenados para vida eterna.  
+> <sup>49</sup> Y la palabra del Señor era sembrada por toda aquella provincia.  
+> <sup>50</sup> Mas los Judíos concitaron mujeres pías y honestas, y á los principales de la ciudad, y levantaron persecución contra Pablo y Bernabé, y los echaron de sus términos.  
+> <sup>51</sup> Ellos entonces sacudiendo en ellos el polvo de sus pies, vinieron á Iconio.  
+> <sup>52</sup> Y los discípulos estaban llenos de gozo, y del Espíritu Santo.  
+*Capítulo 14*
+
+> <sup>1</sup> Y ACONTECIÓ en Iconio, que entrados juntamente en la sinagoga de los Judíos, hablaron de tal manera, que creyó una grande multitud de Judíos, y asimismo de Griegos.  
+> <sup>2</sup> Mas los Judíos que fueron incrédulos, incitaron y corrompieron los ánimos de los Gentiles contra los hermanos.  
+> <sup>3</sup> Con todo eso se detuvieron allí mucho tiempo, confiados en el Señor, el cual daba testimonio á la palabra de su gracia, dando que señales y milagros fuesen hechos por las manos de ellos.  
+> <sup>4</sup> Mas el vulgo de la ciudad estaba dividido; y unos eran con los Judíos, y otros con los apóstoles.  
+> <sup>5</sup> Y haciendo ímpetu los Judíos y los Gentiles juntamente con sus príncipes, para afrentarlos y apedrearlos,  
+> <sup>6</sup> Habiéndolo entendido, huyeron á Listra y Derbe, ciudades de Licaonia, y por toda la tierra alrededor.  
+> <sup>7</sup> Y allí predicaban el evangelio.  
+> <sup>8</sup> Y un hombre de Listra, impotente de los pies, estaba sentado, cojo desde el vientre de su madre, que jamás había andado.  
+> <sup>9</sup> Este oyó hablar á Pablo; el cual, como puso los ojos en él, y vió que tenía fe para ser sano,  
+> <sup>10</sup> Dijo á gran voz: Levántate derecho sobre tus pies. Y saltó, y anduvo.  
+> <sup>11</sup> Entonces las gentes, visto lo que Pablo había hecho, alzaron la voz, diciendo en lengua licaónica: Dioses semejantes á hombres han descendido á nosotros.  
+> <sup>12</sup> Y á Bernabé llamaban Júpiter, y á Pablo, Mercurio, porque era el que llevaba la palabra.  
+> <sup>13</sup> Y el sacerdote de Júpiter, que estaba delante de la ciudad de ellos, trayendo toros y guirnaldas delante de las puertas, quería con el pueblo sacrificar.  
+> <sup>14</sup> Y como lo oyeron los apóstoles Bernabé y Pablo, rotas sus ropas, se lanzaron al gentío, dando voces,  
+> <sup>15</sup> Y diciendo: Varones, ¿por qué hacéis esto? Nosotros también somos hombres semejantes á vosotros, que os anunciamos que de estas vanidades os convirtáis al Dios vivo, que hizo el cielo y la tierra, y la mar, y todo lo que está en ellos:  
+> <sup>16</sup> El cual en las edades pasadas ha dejado á todas las gentes andar en sus caminos;  
+> <sup>17</sup> Si bien no se dejó á sí mismo sin testimonio, haciendo bien, dándonos lluvias del cielo y tiempos fructíferos, hinchiendo de mantenimiento y de alegría nuestros corazones.  
+> <sup>18</sup> Y diciendo estas cosas, apenas apaciguaron el pueblo, para que no les ofreciesen sacrificio.  
+> <sup>19</sup> Entonces sobrevinieron unos Judíos de Antioquía y de Iconio, que persuadieron á la multitud, y habiendo apedreado á Pablo, le sacaron fuera de la ciudad, pensando que estaba muerto.  
+> <sup>20</sup> Mas rodeándole los discípulos, se levantó y entró en la ciudad; y un día después, partió con Bernabé á Derbe.  
+> <sup>21</sup> Y como hubieron anunciado el evangelio á aquella ciudad, y enseñado á muchos, volvieron á Listra, y á Iconio, y á Antioquía,  
+> <sup>22</sup> Confirmando los ánimos de los discípulos, exhortándoles á que permaneciesen en la fe, y que es menester que por muchas tribulaciones entremos en el reino de Dios.  
+> <sup>23</sup> Y habiéndoles constituído ancianos en cada una de las iglesias, y habiendo orado con ayunos, los encomendaron al Señor en el cual habían creído.  
+> <sup>24</sup> Y pasando por Pisidia vinieron á Pamphylia.  
+> <sup>25</sup> Y habiendo predicado la palabra en Perge, descendieron á Atalia;  
+> <sup>26</sup> Y de allí navegaron á Antioquía, donde habían sido encomendados á la gracia de Dios para la obra que habían acabado.  
+> <sup>27</sup> Y habiendo llegado, y reunido la iglesia, relataron cuán grandes cosas había Dios hecho con ellos, y cómo había abierto á los Gentiles la puerta de la fe.  
+> <sup>28</sup> Y se quedaron allí mucho tiempo con los discípulos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -680,6 +856,242 @@ Respuesta: Para fortalecer y organizar a las nuevas comunidades
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El segundo y el tercer viaje misionero»; el docente narra Hechos 15:36-18:22; Hechos 17:10-13; Hechos 18:23-21:17 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 15:36-18:22**
+
+*Capítulo 15*
+
+> <sup>36</sup> Y después de algunos días, Pablo dijo á Bernabé: Volvamos á visitar á los hermanos por todas las ciudades en las cuales hemos anunciado la palabra del Señor, cómo están.  
+> <sup>37</sup> Y Bernabé quería que tomasen consigo á Juan, el que tenía por sobrenombre Marcos;  
+> <sup>38</sup> Mas á Pablo no le parecía bien llevar consigo al que se había apartado de ellos desde Pamphylia, y no había ido con ellos á la obra.  
+> <sup>39</sup> Y hubo tal contención entre ellos, que se apartaron el uno del otro; y Bernabé tomando á Marcos, navegó á Cipro.  
+> <sup>40</sup> Y Pablo escogiendo á Silas, partió encomendado de los hermanos á la gracia del Señor.  
+> <sup>41</sup> Y anduvo la Siria y la Cilicia, confirmando á las iglesias.  
+*Capítulo 16*
+
+> <sup>1</sup> DESPUÉS llegó á Derbe, y á Listra: y he aquí, estaba allí un discípulo llamado Timoteo, hijo de una mujer Judía fiel, mas de padre Griego.  
+> <sup>2</sup> De éste daban buen testimonio los hermanos que estaban en Listra y en Iconio.  
+> <sup>3</sup> Este quiso Pablo que fuese con él; y tomándole, le circuncidó por causa de los Judíos que estaban en aquellos lugares; porque todos sabían que su padre era Griego.  
+> <sup>4</sup> Y como pasaban por las ciudades, les daban que guardasen los decretos que habían sido determinados por los apóstoles y los ancianos que estaban en Jerusalem.  
+> <sup>5</sup> Así que, las iglesias eran confirmadas en fe, y eran aumentadas en número cada día.  
+> <sup>6</sup> Y pasando á Phrygia y la provincia de Galacia, les fué prohibido por el Espíritu Santo hablar la palabra en Asia.  
+> <sup>7</sup> Y como vinieron á Misia, tentaron de ir á Bithynia; mas el Espíritu no les dejó.  
+> <sup>8</sup> Y pasando á Misia, descendieron á Troas.  
+> <sup>9</sup> Y fué mostrada á Pablo de noche una visión: Un varón Macedonio se puso delante, rogándole, y diciendo: Pasa á Macedonia, y ayúdanos.  
+> <sup>10</sup> Y como vió la visión, luego procuramos partir á Macedonia, dando por cierto que Dios nos llamaba para que les anunciásemos el evangelio.  
+> <sup>11</sup> Partidos pues de Troas, vinimos camino derecho á Samotracia, y el día siguiente á Neápolis;  
+> <sup>12</sup> Y de allí á Filipos, que es la primera ciudad de la parte de Macedonia, y una colonia; y estuvimos en aquella ciudad algunos días.  
+> <sup>13</sup> Y un día de sábado salimos de la puerta junto al río, donde solía ser la oración; y sentándonos, hablamos á las mujeres que se habían juntado.  
+> <sup>14</sup> Entonces una mujer llamada Lidia, que vendía púrpura en la ciudad de Tiatira, temerosa de Dios, estaba oyendo; el corazón de la cual abrió el Señor para que estuviese atenta á lo que Pablo decía.  
+> <sup>15</sup> Y cuando fué bautizada, y su familia, nos rogó, diciendo: Si habéis juzgado que yo sea fiel al Señor, entrad en mi casa, y posad: y constriñónos.  
+> <sup>16</sup> Y aconteció, que yendo nosotros á la oración, una muchacha que tenía espíritu pitónico, nos salió al encuentro, la cual daba grande ganancia á sus amos adivinando.  
+> <sup>17</sup> Esta, siguiendo á Pablo y á nosotros, daba voces, diciendo: Estos hombres son siervos del Dios Alto, los cuales os anuncian el camino de salud.  
+> <sup>18</sup> Y esto hacía por muchos días; mas desagradando á Pablo, se volvió y dijo al espíritu: Te mando en el nombre de Jesucristo, que salgas de ella. Y salió en la misma hora.  
+> <sup>19</sup> Y viendo sus amos que había salido la esperanza de su ganancia, prendieron á Pablo y á Silas, y los trajeron al foro, al magistrado;  
+> <sup>20</sup> Y presentándolos á los magistrados, dijeron: Estos hombres, siendo Judíos, alborotan nuestra ciudad,  
+> <sup>21</sup> Y predican ritos, los cuales no nos es lícito recibir ni hacer, pues somos Romanos.  
+> <sup>22</sup> Y agolpóse el pueblo contra ellos: y los magistrados rompiéndoles sus ropas, les mandaron azotar con varas.  
+> <sup>23</sup> Y después que los hubieron herido de muchos azotes, los echaron en la cárcel, mandando al carcelero que los guardase con diligencia:  
+> <sup>24</sup> El cual, recibido este mandamiento, los metió en la cárcel de más adentro; y les apretó los pies en el cepo.  
+> <sup>25</sup> Mas á media noche, orando Pablo y Silas, cantaban himnos á Dios: y los que estaban presos los oían.  
+> <sup>26</sup> Entonces fué hecho de repente un gran terremoto, de tal manera que los cimientos de la cárcel se movían; y luego todas las puertas se abrieron, y las prisiones de todos se soltaron.  
+> <sup>27</sup> Y despertado el carcelero, como vió abiertas las puertas de la cárcel, sacando la espada se quería matar, pensando que los presos se habían huído.  
+> <sup>28</sup> Mas Pablo clamó á gran voz, diciendo: No te hagas ningún mal; que todos estamos aquí.  
+> <sup>29</sup> El entonces pidiendo luz, entró dentro, y temblando, derribóse á los pies de Pablo y de Silas;  
+> <sup>30</sup> Y sacándolos fuera, les dice: Señores, ¿qué es menester que yo haga para ser salvo?  
+> <sup>31</sup> Y ellos dijeron: Cree en el Señor Jesucristo, y serás salvo tú, y tu casa.  
+> <sup>32</sup> Y le hablaron la palabra del Señor, y á todos los que estaban en su casa.  
+> <sup>33</sup> Y tomándolos en aquella misma hora de la noche, les lavó los azotes; y se bautizó luego él, y todos los suyos.  
+> <sup>34</sup> Y llevándolos á su casa, les puso la mesa: y se gozó de que con toda su casa había creído á Dios.  
+> <sup>35</sup> Y como fué de día, los magistrados enviaron los alguaciles, diciendo: Deja ir á aquellos hombres.  
+> <sup>36</sup> Y el carcelero hizo saber estas palabras á Pablo: Los magistrados han enviado á decir que seáis sueltos: así que ahora salid, é id en paz.  
+> <sup>37</sup> Entonces Pablo les dijo: Azotados públicamente sin ser condenados, siendo hombres Romanos, nos echaron en la cárcel; y ¿ahora nos echan encubiertamente? No, de cierto, sino vengan ellos y sáquennos.  
+> <sup>38</sup> Y los alguaciles volvieron á decir á los magistrados estas palabras: y tuvieron miedo, oído que eran Romanos.  
+> <sup>39</sup> Y viniendo, les rogaron; y sacándolos, les pidieron que se saliesen de la ciudad.  
+> <sup>40</sup> Entonces salidos de la cárcel, entraron en casa de Lidia; y habiendo visto á los hermanos, los consolaron, y se salieron.  
+*Capítulo 17*
+
+> <sup>1</sup> Y PASANDO por Amphípolis y Apolonia, llegaron á Tesalónica, donde estaba la sinagoga de los Judíos.  
+> <sup>2</sup> Y Pablo, como acostumbraba, entró á ellos, y por tres sábados disputó con ellos de las Escrituras,  
+> <sup>3</sup> Declarando y proponiendo, que convenía que el Cristo padeciese, y resucitase de los muertos; y que Jesús, el cual yo os anuncio, decía él, éste era el Cristo.  
+> <sup>4</sup> Y algunos de ellos creyeron, y se juntaron con Pablo y con Silas; y de los Griegos religiosos grande multitud, y mujeres nobles no pocas.  
+> <sup>5</sup> Entonces los Judíos que eran incrédulos, teniendo celos, tomaron consigo á algunos ociosos, malos hombres, y juntando compañía, alborotaron la ciudad; y acometiendo á la casa de Jasón, procuraban sacarlos al pueblo.  
+> <sup>6</sup> Mas no hallándolos, trajeron á Jasón y á algunos hermanos á los gobernadores de la ciudad, dando voces: Estos que alborotan el mundo, también han venido acá;  
+> <sup>7</sup> A los cuales Jasón ha recibido; y todos estos hacen contra los decretos de César, diciendo que hay otro rey, Jesús.  
+> <sup>8</sup> Y alborotaron al pueblo y á los gobernadores de la ciudad, oyendo estas cosas.  
+> <sup>9</sup> Mas recibida satisfacción de Jasón y de los demás, los soltaron.  
+> <sup>10</sup> Entonces los hermanos, luego de noche, enviaron á Pablo y á Silas á Berea; los cuales habiendo llegado, entraron en la sinagoga de los Judíos.  
+> <sup>11</sup> Y fueron éstos más nobles que los que estaban en Tesalónica, pues recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras, si estas cosas eran así.  
+> <sup>12</sup> Así que creyeron muchos de ellos; y mujeres Griegas de distinción, y no pocos hombres.  
+> <sup>13</sup> Mas como entendieron los Judíos de Tesalónica que también en Berea era anunciada la palabra de Dios por Pablo, fueron, y también allí tumultuaron al pueblo.  
+> <sup>14</sup> Empero luego los hermanos enviaron á Pablo que fuese como á la mar; y Silas y Timoteo se quedaron allí.  
+> <sup>15</sup> Y los que habían tomado á cargo á Pablo, le llevaron hasta Atenas; y tomando encargo para Silas y Timoteo, que viniesen á él lo más presto que pudiesen, partieron.  
+> <sup>16</sup> Y esperándolos Pablo en Atenas, su espíritu se deshacía en él viendo la ciudad dada á idolatría.  
+> <sup>17</sup> Así que, disputaba en la sinagoga con los Judíos y religiosos; y en la plaza cada día con los que le ocurrían.  
+> <sup>18</sup> Y algunos filósofos de los Epicúreos y de los Estóicos, disputaban con él; y unos decían: ¿Qué quiere decir este palabrero? Y otros: Parece que es predicador de nuevos dioses: porque les predicaba á Jesús y la resurrección.  
+> <sup>19</sup> Y tomándole, le trajeron al Areópago, diciendo: ¿Podremos saber qué sea esta nueva doctrina que dices?  
+> <sup>20</sup> Porque pones en nuestros oídos unas nuevas cosas: queremos pues saber qué quiere ser esto.  
+> <sup>21</sup> (Entonces todos los Atenienses y los huéspedes extranjeros, en ninguna otra cosa entendían, sino ó en decir ó en oir alguna cosa nueva.)  
+> <sup>22</sup> Estando pues Pablo en medio del Areópago, dijo: Varones Atenienses, en todo os veo como más supersticiosos;  
+> <sup>23</sup> Porque pasando y mirando vuestros santuarios, hallé también un altar en el cual estaba esta inscripción: AL DIOS NO CONOCIDO. Aquél pues, que vosotros honráis sin conocerle, á éste os anuncio yo.  
+> <sup>24</sup> El Dios que hizo el mundo y todas las cosas que en él hay, éste, como sea Señor del cielo y de la tierra, no habita en templos hechos de manos,  
+> <sup>25</sup> Ni es honrado con manos de hombres, necesitado de algo; pues él da á todos vida, y respiración, y todas las cosas;  
+> <sup>26</sup> Y de una sangre ha hecho todo el linaje de los hombres, para que habitasen sobre toda la faz de la tierra; y les ha prefijado el orden de los tiempos, y los términos de la habitación de ellos;  
+> <sup>27</sup> Para que buscasen á Dios, si en alguna manera, palpando, le hallen; aunque cierto no está lejos de cada uno de nosotros:  
+> <sup>28</sup> Porque en él vivimos, y nos movemos, y somos; como también algunos de vuestros poetas dijeron: Porque linaje de éste somos también.  
+> <sup>29</sup> Siendo pues linaje de Dios, no hemos de estimar la Divinidad ser semejante á oro, ó á plata, ó á piedra, escultura de artificio ó de imaginación de hombres.  
+> <sup>30</sup> Empero Dios, habiendo disimulado los tiempos de esta ignorancia, ahora denuncia á todos los hombres en todos los lugares que se arrepientan:  
+> <sup>31</sup> Por cuanto ha establecido un día, en el cual ha de juzgar al mundo con justicia, por aquel varón al cual determinó; dando fe á todos con haberle levantado de los muertos.  
+> <sup>32</sup> Y así como oyeron de la resurrección de los muertos, unos se burlaban, y otros decían: Te oiremos acerca de esto otra vez.  
+> <sup>33</sup> Y así Pablo se salió de en medio de ellos.  
+> <sup>34</sup> Mas algunos creyeron, juntándose con él; entre los cuales también fué Dionisio el del Areópago, y una mujer llamada Dámaris, y otros con ellos.  
+*Capítulo 18*
+
+> <sup>1</sup> PASADAS estas cosas, Pablo partió de Atenas, y vino á Corinto.  
+> <sup>2</sup> Y hallando á un Judío llamado Aquila, natural del Ponto, que hacía poco que había venido de Italia, y á Priscila su mujer, (porque Claudio había mandado que todos los Judíos saliesen de Roma) se vino á ellos;  
+> <sup>3</sup> Y porque era de su oficio, posó con ellos, y trabajaba; porque el oficio de ellos era hacer tiendas.  
+> <sup>4</sup> Y disputaba en la sinagoga todos los sábados, y persuadía á Judíos y á Griegos.  
+> <sup>5</sup> Y cuando Silas y Timoteo vinieron de Macedonia, Pablo estaba constreñido por la palabra, testificando á los Judíos que Jesús era el Cristo.  
+> <sup>6</sup> Mas contradiciendo y blasfemando ellos, les dijo, sacudiendo sus vestidos: Vuestra sangre sea sobre vuestra cabeza; yo, limpio; desde ahora me iré á los Gentiles.  
+> <sup>7</sup> Y partiendo de allí, entró en casa de uno llamado Justo, temeroso de Dios, la casa del cual estaba junto á la sinagoga.  
+> <sup>8</sup> Y Crispo, el prepósito de la sinagoga, creyó al Señor con toda su casa: y muchos de los Corintios oyendo creían, y eran bautizados.  
+> <sup>9</sup> Entonces el Señor dijo de noche en visión á Pablo: No temas, sino habla, y no calles:  
+> <sup>10</sup> Porque yo estoy contigo, y ninguno te podrá hacer mal; porque yo tengo mucho pueblo en esta ciudad.  
+> <sup>11</sup> Y se detuvo allí un año y seis meses, enseñándoles la palabra de Dios.  
+> <sup>12</sup> Y siendo Galión procónsul de Acaya, los Judíos se levantaron de común acuerdo contra Pablo, y le llevaron al tribunal,  
+> <sup>13</sup> Diciendo: Que éste persuade á los hombres á honrar á Dios contra la ley.  
+> <sup>14</sup> Y comenzando Pablo á abrir la boca, Galión dijo á los Judíos: Si fuera algún agravio ó algún crimen enorme, oh Judíos, conforme á derecho yo os tolerara:  
+> <sup>15</sup> Mas si son cuestiones de palabras, y de nombres, y de vuestra ley, vedlo vosotros; porque yo no quiero ser juez de estas cosas.  
+> <sup>16</sup> Y los echó del tribunal.  
+> <sup>17</sup> Entonces todos los Griegos tomando á Sóstenes, prepósito de la sinagoga, le herían delante del tribunal: y á Galión nada se le daba de ello.  
+> <sup>18</sup> Mas Pablo habiéndose detenido aún allí muchos días, después se despidió de los hermanos, y navegó á Siria, y con él Priscila y Aquila, habiéndose trasquilado la cabeza en Cencreas, porque tenía voto.  
+> <sup>19</sup> Y llegó á Efeso, y los dejó allí: y él entrando en la sinagoga, disputó con los Judíos,  
+> <sup>20</sup> Los cuales le rogaban que se quedase con ellos por más tiempo; mas no accedió,  
+> <sup>21</sup> Sino que se despidió de ellos, diciendo: Es menester que en todo caso tenga la fiesta que viene, en Jerusalem; mas otra vez volveré á vosotros, queriendo Dios. Y partió de Efeso.  
+> <sup>22</sup> Y habiendo arribado á Cesarea subió á Jerusalem; y después de saludar á la iglesia, descendió á Antioquía.  
+
+**Hechos 17:10-13**
+
+> <sup>10</sup> Entonces los hermanos, luego de noche, enviaron á Pablo y á Silas á Berea; los cuales habiendo llegado, entraron en la sinagoga de los Judíos.  
+> <sup>11</sup> Y fueron éstos más nobles que los que estaban en Tesalónica, pues recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras, si estas cosas eran así.  
+> <sup>12</sup> Así que creyeron muchos de ellos; y mujeres Griegas de distinción, y no pocos hombres.  
+> <sup>13</sup> Mas como entendieron los Judíos de Tesalónica que también en Berea era anunciada la palabra de Dios por Pablo, fueron, y también allí tumultuaron al pueblo.  
+
+**Hechos 18:23-21:17**
+
+*Capítulo 18*
+
+> <sup>23</sup> Y habiendo estado allí algún tiempo, partió, andando por orden la provincia de Galacia, y la Phrygia, confirmando á todos los discípulos.  
+> <sup>24</sup> Llegó entonces á Efeso un Judío, llamado Apolos, natural de Alejandría, varón elocuente, poderoso en las Escrituras.  
+> <sup>25</sup> Este era instruído en el camino del Señor; y ferviente de espíritu, hablaba y enseñaba diligentemente las cosas que son del Señor, enseñando solamente en el bautismo de Juan.  
+> <sup>26</sup> Y comenzó á hablar confiadamente en la sinagoga: al cual como oyeron Priscila y Aquila, le tomaron, y le declararon más particularmente el camino de Dios.  
+> <sup>27</sup> Y queriendo él pasar á Acaya, los hermanos exhortados, escribieron á los discípulos que le recibiesen; y venido él, aprovechó mucho por la gracia á los que habían creído:  
+> <sup>28</sup> Porque con gran vehemencia convencía públicamente á los Judíos, mostrando por las Escrituras que Jesús era el Cristo.  
+*Capítulo 19*
+
+> <sup>1</sup> Y ACONTECIÓ que entre tanto que Apolos estaba en Corinto, Pablo, andadas las regiones superiores, vino á Efeso, y hallando ciertos discípulos,  
+> <sup>2</sup> Díjoles: ¿Habéis recibido el Espíritu Santo después que creísteis? Y ellos le dijeron: Antes ni aun hemos oído si hay Espíritu Santo.  
+> <sup>3</sup> Entonces dijo: ¿En qué pues sois bautizados? Y ellos dijeron: En el bautismo de Juan.  
+> <sup>4</sup> Y dijo Pablo: Juan bautizó con bautismo de arrepentimiento, diciendo al pueblo que creyesen en el que había de venir después de él, es á saber, en Jesús el Cristo.  
+> <sup>5</sup> Oído que hubieron esto, fueron bautizados en el nombre del Señor Jesús.  
+> <sup>6</sup> Y habiéndoles impuesto Pablo las manos, vino sobre ellos el Espíritu Santo; y hablaban en lenguas, y profetizaban.  
+> <sup>7</sup> Y eran en todos como unos doce hombres.  
+> <sup>8</sup> Y entrando él dentro de la sinagoga, hablaba libremente por espacio de tres meses, disputando y persuadiendo del reino de Dios.  
+> <sup>9</sup> Mas endureciéndose algunos y no creyendo, maldiciendo el Camino delante de la multitud, apartándose Pablo de ellos separó á los discípulos, disputando cada día en la escuela de un cierto Tyranno.  
+> <sup>10</sup> Y esto fué por espacio de dos años; de manera que todos los que habitaban en Asia, Judíos y Griegos, oyeron la palabra del Señor Jesús.  
+> <sup>11</sup> Y hacía Dios singulares maravillas por manos de Pablo:  
+> <sup>12</sup> De tal manera que aun se llevaban sobre los enfermos los sudarios y los pañuelos de su cuerpo, y las enfermedades se iban de ellos, y los malos espíritus salían de ellos.  
+> <sup>13</sup> Y algunos de los Judíos, exorcistas vagabundos, tentaron á invocar el nombre del Señor Jesús sobre los que tenían espíritus malos, diciendo: Os conjuro por Jesús, el que Pablo predica.  
+> <sup>14</sup> Y había siete hijos de un tal Sceva, Judío, príncipe de los sacerdotes, que hacían esto.  
+> <sup>15</sup> Y respondiendo el espíritu malo, dijo: A Jesús conozco, y sé quién es Pablo: mas vosotros ¿quiénes sois?  
+> <sup>16</sup> Y el hombre en quien estaba el espíritu malo, saltando en ellos, y enseñoreándose de ellos, pudo más que ellos, de tal manera que huyeron de aquella casa desnudos y heridos.  
+> <sup>17</sup> Y esto fué notorio á todos, así Judíos como Griegos, los que habitaban en Efeso: y cayó temor sobre todos ellos, y era ensalzado el nombre del Señor Jesús.  
+> <sup>18</sup> Y muchos de los que habían creído, venían, confesando y dando cuenta de sus hechos.  
+> <sup>19</sup> Asimismo muchos de los que habían practicado vanas artes, trajeron los libros, y los quemaron delante de todos; y echada la cuenta del precio de ellos, hallaron ser cincuenta mil denarios.  
+> <sup>20</sup> Así crecía poderosamente la palabra del Señor, y prevalecía.  
+> <sup>21</sup> Y acabadas estas cosas, se propuso Pablo en espíritu partir á Jerusalem, después de andada Macedonia y Acaya, diciendo: Después que hubiere estado allá, me será menester ver también á Roma.  
+> <sup>22</sup> Y enviando á Macedonia á dos de los que le ayudaban, Timoteo y Erasto, él se estuvo por algún tiempo en Asia.  
+> <sup>23</sup> Entonces hubo un alboroto no pequeño acerca del Camino.  
+> <sup>24</sup> Porque un platero llamado Demetrio, el cual hacía de plata templecillos de Diana, daba á los artífices no poca ganancia;  
+> <sup>25</sup> A los cuales, reunidos con los oficiales de semejante oficio, dijo: Varones, sabéis que de este oficio tenemos ganancia;  
+> <sup>26</sup> Y veis y oís que este Pablo, no solamente en Efeso, sino á muchas gentes de casi toda el Asia, ha apartado con persuasión, diciendo, que no son dioses los que se hacen con las manos.  
+> <sup>27</sup> Y no solamente hay peligro de que este negocio se nos vuelva en reproche, sino también que el templo de la gran diosa Diana sea estimado en nada, y comience á ser destruída su majestad, la cual honra toda el Asia y el mundo.  
+> <sup>28</sup> Oídas estas cosas, llenáronse de ira, y dieron alarido, diciendo: ¡Grande es Diana de los Efesios!  
+> <sup>29</sup> Y la ciudad se llenó de confusión; y unánimes se arrojaron al teatro, arrebatando á Gayo y á Aristarco, Macedonios, compañeros de Pablo.  
+> <sup>30</sup> Y queriendo Pablo salir al pueblo, los discípulos no le dejaron.  
+> <sup>31</sup> También algunos de los principales de Asia, que eran sus amigos, enviaron á él rogando que no se presentase en el teatro.  
+> <sup>32</sup> Y otros gritaban otra cosa; porque la concurrencia estaba confusa, y los más no sabían por qué se habían juntado.  
+> <sup>33</sup> Y sacaron de entre la multitud á Alejandro, empujándole los Judíos. Entonces Alejandro, pedido silencio con la mano, quería dar razón al pueblo.  
+> <sup>34</sup> Mas como conocieron que era Judío, fué hecha un voz de todos, que gritaron casi por dos horas: ¡Grande es Diana de los Efesios!  
+> <sup>35</sup> Entonces el escribano, apaciguado que hubo la gente, dijo: Varones Efesios, ¿y quién hay de los hombres que no sepa que la ciudad de los Efesios es honradora de la gran diosa Diana, y de la imagen venida de Júpiter?  
+> <sup>36</sup> Así que, pues esto no puede ser contradicho, conviene que os apacigüéis, y que nada hagáis temerariamente;  
+> <sup>37</sup> Pues habéis traído á estos hombres, sin ser sacrílegos ni blasfemadores de vuestra diosa.  
+> <sup>38</sup> Que si Demetrio y los oficiales que están con él tienen negocio con alguno, audiencias se hacen, y procónsules hay; acúsense los unos á los otros.  
+> <sup>39</sup> Y si demandáis alguna otra cosa, en legítima asamblea se pueda decidir.  
+> <sup>40</sup> Porque peligro hay de que seamos argüidos de sedición por hoy, no habiendo ninguna causa por la cual podamos dar razón de este concurso. Y habiendo dicho esto, despidió la concurrencia.  
+*Capítulo 20*
+
+> <sup>1</sup> Y DESPUÉS que cesó el alboroto, llamando Pablo á los discípulos habiéndoles exhortado y abrazado, se despidió, y partió para ir á Macedonia.  
+> <sup>2</sup> Y andado que hubo aquellas partes, y exhortádoles con abundancia de palabra, vino á Grecia.  
+> <sup>3</sup> Y después de haber estado allí tres meses, y habiendo de navegar á Siria, le fueron puestas asechanzas por los Judíos; y así tomó consejo de volverse por Macedonia.  
+> <sup>4</sup> Y le acompañaron hasta Asia Sopater Bereense, y los Tesalonicenses, Aristarco y Segundo; y Gayo de Derbe, y Timoteo; y de Asia, Tychîco y Trófimo.  
+> <sup>5</sup> Estos yendo delante, nos esperaron en Troas.  
+> <sup>6</sup> Y nosotros, pasados los días de los panes sin levadura, navegamos de Filipos y vinimos á ellos á Troas en cinco días, donde estuvimos siete días.  
+> <sup>7</sup> Y el día primero de la semana, juntos los discípulos á partir el pan, Pablo les enseñaba, habiendo de partir al día siguiente: y alargó el discurso hasta la media noche.  
+> <sup>8</sup> Y había muchas lámparas en el aposento alto donde estaban juntos.  
+> <sup>9</sup> Y un mancebo llamado Eutichô que estaba sentado en la ventana, tomado de un sueño profundo, como Pablo disputaba largamente, postrado del sueño cayó del tercer piso abajo, y fué alzado muerto.  
+> <sup>10</sup> Entonces descendió Pablo, y derribóse sobre él, y abrazándole, dijo: No os alborotéis, que su alma está en él.  
+> <sup>11</sup> Después subiendo, y partiendo el pan, y gustando, habló largamente hasta el alba, y así partió.  
+> <sup>12</sup> Y llevaron al mozo vivo, y fueron consolados no poco.  
+> <sup>13</sup> Y nosotros subiendo en el navío, navegamos á Assón, para recibir de allí á Pablo; pues así había determinado que debía él ir por tierra.  
+> <sup>14</sup> Y como se juntó con nosotros en Assón, tomándole vinimos á Mitilene.  
+> <sup>15</sup> Y navegando de allí, al día siguiente llegamos delante de Chîo, y al otro día tomamos puerto en Samo: y habiendo reposado en Trogilio, al día siguiente llegamos á Mileto.  
+> <sup>16</sup> Porque Pablo se había propuesto pasar adelante de Efeso; por no detenerse en Asia: porque se apresuraba por hacer el día de Pentecostés, si le fuese posible, en Jerusalem.  
+> <sup>17</sup> Y enviando desde Mileto á Efeso, hizo llamar á los ancianos de la iglesia.  
+> <sup>18</sup> Y cuando vinieron á él, les dijo: Vosotros sabéis cómo, desde el primer día que entré en Asia, he estado con vosotros por todo el tiempo,  
+> <sup>19</sup> Sirviendo al Señor con toda humildad, y con muchas lágrimas, y tentaciones que me han venido por las asechanzas de los Judíos:  
+> <sup>20</sup> Cómo nada que fuese útil he rehuído de anunciaros y enseñaros, públicamente y por las casas,  
+> <sup>21</sup> Testificando á los Judíos y á los Gentiles arrepentimiento para con Dios, y la fe en nuestro Señor Jesucristo.  
+> <sup>22</sup> Y ahora, he aquí, ligado yo en espíritu, voy á Jerusalem, sin saber lo que allá me ha de acontecer:  
+> <sup>23</sup> Mas que el Espíritu Santo por todas las ciudades me da testimonio, diciendo que prisiones y tribulaciones me esperan.  
+> <sup>24</sup> Mas de ninguna cosa hago caso, ni estimo mi vida preciosa para mí mismo; solamente que acabe mi carrera con gozo, y el ministerio que recibí del Señor Jesús, para dar testimonio del evangelio de la gracia de Dios.  
+> <sup>25</sup> Y ahora, he aquí, yo sé que ninguno de todos vosotros, por quien he pasado predicando el reino de Dios, verá más mi rostro.  
+> <sup>26</sup> Por tanto, yo os protesto el día de hoy, que yo soy limpio de la sangre de todos:  
+> <sup>27</sup> Porque no he rehuído de anunciaros todo el consejo de Dios.  
+> <sup>28</sup> Por tanto mirad por vosotros, y por todo el rebaño en que el Espíritu Santo os ha puesto por obispos, para apacentar la iglesia del Señor, la cual ganó por su sangre.  
+> <sup>29</sup> Porque yo sé que después de mi partida entrarán en medio de vosotros lobos rapaces, que no perdonarán al ganado;  
+> <sup>30</sup> Y de vosotros mismos se levantarán hombres que hablen cosas perversas, para llevar discípulos tras sí.  
+> <sup>31</sup> Por tanto, velad, acordándoos que por tres años de noche y de día, no he cesado de amonestar con lágrimas á cada uno.  
+> <sup>32</sup> Y ahora, hermanos, os encomiendo á Dios, y á la palabra de su gracia: el cual es poderoso para sobreedificar, y daros heredad con todos los santificados.  
+> <sup>33</sup> La plata, ó el oro, ó el vestido de nadie he codiciado.  
+> <sup>34</sup> Antes vosotros sabéis que para lo que me ha sido necesario, y á los que están conmigo, estas manos me han servido.  
+> <sup>35</sup> En todo os he enseñado que, trabajando así, es necesario sobrellevar á los enfermos, y tener presente las palabras del Señor Jesús, el cual dijo: Más bienaventurada cosa es dar que recibir.  
+> <sup>36</sup> Y como hubo dicho estas cosas, se puso de rodillas, y oró con todos ellos.  
+> <sup>37</sup> Entonces hubo un gran lloro de todos: y echándose en el cuello de Pablo, le besaban,  
+> <sup>38</sup> Doliéndose en gran manera por la palabra que dijo, que no habían de ver más su rostro. Y le acompañaron al navío.  
+*Capítulo 21*
+
+> <sup>1</sup> Y HABIENDO partido de ellos, navegamos y vinimos camino derecho á Coos, y al día siguiente á Rhodas, y de allí á Pátara.  
+> <sup>2</sup> Y hallando un barco que pasaba á Fenicia, nos embarcamos, y partimos.  
+> <sup>3</sup> Y como avistamos á Cipro, dejándola á mano izquierda, navegamos á Siria, y vinimos á Tiro: porque el barco había de descargar allí su carga.  
+> <sup>4</sup> Y nos quedamos allí siete días, hallados los discípulos, los cuales decían á Pablo por Espíritu, que no subiese á Jerusalem.  
+> <sup>5</sup> Y cumplidos aquellos días, salimos acompañándonos todos, con sus mujeres é hijos, hasta fuera de la ciudad; y puestos de rodillas en la ribera, oramos.  
+> <sup>6</sup> Y abrazándonos los unos á los otros, subimos al barco, y ellos se volvieron á sus casas.  
+> <sup>7</sup> Y nosotros, cumplida la navegación, vinimos de Tiro á Tolemaida; y habiendo saludado á los hermanos, nos quedamos con ellos un día.  
+> <sup>8</sup> Y otro día, partidos Pablo y los que con él estábamos, vinimos á Cesarea: y entrando en casa de Felipe el evangelista, el cual era uno de los siete, posamos con él.  
+> <sup>9</sup> Y éste tenía cuatro hijas, doncellas, que profetizaban.  
+> <sup>10</sup> Y parando nosotros allí por muchos días, descendió de Judea un profeta, llamado Agabo;  
+> <sup>11</sup> Y venido á nosotros, tomó el cinto de Pablo, y atándose los pies y las manos, dijo: Esto dice el Espíritu Santo: Así atarán los Judíos en Jerusalem al varón cuyo es este cinto, y le entregarán en manos de los Gentiles.  
+> <sup>12</sup> Lo cual como oímos, le rogamos nosotros y los de aquel lugar, que no subiese á Jerusalem.  
+> <sup>13</sup> Entonces Pablo respondió: ¿Qué hacéis llorando y afligiéndome el corazón? porque yo no sólo estoy presto á ser atado, mas aun á morir en Jerusalem por el nombre del Señor Jesús.  
+> <sup>14</sup> Y como no le pudimos persuadir, desistimos, diciendo: Hágase la voluntad del Señor.  
+> <sup>15</sup> Y después de estos días, apercibidos, subimos á Jerusalem.  
+> <sup>16</sup> Y vinieron también con nosotros de Cesarea algunos de los discípulos, trayendo consigo á un Mnasón, Cyprio, discípulo antiguo, con el cual posásemos.  
+> <sup>17</sup> Y cuando llegamos á Jerusalem, los hermanos nos recibieron de buena voluntad.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -882,6 +1294,37 @@ Respuesta: Escuchaban con interés y comprobaban en las Escrituras
 | Cierre | 10 min | Ticket: responde «¿Qué discutía Pablo con los gálatas y qué respondió?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Gálatas: justificación por gracia y por fe»; el docente narra Gálatas 1:6-9; Gálatas 2:15-21; Gálatas 3:23-29 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Gálatas 1:6-9**
+
+> <sup>6</sup> Estoy maravillado de que tan pronto os hayáis traspasado del que os llamó á la gracia de Cristo, á otro evangelio:  
+> <sup>7</sup> No que hay otro, sino que hay algunos que os inquietan, y quieren pervertir el evangelio de Cristo.  
+> <sup>8</sup> Mas aun si nosotros ó un ángel del cielo os anunciare otro evangelio del que os hemos anunciado, sea anatema.  
+> <sup>9</sup> Como antes hemos dicho, también ahora decimos otra vez: Si alguno os anunciare otro evangelio del que habéis recibido, sea anatema.  
+
+**Gálatas 2:15-21**
+
+> <sup>15</sup> Nosotros Judíos naturales, y no pecadores de los Gentiles,  
+> <sup>16</sup> Sabiendo que el hombre no es justificado por las obras de la ley, sino por la fe de Jesucristo, nosotros también hemos creído en Jesucristo, para que fuésemos justificados por la fe de Cristo, y no por las obras de la ley; por cuanto por las obras de la ley ninguna carne será justificada.  
+> <sup>17</sup> Y si buscando nosotros ser justificados en Cristo, también nosotros somos hallados pecadores, ¿es por eso Cristo ministro de pecado? En ninguna manera.  
+> <sup>18</sup> Porque si las cosas que destruí, las mismas vuelvo á edificar, transgresor me hago.  
+> <sup>19</sup> Porque yo por la ley soy muerto á la ley, para vivir á Dios.  
+> <sup>20</sup> Con Cristo estoy juntamente crucificado, y vivo, no ya yo, mas vive Cristo en mí: y lo que ahora vivo en la carne, lo vivo en la fe del Hijo de Dios, el cual me amó, y se entregó á sí mismo por mí.  
+> <sup>21</sup> No desecho la gracia de Dios: porque si por la ley fuese la justicia, entonces por demás murió Cristo.  
+
+**Gálatas 3:23-29**
+
+> <sup>23</sup> Empero antes que viniese la fe, estábamos guardados bajo la ley, encerrados para aquella fe que había de ser descubierta.  
+> <sup>24</sup> De manera que la ley nuestro ayo fué para llevarnos á Cristo, para que fuésemos justificados por la fe.  
+> <sup>25</sup> Mas venida la fe, ya no estamos bajo ayo;  
+> <sup>26</sup> Porque todos sois hijos de Dios por la fe en Cristo Jesús.  
+> <sup>27</sup> Porque todos los que habéis sido bautizados en Cristo, de Cristo estáis vestidos.  
+> <sup>28</sup> No hay Judío, ni Griego; no hay siervo, ni libre; no hay varón, ni hembra: porque todos vosotros sois uno en Cristo Jesús.  
+> <sup>29</sup> Y si vosotros sois de Cristo, ciertamente la simiente de Abraham sois, y conforme á la promesa los herederos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1086,6 +1529,27 @@ Respuesta: La de quienes dicen que ya fue recibida
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Gálatas: el Espíritu y la carne»; el docente narra Gálatas 5:13-26 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Gálatas 5:13-26**
+
+> <sup>13</sup> Porque vosotros, hermanos, á libertad habéis sido llamados; solamente que no uséis la libertad como ocasión á la carne, sino servíos por amor los unos á los otros.  
+> <sup>14</sup> Porque toda la ley en aquesta sola palabra se cumple: Amarás á tu prójimo como á ti mismo.  
+> <sup>15</sup> Y si os mordéis y os coméis los unos á los otros, mirad que también no os consumáis los unos á los otros.  
+> <sup>16</sup> Digo pues: Andad en el Espíritu, y no satisfagáis la concupiscencia de la carne.  
+> <sup>17</sup> Porque la carne codicia contra el Espíritu, y el Espíritu contra la carne: y estas cosas se oponen la una á la otra, para que no hagáis lo que quisiereis.  
+> <sup>18</sup> Mas si sois guiados del Espíritu, no estáis bajo la ley.  
+> <sup>19</sup> Y manifiestas son las obras de la carne, que son: adulterio, fornicación, inmundicia, disolución,  
+> <sup>20</sup> Idolatría, hechicerías, enemistades, pleitos, celos, iras, contiendas, disensiones, herejías,  
+> <sup>21</sup> Envidias, homicidios, borracheras, banqueteos, y cosas semejantes á éstas: de las cuales os denuncio, como ya os he anunciado, que los que hacen tales cosas no heredarán el reino de Dios.  
+> <sup>22</sup> Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,  
+> <sup>23</sup> Mansedumbre, templanza: contra tales cosas no hay ley.  
+> <sup>24</sup> Porque los que son de Cristo, han crucificado la carne con los afectos y concupiscencias.  
+> <sup>25</sup> Si vivimos en el Espíritu, andemos también en el Espíritu.  
+> <sup>26</sup> No seamos codiciosos de vana gloria, irritando los unos á los otros, envidiándose los unos á los otros.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -1288,6 +1752,119 @@ Respuesta: Rivalidad y envidia, obras de la carne
 | Cierre | 10 min | Ticket: responde «¿Por qué se llama a Pablo embajador en cadenas y qué siguió haciendo preso?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El embajador en cadenas»; el docente narra Hechos 21:17-36; Hechos 26:1-32; Hechos 27:21-44; Hechos 28:16-31; Efesios 6:19-20 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 21:17-36**
+
+> <sup>17</sup> Y cuando llegamos á Jerusalem, los hermanos nos recibieron de buena voluntad.  
+> <sup>18</sup> Y al día siguiente Pablo entró con nosotros á Jacobo, y todos los ancianos se juntaron;  
+> <sup>19</sup> A los cuales, como los hubo saludado, contó por menudo lo que Dios había hecho entre los Gentiles por su ministerio.  
+> <sup>20</sup> Y ellos como lo oyeron, glorificaron á Dios, y le dijeron: Ya ves, hermano, cuántos millares de Judíos hay que han creído; y todos son celadores de la ley:  
+> <sup>21</sup> Mas fueron informados acerca de ti, que enseñas á apartarse de Moisés á todos los Judíos que están entre los Gentiles, diciéndoles que no han de circuncidar á los hijos, ni andar según la costumbre.  
+> <sup>22</sup> ¿Qué hay pues? La multitud se reunirá de cierto: porque oirán que has venido.  
+> <sup>23</sup> Haz pues esto que te decimos: Hay entre nosotros cuatro hombres que tienen voto sobre sí:  
+> <sup>24</sup> Tomando á éstos contigo, purifícate con ellos, y gasta con ellos, para que rasuren sus cabezas, y todos entiendan que no hay nada de lo que fueron informados acerca de ti; sino que tú también andas guardando la ley.  
+> <sup>25</sup> Empero cuanto á los que de los Gentiles han creído, nosotros hemos escrito haberse acordado que no guarden nada de esto; solamente que se abstengan de lo que fuere sacrificado á los ídolos, y de sangre, y de ahogado, y de fornicación.  
+> <sup>26</sup> Entonces Pablo tomó consigo aquellos hombres, y al día siguiente, habiéndose purificado con ellos, entró en el templo, para anunciar el cumplimiento de los días de la purificación, hasta ser ofrecida ofrenda por cada uno de ellos.  
+> <sup>27</sup> Y cuando estaban para acabarse los siete días, unos Judíos de Asia, como le vieron en el templo, alborotaron todo el pueblo y le echaron mano,  
+> <sup>28</sup> Dando voces: Varones Israelitas, ayudad: Este es el hombre que por todas partes enseña á todos contra el pueblo, y la ley, y este lugar; y además de esto ha metido Gentiles en el templo, y ha contaminado este lugar santo.  
+> <sup>29</sup> Porque antes habían visto con él en la ciudad á Trófimo, Efesio, al cual pensaban que Pablo había metido en el templo.  
+> <sup>30</sup> Así que, toda la ciudad se alborotó, y agolpóse el pueblo; y tomando á Pablo, hiciéronle salir fuera del templo, y luego las puertas fueron cerradas.  
+> <sup>31</sup> Y procurando ellos matarle, fué dado aviso al tribuno de la compañía, que toda la ciudad de Jerusalem estaba alborotada;  
+> <sup>32</sup> El cual tomando luego soldados y centuriones, corrió á ellos. Y ellos como vieron al tribuno y á los soldados, cesaron de herir á Pablo.  
+> <sup>33</sup> Entonces llegando el tribuno, le prendió, y le mandó atar con dos cadenas; y preguntó quién era, y qué había hecho.  
+> <sup>34</sup> Y entre la multitud, unos gritaban una cosa, y otros otra: y como no podía entender nada de cierto á causa del alboroto, le mandó llevar á la fortaleza.  
+> <sup>35</sup> Y como llegó á las gradas, aconteció que fué llevado de los soldados á causa de la violencia del pueblo;  
+> <sup>36</sup> Porque multitud de pueblo venía detrás, gritando: Mátale.  
+
+**Hechos 26:1-32**
+
+> <sup>1</sup> ENTONCES Agripa dijo á Pablo: Se te permite hablar por ti mismo. Pablo entonces, extendiendo la mano, comenzó á responder por sí, diciendo:  
+> <sup>2</sup> Acerca de todas las cosas de que soy acusado por los Judíos, oh rey Agripa, me tengo por dichoso de que haya hoy de defenderme delante de ti;  
+> <sup>3</sup> Mayormente sabiendo tú todas las costumbres y cuestiones que hay entre los Judíos: por lo cual te ruego que me oigas con paciencia.  
+> <sup>4</sup> Mi vida pues desde la mocedad, la cual desde el principio fué en mi nación, en Jerusalem, todos los Judíos la saben:  
+> <sup>5</sup> Los cuales tienen ya conocido que yo desde el principio, si quieren testificarlo, conforme á la más rigurosa secta de nuestra religión he vivido Fariseo.  
+> <sup>6</sup> Y ahora, por la esperanza de la promesa que hizo Dios á nuestros padres, soy llamado en juicio;  
+> <sup>7</sup> A la cual promesa nuestras doce tribus, sirviendo constantemente de día y de noche, esperan que han de llegar. Por la cual esperanza, oh rey Agripa, soy acusado de los Judíos.  
+> <sup>8</sup> ¡Qué! ¿Júzgase cosa increíble entre vosotros que Dios resucite los muertos?  
+> <sup>9</sup> Yo ciertamente había pensado deber hacer muchas cosas contra el nombre de Jesús de Nazaret:  
+> <sup>10</sup> Lo cual también hice en Jerusalem, y yo encerré en cárceles á muchos de los santos, recibida potestad de los príncipes de los sacerdotes; y cuando eran matados, yo dí mi voto.  
+> <sup>11</sup> Y muchas veces, castigándolos por todas las sinagogas, los forcé á blasfemar; y enfurecido sobremanera contra ellos, los perseguí hasta en las ciudades extrañas.  
+> <sup>12</sup> En lo cual ocupado, yendo á Damasco con potestad y comisión de los príncipes de los sacerdotes,  
+> <sup>13</sup> En mitad del día, oh rey, vi en el camino una luz del cielo, que sobrepujaba el resplandor del sol, la cual me rodeó y á los que iban conmigo.  
+> <sup>14</sup> Y habiendo caído todos nosotros en tierra, oí una voz que me hablaba, y decía en lengua hebraica: Saulo, Saulo, ¿por qué me persigues? Dura cosa te es dar coces contra los aguijones.  
+> <sup>15</sup> Yo entonces dije: ¿Quién eres, Señor? Y el Señor dijo: Yo soy Jesús, á quien tú persigues.  
+> <sup>16</sup> Mas levántate, y ponte sobre tus pies; porque para esto te he aparecido, para ponerte por ministro y testigo de las cosas que has visto, y de aquellas en que apareceré á ti:  
+> <sup>17</sup> Librándote del pueblo y de los Gentiles, á los cuales ahora te envío,  
+> <sup>18</sup> Para que abras sus ojos, para que se conviertan de las tinieblas á la luz, y de la potestad de Satanás á Dios; para que reciban, por la fe que es en mí, remisión de pecados y suerte entre los santificados.  
+> <sup>19</sup> Por lo cual, oh rey Agripa, no fuí rebelde á la visión celestial:  
+> <sup>20</sup> Antes anuncié primeramente á los que están en Damasco, y Jerusalem, y por toda la tierra de Judea, y á los Gentiles, que se arrepintiesen y se convirtiesen á Dios, haciendo obras dignas de arrepentimiento.  
+> <sup>21</sup> Por causa de esto los Judíos, tomándome en el templo, tentaron matarme.  
+> <sup>22</sup> Mas ayudado del auxilio de Dios, persevero hasta el día de hoy, dando testimonio á pequeños y á grandes, no diciendo nada fuera de las cosas que los profetas y Moisés dijeron que habían de venir:  
+> <sup>23</sup> Que Cristo había de padecer, y ser el primero de la resurrección de los muertos, para anunciar luz al pueblo y á los Gentiles.  
+> <sup>24</sup> Y diciendo él estas cosas en su defensa, Festo á gran voz dijo: Estás loco, Pablo: las muchas letras te vuelven loco.  
+> <sup>25</sup> Mas él dijo: No estoy loco, excelentísimo Festo, sino que hablo palabras de verdad y de templanza.  
+> <sup>26</sup> Pues el rey sabe estas cosas, delante del cual también hablo confiadamente. Pues no pienso que ignora nada de esto; pues no ha sido esto hecho en algún rincón.  
+> <sup>27</sup> ¿Crees, rey Agripa, á los profetas? Yo sé que crees.  
+> <sup>28</sup> Entonces Agripa dijo á Pablo: Por poco me persuades á ser Cristiano.  
+> <sup>29</sup> Y Pablo dijo: ¡Pluguiese á Dios que por poco ó por mucho, no solamente tú, mas también todos los que hoy me oyen, fueseis hechos tales cual yo soy, excepto estas prisiones!  
+> <sup>30</sup> Y como hubo dicho estas cosas, se levantó el rey, y el presidente, y Bernice, y los que se habían sentado con ellos;  
+> <sup>31</sup> Y como se retiraron aparte, hablaban los unos á los otros, diciendo: Ninguna cosa digna ni de muerte, ni de prisión, hace este hombre.  
+> <sup>32</sup> Y Agripa dijo á Festo: Podía este hombre ser suelto, si no hubiera apelado á César.  
+
+**Hechos 27:21-44**
+
+> <sup>21</sup> Entonces Pablo, habiendo ya mucho que no comíamos, puesto en pie en medio de ellos, dijo: Fuera de cierto conveniente, oh varones, haberme oído, y no partir de Creta, y evitar este inconveniente y daño.  
+> <sup>22</sup> Mas ahora os amonesto que tengáis buen ánimo; porque ninguna pérdida habrá de persona de vosotros, sino solamente de la nave.  
+> <sup>23</sup> Porque esta noche ha estado conmigo el ángel del Dios del cual yo soy, y al cual sirvo,  
+> <sup>24</sup> Diciendo: Pablo, no temas; es menester que seas presentado delante de César; y he aquí, Dios te ha dado todos los que navegan contigo.  
+> <sup>25</sup> Por tanto, oh varones, tened buen ánimo; porque yo confío en Dios que será así como me ha dicho;  
+> <sup>26</sup> Si bien es menester que demos en una isla.  
+> <sup>27</sup> Y venida la décimacuarta noche, y siendo llevados por el mar Adriático, los marineros á la media noche sospecharon que estaban cerca de alguna tierra;  
+> <sup>28</sup> Y echando la sonda, hallaron veinte brazas; y pasando un poco más adelante, volviendo á echar la sonda, hallaron quince brazas.  
+> <sup>29</sup> Y habiendo temor de dar en lugares escabrosos, echando cuatro anclas de la popa, deseaban que se hiciese de día.  
+> <sup>30</sup> Entonces procurando los marineros huir de la nave, echado que hubieron el esquife á la mar, aparentando como que querían largar las anclas de proa,  
+> <sup>31</sup> Pablo dijo al centurión y á los soldados: Si éstos no quedan en la nave, vosotros no podéis salvaros.  
+> <sup>32</sup> Entonces los soldados cortaron los cabos del esquife, y dejáronlo perder.  
+> <sup>33</sup> Y como comenzó á ser de día, Pablo exhortaba á todos que comiesen, diciendo: Este es el décimocuarto día que esperáis y permanecéis ayunos, no comiendo nada.  
+> <sup>34</sup> Por tanto, os ruego que comáis por vuestra salud: que ni aun un cabello de la cabeza de ninguno de vosotros perecerá.  
+> <sup>35</sup> Y habiendo dicho esto, tomando el pan, hizo gracias á Dios en presencia de todos, y partiendo, comenzó á comer.  
+> <sup>36</sup> Entonces todos teniendo ya mejor ánimo, comieron ellos también.  
+> <sup>37</sup> Y éramos todas las personas en la nave doscientas setenta y seis.  
+> <sup>38</sup> Y satisfechos de comida, aliviaban la nave, echando el grano á la mar.  
+> <sup>39</sup> Y como se hizo de día, no conocían la tierra: mas veían un golfo que tenía orilla, al cual acordaron echar, si pudiesen, la nave.  
+> <sup>40</sup> Cortando pues las anclas, las dejaron en la mar, largando también las ataduras de los gobernalles; y alzada la vela mayor al viento, íbanse á la orilla.  
+> <sup>41</sup> Mas dando en un lugar de dos aguas, hicieron encallar la nave; y la proa, hincada, estaba sin moverse, y la popa se abría con la fuerza de la mar.  
+> <sup>42</sup> Entonces el acuerdo de los soldados era que matasen los presos, porque ninguno se fugase nadando.  
+> <sup>43</sup> Mas el centurión, queriendo salvar á Pablo, estorbó este acuerdo, y mandó que los que pudiesen nadar, se echasen los primeros, y saliesen á tierra;  
+> <sup>44</sup> Y los demás, parte en tablas, parte en cosas de la nave. Y así aconteció que todos se salvaron saliendo á tierra.  
+
+**Hechos 28:16-31**
+
+> <sup>16</sup> Y como llegamos á Roma, el centurión entregó los presos al prefecto de los ejércitos, mas á Pablo fué permitido estar por sí, con un soldado que le guardase.  
+> <sup>17</sup> Y aconteció que tres días después, Pablo convocó á los principales de los Judíos; á los cuales, luego que estuvieron juntos, les dijo: Yo, varones hermanos, no habiendo hecho nada contra el pueblo, ni contra los ritos de la patria, he sido entregado preso desde Jerusalem en manos de los Romanos;  
+> <sup>18</sup> Los cuales, habiéndome examinado, me querían soltar, por no haber en mí ninguna causa de muerte.  
+> <sup>19</sup> Mas contradiciendo los Judíos, fuí forzado á apelar á César; no que tenga de qué acusar á mi nación.  
+> <sup>20</sup> Así que, por esta causa, os he llamado para veros y hablaros; porque por la esperanza de Israel estoy rodeado de esta cadena.  
+> <sup>21</sup> Entonces ellos le dijeron: Nosotros ni hemos recibido cartas tocante á ti de Judea, ni ha venido alguno de los hermanos que haya denunciado ó hablado algún mal de ti.  
+> <sup>22</sup> Mas querríamos oir de ti lo que sientes; porque de esta secta notorio nos es que en todos lugares es contradicha.  
+> <sup>23</sup> Y habiéndole señalado un día, vinieron á él muchos á la posada, á los cuales declaraba y testificaba el reino de Dios, persuadiéndoles lo concerniente á Jesús, por la ley de Moisés y por los profetas, desde la mañana hasta la tarde.  
+> <sup>24</sup> Y algunos asentían á lo que se decía, mas algunos no creían.  
+> <sup>25</sup> Y como fueron entre sí discordes, se fueron, diciendo Pablo esta palabra: Bien ha hablado el Espíritu Santo por el profeta Isaías á nuestros padres,  
+> <sup>26</sup> Diciendo: Ve á este pueblo, y di les: De oído oiréis, y no entenderéis; y viendo veréis, y no percibiréis:  
+> <sup>27</sup> Porque el corazón de este pueblo se ha engrosado, y de los oídos oyeron pesadamente, y sus ojos taparon; porque no vean con los ojos, y oigan con los oídos, y entiendan de corazón, y se conviertan, y yo los sane.  
+> <sup>28</sup> Séaos pues notorio que á los Gentiles es enviada esta salud de Dios: y ellos oirán.  
+> <sup>29</sup> Y habiendo dicho esto, los Judíos salieron, teniendo entre sí gran contienda.  
+> <sup>30</sup> Pablo empero, quedó dos años enteros en su casa de alquiler, y recibía á todos los que á él venían,  
+> <sup>31</sup> Predicando el reino de Dios y enseñando lo que es del Señor Jesucristo con toda libertad, sin impedimento.  
+
+**Efesios 6:19-20**
+
+> <sup>19</sup> Y por mí, para que me sea dada palabra en el abrir de mi boca con confianza, para hacer notorio el misterio del evangelio,  
+> <sup>20</sup> Por el cual soy embajador en cadenas; que resueltamente hable de él, como debo hablar.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1492,6 +2069,63 @@ Respuesta: Un viaje con naufragio en que nadie muere
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Colosenses: la vida en Cristo»; el docente narra Colosenses 1:18; Colosenses 2:6-7; Colosenses 3:1-17; 1 Corintios 6:19-20; 1 Corintios 12:12-27 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Colosenses 1:18**
+
+> <sup>18</sup> Y él es la cabeza del cuerpo que es la iglesia; él que es el principio, el primogénito de los muertos, para que en todo tenga el primado.  
+
+**Colosenses 2:6-7**
+
+> <sup>6</sup> Por tanto, de la manera que habéis recibido al Señor Jesucristo, andad en él:  
+> <sup>7</sup> Arraigados y sobreedificados en él, y confirmados en la fe, así como habéis aprendido, creciendo en ella con hacimiento de gracias.  
+
+**Colosenses 3:1-17**
+
+> <sup>1</sup> SI habéis pues resucitado con Cristo, buscad las cosas de arriba, donde está Cristo sentado á la diestra de Dios.  
+> <sup>2</sup> Poned la mira en las cosas de arriba, no en las de la tierra.  
+> <sup>3</sup> Porque muertos sois, y vuestra vida está escondida con Cristo en Dios.  
+> <sup>4</sup> Cuando Cristo, vuestra vida, se manifestare, entonces vosotros también seréis manifestados con él en gloria.  
+> <sup>5</sup> Amortiguad, pues, vuestros miembros que están sobre la tierra: fornicación, inmundicia, molicie, mala concupiscencia, y avaricia, que es idolatría:  
+> <sup>6</sup> Por las cuales cosas la ira de Dios viene sobre los hijos de rebelión.  
+> <sup>7</sup> En las cuales vosotros también anduvisteis en otro tiempo viviendo en ellas.  
+> <sup>8</sup> Mas ahora, dejad también vosotros todas estas cosas: ira, enojo, malicia, maledicencia, torpes palabras de vuestra boca.  
+> <sup>9</sup> No mintáis los unos á los otros, habiéndoos despojado del viejo hombre con sus hechos,  
+> <sup>10</sup> Y revestídoos del nuevo, el cual por el conocimiento es renovado conforme á la imagen del que lo crió;  
+> <sup>11</sup> Donde no hay Griego ni Judío, circuncisión ni incircuncisión, bárbaro ni Scytha, siervo ni libre; mas Cristo es el todo, y en todos.  
+> <sup>12</sup> Vestíos pues, como escogidos de Dios, santos y amados, de entrañas de misericordia, de benignidad, de humildad, de mansedumbre, de tolerancia;  
+> <sup>13</sup> Sufriéndoos los unos á los otros, y perdonándoos los unos á los otros si alguno tuviere queja del otro: de la manera que Cristo os perdonó, así también hacedlo vosotros.  
+> <sup>14</sup> Y sobre todas estas cosas vestíos de caridad, la cual es el vínculo de la perfección.  
+> <sup>15</sup> Y la paz de Dios gobierne en vuestros corazones, á la cual asimismo sois llamados en un cuerpo; y sed agradecidos.  
+> <sup>16</sup> La palabra de Cristo habite en vosotros en abundancia en toda sabiduría, enseñándoos y exhortándoos los unos á los otros con salmos é himnos y canciones espirituales, con gracia cantando en vuestros corazones al Señor.  
+> <sup>17</sup> Y todo lo que hacéis, sea de palabra, ó de hecho, hacedlo todo en el nombre del Señor Jesús, dando gracias á Dios Padre por él.  
+
+**1 Corintios 6:19-20**
+
+> <sup>19</sup> ¿O ignoráis que vuestro cuerpo es templo del Espíritu Santo, el cual está en vosotros, el cual tenéis de Dios, y que no sois vuestros?  
+> <sup>20</sup> Porque comprados sois por precio: glorificad pues á Dios en vuestro cuerpo y en vuestro espíritu, los cuales son de Dios.  
+
+**1 Corintios 12:12-27**
+
+> <sup>12</sup> Porque de la manera que el cuerpo es uno, y tiene muchos miembros, empero todos los miembros del cuerpo, siendo muchos, son un cuerpo, así también Cristo.  
+> <sup>13</sup> Porque por un Espíritu somos todos bautizados en un cuerpo, ora Judíos ó Griegos, ora siervos ó libres; y todos hemos bebido de un mismo Espíritu.  
+> <sup>14</sup> Pues ni tampoco el cuerpo es un miembro, sino muchos.  
+> <sup>15</sup> Si dijere el pie: Porque no soy mano, no soy del cuerpo: ¿por eso no será del cuerpo?  
+> <sup>16</sup> Y si dijere la oreja: Porque no soy ojo, no soy del cuerpo: ¿por eso no será del cuerpo?  
+> <sup>17</sup> Si todo el cuerpo fuese ojo, ¿dónde estaría el oído? Si todo fuese oído, ¿dónde estaría el olfato?  
+> <sup>18</sup> Mas ahora Dios ha colocado los miembros cada uno de ellos en el cuerpo, como quiso.  
+> <sup>19</sup> Que si todos fueran un miembro, ¿dónde estuviera el cuerpo?  
+> <sup>20</sup> Mas ahora muchos miembros son á la verdad, empero un cuerpo.  
+> <sup>21</sup> Ni el ojo puede decir á la mano: No te he menester: ni asimismo la cabeza á los pies: No tengo necesidad de vosotros.  
+> <sup>22</sup> Antes, mucho más los miembros del cuerpo que parecen más flacos, son necesarios;  
+> <sup>23</sup> Y á aquellos del cuerpo que estimamos ser más viles, á éstos vestimos más honrosamente; y los que en nosotros son menos honestos, tienen más compostura.  
+> <sup>24</sup> Porque los que en nosotros son más honestos, no tienen necesidad: mas Dios ordenó el cuerpo, dando más abundante honor al que le faltaba;  
+> <sup>25</sup> Para que no haya desavenencia en el cuerpo, sino que los miembros todos se interesen los unos por los otros.  
+> <sup>26</sup> Por manera que si un miembro padece, todos los miembros á una se duelen; y si un miembro es honrado, todos los miembros á una se gozan.  
+> <sup>27</sup> Pues vosotros sois el cuerpo de Cristo, y miembros en parte.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -1694,6 +2328,55 @@ Respuesta: Que cada miembro es necesario para el conjunto
 | Cierre | 10 min | Ticket: responde «¿Qué pide Pablo a la comunidad y de dónde dice que viene su gozo?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Filipenses: unidad, entrega y gozo en la adversidad»; el docente narra Filipenses 1:12-26; Filipenses 2:1-11; Filipenses 4:4-13 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Filipenses 1:12-26**
+
+> <sup>12</sup> Y quiero, hermanos, que sepáis que las cosas que me han sucedido, han redundado más en provecho del evangelio;  
+> <sup>13</sup> De manera que mis prisiones han sido célebres en Cristo en todo el pretorio, y á todos los demás;  
+> <sup>14</sup> Y muchos de los hermanos en el Señor, tomando ánimo con mis prisiones, se atreven mucho más á hablar la palabra sin temor.  
+> <sup>15</sup> Y algunos, á la verdad, predican á Cristo por envidia y porfía; mas algunos también por buena voluntad.  
+> <sup>16</sup> Los unos anuncian á Cristo por contención, no sinceramente, pensando añadir aflicción á mis prisiones;  
+> <sup>17</sup> Pero los otros por amor, sabiendo que soy puesto por la defensa del evangelio.  
+> <sup>18</sup> ¿Qué pues? Que no obstante, en todas maneras, ó por pretexto ó por verdad, es anunciado Cristo; y en esto me huelgo, y aun me holgaré.  
+> <sup>19</sup> Porque sé que esto se me tornará á salud, por vuestra oración, y por la suministración del Espíritu de Jesucristo;  
+> <sup>20</sup> Conforme á mi mira y esperanza, que en nada seré confundido; antes bien con toda confianza, como siempre, ahora también será engrandecido Cristo en mi cuerpo, ó por vida, ó por muerte.  
+> <sup>21</sup> Porque para mí el vivir es Cristo, y el morir es ganancia.  
+> <sup>22</sup> Mas si el vivir en la carne, esto me será para fruto de la obra, no sé entonces qué escoger;  
+> <sup>23</sup> Porque de ambas cosas estoy puesto en estrecho, teniendo deseo de ser desatado, y estar con Cristo, lo cual es mucho mejor:  
+> <sup>24</sup> Empero quedar en la carne es más necesario por causa de vosotros.  
+> <sup>25</sup> Y confiado en esto, sé que quedaré, que aun permaneceré con todos vosotros, para provecho vuestro y gozo de la fe;  
+> <sup>26</sup> Para que crezca vuestra gloria de mí en Cristo Jesús por mi venida otra vez á vosotros.  
+
+**Filipenses 2:1-11**
+
+> <sup>1</sup> POR tanto, si hay alguna consolación en Cristo; si algún refrigerio de amor; si alguna comunión del Espíritu; si algunas entrañas y misericordias,  
+> <sup>2</sup> Cumplid mi gozo; que sintáis lo mismo, teniendo el mismo amor, unánimes, sintiendo una misma cosa.  
+> <sup>3</sup> Nada hagáis por contienda ó por vanagloria; antes bien en humildad, estimándoos inferiores los unos á los otros:  
+> <sup>4</sup> No mirando cada uno á lo suyo propio, sino cada cual también á lo de los otros.  
+> <sup>5</sup> Haya, pues, en vosotros este sentir que hubo también en Cristo Jesús:  
+> <sup>6</sup> El cual, siendo en forma de Dios, no tuvo por usurpación ser igual á Dios:  
+> <sup>7</sup> Sin embargo, se anonadó á sí mismo, tomando forma de siervo, hecho semejante á los hombres;  
+> <sup>8</sup> Y hallado en la condición como hombre, se humilló á sí mismo, hecho obediente hasta la muerte, y muerte de cruz.  
+> <sup>9</sup> Por lo cual Dios también le ensalzó á lo sumo, y dióle un nombre que es sobre todo nombre;  
+> <sup>10</sup> Para que en el nombre de Jesús se doble toda rodilla de los que están en los cielos, y de los que en la tierra, y de los que debajo de la tierra;  
+> <sup>11</sup> Y toda lengua confiese que Jesucristo es el Señor, á la gloria de Dios Padre.  
+
+**Filipenses 4:4-13**
+
+> <sup>4</sup> Gozaos en el Señor siempre: otra vez digo: Que os gocéis.  
+> <sup>5</sup> Vuestra modestia sea conocida de todos los hombres. El Señor está cerca.  
+> <sup>6</sup> Por nada estéis afanosos; sino sean notorias vuestras peticiones delante de Dios en toda oración y ruego, con hacimiento de gracias.  
+> <sup>7</sup> Y la paz de Dios, que sobrepuja todo entendimiento, guardará vuestros corazones y vuestros entendimientos en Cristo Jesús.  
+> <sup>8</sup> Por lo demás, hermanos, todo lo que es verdadero, todo lo honesto, todo lo justo, todo lo puro, todo lo amable, todo lo que es de buen nombre; si hay virtud alguna, si alguna alabanza, en esto pensad.  
+> <sup>9</sup> Lo que aprendisteis y recibisteis y oísteis y visteis en mí, esto haced; y el Dios de paz será con vosotros.  
+> <sup>10</sup> Mas en gran manera me gocé en el Señor de que ya al fin ha reflorecido vuestro cuidado de mí; de lo cual aun estabais solícitos, pero os faltaba la oportunidad.  
+> <sup>11</sup> No lo digo en razón de indigencia, pues he aprendido á contentarme con lo que tengo.  
+> <sup>12</sup> Sé estar humillado, y sé tener abundancia: en todo y por todo estoy enseñado, así para hartura como para hambre, así para tener abundancia como para padecer necesidad.  
+> <sup>13</sup> Todo lo puedo en Cristo que me fortalece.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

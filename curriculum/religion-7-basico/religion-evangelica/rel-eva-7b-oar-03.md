@@ -47,9 +47,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -72,6 +72,49 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué problema tenía la iglesia de Corinto y por qué Pablo no dejó de llamarla iglesia?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La iglesia imperfecta con una naturaleza espiritual»; el docente narra 1 Corintios 1:1-13; 1 Corintios 3:1-11; Efesios 4:1-6 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Corintios 1:1-13**
+
+> <sup>1</sup> PABLO, llamado á ser apóstol de Jesucristo por la voluntad de Dios, y Sóstenes el hermano,  
+> <sup>2</sup> A la iglesia de Dios que está en Corinto, santificados en Cristo Jesús, llamados santos, y á todos los que invocan el nombre de nuestro Señor Jesucristo en cualquier lugar, Señor de ellos y nuestro:  
+> <sup>3</sup> Gracia y paz de Dios nuestro Padre, y del Señor Jesucristo.  
+> <sup>4</sup> Gracias doy á mi Dios siempre por vosotros, por la gracia de Dios que os es dada en Cristo Jesús;  
+> <sup>5</sup> Que en todas las cosas sois enriquecidos en él, en toda lengua y en toda ciencia;  
+> <sup>6</sup> Así como el testimonio de Cristo ha sido confirmado en vosotros:  
+> <sup>7</sup> De tal manera que nada os falte en ningún don, esperando la manifestación de nuestro Señor Jesucristo:  
+> <sup>8</sup> El cual también os confirmará hasta el fin, para que seáis sin falta en el día de nuestro Señor Jesucristo.  
+> <sup>9</sup> Fiel es Dios, por el cual sois llamados á la participación de su Hijo Jesucristo nuestro Señor.  
+> <sup>10</sup> Os ruego pues, hermanos, por el nombre de nuestro Señor Jesucristo, que habléis todos una misma cosa, y que no haya entre vosotros disensiones, antes seáis perfectamente unidos en una misma mente y en un mismo parecer.  
+> <sup>11</sup> Porque me ha sido declarado de vosotros, hermanos míos, por los que son de Cloé, que hay entre vosotros contiendas;  
+> <sup>12</sup> Quiero decir, que cada uno de vosotros dice: Yo cierto soy de Pablo; pues yo de Apolos; y yo de Cefas; y yo de Cristo.  
+> <sup>13</sup> ¿Está dividido Cristo? ¿Fué crucificado Pablo por vosotros? ¿ó habéis sido bautizados en el nombre de Pablo?  
+
+**1 Corintios 3:1-11**
+
+> <sup>1</sup> DE manera que yo, hermanos, no pude hablaros como á espirituales, sino como á carnales, como á niños en Cristo.  
+> <sup>2</sup> Os dí á beber leche, y no vianda: porque aun no podíais, ni aun podéis ahora;  
+> <sup>3</sup> Porque todavía sois carnales: pues habiendo entre vosotros celos, y contiendas, y disensiones, ¿no sois carnales, y andáis como hombres?  
+> <sup>4</sup> Porque diciendo el uno: Yo cierto soy de Pablo; y el otro: Yo de Apolos; ¿no sois carnales?  
+> <sup>5</sup> ¿Qué pues es Pablo? ¿y qué es Apolos? Ministros por los cuales habéis creído; y eso según que á cada uno ha concedido el Señor.  
+> <sup>6</sup> Yo planté, Apolos regó: mas Dios ha dado el crecimiento.  
+> <sup>7</sup> Así que, ni el que planta es algo, ni el que riega; sino Dios, que da el crecimiento.  
+> <sup>8</sup> Y el que planta y el que riega son una misma cosa; aunque cada uno recibirá su recompensa conforme á su labor.  
+> <sup>9</sup> Porque nosotros, coadjutores somos de Dios; y vosotros labranza de Dios sois, edificio de Dios sois.  
+> <sup>10</sup> Conforme á la gracia de Dios que me ha sido dada, yo como perito arquitecto puse el fundamento, y otro edifica encima: empero cada uno vea cómo sobreedifica.  
+> <sup>11</sup> Porque nadie puede poner otro fundamento que el que está puesto, el cual es Jesucristo.  
+
+**Efesios 4:1-6**
+
+> <sup>1</sup> YO pues, preso en el Señor, os ruego que andéis como es digno de la vocación con que sois llamados;  
+> <sup>2</sup> Con toda humildad y mansedumbre, con paciencia soportando los unos á los otros en amor;  
+> <sup>3</sup> Solícitos á guardar la unidad del Espíritu en el vínculo de la paz.  
+> <sup>4</sup> Un cuerpo, y un Espíritu; como sois también llamados á una misma esperanza de vuestra vocación:  
+> <sup>5</sup> Un Señor, una fe, un bautismo,  
+> <sup>6</sup> Un Dios y Padre de todos, el cual es sobre todas las cosas, y por todas las cosas, y en todos vosotros.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -276,6 +319,20 @@ Respuesta: Que los líderes colaboran y ninguno es motivo para formar bandos
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Superar diferencias en la primera iglesia»; el docente narra Hechos 6:1-7 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 6:1-7**
+
+> <sup>1</sup> EN aquellos días, creciendo el número de los discípulos, hubo murmuración de los Griegos contra los Hebreos, de que sus viudas eran menospreciadas en el ministerio cotidiano.  
+> <sup>2</sup> Así que, los doce convocaron la multitud de los discípulos, y dijeron: No es justo que nosotros dejemos la palabra de Dios, y sirvamos á las mesas.  
+> <sup>3</sup> Buscad pues, hermanos, siete varones de vosotros de buen testimonio, llenos de Espíritu Santo y de sabiduría, los cuales pongamos en esta obra.  
+> <sup>4</sup> Y nosotros persistiremos en la oración, y en el ministerio de la palabra.  
+> <sup>5</sup> Y plugo el parecer á toda la multitud; y eligieron á Esteban, varón lleno de fe y de Espíritu Santo, y á Felipe, y á Prócoro, y á Nicanor, y á Timón, y á Parmenas, y á Nicolás, prosélito de Antioquía:  
+> <sup>6</sup> A estos presentaron delante de los apóstoles, los cuales orando les pusieron las manos encima.  
+> <sup>7</sup> Y crecía la palabra del Señor, y el número de los discípulos se multiplicaba mucho en Jerusalem: también una gran multitud de los sacerdotes obedecía á la fe.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -478,6 +535,48 @@ Respuesta: Escuchar el reclamo sin negarlo
 | Cierre | 10 min | Ticket: responde «¿Qué se discutía, qué pasos siguió la asamblea y qué acordó?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El conflicto entre creyentes judíos y gentiles»; el docente narra Hechos 15:1-35 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 15:1-35**
+
+> <sup>1</sup> ENTONCES algunos que venían de Judea enseñaban á los hermanos: Que si no os circuncidáis conforme al rito de Moisés, no podéis ser salvos.  
+> <sup>2</sup> Así que, suscitada una disensión y contienda no pequeña á Pablo y á Bernabé contra ellos, determinaron que subiesen Pablo y Bernabé á Jerusalem, y algunos otros de ellos, á los apóstoles y á los ancianos, sobre esta cuestión.  
+> <sup>3</sup> Ellos, pues, habiendo sido acompañados de la iglesia, pasaron por la Fenicia y Samaria, contando la conversión de los Gentiles; y daban gran gozo á todos los hermanos.  
+> <sup>4</sup> Y llegados á Jerusalem, fueron recibidos de la iglesia y de los apóstoles y de los ancianos: y refirieron todas las cosas que Dios había hecho con ellos.  
+> <sup>5</sup> Mas algunos de la secta de los Fariseos, que habían creído, se levantaron, diciendo: Que es menester circuncidarlos, y mandarles que guarden la ley de Moisés.  
+> <sup>6</sup> Y se juntaron los apóstoles y los ancianos para conocer de este negocio.  
+> <sup>7</sup> Y habiendo habido grande contienda, levantándose Pedro, les dijo: Varones hermanos, vosotros sabéis cómo ya hace algún tiempo que Dios escogió que los Gentiles oyesen por mi boca la palabra del evangelio, y creyesen.  
+> <sup>8</sup> Y Dios, que conoce los corazones, les dió testimonio, dándoles el Espíritu Santo también como á nosotros;  
+> <sup>9</sup> Y ninguna diferencia hizo entre nosotros y ellos, purificando con la fe sus corazones.  
+> <sup>10</sup> Ahora pues, ¿por qué tentáis á Dios, poniendo sobre la cerviz de los discípulos yugo, que ni nuestros padres ni nosotros hemos podido llevar?  
+> <sup>11</sup> Antes por la gracia del Señor Jesús creemos que seremos salvos, como también ellos.  
+> <sup>12</sup> Entonces toda la multitud calló, y oyeron á Bernabé y á Pablo, que contaban cuán grandes maravillas y señales Dios había hecho por ellos entre los Gentiles.  
+> <sup>13</sup> Y después que hubieron callado, Jacobo respondió, diciendo: Varones hermanos, oidme:  
+> <sup>14</sup> Simón ha contado cómo Dios primero visitó á los Gentiles, para tomar de ellos pueblo para su nombre;  
+> <sup>15</sup> Y con esto concuerdan las palabras de los profetas, como está escrito:  
+> <sup>16</sup> Después de esto volveré y restauraré la habitación de David, que estaba caída; y repararé sus ruinas, y la volveré á levantar;  
+> <sup>17</sup> Para que el resto de los hombres busque al Señor, y todos los Gentiles, sobre los cuales es llamado mi nombre, dice el Señor, que hace todas estas cosas.  
+> <sup>18</sup> Conocidas son á Dios desde el siglo todas sus obras.  
+> <sup>19</sup> Por lo cual yo juzgo, que los que de los Gentiles se convierten á Dios, no han de ser inquietados;  
+> <sup>20</sup> Sino escribirles que se aparten de las contaminaciones de los ídolos, y de fornicación, y de ahogado, y de sangre.  
+> <sup>21</sup> Porque Moisés desde los tiempos antiguos tiene en cada ciudad quien le predique en las sinagogas, donde es leído cada sábado.  
+> <sup>22</sup> Entonces pareció bien á los apóstoles y á los ancianos, con toda la iglesia, elegir varones de ellos, y enviarlos á Antioquía con Pablo y Bernabé: á Judas que tenía por sobrenombre Barsabas, y á Silas, varones principales entre los hermanos;  
+> <sup>23</sup> Y escribir por mano de ellos: Los apóstoles y los ancianos y los hermanos, á los hermanos de los Gentiles que están en Antioquía, y en Siria, y en Cilicia, salud:  
+> <sup>24</sup> Por cuanto hemos oído que algunos que han salido de nosotros, os han inquietado con palabras, trastornando vuestras almas, mandando circuncidaros y guardar la ley, á los cuales no mandamos;  
+> <sup>25</sup> Nos ha parecido, congregados en uno, elegir varones, y enviarlos á vosotros con nuestros amados Bernabé y Pablo,  
+> <sup>26</sup> Hombres que han expuesto sus vidas por el nombre de nuestro Señor Jesucristo.  
+> <sup>27</sup> Así que, enviamos á Judas y á Silas, los cuales también por palabra os harán saber lo mismo.  
+> <sup>28</sup> Que ha parecido bien al Espíritu Santo, y á nosotros, no imponeros ninguna carga más que estas cosas necesarias:  
+> <sup>29</sup> Que os abstengáis de cosas sacrificadas á ídolos, y de sangre, y de ahogado, y de fornicación; de las cuales cosas si os guardareis, bien haréis. Pasadlo bien.  
+> <sup>30</sup> Ellos entonces enviados, descendieron á Antioquía; y juntando la multitud, dieron la carta.  
+> <sup>31</sup> La cual, como leyeron, fueron gozosos de la consolación.  
+> <sup>32</sup> Judas también y Silas, como ellos también eran profetas, consolaron y confirmaron á los hermanos con abundancia de palabra.  
+> <sup>33</sup> Y pasando allí algún tiempo, fueron enviados de los hermanos á los apóstoles en paz.  
+> <sup>34</sup> Mas á Silas pareció bien el quedarse allí.  
+> <sup>35</sup> Y Pablo y Bernabé se estaban en Antioquía, enseñando la palabra del Señor y anunciando el evangelio con otros muchos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -682,6 +781,52 @@ Respuesta: Testimonios y las Escrituras
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Perseverancia y compromiso en la fe»; el docente narra Hebreos 11:1-12; Hebreos 11:23-29; Hebreos 12:1-2; Apocalipsis 3:14-22 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hebreos 11:1-12**
+
+> <sup>1</sup> ES pues la fe la sustancia de las cosas que se esperan, la demostración de las cosas que no se ven.  
+> <sup>2</sup> Porque por ella alcanzaron testimonio los antiguos.  
+> <sup>3</sup> Por la fe entendemos haber sido compuestos los siglos por la palabra de Dios, siendo hecho lo que se ve, de lo que no se veía.  
+> <sup>4</sup> Por la fe Abel ofreció á Dios mayor sacrificio que Caín, por la cual alcanzó testimonio de que era justo, dando Dios testimonio á sus presentes; y difunto, aun habla por ella.  
+> <sup>5</sup> Por la fe Enoc fué traspuesto para no ver muerte, y no fué hallado, porque lo traspuso Dios. Y antes que fuese traspuesto, tuvo testimonio de haber agradado á Dios.  
+> <sup>6</sup> Empero sin fe es imposible agradar á Dios; porque es menester que el que á Dios se allega, crea que le hay, y que es galardonador de los que le buscan.  
+> <sup>7</sup> Por la fe Noé, habiendo recibido respuesta de cosas que aun no se veían, con temor aparejó el arca en que su casa se salvase: por la cual fe condenó al mundo, y fué hecho heredero de la justicia que es por la fe.  
+> <sup>8</sup> Por la fe Abraham, siendo llamado, obedeció para salir al lugar que había de recibir por heredad; y salió sin saber dónde iba.  
+> <sup>9</sup> Por fe habitó en la tierra prometida como en tierra ajena, morando en cabañas con Isaac y Jacob, herederos juntamente de la misma promesa:  
+> <sup>10</sup> Porque esperaba ciudad con fundamentos, el artífice y hacedor de la cual es Dios.  
+> <sup>11</sup> Por la fe también la misma Sara, siendo estéril, recibió fuerza para concebir simiente; y parió aun fuera del tiempo de la edad, porque creyó ser fiel el que lo había prometido.  
+> <sup>12</sup> Por lo cual también, de uno, y ése ya amortecido, salieron como las estrellas del cielo en multitud, y como la arena innumerable que está á la orilla de la mar.  
+
+**Hebreos 11:23-29**
+
+> <sup>23</sup> Por fe Moisés, nacido, fué escondido de sus padres por tres meses, porque le vieron hermoso niño; y no temieron el mandamiento del rey.  
+> <sup>24</sup> Por fe Moisés, hecho ya grande, rehusó ser llamado hijo de la hija de Faraón;  
+> <sup>25</sup> Escogiendo antes ser afligido con el pueblo de Dios, que gozar de comodidades temporales de pecado.  
+> <sup>26</sup> Teniendo por mayores riquezas el vituperio de Cristo que los tesoros de los Egipcios; porque miraba á la remuneración.  
+> <sup>27</sup> Por fe dejó á Egipto, no temiendo la ira del rey; porque se sostuvo como viendo al Invisible.  
+> <sup>28</sup> Por fe celebró la pascua y el derramamiento de la sangre, para que el que mataba los primogénitos no los tocase.  
+> <sup>29</sup> Por fe pasaron el mar Bermejo como por tierra seca: lo cual probando los Egipcios, fueron sumergidos.  
+
+**Hebreos 12:1-2**
+
+> <sup>1</sup> POR tanto nosotros también, teniendo en derredor nuestro una tan grande nube de testigos, dejando todo el peso del pecado que nos rodea, corramos con paciencia la carrera que nos es propuesta,  
+> <sup>2</sup> Puestos los ojos en al autor y consumador de la fe, en Jesús; el cual, habiéndole sido propuesto gozo, sufrió la cruz, menospreciando la vergüenza, y sentóse á la diestra del trono de Dios.  
+
+**Apocalipsis 3:14-22**
+
+> <sup>14</sup> Y escribe al ángel de la iglesia en LAODICEA: He aquí dice el Amén, el testigo fiel y verdadero, el principio de la creación de Dios:  
+> <sup>15</sup> Yo conozco tus obras, que ni eres frío, ni caliente. ¡Ojalá fueses frío, ó caliente!  
+> <sup>16</sup> Mas porque eres tibio, y no frío ni caliente, te vomitaré de mi boca.  
+> <sup>17</sup> Porque tú dices: Yo soy rico, y estoy enriquecido, y no tengo necesidad de ninguna cosa; y no conoces que tú eres un cuitado y miserable y pobre y ciego y desnudo;  
+> <sup>18</sup> Yo te amonesto que de mí compres oro afinado en fuego, para que seas hecho rico, y seas vestido de vestiduras blancas, para que no se descubra la vergüenza de tu desnudez; y unge tus ojos con colirio, para que veas.  
+> <sup>19</sup> Yo reprendo y castigo á todos los que amo: sé pues celoso, y arrepiéntete.  
+> <sup>20</sup> He aquí, yo estoy á la puerta y llamo: si alguno oyere mi voz y abriere la puerta, entraré á él, y cenaré con él, y él conmigo.  
+> <sup>21</sup> Al que venciere, yo le daré que se siente conmigo en mi trono; así como yo he vencido, y me he sentado con mi Padre en su trono.  
+> <sup>22</sup> El que tiene oído, oiga lo que el Espíritu dice á las iglesias.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -884,6 +1029,49 @@ Respuesta: Una invitación a volver a la relación, que cada oyente debe respond
 | Cierre | 10 min | Ticket: responde «¿Qué enseñanzas discuten estas cartas y qué ponen en el centro?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La sana doctrina centrada en Cristo»; el docente narra Gálatas 5:1-6; Colosenses 1:15-20; Colosenses 2:6-23 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Gálatas 5:1-6**
+
+> <sup>1</sup> ESTAD, pues, firmes en la libertad con que Cristo nos hizo libres, y no volváis otra vez á ser presos en el yugo de servidumbre.  
+> <sup>2</sup> He aquí yo Pablo os digo, que si os circuncidareis, Cristo no os aprovechará nada.  
+> <sup>3</sup> Y otra vez vuelvo á protestar á todo hombre que se circuncidare, que está obligado á hacer toda la ley.  
+> <sup>4</sup> Vacíos sois de Cristo los que por la ley os justificáis; de la gracia habéis caído.  
+> <sup>5</sup> Porque nosotros por el Espíritu esperamos la esperanza de la justicia por la fe.  
+> <sup>6</sup> Porque en Cristo Jesús ni la circuncisión vale algo, ni la incircuncisión; sino la fe que obra por la caridad.  
+
+**Colosenses 1:15-20**
+
+> <sup>15</sup> El cual es la imagen del Dios invisible, el primogénito de toda criatura.  
+> <sup>16</sup> Porque por él fueron criadas todas las cosas que están en los cielos, y que están en la tierra, visibles é invisibles; sean tronos, sean dominios, sean principados, sean potestades; todo fué criado por él y para él.  
+> <sup>17</sup> Y él es antes de todas las cosas, y por él todas las cosas subsisten:  
+> <sup>18</sup> Y él es la cabeza del cuerpo que es la iglesia; él que es el principio, el primogénito de los muertos, para que en todo tenga el primado.  
+> <sup>19</sup> Por cuanto agradó al Padre que en él habitase toda plenitud,  
+> <sup>20</sup> Y por él reconciliar todas las cosas á sí, pacificando por la sangre de su cruz, así lo que está en la tierra como lo que está en los cielos.  
+
+**Colosenses 2:6-23**
+
+> <sup>6</sup> Por tanto, de la manera que habéis recibido al Señor Jesucristo, andad en él:  
+> <sup>7</sup> Arraigados y sobreedificados en él, y confirmados en la fe, así como habéis aprendido, creciendo en ella con hacimiento de gracias.  
+> <sup>8</sup> Mirad que ninguno os engañe por filosofías y vanas sutilezas, según las tradiciones de los hombres, conforme á los elementos del mundo, y no según Cristo:  
+> <sup>9</sup> Porque en él habita toda la plenitud de la divinidad corporalmente:  
+> <sup>10</sup> Y en él estáis cumplidos, el cual es la cabeza de todo principado y potestad:  
+> <sup>11</sup> En el cual también sois circuncidados de circuncisión no hecha con manos, con el despojamiento del cuerpo de los pecados de la carne, en la circuncisión de Cristo;  
+> <sup>12</sup> Sepultados juntamente con él en el bautismo, en el cual también resucitasteis con él, por la fe de la operación de Dios que le levantó de los muertos.  
+> <sup>13</sup> Y á vosotros, estando muertos en pecados y en la incircuncisión de vuestra carne, os vivificó juntamente con él, perdonándoos todos los pecados,  
+> <sup>14</sup> Rayendo la cédula de los ritos que nos era contraria, que era contra nosotros, quitándola de en medio y enclavándola en la cruz;  
+> <sup>15</sup> Y despojando los principados y las potestades, sacólos á la vergüenza en público, triunfando de ellos en sí mismo.  
+> <sup>16</sup> Por tanto, nadie os juzgue en comida, ó en bebida, ó en parte de día de fiesta, ó de nueva luna, ó de sábados:  
+> <sup>17</sup> Lo cual es la sombra de lo por venir; mas el cuerpo es de Cristo.  
+> <sup>18</sup> Nadie os prive de vuestro premio, afectando humildad y culto á los ángeles, metiéndose en lo que no ha visto, vanamente hinchado en el sentido de su propia carne,  
+> <sup>19</sup> Y no teniendo la cabeza, de la cual todo el cuerpo, alimentado y conjunto por las ligaduras y conjunturas, crece en aumento de Dios.  
+> <sup>20</sup> Pues si sois muertos con Cristo cuanto á los rudimentos del mundo, ¿por qué como si vivieseis al mundo, os sometéis á ordenanzas,  
+> <sup>21</sup> Tales como, No manejes, ni gustes, ni aun toques,  
+> <sup>22</sup> (Las cuales cosas son todas para destrucción en el uso mismo), en conformidad á mandamientos y doctrinas de hombres?  
+> <sup>23</sup> Tales cosas tienen á la verdad cierta reputación de sabiduría en culto voluntario, y humildad, y en duro trato del cuerpo; no en alguna honra para el saciar de la carne.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1088,6 +1276,28 @@ Respuesta: La fe que actúa mediante el amor
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El cuidado mutuo en la santidad»; el docente narra 1 Corintios 5:6-8; Gálatas 6:1-2; Judas 1:20-23 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Corintios 5:6-8**
+
+> <sup>6</sup> No es buena vuestra jactancia. ¿No sabéis que un poco de levadura leuda toda la masa?  
+> <sup>7</sup> Limpiad pues la vieja levadura, para que seáis nueva masa, como sois sin levadura: porque nuestra pascua, que es Cristo, fué sacrificada por nosotros.  
+> <sup>8</sup> Así que hagamos fiesta, no en la vieja levadura, ni en la levadura de malicia y de maldad, sino en ázimos de sinceridad y de verdad.  
+
+**Gálatas 6:1-2**
+
+> <sup>1</sup> HERMANOS, si alguno fuere tomado en alguna falta, vosotros que sois espirituales, restaurad al tal con el espíritu de mansedumbre; considerándote á ti mismo, porque tú no seas también tentado.  
+> <sup>2</sup> Sobrellevad los unos las cargas de los otros; y cumplid así la ley de Cristo.  
+
+**Judas 1:20-23**
+
+> <sup>20</sup> Mas vosotros, oh amados, edificándoos sobre vuestra santísima fe, orando por el Espíritu Santo,  
+> <sup>21</sup> Conservaos en el amor de Dios, esperando la misericordia de nuestro Señor Jesucristo, para vida eterna.  
+> <sup>22</sup> Y recibid á los unos en piedad, discerniendo:  
+> <sup>23</sup> Mas haced salvos á los otros por temor, arrebatándolos del fuego; aborreciendo aun la ropa que es contaminada de la carne.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -1290,6 +1500,34 @@ Respuesta: No; conviene hablarle con calma y ayudarlo a reparar
 | Cierre | 10 min | Ticket: responde «¿Qué factores provocan conflictos y qué estrategias respetuosas ayudan?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La convivencia familiar: unidad y respeto»; el docente narra Mateo 12:25; Efesios 5:21; Efesios 5:28-33; Efesios 6:1-4 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 12:25**
+
+> <sup>25</sup> Y Jesús, como sabía los pensamientos de ellos, les dijo: Todo reino dividido contra sí mismo, es desolado; y toda ciudad ó casa dividida contra sí misma, no permanecerá.  
+
+**Efesios 5:21**
+
+> <sup>21</sup> Sujetados los unos á los otros en el temor de Dios.  
+
+**Efesios 5:28-33**
+
+> <sup>28</sup> Así también los maridos deben amar á sus mujeres como á sus mismos cuerpos. El que ama á su mujer, á sí mismo se ama.  
+> <sup>29</sup> Porque ninguno aborreció jamás á su propia carne, antes la sustenta y regala, como también Cristo á la iglesia;  
+> <sup>30</sup> Porque somos miembros de su cuerpo, de su carne y de sus huesos.  
+> <sup>31</sup> Por esto dejará el hombre á su padre y á su madre, y se allegará á su mujer, y serán dos en una carne.  
+> <sup>32</sup> Este misterio grande es: mas yo digo esto con respecto á Cristo y á la iglesia.  
+> <sup>33</sup> Cada uno empero de vosotros de por sí, ame también á su mujer como á sí mismo; y la mujer reverencie á su marido.  
+
+**Efesios 6:1-4**
+
+> <sup>1</sup> HIJOS, obedeced en el Señor á vuestros padres; porque esto es justo.  
+> <sup>2</sup> Honra á tu padre y á tu madre, que es el primer mandamiento con promesa,  
+> <sup>3</sup> Para que te vaya bien, y seas de larga vida sobre la tierra.  
+> <sup>4</sup> Y vosotros, padres, no provoquéis á ira á vuestros hijos; sino criadlos en disciplina y amonestación del Señor.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1494,6 +1732,40 @@ Respuesta: No; también pide a los padres no provocar el enojo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La iglesia supera el clasismo»; el docente narra Santiago 2:1-13; 1 Corintios 11:17-22; 1 Corintios 11:33-34 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Santiago 2:1-13**
+
+> <sup>1</sup> HERMANOS míos, no tengáis la fe de nuestro Señor Jesucristo glorioso en acepción de personas.  
+> <sup>2</sup> Porque si en vuestra congregación entra un hombre con anillo de oro, y de preciosa ropa, y también entra un pobre con vestidura vil,  
+> <sup>3</sup> Y tuviereis respeto al que trae la vestidura preciosa, y le dijereis: Siéntate tú aquí en buen lugar: y dijereis al pobre: Estáte tú allí en pie; ó siéntate aquí debajo de mi estrado:  
+> <sup>4</sup> ¿No juzgáis en vosotros mismos, y venís á ser jueces de pensamientos malos?  
+> <sup>5</sup> Hermanos míos amados, oid: ¿No ha elegido Dios los pobres de este mundo, ricos en fe, y herederos del reino que ha prometido á los que le aman?  
+> <sup>6</sup> Mas vosotros habéis afrentado al pobre. ¿No os oprimen los ricos, y no son ellos los mismos que os arrastran á los juzgados?  
+> <sup>7</sup> ¿No blasfeman ellos el buen nombre que fué invocado sobre vosotros?  
+> <sup>8</sup> Si en verdad cumplís vosotros la ley real, conforme á la Escritura: Amarás á tu prójimo como á ti mismo, bien hacéis:  
+> <sup>9</sup> Mas si hacéis acepción de personas, cometéis pecado, y sois reconvenidos de la ley como transgresores.  
+> <sup>10</sup> Porque cualquiera que hubiere guardado toda la ley, y ofendiere en un punto, es hecho culpado de todos.  
+> <sup>11</sup> Porque el que dijo: No cometerás adulterio, también ha dicho: No matarás. Ahora bien, si no hubieres cometido adulterio, pero hubieres matado, ya eres hecho transgresor de la ley.  
+> <sup>12</sup> Así hablad, y así obrad, como los que habéis de ser juzgados por la ley de libertad.  
+> <sup>13</sup> Porque juicio sin misericordia será hecho con aquel que no hiciere misericordia: y la misericordia se gloría contra el juicio.  
+
+**1 Corintios 11:17-22**
+
+> <sup>17</sup> Esto empero os denuncio, que no alabo, que no por mejor sino por peor os juntáis.  
+> <sup>18</sup> Porque lo primero, cuando os juntáis en la iglesia, oigo que hay entre vosotros disensiones; y en parte lo creo.  
+> <sup>19</sup> Porque preciso es que haya entre vosotros aun herejías, para que los que son probados se manifiesten entre vosotros.  
+> <sup>20</sup> Cuando pues os juntáis en uno, esto no es comer la cena del Señor:  
+> <sup>21</sup> Porque cada uno toma antes para comer su propia cena; y el uno tiene hambre, y el otro está embriagado.  
+> <sup>22</sup> Pues qué, ¿no tenéis casas en que comáis y bebáis? ¿ó menospreciáis la iglesia de Dios, y avergonzáis á los que no tienen? ¿Qué os diré? ¿os alabaré? En esto no os alabo.  
+
+**1 Corintios 11:33-34**
+
+> <sup>33</sup> Así, que, hermanos míos, cuando os juntáis á comer, esperaos unos á otros.  
+> <sup>34</sup> Si alguno tuviere hambre, coma en su casa, porque no os juntéis para juicio. Las demás cosas ordenaré cuando llegare.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -1696,6 +1968,30 @@ Respuesta: Esperarse para compartir juntos
 | Cierre | 10 min | Ticket: responde «¿Qué conflicto hubo por Marcos y qué muestran las cartas posteriores?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El perdón frente a los resentimientos»; el docente narra Hechos 15:36-40; Colosenses 3:13; Colosenses 4:10; 2 Timoteo 4:11 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 15:36-40**
+
+> <sup>36</sup> Y después de algunos días, Pablo dijo á Bernabé: Volvamos á visitar á los hermanos por todas las ciudades en las cuales hemos anunciado la palabra del Señor, cómo están.  
+> <sup>37</sup> Y Bernabé quería que tomasen consigo á Juan, el que tenía por sobrenombre Marcos;  
+> <sup>38</sup> Mas á Pablo no le parecía bien llevar consigo al que se había apartado de ellos desde Pamphylia, y no había ido con ellos á la obra.  
+> <sup>39</sup> Y hubo tal contención entre ellos, que se apartaron el uno del otro; y Bernabé tomando á Marcos, navegó á Cipro.  
+> <sup>40</sup> Y Pablo escogiendo á Silas, partió encomendado de los hermanos á la gracia del Señor.  
+
+**Colosenses 3:13**
+
+> <sup>13</sup> Sufriéndoos los unos á los otros, y perdonándoos los unos á los otros si alguno tuviere queja del otro: de la manera que Cristo os perdonó, así también hacedlo vosotros.  
+
+**Colosenses 4:10**
+
+> <sup>10</sup> Aristarchô, mi compañero en la prisión, os saluda, y Marcos, el sobrino de Bernabé (acerca del cual habéis recibido mandamientos; si fuere á vosotros, recibidle),  
+
+**2 Timoteo 4:11**
+
+> <sup>11</sup> Lucas solo está conmigo. Toma á Marcos, y tráele contigo; porque me es útil para el ministerio.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1900,6 +2196,34 @@ Respuesta: Sí; puede perdonar y esperar para volver a confiar
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La oración de intercesión por la iglesia»; el docente narra Hechos 12:1-17; Santiago 5:16 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 12:1-17**
+
+> <sup>1</sup> Y EN el mismo tiempo el rey Herodes echó mano á maltratar algunos de la iglesia.  
+> <sup>2</sup> Y mató á cuchillo á Jacobo, hermano de Juan.  
+> <sup>3</sup> Y viendo que había agradado á los Judíos, pasó adelante para prender también á Pedro. Eran entonces los días de los ázimos.  
+> <sup>4</sup> Y habiéndole preso, púsole en la cárcel, entregándole á cuatro cuaterniones de soldados que le guardasen; queriendo sacarle al pueblo después de la Pascua.  
+> <sup>5</sup> Así que, Pedro era guardado en la cárcel; y la iglesia hacía sin cesar oración á Dios por él.  
+> <sup>6</sup> Y cuando Herodes le había de sacar, aquella misma noche estaba Pedro durmiendo entre dos soldados, preso con dos cadenas, y los guardas delante de la puerta, que guardaban la cárcel.  
+> <sup>7</sup> Y he aquí, el ángel del Señor sobrevino, y una luz resplandeció en la cárcel; é hiriendo á Pedro en el lado, le despertó, diciendo: Levántate prestamente. Y las cadenas se le cayeron de las manos.  
+> <sup>8</sup> Y le dijo el ángel: Cíñete, y átate tus sandalias. Y lo hizo así. Y le dijo: Rodéate tu ropa, y sígueme.  
+> <sup>9</sup> Y saliendo, le seguía; y no sabía que era verdad lo que hacía el ángel, mas pensaba que veía visión.  
+> <sup>10</sup> Y como pasaron la primera y la segunda guardia, vinieron á la puerta de hierro que va á la ciudad, la cual se les abrió de suyo: y salidos, pasaron una calle; y luego el ángel se apartó de él.  
+> <sup>11</sup> Entonces Pedro, volviendo en sí, dijo: Ahora entiendo verdaderamente que el Señor ha enviado su ángel, y me ha librado de la mano de Herodes, y de todo el pueblo de los Judíos que me esperaba.  
+> <sup>12</sup> Y habiendo considerado esto, llegó á casa de María la madre de Juan, el que tenía por sobrenombre Marcos, donde muchos estaban juntos orando.  
+> <sup>13</sup> Y tocando Pedro á la puerta del patio, salió una muchacha, para escuchar, llamada Rhode:  
+> <sup>14</sup> La cual como conoció la voz de Pedro, de gozo no abrió el postigo, sino corriendo adentro, dió nueva de que Pedro estaba al postigo.  
+> <sup>15</sup> Y ellos le dijeron: Estás loca. Mas ella afirmaba que así era. Entonces ellos decían: Su ángel es.  
+> <sup>16</sup> Mas Pedro perseveraba en llamar: y cuando abrieron, viéronle, y se espantaron.  
+> <sup>17</sup> Mas él haciéndoles con la mano señal de que callasen, les contó cómo el Señor le había sacado de la cárcel. Y dijo: Haced saber esto á Jacobo y á los hermanos. Y salió, y partió á otro lugar.  
+
+**Santiago 5:16**
+
+> <sup>16</sup> Confesaos vuestras faltas unos á otros, y rogad los unos por los otros, para que seáis sanos; la oración del justo, obrando eficazmente, puede mucho.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -2102,6 +2426,39 @@ Respuesta: Le dicen que no puede ser y Pedro continúa tocando
 | Cierre | 10 min | Ticket: responde «¿Cómo se puede resolver el conflicto uniendo verdad y misericordia?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Conflictos enfrentados con verdad y misericordia»; el docente narra Mateo 18:15-16; Efesios 4:15; Efesios 4:25-32; Santiago 1:5; Santiago 3:17-18 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 18:15-16**
+
+> <sup>15</sup> Por tanto, si tu hermano pecare contra ti, ve, y redargúyele entre ti y él solo: si te oyere, has ganado á tu hermano.  
+> <sup>16</sup> Mas si no te oyere, toma aún contigo uno ó dos, para que en boca de dos ó de tres testigos conste toda palabra.  
+
+**Efesios 4:15**
+
+> <sup>15</sup> Antes siguiendo la verdad en amor, crezcamos en todas cosas en aquel que es la cabeza, á saber, Cristo;  
+
+**Efesios 4:25-32**
+
+> <sup>25</sup> Por lo cual, dejada la mentira, hablad verdad cada uno con su prójimo; porque somos miembros los unos de los otros.  
+> <sup>26</sup> Airaos, y no pequéis; no se ponga el sol sobre vuestro enojo;  
+> <sup>27</sup> Ni deis lugar al diablo.  
+> <sup>28</sup> El que hurtaba, no hurte más; antes trabaje, obrando con sus manos lo que es bueno, para que tenga de qué dar al que padeciere necesidad.  
+> <sup>29</sup> Ninguna palabra torpe salga de vuestra boca, sino la que sea buena para edificación, para que dé gracia á los oyentes.  
+> <sup>30</sup> Y no contristéis al Espíritu Santo de Dios, con el cual estáis sellados para el día de la redención.  
+> <sup>31</sup> Toda amargura, y enojo, é ira, y voces, y maledicencia sea quitada de vosotros, y toda malicia:  
+> <sup>32</sup> Antes sed los unos con los otros benignos, misericordiosos, perdonándoos los unos á los otros, como también Dios os perdonó en Cristo.  
+
+**Santiago 1:5**
+
+> <sup>5</sup> Y si alguno de vosotros tiene falta de sabiduría, demándela á Dios, el cual da á todos abundantemente, y no zahiere; y le será dada.  
+
+**Santiago 3:17-18**
+
+> <sup>17</sup> Mas la sabiduría que es de lo alto, primeramente es pura, después pacífica, modesta, benigna, llena de misericordia y de buenos frutos, no juzgadora, no fingida.  
+> <sup>18</sup> Y el fruto de justicia se siembra en paz para aquellos que hacen paz.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -42,9 +42,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,6 +67,31 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué propósito propone esta tradición y con qué textos lo argumenta?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «¿Tiene tu vida un propósito?»; el docente narra Salmo 113:1-8; Mateo 22:37-39; Efesios 2:10 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Salmo 113:1-8**
+
+> <sup>1</sup> Aleluya. ALABAD, siervos de Jehová, alabad el nombre de Jehová.  
+> <sup>2</sup> Sea el nombre de Jehová bendito, desde ahora y para siempre.  
+> <sup>3</sup> Desde el nacimiento del sol hasta donde se pone, sea alabado el nombre de Jehová.  
+> <sup>4</sup> Alto sobre todas las naciones es Jehová; sobre los cielos su gloria.  
+> <sup>5</sup> ¿Quién como Jehová nuestro Dios, que ha enaltecido su habitación,  
+> <sup>6</sup> Que se humilla á mirar en el cielo y en la tierra?  
+> <sup>7</sup> El levanta del polvo al pobre, y al menesteroso alza del estiércol,  
+> <sup>8</sup> Para hacerlos sentar con los príncipes, con los príncipes de su pueblo.  
+
+**Mateo 22:37-39**
+
+> <sup>37</sup> Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.  
+> <sup>38</sup> Este es el primero y el grande mandamiento.  
+> <sup>39</sup> Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.  
+
+**Efesios 2:10**
+
+> <sup>10</sup> Porque somos hechura suya, criados en Cristo Jesús para buenas obras, las cuales Dios preparó para que anduviésemos en ellas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -272,6 +297,32 @@ Respuesta: Porque, según ella, quien crea conoce y señala la finalidad de lo c
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Saulo en el camino a Damasco: un propósito nuevo»; el docente narra Hechos 9:1-19 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 9:1-19**
+
+> <sup>1</sup> Y SAULO, respirando aún amenazas y muerte contra los discípulos del Señor, vino al príncipe de los sacerdotes,  
+> <sup>2</sup> Y demandó de él letras para Damasco á las sinagogas, para que si hallase algunos hombres ó mujeres de esta secta, los trajese presos á Jerusalem.  
+> <sup>3</sup> Y yendo por el camino, aconteció que llegando cerca de Damasco, súbitamente le cercó un resplandor de luz del cielo;  
+> <sup>4</sup> Y cayendo en tierra, oyó una voz que le decía: Saulo, Saulo, ¿por qué me persigues?  
+> <sup>5</sup> Y él dijo: ¿Quién eres, Señor? Y él dijo: Yo soy Jesús á quien tú persigues: dura cosa te es dar coces contra el aguijón.  
+> <sup>6</sup> El, temblando y temeroso, dijo: Señor, ¿qué quieres que haga? Y el Señor le dice: Levántate y entra en la ciudad, y se te dirá lo que te conviene hacer.  
+> <sup>7</sup> Y los hombres que iban con Saulo, se pararon atónitos, oyendo á la verdad la voz, mas no viendo á nadie.  
+> <sup>8</sup> Entonces Saulo se levantó de tierra, y abriendo los ojos, no veía á nadie: así que, llevándole por la mano, metiéronle en Damasco;  
+> <sup>9</sup> Donde estuvo tres días sin ver, y no comió, ni bebió.  
+> <sup>10</sup> Había entonces un discípulo en Damasco llamado Ananías, al cual el Señor dijo en visión: Ananías. Y él respondió: Heme aquí, Señor.  
+> <sup>11</sup> Y el Señor le dijo: Levántate, y ve á la calle que se llama la Derecha, y busca en casa de Judas á uno llamado Saulo, de Tarso: porque he aquí, él ora;  
+> <sup>12</sup> Y ha visto en visión un varón llamado Ananías, que entra y le pone la mano encima, para que reciba la vista.  
+> <sup>13</sup> Entonces Ananías respondió: Señor, he oído á muchos acerca de este hombre, cuántos males ha hecho á tus santos en Jerusalem:  
+> <sup>14</sup> Y aun aquí tiene facultad de los príncipes de los sacerdotes de prender á todos los que invocan tu nombre.  
+> <sup>15</sup> Y le dijo el Señor: Ve: porque instrumento escogido me es éste, para que lleve mi nombre en presencia de los Gentiles, y de reyes, y de los hijos de Israel:  
+> <sup>16</sup> Porque yo le mostraré cuánto le sea menester que padezca por mi nombre.  
+> <sup>17</sup> Ananías entonces fué, y entró en la casa, y poniéndole las manos encima, dijo: Saulo hermano, el Señor Jesús, que te apareció en el camino por donde venías, me ha enviado para que recibas la vista y seas lleno de Espíritu Santo.  
+> <sup>18</sup> Y luego le cayeron de los ojos como escamas, y recibió al punto la vista: y levantándose, fué bautizado.  
+> <sup>19</sup> Y como comió, fué confortado. Y estuvo Saulo por algunos días con los discípulos que estaban en Damasco.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa.
@@ -476,6 +527,39 @@ Respuesta: Porque acoge a Saulo y es el puente hacia su nueva etapa
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El pecado, la fuerza que desvía»; el docente narra Santiago 4:17; Isaías 59:1-2; Génesis 3:1-13; Colosenses 3:8 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Santiago 4:17**
+
+> <sup>17</sup> El pecado, pues, está en aquel que sabe hacer lo bueno, y no lo hace.  
+
+**Isaías 59:1-2**
+
+> <sup>1</sup> HE aquí que no se ha acortado la mano de Jehová para salvar, ni hase agravado su oído para oir:  
+> <sup>2</sup> Mas vuestras iniquidades han hecho división entre vosotros y vuestro Dios, y vuestros pecados han hecho ocultar su rostro de vosotros, para no oir.  
+
+**Génesis 3:1-13**
+
+> <sup>1</sup> EMPERO la serpiente era astuta, más que todos los animales del campo que Jehová Dios había hecho; la cual dijo á la mujer: ¿Conque Dios os ha dicho: No comáis de todo árbol del huerto?  
+> <sup>2</sup> Y la mujer respondió á la serpiente: Del fruto de los árboles del huerto comemos;  
+> <sup>3</sup> Mas del fruto del árbol que está en medio del huerto dijo Dios: No comeréis de él, ni le tocaréis, porque no muráis.  
+> <sup>4</sup> Entonces la serpiente dijo á la mujer: No moriréis;  
+> <sup>5</sup> Mas sabe Dios que el día que comiereis de él, serán abiertos vuestros ojos, y seréis como dioses sabiendo el bien y el mal.  
+> <sup>6</sup> Y vió la mujer que el árbol era bueno para comer, y que era agradable á los ojos, y árbol codiciable para alcanzar la sabiduría; y tomó de su fruto, y comió; y dió también á su marido, el cual comió así como ella.  
+> <sup>7</sup> Y fueron abiertos los ojos de entrambos, y conocieron que estaban desnudos: entonces cosieron hojas de higuera, y se hicieron delantales.  
+> <sup>8</sup> Y oyeron la voz de Jehová Dios que se paseaba en el huerto al aire del día: y escondióse el hombre y su mujer de la presencia de Jehová Dios entre los árboles del huerto.  
+> <sup>9</sup> Y llamó Jehová Dios al hombre, y le dijo: ¿Dónde estás tú?  
+> <sup>10</sup> Y él respondió: Oí tu voz en el huerto, y tuve miedo, porque estaba desnudo; y escondíme.  
+> <sup>11</sup> Y díjole: ¿Quién te enseñó que estabas desnudo? ¿Has comido del árbol de que yo te mandé no comieses?  
+> <sup>12</sup> Y el hombre respondió: La mujer que me diste por compañera me dió del árbol, y yo comí.  
+> <sup>13</sup> Entonces Jehová Dios dijo á la mujer: ¿Qué es lo que has hecho? Y dijo la mujer: La serpiente me engañó, y comí.  
+
+**Colosenses 3:8**
+
+> <sup>8</sup> Mas ahora, dejad también vosotros todas estas cosas: ira, enojo, malicia, maledicencia, torpes palabras de vuestra boca.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa.
@@ -679,6 +763,51 @@ Respuesta: Comen del fruto prohibido
 | Cierre | 10 min | Ticket: responde «¿Cómo avanza la tentación y qué salida propone esta tradición?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «De la tentación a las consecuencias y la salvación»; el docente narra Santiago 1:13-15; 1 Corintios 10:13; 2 Samuel 12:1-7; 2 Samuel 12:13; Lucas 19:1-10; Romanos 6:23 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Santiago 1:13-15**
+
+> <sup>13</sup> Cuando alguno es tentado, no diga que es tentado de Dios: porque Dios no puede ser tentado de los malos, ni él tienta á alguno:  
+> <sup>14</sup> Sino que cada uno es tentado, cuando de su propia concupiscencia es atraído, y cebado.  
+> <sup>15</sup> Y la concupiscencia, después que ha concebido, pare el pecado: y el pecado, siendo cumplido, engendra muerte.  
+
+**1 Corintios 10:13**
+
+> <sup>13</sup> No os ha tomado tentación, sino humana: mas fiel es Dios, que no os dejará ser tentados más de lo que podéis llevar; antes dará también juntamente con la tentación la salida, para que podáis aguantar.  
+
+**2 Samuel 12:1-7**
+
+> <sup>1</sup> Y ENVIÓ Jehová á Nathán á David, el cual viniendo á él, díjole: Había dos hombres en una ciudad, el uno rico, y el otro pobre.  
+> <sup>2</sup> El rico tenía numerosas ovejas y vacas:  
+> <sup>3</sup> Mas el pobre no tenía más que una sola cordera, que él había comprado y criado, y que había crecido con él y con sus hijos juntamente, comiendo de su bocado, y bebiendo de su vaso, y durmiendo en su seno: y teníala como á una hija.  
+> <sup>4</sup> Y vino uno de camino al hombre rico; y él no quiso tomar de sus ovejas y de sus vacas, para guisar al caminante que le había venido, sino que tomó la oveja de aquel hombre pobre, y aderezóla para aquél que le había venido.  
+> <sup>5</sup> Entonces se encendió el furor de David en gran manera contra aquel hombre, y dijo á Nathán: Vive Jehová, que el que tal hizo es digno de muerte.  
+> <sup>6</sup> Y que él debe pagar la cordera con cuatro tantos, porque hizo esta tal cosa, y no tuvo misericordia.  
+> <sup>7</sup> Entonces dijo Nathán á David: Tú eres aquel hombre. Así ha dicho Jehová, Dios de Israel: Yo te ungí por rey sobre Israel, y te libré de la mano de Saúl;  
+
+**2 Samuel 12:13**
+
+> <sup>13</sup> Entonces dijo David á Nathán: Pequé contra Jehová. Y Nathán dijo á David: También Jehová ha remitido tu pecado: no morirás.  
+
+**Lucas 19:1-10**
+
+> <sup>1</sup> Y HABIENDO entrado Jesús, iba pasando por Jericó;  
+> <sup>2</sup> Y he aquí un varón llamado Zaqueo, el cual era el principal de los publicanos, y era rico;  
+> <sup>3</sup> Y procuraba ver á Jesús quién fuese; mas no podía á causa de la multitud, porque era pequeño de estatura.  
+> <sup>4</sup> Y corriendo delante, subióse á un árbol sicómoro para verle; porque había de pasar por allí.  
+> <sup>5</sup> Y como vino á aquel lugar Jesús, mirando, le vió, y díjole: Zaqueo, date priesa, desciende, porque hoy es necesario que pose en tu casa.  
+> <sup>6</sup> Entonces él descendió apriesa, y le recibió gozoso.  
+> <sup>7</sup> Y viendo esto, todos murmuraban, diciendo que había entrado á posar con un hombre pecador.  
+> <sup>8</sup> Entonces Zaqueo, puesto en pie, dijo al Señor: He aquí, Señor, la mitad de mis bienes doy á los pobres; y si en algo he defraudado á alguno, lo vuelvo con el cuatro tanto.  
+> <sup>9</sup> Y Jesús le dijo: Hoy ha venido la salvación á esta casa; por cuanto él también es hijo de Abraham.  
+> <sup>10</sup> Porque el Hijo del hombre vino á buscar y á salvar lo que se había perdido.  
+
+**Romanos 6:23**
+
+> <sup>23</sup> Porque la paga del pecado es muerte: mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

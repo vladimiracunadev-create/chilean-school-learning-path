@@ -43,9 +43,9 @@
 - [Programa de Religión Ortodoxa (texto del decreto en LeyChile, BCN)](https://www.bcn.cl/leychile/navegar?idNorma=130833)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,22 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué clase de escritos reúne la Biblia?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La Biblia contiene la revelación»; el docente narra 2 Timoteo 3:14-17; Hebreos 1:1-2 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**2 Timoteo 3:14-17**
+
+> <sup>14</sup> Empero persiste tú en lo que has aprendido y te persuadiste, sabiendo de quién has aprendido;  
+> <sup>15</sup> Y que desde la niñez has sabido las Sagradas Escrituras, las cuales te pueden hacer sabio para la salud por la fe que es en Cristo Jesús.  
+> <sup>16</sup> Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,  
+> <sup>17</sup> Para que el hombre de Dios sea perfecto, enteramente instruído para toda buena obra.  
+
+**Hebreos 1:1-2**
+
+> <sup>1</sup> DIOS, habiendo hablado muchas veces y en muchas maneras en otro tiempo á los padres por los profetas,  
+> <sup>2</sup> En estos postreros días nos ha hablado por el Hijo, al cual constituyó heredero de todo, por el cual asimismo hizo el universo:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -273,6 +289,14 @@ Respuesta: Revelación es lo que, según la tradición, Dios dio a conocer.
 | Cierre | 10 min | Ticket: responde «¿Qué tres datos se necesitan para ubicar una cita?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Qué significa «Biblia» y cómo se ubica un pasaje»; el docente narra Juan 3:16 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 3:16**
+
+> <sup>16</sup> Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -480,6 +504,23 @@ Respuesta: Viene de un término griego que significa libros, y se divide en Anti
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Leer con calma y con ayuda»; el docente narra Hechos 8:26-35 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 8:26-35**
+
+> <sup>26</sup> Empero el ángel del Señor habló á Felipe, diciendo: Levántate y ve hacia el mediodía, al camino que desciende de Jerusalem á Gaza, el cual es desierto.  
+> <sup>27</sup> Entonces él se levantó, y fué: y he aquí un Etiope, eunuco, gobernador de Candace, reina de los Etiopes, el cual era puesto sobre todos sus tesoros, y había venido á adorar á Jerusalem,  
+> <sup>28</sup> Se volvía sentado en su carro, y leyendo el profeta Isaías.  
+> <sup>29</sup> Y el Espíritu dijo á Felipe: Llégate, y júntate á este carro.  
+> <sup>30</sup> Y acudiendo Felipe, le oyó que leía el profeta Isaías, y dijo: Mas ¿entiendes lo que lees?  
+> <sup>31</sup> Y él dijo: ¿Y cómo podré, si alguno no me enseñare? Y rogó á Felipe que subiese, y se sentase con él.  
+> <sup>32</sup> Y el lugar de la Escritura que leía, era éste: Como oveja á la muerte fué llevado; y como cordero mudo delante del que le trasquila, así no abrió su boca:  
+> <sup>33</sup> En su humillación su juicio fué quitado: mas su generación, ¿quién la contará? porque es quitada de la tierra su vida.  
+> <sup>34</sup> Y respondiendo el eunuco á Felipe, dijo: Ruégote ¿de quién el profeta dice esto? ¿de sí, ó de otro alguno?  
+> <sup>35</sup> Entonces Felipe, abriendo su boca, y comenzando desde esta escritura, le anunció el evangelio de Jesús.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -685,6 +726,36 @@ Respuesta: Anota sus dudas y las consulta a su profesora.
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Las parábolas de Jesús»; el docente narra Lucas 10:25-37; Lucas 15:1-7 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 10:25-37**
+
+> <sup>25</sup> Y he aquí, un doctor de la ley se levantó, tentándole y diciendo: Maestro, ¿haciendo qué cosa poseeré la vida eterna?  
+> <sup>26</sup> Y él le dijo: ¿Qué está escrito en la ley? ¿cómo lees?  
+> <sup>27</sup> Y él respondiendo, dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de todas tus fuerzas, y de todo tu entendimiento; y á tu prójimo como á ti mismo.  
+> <sup>28</sup> Y díjole: Bien has respondido: haz esto, y vivirás.  
+> <sup>29</sup> Mas él, queriéndose justificar á sí mismo, dijo á Jesús: ¿Y quién es mi prójimo?  
+> <sup>30</sup> Y respondiendo Jesús, dijo: Un hombre descendía de Jerusalem á Jericó, y cayó en manos de ladrones, los cuales le despojaron; é hiriéndole, se fueron, dejándole medio muerto.  
+> <sup>31</sup> Y aconteció, que descendió un sacerdote por aquel camino, y viéndole, se pasó de un lado.  
+> <sup>32</sup> Y asimismo un Levita, llegando cerca de aquel lugar, y viéndole, se pasó de un lado.  
+> <sup>33</sup> Mas un Samaritano que transitaba, viniendo cerca de él, y viéndole, fué movido á misericordia;  
+> <sup>34</sup> Y llegándose, vendó sus heridas, echándo les aceite y vino; y poniéndole sobre su cabalgadura, llevóle al mesón, y cuidó de él.  
+> <sup>35</sup> Y otro día al partir, sacó dos denarios, y diólos al huésped, y le dijo: Cuídamele; y todo lo que de más gastares, yo cuando vuelva te lo pagaré.  
+> <sup>36</sup> ¿Quién, pues, de estos tres te parece que fué el prójimo de aquél que cayó en manos de los ladrones?  
+> <sup>37</sup> Y él dijo: El que usó con él de misericordia. Entonces Jesús le dijo: Ve, y haz tú lo mismo.  
+
+**Lucas 15:1-7**
+
+> <sup>1</sup> Y SE llegaban á él todos los publicanos y pecadores á oirle.  
+> <sup>2</sup> Y murmuraban los Fariseos y los escribas, diciendo: Este á los pecadores recibe, y con ellos come.  
+> <sup>3</sup> Y él les propuso esta parábola, diciendo:  
+> <sup>4</sup> ¿Qué hombre de vosotros, teniendo cien ovejas, si perdiere una de ellas, no deja las noventa y nueve en el desierto, y va á la que se perdió, hasta que la halle?  
+> <sup>5</sup> Y hallada, la pone sobre sus hombros gozoso;  
+> <sup>6</sup> Y viniendo á casa, junta á los amigos y á los vecinos, diciéndoles: Dadme el parabién, porque he hallado mi oveja que se había perdido.  
+> <sup>7</sup> Os digo, que así habrá más gozo en el cielo de un pecador que se arrepiente, que de noventa y nueve justos, que no necesitan arrepentimiento.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -889,6 +960,24 @@ Respuesta: Enseña a compartir con quien no tiene.
 | Cierre | 10 min | Ticket: responde «¿Qué ayuda menciona la tradición para entender un texto sagrado?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La oración y el Espíritu Santo para comprender»; el docente narra Juan 14:26; Lucas 24:27; Lucas 24:30-32 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 14:26**
+
+> <sup>26</sup> Mas el Consolador, el Espíritu Santo, al cual el Padre enviará en mi nombre, él os enseñará todas las cosas, y os recordará todas las cosas que os he dicho.  
+
+**Lucas 24:27**
+
+> <sup>27</sup> Y comenzando desde Moisés, y de todos los profetas, declarábales en todas las Escrituras lo que de él decían.  
+
+**Lucas 24:30-32**
+
+> <sup>30</sup> Y aconteció, que estando sentado con ellos á la mesa, tomando el pan, bendijo, y partió, y dióles.  
+> <sup>31</sup> Entonces fueron abiertos los ojos de ellos, y le conocieron; mas él se desapareció de los ojos de ellos.  
+> <sup>32</sup> Y decían el uno al otro: ¿No ardía nuestro corazón en nosotros, mientras nos hablaba en el camino, y cuando nos abría las Escrituras?  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -43,9 +43,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,24 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué diferencia hay entre un dato y su interpretación, y qué responsabilidad atribuye el programa a quien investiga?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 11:3-4; 1 Reyes 4:29-34 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 11:3-4**
+
+> <sup>3</sup> Y dijeron los unos á los otros: Vaya, hagamos ladrillo y cozámoslo con fuego. Y fuéles el ladrillo en lugar de piedra, y el betún en lugar de mezcla.  
+> <sup>4</sup> Y dijeron: Vamos, edifiquémonos una ciudad y una torre, cuya cúspide llegue al cielo; y hagámonos un nombre, por si fuéremos esparcidos sobre la faz de toda la tierra.  
+
+**1 Reyes 4:29-34**
+
+> <sup>29</sup> Y dió Dios á Salomón sabiduría, y prudencia muy grande, y anchura de corazón como la arena que está á la orilla del mar.  
+> <sup>30</sup> Que fué mayor la sabiduría de Salomón que la de todos los orientales, y que toda la sabiduría de los Egipcios.  
+> <sup>31</sup> Y aun fué más sabio que todos los hombres; más que Ethán Ezrahita, y que Emán y Calchôl y Darda, hijos de Mahol: y fué nombrado entre todas las naciones de alrededor.  
+> <sup>32</sup> Y propuso tres mil parábolas; y sus versos fueron mil y cinco.  
+> <sup>33</sup> También disertó de los árboles, desde el cedro del Líbano hasta el hisopo que nace en la pared. Asimismo disertó de los animales, de las aves, de los reptiles, y de los peces.  
+> <sup>34</sup> Y venían de todos los pueblos á oir la sabiduría de Salomón, y de todos los reyes de la tierra, donde había llegado la fama de su sabiduría.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -273,6 +291,69 @@ Respuesta: El relato cuenta su sabiduría y su saber sobre plantas y animales; l
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Salmos 19:1-6; Salmos 104; Romanos 1:20; Daniel 1:17; Números 24:16 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmos 19:1-6**
+
+> <sup>1</sup> Al Músico principal: Salmo de David. LOS cielos cuentan la gloria de Dios, y la expansión denuncia la obra de sus manos.  
+> <sup>2</sup> El un día emite palabra al otro día, y la una noche á la otra noche declara sabiduría.  
+> <sup>3</sup> No hay dicho, ni palabras, ni es oída su voz.  
+> <sup>4</sup> Por toda la tierra salió su hilo, y al cabo del mundo sus palabras. En ellos puso tabernáculo para el sol.  
+> <sup>5</sup> Y él, como un novio que sale de su tálamo, alégrase cual gigante para correr el camino.  
+> <sup>6</sup> Del un cabo de los cielos es su salida, y su giro hasta la extremidad de ellos: y no hay quien se esconda de su calor.  
+
+**Salmos 104**
+
+> <sup>1</sup> BENDICE, alma mía, á Jehová. Jehová, Dios mío, mucho te has engrandecido; haste vestido de gloria y de magnificencia.  
+> <sup>2</sup> El que se cubre de luz como de vestidura, que extiende los cielos como una cortina;  
+> <sup>3</sup> Que establece sus aposentos entre las aguas; el que pone las nubes por su carroza, el que anda sobre las alas del viento;  
+> <sup>4</sup> El que hace á sus ángeles espíritus, sus ministros al fuego flameante.  
+> <sup>5</sup> El fundó la tierra sobre sus basas; no será jamás removida.  
+> <sup>6</sup> Con el abismo, como con vestido, la cubriste; sobre los montes estaban las aguas.  
+> <sup>7</sup> A tu reprensión huyeron; al sonido de tu trueno se apresuraron;  
+> <sup>8</sup> Subieron los montes, descendieron los valles, al lugar que tú les fundaste.  
+> <sup>9</sup> Pusísteles término, el cual no traspasarán; ni volverán á cubrir la tierra.  
+> <sup>10</sup> Tú eres el que envías las fuentes por los arroyos; van entre los montes.  
+> <sup>11</sup> Abrevan á todas las bestias del campo: quebrantan su sed los asnos montaraces.  
+> <sup>12</sup> Junto á aquellos habitarán las aves de los cielos; entre las ramas dan voces.  
+> <sup>13</sup> El que riega los montes desde sus aposentos: del fruto de sus obras se sacia la tierra.  
+> <sup>14</sup> El que hace producir el heno para las bestias, y la hierba para el servicio del hombre; sacando el pan de la tierra.  
+> <sup>15</sup> Y el vino que alegra el corazón del hombre, y el aceite que hace lucir el rostro, y el pan que sustenta el corazón del hombre.  
+> <sup>16</sup> Llénanse de jugo los árboles de Jehová, los cedros del Líbano que él plantó.  
+> <sup>17</sup> Allí anidan las aves; en las hayas hace su casa la cigüeña.  
+> <sup>18</sup> Los montes altos para las cabras monteses; las peñas, madrigueras para los conejos.  
+> <sup>19</sup> Hizo la luna para los tiempos: el sol conoce su ocaso.  
+> <sup>20</sup> Pone las tinieblas, y es la noche: en ella corretean todas las bestias de la selva.  
+> <sup>21</sup> Los leoncillos braman á la presa, y para buscar de Dios su comida.  
+> <sup>22</sup> Sale el sol, recógense, y échanse en sus cuevas.  
+> <sup>23</sup> Sale el hombre á su hacienda, y á su labranza hasta la tarde.  
+> <sup>24</sup> ¡Cuán muchas son tus obras, oh Jehová! Hiciste todas ellas con sabiduría: la tierra está llena de tus beneficios.  
+> <sup>25</sup> Asimismo esta gran mar y ancha de términos: en ella pescados sin número, animales pequeños y grandes.  
+> <sup>26</sup> Allí andan navíos; allí este leviathán que hiciste para que jugase en ella.  
+> <sup>27</sup> Todos ellos esperan en ti, para que les des su comida á su tiempo.  
+> <sup>28</sup> Les das, recogen; abres tu mano, hártanse de bien.  
+> <sup>29</sup> Escondes tu rostro, túrbanse: les quitas el espíritu, dejan de ser, y tórnanse en su polvo.  
+> <sup>30</sup> Envías tu espíritu, críanse: y renuevas la haz de la tierra.  
+> <sup>31</sup> Sea la gloria de Jehová para siempre; alégrese Jehová en sus obras;  
+> <sup>32</sup> El cual mira á la tierra, y ella tiembla; toca los montes, y humean.  
+> <sup>33</sup> A Jehová cantaré en mi vida: á mi Dios salmearé mientras viviere.  
+> <sup>34</sup> Serme ha suave hablar de él: yo me alegraré en Jehová.  
+> <sup>35</sup> Sean consumidos de la tierra los pecadores, y los impíos dejen de ser. Bendice, alma mía, á Jehová. Aleluya.  
+
+**Romanos 1:20**
+
+> <sup>20</sup> Porque las cosas invisibles de él, su eterna potencia y divinidad, se echan de ver desde la creación del mundo, siendo entendidas por las cosas que son hechas; de modo que son inexcusables:  
+
+**Daniel 1:17**
+
+> <sup>17</sup> Y á estos cuatro muchachos dióles Dios conocimiento é inteligencia en todas letras y ciencia: mas Daniel tuvo entendimiento en toda visión y sueños.  
+
+**Números 24:16**
+
+> <sup>16</sup> Dijo el que oyó los dichos de Jehová, y el que sabe la ciencia del Altísimo, el que vió la visión del Omnipotente; caído, mas abiertos los ojos:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -476,6 +557,30 @@ Respuesta: Salmos 104
 | Cierre | 10 min | Ticket: responde «¿Qué criterios propone el programa para distinguir un buen uso de un mal uso del conocimiento y qué lugar da a la dignidad humana?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 3:22; Job 28:28; Proverbios 2:10; Salmos 37:27; Génesis 1:27 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 3:22**
+
+> <sup>22</sup> Y dijo Jehová Dios: He aquí el hombre es como uno de Nos sabiendo el bien y el mal: ahora, pues, porque no alargue su mano, y tome también del árbol de la vida, y coma, y viva para siempre:  
+
+**Job 28:28**
+
+> <sup>28</sup> Y dijo al hombre: He aquí que el temor del Señor es la sabiduría, y el apartarse del mal la inteligencia.  
+
+**Proverbios 2:10**
+
+> <sup>10</sup> Cuando la sabiduría entrare en tu corazón, y la ciencia fuere dulce á tu alma,  
+
+**Salmos 37:27**
+
+> <sup>27</sup> Apártate del mal, y haz el bien, y vivirás para siempre.  
+
+**Génesis 1:27**
+
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -681,6 +786,31 @@ Respuesta: Según el programa evangélico, la dignidad de cada persona nace de q
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Corintios 7:23; Filipenses 4:8; Gálatas 5:1; Juan 8:31-32; Romanos 6:22 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Corintios 7:23**
+
+> <sup>23</sup> Por precio sois comprados; no os hagáis siervos de los hombres.  
+
+**Filipenses 4:8**
+
+> <sup>8</sup> Por lo demás, hermanos, todo lo que es verdadero, todo lo honesto, todo lo justo, todo lo puro, todo lo amable, todo lo que es de buen nombre; si hay virtud alguna, si alguna alabanza, en esto pensad.  
+
+**Gálatas 5:1**
+
+> <sup>1</sup> ESTAD, pues, firmes en la libertad con que Cristo nos hizo libres, y no volváis otra vez á ser presos en el yugo de servidumbre.  
+
+**Juan 8:31-32**
+
+> <sup>31</sup> Y decía Jesús á los Judíos que le habían creído: Si vosotros permaneciereis en mi palabra, seréis verdaderamente mis discípulos;  
+> <sup>32</sup> Y conoceréis la verdad, y la verdad os libertará.  
+
+**Romanos 6:22**
+
+> <sup>22</sup> Mas ahora, librados del pecado, y hechos siervos á Dios, tenéis por vuestro fruto la santificación, y por fin la vida eterna.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -884,6 +1014,85 @@ Respuesta: Que critica absolutizarla, no el método científico
 | Cierre | 10 min | Ticket: responde «¿Qué aportes de personas creyentes menciona el programa y cómo se redacta una biografía breve que no exagere?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Proverbios 2:6; Génesis 41:14-48; Daniel 1:17; 2 Crónicas 26:15; Éxodo 31:1-5; Génesis 6:9-22 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Proverbios 2:6**
+
+> <sup>6</sup> Porque Jehová da la sabiduría, y de su boca viene el conocimiento y la inteligencia.  
+
+**Génesis 41:14-48**
+
+> <sup>14</sup> Entonces Faraón envió y llamó á José; é hiciéronle salir corriendo de la cárcel, y le cortaron el pelo, y mudaron sus vestidos, y vino á Faraón.  
+> <sup>15</sup> Y dijo Faraón á José: Yo he tenido un sueño, y no hay quien lo declare; mas he oído decir de ti, que oyes sueños para declararlos.  
+> <sup>16</sup> Y respondió José á Faraón, diciendo: No está en mí; Dios será el que responda paz á Faraón.  
+> <sup>17</sup> Entonces Faraón dijo á José: En mi sueño parecíame que estaba á la orilla del río:  
+> <sup>18</sup> Y que del río subían siete vacas de gruesas carnes y hermosa apariencia, que pacían en el prado:  
+> <sup>19</sup> Y que otras siete vacas subían después de ellas, flacas y de muy fea traza; tan extenuadas, que no he visto otras semejantes en toda la tierra de Egipto en fealdad:  
+> <sup>20</sup> Y las vacas flacas y feas devoraban á las siete primeras vacas gruesas:  
+> <sup>21</sup> Y entraban en sus entrañas, mas no se conocía que hubiesen entrado en ellas, porque su parecer era aún malo, como de primero. Y yo desperté.  
+> <sup>22</sup> Vi también soñando, que siete espigas subían en una misma caña llenas y hermosas;  
+> <sup>23</sup> Y que otras siete espigas menudas, marchitas, abatidas del Solano, subían después de ellas:  
+> <sup>24</sup> Y las espigas menudas devoraban á las siete espigas hermosas: y helo dicho á los magos, mas no hay quien me lo declare.  
+> <sup>25</sup> Entonces respondió José á Faraón: El sueño de Faraón es uno mismo: Dios ha mostrado á Faraón lo que va á hacer.  
+> <sup>26</sup> Las siete vacas hermosas siete años son; y las espigas hermosas son siete años: el sueño es uno mismo.  
+> <sup>27</sup> También las siete vacas flacas y feas que subían tras ellas, son siete años; y las siete espigas menudas y marchitas del Solano, siete años serán de hambre.  
+> <sup>28</sup> Esto es lo que respondo á Faraón. Lo que Dios va á hacer, halo mostrado á Faraón.  
+> <sup>29</sup> He aquí vienen siete años de grande hartura en toda la tierra de Egipto:  
+> <sup>30</sup> Y levantarse han tras ellos siete años de hambre; y toda la hartura será olvidada en la tierra de Egipto; y el hambre consumirá la tierra;  
+> <sup>31</sup> Y aquella abundancia no se echará de ver á causa del hambre siguiente, la cual será gravísima.  
+> <sup>32</sup> Y el suceder el sueño á Faraón dos veces, significa que la cosa es firme de parte de Dios, y que Dios se apresura á hacerla.  
+> <sup>33</sup> Por tanto, provéase ahora Faraón de un varón prudente y sabio, y póngalo sobre la tierra de Egipto.  
+> <sup>34</sup> Haga esto Faraón, y ponga gobernadores sobre el país, y quinte la tierra de Egipto en los siete años de la hartura;  
+> <sup>35</sup> Y junten toda la provisión de estos buenos años que vienen, y alleguen el trigo bajo la mano de Faraón para mantenimiento de las ciudades; y guárdenlo.  
+> <sup>36</sup> Y esté aquella provisión en depósito para el país, para los siete años del hambre que serán en la tierra de Egipto; y el país no perecerá de hambre.  
+> <sup>37</sup> Y el negocio pareció bien á Faraón, y á sus siervos.  
+> <sup>38</sup> Y dijo Faraón á sus siervos: ¿Hemos de hallar otro hombre como éste, en quien haya espíritu de Dios?  
+> <sup>39</sup> Y dijo Faraón á José: Pues que Dios te ha hecho saber todo esto, no hay entendido ni sabio como tú:  
+> <sup>40</sup> Tú serás sobre mi casa, y por tu dicho se gobernará todo mi pueblo: solamente en el trono seré yo mayor que tú.  
+> <sup>41</sup> Dijo más Faraón á José: He aquí yo te he puesto sobre toda la tierra de Egipto.  
+> <sup>42</sup> Entonces Faraón quitó su anillo de su mano, y púsolo en la mano de José, é hízole vestir de ropas de lino finísimo, y puso un collar de oro en su cuello;  
+> <sup>43</sup> E hízolo subir en su segundo carro, y pregonaron delante de él: Doblad la rodilla: y púsole sobre toda la tierra de Egipto.  
+> <sup>44</sup> Y dijo Faraón á José: Yo Faraón; y sin ti ninguno alzará su mano ni su pie en toda la tierra de Egipto.  
+> <sup>45</sup> Y llamó Faraón el nombre de José, Zaphnath-paaneah; y dióle por mujer á Asenath, hija de Potipherah, sacerdote de On. Y salió José por toda la tierra de Egipto.  
+> <sup>46</sup> Y era José de edad de treinta años cuando fué presentado delante de Faraón, rey de Egipto: y salió José de delante de Faraón, y transitó por toda la tierra de Egipto.  
+> <sup>47</sup> E hizo la tierra en aquellos siete años de hartura á montones.  
+> <sup>48</sup> Y él juntó todo el mantenimiento de los siete años que fueron en la tierra de Egipto, y guardó mantenimiento en las ciudades, poniendo en cada ciudad el mantenimiento del campo de sus alrededores.  
+
+**Daniel 1:17**
+
+> <sup>17</sup> Y á estos cuatro muchachos dióles Dios conocimiento é inteligencia en todas letras y ciencia: mas Daniel tuvo entendimiento en toda visión y sueños.  
+
+**2 Crónicas 26:15**
+
+> <sup>15</sup> E hizo en Jerusalem máquinas por industria de ingenieros, para que estuviesen en las torres y en los baluartes, para arrojar saetas y grandes piedras, y su fama se extendió lejos, porque se ayudó maravillosamente, hasta hacerse fuerte.  
+
+**Éxodo 31:1-5**
+
+> <sup>1</sup> Y HABLÓ Jehová á Moisés, diciendo:  
+> <sup>2</sup> Mira, yo he llamado por su nombre á Bezaleel, hijo de Uri, hijo de Hur, de la tribu de Judá;  
+> <sup>3</sup> Y lo he henchido de espíritu de Dios, en sabiduría, y en inteligencia, y en ciencia, y en todo artificio,  
+> <sup>4</sup> Para inventar diseños, para trabajar en oro, y en plata, y en metal,  
+> <sup>5</sup> Y en artificio de piedras para engastar las, y en artificio de madera; para obrar en toda suerte de labor.  
+
+**Génesis 6:9-22**
+
+> <sup>9</sup> Estas son las generaciones de Noé: Noé, varón justo, perfecto fué en sus generaciones; con Dios caminó Noé.  
+> <sup>10</sup> Y engendró Noé tres hijos: á Sem, á Châm, y á Japhet.  
+> <sup>11</sup> Y corrompióse la tierra delante de Dios, y estaba la tierra llena de violencia.  
+> <sup>12</sup> Y miró Dios la tierra, y he aquí que estaba corrompida; porque toda carne había corrompido su camino sobre la tierra.  
+> <sup>13</sup> Y dijo Dios á Noé: El fin de toda carne ha venido delante de mí; porque la tierra está llena de violencia á causa de ellos; y he aquí que yo los destruiré con la tierra.  
+> <sup>14</sup> Hazte un arca de madera de Gopher: harás aposentos en el arca, y la embetunarás con brea por dentro y por fuera.  
+> <sup>15</sup> Y de esta manera la harás: de trescientos codos la longitud del arca, de cincuenta codos su anchura, y de treinta codos su altura.  
+> <sup>16</sup> Una ventana harás al arca, y la acabarás á un codo de elevación por la parte de arriba: y pondrás la puerta del arca á su lado; y le harás piso bajo, segundo y tercero.  
+> <sup>17</sup> Y yo, he aquí que yo traigo un diluvio de aguas sobre la tierra, para destruir toda carne en que haya espíritu de vida debajo del cielo; todo lo que hay en la tierra morirá.  
+> <sup>18</sup> Mas estableceré mi pacto contigo, y entrarás en el arca tú, y tus hijos y tu mujer, y las mujeres de tus hijos contigo.  
+> <sup>19</sup> Y de todo lo que vive, de toda carne, dos de cada especie meterás en el arca, para que tengan vida contigo; macho y hembra serán.  
+> <sup>20</sup> De las aves según su especie, y de las bestias según su especie, de todo reptil de la tierra según su especie, dos de cada especie entrarán contigo para que hayan vida.  
+> <sup>21</sup> Y toma contigo de toda vianda que se come, y allégala á ti; servirá de alimento para ti y para ellos.  
+> <sup>22</sup> E hízolo así Noé; hizo conforme á todo lo que Dios le mandó.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -42,9 +42,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,6 +67,26 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué quiere decir la tradición cuando llama «soberano» a Dios?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Isaías 43:13; 1 Timoteo 6:15; Daniel 4:3; 2 Crónicas 20:6 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Isaías 43:13**
+
+> <sup>13</sup> Aun antes que hubiera día, yo era; y no hay quien de mi mano libre: si yo hiciere, ¿quién lo estorbará?  
+
+**1 Timoteo 6:15**
+
+> <sup>15</sup> La cual á su tiempo mostrará el Bienaventurado y solo Poderoso, Rey de reyes, y Señor de señores;  
+
+**Daniel 4:3**
+
+> <sup>3</sup> ¡Cuán grandes son sus señales, y cuán potentes sus maravillas! Su reino, reino sempiterno, y su señorío hasta generación y generación.  
+
+**2 Crónicas 20:6**
+
+> <sup>6</sup> Y dijo: Jehová Dios de nuestros padres, ¿no eres tú Dios en los cielos, y te enseñoreas en todos los reinos de las Gentes? ¿no está en tu mano tal fuerza y potencia, que no hay quien te resista?  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -272,6 +292,47 @@ Respuesta: Que su poder es limitado y debe rendir cuentas
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 9:1-17; Juan 19:11; Romanos 13:1; Romanos 13:7; 1 Timoteo 2:2-3 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 9:1-17**
+
+> <sup>1</sup> Y BENDIJO Dios á Noé y á sus hijos, y díjoles: Fructificad, y multiplicad, y henchid la tierra:  
+> <sup>2</sup> Y vuestro temor y vuestro pavor será sobre todo animal de la tierra, y sobre toda ave de los cielos, en todo lo que se moverá en la tierra, y en todos los peces del mar: en vuestra mano son entregados.  
+> <sup>3</sup> Todo lo que se mueve y vive, os será para mantenimiento: así como las legumbres y hierbas, os lo he dado todo.  
+> <sup>4</sup> Empero carne con su vida, que es su sangre, no comeréis.  
+> <sup>5</sup> Porque ciertamente demandaré la sangre de vuestras vidas; de mano de todo animal la demandaré, y de mano del hombre; de mano del varón su hermano demandaré la vida del hombre.  
+> <sup>6</sup> El que derramare sangre del hombre, por el hombre su sangre será derramada; porque á imagen de Dios es hecho el hombre.  
+> <sup>7</sup> Mas vosotros fructificad, y multiplicaos; procread abundantemente en la tierra, y multiplicaos en ella.  
+> <sup>8</sup> Y habló Dios á Noé y á sus hijos con él, diciendo:  
+> <sup>9</sup> Yo, he aquí que yo establezco mi pacto con vosotros, y con vuestra simiente después de vosotros;  
+> <sup>10</sup> Y con toda alma viviente que está con vosotros, de aves, de animales, y de toda bestia de la tierra que está con vosotros; desde todos los que salieron del arca hasta todo animal de la tierra.  
+> <sup>11</sup> Estableceré mi pacto con vosotros, y no fenecerá ya más toda carne con aguas de diluvio; ni habrá más diluvio para destruir la tierra.  
+> <sup>12</sup> Y dijo Dios: Esta será la señal del pacto que yo establezco entre mí y vosotros y toda alma viviente que está con vosotros, por siglos perpetuos:  
+> <sup>13</sup> Mi arco pondré en las nubes, el cual será por señal de convenio entre mí y la tierra.  
+> <sup>14</sup> Y será que cuando haré venir nubes sobre la tierra, se dejará ver entonces mi arco en las nubes.  
+> <sup>15</sup> Y acordarme he del pacto mío, que hay entre mí y vosotros y toda alma viviente de toda carne; y no serán más las aguas por diluvio para destruir toda carne.  
+> <sup>16</sup> Y estará el arco en las nubes, y verlo he para acordarme del pacto perpetuo entre Dios y toda alma viviente, con toda carne que hay sobre la tierra.  
+> <sup>17</sup> Dijo, pues, Dios á Noé: Esta será la señal del pacto que he establecido entre mí y toda carne que está sobre la tierra.  
+
+**Juan 19:11**
+
+> <sup>11</sup> Respondió Jesús: Ninguna potestad tendrías contra mí, si no te fuese dado de arriba: por tanto, el que á ti me ha entregado, mayor pecado tiene.  
+
+**Romanos 13:1**
+
+> <sup>1</sup> TODA alma se someta á las potestades superiores; porque no hay potestad sino de Dios; y las que son, de Dios son ordenadas.  
+
+**Romanos 13:7**
+
+> <sup>7</sup> Pagad á todos lo que debéis: al que tributo, tributo; al que pecho, pecho; al que temor, temor; al que honra, honra.  
+
+**1 Timoteo 2:2-3**
+
+> <sup>2</sup> Por los reyes y por todos los que están en eminencia, para que vivamos quieta y reposadamente en toda piedad y honestidad.  
+> <sup>3</sup> Porque esto es bueno y agradable delante de Dios nuestro Salvador;  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes son inventados.
@@ -475,6 +536,36 @@ Respuesta: No se obedece; se avisa a un adulto de confianza
 | Cierre | 10 min | Ticket: responde «¿Qué debe hacer un Estado justo, según estos textos?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Romanos 13:1-7; Levítico 19:15; Salmos 106:3; Proverbios 11:11; Isaías 1:17 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Romanos 13:1-7**
+
+> <sup>1</sup> TODA alma se someta á las potestades superiores; porque no hay potestad sino de Dios; y las que son, de Dios son ordenadas.  
+> <sup>2</sup> Así que, el que se opone á la potestad, á la ordenación de Dios resiste: y los que resisten, ellos mismos ganan condenación para sí.  
+> <sup>3</sup> Porque los magistrados no son para temor al que bien hace, sino al malo. ¿Quieres pues no temer la potestad? haz lo bueno, y tendrás alabanza de ella;  
+> <sup>4</sup> Porque es ministro de Dios para tu bien. Mas si hicieres lo malo, teme: porque no en vano lleva el cuchillo; porque es ministro de Dios, vengador para castigo al que hace lo malo.  
+> <sup>5</sup> Por lo cual es necesario que le estéis sujetos, no solamente por la ira, mas aun por la conciencia.  
+> <sup>6</sup> Porque por esto pagáis también los tributos; porque son ministros de Dios que sirven á esto mismo.  
+> <sup>7</sup> Pagad á todos lo que debéis: al que tributo, tributo; al que pecho, pecho; al que temor, temor; al que honra, honra.  
+
+**Levítico 19:15**
+
+> <sup>15</sup> No harás agravio en el juicio: no tendrás respeto al pobre, ni honrarás la cara del grande: con justicia juzgarás á tu prójimo.  
+
+**Salmos 106:3**
+
+> <sup>3</sup> Dichosos los que guardan juicio, los que hacen justicia en todo tiempo.  
+
+**Proverbios 11:11**
+
+> <sup>11</sup> Por la bendición de los rectos la ciudad será engrandecida: mas por la boca de los impíos ella será trastornada.  
+
+**Isaías 1:17**
+
+> <sup>17</sup> Aprended á hacer bien; buscad juicio, restituid al agraviado, oid en derecho al huérfano, amparad á la viuda.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -680,6 +771,27 @@ Respuesta: Levítico 19:15
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Romanos 13:1; Romanos 13:7; Tito 3:1; 1 Pedro 2:13-14 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Romanos 13:1**
+
+> <sup>1</sup> TODA alma se someta á las potestades superiores; porque no hay potestad sino de Dios; y las que son, de Dios son ordenadas.  
+
+**Romanos 13:7**
+
+> <sup>7</sup> Pagad á todos lo que debéis: al que tributo, tributo; al que pecho, pecho; al que temor, temor; al que honra, honra.  
+
+**Tito 3:1**
+
+> <sup>1</sup> AMONÉSTALES que se sujeten á los príncipes y potestades, que obedezcan, que estén prontos á toda buena obra.  
+
+**1 Pedro 2:13-14**
+
+> <sup>13</sup> Sed pues sujetos á toda ordenación humana por respeto á Dios: ya sea al rey, como á superior;  
+> <sup>14</sup> Ya á los gobernadores, como de él enviados para venganza de los malhechores, y para loor de los que hacen bien.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes son inventados.
@@ -883,6 +995,34 @@ Respuesta: Dar lo que corresponde, como enseña Romanos 13:7
 | Cierre | 10 min | Ticket: responde «¿Cuándo, según el programa, se justifica no obedecer, y cómo se hace?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 22:17-21; Hechos 4:19; Romanos 12:1; Romanos 13:7; Daniel 1:8 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 22:17-21**
+
+> <sup>17</sup> Dinos pues, ¿qué te parece? ¿es lícito dar tributo á César, ó no?  
+> <sup>18</sup> Mas Jesús, entendida la malicia de ellos, les dice: ¿Por qué me tentáis, hipócritas?  
+> <sup>19</sup> Mostradme la moneda del tributo. Y ellos le presentaron un denario.  
+> <sup>20</sup> Entonces les dice: ¿Cúya es esta figura, y lo que está encima escrito?  
+> <sup>21</sup> Dícenle: De César. Y díceles: Pagad pues á César lo que es de César, y á Dios lo que es de Dios.  
+
+**Hechos 4:19**
+
+> <sup>19</sup> Entonces Pedro y Juan, respondiendo, les dijeron: Juzgad si es justo delante de Dios obedecer antes á vosotros que á Dios:  
+
+**Romanos 12:1**
+
+> <sup>1</sup> ASÍ que, hermanos, os ruego por las misericordias de Dios, que presentéis vuestros cuerpos en sacrificio vivo, santo, agradable á Dios, que es vuestro racional culto.  
+
+**Romanos 13:7**
+
+> <sup>7</sup> Pagad á todos lo que debéis: al que tributo, tributo; al que pecho, pecho; al que temor, temor; al que honra, honra.  
+
+**Daniel 1:8**
+
+> <sup>8</sup> Y Daniel propuso en su corazón de no contaminarse en la ración de la comida del rey, ni en el vino de su beber: pidió por tanto al príncipe de los eunucos de no contaminarse.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

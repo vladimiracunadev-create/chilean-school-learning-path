@@ -41,9 +41,9 @@
 - [Programa de Religión Ortodoxa (texto del decreto en LeyChile, BCN)](https://www.bcn.cl/leychile/navegar?idNorma=130833)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,6 +66,21 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué pidió la voz del relato a los discípulos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Una voz que pide escuchar a Jesús»; el docente narra Mateo 17:1-8 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 17:1-8**
+
+> <sup>1</sup> Y DESPUÉS de seis días, Jesús toma á Pedro, y á Jacobo, y á Juan su hermano, y los lleva aparte á un monte alto:  
+> <sup>2</sup> Y se transfiguró delante de ellos; y resplandeció su rostro como el sol, y sus vestidos fueron blancos como la luz.  
+> <sup>3</sup> Y he aquí les aparecieron Moisés y Elías, hablando con él.  
+> <sup>4</sup> Y respondiendo Pedro, dijo á Jesús: Señor, bien es que nos quedemos aquí: si quieres, hagamos aquí tres pabellones: para ti uno, y para Moisés otro, y otro para Elías.  
+> <sup>5</sup> Y estando aún él hablando, he aquí una nube de luz que los cubrió; y he aquí una voz de la nube, que dijo: Este es mi Hijo amado, en el cual tomo contentamiento: á él oid.  
+> <sup>6</sup> Y oyendo esto los discípulos, cayeron sobre sus rostros, y temieron en gran manera.  
+> <sup>7</sup> Entonces Jesús llegando, los tocó, y dijo: Levantaos, y no temáis.  
+> <sup>8</sup> Y alzando ellos sus ojos, á nadie vieron, sino á solo Jesús.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -272,6 +287,21 @@ Respuesta: B, A, C
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La oración: hablar con Dios»; el docente narra Lucas 11:1-4; Mateo 6:6 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 11:1-4**
+
+> <sup>1</sup> Y ACONTECIÓ que estando él orando en un lugar, como acabó, uno de sus discípulos le dijo: Señor, enséñanos á orar, como también Juan enseñó á sus discípulos.  
+> <sup>2</sup> Y les dijo: Cuando orareis, decid: Padre nuestro que estás en los cielos; sea tu nombre santificado. Venga tu reino. Sea hecha tu voluntad, como en el cielo, así también en la tierra.  
+> <sup>3</sup> El pan nuestro de cada día, dános lo hoy.  
+> <sup>4</sup> Y perdónanos nuestros pecados, porque también nosotros perdonamos á todos los que nos deben. Y no nos metas en tentación, mas líbranos del malo.  
+
+**Mateo 6:6**
+
+> <sup>6</sup> Mas tú, cuando oras, éntrate en tu cámara, y cerrada tu puerta, ora á tu Padre que está en secreto; y tu Padre que ve en secreto, te recompensará en público.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -475,6 +505,20 @@ Respuesta: Saludar
 | Cierre | 10 min | Ticket: responde «¿Qué cambia en la conversación cuando hay respeto y cariño?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El amor mejora cómo nos hablamos»; el docente narra Juan 13:34-35; 1 Juan 4:7-8 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 13:34-35**
+
+> <sup>34</sup> Un mandamiento nuevo os doy: Que os améis unos á otros: como os he amado, que también os améis los unos á los otros.  
+> <sup>35</sup> En esto conocerán todos que sois mis discípulos, si tuviereis amor los unos con los otros.  
+
+**1 Juan 4:7-8**
+
+> <sup>7</sup> Carísimos, amémonos unos á otros; porque el amor es de Dios. Cualquiera que ama, es nacido de Dios, y conoce á Dios.  
+> <sup>8</sup> El que no ama, no conoce á Dios; porque Dios es amor.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

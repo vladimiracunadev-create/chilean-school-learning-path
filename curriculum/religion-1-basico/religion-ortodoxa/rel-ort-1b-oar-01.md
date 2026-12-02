@@ -42,9 +42,9 @@
 - [Programa de Religión Ortodoxa (texto del decreto en LeyChile, BCN)](https://www.bcn.cl/leychile/navegar?idNorma=130833)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,6 +67,38 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué hace el curso para cuidar lo que recibió?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La naturaleza: un regalo para cuidar»; el docente narra Génesis 1:1-25 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:1-25**
+
+> <sup>1</sup> EN el principio crió Dios los cielos y la tierra.  
+> <sup>2</sup> Y la tierra estaba desordenada y vacía, y las tinieblas estaban sobre la haz del abismo, y el Espíritu de Dios se movía sobre la haz de las aguas.  
+> <sup>3</sup> Y dijo Dios: Sea la luz: y fué la luz.  
+> <sup>4</sup> Y vió Dios que la luz era buena: y apartó Dios la luz de las tinieblas.  
+> <sup>5</sup> Y llamó Dios á la luz Día, y á las tinieblas llamó Noche: y fué la tarde y la mañana un día.  
+> <sup>6</sup> Y dijo Dios: Haya expansión en medio de las aguas, y separe las aguas de las aguas.  
+> <sup>7</sup> E hizo Dios la expansión, y apartó las aguas que estaban debajo de la expansión, de las aguas que estaban sobre la expansión: y fué así.  
+> <sup>8</sup> Y llamó Dios á la expansión Cielos: y fué la tarde y la mañana el día segundo.  
+> <sup>9</sup> Y dijo Dios: Júntense las aguas que están debajo de los cielos en un lugar, y descúbrase la seca: y fué así.  
+> <sup>10</sup> Y llamó Dios á la seca Tierra, y á la reunión de las aguas llamó Mares: y vió Dios que era bueno.  
+> <sup>11</sup> Y dijo Dios: Produzca la tierra hierba verde, hierba que dé simiente; árbol de fruto que dé fruto según su género, que su simiente esté en él, sobre la tierra: y fué así.  
+> <sup>12</sup> Y produjo la tierra hierba verde, hierba que da simiente según su naturaleza, y árbol que da fruto, cuya simiente está en él, según su género: y vió Dios que era bueno.  
+> <sup>13</sup> Y fué la tarde y la mañana el día tercero.  
+> <sup>14</sup> Y dijo Dios: Sean lumbreras en la expansión de los cielos para apartar el día y la noche: y sean por señales, y para las estaciones, y para días y años;  
+> <sup>15</sup> Y sean por lumbreras en la expansión de los cielos para alumbrar sobre la tierra: y fué así.  
+> <sup>16</sup> E hizo Dios las dos grandes lumbreras; la lumbrera mayor para que señorease en el día, y la lumbrera menor para que señorease en la noche: hizo también las estrellas.  
+> <sup>17</sup> Y púsolas Dios en la expansión de los cielos, para alumbrar sobre la tierra,  
+> <sup>18</sup> Y para señorear en el día y en la noche, y para apartar la luz y las tinieblas: y vió Dios que era bueno.  
+> <sup>19</sup> Y fué la tarde y la mañana el día cuarto.  
+> <sup>20</sup> Y dijo Dios: Produzcan las aguas reptil de ánima viviente, y aves que vuelen sobre la tierra, en la abierta expansión de los cielos.  
+> <sup>21</sup> Y crió Dios las grandes ballenas, y toda cosa viva que anda arrastrando, que las aguas produjeron según su género, y toda ave alada según su especie: y vió Dios que era bueno.  
+> <sup>22</sup> Y Dios los bendijo diciendo: Fructificad y multiplicad, y henchid las aguas en los mares, y las aves se multipliquen en la tierra.  
+> <sup>23</sup> Y fué la tarde y la mañana el día quinto.  
+> <sup>24</sup> Y dijo Dios: Produzca la tierra seres vivientes según su género, bestias y serpientes y animales de la tierra según su especie: y fué así.  
+> <sup>25</sup> E hizo Dios animales de la tierra según su género, y ganado según su género, y todo animal que anda arrastrando sobre la tierra según su especie: y vió Dios que era bueno.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -272,6 +304,18 @@ Respuesta: Cuatro días
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La vida se vive con otros»; el docente narra Génesis 2:7; Génesis 2:18 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 2:7**
+
+> <sup>7</sup> Formó, pues, Jehová Dios al hombre del polvo de la tierra, y alentó en su nariz soplo de vida; y fué el hombre en alma viviente.  
+
+**Génesis 2:18**
+
+> <sup>18</sup> Y dijo Jehová Dios: No es bueno que el hombre esté solo; haréle ayuda idónea para él.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -476,6 +520,19 @@ Respuesta: De Carla y de Diego
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Gracias por las maravillas»; el docente narra Salmo 104:14; Salmo 104:24-25 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmo 104:14**
+
+> <sup>14</sup> El que hace producir el heno para las bestias, y la hierba para el servicio del hombre; sacando el pan de la tierra.  
+
+**Salmo 104:24-25**
+
+> <sup>24</sup> ¡Cuán muchas son tus obras, oh Jehová! Hiciste todas ellas con sabiduría: la tierra está llena de tus beneficios.  
+> <sup>25</sup> Asimismo esta gran mar y ancha de términos: en ella pescados sin número, animales pequeños y grandes.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -679,6 +736,23 @@ Respuesta: Porque riega las plantas
 | Cierre | 10 min | Ticket: responde «¿Qué hacía la comunidad del relato para vivir unida?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La comunidad cristiana»; el docente narra Hechos 2:42-47; 2 Corintios 5:17 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 2:42-47**
+
+> <sup>42</sup> Y perseveraban en la doctrina de los apóstoles, y en la comunión, y en el partimiento del pan, y en las oraciones.  
+> <sup>43</sup> Y toda persona tenía temor: y muchas maravillas y señales eran hechas por los apóstoles.  
+> <sup>44</sup> Y todos los que creían estaban juntos; y tenían todas las cosas comunes;  
+> <sup>45</sup> Y vendían las posesiones, y las haciendas, y repartíanlas á todos, como cada uno había menester.  
+> <sup>46</sup> Y perseverando unánimes cada día en el templo, y partiendo el pan en las casas, comían juntos con alegría y con sencillez de corazón,  
+> <sup>47</sup> Alabando á Dios, y teniendo gracia con todo el pueblo. Y el Señor añadía cada día á la iglesia los que habían de ser salvos.  
+
+**2 Corintios 5:17**
+
+> <sup>17</sup> De modo que si alguno está en Cristo, nueva criatura es: las cosas viejas pasaron; he aquí todas son hechas nuevas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,68 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿En qué se diferencian las tres personas y qué puede aportar cada una?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Cada persona es única»; el docente narra Salmo 139,1-4; Salmo 139,13-14 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Salmo 139**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Al Músico principal: Salmo de David. OH Jehová, tú me has examinado y conocido.  
+> <sup>2</sup> Tú has conocido mi sentarme y mi levantarme, has entendido desde lejos mis pensamientos.  
+> <sup>3</sup> Mi senda y mi acostarme has rodeado, y estás impuesto en todos mis caminos.  
+> <sup>4</sup> Pues aun no está la palabra en mi lengua, y he aquí, oh Jehová, tú la sabes toda.  
+> <sup>5</sup> Detrás y delante me guarneciste, y sobre mí pusiste tu mano.  
+> <sup>6</sup> Más maravillosa es la ciencia que mi capacidad; alta es, no puedo comprenderla.  
+> <sup>7</sup> ¿Adónde me iré de tu espíritu? ¿y adónde huiré de tu presencia?  
+> <sup>8</sup> Si subiere á los cielos, allí estás tú: y si en abismo hiciere mi estrado, he aquí allí tú estás.  
+> <sup>9</sup> Si tomare las alas del alba, y habitare en el extremo de la mar,  
+> <sup>10</sup> Aun allí me guiará tu mano, y me asirá tu diestra.  
+> <sup>11</sup> Si dijere: Ciertamente las tinieblas me encubrirán; aun la noche resplandecerá tocante á mí.  
+> <sup>12</sup> Aun las tinieblas no encubren de ti, y la noche resplandece como el día: lo mismo te son las tinieblas que la luz.  
+> <sup>13</sup> Porque tú poseiste mis riñones; cubrísteme en el vientre de mi madre.  
+> <sup>14</sup> Te alabaré; porque formidables, maravillosas son tus obras: estoy maravillado, y mi alma lo conoce mucho.  
+> <sup>15</sup> No fué encubierto de ti mi cuerpo, bien que en oculto fuí formado, y compaginado en lo más bajo de la tierra.  
+> <sup>16</sup> Mi embrión vieron tus ojos, y en tu libro estaban escritas todas aquellas cosas que fueron luego formadas, sin faltar una de ellas.  
+> <sup>17</sup> Así que ¡cuán preciosos me son, oh Dios, tus pensamientos! ¡cuán multiplicadas son sus cuentas!  
+> <sup>18</sup> Si los cuento, multiplícanse más que la arena: despierto, y aun estoy contigo.  
+> <sup>19</sup> De cierto, oh Dios, matarás al impío; apartaos pues de mí, hombres sanguinarios.  
+> <sup>20</sup> Porque blasfemias dicen ellos contra ti: tus enemigos toman en vano tu nombre.  
+> <sup>21</sup> ¿No tengo en odio, oh Jehová, á los que te aborrecen, y me conmuevo contra tus enemigos?  
+> <sup>22</sup> Aborrézcolos con perfecto odio; téngolos por enemigos.  
+> <sup>23</sup> Examíname, oh Dios, y conoce mi corazón: pruébame y reconoce mis pensamientos:  
+> <sup>24</sup> Y ve si hay en mí camino de perversidad, y guíame en el camino eterno.  
+
+**Salmo 139**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Al Músico principal: Salmo de David. OH Jehová, tú me has examinado y conocido.  
+> <sup>2</sup> Tú has conocido mi sentarme y mi levantarme, has entendido desde lejos mis pensamientos.  
+> <sup>3</sup> Mi senda y mi acostarme has rodeado, y estás impuesto en todos mis caminos.  
+> <sup>4</sup> Pues aun no está la palabra en mi lengua, y he aquí, oh Jehová, tú la sabes toda.  
+> <sup>5</sup> Detrás y delante me guarneciste, y sobre mí pusiste tu mano.  
+> <sup>6</sup> Más maravillosa es la ciencia que mi capacidad; alta es, no puedo comprenderla.  
+> <sup>7</sup> ¿Adónde me iré de tu espíritu? ¿y adónde huiré de tu presencia?  
+> <sup>8</sup> Si subiere á los cielos, allí estás tú: y si en abismo hiciere mi estrado, he aquí allí tú estás.  
+> <sup>9</sup> Si tomare las alas del alba, y habitare en el extremo de la mar,  
+> <sup>10</sup> Aun allí me guiará tu mano, y me asirá tu diestra.  
+> <sup>11</sup> Si dijere: Ciertamente las tinieblas me encubrirán; aun la noche resplandecerá tocante á mí.  
+> <sup>12</sup> Aun las tinieblas no encubren de ti, y la noche resplandece como el día: lo mismo te son las tinieblas que la luz.  
+> <sup>13</sup> Porque tú poseiste mis riñones; cubrísteme en el vientre de mi madre.  
+> <sup>14</sup> Te alabaré; porque formidables, maravillosas son tus obras: estoy maravillado, y mi alma lo conoce mucho.  
+> <sup>15</sup> No fué encubierto de ti mi cuerpo, bien que en oculto fuí formado, y compaginado en lo más bajo de la tierra.  
+> <sup>16</sup> Mi embrión vieron tus ojos, y en tu libro estaban escritas todas aquellas cosas que fueron luego formadas, sin faltar una de ellas.  
+> <sup>17</sup> Así que ¡cuán preciosos me son, oh Dios, tus pensamientos! ¡cuán multiplicadas son sus cuentas!  
+> <sup>18</sup> Si los cuento, multiplícanse más que la arena: despierto, y aun estoy contigo.  
+> <sup>19</sup> De cierto, oh Dios, matarás al impío; apartaos pues de mí, hombres sanguinarios.  
+> <sup>20</sup> Porque blasfemias dicen ellos contra ti: tus enemigos toman en vano tu nombre.  
+> <sup>21</sup> ¿No tengo en odio, oh Jehová, á los que te aborrecen, y me conmuevo contra tus enemigos?  
+> <sup>22</sup> Aborrézcolos con perfecto odio; téngolos por enemigos.  
+> <sup>23</sup> Examíname, oh Dios, y conoce mi corazón: pruébame y reconoce mis pensamientos:  
+> <sup>24</sup> Y ve si hay en mí camino de perversidad, y guíame en el camino eterno.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -267,6 +329,30 @@ Respuesta: Su idea ordena el trabajo y facilita las piezas del centro
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El relato de los talentos»; el docente narra Mateo 25,14-30 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 25:14-30**
+
+> <sup>14</sup> Porque el reino de los cielos es como un hombre que partiéndose lejos llamó á sus siervos, y les entregó sus bienes.  
+> <sup>15</sup> Y á éste dió cinco talentos, y al otro dos, y al otro uno: á cada uno conforme á su facultad; y luego se partió lejos.  
+> <sup>16</sup> Y el que había recibido cinco talentos se fué, y granjeó con ellos, é hizo otros cinco talentos.  
+> <sup>17</sup> Asimismo el que había recibido dos, ganó también él otros dos.  
+> <sup>18</sup> Mas el que había recibido uno, fué y cavó en la tierra, y escondió el dinero de su señor.  
+> <sup>19</sup> Y después de mucho tiempo, vino el señor de aquellos siervos, é hizo cuentas con ellos.  
+> <sup>20</sup> Y llegando el que había recibido cinco talentos, trajo otros cinco talentos, diciendo: Señor, cinco talentos me entregaste; he aquí otros cinco talentos he ganado sobre ellos.  
+> <sup>21</sup> Y su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré: entra en el gozo de tu señor.  
+> <sup>22</sup> Y llegando también el que había recibido dos talentos, dijo: Señor, dos talentos me entregaste; he aquí otros dos talentos he ganado sobre ellos.  
+> <sup>23</sup> Su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré: entra en el gozo de tu señor.  
+> <sup>24</sup> Y llegando también el que había recibido un talento, dijo: Señor, te conocía que eres hombre duro, que siegas donde no sembraste, y recoges donde no esparciste;  
+> <sup>25</sup> Y tuve miedo, y fuí, y escondí tu talento en la tierra: he aquí tienes lo que es tuyo.  
+> <sup>26</sup> Y respondiendo su señor, le dijo: Malo y negligente siervo, sabías que siego donde no sembré y que recojo donde no esparcí;  
+> <sup>27</sup> Por tanto te convenía dar mi dinero á los banqueros, y viniendo yo, hubiera recibido lo que es mío con usura.  
+> <sup>28</sup> Quitadle pues el talento, y dadlo al que tiene diez talentos.  
+> <sup>29</sup> Porque á cualquiera que tuviere, le será dado, y tendrá más; y al que no tuviere, aun lo que tiene le será quitado.  
+> <sup>30</sup> Y al siervo inútil echadle en las tinieblas de afuera: allí será el lloro y el crujir de dientes.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -469,6 +555,18 @@ Respuesta: El segundo hizo rendir lo recibido y el tercero lo escondió
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Palabras para entender: diversidad, don y responsabilidad». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Palabras para entender: diversidad, don y responsabilidad»; el docente narra Romanos 12,4-8 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Romanos 12:4-8**
+
+> <sup>4</sup> Porque de la manera que en un cuerpo tenemos muchos miembros, empero todos los miembros no tienen la misma operación;  
+> <sup>5</sup> Así muchos somos un cuerpo en Cristo, mas todos miembros los unos de los otros.  
+> <sup>6</sup> De manera que, teniendo diferentes dones según la gracia que nos es dada, si el de profecía, úsese conforme á la medida de la fe;  
+> <sup>7</sup> O si ministerio, en servir; ó el que enseña, en doctrina;  
+> <sup>8</sup> El que exhorta, en exhortar; el que reparte, hágalo en simplicidad; el que preside, con solicitud; el que hace misericordia, con alegría.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -673,6 +771,14 @@ Respuesta: El don de enseñar
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Soy responsable en lo pequeño»; el docente narra Lucas 16,10 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 16:10**
+
+> <sup>10</sup> El que es fiel en lo muy poco, también en lo más es fiel: y el que en lo muy poco es injusto, también en lo más es injusto.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -876,6 +982,14 @@ Respuesta: Avisar, regar y anotar el turno para cumplirlo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Escuchar antes de responder»; el docente narra Santiago 1,19 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Santiago 1:19**
+
+> <sup>19</sup> Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1078,6 +1192,75 @@ Respuesta: Diciendo lo que entendió antes de dar su opinión
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos la diversidad y la responsabilidad» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos la diversidad y la responsabilidad»; el docente narra Salmo 139,13-14; Mateo 25,14-30; Romanos 12,4-8; Lucas 16,10; Santiago 1,19 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Salmo 139**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Al Músico principal: Salmo de David. OH Jehová, tú me has examinado y conocido.  
+> <sup>2</sup> Tú has conocido mi sentarme y mi levantarme, has entendido desde lejos mis pensamientos.  
+> <sup>3</sup> Mi senda y mi acostarme has rodeado, y estás impuesto en todos mis caminos.  
+> <sup>4</sup> Pues aun no está la palabra en mi lengua, y he aquí, oh Jehová, tú la sabes toda.  
+> <sup>5</sup> Detrás y delante me guarneciste, y sobre mí pusiste tu mano.  
+> <sup>6</sup> Más maravillosa es la ciencia que mi capacidad; alta es, no puedo comprenderla.  
+> <sup>7</sup> ¿Adónde me iré de tu espíritu? ¿y adónde huiré de tu presencia?  
+> <sup>8</sup> Si subiere á los cielos, allí estás tú: y si en abismo hiciere mi estrado, he aquí allí tú estás.  
+> <sup>9</sup> Si tomare las alas del alba, y habitare en el extremo de la mar,  
+> <sup>10</sup> Aun allí me guiará tu mano, y me asirá tu diestra.  
+> <sup>11</sup> Si dijere: Ciertamente las tinieblas me encubrirán; aun la noche resplandecerá tocante á mí.  
+> <sup>12</sup> Aun las tinieblas no encubren de ti, y la noche resplandece como el día: lo mismo te son las tinieblas que la luz.  
+> <sup>13</sup> Porque tú poseiste mis riñones; cubrísteme en el vientre de mi madre.  
+> <sup>14</sup> Te alabaré; porque formidables, maravillosas son tus obras: estoy maravillado, y mi alma lo conoce mucho.  
+> <sup>15</sup> No fué encubierto de ti mi cuerpo, bien que en oculto fuí formado, y compaginado en lo más bajo de la tierra.  
+> <sup>16</sup> Mi embrión vieron tus ojos, y en tu libro estaban escritas todas aquellas cosas que fueron luego formadas, sin faltar una de ellas.  
+> <sup>17</sup> Así que ¡cuán preciosos me son, oh Dios, tus pensamientos! ¡cuán multiplicadas son sus cuentas!  
+> <sup>18</sup> Si los cuento, multiplícanse más que la arena: despierto, y aun estoy contigo.  
+> <sup>19</sup> De cierto, oh Dios, matarás al impío; apartaos pues de mí, hombres sanguinarios.  
+> <sup>20</sup> Porque blasfemias dicen ellos contra ti: tus enemigos toman en vano tu nombre.  
+> <sup>21</sup> ¿No tengo en odio, oh Jehová, á los que te aborrecen, y me conmuevo contra tus enemigos?  
+> <sup>22</sup> Aborrézcolos con perfecto odio; téngolos por enemigos.  
+> <sup>23</sup> Examíname, oh Dios, y conoce mi corazón: pruébame y reconoce mis pensamientos:  
+> <sup>24</sup> Y ve si hay en mí camino de perversidad, y guíame en el camino eterno.  
+
+**Mateo 25:14-30**
+
+> <sup>14</sup> Porque el reino de los cielos es como un hombre que partiéndose lejos llamó á sus siervos, y les entregó sus bienes.  
+> <sup>15</sup> Y á éste dió cinco talentos, y al otro dos, y al otro uno: á cada uno conforme á su facultad; y luego se partió lejos.  
+> <sup>16</sup> Y el que había recibido cinco talentos se fué, y granjeó con ellos, é hizo otros cinco talentos.  
+> <sup>17</sup> Asimismo el que había recibido dos, ganó también él otros dos.  
+> <sup>18</sup> Mas el que había recibido uno, fué y cavó en la tierra, y escondió el dinero de su señor.  
+> <sup>19</sup> Y después de mucho tiempo, vino el señor de aquellos siervos, é hizo cuentas con ellos.  
+> <sup>20</sup> Y llegando el que había recibido cinco talentos, trajo otros cinco talentos, diciendo: Señor, cinco talentos me entregaste; he aquí otros cinco talentos he ganado sobre ellos.  
+> <sup>21</sup> Y su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré: entra en el gozo de tu señor.  
+> <sup>22</sup> Y llegando también el que había recibido dos talentos, dijo: Señor, dos talentos me entregaste; he aquí otros dos talentos he ganado sobre ellos.  
+> <sup>23</sup> Su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré: entra en el gozo de tu señor.  
+> <sup>24</sup> Y llegando también el que había recibido un talento, dijo: Señor, te conocía que eres hombre duro, que siegas donde no sembraste, y recoges donde no esparciste;  
+> <sup>25</sup> Y tuve miedo, y fuí, y escondí tu talento en la tierra: he aquí tienes lo que es tuyo.  
+> <sup>26</sup> Y respondiendo su señor, le dijo: Malo y negligente siervo, sabías que siego donde no sembré y que recojo donde no esparcí;  
+> <sup>27</sup> Por tanto te convenía dar mi dinero á los banqueros, y viniendo yo, hubiera recibido lo que es mío con usura.  
+> <sup>28</sup> Quitadle pues el talento, y dadlo al que tiene diez talentos.  
+> <sup>29</sup> Porque á cualquiera que tuviere, le será dado, y tendrá más; y al que no tuviere, aun lo que tiene le será quitado.  
+> <sup>30</sup> Y al siervo inútil echadle en las tinieblas de afuera: allí será el lloro y el crujir de dientes.  
+
+**Romanos 12:4-8**
+
+> <sup>4</sup> Porque de la manera que en un cuerpo tenemos muchos miembros, empero todos los miembros no tienen la misma operación;  
+> <sup>5</sup> Así muchos somos un cuerpo en Cristo, mas todos miembros los unos de los otros.  
+> <sup>6</sup> De manera que, teniendo diferentes dones según la gracia que nos es dada, si el de profecía, úsese conforme á la medida de la fe;  
+> <sup>7</sup> O si ministerio, en servir; ó el que enseña, en doctrina;  
+> <sup>8</sup> El que exhorta, en exhortar; el que reparte, hágalo en simplicidad; el que preside, con solicitud; el que hace misericordia, con alegría.  
+
+**Lucas 16:10**
+
+> <sup>10</sup> El que es fiel en lo muy poco, también en lo más es fiel: y el que en lo muy poco es injusto, también en lo más es injusto.  
+
+**Santiago 1:19**
+
+> <sup>19</sup> Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

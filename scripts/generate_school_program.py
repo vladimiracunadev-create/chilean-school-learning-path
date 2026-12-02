@@ -46,6 +46,7 @@ from grade_hc_lessons import build_sequence as build_grade_hc_sequence
 from grade_tp_lessons import build_sequence as build_grade_tp_sequence
 from grade_epja_lessons import build_sequence as build_grade_epja_sequence, class_count as epja_class_count, phase_plan as epja_phase_plan
 import grade_religion_lessons as religion
+import religion_bible
 from grade_four_middle_lessons import build_sequence as build_grade_four_middle_sequence, SUBJECT_PROFILES as GRADE_FOUR_MIDDLE_PROFILES
 from lesson_quality_enrichment import enrich_item
 from student_lessons import render_html as student_html, render_markdown as student_markdown
@@ -97,6 +98,11 @@ def cov(slug,order):
  if order>=11 and slug.startswith("educacion-fisica-salud-"):return "electivo-de-educacion-fisica"
  if order>=11 and slug in {"ambiente-sostenibilidad","bienestar-salud","chile-region-latinoamericana","mundo-global","seguridad-prevencion-autocuidado","tecnologia-sociedad"}:return "modulo-electivo"
  return "formacion-general-comun"
+def passage_markdown(lesson):
+ text=religion_bible.passages_markdown(lesson["bible_credo"],lesson["bible_refs"]).rstrip() if lesson.get("bible_refs") else ""
+ return chr(10)*2+text if text else ""
+def passage_html(lesson):
+ return religion_bible.passages_html(lesson["bible_credo"],lesson["bible_refs"]) if lesson.get("bible_refs") else ""
 def developed_block(lesson):
  complementary="\n".join(f"- {activity}" for activity in lesson.get("complementary", []))
  difficulties="\n".join(f"| {row['signal']} | {row['action']} | {row['check']} |" for row in lesson.get("difficulty_actions", []))
@@ -151,7 +157,7 @@ def developed_block(lesson):
 | Desempeño individual | 25 min | {lesson['independent']} |
 | Cierre | 10 min | {lesson['ticket']} |
 
-**Materiales y preparación:** {lesson['materials']}{app_section}
+**Materiales y preparación:** {lesson['materials']}{app_section}{passage_markdown(lesson)}
 
 {quality_section}{student_section}
 **Apoyo en el mismo OA:** {lesson['support']}
@@ -243,7 +249,7 @@ def religion_markdown_sections(item):
 > solo la elaboración pedagógica original. **Sin aprobación ni revisión de la autoridad
 > religiosa y sin revisión humana**: ambas se requieren antes de usarlo en el aula.
 > Consulta [LICENSING.md](../../../LICENSING.md)."""
- reading=program.get("lectura","Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.")
+ reading=program.get("lectura","Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.")
  source=f"""- [{program['documento']}]({item['source_url']}) — {program['sitio']}
 - {program['advertencia']}
 - Consulta: {item['verified_at']}
@@ -301,7 +307,7 @@ def plan(item,previous_item=None,next_item=None):
  reading_note="Estos recursos asociados no constituyen una lista nacional obligatoria. Este repositorio enlaza y no reproduce obras protegidas."
  if is_religion:
   rights,reading,sources_list=religion_markdown_sections(item)
-  reading_note="Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas."
+  reading_note="Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público)."
  return f"""# {item['oa_code']} — {item['topic']}
 | Nivel | Asignatura | Tema/eje | Cobertura | Dosificación |
 |---|---|---|---|---|
@@ -1941,7 +1947,7 @@ def developed_lesson_html(item,index,code,lesson,status,guided=False):
 <p class="lesson-focus"><strong>Propósito docente:</strong> {esc(lesson['purpose'])}</p><p class="student-goal"><strong>Meta para estudiantes:</strong> {esc(lesson['goal'])}</p>
 <div class="lesson-grid"><section><h3>Inicio · 10 min</h3><p>{esc(lesson['opening'])}</p></section><section><h3>Modelado · 20 min</h3><p>{esc(lesson['model'])}</p></section><section><h3>Práctica guiada · 25 min</h3><p>{esc(lesson['guided'])}</p></section><section><h3>Desempeño individual · 25 min</h3><p>{esc(lesson['independent'])}</p></section></div>
 <div class="material-callout"><h3>Materiales y preparación</h3><p>{esc(lesson['materials'])}</p></div>
-{app_panel}{quality_pack}{student_html(lesson["student"]) if lesson.get("student") else ""}
+{passage_html(lesson)}{app_panel}{quality_pack}{student_html(lesson["student"]) if lesson.get("student") else ""}
 <div class="support-grid"><p><strong>Apoyo:</strong> {esc(lesson['support'])}</p><p><strong>Profundización:</strong> {esc(lesson['extension'])}</p></div>
 <div class="assessment-grid"><section><h3>Ticket de salida · 10 min</h3><p>{esc(lesson['ticket'])}</p><p><strong>Evidencia:</strong> {esc(lesson['evidence'])}</p></section><section><h3>Criterios observables</h3><ul>{criteria}</ul></section></div>
 {quality_tables}
@@ -2036,7 +2042,7 @@ def lesson_page(item, previous_item=None, next_item=None):
    "objective_eyebrow":"Objetivo según el programa (paráfrasis del proyecto)",
    "rights":f"<strong>Derechos y procedencia:</strong> la Religión es optativa (Decreto 924). Texto parafraseado por el proyecto a partir de {esc(program['documento'])}, de {esc(program['autoridad'])}; los textos del programa son de su titular y no se relicencian bajo CC BY-NC-SA 4.0. Material sin aprobación ni revisión de la autoridad religiosa y sin revisión humana, requeridas antes de usarlo en el aula.",
    "source_heading":"Programa de origen y navegación web",
-   "source_note":program["advertencia"]+" "+program.get("nota_lectura","El repositorio no reproduce traducciones bíblicas."),
+   "source_note":program["advertencia"]+" "+program.get("nota_lectura","Los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público); no se copian traducciones modernas protegidas."),
    "source_link":program["documento"],"source_origin":program["sitio"],
    "footer":"textos de los programas de Religión: derechos de su titular",
   }

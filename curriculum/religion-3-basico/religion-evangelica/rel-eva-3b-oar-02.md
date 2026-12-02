@@ -47,9 +47,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -72,6 +72,31 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Cómo era la vida de José en su familia y qué soñó?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «José en el seno de su familia»; el docente narra Génesis 35:23-26; Génesis 37:1-11 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 35:23-26**
+
+> <sup>23</sup> Los hijos de Lea: Rubén el primogénito de Jacob, y Simeón, y Leví, y Judá, é Issachâr, y Zabulón.  
+> <sup>24</sup> Los hijos de Rachêl: José, y Benjamín.  
+> <sup>25</sup> Y los hijos de Bilha, sierva de Rachêl: Dan, y Nephtalí.  
+> <sup>26</sup> Y los hijos de Zilpa, sierva de Lea: Gad, y Aser. Estos fueron los hijos de Jacob, que le nacieron en Padan-aram.  
+
+**Génesis 37:1-11**
+
+> <sup>1</sup> Y HABITÓ Jacob en la tierra donde peregrinó su padre, en la tierra de Canaán.  
+> <sup>2</sup> Estas fueron las generaciones de Jacob. José, siendo de edad de diez y siete años apacentaba las ovejas con sus hermanos; y el joven estaba con los hijos de Bilha, y con los hijos de Zilpa, mujeres de su padre: y noticiaba José á su padre la mala fama de ellos.  
+> <sup>3</sup> Y amaba Israel á José más que á todos sus hijos, porque le había tenido en su vejez: y le hizo una ropa de diversos colores.  
+> <sup>4</sup> Y viendo sus hermanos que su padre lo amaba más que á todos sus hermanos, aborrecíanle, y no le podían hablar pacíficamente.  
+> <sup>5</sup> Y soñó José un sueño, y contólo á sus hermanos; y ellos vinieron á aborrecerle más todavía.  
+> <sup>6</sup> Y él les dijo: Oíd ahora este sueño que he soñado:  
+> <sup>7</sup> He aquí que atábamos manojos en medio del campo, y he aquí que mi manojo se levantaba, y estaba derecho, y que vuestros manojos estaban alrededor, y se inclinaban al mío.  
+> <sup>8</sup> Y respondiéronle sus hermanos: ¿Has de reinar tú sobre nosotros, ó te has de enseñorear sobre nosotros? Y le aborrecieron aún más á causa de sus sueños y de sus palabras.  
+> <sup>9</sup> Y soñó aún otro sueño, y contólo á sus hermanos, diciendo: He aquí que he soñado otro sueño, y he aquí que el sol y la luna y once estrellas se inclinaban á mí.  
+> <sup>10</sup> Y contólo á su padre y á sus hermanos: y su padre le reprendió, y díjole: ¿Qué sueño es este que soñaste? ¿Hemos de venir yo y tu madre, y tus hermanos, á inclinarnos á ti á tierra?  
+> <sup>11</sup> Y sus hermanos le tenían envidia, mas su padre paraba la consideración en ello.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -277,6 +302,15 @@ Respuesta: En el primero, el de las gavillas
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El amor desigual de Jacob»; el docente narra Génesis 37:3-4 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 37:3-4**
+
+> <sup>3</sup> Y amaba Israel á José más que á todos sus hijos, porque le había tenido en su vejez: y le hizo una ropa de diversos colores.  
+> <sup>4</sup> Y viendo sus hermanos que su padre lo amaba más que á todos sus hermanos, aborrecíanle, y no le podían hablar pacíficamente.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -480,6 +514,35 @@ Respuesta: El segundo, porque no es igual para todos
 | Cierre | 10 min | Ticket: responde «¿Qué motivo llevó a los hermanos a vender a José y en qué orden pasó todo?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «José es vendido por sus hermanos»; el docente narra Génesis 37:12-33 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 37:12-33**
+
+> <sup>12</sup> Y fueron sus hermanos á apacentar las ovejas de su padre en Sichêm.  
+> <sup>13</sup> Y dijo Israel á José: Tus hermanos apacientan las ovejas en Sichêm: ven, y te enviaré á ellos. Y él respondió: Heme aquí.  
+> <sup>14</sup> Y él le dijo: Ve ahora, mira cómo están tus hermanos y cómo están las ovejas, y tráeme la respuesta. Y enviólo del valle de Hebrón, y llegó á Sichêm.  
+> <sup>15</sup> Y hallólo un hombre, andando él perdido por el campo, y preguntóle aquel hombre, diciendo: ¿Qué buscas?  
+> <sup>16</sup> Y él respondió: Busco á mis hermanos: ruégote que me muestres dónde pastan.  
+> <sup>17</sup> Y aquel hombre respondió: Ya se han ido de aquí; y yo les oí decir: Vamos á Dothán. Entonces José fué tras de sus hermanos, y hallólos en Dothán.  
+> <sup>18</sup> Y como ellos lo vieron de lejos, antes que cerca de ellos llegara, proyectaron contra él para matarle.  
+> <sup>19</sup> Y dijeron el uno al otro: He aquí viene el soñador;  
+> <sup>20</sup> Ahora pues, venid, y matémoslo y echémosle en una cisterna, y diremos: Alguna mala bestia le devoró: y veremos qué serán sus sueños.  
+> <sup>21</sup> Y como Rubén oyó esto, librólo de sus manos, y dijo: No lo matemos.  
+> <sup>22</sup> Y díjoles Rubén: No derraméis sangre; echadlo en esta cisterna que está en el desierto, y no pongáis mano en él; por librarlo así de sus manos, para hacerlo volver á su padre.  
+> <sup>23</sup> Y sucedió que, cuando llegó José á sus hermanos, ellos hicieron desnudar á José su ropa, la ropa de colores que tenía sobre sí;  
+> <sup>24</sup> Y tomáronlo, y echáronle en la cisterna; mas la cisterna estaba vacía, no había en ella agua.  
+> <sup>25</sup> Y sentáronse á comer pan: y alzando los ojos miraron, y he aquí una compañía de Ismaelitas que venía de Galaad, y sus camellos traían aromas y bálsamo y mirra, é iban á llevarlo á Egipto.  
+> <sup>26</sup> Entonces Judá dijo á sus hermanos: ¿Qué provecho el que matemos á nuestro hermano y encubramos su muerte?  
+> <sup>27</sup> Venid, y vendámosle á los Ismaelitas, y no sea nuestra mano sobre él; que nuestro hermano es nuestra carne. Y sus hermanos acordaron con él.  
+> <sup>28</sup> Y como pasaban los Midianitas mercaderes, sacaron ellos á José de la cisterna, y trajéronle arriba, y le vendieron á los Ismaelitas por veinte piezas de plata. Y llevaron á José á Egipto.  
+> <sup>29</sup> Y Rubén volvió á la cisterna, y no halló á José dentro, y rasgó sus vestidos.  
+> <sup>30</sup> Y tornó á sus hermanos, y dijo: El mozo no parece; y yo, ¿adónde iré yo?  
+> <sup>31</sup> Entonces tomaron ellos la ropa de José, y degollaron un cabrito de las cabras, y tiñeron la ropa con la sangre;  
+> <sup>32</sup> Y enviaron la ropa de colores y trajéronla á su padre, y dijeron: Esta hemos hallado, reconoce ahora si es ó no la ropa de tu hijo.  
+> <sup>33</sup> Y él la conoció, y dijo: La ropa de mi hijo es; alguna mala bestia le devoró; José ha sido despedazado.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -685,6 +748,23 @@ Respuesta: Primero le quitaron la túnica
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «José es vendido en Egipto»; el docente narra Génesis 37:36; Génesis 39:1-6 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 37:36**
+
+> <sup>36</sup> Y los Midianitas lo vendieron en Egipto á Potiphar, eunuco de Faraón, capitán de los de la guardia.  
+
+**Génesis 39:1-6**
+
+> <sup>1</sup> Y LLEVADO José á Egipto, comprólo Potiphar, eunuco de Faraón, capitán de los de la guardia, varón Egipcio, de mano de los Ismaelitas que lo habían llevado allá.  
+> <sup>2</sup> Mas Jehová fué con José, y fué varón prosperado: y estaba en la casa de su señor el Egipcio.  
+> <sup>3</sup> Y vió su señor que Jehová era con él, y que todo lo que él hacía, Jehová lo hacía prosperar en su mano.  
+> <sup>4</sup> Así halló José gracia en sus ojos, y servíale; y él le hizo mayordomo de su casa, y entregó en su poder todo lo que tenía.  
+> <sup>5</sup> Y aconteció que, desde cuando le dió el encargo de su casa, y de todo lo que tenía, Jehová bendijo la casa del Egipcio á causa de José; y la bendición de Jehová fué sobre todo lo que tenía, así en casa como en el campo.  
+> <sup>6</sup> Y dejó todo lo que tenía en mano de José; ni con él sabía de nada más que del pan que comía. Y era José de hermoso semblante y bella presencia.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -888,6 +968,43 @@ Respuesta: Potifar era el amo y José el mayordomo
 | Cierre | 10 min | Ticket: responde «¿Dónde dice el relato que Dios estuvo con José y qué explicó él?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La soberanía de Dios se manifiesta con José»; el docente narra Génesis 39:1-4; Génesis 39:20-23; Génesis 41:37-41; Génesis 45:5-8; Génesis 50:20 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 39:1-4**
+
+> <sup>1</sup> Y LLEVADO José á Egipto, comprólo Potiphar, eunuco de Faraón, capitán de los de la guardia, varón Egipcio, de mano de los Ismaelitas que lo habían llevado allá.  
+> <sup>2</sup> Mas Jehová fué con José, y fué varón prosperado: y estaba en la casa de su señor el Egipcio.  
+> <sup>3</sup> Y vió su señor que Jehová era con él, y que todo lo que él hacía, Jehová lo hacía prosperar en su mano.  
+> <sup>4</sup> Así halló José gracia en sus ojos, y servíale; y él le hizo mayordomo de su casa, y entregó en su poder todo lo que tenía.  
+
+**Génesis 39:20-23**
+
+> <sup>20</sup> Y tomó su señor á José, y púsole en la casa de la cárcel, donde estaban los presos del rey, y estuvo allí en la casa de la cárcel.  
+> <sup>21</sup> Mas Jehová fué con José, y extendió á él su misericordia, y dióle gracia en ojos del principal de la casa de la cárcel.  
+> <sup>22</sup> Y el principal de la casa de la cárcel entregó en mano de José todos los presos que había en aquella prisión; todo lo que hacían allí, él lo hacía.  
+> <sup>23</sup> No veía el principal de la cárcel cosa alguna que en su mano estaba; porque Jehová era con él, y lo que él hacía, Jehová lo prosperaba.  
+
+**Génesis 41:37-41**
+
+> <sup>37</sup> Y el negocio pareció bien á Faraón, y á sus siervos.  
+> <sup>38</sup> Y dijo Faraón á sus siervos: ¿Hemos de hallar otro hombre como éste, en quien haya espíritu de Dios?  
+> <sup>39</sup> Y dijo Faraón á José: Pues que Dios te ha hecho saber todo esto, no hay entendido ni sabio como tú:  
+> <sup>40</sup> Tú serás sobre mi casa, y por tu dicho se gobernará todo mi pueblo: solamente en el trono seré yo mayor que tú.  
+> <sup>41</sup> Dijo más Faraón á José: He aquí yo te he puesto sobre toda la tierra de Egipto.  
+
+**Génesis 45:5-8**
+
+> <sup>5</sup> Ahora pues, no os entristezcáis, ni os pese de haberme vendido acá; que para preservación de vida me envió Dios delante de vosotros:  
+> <sup>6</sup> Que ya ha habido dos años de hambre en medio de la tierra, y aun quedan cinco años en que ni habrá arada ni siega.  
+> <sup>7</sup> Y Dios me envió delante de vosotros, para que vosotros quedaseis en la tierra, y para daros vida por medio de grande salvamento.  
+> <sup>8</sup> Así pues, no me enviasteis vosotros acá, sino Dios, que me ha puesto por padre de Faraón, y por señor de toda su casa, y por gobernador en toda la tierra de Egipto.  
+
+**Génesis 50:20**
+
+> <sup>20</sup> Vosotros pensasteis mal sobre mí, mas Dios lo encaminó á bien, para hacer lo que vemos hoy, para mantener en vida á mucho pueblo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1093,6 +1210,31 @@ Respuesta: Es gobernar por encima de todo; esta tradición enseña que Dios es s
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «José es encarcelado después de resistir la tentación»; el docente narra Génesis 39:6-23 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 39:6-23**
+
+> <sup>6</sup> Y dejó todo lo que tenía en mano de José; ni con él sabía de nada más que del pan que comía. Y era José de hermoso semblante y bella presencia.  
+> <sup>7</sup> Y aconteció después de esto, que la mujer de su señor puso sus ojos en José, y dijo: Duerme conmigo.  
+> <sup>8</sup> Y él no quiso, y dijo á la mujer de su señor: He aquí que mi señor no sabe conmigo lo que hay en casa, y ha puesto en mi mano todo lo que tiene:  
+> <sup>9</sup> No hay otro mayor que yo en esta casa, y ninguna cosa me ha reservado sino á ti, por cuanto tú eres su mujer; ¿cómo, pues, haría yo este grande mal, y pecaría contra Dios?  
+> <sup>10</sup> Y fué que hablando ella á José cada día, y no escuchándola él para acostarse al lado de ella, para estar con ella,  
+> <sup>11</sup> Aconteció que entró él un día en casa para hacer su oficio, y no había nadie de los de casa allí en casa:  
+> <sup>12</sup> Y asiólo ella por su ropa, diciendo: Duerme conmigo. Entonces dejóla él su ropa en las manos, y huyó, y salióse fuera.  
+> <sup>13</sup> Y acaeció que cuando vió ella que le había dejado su ropa en sus manos, y había huído fuera,  
+> <sup>14</sup> Llamó á los de casa, y hablóles diciendo: Mirad, nos ha traído un Hebreo, para que hiciese burla de nosotros: vino él á mí para dormir conmigo, y yo dí grandes voces;  
+> <sup>15</sup> Y viendo que yo alzaba la voz y gritaba, dejó junto á mí su ropa, y huyó, y salióse fuera.  
+> <sup>16</sup> Y ella puso junto á sí la ropa de él, hasta que vino su señor á su casa.  
+> <sup>17</sup> Entonces le habló ella semejantes palabras, diciendo: El siervo Hebreo que nos trajiste, vino á mí para deshonrarme;  
+> <sup>18</sup> Y como yo alcé mi voz y grité, él dejó su ropa junto á mí, y huyó fuera.  
+> <sup>19</sup> Y sucedió que como oyó su señor las palabras que su mujer le hablara, diciendo: Así me ha tratado tu siervo; encendióse su furor.  
+> <sup>20</sup> Y tomó su señor á José, y púsole en la casa de la cárcel, donde estaban los presos del rey, y estuvo allí en la casa de la cárcel.  
+> <sup>21</sup> Mas Jehová fué con José, y extendió á él su misericordia, y dióle gracia en ojos del principal de la casa de la cárcel.  
+> <sup>22</sup> Y el principal de la casa de la cárcel entregó en mano de José todos los presos que había en aquella prisión; todo lo que hacían allí, él lo hacía.  
+> <sup>23</sup> No veía el principal de la cárcel cosa alguna que en su mano estaba; porque Jehová era con él, y lo que él hacía, Jehová lo prosperaba.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1296,6 +1438,37 @@ Respuesta: Decir que no, alejarse y avisar a un adulto de confianza
 | Cierre | 10 min | Ticket: responde «¿Cómo se acercó José a sus hermanos y qué cambió entre ellos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «José se reconcilia con sus hermanos»; el docente narra Génesis 42:3-8; Génesis 45:1-15 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 42:3-8**
+
+> <sup>3</sup> Y descendieron los diez hermanos de José á comprar trigo á Egipto.  
+> <sup>4</sup> Mas Jacob no envió á Benjamín hermano de José con sus hermanos; porque dijo: No sea acaso que le acontezca algún desastre.  
+> <sup>5</sup> Y vinieron los hijos de Israel á comprar entre los que venían: porque había hambre en la tierra de Canaán.  
+> <sup>6</sup> Y José era el señor de la tierra, que vendía á todo el pueblo de la tierra: y llegaron los hermanos de José, é inclináronse á él rostro por tierra.  
+> <sup>7</sup> Y José como vió á sus hermanos, conociólos; mas hizo que no los conocía, y hablóles ásperamente, y les dijo: ¿De dónde habéis venido? Ellos respondieron: De la tierra de Canaán á comprar alimentos.  
+> <sup>8</sup> José, pues, conoció á sus hermanos; pero ellos no le conocieron.  
+
+**Génesis 45:1-15**
+
+> <sup>1</sup> NO podía ya José contenerse delante de todos los que estaban al lado suyo, y clamó: Haced salir de conmigo á todos. Y no quedó nadie con él, al darse á conocer José á sus hermanos.  
+> <sup>2</sup> Entonces se dió á llorar á voz en grito; y oyeron los Egipcios, y oyó también la casa de Faraón.  
+> <sup>3</sup> Y dijo José á sus hermanos: Yo soy José: ¿vive aún mi padre? Y sus hermanos no pudieron responderle, porque estaban turbados delante de él.  
+> <sup>4</sup> Entonces dijo José á sus hermanos: Llegaos ahora á mí. Y ellos se llegaron. Y él dijo: Yo soy José vuestro hermano el que vendisteis para Egipto.  
+> <sup>5</sup> Ahora pues, no os entristezcáis, ni os pese de haberme vendido acá; que para preservación de vida me envió Dios delante de vosotros:  
+> <sup>6</sup> Que ya ha habido dos años de hambre en medio de la tierra, y aun quedan cinco años en que ni habrá arada ni siega.  
+> <sup>7</sup> Y Dios me envió delante de vosotros, para que vosotros quedaseis en la tierra, y para daros vida por medio de grande salvamento.  
+> <sup>8</sup> Así pues, no me enviasteis vosotros acá, sino Dios, que me ha puesto por padre de Faraón, y por señor de toda su casa, y por gobernador en toda la tierra de Egipto.  
+> <sup>9</sup> Daos priesa, id á mi padre y decidle: Así dice tu hijo José: Dios me ha puesto por señor de todo Egipto; ven á mí, no te detengas:  
+> <sup>10</sup> Y habitarás en la tierra de Gosén, y estarás cerca de mí, tú y tus hijos, y los hijos de tus hijos, tus ganados y tus vacas, y todo lo que tienes.  
+> <sup>11</sup> Y allí te alimentaré, pues aun quedan cinco años de hambre, porque no perezcas de pobreza tú y tu casa, y todo lo que tienes:  
+> <sup>12</sup> Y he aquí, vuestros ojos ven, y los ojos de mi hermano Benjamín, que mi boca os habla.  
+> <sup>13</sup> Haréis pues saber á mi padre toda mi gloria en Egipto, y todo lo que habéis visto: y daos priesa, y traed á mi padre acá.  
+> <sup>14</sup> Y echóse sobre el cuello de Benjamín su hermano, y lloró; y también Benjamín lloró sobre su cuello.  
+> <sup>15</sup> Y besó á todos sus hermanos, y lloró sobre ellos: y después sus hermanos hablaron con él.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1501,6 +1674,48 @@ Respuesta: Quedaron turbados al descubrir que era José
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La justicia de Dios favorece a José»; el docente narra Génesis 40:9-15; Génesis 40:23; Génesis 41:9-16; Génesis 41:39-43; Génesis 46:29-30 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 40:9-15**
+
+> <sup>9</sup> Entonces el principal de los coperos contó su sueño á José, y díjole: Yo soñaba que veía una vid delante de mí,  
+> <sup>10</sup> Y en la vid tres sarmientos; y ella como que brotaba, y arrojaba su flor, viniendo á madurar sus racimos de uvas:  
+> <sup>11</sup> Y que la copa de Faraón estaba en mi mano, y tomaba yo las uvas, y las exprimía en la copa de Faraón, y daba yo la copa en mano de Faraón.  
+> <sup>12</sup> Y díjole José: Esta es su declaración: Los tres sarmientos son tres días:  
+> <sup>13</sup> Al cabo de tres días Faraón te hará levantar cabeza, y te restituirá á tu puesto: y darás la copa á Faraón en su mano, como solías cuando eras su copero.  
+> <sup>14</sup> Acuérdate, pues, de mí para contigo cuando tuvieres ese bien, y ruégote que uses conmigo de misericordia, y hagas mención de mí á Faraón, y me saques de esta casa:  
+> <sup>15</sup> Porque hurtado he sido de la tierra de los Hebreos; y tampoco he hecho aquí porqué me hubiesen de poner en la cárcel.  
+
+**Génesis 40:23**
+
+> <sup>23</sup> Y el principal de los coperos no se acordó de José, sino que le olvidó.  
+
+**Génesis 41:9-16**
+
+> <sup>9</sup> Entonces el principal de los coperos habló á Faraón, diciendo: Acuérdome hoy de mis faltas:  
+> <sup>10</sup> Faraón se enojó contra sus siervos, y á mí me echó á la prisión de la casa del capitán de los de la guardia, á mí y al principal de los panaderos:  
+> <sup>11</sup> Y yo y él vimos un sueño una misma noche: cada uno soñó conforme á la declaración de su sueño.  
+> <sup>12</sup> Y estaba allí con nosotros un mozo Hebreo, sirviente del capitán de los de la guardia; y se lo contamos, y él nos declaró nuestros sueños, y declaró á cada uno conforme á su sueño.  
+> <sup>13</sup> Y aconteció que como él nos declaró, así fué: á mí me hizo volver á mi puesto, é hizo colgar al otro.  
+> <sup>14</sup> Entonces Faraón envió y llamó á José; é hiciéronle salir corriendo de la cárcel, y le cortaron el pelo, y mudaron sus vestidos, y vino á Faraón.  
+> <sup>15</sup> Y dijo Faraón á José: Yo he tenido un sueño, y no hay quien lo declare; mas he oído decir de ti, que oyes sueños para declararlos.  
+> <sup>16</sup> Y respondió José á Faraón, diciendo: No está en mí; Dios será el que responda paz á Faraón.  
+
+**Génesis 41:39-43**
+
+> <sup>39</sup> Y dijo Faraón á José: Pues que Dios te ha hecho saber todo esto, no hay entendido ni sabio como tú:  
+> <sup>40</sup> Tú serás sobre mi casa, y por tu dicho se gobernará todo mi pueblo: solamente en el trono seré yo mayor que tú.  
+> <sup>41</sup> Dijo más Faraón á José: He aquí yo te he puesto sobre toda la tierra de Egipto.  
+> <sup>42</sup> Entonces Faraón quitó su anillo de su mano, y púsolo en la mano de José, é hízole vestir de ropas de lino finísimo, y puso un collar de oro en su cuello;  
+> <sup>43</sup> E hízolo subir en su segundo carro, y pregonaron delante de él: Doblad la rodilla: y púsole sobre toda la tierra de Egipto.  
+
+**Génesis 46:29-30**
+
+> <sup>29</sup> Y José unció su carro y vino á recibir á Israel su padre á Gosén; y se manifestó á él, y echóse sobre su cuello, y lloró sobre su cuello bastante.  
+> <sup>30</sup> Entonces Israel dijo á José: Muera yo ahora, ya que he visto tu rostro, pues aun vives.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1704,6 +1919,34 @@ Respuesta: Volvió a abrazar a su padre
 | Cierre | 10 min | Ticket: responde «¿Cómo se cuidó al pueblo y qué promesa recordó José?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Un propósito: preservar al pueblo de Israel»; el docente narra Génesis 47:11-12; Génesis 47:27; Génesis 50:15-21; Génesis 50:24-25 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 47:11-12**
+
+> <sup>11</sup> Así José hizo habitar á su padre y á sus hermanos, y dióles posesión en la tierra de Egipto, en lo mejor de la tierra, en la tierra de Rameses como mandó Faraón.  
+> <sup>12</sup> Y alimentaba José á su padre y á sus hermanos, y á toda la casa de su padre, de pan, hasta la boca del niño.  
+
+**Génesis 47:27**
+
+> <sup>27</sup> Así habitó Israel en la tierra de Egipto, en la tierra de Gosén; y aposesionáronse en ella, y se aumentaron, y multiplicaron en gran manera.  
+
+**Génesis 50:15-21**
+
+> <sup>15</sup> Y viendo los hermanos de José que su padre era muerto, dijeron: Quizá nos aborrecerá José, y nos dará el pago de todo el mal que le hicimos.  
+> <sup>16</sup> Y enviaron á decir á José: Tu padre mandó antes de su muerte, diciendo:  
+> <sup>17</sup> Así diréis á José: Ruégote que perdones ahora la maldad de tus hermanos y su pecado, porque mal te trataron: por tanto ahora te rogamos que perdones la maldad de los siervos del Dios de tu padre. Y José lloró mientras hablaban.  
+> <sup>18</sup> Y vinieron también sus hermanos, y postráronse delante de él, y dijeron: Henos aquí por tus siervos.  
+> <sup>19</sup> Y respondióles José: No temáis: ¿estoy yo en lugar de Dios?  
+> <sup>20</sup> Vosotros pensasteis mal sobre mí, mas Dios lo encaminó á bien, para hacer lo que vemos hoy, para mantener en vida á mucho pueblo.  
+> <sup>21</sup> Ahora, pues, no tengáis miedo; yo os sustentaré á vosotros y á vuestros hijos. Así los consoló, y les habló al corazón.  
+
+**Génesis 50:24-25**
+
+> <sup>24</sup> Y José dijo á sus hermanos: Yo me muero; mas Dios ciertamente os visitará, y os hará subir de aquesta tierra á la tierra que juró á Abraham, á Isaac, y á Jacob.  
+> <sup>25</sup> Y conjuró José á los hijos de Israel, diciendo: Dios ciertamente os visitará, y haréis llevar de aquí mis huesos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1909,6 +2152,52 @@ Respuesta: José prometió cuidarlos; recordó que Dios los llevaría a la tierr
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La importancia de José para su pueblo»; el docente narra Génesis 41:25-36; Génesis 41:39-49; Génesis 41:53-57; Génesis 47:11-12 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 41:25-36**
+
+> <sup>25</sup> Entonces respondió José á Faraón: El sueño de Faraón es uno mismo: Dios ha mostrado á Faraón lo que va á hacer.  
+> <sup>26</sup> Las siete vacas hermosas siete años son; y las espigas hermosas son siete años: el sueño es uno mismo.  
+> <sup>27</sup> También las siete vacas flacas y feas que subían tras ellas, son siete años; y las siete espigas menudas y marchitas del Solano, siete años serán de hambre.  
+> <sup>28</sup> Esto es lo que respondo á Faraón. Lo que Dios va á hacer, halo mostrado á Faraón.  
+> <sup>29</sup> He aquí vienen siete años de grande hartura en toda la tierra de Egipto:  
+> <sup>30</sup> Y levantarse han tras ellos siete años de hambre; y toda la hartura será olvidada en la tierra de Egipto; y el hambre consumirá la tierra;  
+> <sup>31</sup> Y aquella abundancia no se echará de ver á causa del hambre siguiente, la cual será gravísima.  
+> <sup>32</sup> Y el suceder el sueño á Faraón dos veces, significa que la cosa es firme de parte de Dios, y que Dios se apresura á hacerla.  
+> <sup>33</sup> Por tanto, provéase ahora Faraón de un varón prudente y sabio, y póngalo sobre la tierra de Egipto.  
+> <sup>34</sup> Haga esto Faraón, y ponga gobernadores sobre el país, y quinte la tierra de Egipto en los siete años de la hartura;  
+> <sup>35</sup> Y junten toda la provisión de estos buenos años que vienen, y alleguen el trigo bajo la mano de Faraón para mantenimiento de las ciudades; y guárdenlo.  
+> <sup>36</sup> Y esté aquella provisión en depósito para el país, para los siete años del hambre que serán en la tierra de Egipto; y el país no perecerá de hambre.  
+
+**Génesis 41:39-49**
+
+> <sup>39</sup> Y dijo Faraón á José: Pues que Dios te ha hecho saber todo esto, no hay entendido ni sabio como tú:  
+> <sup>40</sup> Tú serás sobre mi casa, y por tu dicho se gobernará todo mi pueblo: solamente en el trono seré yo mayor que tú.  
+> <sup>41</sup> Dijo más Faraón á José: He aquí yo te he puesto sobre toda la tierra de Egipto.  
+> <sup>42</sup> Entonces Faraón quitó su anillo de su mano, y púsolo en la mano de José, é hízole vestir de ropas de lino finísimo, y puso un collar de oro en su cuello;  
+> <sup>43</sup> E hízolo subir en su segundo carro, y pregonaron delante de él: Doblad la rodilla: y púsole sobre toda la tierra de Egipto.  
+> <sup>44</sup> Y dijo Faraón á José: Yo Faraón; y sin ti ninguno alzará su mano ni su pie en toda la tierra de Egipto.  
+> <sup>45</sup> Y llamó Faraón el nombre de José, Zaphnath-paaneah; y dióle por mujer á Asenath, hija de Potipherah, sacerdote de On. Y salió José por toda la tierra de Egipto.  
+> <sup>46</sup> Y era José de edad de treinta años cuando fué presentado delante de Faraón, rey de Egipto: y salió José de delante de Faraón, y transitó por toda la tierra de Egipto.  
+> <sup>47</sup> E hizo la tierra en aquellos siete años de hartura á montones.  
+> <sup>48</sup> Y él juntó todo el mantenimiento de los siete años que fueron en la tierra de Egipto, y guardó mantenimiento en las ciudades, poniendo en cada ciudad el mantenimiento del campo de sus alrededores.  
+> <sup>49</sup> Y acopió José trigo como arena de la mar, mucho en extremo, hasta no poderse contar, porque no tenía número.  
+
+**Génesis 41:53-57**
+
+> <sup>53</sup> Y cumpliéronse los siete años de la hartura, que hubo en la tierra de Egipto.  
+> <sup>54</sup> Y comenzaron á venir los siete años del hambre, como José había dicho: y hubo hambre en todos los países, mas en toda la tierra de Egipto había pan.  
+> <sup>55</sup> Y cuando se sintió el hambre en toda la tierra de Egipto, el pueblo clamó á Faraón por pan. Y dijo Faraón á todos los Egipcios: Id á José, y haced lo que él os dijere.  
+> <sup>56</sup> Y el hambre estaba por toda la extensión del país. Entonces abrió José todo granero donde había, y vendía á los Egipcios; porque había crecido el hambre en la tierra de Egipto.  
+> <sup>57</sup> Y toda la tierra venía á Egipto para comprar de José, porque por toda la tierra había crecido el hambre.  
+
+**Génesis 47:11-12**
+
+> <sup>11</sup> Así José hizo habitar á su padre y á sus hermanos, y dióles posesión en la tierra de Egipto, en lo mejor de la tierra, en la tierra de Rameses como mandó Faraón.  
+> <sup>12</sup> Y alimentaba José á su padre y á sus hermanos, y á toda la casa de su padre, de pan, hasta la boca del niño.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -2112,6 +2401,43 @@ Respuesta: Guardaron en la abundancia lo que se necesitó en el hambre
 | Cierre | 10 min | Ticket: responde «¿Por qué viajó la familia y dónde se instaló?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El viaje de Israel y su asentamiento en Egipto»; el docente narra Génesis 46:1-7; Génesis 46:28-34; Génesis 47:1-6; Génesis 47:11 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 46:1-7**
+
+> <sup>1</sup> Y PARTIÓSE Israel con todo lo que tenía, y vino á Beer-seba, y ofreció sacrificios al Dios de su padre Isaac.  
+> <sup>2</sup> Y habló Dios á Israel en visiones de noche, y dijo: Jacob, Jacob. Y él respondió: Heme aquí.  
+> <sup>3</sup> Y dijo: Yo soy Dios, el Dios de tu padre; no temas de descender á Egipto, porque yo te pondré allí en gran gente.  
+> <sup>4</sup> Yo descenderé contigo á Egipto, y yo también te haré volver: y José pondrá su mano sobre tus ojos.  
+> <sup>5</sup> Y levantóse Jacob de Beer-seba; y tomaron los hijos de Israel á su padre Jacob, y á sus niños, y á sus mujeres, en los carros que Faraón había enviado para llevarlo.  
+> <sup>6</sup> Y tomaron sus ganados, y su hacienda que había adquirido en la tierra de Canaán, y viniéronse á Egipto, Jacob, y toda su simiente consigo;  
+> <sup>7</sup> Sus hijos, y los hijos de sus hijos consigo; sus hijas, y las hijas de sus hijos, y á toda su simiente trajo consigo á Egipto.  
+
+**Génesis 46:28-34**
+
+> <sup>28</sup> Y envió á Judá delante de sí á José, para que le viniese á ver á Gosén; y llegaron á la tierra de Gosén.  
+> <sup>29</sup> Y José unció su carro y vino á recibir á Israel su padre á Gosén; y se manifestó á él, y echóse sobre su cuello, y lloró sobre su cuello bastante.  
+> <sup>30</sup> Entonces Israel dijo á José: Muera yo ahora, ya que he visto tu rostro, pues aun vives.  
+> <sup>31</sup> Y José dijo á sus hermanos, y á la casa de su padre: Subiré y haré saber á Faraón, y diréle: Mis hermanos y la casa de mi padre, que estaban en la tierra de Canaán, han venido á mí;  
+> <sup>32</sup> Y los hombres son pastores de ovejas, porque son hombres ganaderos: y han traído sus ovejas y sus vacas, y todo lo que tenían.  
+> <sup>33</sup> Y cuando Faraón os llamare y dijere: ¿cuál es vuestro oficio?  
+> <sup>34</sup> Entonces diréis: Hombres de ganadería han sido tus siervos desde nuestra mocedad hasta ahora, nosotros y nuestros padres; á fin que moréis en la tierra de Gosén, porque los Egipcios abominan todo pastor de ovejas.  
+
+**Génesis 47:1-6**
+
+> <sup>1</sup> Y JOSÉ vino, é hizo saber á Faraón, y dijo: Mi padre y mis hermanos, y sus ovejas y sus vacas, con todo lo que tienen, han venido de la tierra de Canaán, y he aquí, están en la tierra de Gosén.  
+> <sup>2</sup> Y de los postreros de sus hermanos tomó cinco varones, y presentólos delante de Faraón.  
+> <sup>3</sup> Y Faraón dijo á sus hermanos: ¿Cuál es vuestro oficio? Y ellos respondieron á Faraón: Pastores de ovejas son tus siervos, así nosotros como nuestros padres.  
+> <sup>4</sup> Dijeron además á Faraón: Por morar en esta tierra hemos venido; porque no hay pasto para las ovejas de tus siervos, pues el hambre es grave en la tierra de Canaán: por tanto, te rogamos ahora que habiten tus siervos en la tierra de Gosén.  
+> <sup>5</sup> Entonces Faraón habló á José, diciendo: Tu padre y tus hermanos han venido á ti;  
+> <sup>6</sup> La tierra de Egipto delante de ti está; en lo mejor de la tierra haz habitar á tu padre y á tus hermanos; habiten en la tierra de Gosén; y si entiendes que hay entre ellos hombres eficaces, ponlos por mayorales del ganado mío.  
+
+**Génesis 47:11**
+
+> <sup>11</sup> Así José hizo habitar á su padre y á sus hermanos, y dióles posesión en la tierra de Egipto, en lo mejor de la tierra, en la tierra de Rameses como mandó Faraón.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

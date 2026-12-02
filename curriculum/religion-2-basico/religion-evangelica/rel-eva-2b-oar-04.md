@@ -43,9 +43,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,29 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué pasó cuando no quisieron esperar y cómo cuidó Dios a Agar?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Cuando cuesta esperar: nace Ismael»; el docente narra Génesis 16:1-16 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 16:1-16**
+
+> <sup>1</sup> Y SARAI, mujer de Abram, no le paría: y ella tenía una sierva egipcia, que se llamaba Agar.  
+> <sup>2</sup> Dijo, pues, Sarai á Abram: Ya ves que Jehová me ha hecho estéril: ruégote que entres á mi sierva; quizá tendré hijos de ella. Y atendió Abram al dicho de Sarai.  
+> <sup>3</sup> Y Sarai, mujer de Abram, tomó á Agar su sierva egipcia, al cabo de diez años que había habitado Abram en la tierra de Canaán, y dióla á Abram su marido por mujer.  
+> <sup>4</sup> Y él cohabitó con Agar, la cual concibió: y cuando vió que había concebido, miraba con desprecio á su señora.  
+> <sup>5</sup> Entonces Sarai dijo á Abram: Mi afrenta sea sobre ti: yo puse mi sierva en tu seno, y viéndose embarazada, me mira con desprecio; juzgue Jehová entre mí y ti.  
+> <sup>6</sup> Y respondió Abram á Sarai: He ahí tu sierva en tu mano, haz con ella lo que bien te pareciere. Y como Sarai la afligiese, huyóse de su presencia.  
+> <sup>7</sup> Y hallóla el ángel de Jehová junto á una fuente de agua en el desierto, junto á la fuente que está en el camino del Sur.  
+> <sup>8</sup> Y le dijo: Agar, sierva de Sarai, ¿de dónde vienes tú, y á dónde vas? Y ella respondió: Huyo de delante de Sarai, mi señora.  
+> <sup>9</sup> Y díjole el ángel de Jehová: Vuélvete á tu señora, y ponte sumisa bajo de su mano.  
+> <sup>10</sup> Díjole también el ángel de Jehová: Multiplicaré tanto tu linaje, que no será contado á causa de la muchedumbre.  
+> <sup>11</sup> Díjole aún el ángel de Jehová: He aquí que has concebido, y parirás un hijo, y llamarás su nombre Ismael, porque oído ha Jehová tu aflicción.  
+> <sup>12</sup> Y él será hombre fiero; su mano contra todos, y las manos de todos contra él, y delante de todos sus hermanos habitará.  
+> <sup>13</sup> Entonces llamó el nombre de Jehová que con ella hablaba: Tú eres el Dios de la vista; porque dijo: ¿No he visto también aquí al que me ve?  
+> <sup>14</sup> Por lo cual llamó al pozo, Pozo del Viviente que me ve. He aquí está entre Cades y Bered.  
+> <sup>15</sup> Y parió Agar á Abram un hijo, y llamó Abram el nombre de su hijo que le parió Agar, Ismael.  
+> <sup>16</sup> Y era Abram de edad de ochenta y seis años, cuando parió Agar á Ismael.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -273,6 +296,38 @@ Respuesta: Un mensajero de Dios
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Lo que parecía imposible: nace Isaac»; el docente narra Génesis 18:1-15; Génesis 21:1-7 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 18:1-15**
+
+> <sup>1</sup> Y APARECIÓLE Jehová en el valle de Mamre, estando él sentado á la puerta de su tienda en el calor del día.  
+> <sup>2</sup> Y alzó sus ojos y miró, y he aquí tres varones que estaban junto á él: y cuando los vió, salió corriendo de la puerta de su tienda á recibirlos, é inclinóse hacia la tierra,  
+> <sup>3</sup> Y dijo: Señor, si ahora he hallado gracia en tus ojos, ruégote que no pases de tu siervo.  
+> <sup>4</sup> Que se traiga ahora un poco de agua, y lavad vuestros pies; y recostaos debajo de un árbol,  
+> <sup>5</sup> Y traeré un bocado de pan, y sustentad vuestro corazón; después pasaréis: porque por eso habéis pasado cerca de vuestro siervo. Y ellos dijeron: Haz así como has dicho.  
+> <sup>6</sup> Entonces Abraham fué de priesa á la tienda á Sara, y le dijo: Toma presto tres medidas de flor de harina, amasa y haz panes cocidos debajo del rescoldo.  
+> <sup>7</sup> Y corrió Abraham á las vacas, y tomó un becerro tierno y bueno, y diólo al mozo, y dióse éste priesa á aderezarlo.  
+> <sup>8</sup> Tomó también manteca y leche, y el becerro que había aderezado, y púsolo delante de ellos; y él estaba junto á ellos debajo del árbol; y comieron.  
+> <sup>9</sup> Y le dijeron: ¿Dónde está Sara tu mujer? Y él respondió: Aquí en la tienda.  
+> <sup>10</sup> Entonces dijo: De cierto volveré á ti según el tiempo de la vida, y he aquí, tendrá un hijo Sara tu mujer. Y Sara escuchaba á la puerta de la tienda, que estaba detrás de él.  
+> <sup>11</sup> Y Abraham y Sara eran viejos, entrados en días: á Sara había cesado ya la costumbre de las mujeres.  
+> <sup>12</sup> Rióse, pues, Sara entre sí, diciendo: ¿Después que he envejecido tendré deleite, siendo también mi señor ya viejo?  
+> <sup>13</sup> Entonces Jehová dijo á Abraham: ¿Por qué se ha reído Sara diciendo: Será cierto que he de parir siendo ya vieja?  
+> <sup>14</sup> ¿Hay para Dios alguna cosa difícil? Al tiempo señalado volveré á ti, según el tiempo de la vida, y Sara tendrá un hijo.  
+> <sup>15</sup> Entonces Sara negó diciendo: No me reí; porque tuvo miedo. Y él dijo: No es así, sino que te has reído.  
+
+**Génesis 21:1-7**
+
+> <sup>1</sup> Y VISITÓ Jehová á Sara, como había dicho, é hizo Jehová con Sara como había hablado.  
+> <sup>2</sup> Y concibió y parió Sara á Abraham un hijo en su vejez, en el tiempo que Dios le había dicho.  
+> <sup>3</sup> Y llamó Abraham el nombre de su hijo que le nació, que le parió Sara, Isaac.  
+> <sup>4</sup> Y circuncidó Abraham á su hijo Isaac de ocho días, como Dios le había mandado.  
+> <sup>5</sup> Y era Abraham de cien años, cuando le nació Isaac su hijo.  
+> <sup>6</sup> Entonces dijo Sara: Dios me ha hecho reir, y cualquiera que lo oyere, se reirá conmigo.  
+> <sup>7</sup> Y añadió: ¿Quién dijera á Abraham que Sara había de dar de mamar á hijos? pues que le he parido un hijo á su vejez.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y hojas usadas para dibujar o recortar.
@@ -476,6 +531,31 @@ Respuesta: Sí, nació el hijo anunciado
 | Cierre | 10 min | Ticket: responde «¿Qué hizo detenerse a Abraham y qué proveyó Dios?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La fe de Abraham es probada»; el docente narra Génesis 22:1-18 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 22:1-18**
+
+> <sup>1</sup> Y ACONTECIÓ después de estas cosas, que tentó Dios á Abraham, y le dijo: Abraham. Y él respondió: Heme aquí.  
+> <sup>2</sup> Y dijo: Toma ahora tu hijo, tu único, Isaac, á quien amas, y vete á tierra de Moriah, y ofrécelo allí en holocausto sobre uno de los montes que yo te diré.  
+> <sup>3</sup> Y Abraham se levantó muy de mañana, y enalbardó su asno, y tomó consigo dos mozos suyos, y á Isaac su hijo: y cortó leña para el holocausto, y levantóse, y fué al lugar que Dios le dijo.  
+> <sup>4</sup> Al tercer día alzó Abraham sus ojos, y vió el lugar de lejos.  
+> <sup>5</sup> Entonces dijo Abraham á sus mozos: Esperaos aquí con el asno, y yo y el muchacho iremos hasta allí, y adoraremos, y volveremos á vosotros.  
+> <sup>6</sup> Y tomó Abraham la leña del holocausto, y púsola sobre Isaac su hijo: y él tomó en su mano el fuego y el cuchillo; y fueron ambos juntos.  
+> <sup>7</sup> Entonces habló Isaac á Abraham su padre, y dijo: Padre mío. Y él respondió: Heme aquí, mi hijo. Y él dijo: He aquí el fuego y la leña; mas ¿dónde está el cordero para el holocausto?  
+> <sup>8</sup> Y respondió Abraham: Dios se proveerá de cordero para el holocausto, hijo mío. E iban juntos.  
+> <sup>9</sup> Y como llegaron al lugar que Dios le había dicho, edificó allí Abraham un altar, y compuso la leña, y ató á Isaac su hijo, y púsole en el altar sobre la leña.  
+> <sup>10</sup> Y extendió Abraham su mano, y tomó el cuchillo, para degollar á su hijo.  
+> <sup>11</sup> Entonces el ángel de Jehová le dió voces del cielo, y dijo: Abraham, Abraham. Y él respondió: Heme aquí.  
+> <sup>12</sup> Y dijo: No extiendas tu mano sobre el muchacho, ni le hagas nada; que ya conozco que temes á Dios, pues que no me rehusaste tu hijo, tu único.  
+> <sup>13</sup> Entonces alzó Abraham sus ojos, y miró, y he aquí un carnero á sus espaldas trabado en un zarzal por sus cuernos: y fué Abraham, y tomó el carnero, y ofrecióle en holocausto en lugar de su hijo.  
+> <sup>14</sup> Y llamó Abraham el nombre de aquel lugar, Jehová proveerá. Por tanto se dice hoy: En el monte de Jehová será provisto.  
+> <sup>15</sup> Y llamó el ángel de Jehová á Abraham segunda vez desde el cielo,  
+> <sup>16</sup> Y dijo: Por mí mismo he jurado, dice Jehová, que por cuanto has hecho esto, y no me has rehusado tu hijo, tu único;  
+> <sup>17</sup> Bendiciendo te bendeciré, y multiplicando multiplicaré tu simiente como las estrellas del cielo, y como la arena que está á la orilla del mar; y tu simiente poseerá las puertas de sus enemigos:  
+> <sup>18</sup> En tu simiente serán benditas todas las gentes de la tierra, por cuanto obedeciste á mi voz.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -681,6 +761,31 @@ Respuesta: Un carnero
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Abraham pide por una ciudad»; el docente narra Génesis 18:16-33 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 18:16-33**
+
+> <sup>16</sup> Y los varones se levantaron de allí, y miraron hacia Sodoma: y Abraham iba con ellos acompañándolos.  
+> <sup>17</sup> Y Jehová dijo: ¿Encubriré yo á Abraham lo que voy á hacer,  
+> <sup>18</sup> Habiendo de ser Abraham en una nación grande y fuerte, y habiendo de ser benditas en él todas las gentes de la tierra?  
+> <sup>19</sup> Porque yo lo he conocido, sé que mandará á sus hijos y á su casa después de sí, que guarden el camino de Jehová, haciendo justicia y juicio, para que haga venir Jehová sobre Abraham lo que ha hablado acerca de él.  
+> <sup>20</sup> Entonces Jehová le dijo: Por cuanto el clamor de Sodoma y Gomorra se aumenta más y más, y el pecado de ellos se ha agravado en extremo,  
+> <sup>21</sup> Descenderé ahora, y veré si han consumado su obra según el clamor que ha venido hasta mí; y si no, saberlo he.  
+> <sup>22</sup> Y apartáronse de allí los varones, y fueron hacia Sodoma: mas Abraham estaba aún delante de Jehová.  
+> <sup>23</sup> Y acercóse Abraham y dijo: ¿Destruirás también al justo con el impío?  
+> <sup>24</sup> Quizá hay cincuenta justos dentro de la ciudad: ¿destruirás también y no perdonarás al lugar por cincuenta justos que estén dentro de él?  
+> <sup>25</sup> Lejos de ti el hacer tal, que hagas morir al justo con el impío, y que sea el justo tratado como el impío; nunca tal hagas. El juez de toda la tierra, ¿no ha de hacer lo que es justo?  
+> <sup>26</sup> Entonces respondió Jehová: Si hallare en Sodoma cincuenta justos dentro de la ciudad, perdonaré á todo este lugar por amor de ellos.  
+> <sup>27</sup> Y Abraham replicó y dijo: He aquí ahora que he comenzado á hablar á mi Señor, aunque soy polvo y ceniza:  
+> <sup>28</sup> Quizá faltarán de cincuenta justos cinco: ¿destruirás por aquellos cinco toda la ciudad? Y dijo: No la destruiré, si hallare allí cuarenta y cinco.  
+> <sup>29</sup> Y volvió á hablarle, y dijo: Quizá se hallarán allí cuarenta. Y respondió: No lo haré por amor de los cuarenta.  
+> <sup>30</sup> Y dijo: No se enoje ahora mi Señor, si hablare: quizá se hallarán allí treinta. Y respondió: No lo haré si hallare allí treinta.  
+> <sup>31</sup> Y dijo: He aquí ahora que he emprendido el hablar á mi Señor: quizá se hallarán allí veinte. No la destruiré, respondió, por amor de los veinte.  
+> <sup>32</sup> Y volvió á decir: No se enoje ahora mi Señor, si hablare solamente una vez: quizá se hallarán allí diez. No la destruiré, respondió, por amor de los diez.  
+> <sup>33</sup> Y fuése Jehová, luego que acabó de hablar á Abraham: y Abraham se volvió á su lugar.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y hojas usadas para dibujar o recortar.
@@ -884,6 +989,20 @@ Respuesta: Intercede por él
 | Cierre | 10 min | Ticket: responde «¿Qué se pidió a Lot y por qué se cuenta que fue librado?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Lot sale a tiempo»; el docente narra Génesis 19:15-17; Génesis 19:29 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 19:15-17**
+
+> <sup>15</sup> Y al rayar el alba, los ángeles daban prisa á Lot, diciendo: Levántate, toma tu mujer, y tus dos hijas que se hallan aquí, porque no perezcas en el castigo de la ciudad.  
+> <sup>16</sup> Y deteniéndose él, los varones asieron de su mano, y de la mano de su mujer, y de las manos de sus dos hijas, según la misericordia de Jehová para con él; y le sacaron, y le pusieron fuera de la ciudad.  
+> <sup>17</sup> Y fué que cuando los hubo sacado fuera, dijo: Escapa por tu vida; no mires tras ti, ni pares en toda esta llanura; escapa al monte, no sea que perezcas.  
+
+**Génesis 19:29**
+
+> <sup>29</sup> Así fué que, cuando destruyó Dios las ciudades de la llanura, acordóse Dios de Abraham, y envió fuera á Lot de en medio de la destrucción, al asolar las ciudades donde Lot estaba.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1089,6 +1208,80 @@ Respuesta: Que dice la verdad
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Una esposa para Isaac»; el docente narra Génesis 24:1-67 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 24:1-67**
+
+> <sup>1</sup> Y ABRAHAM era viejo, y bien entrado en días; y Jehová había bendecido á Abraham en todo.  
+> <sup>2</sup> Y dijo Abraham á un criado suyo, el más viejo de su casa, que era el que gobernaba en todo lo que tenía: Pon ahora tu mano debajo de mi muslo,  
+> <sup>3</sup> Y te juramentaré por Jehová, Dios de los cielos y Dios de la tierra, que no has de tomar mujer para mi hijo de las hijas de los Cananeos, entre los cuales yo habito;  
+> <sup>4</sup> Sino que irás á mi tierra y á mi parentela, y tomarás mujer para mi hijo Isaac.  
+> <sup>5</sup> Y el criado le respondió: Quizá la mujer no querrá venir en pos de mí á esta tierra: ¿volveré, pues, tu hijo á la tierra de donde saliste?  
+> <sup>6</sup> Y Abraham le dijo: Guárdate que no vuelvas á mi hijo allá.  
+> <sup>7</sup> Jehová, Dios de los cielos, que me tomó de la casa de mi padre y de la tierra de mi parentela, y me habló y me juró, diciendo: A tu simiente daré esta tierra; él enviará su ángel delante de ti, y tú tomarás de allá mujer para mi hijo.  
+> <sup>8</sup> Y si la mujer no quisiere venir en pos de ti, serás libre de este mi juramento; solamente que no vuelvas allá á mi hijo.  
+> <sup>9</sup> Entonces el criado puso su mano debajo del muslo de Abraham su señor, y juróle sobre este negocio.  
+> <sup>10</sup> Y el criado tomó diez camellos de los camellos de su señor, y fuése, pues tenía á su disposición todos los bienes de su señor: y puesto en camino, llegó á Mesopotamia, á la ciudad de Nachôr.  
+> <sup>11</sup> E hizo arrodillar los camellos fuera de la ciudad, junto á un pozo de agua, á la hora de la tarde, á la hora en que salen las mozas por agua.  
+> <sup>12</sup> Y dijo: Jehová, Dios de mi señor Abraham, dame, te ruego, el tener hoy buen encuentro, y haz misericordia con mi señor Abraham.  
+> <sup>13</sup> He aquí yo estoy junto á la fuente de agua, y las hijas de los varones de esta ciudad salen por agua:  
+> <sup>14</sup> Sea, pues, que la moza á quien yo dijere: Baja tu cántaro, te ruego, para que yo beba; y ella respondiere: Bebe, y también daré de beber á tus camellos: que sea ésta la que tú has destinado para tu siervo Isaac; y en esto conoceré que habrás hecho misericordia con mi señor.  
+> <sup>15</sup> Y aconteció que antes que él acabase de hablar, he aquí Rebeca, que había nacido á Bethuel, hijo de Milca, mujer de Nachôr hermano de Abraham, la cual salía con su cántaro sobre su hombro.  
+> <sup>16</sup> Y la moza era de muy hermoso aspecto, virgen, á la que varón no había conocido; la cual descendió á la fuente, y llenó su cántaro, y se volvía.  
+> <sup>17</sup> Entonces el criado corrió hacia ella, y dijo: Ruégote que me des á beber un poco de agua de tu cántaro.  
+> <sup>18</sup> Y ella respondió: Bebe, señor mío: y dióse prisa á bajar su cántaro sobre su mano, y le dió á beber.  
+> <sup>19</sup> Y cuando acabó de darle á beber, dijo: También para tus camellos sacaré agua, hasta que acaben de beber.  
+> <sup>20</sup> Y dióse prisa, y vació su cántaro en la pila, y corrió otra vez al pozo para sacar agua, y sacó para todos sus camellos.  
+> <sup>21</sup> Y el hombre estaba maravillado de ella, callando, para saber si Jehová había prosperado ó no su viaje.  
+> <sup>22</sup> Y fué que como los camellos acabaron de beber, presentóle el hombre un pendiente de oro que pesaba medio siclo, y dos brazaletes que pesaban diez:  
+> <sup>23</sup> Y dijo: ¿De quién eres hija? Ruégote me digas, ¿hay lugar en casa de tu padre donde posemos?  
+> <sup>24</sup> Y ella respondió: Soy hija de Bethuel, hijo de Milca, el cual parió ella á Nachôr.  
+> <sup>25</sup> Y añadió: También hay en nuestra casa paja y mucho forraje, y lugar para posar.  
+> <sup>26</sup> El hombre entonces se inclinó, y adoró á Jehová.  
+> <sup>27</sup> Y dijo: Bendito sea Jehová, Dios de mi amo Abraham, que no apartó su misericordia y su verdad de mi amo, guiándome Jehová en el camino á casa de los hermanos de mi amo.  
+> <sup>28</sup> Y la moza corrió, é hizo saber en casa de su madre estas cosas.  
+> <sup>29</sup> Y Rebeca tenía un hermano que se llamaba Labán, el cual corrió afuera al hombre, á la fuente;  
+> <sup>30</sup> Y fué que como vió el pendiente y los brazaletes en las manos de su hermana, que decía, Así me habló aquel hombre; vino á él: y he aquí que estaba junto á los camellos á la fuente.  
+> <sup>31</sup> Y díjole: Ven, bendito de Jehová; ¿por qué estás fuera? yo he limpiado la casa, y el lugar para los camellos.  
+> <sup>32</sup> Entonces el hombre vino á casa, y Labán desató los camellos; y dióles paja y forraje, y agua para lavar los piés de él, y los piés de los hombres que con él venían.  
+> <sup>33</sup> Y pusiéronle delante qué comer; mas él dijo: No comeré hasta que haya dicho mi mensaje. Y él le dijo: Habla.  
+> <sup>34</sup> Entonces dijo: Yo soy criado de Abraham;  
+> <sup>35</sup> Y Jehová ha bendecido mucho á mi amo, y él se ha engrandecido: y le ha dado ovejas y vacas, plata y oro, siervos y siervas, camellos y asnos.  
+> <sup>36</sup> Y Sara, mujer de mi amo, parió en su vejez un hijo á mi señor, quien le ha dado todo cuanto tiene.  
+> <sup>37</sup> Y mi amo me hizo jurar, diciendo: No tomarás mujer para mi hijo de las hijas de los Cananeos, en cuya tierra habito;  
+> <sup>38</sup> Sino que irás á la casa de mi padre, y á mi parentela, y tomarás mujer para mi hijo.  
+> <sup>39</sup> Y yo dije: Quizás la mujer no querrá seguirme.  
+> <sup>40</sup> Entonces él me respondió: Jehová, en cuya presencia he andado, enviará su ángel contigo, y prosperará tu camino; y tomarás mujer para mi hijo de mi linaje y de la casa de mi padre:  
+> <sup>41</sup> Entonces serás libre de mi juramento, cuando hubieres llegado á mi linaje; y si no te la dieren, serás libre de mi juramento.  
+> <sup>42</sup> Llegué, pues, hoy á la fuente, y dije: Jehová, Dios de mi señor Abraham, si tú prosperas ahora mi camino por el cual ando;  
+> <sup>43</sup> He aquí yo estoy junto á la fuente de agua; sea, pues, que la doncella que saliere por agua, á la cual dijere: Dame á beber, te ruego, un poco de agua de tu cántaro;  
+> <sup>44</sup> Y ella me respondiere, Bebe tú, y también para tus camellos sacaré agua: ésta sea la mujer que destinó Jehová para el hijo de mi señor.  
+> <sup>45</sup> Y antes que acabase de hablar en mi corazón, he aquí Rebeca, que salía con su cántaro sobre su hombro; y descendió á la fuente, y sacó agua; y le dije: Ruégote que me des á beber.  
+> <sup>46</sup> Y prestamente bajó su cántaro de encima de sí, y dijo: Bebe, y también á tus camellos daré á beber. Y bebí, y dió también de beber á mis camellos.  
+> <sup>47</sup> Entonces preguntéle, y dije: ¿De quién eres hija? Y ella respondió: Hija de Bethuel, hijo de Nachôr, que le parió Milca. Entonces púsele un pendiente sobre su nariz, y brazaletes sobre sus manos:  
+> <sup>48</sup> E inclinéme, y adoré á Jehová, y bendije á Jehová, Dios de mi señor Abraham, que me había guiado por camino de verdad para tomar la hija del hermano de mi señor para su hijo.  
+> <sup>49</sup> Ahora pues, si vosotros hacéis misericordia y verdad con mi señor, declarádmelo; y si no, declarádmelo; y echaré á la diestra ó á la siniestra.  
+> <sup>50</sup> Entonces Labán y Bethuel respondieron y dijeron: De Jehová ha salido esto; no podemos hablarte malo ni bueno.  
+> <sup>51</sup> He ahí Rebeca delante de ti; tómala y vete, y sea mujer del hijo de tu señor, como lo ha dicho Jehová.  
+> <sup>52</sup> Y fué, que como el criado de Abraham oyó sus palabras, inclinóse á tierra á Jehová.  
+> <sup>53</sup> Y sacó el criado vasos de plata, y vasos de oro y vestidos, y dió á Rebeca: también dió cosas preciosas á su hermano y á su madre.  
+> <sup>54</sup> Y comieron y bebieron él y los varones que venían con él, y durmieron; y levantándose de mañana, dijo: Enviadme á mi señor.  
+> <sup>55</sup> Entonces respondió su hermano y su madre: Espere la moza con nosotros á lo menos diez días, y después irá.  
+> <sup>56</sup> Y él les dijo: No me detengáis, pues que Jehová ha prosperado mi camino; despachadme para que me vaya á mi señor.  
+> <sup>57</sup> Ellos respondieron entonces: Llamemos la moza y preguntémosle.  
+> <sup>58</sup> Y llamaron á Rebeca, y dijéronle: ¿Irás tú con este varón? Y ella respondió: Sí, iré.  
+> <sup>59</sup> Entonces dejaron ir á Rebeca su hermana, y á su nodriza, y al criado de Abraham y á sus hombres.  
+> <sup>60</sup> Y bendijeron á Rebeca, y dijéronle: Nuestra hermana eres; seas en millares de millares, y tu generación posea la puerta de sus enemigos.  
+> <sup>61</sup> Levantóse entonces Rebeca y sus mozas, y subieron sobre los camellos, y siguieron al hombre; y el criado tomó á Rebeca, y fuése.  
+> <sup>62</sup> Y venía Isaac del pozo del Viviente que me ve; porque él habitaba en la tierra del Mediodía;  
+> <sup>63</sup> Y había salido Isaac á orar al campo, á la hora de la tarde; y alzando sus ojos miró, y he aquí los camellos que venían.  
+> <sup>64</sup> Rebeca también alzó sus ojos, y vió á Isaac, y descendió del camello;  
+> <sup>65</sup> Porque había preguntado al criado: ¿Quién es este varón que viene por el campo hacia nosotros? Y el siervo había respondido: Este es mi señor. Ella entonces tomó el velo, y cubrióse.  
+> <sup>66</sup> Entonces el criado contó á Isaac todo lo que había hecho.  
+> <sup>67</sup> E introdújola Isaac á la tienda de su madre Sara, y tomó á Rebeca por mujer; y amóla: y consolóse Isaac después de la muerte de su madre.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y hojas usadas para dibujar o recortar.
@@ -1292,6 +1485,18 @@ Respuesta: Pregunta a quien lo cuida y escucha
 | Cierre | 10 min | Ticket: responde «¿Qué se cuenta del final de la vida de Abraham?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Abraham muere en paz»; el docente narra Génesis 25:7-11 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 25:7-11**
+
+> <sup>7</sup> Y estos fueron los días de vida que vivió Abraham: ciento setenta y cinco años.  
+> <sup>8</sup> Y exhaló el espíritu, y murió Abraham en buena vejez, anciano y lleno de días, y fué unido á su pueblo.  
+> <sup>9</sup> Y sepultáronlo Isaac é Ismael sus hijos en la cueva de Macpela, en la heredad de Ephrón, hijo de Zoar Hetheo, que está enfrente de Mamre;  
+> <sup>10</sup> Heredad que compró Abraham de los hijos de Heth; allí fué Abraham sepultado, y Sara su mujer.  
+> <sup>11</sup> Y sucedió, después de muerto Abraham, que Dios bendijo á Isaac su hijo: y habitó Isaac junto al pozo del Viviente que me ve.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1497,6 +1702,23 @@ Respuesta: Un buen recuerdo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Promesas que llegan hasta hoy»; el docente narra Génesis 12:3; Gálatas 3:8-9; Gálatas 3:29 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 12:3**
+
+> <sup>3</sup> Y bendeciré á los que te bendijeren, y á los que te maldijeren maldeciré: y serán benditas en ti todas las familias de la tierra.  
+
+**Gálatas 3:8-9**
+
+> <sup>8</sup> Y viendo antes la Escritura que Dios por la fe había de justificar á los Gentiles, evangelizó antes á Abraham, diciendo: En ti serán benditas todas las naciones.  
+> <sup>9</sup> Luego los de la fe son benditos con el creyente Abraham.  
+
+**Gálatas 3:29**
+
+> <sup>29</sup> Y si vosotros sois de Cristo, ciertamente la simiente de Abraham sois, y conforme á la promesa los herederos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y hojas usadas para dibujar o recortar.
@@ -1701,6 +1923,20 @@ Respuesta: En esta tradición se enseña que se cumple en Jesús
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Cómo era la fe de Abraham»; el docente narra Hebreos 11:8-10; Santiago 2:23 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hebreos 11:8-10**
+
+> <sup>8</sup> Por la fe Abraham, siendo llamado, obedeció para salir al lugar que había de recibir por heredad; y salió sin saber dónde iba.  
+> <sup>9</sup> Por fe habitó en la tierra prometida como en tierra ajena, morando en cabañas con Isaac y Jacob, herederos juntamente de la misma promesa:  
+> <sup>10</sup> Porque esperaba ciudad con fundamentos, el artífice y hacedor de la cual es Dios.  
+
+**Santiago 2:23**
+
+> <sup>23</sup> Y fué cumplida la Escritura que dice: Abraham creyó á Dios, y le fué imputado á justicia, y fué llamado amigo de Dios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y hojas usadas para dibujar o recortar.
@@ -1904,6 +2140,24 @@ Respuesta: La carta a los Hebreos
 | Cierre | 10 min | Ticket: responde «¿Qué hizo cada persona nombrada en Hebreos 11?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Qué es la fe y quiénes creyeron»; el docente narra Hebreos 11:1-11 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hebreos 11:1-11**
+
+> <sup>1</sup> ES pues la fe la sustancia de las cosas que se esperan, la demostración de las cosas que no se ven.  
+> <sup>2</sup> Porque por ella alcanzaron testimonio los antiguos.  
+> <sup>3</sup> Por la fe entendemos haber sido compuestos los siglos por la palabra de Dios, siendo hecho lo que se ve, de lo que no se veía.  
+> <sup>4</sup> Por la fe Abel ofreció á Dios mayor sacrificio que Caín, por la cual alcanzó testimonio de que era justo, dando Dios testimonio á sus presentes; y difunto, aun habla por ella.  
+> <sup>5</sup> Por la fe Enoc fué traspuesto para no ver muerte, y no fué hallado, porque lo traspuso Dios. Y antes que fuese traspuesto, tuvo testimonio de haber agradado á Dios.  
+> <sup>6</sup> Empero sin fe es imposible agradar á Dios; porque es menester que el que á Dios se allega, crea que le hay, y que es galardonador de los que le buscan.  
+> <sup>7</sup> Por la fe Noé, habiendo recibido respuesta de cosas que aun no se veían, con temor aparejó el arca en que su casa se salvase: por la cual fe condenó al mundo, y fué hecho heredero de la justicia que es por la fe.  
+> <sup>8</sup> Por la fe Abraham, siendo llamado, obedeció para salir al lugar que había de recibir por heredad; y salió sin saber dónde iba.  
+> <sup>9</sup> Por fe habitó en la tierra prometida como en tierra ajena, morando en cabañas con Isaac y Jacob, herederos juntamente de la misma promesa:  
+> <sup>10</sup> Porque esperaba ciudad con fundamentos, el artífice y hacedor de la cual es Dios.  
+> <sup>11</sup> Por la fe también la misma Sara, siendo estéril, recibió fuerza para concebir simiente; y parió aun fuera del tiempo de la edad, porque creyó ser fiel el que lo había prometido.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

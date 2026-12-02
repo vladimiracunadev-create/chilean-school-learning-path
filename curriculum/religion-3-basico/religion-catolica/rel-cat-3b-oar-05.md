@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -64,6 +64,15 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué acciones conviene imitar y por qué?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Acciones de bien que vale la pena imitar»; el docente narra Romanos 12,9-10 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Romanos 12:9-10**
+
+> <sup>9</sup> El amor sea sin fingimiento: aborreciendo lo malo, llegándoos á lo bueno;  
+> <sup>10</sup> Amándoos los unos á los otros con caridad fraternal; previniéndoos con honra los unos á los otros;  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -268,6 +277,23 @@ Respuesta: Devolver la mochila y pedir disculpas
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El relato: Jonatán, amigo de David»; el docente narra 1 Samuel 18,1-4; 1 Samuel 23,16-18 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Samuel 18:1-4**
+
+> <sup>1</sup> Y ASÍ que él hubo acabado de hablar con Saúl, el alma de Jonathán fué ligada con la de David, y amólo Jonathán como á su alma.  
+> <sup>2</sup> Y Saúl le tomó aquel día, y no le dejó volver á casa de su padre.  
+> <sup>3</sup> E hicieron alianza Jonathán y David, porque él le amaba como á su alma.  
+> <sup>4</sup> Y Jonathán se desnudó la ropa que tenía sobre sí, y dióla á David, y otras ropas suyas, hasta su espada, y su arco, y su talabarte.  
+
+**1 Samuel 23:16-18**
+
+> <sup>16</sup> Entonces se levantó Jonathán hijo de Saúl, y vino á David en el bosque, y confortó su mano en Dios.  
+> <sup>17</sup> Y díjole: No temas, que no te hallará la mano de Saúl mi padre, y tú reinarás sobre Israel, y yo seré segundo después de ti; y aun Saúl mi padre así lo sabe.  
+> <sup>18</sup> Y entrambos hicieron alianza delante de Jehová: y David se quedó en el bosque, y Jonathán se volvió á su casa.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -470,6 +496,19 @@ Respuesta: Muestra que lo acompañaba cuando más lo necesitaba
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Palabras para entender: amor, amistad y hermandad». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Palabras para entender: amor, amistad y hermandad»; el docente narra 1 Juan 4,7-12 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Juan 4:7-12**
+
+> <sup>7</sup> Carísimos, amémonos unos á otros; porque el amor es de Dios. Cualquiera que ama, es nacido de Dios, y conoce á Dios.  
+> <sup>8</sup> El que no ama, no conoce á Dios; porque Dios es amor.  
+> <sup>9</sup> En esto se mostró el amor de Dios para con nosotros, en que Dios envió á su Hijo unigénito al mundo, para que vivamos por él.  
+> <sup>10</sup> En esto consiste el amor: no que nosotros hayamos amado á Dios, sino que él nos amó á nosotros, y ha enviado á su Hijo en propiciación por nuestros pecados.  
+> <sup>11</sup> Amados, si Dios así nos ha amado, debemos también nosotros amarnos unos á otros.  
+> <sup>12</sup> Ninguno vió jamás á Dios. Si nos amamos unos á otros, Dios está en nosotros, y su amor es perfecto en nosotros:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -674,6 +713,15 @@ Respuesta: Muestra hermandad
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Distinguir el bien del mal»; el docente narra 1 Tesalonicenses 5,21-22 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Tesalonicenses 5:21-22**
+
+> <sup>21</sup> Examinadlo todo; retened lo bueno.  
+> <sup>22</sup> Apartaos de toda especie de mal.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -877,6 +925,19 @@ Respuesta: Entregarla a un adulto para que vuelva a su dueño
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La bondad llega a todas las personas»; el docente narra Mateo 5,43-48 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 5:43-48**
+
+> <sup>43</sup> Oísteis que fué dicho: Amarás á tu prójimo, y aborrecerás á tu enemigo.  
+> <sup>44</sup> Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;  
+> <sup>45</sup> Para que seáis hijos de vuestro Padre que está en los cielos: que hace que su sol salga sobre malos y buenos, y llueve sobre justos é injustos.  
+> <sup>46</sup> Porque si amareis á los que os aman, ¿qué recompensa tendréis? ¿no hacen también lo mismo los publicanos?  
+> <sup>47</sup> Y si abrazareis á vuestros hermanos solamente, ¿qué hacéis de más? ¿no hacen también así los Gentiles?  
+> <sup>48</sup> Sed, pues, vosotros perfectos, como vuestro Padre que está en los cielos es perfecto.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1079,6 +1140,35 @@ Respuesta: Saludándola, explicando las reglas e invitándola sin presionar
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos el amor, la amistad y la hermandad» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos el amor, la amistad y la hermandad»; el docente narra Romanos 12,9-10; 1 Samuel 18,1-4; 1 Juan 4,7; 1 Tesalonicenses 5,21-22; Mateo 5,45 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Romanos 12:9-10**
+
+> <sup>9</sup> El amor sea sin fingimiento: aborreciendo lo malo, llegándoos á lo bueno;  
+> <sup>10</sup> Amándoos los unos á los otros con caridad fraternal; previniéndoos con honra los unos á los otros;  
+
+**1 Samuel 18:1-4**
+
+> <sup>1</sup> Y ASÍ que él hubo acabado de hablar con Saúl, el alma de Jonathán fué ligada con la de David, y amólo Jonathán como á su alma.  
+> <sup>2</sup> Y Saúl le tomó aquel día, y no le dejó volver á casa de su padre.  
+> <sup>3</sup> E hicieron alianza Jonathán y David, porque él le amaba como á su alma.  
+> <sup>4</sup> Y Jonathán se desnudó la ropa que tenía sobre sí, y dióla á David, y otras ropas suyas, hasta su espada, y su arco, y su talabarte.  
+
+**1 Juan 4:7**
+
+> <sup>7</sup> Carísimos, amémonos unos á otros; porque el amor es de Dios. Cualquiera que ama, es nacido de Dios, y conoce á Dios.  
+
+**1 Tesalonicenses 5:21-22**
+
+> <sup>21</sup> Examinadlo todo; retened lo bueno.  
+> <sup>22</sup> Apartaos de toda especie de mal.  
+
+**Mateo 5:45**
+
+> <sup>45</sup> Para que seáis hijos de vuestro Padre que está en los cielos: que hace que su sol salga sobre malos y buenos, y llueve sobre justos é injustos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

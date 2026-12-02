@@ -43,9 +43,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,39 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Cómo actúa una persona sabia y cómo una necia, según estos textos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La sabiduría que viene de Dios»; el docente narra Proverbios 1:7; Proverbios 2:1-6; Proverbios 12:15; Proverbios 14:15; Santiago 3:13-17 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Proverbios 1:7**
+
+> <sup>7</sup> El principio de la sabiduría es el temor de Jehová: los insensatos desprecian la sabiduría y la enseñanza.  
+
+**Proverbios 2:1-6**
+
+> <sup>1</sup> HIJO mío, si tomares mis palabras, y mis mandamientos guardares dentro de ti,  
+> <sup>2</sup> Haciendo estar atento tu oído á la sabiduría; si inclinares tu corazón á la prudencia;  
+> <sup>3</sup> Si clamares á la inteligencia, y á la prudencia dieres tu voz;  
+> <sup>4</sup> Si como á la plata la buscares, y la escudriñares como á tesoros;  
+> <sup>5</sup> Entonces entenderás el temor de Jehová, y hallarás el conocimiento de Dios.  
+> <sup>6</sup> Porque Jehová da la sabiduría, y de su boca viene el conocimiento y la inteligencia.  
+
+**Proverbios 12:15**
+
+> <sup>15</sup> El camino del necio es derecho en su opinión: mas el que obedece al consejo es sabio.  
+
+**Proverbios 14:15**
+
+> <sup>15</sup> El simple cree á toda palabra: mas el avisado entiende sus pasos.  
+
+**Santiago 3:13-17**
+
+> <sup>13</sup> ¿Quién es sabio y avisado entre vosotros? muestre por buena conversación sus obras en mansedumbre de sabiduría.  
+> <sup>14</sup> Pero si tenéis envidia amarga y contención en vuestros corazones, no os gloriéis, ni seáis mentirosos contra la verdad:  
+> <sup>15</sup> Que esta sabiduría no es la que desciende de lo alto, sino terrena, animal, diabólica.  
+> <sup>16</sup> Porque donde hay envidia y contención, allí hay perturbación y toda obra perversa.  
+> <sup>17</sup> Mas la sabiduría que es de lo alto, primeramente es pura, después pacífica, modesta, benigna, llena de misericordia y de buenos frutos, no juzgadora, no fingida.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -273,6 +306,45 @@ Respuesta: La que explica con paciencia
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El rey Salomón y su vida»; el docente narra 1 Reyes 1:38-40; 1 Reyes 2:1-3; 1 Reyes 6:37-38; 1 Reyes 8:22-30; 1 Reyes 11:41-43 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Reyes 1:38-40**
+
+> <sup>38</sup> Y descendió Sadoc sacerdote, y Nathán profeta, y Benaía hijo de Joiada, y los Ceretheos y los Peletheos, é hicieron subir á Salomón en la mula del rey David, y lleváronlo á Gihón.  
+> <sup>39</sup> Y tomando Sadoc sacerdote el cuerno del aceite del tabernáculo, ungió á Salomón: y tocaron trompeta, y dijo todo el pueblo: ¡Viva el rey Salomón!  
+> <sup>40</sup> Después subió todo el pueblo en pos de él, y cantaba la gente con flautas, y hacían grandes alegrías, que parecía que la tierra se hundía con el clamor de ellos.  
+
+**1 Reyes 2:1-3**
+
+> <sup>1</sup> Y LLEGÁRONSE los días de David para morir, y mandó á Salomón su hijo, diciendo:  
+> <sup>2</sup> Yo voy el camino de toda la tierra: esfuérzate, y sé varón.  
+> <sup>3</sup> Guarda la ordenanza de Jehová tu Dios, andando en sus caminos, y observando sus estatutos y mandamientos, y sus derechos y sus testimonios, de la manera que está escrito en la ley de Moisés, para que seas dichoso en todo lo que hicieres, y en todo aquello á que te tornares;  
+
+**1 Reyes 6:37-38**
+
+> <sup>37</sup> En el cuarto año, en el mes de Ziph, se echaron los cimientos de la casa de Jehová:  
+> <sup>38</sup> Y en el undécimo año, en el mes de Bul, que es el mes octavo, fué acabada la casa con todas sus pertenencias, y con todo lo necesario. Edificóla pues, en siete años.  
+
+**1 Reyes 8:22-30**
+
+> <sup>22</sup> Púsose luego Salomón delante del altar de Jehová, en presencia de toda la congregación de Israel, y extendiendo sus manos al cielo,  
+> <sup>23</sup> Dijo: Jehová Dios de Israel, no hay Dios como tú, ni arriba en los cielos ni abajo en la tierra, que guardas el pacto y la misericordia á tus siervos, los que andan delante de ti de todo su corazón;  
+> <sup>24</sup> Que has guardado á tu siervo David mi padre lo que le dijiste: dijístelo con tu boca, y con tu mano lo has cumplido, como aparece este día.  
+> <sup>25</sup> Ahora pues, Jehová Dios de Israel, cumple á tu siervo David mi padre lo que le prometiste, diciendo: No faltará varón de ti delante de mí, que se siente en el trono de Israel, con tal que tus hijos guarden su camino, que anden delante de mí como tú has delante de mí andado.  
+> <sup>26</sup> Ahora pues, oh Dios de Israel, verifíquese tu palabra que dijiste á tu siervo David mi padre.  
+> <sup>27</sup> Empero ¿es verdad que Dios haya de morar sobre la tierra? He aquí que los cielos, los cielos de los cielos, no te pueden contener: ¿cuánto menos esta casa que yo he edificado?  
+> <sup>28</sup> Con todo, tú atenderás á la oración de tu siervo, y á su plegaria, oh Jehová Dios mío, oyendo propicio el clamor y oración que tu siervo hace hoy delante de ti:  
+> <sup>29</sup> Que estén tus ojos abiertos de noche y de día sobre esta casa, sobre este lugar del cual has dicho: Mi nombre estará allí; y que oigas la oración que tu siervo hará en este lugar.  
+> <sup>30</sup> Oye pues la oración de tu siervo, y de tu pueblo Israel; cuando oraren en este lugar, también tú lo oirás en el lugar de tu habitación, desde los cielos: que oigas y perdones.  
+
+**1 Reyes 11:41-43**
+
+> <sup>41</sup> Lo demás de los hechos de Salomón, y todas las cosas que hizo, y su sabiduría, ¿no están escritas en el libro de los hechos de Salomón?  
+> <sup>42</sup> Y los días que Salomón reinó en Jerusalem sobre todo Israel, fueron cuarenta años.  
+> <sup>43</sup> Y durmió Salomón con sus padres, y fué sepultado en la ciudad de su padre David: y reinó en su lugar Roboam su hijo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y una hoja para ordenar ideas. Una Biblia es opcional: la clase trae lo necesario.
@@ -476,6 +548,48 @@ Respuesta: Treinta y tres años
 | Cierre | 10 min | Ticket: responde «¿Qué pidió Salomón, por qué agradó a Dios y cómo se notó su sabiduría?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Salomón pide, recibe y desarrolla sabiduría»; el docente narra 1 Reyes 3:5-14; 1 Reyes 4:29-34; 1 Reyes 10:1-9; Proverbios 16:8 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Reyes 3:5-14**
+
+> <sup>5</sup> Y aparecióse Jehová á Salomón en Gabaón una noche en sueños, y díjo le Dios: Pide lo que quisieres que yo te dé.  
+> <sup>6</sup> Y Salomón dijo: Tú hiciste gran misericordia á tu siervo David mi padre, según que él anduvo delante de ti en verdad, en justicia, y con rectitud de corazón para contigo: y tú le has guardado esta tu grande misericordia, que le diste hijo que se sentase en su trono, como sucede en este día.  
+> <sup>7</sup> Ahora pues, Jehová Dios mío, tú has puesto á mí tu siervo por rey en lugar de David mi padre: y yo soy mozo pequeño, que no sé cómo entrar ni salir.  
+> <sup>8</sup> Y tu siervo está en medio de tu pueblo al cual tú escogiste; un pueblo grande, que no se puede contar ni numerar por su multitud.  
+> <sup>9</sup> Da pues á tu siervo corazón dócil para juzgar á tu pueblo, para discernir entre lo bueno y lo malo: porque ¿quién podrá gobernar este tu pueblo tan grande?  
+> <sup>10</sup> Y agradó delante de Adonai que Salomón pidiese esto.  
+> <sup>11</sup> Y díjole Dios: Porque has demandado esto, y no pediste para ti muchos días, ni pediste para ti riquezas, ni pediste la vida de tus enemigos, mas demandaste para ti inteligencia para oir juicio;  
+> <sup>12</sup> He aquí lo he hecho conforme á tus palabras: he aquí que te he dado corazón sabio y entendido, tanto que no haya habido antes de ti otro como tú, ni después de ti se levantará otro como tú.  
+> <sup>13</sup> Y aun también te he dado las cosas que no pediste, riquezas y gloria: tal, que entre los reyes ninguno haya como tú en todos tus días.  
+> <sup>14</sup> Y si anduvieres en mis caminos, guardando mis estatutos y mis mandamientos, como anduvo David tu padre, yo alargaré tus días.  
+
+**1 Reyes 4:29-34**
+
+> <sup>29</sup> Y dió Dios á Salomón sabiduría, y prudencia muy grande, y anchura de corazón como la arena que está á la orilla del mar.  
+> <sup>30</sup> Que fué mayor la sabiduría de Salomón que la de todos los orientales, y que toda la sabiduría de los Egipcios.  
+> <sup>31</sup> Y aun fué más sabio que todos los hombres; más que Ethán Ezrahita, y que Emán y Calchôl y Darda, hijos de Mahol: y fué nombrado entre todas las naciones de alrededor.  
+> <sup>32</sup> Y propuso tres mil parábolas; y sus versos fueron mil y cinco.  
+> <sup>33</sup> También disertó de los árboles, desde el cedro del Líbano hasta el hisopo que nace en la pared. Asimismo disertó de los animales, de las aves, de los reptiles, y de los peces.  
+> <sup>34</sup> Y venían de todos los pueblos á oir la sabiduría de Salomón, y de todos los reyes de la tierra, donde había llegado la fama de su sabiduría.  
+
+**1 Reyes 10:1-9**
+
+> <sup>1</sup> Y OYENDO la reina de Seba la fama de Salomón en el nombre de Jehová, vino á probarle con preguntas.  
+> <sup>2</sup> Y vino á Jerusalem con muy grande comitiva, con camellos cargados de especias, y oro en grande abundancia, y piedras preciosas: y como vino á Salomón, propúsole todo lo que en su corazón tenía.  
+> <sup>3</sup> Y Salomón le declaró todas sus palabras: ninguna cosa se le escondió al rey, que no le declarase.  
+> <sup>4</sup> Y cuando la reina de Seba vió toda la sabiduría de Salomón, y la casa que había edificado,  
+> <sup>5</sup> Asimismo la comida de su mesa, el asiento de sus siervos, el estado y vestidos de los que le servían, sus maestresalas, y sus holocaustos que sacrificaba en la casa de Jehová, quedóse enajenada.  
+> <sup>6</sup> Y dijo al rey: Verdad es lo que oí en mi tierra de tus cosas y de tu sabiduría;  
+> <sup>7</sup> Mas yo no lo creía, hasta que he venido, y mis ojos han visto, que ni aun la mitad fué lo que se me dijo: es mayor tu sabiduría y bien que la fama que yo había oído.  
+> <sup>8</sup> Bienaventurados tus varones, dichosos estos tus siervos, que están continuamente delante de ti, y oyen tu sabiduría.  
+> <sup>9</sup> Jehová tu Dios sea bendito, que se agradó de ti para ponerte en el trono de Israel; porque Jehová ha amado siempre á Israel, y te ha puesto por rey, para que hagas derecho y justicia.  
+
+**Proverbios 16:8**
+
+> <sup>8</sup> Mejor es lo poco con justicia, que la muchedumbre de frutos sin derecho.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -681,6 +795,41 @@ Respuesta: El que gana poco con honradez
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La confusión y la apostasía de Salomón»; el docente narra Deuteronomio 17:16-20; 1 Reyes 10:26-27; 1 Reyes 11:4; 1 Reyes 11:9-13; Salmo 1:1-3 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Deuteronomio 17:16-20**
+
+> <sup>16</sup> Empero que no se aumente caballos, ni haga volver el pueblo á Egipto para acrecentar caballos: porque Jehová os ha dicho: No procuraréis volver más por este camino.  
+> <sup>17</sup> Ni aumentará para sí mujeres, porque su corazón no se desvíe: ni plata ni oro acrecentará para sí en gran copia.  
+> <sup>18</sup> Y será, cuando se asentare sobre el solio de su reino, que ha de escribir para sí en un libro un traslado de esta ley, del original de delante de los sacerdotes Levitas;  
+> <sup>19</sup> Y lo tendrá consigo, y leerá en él todos los días de su vida, para que aprenda á temer á Jehová su Dios, para guardar todas las palabras de aquesta ley y estos estatutos, para ponerlos por obra:  
+> <sup>20</sup> Para que no se eleve su corazón sobre sus hermanos, ni se aparte del mandamiento á diestra ni á siniestra: á fin que prolongue sus días en su reino, él y sus hijos, en medio de Israel.  
+
+**1 Reyes 10:26-27**
+
+> <sup>26</sup> Y juntó Salomón carros y gente de á caballo; y tenía mil cuatrocientos carros, y doce mil jinetes, los cuales puso en las ciudades de los carros, y con el rey en Jerusalem.  
+> <sup>27</sup> Y puso el rey en Jerusalem plata como piedras, y cedros como los cabrahigos que están por los campos en abundancia.  
+
+**1 Reyes 11:4**
+
+> <sup>4</sup> Y ya que Salomón era viejo, sus mujeres inclinaron su corazón tras dioses ajenos; y su corazón no era perfecto con Jehová su Dios, como el corazón de su padre David.  
+
+**1 Reyes 11:9-13**
+
+> <sup>9</sup> Y enojóse Jehová contra Salomón, por cuanto estaba su corazón desviado de Jehová Dios de Israel, que le había aparecido dos veces,  
+> <sup>10</sup> Y le había mandado acerca de esto, que no siguiese dioses ajenos: mas él no guardó lo que le mandó Jehová.  
+> <sup>11</sup> Y dijo Jehová á Salomón: Por cuanto ha habido esto en ti, y no has guardado mi pacto y mis estatutos que yo te mandé, romperé el reino de ti, y lo entregaré á tu siervo.  
+> <sup>12</sup> Empero no lo haré en tus días, por amor de David tu padre: romperélo de la mano de tu hijo.  
+> <sup>13</sup> Sin embargo no romperé todo el reino, sino que daré una tribu á tu hijo, por amor de David mi siervo, y por amor de Jerusalem que yo he elegido.  
+
+**Salmo 1:1-3**
+
+> <sup>1</sup> BIENAVENTURADO el varón que no anduvo en consejo de malos, ni estuvo en camino de pecadores, ni en silla de escarnecedores se ha sentado;  
+> <sup>2</sup> Antes en la ley de Jehová está su delicia, y en su ley medita de día y de noche.  
+> <sup>3</sup> Y será como el árbol plantado junto á arroyos de aguas, que da su fruto en su tiempo, y su hoja no cae; y todo lo que hace, prosperará.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y una hoja para ordenar ideas. Una Biblia es opcional: la clase trae lo necesario.
@@ -884,6 +1033,44 @@ Respuesta: Apartarse es la causa y la división anunciada la consecuencia
 | Cierre | 10 min | Ticket: responde «¿Qué decisiones de Salomón fueron sabias y cuáles lo alejaron?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repaso: Salomón y su sabiduría»; el docente narra 1 Reyes 3:5-14; 1 Reyes 8:22-23; 1 Reyes 11:9-13; Santiago 1:5; Eclesiastés 12:13 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Reyes 3:5-14**
+
+> <sup>5</sup> Y aparecióse Jehová á Salomón en Gabaón una noche en sueños, y díjo le Dios: Pide lo que quisieres que yo te dé.  
+> <sup>6</sup> Y Salomón dijo: Tú hiciste gran misericordia á tu siervo David mi padre, según que él anduvo delante de ti en verdad, en justicia, y con rectitud de corazón para contigo: y tú le has guardado esta tu grande misericordia, que le diste hijo que se sentase en su trono, como sucede en este día.  
+> <sup>7</sup> Ahora pues, Jehová Dios mío, tú has puesto á mí tu siervo por rey en lugar de David mi padre: y yo soy mozo pequeño, que no sé cómo entrar ni salir.  
+> <sup>8</sup> Y tu siervo está en medio de tu pueblo al cual tú escogiste; un pueblo grande, que no se puede contar ni numerar por su multitud.  
+> <sup>9</sup> Da pues á tu siervo corazón dócil para juzgar á tu pueblo, para discernir entre lo bueno y lo malo: porque ¿quién podrá gobernar este tu pueblo tan grande?  
+> <sup>10</sup> Y agradó delante de Adonai que Salomón pidiese esto.  
+> <sup>11</sup> Y díjole Dios: Porque has demandado esto, y no pediste para ti muchos días, ni pediste para ti riquezas, ni pediste la vida de tus enemigos, mas demandaste para ti inteligencia para oir juicio;  
+> <sup>12</sup> He aquí lo he hecho conforme á tus palabras: he aquí que te he dado corazón sabio y entendido, tanto que no haya habido antes de ti otro como tú, ni después de ti se levantará otro como tú.  
+> <sup>13</sup> Y aun también te he dado las cosas que no pediste, riquezas y gloria: tal, que entre los reyes ninguno haya como tú en todos tus días.  
+> <sup>14</sup> Y si anduvieres en mis caminos, guardando mis estatutos y mis mandamientos, como anduvo David tu padre, yo alargaré tus días.  
+
+**1 Reyes 8:22-23**
+
+> <sup>22</sup> Púsose luego Salomón delante del altar de Jehová, en presencia de toda la congregación de Israel, y extendiendo sus manos al cielo,  
+> <sup>23</sup> Dijo: Jehová Dios de Israel, no hay Dios como tú, ni arriba en los cielos ni abajo en la tierra, que guardas el pacto y la misericordia á tus siervos, los que andan delante de ti de todo su corazón;  
+
+**1 Reyes 11:9-13**
+
+> <sup>9</sup> Y enojóse Jehová contra Salomón, por cuanto estaba su corazón desviado de Jehová Dios de Israel, que le había aparecido dos veces,  
+> <sup>10</sup> Y le había mandado acerca de esto, que no siguiese dioses ajenos: mas él no guardó lo que le mandó Jehová.  
+> <sup>11</sup> Y dijo Jehová á Salomón: Por cuanto ha habido esto en ti, y no has guardado mi pacto y mis estatutos que yo te mandé, romperé el reino de ti, y lo entregaré á tu siervo.  
+> <sup>12</sup> Empero no lo haré en tus días, por amor de David tu padre: romperélo de la mano de tu hijo.  
+> <sup>13</sup> Sin embargo no romperé todo el reino, sino que daré una tribu á tu hijo, por amor de David mi siervo, y por amor de Jerusalem que yo he elegido.  
+
+**Santiago 1:5**
+
+> <sup>5</sup> Y si alguno de vosotros tiene falta de sabiduría, demándela á Dios, el cual da á todos abundantemente, y no zahiere; y le será dada.  
+
+**Eclesiastés 12:13**
+
+> <sup>13</sup> El fin de todo el discurso oído es este: Teme á Dios, y guarda sus mandamientos; porque esto es el todo del hombre.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,25 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué cambia entre un dibujo y otro, y quiénes lo notan?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Un lugar cuidado y un lugar descuidado»; el docente narra Salmo 24,1 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Salmo 24**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Salmo de David. DE Jehová es la tierra y su plenitud; el mundo, y los que en él habitan.  
+> <sup>2</sup> Porque él la fundó sobre los mares, y afirmóla sobre los ríos.  
+> <sup>3</sup> ¿Quién subirá al monte de Jehová? ¿y quién estará en el lugar de su santidad?  
+> <sup>4</sup> El limpio de manos, y puro de corazón: el que no ha elevado su alma á la vanidad, ni jurado con engaño.  
+> <sup>5</sup> El recibirá bendición de Jehová, y justicia del Dios de salud.  
+> <sup>6</sup> Tal es la generación de los que le buscan, de los que buscan tu rostro, oh Dios de Jacob. (Selah.)  
+> <sup>7</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
+> <sup>8</sup> ¿Quién es este Rey de gloria? Jehová el fuerte y valiente, Jehová el poderoso en batalla.  
+> <sup>9</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
+> <sup>10</sup> ¿Quién es este Rey de gloria? Jehová de los ejércitos, él es el Rey de la gloria. (Selah.)  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -267,6 +286,20 @@ Respuesta: Porque la basura afecta a los animales
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El relato: la tierra también descansa»; el docente narra Levítico 25,1-7 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Levítico 25:1-7**
+
+> <sup>1</sup> Y JEHOVÁ habló á Moisés en el monte de Sinaí, diciendo:  
+> <sup>2</sup> Habla á los hijos de Israel, y diles: Cuando hubiereis entrado en la tierra que yo os doy, la tierra hará sábado á Jehová.  
+> <sup>3</sup> Seis años sembrarás tu tierra, y seis años podarás tu viña, y cogerás sus frutos;  
+> <sup>4</sup> Y el séptimo año la tierra tendrá sábado de holganza, sábado á Jehová: no sembrarás tu tierra, ni podarás tu viña.  
+> <sup>5</sup> Lo que de suyo se naciere en tu tierra segada, no lo segarás; y las uvas de tu viñedo no vendimiarás: año de holganza será á la tierra.  
+> <sup>6</sup> Mas el sábado de la tierra os será para comer á ti, y á tu siervo, y á tu sierva, y á tu criado, y á tu extranjero que morare contigo:  
+> <sup>7</sup> Y á tu animal, y á la bestia que hubiere en tu tierra, será todo el fruto de ella para comer.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -470,6 +503,25 @@ Respuesta: Cualquiera de los años 1 al 6
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Palabras para entender: responsabilidad, bien común y casa común»; el docente narra Salmo 24,1 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmo 24**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Salmo de David. DE Jehová es la tierra y su plenitud; el mundo, y los que en él habitan.  
+> <sup>2</sup> Porque él la fundó sobre los mares, y afirmóla sobre los ríos.  
+> <sup>3</sup> ¿Quién subirá al monte de Jehová? ¿y quién estará en el lugar de su santidad?  
+> <sup>4</sup> El limpio de manos, y puro de corazón: el que no ha elevado su alma á la vanidad, ni jurado con engaño.  
+> <sup>5</sup> El recibirá bendición de Jehová, y justicia del Dios de salud.  
+> <sup>6</sup> Tal es la generación de los que le buscan, de los que buscan tu rostro, oh Dios de Jacob. (Selah.)  
+> <sup>7</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
+> <sup>8</sup> ¿Quién es este Rey de gloria? Jehová el fuerte y valiente, Jehová el poderoso en batalla.  
+> <sup>9</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
+> <sup>10</sup> ¿Quién es este Rey de gloria? Jehová de los ejércitos, él es el Rey de la gloria. (Selah.)  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -672,6 +724,26 @@ Respuesta: Seca el agua y riega con más cuidado
 | Cierre | 10 min | Ticket: nombra una acción concreta relacionada con «Un proyecto para no desperdiciar» y a quién beneficia. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Un proyecto para no desperdiciar»; el docente narra Juan 6,1-13 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 6:1-13**
+
+> <sup>1</sup> PASADAS estas cosas, fuése Jesús de la otra parte de la mar de Galilea, que es de Tiberias.  
+> <sup>2</sup> Y seguíale grande multitud, porque veían sus señales que hacía en los enfermos.  
+> <sup>3</sup> Y subió Jesús á un monte, y se sentó allí con sus discípulos.  
+> <sup>4</sup> Y estaba cerca la Pascua, la fiesta de los Judíos.  
+> <sup>5</sup> Y como alzó Jesús los ojos, y vió que había venido á él grande multitud, dice á Felipe: ¿De dónde compraremos pan para que coman éstos?  
+> <sup>6</sup> Mas esto decía para probarle; porque él sabía lo que había de hacer.  
+> <sup>7</sup> Respondióle Felipe: Doscientos denarios de pan no les bastarán, para que cada uno de ellos tome un poco.  
+> <sup>8</sup> Dícele uno de sus discípulos, Andrés, hermano de Simón Pedro:  
+> <sup>9</sup> Un muchacho está aquí que tiene cinco panes de cebada y dos pececillos; ¿mas qué es esto entre tantos?  
+> <sup>10</sup> Entonces Jesús dijo: Haced recostar la gente. Y había mucha hierba en aquel lugar: y recostáronse como número de cinco mil varones.  
+> <sup>11</sup> Y tomó Jesús aquellos panes, y habiendo dado gracias, repartió á los discípulos, y los discípulos á los que estaban recostados: asimismo de los peces, cuanto querían.  
+> <sup>12</sup> Y como fueron saciados, dijo á sus discípulos: Recoged los pedazos que han quedado, porque no se pierda nada.  
+> <sup>13</sup> Cogieron pues, é hinchieron doce cestas de pedazos de los cinco panes de cebada, que sobraron á los que habían comido.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -877,6 +949,29 @@ Respuesta: Recoger lo sobrante para aprovecharlo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Distintas razones, una tarea compartida»; el docente narra Salmo 148,7-10 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmo 148**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Aleluya. ALABAD á Jehová desde los cielos: alabadle en las alturas.  
+> <sup>2</sup> Alabadle, vosotros todos sus ángeles: alabadle, vosotros todos sus ejércitos.  
+> <sup>3</sup> Alabadle, sol y luna: alabadle, vosotras todas, lucientes estrellas.  
+> <sup>4</sup> Alabadle, cielos de los cielos, y las aguas que están sobre los cielos.  
+> <sup>5</sup> Alaben el nombre de Jehová; porque él mandó, y fueron criadas.  
+> <sup>6</sup> Y las hizo ser para siempre por los siglos; púso les ley que no será quebrantada.  
+> <sup>7</sup> Alabad á Jehová, de la tierra los dragones y todos los abismos;  
+> <sup>8</sup> El fuego y el granizo, la nieve y el vapor, el viento de tempestad que ejecuta su palabra;  
+> <sup>9</sup> Los montes y todos los collados; el árbol de fruto, y todos los cedros;  
+> <sup>10</sup> La bestia y todo animal; reptiles y volátiles;  
+> <sup>11</sup> Los reyes de la tierra y todos los pueblos; los príncipes y todos los jueces de la tierra;  
+> <sup>12</sup> Los mancebos y también las doncellas; los viejos y los niños,  
+> <sup>13</sup> Alaben el nombre de Jehová, porque sólo su nombre es elevado; su gloria es sobre tierra y cielos.  
+> <sup>14</sup> El ensalzó el cuerno de su pueblo; aláben le todos sus santos, los hijos de Israel, el pueblo á él cercano. Aleluya.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1079,6 +1174,34 @@ Respuesta: La tarea de reciclar
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos nuestra responsabilidad» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos nuestra responsabilidad»; el docente narra Levítico 25,3-4; Juan 6,12; Salmo 24,1 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Levítico 25:3-4**
+
+> <sup>3</sup> Seis años sembrarás tu tierra, y seis años podarás tu viña, y cogerás sus frutos;  
+> <sup>4</sup> Y el séptimo año la tierra tendrá sábado de holganza, sábado á Jehová: no sembrarás tu tierra, ni podarás tu viña.  
+
+**Juan 6:12**
+
+> <sup>12</sup> Y como fueron saciados, dijo á sus discípulos: Recoged los pedazos que han quedado, porque no se pierda nada.  
+
+**Salmo 24**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Salmo de David. DE Jehová es la tierra y su plenitud; el mundo, y los que en él habitan.  
+> <sup>2</sup> Porque él la fundó sobre los mares, y afirmóla sobre los ríos.  
+> <sup>3</sup> ¿Quién subirá al monte de Jehová? ¿y quién estará en el lugar de su santidad?  
+> <sup>4</sup> El limpio de manos, y puro de corazón: el que no ha elevado su alma á la vanidad, ni jurado con engaño.  
+> <sup>5</sup> El recibirá bendición de Jehová, y justicia del Dios de salud.  
+> <sup>6</sup> Tal es la generación de los que le buscan, de los que buscan tu rostro, oh Dios de Jacob. (Selah.)  
+> <sup>7</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
+> <sup>8</sup> ¿Quién es este Rey de gloria? Jehová el fuerte y valiente, Jehová el poderoso en batalla.  
+> <sup>9</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
+> <sup>10</sup> ¿Quién es este Rey de gloria? Jehová de los ejércitos, él es el Rey de la gloria. (Selah.)  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

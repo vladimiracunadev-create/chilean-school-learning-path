@@ -8,7 +8,7 @@ sus cuadernos (`student_content_rel*.py`): ver `docs/RELIGION_INVENTARIO.md`.
 Religión NO entra en los niveles comunes: usa cursos `religion-<nivel>` (orden 21 a 32), cobertura `religion-optativa`
 y códigos propios `REL-<CAT|EVA|ORT>-<1B..8B|1M..4M>-OAR-nn`. Así las cifras de los niveles comunes no cambian y cualquier
 exportación puede excluirla con un solo filtro. El texto de la fuente es una paráfrasis del proyecto; no reproduce los
-programas ni traducciones bíblicas.
+programas ni traducciones bíblicas protegidas; los pasajes se muestran en la Reina-Valera 1909 (dominio público).
 """
 from __future__ import annotations
 
@@ -371,6 +371,7 @@ def _lesson(entry: dict, index: int) -> dict:
         ],
         "specialist_coordination": "La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.",
     }
+    lesson["bible_credo"], lesson["bible_refs"] = credo, list(clase["referencias"])  # el texto de los pasajes se arma al publicar (religion_bible.py)
     if entry["tag"].endswith("M"):
         lesson.update(_media_fields(clase))
     return lesson

@@ -42,9 +42,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,6 +67,62 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Cuál es el orden de los últimos momentos que narra Mateo?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Introducción: del anuncio en Jerusalén a la tumba vacía»; el docente narra Mateo 26:1-2; Mateo 26:17-19; Mateo 26:36-50; Mateo 27:1-2; Mateo 27:57-61; Mateo 28:1-7 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 26:1-2**
+
+> <sup>1</sup> Y ACONTECIÓ que, como hubo acabado Jesús todas estas palabras, dijo á sus discípulos:  
+> <sup>2</sup> Sabéis que dentro de dos días se hace la pascua, y el Hijo del hombre es entregado para ser crucificado.  
+
+**Mateo 26:17-19**
+
+> <sup>17</sup> Y el primer día de la fiesta de los panes sin levadura, vinieron los discípulos á Jesús, diciéndole: ¿Dónde quieres que aderecemos para ti para comer la pascua?  
+> <sup>18</sup> Y él dijo: Id á la ciudad á cierto hombre, y decidle: El Maestro dice: Mi tiempo está cerca; en tu casa haré la pascua con mis discípulos.  
+> <sup>19</sup> Y los discípulos hicieron como Jesús les mandó, y aderezaron la pascua.  
+
+**Mateo 26:36-50**
+
+> <sup>36</sup> Entonces llegó Jesús con ellos á la aldea que se llama Gethsemaní, y dice á sus discípulos: Sentaos aquí, hasta que vaya allí y ore.  
+> <sup>37</sup> Y tomando á Pedro, y á los dos hijos de Zebedeo, comenzó á entristecerse y á angustiarse en gran manera.  
+> <sup>38</sup> Entonces Jesús les dice: Mi alma está muy triste hasta la muerte; quedaos aquí, y velad conmigo.  
+> <sup>39</sup> Y yéndose un poco más adelante, se postró sobre su rostro, orando, y diciendo: Padre mío, si es posible, pase de mí este vaso; empero no como yo quiero, sino como tú.  
+> <sup>40</sup> Y vino á sus discípulos, y los halló durmiendo, y dijo á Pedro: ¿Así no habéis podido velar conmigo una hora?  
+> <sup>41</sup> Velad y orad, para que no entréis en tentación: el espíritu á la verdad está presto, mas la carne enferma.  
+> <sup>42</sup> Otra vez fué, segunda vez, y oró diciendo: Padre mío, si no puede este vaso pasar de mí sin que yo lo beba, hágase tu voluntad.  
+> <sup>43</sup> Y vino, y los halló otra vez durmiendo; porque los ojos de ellos estaban agravados.  
+> <sup>44</sup> Y dejándolos fuése de nuevo, y oró tercera vez, diciendo las mismas palabras.  
+> <sup>45</sup> Entonces vino á sus discípulos y díceles: Dormid ya, y descansad: he aquí ha llegado la hora, y el Hijo del hombre es entregado en manos de pecadores.  
+> <sup>46</sup> Levantaos, vamos: he aquí ha llegado el que me ha entregado.  
+> <sup>47</sup> Y hablando aún él, he aquí Judas, uno de los doce, vino, y con él mucha gente con espadas y con palos, de parte de los príncipes de los sacerdotes, y de los ancianos del pueblo.  
+> <sup>48</sup> Y el que le entregaba les había dado señal, diciendo: Al que yo besare, aquél es: prendedle.  
+> <sup>49</sup> Y luego que llegó á Jesús, dijo: Salve, Maestro. Y le besó.  
+> <sup>50</sup> Y Jesús le dijo: Amigo, ¿á qué vienes? Entonces llegaron, y echaron mano á Jesús, y le prendieron.  
+
+**Mateo 27:1-2**
+
+> <sup>1</sup> Y VENIDA la mañana, entraron en consejo todos los príncipes de los sacerdotes, y los ancianos del pueblo, contra Jesús, para entregarle á muerte.  
+> <sup>2</sup> Y le llevaron atado, y le entregaron á Poncio Pilato presidente.  
+
+**Mateo 27:57-61**
+
+> <sup>57</sup> Y como fué la tarde del día, vino un hombre rico de Arimatea, llamado José, el cual también había sido discípulo de Jesús.  
+> <sup>58</sup> Este llegó á Pilato, y pidió el cuerpo de Jesús: entonces Pilato mandó que se le diese el cuerpo.  
+> <sup>59</sup> Y tomando José el cuerpo, lo envolvió en una sábana limpia,  
+> <sup>60</sup> Y lo puso en su sepulcro nuevo, que había labrado en la peña: y revuelta una grande piedra á la puerta del sepulcro, se fué.  
+> <sup>61</sup> Y estaban allí María Magdalena, y la otra María, sentadas delante del sepulcro.  
+
+**Mateo 28:1-7**
+
+> <sup>1</sup> Y LA víspera de sábado, que amanece para el primer día de la semana, vino María Magdalena, y la otra María, á ver el sepulcro.  
+> <sup>2</sup> Y he aquí, fué hecho un gran terremoto: porque el ángel del Señor, descendiendo del cielo y llegando, había revuelto la piedra, y estaba sentado sobre ella.  
+> <sup>3</sup> Y su aspecto era como un relámpago, y su vestido blanco como la nieve.  
+> <sup>4</sup> Y de miedo de él los guardas se asombraron, y fueron vueltos como muertos.  
+> <sup>5</sup> Y respondiendo el ángel, dijo á las mujeres: No temáis vosotras; porque yo sé que buscáis á Jesús, que fué crucificado.  
+> <sup>6</sup> No está aquí; porque ha resucitado, como dijo. Venid, ved el lugar donde fué puesto el Señor.  
+> <sup>7</sup> E id presto, decid á sus discípulos que ha resucitado de los muertos: y he aquí va delante de vosotros á Galilea; allí le veréis; he aquí, os lo he dicho.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -272,6 +328,24 @@ Respuesta: Es una interpretación que enseña la tradición evangélica
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La Santa Cena: el pan y la copa»; el docente narra Mateo 26:26-29; 1 Corintios 11:23-26 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 26:26-29**
+
+> <sup>26</sup> Y comiendo ellos, tomó Jesús el pan, y bendijo, y lo partió, y dió á sus discípulos, y dijo: Tomad, comed: esto es mi cuerpo.  
+> <sup>27</sup> Y tomando el vaso, y hechas gracias, les dió, diciendo: Bebed de él todos;  
+> <sup>28</sup> Porque esto es mi sangre del nuevo pacto, la cual es derramada por muchos para remisión de los pecados.  
+> <sup>29</sup> Y os digo, que desde ahora no beberé más de este fruto de la vid, hasta aquel día, cuando lo tengo de beber nuevo con vosotros en el reino de mi Padre.  
+
+**1 Corintios 11:23-26**
+
+> <sup>23</sup> Porque yo recibí del Señor lo que también os he enseñado: Que el Señor Jesús, la noche que fué entregado, tomó pan;  
+> <sup>24</sup> Y habiendo dado gracias, lo partió, y dijo: Tomad, comed: esto es mi cuerpo que por vosotros es partido: haced esto en memoria de mí.  
+> <sup>25</sup> Asimismo tomó también la copa, después de haber cenado, diciendo: Esta copa es el nuevo pacto en mi sangre: haced esto todas las veces que bebiereis, en memoria de mí.  
+> <sup>26</sup> Porque todas las veces que comiereis este pan, y bebiereis esta copa, la muerte del Señor anunciáis hasta que venga.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa.
@@ -476,6 +550,44 @@ Respuesta: No: varía la frecuencia, pero comparten el memorial
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El propósito de la muerte de Jesús en la cruz»; el docente narra Mateo 27:33-50; Mateo 20:28; Juan 10:17-18; Romanos 5:8 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 27:33-50**
+
+> <sup>33</sup> Y como llegaron al lugar que se llama Gólgotha, que es dicho, El lugar de la calavera,  
+> <sup>34</sup> Le dieron á beber vinagre mezclado con hiel; y gustando, no quiso beber lo.  
+> <sup>35</sup> Y después que le hubieron crucificado, repartieron sus vestidos, echando suertes: para que se cumpliese lo que fué dicho por el profeta: Se repartieron mis vestidos, y sobre mi ropa echaron suertes.  
+> <sup>36</sup> Y sentados le guardaban allí.  
+> <sup>37</sup> Y pusieron sobre su cabeza su causa escrita: ESTE ES JESUS EL REY DE LOS JUDIOS.  
+> <sup>38</sup> Entonces crucificaron con él dos ladrones, uno á la derecha, y otro á la izquierda.  
+> <sup>39</sup> Y los que pasaban, le decían injurias, meneando sus cabezas,  
+> <sup>40</sup> Y diciendo: Tú, el que derribas el templo, y en tres días lo reedificas, sálvate á ti mismo: si eres Hijo de Dios, desciende de la cruz.  
+> <sup>41</sup> De esta manera también los príncipes de los sacerdotes, escarneciendo con los escribas y los Fariseos y los ancianos, decían:  
+> <sup>42</sup> A otros salvó, á sí mismo no puede salvar: si es el Rey de Israel, descienda ahora de la cruz, y creeremos en él.  
+> <sup>43</sup> Confió en Dios: líbrele ahora si le quiere: porque ha dicho: Soy Hijo de Dios.  
+> <sup>44</sup> Lo mismo también le zaherían los ladrones que estaban crucificados con él.  
+> <sup>45</sup> Y desde la hora de sexta fueron tinieblas sobre toda la tierra hasta la hora de nona.  
+> <sup>46</sup> Y cerca de la hora de nona, Jesús exclamó con grande voz, diciendo: Eli, Eli, ¿lama sabachtani? Esto es: Dios mío, Dios mío, ¿por qué me has desamparado?  
+> <sup>47</sup> Y algunos de los que estaban allí, oyéndolo, decían: A Elías llama éste.  
+> <sup>48</sup> Y luego, corriendo uno de ellos, tomó una esponja, y la hinchió de vinagre, y poniéndola en una caña, dábale de beber.  
+> <sup>49</sup> Y los otros decían: Deja, veamos si viene Elías á librarle.  
+> <sup>50</sup> Mas Jesús, habiendo otra vez exclamado con grande voz, dió el espíritu.  
+
+**Mateo 20:28**
+
+> <sup>28</sup> Como el Hijo del hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos.  
+
+**Juan 10:17-18**
+
+> <sup>17</sup> Por eso me ama el Padre, porque yo pongo mi vida, para volverla á tomar.  
+> <sup>18</sup> Nadie me la quita, mas yo la pongo de mí mismo. Tengo poder para ponerla, y tengo poder para volverla á tomar. Este mandamiento recibí de mi Padre.  
+
+**Romanos 5:8**
+
+> <sup>8</sup> Mas Dios encarece su caridad para con nosotros, porque siendo aún pecadores, Cristo murió por nosotros.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa.
@@ -679,6 +791,55 @@ Respuesta: Narración: la oscuridad; enseñanza: la cruz muestra amor
 | Cierre | 10 min | Ticket: responde «¿Qué frutos atribuye esta tradición a la resurrección?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La resurrección de Jesús y sus frutos»; el docente narra Mateo 28:1-20; 1 Corintios 15:3-8; 1 Corintios 15:14; 1 Corintios 15:17-22 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 28:1-20**
+
+> <sup>1</sup> Y LA víspera de sábado, que amanece para el primer día de la semana, vino María Magdalena, y la otra María, á ver el sepulcro.  
+> <sup>2</sup> Y he aquí, fué hecho un gran terremoto: porque el ángel del Señor, descendiendo del cielo y llegando, había revuelto la piedra, y estaba sentado sobre ella.  
+> <sup>3</sup> Y su aspecto era como un relámpago, y su vestido blanco como la nieve.  
+> <sup>4</sup> Y de miedo de él los guardas se asombraron, y fueron vueltos como muertos.  
+> <sup>5</sup> Y respondiendo el ángel, dijo á las mujeres: No temáis vosotras; porque yo sé que buscáis á Jesús, que fué crucificado.  
+> <sup>6</sup> No está aquí; porque ha resucitado, como dijo. Venid, ved el lugar donde fué puesto el Señor.  
+> <sup>7</sup> E id presto, decid á sus discípulos que ha resucitado de los muertos: y he aquí va delante de vosotros á Galilea; allí le veréis; he aquí, os lo he dicho.  
+> <sup>8</sup> Entonces ellas, saliendo del sepulcro con temor y gran gozo, fueron corriendo á dar las nuevas á sus discípulos. Y mientras iban á dar las nuevas á sus discípulos,  
+> <sup>9</sup> He aquí, Jesús les sale al encuentro, diciendo: Salve. Y ellas se llegaron y abrazaron sus pies, y le adoraron.  
+> <sup>10</sup> Entonces Jesús les dice: No temáis: id, dad las nuevas á mis hermanos, para que vayan á Galilea, y allí me verán.  
+> <sup>11</sup> Y yendo ellas, he aquí unos de la guardia vinieron á la ciudad, y dieron aviso á los príncipes de los sacerdotes de todas las cosas que habían acontecido.  
+> <sup>12</sup> Y juntados con los ancianos, y habido consejo, dieron mucho dinero á los soldados,  
+> <sup>13</sup> Diciendo: Decid: Sus discípulos vinieron de noche, y le hurtaron, durmiendo nosotros.  
+> <sup>14</sup> Y si esto fuere oído del presidente, nosotros le persuadiremos, y os haremos seguros.  
+> <sup>15</sup> Y ellos, tomando el dinero, hicieron como estaban instruídos: y este dicho fué divulgado entre los Judíos hasta el día de hoy.  
+> <sup>16</sup> Mas los once discípulos se fueron á Galilea, al monte donde Jesús les había ordenado.  
+> <sup>17</sup> Y como le vieron, le adoraron: mas algunos dudaban.  
+> <sup>18</sup> Y llegando Jesús, les habló, diciendo: Toda potestad me es dada en el cielo y en la tierra.  
+> <sup>19</sup> Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
+> <sup>20</sup> Enseñándoles que guarden todas las cosas que os he mandado: y he aquí, yo estoy con vosotros todos los días, hasta el fin del mundo. Amén.  
+
+**1 Corintios 15:3-8**
+
+> <sup>3</sup> Porque primeramente os he enseñado lo que asimismo recibí: Que Cristo fué muerto por nuestros pecados, conforme á las Escrituras;  
+> <sup>4</sup> Y que fué sepultado, y que resucitó al tercer día, conforme á las Escrituras;  
+> <sup>5</sup> Y que apareció á Cefas, y después á los doce.  
+> <sup>6</sup> Después apareció á más de quinientos hermanos juntos; de los cuales muchos viven aún, y otros son muertos.  
+> <sup>7</sup> Después apareció á Jacobo; después á todos los apóstoles.  
+> <sup>8</sup> Y el postrero de todos, como á un abortivo, me apareció á mí.  
+
+**1 Corintios 15:14**
+
+> <sup>14</sup> Y si Cristo no resucitó, vana es entonces nuestra predicación, vana es también vuestra fe.  
+
+**1 Corintios 15:17-22**
+
+> <sup>17</sup> Y si Cristo no resucitó, vuestra fe es vana; aun estáis en vuestros pecados.  
+> <sup>18</sup> Entonces también los que durmieron en Cristo son perdidos.  
+> <sup>19</sup> Si en esta vida solamente esperamos en Cristo, los más miserables somos de todos los hombres.  
+> <sup>20</sup> Mas ahora Cristo ha resucitado de los muertos; primicias de los que durmieron es hecho.  
+> <sup>21</sup> Porque por cuanto la muerte entró por un hombre, también por un hombre la resurrección de los muertos.  
+> <sup>22</sup> Porque así como en Adam todos mueren, así también en Cristo todos serán vivificados.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

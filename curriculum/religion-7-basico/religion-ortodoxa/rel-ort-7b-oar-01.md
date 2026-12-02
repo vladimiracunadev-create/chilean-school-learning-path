@@ -44,9 +44,9 @@
 - [Programa de Religión Ortodoxa (texto del decreto en LeyChile, BCN)](https://www.bcn.cl/leychile/navegar?idNorma=130833)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -69,6 +69,21 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Por qué el curso necesita a todos para la feria?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Un llamado a vivir juntos»; el docente narra Génesis 2:18; Éxodo 19:3-6 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 2:18**
+
+> <sup>18</sup> Y dijo Jehová Dios: No es bueno que el hombre esté solo; haréle ayuda idónea para él.  
+
+**Éxodo 19:3-6**
+
+> <sup>3</sup> Y Moisés subió á Dios; y Jehová lo llamó desde el monte, diciendo: Así dirás á la casa de Jacob, y denunciarás á los hijos de Israel:  
+> <sup>4</sup> Vosotros visteis lo que hice á los Egipcios, y cómo os tomé sobre alas de águilas, y os he traído á mí.  
+> <sup>5</sup> Ahora pues, si diereis oído á mi voz, y guardareis mi pacto, vosotros seréis mi especial tesoro sobre todos los pueblos; porque mía es toda la tierra.  
+> <sup>6</sup> Y vosotros seréis mi reino de sacerdotes, y gente santa. Estas son las palabras que dirás á los hijos de Israel.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -275,6 +290,25 @@ Respuesta: Génesis cuenta que no era bueno que el ser humano estuviera solo.
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús y el Espíritu en la Iglesia»; el docente narra Mateo 28:20; Juan 15:26; Hechos 2:1-4 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 28:20**
+
+> <sup>20</sup> Enseñándoles que guarden todas las cosas que os he mandado: y he aquí, yo estoy con vosotros todos los días, hasta el fin del mundo. Amén.  
+
+**Juan 15:26**
+
+> <sup>26</sup> Empero cuando viniere el Consolador, el cual yo os enviaré del Padre, el Espíritu de verdad, el cual procede del Padre, él dará testimonio de mí.  
+
+**Hechos 2:1-4**
+
+> <sup>1</sup> Y COMO se cumplieron los días de Pentecostés, estaban todos unánimes juntos;  
+> <sup>2</sup> Y de repente vino un estruendo del cielo como de un viento recio que corría, el cual hinchió toda la casa donde estaban sentados;  
+> <sup>3</sup> Y se les aparecieron lenguas repartidas, como de fuego, que se asentó sobre cada uno de ellos.  
+> <sup>4</sup> Y fueron todos llenos del Espíritu Santo, y comenzaron á hablar en otras lenguas, como el Espíritu les daba que hablasen.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -479,6 +513,37 @@ Respuesta: Según el programa ortodoxo, el Espíritu Santo procede del Padre.
 | Cierre | 10 min | Ticket: responde «¿Cómo se fue extendiendo la comunidad cristiana según Hechos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Los primeros tiempos de la Iglesia»; el docente narra Hechos 2:41-47; Hechos 11:19-26; Hechos 13:1-3 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 2:41-47**
+
+> <sup>41</sup> Así que, los que recibieron su palabra, fueron bautizados: y fueron añadidas á ellos aquel día como tres mil personas.  
+> <sup>42</sup> Y perseveraban en la doctrina de los apóstoles, y en la comunión, y en el partimiento del pan, y en las oraciones.  
+> <sup>43</sup> Y toda persona tenía temor: y muchas maravillas y señales eran hechas por los apóstoles.  
+> <sup>44</sup> Y todos los que creían estaban juntos; y tenían todas las cosas comunes;  
+> <sup>45</sup> Y vendían las posesiones, y las haciendas, y repartíanlas á todos, como cada uno había menester.  
+> <sup>46</sup> Y perseverando unánimes cada día en el templo, y partiendo el pan en las casas, comían juntos con alegría y con sencillez de corazón,  
+> <sup>47</sup> Alabando á Dios, y teniendo gracia con todo el pueblo. Y el Señor añadía cada día á la iglesia los que habían de ser salvos.  
+
+**Hechos 11:19-26**
+
+> <sup>19</sup> Y los que habían sido esparcidos por causa de la tribulación que sobrevino en tiempo de Esteban, anduvieron hasta Fenicia, y Cipro, y Antioquía, no hablando á nadie la palabra, sino sólo á los Judíos.  
+> <sup>20</sup> Y de ellos había unos varones Ciprios y Cirenenses, los cuales como entraron en Antioquía, hablaron á los Griegos, anunciando el evangelio del Señor Jesús.  
+> <sup>21</sup> Y la mano del Señor era con ellos: y creyendo, gran número se convirtió al Señor.  
+> <sup>22</sup> Y llegó la fama de estas cosas á oídos de la iglesia que estaba en Jerusalem: y enviaron á Bernabé que fuese hasta Antioquía.  
+> <sup>23</sup> El cual, como llegó, y vió la gracia de Dios, regocijóse; y exhortó á todos á que permaneciesen en el propósito del corazón en el Señor.  
+> <sup>24</sup> Porque era varón bueno, y lleno de Espíritu Santo y de fe: y mucha compañía fué agregada al Señor.  
+> <sup>25</sup> Después partió Bernabé á Tarso á buscar á Saulo; y hallado, le trajo á Antioquía.  
+> <sup>26</sup> Y conversaron todo un año allí con la iglesia, y enseñaron á mucha gente; y los discípulos fueron llamados Cristianos primeramente en Antioquía.  
+
+**Hechos 13:1-3**
+
+> <sup>1</sup> HABÍA entonces en la iglesia que estaba en Antioquía, profetas y doctores: Bernabé, y Simón el que se llamaba Niger, y Lucio Cireneo, y Manahén, que había sido criado con Herodes el tetrarca, y Saulo.  
+> <sup>2</sup> Ministrando pues éstos al Señor, y ayunando, dijo el Espíritu Santo: Apartadme á Bernabé y á Saulo para la obra para la cual los he llamado.  
+> <sup>3</sup> Entonces habiendo ayunado y orado, y puesto las manos encima de ellos, despidiéronlos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -685,6 +750,25 @@ Respuesta: No: ese nombre aparece en Hechos 11:19-26.
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Los pastores de la Iglesia»; el docente narra Hechos 14:23; Filipenses 1:1; 1 Pedro 5:1-4 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 14:23**
+
+> <sup>23</sup> Y habiéndoles constituído ancianos en cada una de las iglesias, y habiendo orado con ayunos, los encomendaron al Señor en el cual habían creído.  
+
+**Filipenses 1:1**
+
+> <sup>1</sup> PABLO y Timoteo, siervos de Jesucristo, á todos los santos en Cristo Jesús que están en Filipos, con los obispos y diáconos:  
+
+**1 Pedro 5:1-4**
+
+> <sup>1</sup> RUEGO á los ancianos que están entre vosotros, yo anciano también con ellos, y testigo de las aflicciones de Cristo, que soy también participante de la gloria que ha de ser revelada:  
+> <sup>2</sup> Apacentad la grey de Dios que está entre vosotros, teniendo cuidado de ella, no por fuerza, sino voluntariamente; no por ganancia deshonesta, sino de un ánimo pronto;  
+> <sup>3</sup> Y no como teniendo señorío sobre las heredades del Señor, sino siendo dechados de la grey.  
+> <sup>4</sup> Y cuando apareciere el Príncipe de los pastores, vosotros recibiréis la corona incorruptible de gloria.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -890,6 +974,33 @@ Respuesta: Hechos cuenta que Pablo y Bernabé nombraron responsables en cada com
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Una comunidad que celebra unida»; el docente narra 1 Corintios 12:12-27; Hechos 2:42 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Corintios 12:12-27**
+
+> <sup>12</sup> Porque de la manera que el cuerpo es uno, y tiene muchos miembros, empero todos los miembros del cuerpo, siendo muchos, son un cuerpo, así también Cristo.  
+> <sup>13</sup> Porque por un Espíritu somos todos bautizados en un cuerpo, ora Judíos ó Griegos, ora siervos ó libres; y todos hemos bebido de un mismo Espíritu.  
+> <sup>14</sup> Pues ni tampoco el cuerpo es un miembro, sino muchos.  
+> <sup>15</sup> Si dijere el pie: Porque no soy mano, no soy del cuerpo: ¿por eso no será del cuerpo?  
+> <sup>16</sup> Y si dijere la oreja: Porque no soy ojo, no soy del cuerpo: ¿por eso no será del cuerpo?  
+> <sup>17</sup> Si todo el cuerpo fuese ojo, ¿dónde estaría el oído? Si todo fuese oído, ¿dónde estaría el olfato?  
+> <sup>18</sup> Mas ahora Dios ha colocado los miembros cada uno de ellos en el cuerpo, como quiso.  
+> <sup>19</sup> Que si todos fueran un miembro, ¿dónde estuviera el cuerpo?  
+> <sup>20</sup> Mas ahora muchos miembros son á la verdad, empero un cuerpo.  
+> <sup>21</sup> Ni el ojo puede decir á la mano: No te he menester: ni asimismo la cabeza á los pies: No tengo necesidad de vosotros.  
+> <sup>22</sup> Antes, mucho más los miembros del cuerpo que parecen más flacos, son necesarios;  
+> <sup>23</sup> Y á aquellos del cuerpo que estimamos ser más viles, á éstos vestimos más honrosamente; y los que en nosotros son menos honestos, tienen más compostura.  
+> <sup>24</sup> Porque los que en nosotros son más honestos, no tienen necesidad: mas Dios ordenó el cuerpo, dando más abundante honor al que le faltaba;  
+> <sup>25</sup> Para que no haya desavenencia en el cuerpo, sino que los miembros todos se interesen los unos por los otros.  
+> <sup>26</sup> Por manera que si un miembro padece, todos los miembros á una se duelen; y si un miembro es honrado, todos los miembros á una se gozan.  
+> <sup>27</sup> Pues vosotros sois el cuerpo de Cristo, y miembros en parte.  
+
+**Hechos 2:42**
+
+> <sup>42</sup> Y perseveraban en la doctrina de los apóstoles, y en la comunión, y en el partimiento del pan, y en las oraciones.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1094,6 +1205,50 @@ Respuesta: Según el programa ortodoxo, la liturgia expresa el compromiso con la
 | Cierre | 10 min | Ticket: responde «¿Qué tres momentos de la vida de María cuentan los relatos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «María en la vida de Jesús»; el docente narra Lucas 1:26-38; Lucas 2:1-7; Juan 2:1-11 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 1:26-38**
+
+> <sup>26</sup> Y al sexto mes, el ángel Gabriel fué enviado de Dios á una ciudad de Galilea, llamada Nazaret,  
+> <sup>27</sup> A una virgen desposada con un varón que se llamaba José, de la casa de David: y el nombre de la virgen era María.  
+> <sup>28</sup> Y entrando el ángel á donde estaba, dijo, ¡Salve, muy favorecida! el Señor es contigo: bendita tú entre las mujeres.  
+> <sup>29</sup> Mas ella, cuando le vió, se turbó de sus palabras, y pensaba qué salutación fuese ésta.  
+> <sup>30</sup> Entonces el ángel le dijo: María, no temas, porque has hallado gracia cerca de Dios.  
+> <sup>31</sup> Y he aquí, concebirás en tu seno, y parirás un hijo, y llamarás su nombre JESUS.  
+> <sup>32</sup> Este será grande, y será llamado Hijo del Altísimo: y le dará el Señor Dios el trono de David su padre:  
+> <sup>33</sup> Y reinará en la casa de Jacob por siempre; y de su reino no habrá fin.  
+> <sup>34</sup> Entonces María dijo al ángel: ¿Cómo será esto? porque no conozco varón.  
+> <sup>35</sup> Y respondiendo el ángel le dijo: El Espíritu Santo vendrá sobre ti, y la virtud del Altísimo te hará sombra; por lo cual también lo Santo que nacerá, será llamado Hijo de Dios.  
+> <sup>36</sup> Y he aquí, Elisabet tu parienta, también ella ha concebido hijo en su vejez; y este es el sexto mes á ella que es llamada la estéril:  
+> <sup>37</sup> Porque ninguna cosa es imposible para Dios.  
+> <sup>38</sup> Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella.  
+
+**Lucas 2:1-7**
+
+> <sup>1</sup> Y ACONTECIÓ en aquellos días que salió edicto de parte de Augusto César, que toda la tierra fuese empadronada.  
+> <sup>2</sup> Este empadronamiento primero fué hecho siendo Cirenio gobernador de la Siria.  
+> <sup>3</sup> E iban todos para ser empadronados, cada uno á su ciudad.  
+> <sup>4</sup> Y subió José de Galilea, de la ciudad de Nazaret, á Judea, á la ciudad de David, que se llama Bethlehem, por cuanto era de la casa y familia de David;  
+> <sup>5</sup> Para ser empadronado con María su mujer, desposada con él, la cual estaba en cinta.  
+> <sup>6</sup> Y aconteció que estando ellos allí, se cumplieron los días en que ella había de parir.  
+> <sup>7</sup> Y parió á su hijo primogénito, y le envolvió en pañales, y acostóle en un pesebre, porque no había lugar para ellos en el mesón.  
+
+**Juan 2:1-11**
+
+> <sup>1</sup> Y AL tercer día hiciéronse unas bodas en Caná de Galilea; y estaba allí la madre de Jesús.  
+> <sup>2</sup> Y fué también llamado Jesús y sus discípulos á las bodas.  
+> <sup>3</sup> Y faltando el vino, la madre de Jesús le dijo: Vino no tienen.  
+> <sup>4</sup> Y dícele Jesús: ¿Qué tengo yo contigo, mujer? aun no ha venido mi hora.  
+> <sup>5</sup> Su madre dice á los que servían: Haced todo lo que os dijere.  
+> <sup>6</sup> Y estaban allí seis tinajuelas de piedra para agua, conforme á la purificación de los Judíos, que cabían en cada una dos ó tres cántaros.  
+> <sup>7</sup> Díceles Jesús: Henchid estas tinajuelas de agua. E hinchiéronlas hasta arriba.  
+> <sup>8</sup> Y díceles: Sacad ahora, y presentad al maestresala. Y presentáron le.  
+> <sup>9</sup> Y como el maestresala gustó el agua hecha vino, que no sabía de dónde era (mas lo sabían los sirvientes que habían sacado el agua), el maestresala llama al esposo,  
+> <sup>10</sup> Y dícele: Todo hombre pone primero el buen vino, y cuando están satisfechos, entonces lo que es peor; mas tú has guardado el buen vino hasta ahora.  
+> <sup>11</sup> Este principio de señales hizo Jesús en Caná de Galilea, y manifestó su gloria; y sus discípulos creyeron en él.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

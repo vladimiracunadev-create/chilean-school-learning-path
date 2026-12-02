@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,17 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué expresa cada gesto y por qué un signo puede unir a una comunidad?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Signos que acompañan la vida»; el docente narra Marcos 10,13-16 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Marcos 10:13-16**
+
+> <sup>13</sup> Y le presentaban niños para que los tocase; y los discípulos reñían á los que los presentaban.  
+> <sup>14</sup> Y viéndolo Jesús, se enojó, y les dijo: Dejad los niños venir, y no se lo estorbéis; porque de los tales es el reino de Dios.  
+> <sup>15</sup> De cierto os digo, que el que no recibiere el reino de Dios como un niño, no entrará en él.  
+> <sup>16</sup> Y tomándolos en los brazos, poniendo las manos sobre ellos, los bendecía.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -270,6 +281,36 @@ Respuesta: Los abraza, pone las manos sobre ellos y los bendice
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Camino a Emaús: un encuentro que transforma»; el docente narra Lucas 24,13-35 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 24:13-35**
+
+> <sup>13</sup> Y he aquí, dos de ellos iban el mismo día á una aldea que estaba de Jerusalem sesenta estadios, llamada Emmaús.  
+> <sup>14</sup> E iban hablando entre sí de todas aquellas cosas que habían acaecido.  
+> <sup>15</sup> Y aconteció que yendo hablando entre sí, y preguntándose el uno al otro, el mismo Jesús se llegó, é iba con ellos juntamente.  
+> <sup>16</sup> Mas los ojos de ellos estaban embargados, para que no le conociesen.  
+> <sup>17</sup> Y díjoles: ¿Qué pláticas son estas que tratáis entre vosotros andando, y estáis tristes?  
+> <sup>18</sup> Y respondiendo el uno, que se llamaba Cleofas, le dijo: ¿Tú sólo peregrino eres en Jerusalem, y no has sabido las cosas que en ella han acontecido estos días?  
+> <sup>19</sup> Entonces él les dijo: ¿Qué cosas? Y ellos le dijeron: De Jesús Nazareno, el cual fué varón profeta, poderoso en obra y en palabra delante de Dios y de todo el pueblo;  
+> <sup>20</sup> Y cómo le entregaron los príncipes de los sacerdotes y nuestros príncipes á condenación de muerte, y le crucificaron.  
+> <sup>21</sup> Mas nosotros esperábamos que él era el que había de redimir á Israel: y ahora sobre todo esto, hoy es el tercer día que esto ha acontecido.  
+> <sup>22</sup> Aunque también unas mujeres de los nuestros nos han espantado, las cuales antes del día fueron al sepulcro:  
+> <sup>23</sup> Y no hallando su cuerpo, vinieron diciendo que también habían visto visión de ángeles, los cuales dijeron que él vive.  
+> <sup>24</sup> Y fueron algunos de los nuestros al sepulcro, y hallaron así como las mujeres habían dicho; mas á él no le vieron.  
+> <sup>25</sup> Entonces él les dijo: ¡Oh insensatos, y tardos de corazón para creer todo lo que los profetas han dicho!  
+> <sup>26</sup> ¿No era necesario que el Cristo padeciera estas cosas, y que entrara en su gloria?  
+> <sup>27</sup> Y comenzando desde Moisés, y de todos los profetas, declarábales en todas las Escrituras lo que de él decían.  
+> <sup>28</sup> Y llegaron á la aldea á donde iban: y él hizo como que iba más lejos.  
+> <sup>29</sup> Mas ellos le detuvieron por fuerza, diciendo: Quédate con nosotros, porque se hace tarde, y el día ya ha declinado. Entró pues á estarse con ellos.  
+> <sup>30</sup> Y aconteció, que estando sentado con ellos á la mesa, tomando el pan, bendijo, y partió, y dióles.  
+> <sup>31</sup> Entonces fueron abiertos los ojos de ellos, y le conocieron; mas él se desapareció de los ojos de ellos.  
+> <sup>32</sup> Y decían el uno al otro: ¿No ardía nuestro corazón en nosotros, mientras nos hablaba en el camino, y cuando nos abría las Escrituras?  
+> <sup>33</sup> Y levantándose en la misma hora, tornáronse á Jerusalem, y hallaron á los once reunidos, y á los que estaban con ellos.  
+> <sup>34</sup> Que decían: Ha resucitado el Señor verdaderamente, y ha aparecido á Simón.  
+> <sup>35</sup> Entonces ellos contaban las cosas que les habían acontecido en el camino, y cómo había sido conocido de ellos al partir el pan.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -476,6 +517,18 @@ Respuesta: Lucas cuenta que parte el pan, y la tradición católica relaciona es
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Gracia, sacramento y signo: los siete sacramentos»; el docente narra Efesios 2,8; Mateo 28,19 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Efesios 2:8**
+
+> <sup>8</sup> Porque por gracia sois salvos por la fe; y esto no de vosotros, pues es don de Dios:  
+
+**Mateo 28:19**
+
+> <sup>19</sup> Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -681,6 +734,21 @@ Respuesta: Porque la tradición la entiende como don gratuito, presentado en Efe
 | Cierre | 10 min | Ticket: nombra una acción concreta relacionada con «Discernir un dilema y trazar un plan de vida» y a quién beneficia. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Discernir un dilema y trazar un plan de vida»; el docente narra 1 Reyes 3,5-12 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Reyes 3:5-12**
+
+> <sup>5</sup> Y aparecióse Jehová á Salomón en Gabaón una noche en sueños, y díjo le Dios: Pide lo que quisieres que yo te dé.  
+> <sup>6</sup> Y Salomón dijo: Tú hiciste gran misericordia á tu siervo David mi padre, según que él anduvo delante de ti en verdad, en justicia, y con rectitud de corazón para contigo: y tú le has guardado esta tu grande misericordia, que le diste hijo que se sentase en su trono, como sucede en este día.  
+> <sup>7</sup> Ahora pues, Jehová Dios mío, tú has puesto á mí tu siervo por rey en lugar de David mi padre: y yo soy mozo pequeño, que no sé cómo entrar ni salir.  
+> <sup>8</sup> Y tu siervo está en medio de tu pueblo al cual tú escogiste; un pueblo grande, que no se puede contar ni numerar por su multitud.  
+> <sup>9</sup> Da pues á tu siervo corazón dócil para juzgar á tu pueblo, para discernir entre lo bueno y lo malo: porque ¿quién podrá gobernar este tu pueblo tan grande?  
+> <sup>10</sup> Y agradó delante de Adonai que Salomón pidiese esto.  
+> <sup>11</sup> Y díjole Dios: Porque has demandado esto, y no pediste para ti muchos días, ni pediste para ti riquezas, ni pediste la vida de tus enemigos, mas demandaste para ti inteligencia para oir juicio;  
+> <sup>12</sup> He aquí lo he hecho conforme á tus palabras: he aquí que te he dado corazón sabio y entendido, tanto que no haya habido antes de ti otro como tú, ni después de ti se levantará otro como tú.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -889,6 +957,20 @@ Respuesta: Pide discernimiento y no riquezas ni larga vida
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La gracia en actos de bondad y justicia»; el docente narra 1 Juan 4,7; Mateo 5,7-9 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Juan 4:7**
+
+> <sup>7</sup> Carísimos, amémonos unos á otros; porque el amor es de Dios. Cualquiera que ama, es nacido de Dios, y conoce á Dios.  
+
+**Mateo 5:7-9**
+
+> <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
+> <sup>8</sup> Bienaventurados los de limpio corazón: porque ellos verán á Dios.  
+> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -1095,6 +1177,20 @@ Respuesta: A los misericordiosos, a los de corazón limpio y a quienes trabajan 
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos la gracia, los sacramentos y el crecimiento» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos la gracia, los sacramentos y el crecimiento»; el docente narra Lucas 24,30-32; 1 Reyes 3,9 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 24:30-32**
+
+> <sup>30</sup> Y aconteció, que estando sentado con ellos á la mesa, tomando el pan, bendijo, y partió, y dióles.  
+> <sup>31</sup> Entonces fueron abiertos los ojos de ellos, y le conocieron; mas él se desapareció de los ojos de ellos.  
+> <sup>32</sup> Y decían el uno al otro: ¿No ardía nuestro corazón en nosotros, mientras nos hablaba en el camino, y cuando nos abría las Escrituras?  
+
+**1 Reyes 3:9**
+
+> <sup>9</sup> Da pues á tu siervo corazón dócil para juzgar á tu pueblo, para discernir entre lo bueno y lo malo: porque ¿quién podrá gobernar este tu pueblo tan grande?  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -42,9 +42,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,6 +67,33 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Cómo describen los textos la venida y para qué dicen que ocurrirá?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Cómo será la segunda venida y cuál es su propósito»; el docente narra Hechos 1:10-11; 1 Tesalonicenses 4:16-18; Hebreos 9:28; Apocalipsis 1:7; Mateo 24:36 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 1:10-11**
+
+> <sup>10</sup> Y estando con los ojos puestos en el cielo, entre tanto que él iba, he aquí dos varones se pusieron junto á ellos en vestidos blancos;  
+> <sup>11</sup> Los cuales también les dijeron: Varones Galileos, ¿qué estáis mirando al cielo? este mismo Jesús que ha sido tomado desde vosotros arriba en el cielo, así vendrá como le habéis visto ir al cielo.  
+
+**1 Tesalonicenses 4:16-18**
+
+> <sup>16</sup> Porque el mismo Señor con aclamación, con voz de arcángel, y con trompeta de Dios, descenderá del cielo; y los muertos en Cristo resucitarán primero:  
+> <sup>17</sup> Luego nosotros, los que vivimos, los que quedamos, juntamente con ellos seremos arrebatados en las nubes á recibir al Señor en el aire, y así estaremos siempre con el Señor.  
+> <sup>18</sup> Por tanto, consolaos los unos á los otros en estas palabras.  
+
+**Hebreos 9:28**
+
+> <sup>28</sup> Así también Cristo fué ofrecido una vez para agotar los pecados de muchos; y la segunda vez, sin pecado, será visto de los que le esperan para salud.  
+
+**Apocalipsis 1:7**
+
+> <sup>7</sup> He aquí que viene con las nubes, y todo ojo le verá, y los que le traspasaron; y todos los linajes de la tierra se lamentarán sobre él. Así sea. Amén.  
+
+**Mateo 24:36**
+
+> <sup>36</sup> Empero del día y hora nadie sabe, ni aun los ángeles de los cielos, sino mi Padre solo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -271,6 +298,54 @@ Respuesta: Mateo 24:36, porque nadie conoce el día ni la hora
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Las señales que anuncian la venida»; el docente narra Mateo 24:3-14; Mateo 24:32-36; Marcos 13:5-13; Marcos 13:32-37 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 24:3-14**
+
+> <sup>3</sup> Y sentándose él en el monte de las Olivas, se llegaron á él los discípulos aparte, diciendo: Dinos, ¿cuándo serán estas cosas, y qué señal habrá de tu venida, y del fin del mundo?  
+> <sup>4</sup> Y respondiendo Jesús, les dijo: Mirad que nadie os engañe.  
+> <sup>5</sup> Porque vendrán muchos en mi nombre, diciendo: Yo soy el Cristo; y á muchos engañarán.  
+> <sup>6</sup> Y oiréis guerras, y rumores de guerras: mirad que no os turbéis; porque es menester que todo esto acontezca; mas aún no es el fin.  
+> <sup>7</sup> Porque se levantará nación contra nación, y reino contra reino; y habrá pestilencias, y hambres, y terremotos por los lugares.  
+> <sup>8</sup> Y todas estas cosas, principio de dolores.  
+> <sup>9</sup> Entonces os entregarán para ser afligidos, y os matarán; y seréis aborrecidos de todas las gentes por causa de mi nombre.  
+> <sup>10</sup> Y muchos entonces serán escandalizados; y se entregarán unos á otros, y unos á otros se aborrecerán.  
+> <sup>11</sup> Y muchos falsos profetas se levantarán y engañarán á muchos.  
+> <sup>12</sup> Y por haberse multiplicado la maldad, la caridad de muchos se resfriará.  
+> <sup>13</sup> Mas el que perseverare hasta el fin, éste será salvo.  
+> <sup>14</sup> Y será predicado este evangelio del reino en todo el mundo, por testimonio á todos los Gentiles; y entonces vendrá el fin.  
+
+**Mateo 24:32-36**
+
+> <sup>32</sup> De la higuera aprended la parábola: Cuando ya su rama se enternece, y las hojas brotan, sabéis que el verano está cerca.  
+> <sup>33</sup> Así también vosotros, cuando viereis todas estas cosas, sabed que está cercano, á las puertas.  
+> <sup>34</sup> De cierto os digo, que no pasará esta generación, que todas estas cosas no acontezcan.  
+> <sup>35</sup> El cielo y la tierra pasarán, mas mis palabras no pasarán.  
+> <sup>36</sup> Empero del día y hora nadie sabe, ni aun los ángeles de los cielos, sino mi Padre solo.  
+
+**Marcos 13:5-13**
+
+> <sup>5</sup> Y Jesús respondiéndoles, comenzó á decir: Mirad, que nadie os engañe;  
+> <sup>6</sup> Porque vendrán muchos en mi nombre, diciendo: Yo soy el Cristo; y engañarán á muchos.  
+> <sup>7</sup> Mas cuando oyereis de guerras y de rumores de guerras no os turbéis, porque conviene hacerse así; mas aun no será el fin.  
+> <sup>8</sup> Porque se levantará nación contra nación, y reino contra reino; y habrá terremotos en muchos lugares, y habrá hambres y alborotos; principios de dolores serán estos.  
+> <sup>9</sup> Mas vosotros mirad por vosotros: porque os entregarán en los concilios, y en sinagogas seréis azotados: y delante de presidentes y de reyes seréis llamados por causa de mí, en testimonio á ellos.  
+> <sup>10</sup> Y á todas las gentes conviene que el evangelio sea predicado antes.  
+> <sup>11</sup> Y cuando os trajeren para entregaros, no premeditéis qué habéis de decir, ni lo penséis: mas lo que os fuere dado en aquella hora, eso hablad; porque no sois vosotros los que habláis, sino el Espíritu Santo.  
+> <sup>12</sup> Y entregará á la muerte el hermano al hermano, y el padre al hijo: y se levantarán los hijos contra los padres, y los matarán.  
+> <sup>13</sup> Y seréis aborrecidos de todos por mi nombre: mas el que perseverare hasta el fin, éste será salvo.  
+
+**Marcos 13:32-37**
+
+> <sup>32</sup> Empero de aquel día y de la hora, nadie sabe; ni aun los ángeles que están en el cielo, ni el Hijo, sino el Padre.  
+> <sup>33</sup> Mirad, velad y orad: porque no sabéis cuándo será el tiempo.  
+> <sup>34</sup> Como el hombre que partiéndose lejos, dejó su casa, y dió facultad á sus siervos, y á cada uno su obra, y al portero mandó que velase:  
+> <sup>35</sup> Velad pues, porque no sabéis cuándo el señor de la casa vendrá; si á la tarde, ó á la media noche, ó al canto del gallo, ó á la mañana;  
+> <sup>36</sup> Porque cuando viniere de repente, no os halle durmiendo.  
+> <sup>37</sup> Y las cosas que á vosotros digo, á todos las digo: Velad.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -474,6 +549,37 @@ Respuesta: No; ilustra estar atentos, no calcular una fecha
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El cielo nuevo y la tierra nueva»; el docente narra Apocalipsis 21:1-7; Apocalipsis 21:22-27; Apocalipsis 22:1-5 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Apocalipsis 21:1-7**
+
+> <sup>1</sup> Y VI un cielo nuevo, y una tierra nueva: porque el primer cielo y la primera tierra se fueron, y el mar ya no es.  
+> <sup>2</sup> Y yo Juan vi la santa ciudad, Jerusalem nueva, que descendía del cielo, de Dios, dispuesta como una esposa ataviada para su marido.  
+> <sup>3</sup> Y oí una gran voz del cielo que decía: He aquí el tabernáculo de Dios con los hombres, y morará con ellos; y ellos serán su pueblo, y el mismo Dios será su Dios con ellos.  
+> <sup>4</sup> Y limpiará Dios toda lágrima de los ojos de ellos; y la muerte no será más; y no habrá más llanto, ni clamor, ni dolor: porque las primeras cosas son pasadas.  
+> <sup>5</sup> Y el que estaba sentado en el trono dijo: He aquí, yo hago nuevas todas las cosas. Y me dijo: Escribe; porque estas palabras son fieles y verdaderas.  
+> <sup>6</sup> Y díjome: Hecho es. Yo soy Alpha y Omega, el principio y el fin. Al que tuviere sed, yo le daré de la fuente del agua de vida gratuitamente.  
+> <sup>7</sup> El que venciere, poseerá todas las cosas; y yo seré su Dios, y él será mi hijo.  
+
+**Apocalipsis 21:22-27**
+
+> <sup>22</sup> Y no vi en ella templo; porque el Señor Dios Todopoderoso es el templo de ella, y el Cordero.  
+> <sup>23</sup> Y la ciudad no tenía necesidad de sol, ni de luna, para que resplandezcan en ella: porque la claridad de Dios la iluminó, y el Cordero era su lumbrera.  
+> <sup>24</sup> Y las naciones que hubieren sido salvas andarán en la lumbre de ella: y los reyes de la tierra traerán su gloria y honor á ella.  
+> <sup>25</sup> Y sus puertas nunca serán cerradas de día, porque allí no habrá noche.  
+> <sup>26</sup> Y llevarán la gloria y la honra de las naciones á ella.  
+> <sup>27</sup> No entrará en ella ninguna cosa sucia, ó que hace abominación y mentira; sino solamente los que están escritos en el libro de la vida del Cordero.  
+
+**Apocalipsis 22:1-5**
+
+> <sup>1</sup> DESPUÉS me mostró un río limpio de agua de vida, resplandeciente como cristal, que salía del trono de Dios y del Cordero.  
+> <sup>2</sup> En el medio de la plaza de ella, y de la una y de la otra parte del río, estaba el árbol de la vida, que lleva doce frutos, dando cada mes su fruto: y las hojas del árbol eran para la sanidad de las naciones.  
+> <sup>3</sup> Y no habrá más maldición; sino que el trono de Dios y del Cordero estará en ella, y sus siervos le servirán.  
+> <sup>4</sup> Y verán su cara; y su nombre estará en sus frentes.  
+> <sup>5</sup> Y allí no habrá más noche; y no tienen necesidad de lumbre de antorcha, ni de lumbre de sol: porque el Señor Dios los alumbrará: y reinarán para siempre jamás.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Puedes revisar las referencias en una Biblia, pero todo lo necesario está en la clase.
@@ -676,6 +782,36 @@ Respuesta: Una ciudad segura que recibe a las naciones
 | Cierre | 10 min | Ticket: responde «¿Qué actitudes muestran preparación y por qué no nacen del miedo?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Cómo estar preparado para la venida»; el docente narra Apocalipsis 2:4-5; Mateo 24:42-46; 2 Timoteo 4:8; 1 Tesalonicenses 3:12-13; 1 Tesalonicenses 5:23 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Apocalipsis 2:4-5**
+
+> <sup>4</sup> Pero tengo contra ti que has dejado tu primer amor.  
+> <sup>5</sup> Recuerda por tanto de dónde has caído, y arrepiéntete, y haz las primeras obras; pues si no, vendré presto á ti, y quitaré tu candelero de su lugar, si no te hubieres arrepentido.  
+
+**Mateo 24:42-46**
+
+> <sup>42</sup> Velad pues, porque no sabéis á qué hora ha de venir vuestro Señor.  
+> <sup>43</sup> Esto empero sabed, que si el padre de la familia supiese á cuál vela el ladrón había de venir, velaría, y no dejaría minar su casa.  
+> <sup>44</sup> Por tanto, también vosotros estad apercibidos; porque el Hijo del hombre ha de venir á la hora que no pensáis.  
+> <sup>45</sup> ¿Quién pues es el siervo fiel y prudente, al cual puso su señor sobre su familia para que les dé alimento á tiempo?  
+> <sup>46</sup> Bienaventurado aquel siervo, al cual, cuando su señor viniere, le hallare haciendo así.  
+
+**2 Timoteo 4:8**
+
+> <sup>8</sup> Por lo demás, me está guardada la corona de justicia, la cual me dará el Señor, juez justo, en aquel día; y no sólo á mí, sino también á todos los que aman su venida.  
+
+**1 Tesalonicenses 3:12-13**
+
+> <sup>12</sup> Y á vosotros multiplique el Señor, y haga abundar el amor entre vosotros, y para con todos, como es también de nosotros para con vosotros;  
+> <sup>13</sup> Para que sean confirmados vuestros corazones en santidad, irreprensibles delante de Dios y nuestro Padre, para la venida de nuestro Señor Jesucristo con todos sus santos.  
+
+**1 Tesalonicenses 5:23**
+
+> <sup>23</sup> Y el Dios de paz os santifique en todo; para que vuestro espíritu y alma y cuerpo sea guardado entero sin reprensión para la venida de nuestro Señor Jesucristo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

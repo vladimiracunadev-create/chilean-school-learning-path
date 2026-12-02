@@ -40,9 +40,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -65,6 +65,37 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué pidió Dios y qué hicieron Adán y Eva en el relato?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La primera desobediencia en el jardín»; el docente narra Génesis 3:1-24 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 3:1-24**
+
+> <sup>1</sup> EMPERO la serpiente era astuta, más que todos los animales del campo que Jehová Dios había hecho; la cual dijo á la mujer: ¿Conque Dios os ha dicho: No comáis de todo árbol del huerto?  
+> <sup>2</sup> Y la mujer respondió á la serpiente: Del fruto de los árboles del huerto comemos;  
+> <sup>3</sup> Mas del fruto del árbol que está en medio del huerto dijo Dios: No comeréis de él, ni le tocaréis, porque no muráis.  
+> <sup>4</sup> Entonces la serpiente dijo á la mujer: No moriréis;  
+> <sup>5</sup> Mas sabe Dios que el día que comiereis de él, serán abiertos vuestros ojos, y seréis como dioses sabiendo el bien y el mal.  
+> <sup>6</sup> Y vió la mujer que el árbol era bueno para comer, y que era agradable á los ojos, y árbol codiciable para alcanzar la sabiduría; y tomó de su fruto, y comió; y dió también á su marido, el cual comió así como ella.  
+> <sup>7</sup> Y fueron abiertos los ojos de entrambos, y conocieron que estaban desnudos: entonces cosieron hojas de higuera, y se hicieron delantales.  
+> <sup>8</sup> Y oyeron la voz de Jehová Dios que se paseaba en el huerto al aire del día: y escondióse el hombre y su mujer de la presencia de Jehová Dios entre los árboles del huerto.  
+> <sup>9</sup> Y llamó Jehová Dios al hombre, y le dijo: ¿Dónde estás tú?  
+> <sup>10</sup> Y él respondió: Oí tu voz en el huerto, y tuve miedo, porque estaba desnudo; y escondíme.  
+> <sup>11</sup> Y díjole: ¿Quién te enseñó que estabas desnudo? ¿Has comido del árbol de que yo te mandé no comieses?  
+> <sup>12</sup> Y el hombre respondió: La mujer que me diste por compañera me dió del árbol, y yo comí.  
+> <sup>13</sup> Entonces Jehová Dios dijo á la mujer: ¿Qué es lo que has hecho? Y dijo la mujer: La serpiente me engañó, y comí.  
+> <sup>14</sup> Y Jehová Dios dijo á la serpiente: Por cuanto esto hiciste, maldita serás entre todas las bestias y entre todos los animales del campo; sobre tu pecho andarás, y polvo comerás todos los días de tu vida:  
+> <sup>15</sup> Y enemistad pondré entre ti y la mujer, y entre tu simiente y la simiente suya; ésta te herirá en la cabeza, y tú le herirás en el calcañar.  
+> <sup>16</sup> A la mujer dijo: Multiplicaré en gran manera tus dolores y tus preñeces; con dolor parirás los hijos; y á tu marido será tu deseo, y él se enseñoreará de ti.  
+> <sup>17</sup> Y al hombre dijo: Por cuanto obedeciste á la voz de tu mujer, y comiste del árbol de que te mandé diciendo, No comerás de él; maldita será la tierra por amor de ti; con dolor comerás de ella todos los días de tu vida;  
+> <sup>18</sup> Espinos y cardos te producirá, y comerás hierba del campo;  
+> <sup>19</sup> En el sudor de tu rostro comerás el pan hasta que vuelvas á la tierra; porque de ella fuiste tomado: pues polvo eres, y al polvo serás tornado.  
+> <sup>20</sup> Y llamó el hombre el nombre de su mujer, Eva; por cuanto ella era madre de todos los vivientes.  
+> <sup>21</sup> Y Jehová Dios hizo al hombre y á su mujer túnicas de pieles, y vistiólos.  
+> <sup>22</sup> Y dijo Jehová Dios: He aquí el hombre es como uno de Nos sabiendo el bien y el mal: ahora, pues, porque no alargue su mano, y tome también del árbol de la vida, y coma, y viva para siempre:  
+> <sup>23</sup> Y sacólo Jehová del huerto de Edén, para que labrase la tierra de que fué tomado.  
+> <sup>24</sup> Echó, pues, fuera al hombre, y puso al oriente del huerto de Edén querubines, y una espada encendida que se revolvía á todos lados, para guardar el camino del árbol de la vida.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -271,6 +302,22 @@ Respuesta: Decir la verdad, pedir disculpas y devolver la ficha
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Obedecer trae bendición»; el docente narra Juan 14:23; Deuteronomio 28:1; Proverbios 10:17 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 14:23**
+
+> <sup>23</sup> Respondió Jesús, y díjole: El que me ama, mi palabra guardará; y mi Padre le amará, y vendremos á él, y haremos con él morada.  
+
+**Deuteronomio 28:1**
+
+> <sup>1</sup> Y SERÁ que, si oyeres diligente la voz de Jehová tu Dios, para guardar, para poner por obra todos sus mandamientos que yo te prescribo hoy, también Jehová tu Dios te pondrá alto sobre todas las gentes de la tierra;  
+
+**Proverbios 10:17**
+
+> <sup>17</sup> Camino á la vida es guardar la corrección: mas el que deja la reprensión, yerra.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hoja, lápiz y lápices de colores. Puedes responder escribiendo, dibujando o hablando. No necesitas internet ni comprar materiales.
@@ -474,6 +521,23 @@ Respuesta: Dice que no y avisa a un adulto de confianza
 | Cierre | 10 min | Ticket: responde «¿Qué enseña esta tradición que hace Jesús ante las faltas?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús salva, según la fe evangélica»; el docente narra Romanos 3:23-24; Romanos 6:23; Hebreos 9:28 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Romanos 3:23-24**
+
+> <sup>23</sup> Por cuanto todos pecaron, y están destituídos de la gloria de Dios;  
+> <sup>24</sup> Siendo justificados gratuitamente por su gracia, por la redención que es en Cristo Jesús;  
+
+**Romanos 6:23**
+
+> <sup>23</sup> Porque la paga del pecado es muerte: mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro.  
+
+**Hebreos 9:28**
+
+> <sup>28</sup> Así también Cristo fué ofrecido una vez para agotar los pecados de muchos; y la segunda vez, sin pecado, será visto de los que le esperan para salud.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

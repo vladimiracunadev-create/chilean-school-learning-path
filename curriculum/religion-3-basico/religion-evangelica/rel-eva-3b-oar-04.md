@@ -49,9 +49,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -74,6 +74,19 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Cómo reaccionó el pueblo y cómo respondió Dios?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Israel muestra rebeldía y Dios muestra amor»; el docente narra Éxodo 15:22-27 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Éxodo 15:22-27**
+
+> <sup>22</sup> E hizo Moisés que partiese Israel del mar Bermejo, y salieron al desierto de Shur; y anduvieron tres días por el desierto sin hallar agua.  
+> <sup>23</sup> Y llegaron á Mara, y no pudieron beber las aguas de Mara, porque eran amargas; por eso le pusieron el nombre de Mara.  
+> <sup>24</sup> Entonces el pueblo murmuró contra Moisés, y dijo: ¿Qué hemos de beber?  
+> <sup>25</sup> Y Moisés clamó á Jehová; y Jehová le mostró un árbol, el cual metídolo que hubo dentro de las aguas, las aguas se endulzaron. Allí les dió estatutos y ordenanzas, y allí los probó;  
+> <sup>26</sup> Y dijo: Si oyeres atentamente la voz de Jehová tu Dios, é hicieres lo recto delante de sus ojos, y dieres oído á sus mandamientos, y guardares todos sus estatutos, ninguna enfermedad de las que envié á los Egipcios te enviaré á ti; porque yo soy Jehová tu Sanador.  
+> <sup>27</sup> Y llegaron á Elim, donde había doce fuentes de aguas, y setenta palmas; y asentaron allí junto á las aguas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -279,6 +292,40 @@ Respuesta: Moisés, que clama, y Dios, que le muestra un árbol
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El pacto de Dios con Israel»; el docente narra Éxodo 19:2-8; Éxodo 20:1-17 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Éxodo 19:2-8**
+
+> <sup>2</sup> Porque partieron de Rephidim, y llegaron al desierto de Sinaí, y asentaron en el desierto; y acampó allí Israel delante del monte.  
+> <sup>3</sup> Y Moisés subió á Dios; y Jehová lo llamó desde el monte, diciendo: Así dirás á la casa de Jacob, y denunciarás á los hijos de Israel:  
+> <sup>4</sup> Vosotros visteis lo que hice á los Egipcios, y cómo os tomé sobre alas de águilas, y os he traído á mí.  
+> <sup>5</sup> Ahora pues, si diereis oído á mi voz, y guardareis mi pacto, vosotros seréis mi especial tesoro sobre todos los pueblos; porque mía es toda la tierra.  
+> <sup>6</sup> Y vosotros seréis mi reino de sacerdotes, y gente santa. Estas son las palabras que dirás á los hijos de Israel.  
+> <sup>7</sup> Entonces vino Moisés, y llamó á los ancianos del pueblo, y propuso en presencia de ellos todas estas palabras que Jehová le había mandado.  
+> <sup>8</sup> Y todo el pueblo respondió á una, y dijeron: Todo lo que Jehová ha dicho haremos. Y Moisés refirió las palabras del pueblo á Jehová.  
+
+**Éxodo 20:1-17**
+
+> <sup>1</sup> Y HABLÓ Dios todas estas palabras, diciendo:  
+> <sup>2</sup> Yo soy JEHOVÁ tu Dios, que te saqué de la tierra de Egipto, de casa de siervos.  
+> <sup>3</sup> No tendrás dioses ajenos delante de mí.  
+> <sup>4</sup> No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra, ni en las aguas debajo de la tierra:  
+> <sup>5</sup> No te inclinarás á ellas, ni las honrarás; porque yo soy Jehová tu Dios, fuerte, celoso, que visito la maldad de los padres sobre los hijos, sobre los terceros y sobre los cuartos, á los que me aborrecen,  
+> <sup>6</sup> Y que hago misericordia en millares á los que me aman, y guardan mis mandamientos.  
+> <sup>7</sup> No tomarás el nombre de Jehová tu Dios en vano; porque no dará por inocente Jehová al que tomare su nombre en vano.  
+> <sup>8</sup> Acordarte has del día del reposo, para santificarlo:  
+> <sup>9</sup> Seis días trabajarás, y harás toda tu obra;  
+> <sup>10</sup> Mas el séptimo día será reposo para Jehová tu Dios: no hagas en él obra alguna, tú, ni tu hijo, ni tu hija, ni tu siervo, ni tu criada ni tu bestia, ni tu extranjero que está dentro de tus puertas:  
+> <sup>11</sup> Porque en seis días hizo Jehová los cielos y la tierra, la mar y todas las cosas que en ellos hay, y reposó en el séptimo día: por tanto Jehová bendijo el día del reposo y lo santificó.  
+> <sup>12</sup> Honra á tu padre y á tu madre, porque tus días se alarguen en la tierra que Jehová tu Dios te da.  
+> <sup>13</sup> No matarás.  
+> <sup>14</sup> No cometerás adulterio.  
+> <sup>15</sup> No hurtarás.  
+> <sup>16</sup> No hablarás contra tu prójimo falso testimonio.  
+> <sup>17</sup> No codiciarás la casa de tu prójimo, no codiciarás la mujer de tu prójimo, ni su siervo, ni su criada, ni su buey, ni su asno, ni cosa alguna de tu prójimo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -482,6 +529,28 @@ Respuesta: Del trato con las personas
 | Cierre | 10 min | Ticket: responde «¿Qué principios para convivir aparecen en estos textos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Énfasis de Dios: la relación entre personas»; el docente narra 1 Juan 4:16; 1 Juan 4:19; Marcos 12:30-31; Éxodo 23:4-5 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Juan 4:16**
+
+> <sup>16</sup> Y nosotros hemos conocido y creído el amor que Dios tiene para con nosotros. Dios es amor; y el que vive en amor, vive en Dios, y Dios en él.  
+
+**1 Juan 4:19**
+
+> <sup>19</sup> Nosotros le amamos á él, porque él nos amó primero.  
+
+**Marcos 12:30-31**
+
+> <sup>30</sup> Amarás pues al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente, y de todas tus fuerzas; este es el principal mandamiento.  
+> <sup>31</sup> Y el segundo es semejante á él: Amarás á tu prójimo como á ti mismo. No hay otro mandamiento mayor que éstos.  
+
+**Éxodo 23:4-5**
+
+> <sup>4</sup> Si encontrares el buey de tu enemigo ó su asno extraviado, vuelve á llevárselo.  
+> <sup>5</sup> Si vieres el asno del que te aborrece caído debajo de su carga, ¿le dejarás entonces desamparado? Sin falta ayudarás con él á levantarlo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -687,6 +756,67 @@ Respuesta: El amor de Dios vino antes
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Analogía entre el tabernáculo y Cristo»; el docente narra Éxodo 25:8; Éxodo 25:23-37; Éxodo 29:42-46; Éxodo 33:7-11; Juan 1:14; Juan 6:35; Juan 8:12; Hebreos 10:19-22 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Éxodo 25:8**
+
+> <sup>8</sup> Y hacerme han un santuario, y yo habitaré entre ellos.  
+
+**Éxodo 25:23-37**
+
+> <sup>23</sup> Harás asimismo una mesa de madera de Sittim: su longitud será de dos codos, y de un codo su anchura, y su altura de codo y medio.  
+> <sup>24</sup> Y la cubrirás de oro puro, y le has de hacer una cornisa de oro alrededor.  
+> <sup>25</sup> Hacerle has también una moldura alrededor, del ancho de una mano, á la cual moldura harás una cornisa de oro en circunferencia.  
+> <sup>26</sup> Y le harás cuatro anillos de oro, los cuales pondrás á las cuatro esquinas que corresponden á sus cuatro pies.  
+> <sup>27</sup> Los anillos estarán antes de la moldura, por lugares de las varas, para llevar la mesa.  
+> <sup>28</sup> Y harás las varas de madera de Sittim, y las cubrirás de oro, y con ellas será llevada la mesa.  
+> <sup>29</sup> Harás también sus platos, y sus cucharas, y sus cubiertas, y sus tazones, con que se libará: de oro fino los harás.  
+> <sup>30</sup> Y pondrás sobre la mesa el pan de la proposición delante de mí continuamente.  
+> <sup>31</sup> Harás además un candelero de oro puro; labrado á martillo se hará el candelero: su pie, y su caña, sus copas, sus manzanas, y sus flores, serán de lo mismo:  
+> <sup>32</sup> Y saldrán seis brazos de sus lados: tres brazos del candelero del un lado suyo, y tres brazos del candelero del otro su lado:  
+> <sup>33</sup> Tres copas en forma de almendras en el un brazo, una manzana y una flor; y tres copas, figura de almendras, en el otro brazo, una manzana y una flor: así pues, en los seis brazos que salen del candelero:  
+> <sup>34</sup> Y en el candelero cuatro copas en forma de almendras, sus manzanas y sus flores.  
+> <sup>35</sup> Habrá una manzana debajo de los dos brazos de lo mismo, otra manzana debajo de los otros dos brazos de lo mismo, y otra manzana debajo de los otros dos brazos de lo mismo, en conformidad á los seis brazos que salen del candelero.  
+> <sup>36</sup> Sus manzanas y sus brazos serán de lo mismo, todo ello una pieza labrada á martillo, de oro puro.  
+> <sup>37</sup> Y hacerle has siete candilejas, las cuales encenderás para que alumbren á la parte de su delantera:  
+
+**Éxodo 29:42-46**
+
+> <sup>42</sup> Esto será holocausto continuo por vuestras generaciones á la puerta del tabernáculo del testimonio delante de Jehová, en el cual me concertaré con vosotros, para hablaros allí,  
+> <sup>43</sup> Y allí testificaré de mí á los hijos de Israel, y el lugar será santificado con mi gloria.  
+> <sup>44</sup> Y santificaré el tabernáculo del testimonio y el altar: santificaré asimismo á Aarón y á sus hijos, para que sean mis sacerdotes.  
+> <sup>45</sup> Y habitaré entre los hijos de Israel, y seré su Dios.  
+> <sup>46</sup> Y conocerán que yo soy Jehová su Dios, que los saqué de la tierra de Egipto, para habitar en medio de ellos: Yo Jehová su Dios.  
+
+**Éxodo 33:7-11**
+
+> <sup>7</sup> Y Moisés tomó el tabernáculo, y extendiólo fuera del campo, lejos del campo, y llamólo el Tabernáculo del Testimonio. Y fué, que cualquiera que requería á Jehová, salía al tabernáculo del testimonio, que estaba fuera del campo.  
+> <sup>8</sup> Y sucedía que, cuando salía Moisés al tabernáculo, todo el pueblo se levantaba, y estaba cada cual en pie á la puerta de su tienda, y miraban en pos de Moisés, hasta que él entraba en el tabernáculo.  
+> <sup>9</sup> Y cuando Moisés entraba en el tabernáculo, la columna de nube descendía, y poníase á la puerta del tabernáculo, y Jehová hablaba con Moisés.  
+> <sup>10</sup> Y viendo todo el pueblo la columna de la nube, que estaba á la puerta del tabernáculo, levantábase todo el pueblo, cada uno á la puerta de su tienda, y adoraba.  
+> <sup>11</sup> Y hablaba Jehová á Moisés cara á cara, como habla cualquiera á su compañero. Y volvíase al campo; mas el joven Josué, su criado, hijo de Nun, nunca se apartaba de en medio del tabernáculo.  
+
+**Juan 1:14**
+
+> <sup>14</sup> Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.  
+
+**Juan 6:35**
+
+> <sup>35</sup> Y Jesús les dijo: Yo soy el pan de vida: el que á mí viene, nunca tendrá hambre; y el que en mí cree, no tendrá sed jamás.  
+
+**Juan 8:12**
+
+> <sup>12</sup> Y hablóles Jesús otra vez, diciendo: Yo soy la luz del mundo: el que me sigue, no andará en tinieblas, mas tendrá la lumbre de la vida.  
+
+**Hebreos 10:19-22**
+
+> <sup>19</sup> Así que, hermanos, teniendo libertad para entrar en el santuario por la sangre de Jesucristo,  
+> <sup>20</sup> Por el camino que él nos consagró nuevo y vivo, por el velo, esto es, por su carne;  
+> <sup>21</sup> Y teniendo un gran sacerdote sobre la casa de Dios,  
+> <sup>22</sup> Lleguémonos con corazón verdadero, en plena certidumbre de fe, purificados los corazones de mala conciencia, y lavados los cuerpos con agua limpia.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -890,6 +1020,38 @@ Respuesta: Para habitar en medio del pueblo
 | Cierre | 10 min | Ticket: responde «¿Qué pide la ley y para qué se entrega, según estos textos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La Ley que Dios entrega a su pueblo»; el docente narra Éxodo 20:1-17; Éxodo 31:18; Deuteronomio 30:16 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Éxodo 20:1-17**
+
+> <sup>1</sup> Y HABLÓ Dios todas estas palabras, diciendo:  
+> <sup>2</sup> Yo soy JEHOVÁ tu Dios, que te saqué de la tierra de Egipto, de casa de siervos.  
+> <sup>3</sup> No tendrás dioses ajenos delante de mí.  
+> <sup>4</sup> No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra, ni en las aguas debajo de la tierra:  
+> <sup>5</sup> No te inclinarás á ellas, ni las honrarás; porque yo soy Jehová tu Dios, fuerte, celoso, que visito la maldad de los padres sobre los hijos, sobre los terceros y sobre los cuartos, á los que me aborrecen,  
+> <sup>6</sup> Y que hago misericordia en millares á los que me aman, y guardan mis mandamientos.  
+> <sup>7</sup> No tomarás el nombre de Jehová tu Dios en vano; porque no dará por inocente Jehová al que tomare su nombre en vano.  
+> <sup>8</sup> Acordarte has del día del reposo, para santificarlo:  
+> <sup>9</sup> Seis días trabajarás, y harás toda tu obra;  
+> <sup>10</sup> Mas el séptimo día será reposo para Jehová tu Dios: no hagas en él obra alguna, tú, ni tu hijo, ni tu hija, ni tu siervo, ni tu criada ni tu bestia, ni tu extranjero que está dentro de tus puertas:  
+> <sup>11</sup> Porque en seis días hizo Jehová los cielos y la tierra, la mar y todas las cosas que en ellos hay, y reposó en el séptimo día: por tanto Jehová bendijo el día del reposo y lo santificó.  
+> <sup>12</sup> Honra á tu padre y á tu madre, porque tus días se alarguen en la tierra que Jehová tu Dios te da.  
+> <sup>13</sup> No matarás.  
+> <sup>14</sup> No cometerás adulterio.  
+> <sup>15</sup> No hurtarás.  
+> <sup>16</sup> No hablarás contra tu prójimo falso testimonio.  
+> <sup>17</sup> No codiciarás la casa de tu prójimo, no codiciarás la mujer de tu prójimo, ni su siervo, ni su criada, ni su buey, ni su asno, ni cosa alguna de tu prójimo.  
+
+**Éxodo 31:18**
+
+> <sup>18</sup> Y dió á Moisés, como acabó de hablar con él en el monte de Sinaí, dos tablas del testimonio, tablas de piedra escritas con el dedo de Dios.  
+
+**Deuteronomio 30:16**
+
+> <sup>16</sup> Porque yo te mando hoy que ames á Jehová tu Dios, que andes en sus caminos, y guardes sus mandamientos y sus estatutos y sus derechos, para que vivas y seas multiplicado, y Jehová tu Dios te bendiga en la tierra á la cual entras para poseerla.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1095,6 +1257,20 @@ Respuesta: Protege las cosas de los demás
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La Ley y la gracia»; el docente narra Romanos 6:14-15; Efesios 2:8-9 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Romanos 6:14-15**
+
+> <sup>14</sup> Porque el pecado no se enseñoreará de vosotros; pues no estáis bajo la ley, sino bajo la gracia.  
+> <sup>15</sup> ¿Pues qué? ¿Pecaremos, porque no estamos bajo de la ley, sino bajo de la gracia? En ninguna manera.  
+
+**Efesios 2:8-9**
+
+> <sup>8</sup> Porque por gracia sois salvos por la fe; y esto no de vosotros, pues es don de Dios:  
+> <sup>9</sup> No por obras, para que nadie se gloríe.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1298,6 +1474,33 @@ Respuesta: No; responde con un no muy claro
 | Cierre | 10 min | Ticket: responde «¿Qué dijo Jesús sobre la ley y qué libertad enseña esta tradición?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Cristo cumple la Ley y da libertad»; el docente narra Mateo 5:17; Juan 8:36; Gálatas 5:1; Lucas 10:25-28; Salmo 116:1 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 5:17**
+
+> <sup>17</sup> No penséis que he venido para abrogar la ley ó los profetas: no he venido para abrogar, sino á cumplir.  
+
+**Juan 8:36**
+
+> <sup>36</sup> Así que, si el Hijo os libertare, seréis verdaderamente libres.  
+
+**Gálatas 5:1**
+
+> <sup>1</sup> ESTAD, pues, firmes en la libertad con que Cristo nos hizo libres, y no volváis otra vez á ser presos en el yugo de servidumbre.  
+
+**Lucas 10:25-28**
+
+> <sup>25</sup> Y he aquí, un doctor de la ley se levantó, tentándole y diciendo: Maestro, ¿haciendo qué cosa poseeré la vida eterna?  
+> <sup>26</sup> Y él le dijo: ¿Qué está escrito en la ley? ¿cómo lees?  
+> <sup>27</sup> Y él respondiendo, dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de todas tus fuerzas, y de todo tu entendimiento; y á tu prójimo como á ti mismo.  
+> <sup>28</sup> Y díjole: Bien has respondido: haz esto, y vivirás.  
+
+**Salmo 116:1**
+
+> <sup>1</sup> AMO á Jehová, pues ha oído mi voz y mis súplicas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1503,6 +1706,33 @@ Respuesta: No, la libertad de la clase es para vivir amando
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Dios nos enseña a manifestar amor por Él y por otros»; el docente narra Mateo 22:37-39; Gálatas 5:13-14; Éxodo 20:3-11 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 22:37-39**
+
+> <sup>37</sup> Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.  
+> <sup>38</sup> Este es el primero y el grande mandamiento.  
+> <sup>39</sup> Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.  
+
+**Gálatas 5:13-14**
+
+> <sup>13</sup> Porque vosotros, hermanos, á libertad habéis sido llamados; solamente que no uséis la libertad como ocasión á la carne, sino servíos por amor los unos á los otros.  
+> <sup>14</sup> Porque toda la ley en aquesta sola palabra se cumple: Amarás á tu prójimo como á ti mismo.  
+
+**Éxodo 20:3-11**
+
+> <sup>3</sup> No tendrás dioses ajenos delante de mí.  
+> <sup>4</sup> No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra, ni en las aguas debajo de la tierra:  
+> <sup>5</sup> No te inclinarás á ellas, ni las honrarás; porque yo soy Jehová tu Dios, fuerte, celoso, que visito la maldad de los padres sobre los hijos, sobre los terceros y sobre los cuartos, á los que me aborrecen,  
+> <sup>6</sup> Y que hago misericordia en millares á los que me aman, y guardan mis mandamientos.  
+> <sup>7</sup> No tomarás el nombre de Jehová tu Dios en vano; porque no dará por inocente Jehová al que tomare su nombre en vano.  
+> <sup>8</sup> Acordarte has del día del reposo, para santificarlo:  
+> <sup>9</sup> Seis días trabajarás, y harás toda tu obra;  
+> <sup>10</sup> Mas el séptimo día será reposo para Jehová tu Dios: no hagas en él obra alguna, tú, ni tu hijo, ni tu hija, ni tu siervo, ni tu criada ni tu bestia, ni tu extranjero que está dentro de tus puertas:  
+> <sup>11</sup> Porque en seis días hizo Jehová los cielos y la tierra, la mar y todas las cosas que en ellos hay, y reposó en el séptimo día: por tanto Jehová bendijo el día del reposo y lo santificó.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1706,6 +1936,26 @@ Respuesta: Puede ayudar a guardar los balones con ellos
 | Cierre | 10 min | Ticket: responde «¿Cómo se muestra amor al prójimo en cada mandamiento?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El amor al prójimo según los mandamientos»; el docente narra Éxodo 20:12-16; Efesios 4:2; Colosenses 3:14 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Éxodo 20:12-16**
+
+> <sup>12</sup> Honra á tu padre y á tu madre, porque tus días se alarguen en la tierra que Jehová tu Dios te da.  
+> <sup>13</sup> No matarás.  
+> <sup>14</sup> No cometerás adulterio.  
+> <sup>15</sup> No hurtarás.  
+> <sup>16</sup> No hablarás contra tu prójimo falso testimonio.  
+
+**Efesios 4:2**
+
+> <sup>2</sup> Con toda humildad y mansedumbre, con paciencia soportando los unos á los otros en amor;  
+
+**Colosenses 3:14**
+
+> <sup>14</sup> Y sobre todas estas cosas vestíos de caridad, la cual es el vínculo de la perfección.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1911,6 +2161,22 @@ Respuesta: Diciendo la verdad sobre los demás
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El último mandamiento: el pecado del corazón»; el docente narra Éxodo 20:17; Deuteronomio 5:21; Romanos 13:9 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Éxodo 20:17**
+
+> <sup>17</sup> No codiciarás la casa de tu prójimo, no codiciarás la mujer de tu prójimo, ni su siervo, ni su criada, ni su buey, ni su asno, ni cosa alguna de tu prójimo.  
+
+**Deuteronomio 5:21**
+
+> <sup>21</sup> No codiciarás la mujer de tu prójimo, ni desearás la casa de tu prójimo, ni su tierra, ni su siervo, ni su sierva, ni su buey, ni su asno, ni ninguna cosa que sea de tu prójimo.  
+
+**Romanos 13:9**
+
+> <sup>9</sup> Porque: No adulterarás; no matarás; no hurtarás; no dirás falso testimonio; no codiciarás; y si hay algún otro mandamiento, en esta sentencia se comprende sumariamente: Amarás á tu prójimo como á ti mismo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -2115,6 +2381,27 @@ Respuesta: Primero el ansia dentro; luego podría venir la acción
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El Espíritu Santo ayuda a obedecer»; el docente narra Romanos 8:14; Hechos 5:32; 1 Juan 3:24; Gálatas 5:22-23 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Romanos 8:14**
+
+> <sup>14</sup> Porque todos los que son guiados por el Espíritu de Dios, los tales son hijos de Dios.  
+
+**Hechos 5:32**
+
+> <sup>32</sup> Y nosotros somos testigos suyos de estas cosas, y también el Espíritu Santo, el cual ha dado Dios á los que le obedecen.  
+
+**1 Juan 3:24**
+
+> <sup>24</sup> Y el que guarda sus mandamientos, está en él, y él en él. Y en esto sabemos que él permanece en nosotros, por el Espíritu que nos ha dado.  
+
+**Gálatas 5:22-23**
+
+> <sup>22</sup> Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,  
+> <sup>23</sup> Mansedumbre, templanza: contra tales cosas no hay ley.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -2318,6 +2605,34 @@ Respuesta: Según esta tradición, el Espíritu Santo ayuda a obedecer
 | Cierre | 10 min | Ticket: responde «¿Qué actitudes alejaron de la promesa y qué consejo reciben los hijos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Los rebeldes que no alcanzan las promesas»; el docente narra Éxodo 23:20-22; Salmo 78:5-8; Deuteronomio 31:27; Hebreos 3:16-19 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Éxodo 23:20-22**
+
+> <sup>20</sup> He aquí yo envío el Angel delante de ti para que te guarde en el camino, y te introduzca en el lugar que yo he preparado.  
+> <sup>21</sup> Guárdate delante de él, y oye su voz; no le seas rebelde; porque él no perdonará vuestra rebelión: porque mi nombre está en él.  
+> <sup>22</sup> Pero si en verdad oyeres su voz, é hicieres todo lo que yo te dijere, seré enemigo á tus enemigos, y afligiré á los que te afligieren.  
+
+**Salmo 78:5-8**
+
+> <sup>5</sup> El estableció testimonio en Jacob, y pusó ley en Israel; la cual mandó á nuestros padres que la notificasen á sus hijos;  
+> <sup>6</sup> Para que lo sepa la generación venidera, y los hijos que nacerán; y los que se levantarán, lo cuenten á sus hijos;  
+> <sup>7</sup> A fin de que pongan en Dios su confianza, y no se olviden de las obras de Dios, y guarden sus mandamientos:  
+> <sup>8</sup> Y no sean como sus padres, generación contumaz y rebelde; generación que no apercibió su corazón, ni fué fiel para con Dios su espíritu.  
+
+**Deuteronomio 31:27**
+
+> <sup>27</sup> Porque yo conozco tu rebelión, y tu cerviz dura: he aquí que aun viviendo yo hoy con vosotros, sois rebeldes á Jehová; y ¿cuánto más después que yo fuere muerto?  
+
+**Hebreos 3:16-19**
+
+> <sup>16</sup> Porque algunos de los que habían salido de Egipto con Moisés, habiendo oído, provocaron, aunque no todos.  
+> <sup>17</sup> Mas ¿con cuáles estuvo enojado cuarenta años? ¿No fué con los que pecaron, cuyos cuerpos cayeron en el desierto?  
+> <sup>18</sup> ¿Y á quiénes juró que no entrarían en su reposo, sino á aquellos que no obedecieron?  
+> <sup>19</sup> Y vemos que no pudieron entrar á causa de incredulidad.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

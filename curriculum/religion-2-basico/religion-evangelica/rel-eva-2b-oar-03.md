@@ -43,9 +43,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,36 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Cuáles son los grandes momentos de la vida de Abraham?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Panorama de la historia de Abraham»; el docente narra Génesis 11:27-32; Génesis 12:1-3; Génesis 21:1-3; Génesis 25:7-8 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 11:27-32**
+
+> <sup>27</sup> Estas son las generaciones de Thare: Thare engendró á Abram, y á Nachôr, y á Harán; y Harán engendró á Lot.  
+> <sup>28</sup> Y murió Harán antes que su padre Thare en la tierra de su naturaleza, en Ur de los Caldeos.  
+> <sup>29</sup> Y tomaron Abram y Nachôr para sí mujeres: el nombre de la mujer de Abram fué Sarai, y el nombre de la mujer de Nachôr, Milca, hija de Harán, padre de Milca y de Isca.  
+> <sup>30</sup> Mas Sarai fué estéril, y no tenía hijo.  
+> <sup>31</sup> Y tomó Thare á Abram su hijo, y á Lot hijo de Harán, hijo de su hijo, y á Sarai su nuera, mujer de Abram su hijo: y salió con ellos de Ur de los Caldeos, para ir á la tierra de Canaán: y vinieron hasta Harán, y asentaron allí.  
+> <sup>32</sup> Y fueron los días de Thare doscientos y cinco años; y murió Thare en Harán.  
+
+**Génesis 12:1-3**
+
+> <sup>1</sup> EMPERO Jehová había dicho á Abram: Vete de tu tierra y de tu parentela, y de la casa de tu padre, á la tierra que te mostraré;  
+> <sup>2</sup> Y haré de ti una nación grande, y bendecirte he, y engrandeceré tu nombre, y serás bendición:  
+> <sup>3</sup> Y bendeciré á los que te bendijeren, y á los que te maldijeren maldeciré: y serán benditas en ti todas las familias de la tierra.  
+
+**Génesis 21:1-3**
+
+> <sup>1</sup> Y VISITÓ Jehová á Sara, como había dicho, é hizo Jehová con Sara como había hablado.  
+> <sup>2</sup> Y concibió y parió Sara á Abraham un hijo en su vejez, en el tiempo que Dios le había dicho.  
+> <sup>3</sup> Y llamó Abraham el nombre de su hijo que le nació, que le parió Sara, Isaac.  
+
+**Génesis 25:7-8**
+
+> <sup>7</sup> Y estos fueron los días de vida que vivió Abraham: ciento setenta y cinco años.  
+> <sup>8</sup> Y exhaló el espíritu, y murió Abraham en buena vejez, anciano y lleno de días, y fué unido á su pueblo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -273,6 +303,18 @@ Respuesta: No, es la misma persona
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Abram avanza hacia la tierra»; el docente narra Génesis 12:1-5 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 12:1-5**
+
+> <sup>1</sup> EMPERO Jehová había dicho á Abram: Vete de tu tierra y de tu parentela, y de la casa de tu padre, á la tierra que te mostraré;  
+> <sup>2</sup> Y haré de ti una nación grande, y bendecirte he, y engrandeceré tu nombre, y serás bendición:  
+> <sup>3</sup> Y bendeciré á los que te bendijeren, y á los que te maldijeren maldeciré: y serán benditas en ti todas las familias de la tierra.  
+> <sup>4</sup> Y fuése Abram, como Jehová le dijo; y fué con él Lot: y era Abram de edad de setenta y cinco años cuando salió de Harán.  
+> <sup>5</sup> Y tomó Abram á Sarai su mujer, y á Lot hijo de su hermano, y toda su hacienda que habían ganado, y las almas que habían adquirido en Harán, y salieron para ir á tierra de Canaán; y á tierra de Canaán llegaron.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y papel usado para tarjetas o dibujos.
@@ -476,6 +518,15 @@ Respuesta: Salida en Harán y llegada en Canaán
 | Cierre | 10 min | Ticket: responde «¿Qué prometió Dios a Abram en estos versículos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Las promesas del pacto»; el docente narra Génesis 12:2-3 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 12:2-3**
+
+> <sup>2</sup> Y haré de ti una nación grande, y bendecirte he, y engrandeceré tu nombre, y serás bendición:  
+> <sup>3</sup> Y bendeciré á los que te bendijeren, y á los que te maldijeren maldeciré: y serán benditas en ti todas las familias de la tierra.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -681,6 +732,24 @@ Respuesta: No, alcanza a todas las familias de la tierra
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Abram en Egipto»; el docente narra Génesis 12:10-20 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 12:10-20**
+
+> <sup>10</sup> Y hubo hambre en la tierra, y descendió Abram á Egipto para peregrinar allá; porque era grande el hambre en la tierra.  
+> <sup>11</sup> Y aconteció que cuando estaba para entrar en Egipto, dijo á Sarai su mujer: He aquí, ahora conozco que eres mujer hermosa de vista;  
+> <sup>12</sup> Y será que cuando te habrán visto los Egipcios, dirán: Su mujer es: y me matarán á mí, y á ti te reservarán la vida.  
+> <sup>13</sup> Ahora pues, di que eres mi hermana, para que yo haya bien por causa tuya, y viva mi alma por amor de ti.  
+> <sup>14</sup> Y aconteció que, como entró Abram en Egipto, los Egipcios vieron la mujer que era hermosa en gran manera.  
+> <sup>15</sup> Viéronla también los príncipes de Faraón, y se la alabaron; y fué llevada la mujer á casa de Faraón:  
+> <sup>16</sup> E hizo bien á Abram por causa de ella; y tuvo ovejas, y vacas, y asnos, y siervos, y criadas, y asnas y camellos.  
+> <sup>17</sup> Mas Jehová hirió á Faraón y á su casa con grandes plagas, por causa de Sarai mujer de Abram.  
+> <sup>18</sup> Entonces Faraón llamó á Abram, y le dijo: ¿Qué es esto que has hecho conmigo? ¿Por qué no me declaraste que era tu mujer?  
+> <sup>19</sup> ¿Por qué dijiste: Es mi hermana? poniéndome en ocasión de tomarla para mí por mujer? Ahora pues, he aquí tu mujer, tómala y vete.  
+> <sup>20</sup> Entonces Faraón dió orden á sus gentes acerca de Abram; y le acompañaron, y á su mujer con todo lo que tenía.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y papel usado para tarjetas o dibujos.
@@ -884,6 +953,31 @@ Respuesta: Decir la verdad y pedir ayuda a un adulto de confianza
 | Cierre | 10 min | Ticket: responde «¿Cómo resolvió Abram el problema con Lot?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La generosidad: Abram y Lot se separan»; el docente narra Génesis 13:1-18 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 13:1-18**
+
+> <sup>1</sup> SUBIÓ, pues, Abram de Egipto hacia el Mediodía, él, y su mujer, con todo lo que tenía, y con él Lot.  
+> <sup>2</sup> Y Abram era riquísimo en ganado, en plata y oro.  
+> <sup>3</sup> Y volvió por sus jornadas de la parte del Mediodía hacia Bethel, hasta el lugar donde había estado antes su tienda entre Bethel y Hai;  
+> <sup>4</sup> Al lugar del altar que había hecho allí antes: é invocó allí Abram el nombre de Jehová.  
+> <sup>5</sup> Y asimismo Lot, que andaba con Abram, tenía ovejas, y vacas, y tiendas.  
+> <sup>6</sup> Y la tierra no podía darles para que habitasen juntos: porque su hacienda era mucha, y no podían morar en un mismo lugar.  
+> <sup>7</sup> Y hubo contienda entre los pastores del ganado de Abram y los pastores del ganado de Lot: y el Cananeo y el Pherezeo habitaban entonces en la tierra.  
+> <sup>8</sup> Entonces Abram dijo á Lot: No haya ahora altercado entre mí y ti, entre mis pastores y los tuyos, porque somos hermanos.  
+> <sup>9</sup> ¿No está toda la tierra delante de ti? Yo te ruego que te apartes de mí. Si fueres á la mano izquierda, yo iré á la derecha: y si tú á la derecha, yo iré á la izquierda.  
+> <sup>10</sup> Y alzó Lot sus ojos, y vió toda la llanura del Jordán, que toda ella era de riego, antes que destruyese Jehová á Sodoma y á Gomorra, como el huerto de Jehová, como la tierra de Egipto entrando en Zoar.  
+> <sup>11</sup> Entonces Lot escogió para sí toda la llanura del Jordán: y partióse Lot de Oriente, y apartáronse el uno del otro.  
+> <sup>12</sup> Abram asentó en la tierra de Canaán, y Lot asentó en las ciudades de la llanura, y fué poniendo sus tiendas hasta Sodoma.  
+> <sup>13</sup> Mas los hombres de Sodoma eran malos y pecadores para con Jehová en gran manera.  
+> <sup>14</sup> Y Jehová dijo á Abram, después que Lot se apartó de él: Alza ahora tus ojos, y mira desde el lugar donde estás hacia el Aquilón, y al Mediodía, y al Oriente y al Occidente;  
+> <sup>15</sup> Porque toda la tierra que ves, la daré á ti y á tu simiente para siempre.  
+> <sup>16</sup> Y haré tu simiente como el polvo de la tierra: que si alguno podrá contar el polvo de la tierra, también tu simiente será contada.  
+> <sup>17</sup> Levántate, ve por la tierra á lo largo de ella y á su ancho; porque á ti la tengo de dar.  
+> <sup>18</sup> Abram, pues, removiendo su tienda, vino y moró en el alcornocal de Mamre, que es en Hebrón, y edificó allí altar á Jehová.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1089,6 +1183,29 @@ Respuesta: Dejar que la otra persona elija primero
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La valentía: Abram rescata a Lot»; el docente narra Génesis 14:1-16 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 14:1-16**
+
+> <sup>1</sup> Y ACONTECIÓ en los días de Amraphel, rey de Shinar, Arioch, rey de Elazar, Chêdorlaomer, rey de Elá, y Tidal, rey de naciones,  
+> <sup>2</sup> Que éstos hicieron guerra contra Bera, rey de Sodoma, y contra Birsha, rey de Gomorra, y contra Shinab, rey de Adma, y contra Shemeber, rey de Zeboim, y contra el rey de Bela, la cual es Zoar.  
+> <sup>3</sup> Todos estos se juntaron en el valle de Siddim, que es el mar salado.  
+> <sup>4</sup> Doce años habían servido á Chêdorlaomer, y al décimotercio año se rebelaron.  
+> <sup>5</sup> Y en el año décimocuarto vino Chêdorlaomer, y los reyes que estaban de su parte, y derrotaron á los Raphaitas en Ashteroth-carnaim, á los Zuzitas en Ham, y á los Emitas en Shave-Kiriataim.  
+> <sup>6</sup> Y á los Horeos en el monte de Seir, hasta la llanura de Parán, que está junto al desierto.  
+> <sup>7</sup> Y volvieron, y vinieron á Emmisphat, que es Cades, y devastaron todas las haciendas de los Amalecitas, y también al Amorrheo, que habitaba en Hazezón-tamar.  
+> <sup>8</sup> Y salió el rey de Sodoma, y el rey de Gomorra, y el rey de Adma, y el rey de Zeboim, y el rey de Bela, que es Zoar, y ordenaron contra ellos batalla en el valle de Siddim;  
+> <sup>9</sup> Es á saber, contra Chêdorlaomer, rey de Elam, y Tidal, rey de naciones, y Amraphel, rey de Shinar, y Arioch, rey de Elasar; cuatro reyes contra cinco.  
+> <sup>10</sup> Y el valle de Siddim estaba lleno de pozos de betún: y huyeron el rey de Sodoma y el de Gomorra, y cayeron allí; y los demás huyeron al monte.  
+> <sup>11</sup> Y tomaron toda la riqueza de Sodoma y de Gomorra, y todas sus vituallas, y se fueron.  
+> <sup>12</sup> Tomaron también á Lot, hijo del hermano de Abram, que moraba en Sodoma, y su hacienda, y se fueron.  
+> <sup>13</sup> Y vino uno de los que escaparon, y denunciólo á Abram el Hebreo, que habitaba en el valle de Mamre Amorrheo, hermano de Eschôl y hermano de Aner, los cuales estaban confederados con Abram.  
+> <sup>14</sup> Y oyó Abram que su hermano estaba prisionero, y armó sus criados, los criados de su casa, trescientos dieciocho, y siguiólos hasta Dan.  
+> <sup>15</sup> Y derramóse sobre ellos de noche él y sus siervos, é hiriólos, y fuélos siguiendo hasta Hobah, que está á la izquierda de Damasco.  
+> <sup>16</sup> Y recobró todos los bienes, y también á Lot su hermano y su hacienda, y también las mujeres y gente.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y papel usado para tarjetas o dibujos.
@@ -1292,6 +1409,18 @@ Respuesta: Avisa a un adulto sin acercarse al perro
 | Cierre | 10 min | Ticket: responde «¿Cómo se mostró la fe de Abram?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Abram, un hombre de fe»; el docente narra Génesis 15:6; Hebreos 11:8 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 15:6**
+
+> <sup>6</sup> Y creyó á Jehová, y contóselo por justicia.  
+
+**Hebreos 11:8**
+
+> <sup>8</sup> Por la fe Abraham, siendo llamado, obedeció para salir al lugar que había de recibir por heredad; y salió sin saber dónde iba.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1497,6 +1626,23 @@ Respuesta: No; se aleja y avisa a un adulto de confianza
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Melquisedec, un rey que bendice»; el docente narra Génesis 14:17-20; Hebreos 7:1-3 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 14:17-20**
+
+> <sup>17</sup> Y salió el rey de Sodoma á recibirlo, cuando volvía de la derrota de Chêdorlaomer y de los reyes que con él estaban, al valle de Shave, que es el valle del Rey.  
+> <sup>18</sup> Entonces Melchîsedec, rey de Salem, sacó pan y vino; el cual era sacerdote del Dios alto;  
+> <sup>19</sup> Y bendíjole, y dijo: Bendito sea Abram del Dios alto, poseedor de los cielos y de la tierra;  
+> <sup>20</sup> Y bendito sea el Dios alto, que entregó tus enemigos en tu mano. Y dióle Abram los diezmos de todo.  
+
+**Hebreos 7:1-3**
+
+> <sup>1</sup> PORQUE este Melchîsedec, rey de Salem, sacerdote del Dios Altísimo, el cual salió á recibir á Abraham que volvía de la derrota de los reyes, y le bendijo,  
+> <sup>2</sup> Al cual asimismo dió Abraham los diezmos de todo, primeramente él se interpreta Rey de justicia; y luego también Rey de Salem, que es, Rey de paz;  
+> <sup>3</sup> Sin padre, sin madre, sin linaje; que ni tiene principio de días, ni fin de vida, mas hecho semejante al Hijo de Dios, permanece sacerdote para siempre.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y papel usado para tarjetas o dibujos.
@@ -1701,6 +1847,19 @@ Respuesta: Un saco
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Como las estrellas del cielo»; el docente narra Génesis 15:1-6 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 15:1-6**
+
+> <sup>1</sup> DESPUÉS de estas cosas fué la palabra de Jehová á Abram en visión, diciendo: No temas, Abram; yo soy tu escudo, y tu galardón sobremanera grande.  
+> <sup>2</sup> Y respondió Abram: Señor Jehová ¿qué me has de dar, siendo así que ando sin hijo, y el mayordomo de mi casa es ese Damasceno Eliezer?  
+> <sup>3</sup> Dijo más Abram: Mira que no me has dado prole, y he aquí que es mi heredero uno nacido en mi casa.  
+> <sup>4</sup> Y luego la palabra de Jehová fué á él diciendo: No te heredará éste, sino el que saldrá de tus entrañas será el que te herede.  
+> <sup>5</sup> Y sacóle fuera, y dijo: Mira ahora á los cielos, y cuenta las estrellas, si las puedes contar. Y le dijo: Así será tu simiente.  
+> <sup>6</sup> Y creyó á Jehová, y contóselo por justicia.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y papel usado para tarjetas o dibujos.
@@ -1904,6 +2063,26 @@ Respuesta: Que no tenía hijos que heredaran
 | Cierre | 10 min | Ticket: responde «¿Qué nombres cambió Dios y qué anunció con ello?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Nombres nuevos»; el docente narra Génesis 17:1-8; Génesis 17:15-16 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 17:1-8**
+
+> <sup>1</sup> Y SIENDO Abram de edad de noventa y nueve años, aparecióle Jehová, y le dijo: Yo soy el Dios Todopoderoso; anda delante de mí, y sé perfecto.  
+> <sup>2</sup> Y pondré mi pacto entre mí y ti, y multiplicarte he mucho en gran manera.  
+> <sup>3</sup> Entonces Abram cayó sobre su rostro, y Dios habló con él diciendo:  
+> <sup>4</sup> Yo, he aquí mi pacto contigo: Serás padre de muchedumbre de gentes:  
+> <sup>5</sup> Y no se llamará más tu nombre Abram, sino que será tu nombre Abraham, porque te he puesto por padre de muchedumbre de gentes.  
+> <sup>6</sup> Y multiplicarte he mucho en gran manera, y te pondré en gentes, y reyes saldrán de ti.  
+> <sup>7</sup> Y estableceré mi pacto entre mí y ti, y tu simiente después de ti en sus generaciones, por alianza perpetua, para serte á ti por Dios, y á tu simiente después de ti.  
+> <sup>8</sup> Y te daré á ti, y á tu simiente después de ti, la tierra de tus peregrinaciones, toda la tierra de Canaán en heredad perpetua; y seré el Dios de ellos.  
+
+**Génesis 17:15-16**
+
+> <sup>15</sup> Dijo también Dios á Abraham: A Sarai tu mujer no la llamarás Sarai, mas Sara será su nombre.  
+> <sup>16</sup> Y bendecirla he, y también te daré de ella hijo; sí, la bendeciré, y vendrá á ser madre de naciones; reyes de pueblos serán de ella.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

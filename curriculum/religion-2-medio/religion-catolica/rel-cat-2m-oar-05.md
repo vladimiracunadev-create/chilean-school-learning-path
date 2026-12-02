@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,22 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué diferencia una pregunta existencial de una pregunta que se resuelve con un dato?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Gaudium et spes 10; Salmo 8 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Salmo 8**
+
+> <sup>1</sup> Al Músico principal: sobre Gittith: Salmo de David. OH Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra, que has puesto tu gloria sobre los cielos!  
+> <sup>2</sup> De la boca de los chiquitos y de los que maman, fundaste la fortaleza, á causa de tus enemigos, para hacer cesar al enemigo, y al que se venga.  
+> <sup>3</sup> Cuando veo tus cielos, obra de tus dedos, la luna y las estrellas que tú formaste:  
+> <sup>4</sup> Digo: ¿Qué es el hombre, para que tengas de él memoria, y el hijo del hombre, que lo visites?  
+> <sup>5</sup> Pues le has hecho poco menor que los ángeles, y coronástelo de gloria y de lustre.  
+> <sup>6</sup> Hicístelo enseñorear de las obras de tus manos; todo lo pusiste debajo de sus pies:  
+> <sup>7</sup> Ovejas, y bueyes, todo ello; y asimismo las bestias del campo;  
+> <sup>8</sup> Las aves de los cielos, y los peces de la mar; todo cuanto pasa por los senderos de la mar.  
+> <sup>9</sup> Oh Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra!  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -268,6 +284,26 @@ Respuesta: La pregunta nace al contemplar el cielo; la respuesta afirma, desde l
 | Cierre | 10 min | Ticket: responde «¿Qué aporta un texto que se atreve a dudar y preguntar?» apoyándose en una idea de la fuente. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Eclesiastés 1,2-3; Eclesiastés 3,1-8 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Eclesiastés 1:2-3**
+
+> <sup>2</sup> Vanidad de vanidades, dijo el Predicador; vanidad de vanidades, todo vanidad.  
+> <sup>3</sup> ¿Qué provecho tiene el hombre de todo su trabajo con que se afana debajo del sol?  
+
+**Eclesiastés 3:1-8**
+
+> <sup>1</sup> PARA todas las cosas hay sazón, y todo lo que se quiere debajo del cielo, tiene su tiempo:  
+> <sup>2</sup> Tiempo de nacer, y tiempo de morir; tiempo de plantar, y tiempo de arrancar lo plantado;  
+> <sup>3</sup> Tiempo de matar, y tiempo de curar; tiempo de destruir, y tiempo de edificar;  
+> <sup>4</sup> Tiempo de llorar, y tiempo de reir; tiempo de endechar, y tiempo de bailar;  
+> <sup>5</sup> Tiempo de esparcir las piedras, y tiempo de allegar las piedras; tiempo de abrazar, y tiempo de alejarse de abrazar;  
+> <sup>6</sup> Tiempo de agenciar, y tiempo de perder; tiempo de guardar, y tiempo de arrojar;  
+> <sup>7</sup> Tiempo de romper, y tiempo de coser; tiempo de callar, y tiempo de hablar;  
+> <sup>8</sup> Tiempo de amar, y tiempo de aborrecer; tiempo de guerra, y tiempo de paz.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -475,6 +511,18 @@ Respuesta: Que las etapas cambian y piden distintas acciones, sin que el texto i
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Juan 14,26; Juan 16,13 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 14:26**
+
+> <sup>26</sup> Mas el Consolador, el Espíritu Santo, al cual el Padre enviará en mi nombre, él os enseñará todas las cosas, y os recordará todas las cosas que os he dicho.  
+
+**Juan 16:13**
+
+> <sup>13</sup> Pero cuando viniere aquel Espíritu de verdad, él os guiará á toda verdad; porque no hablará de sí mismo, sino que hablará todo lo que oyere, y os hará saber las cosas que han de venir.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Hoja o cuaderno y lápiz. Todo lo necesario está escrito en la clase; no hace falta comprar materiales ni usar internet. Los casos y personajes son ficticios.
@@ -679,6 +727,30 @@ Respuesta: En la tradición católica se enseña, a partir de Juan 14,26 y 16,13
 | Cierre | 10 min | Ticket: nombra el criterio principal de «Un hombre que busca y Nicodemo» y una acción concreta que lo cumple. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Marcos 10,17-22; Juan 3,1-8 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Marcos 10:17-22**
+
+> <sup>17</sup> Y saliendo él para ir su camino, vino uno corriendo, é hincando la rodilla delante de él, le preguntó: Maestro bueno, ¿qué haré para poseer la vida eterna?  
+> <sup>18</sup> Y Jesús le dijo: ¿Por qué me dices bueno? Ninguno hay bueno, sino sólo uno, Dios.  
+> <sup>19</sup> Los mandamientos sabes: No adulteres: No mates: No hurtes: No digas falso testimonio: No defraudes: Honra á tu padre y á tu madre.  
+> <sup>20</sup> El entonces respondiendo, le dijo: Maestro, todo esto he guardado desde mi mocedad.  
+> <sup>21</sup> Entonces Jesús mirándole, amóle, y díjole: Una cosa te falta: ve, vende todo lo que tienes, y da á los pobres, y tendrás tesoro en el cielo; y ven, sígueme, tomando tu cruz.  
+> <sup>22</sup> Mas él, entristecido por esta palabra, se fué triste, porque tenía muchas posesiones.  
+
+**Juan 3:1-8**
+
+> <sup>1</sup> Y HABÍA un hombre de los Fariseos que se llamaba Nicodemo, príncipe de los Judíos.  
+> <sup>2</sup> Este vino á Jesús de noche, y díjole: Rabbí, sabemos que has venido de Dios por maestro; porque nadie puede hacer estas señales que tú haces, si no fuere Dios con él.  
+> <sup>3</sup> Respondió Jesús, y díjole: De cierto, de cierto te digo, que el que no naciere otra vez, no puede ver el reino de Dios.  
+> <sup>4</sup> Dícele Nicodemo: ¿Cómo puede el hombre nacer siendo viejo? ¿puede entrar otra vez en el vientre de su madre, y nacer?  
+> <sup>5</sup> Respondió Jesús: De cierto, de cierto te digo, que el que no naciere de agua y del Espíritu, no puede entrar en el reino de Dios.  
+> <sup>6</sup> Lo que es nacido de la carne, carne es; y lo que es nacido del Espíritu, espíritu es.  
+> <sup>7</sup> No te maravilles de que te dije: Os es necesario nacer otra vez.  
+> <sup>8</sup> El viento de donde quiere sopla, y oyes su sonido; mas ni sabes de dónde viene, ni á dónde vaya: así es todo aquel que es nacido del Espíritu.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1089,6 +1161,25 @@ Respuesta: Una versión justa dice que Sócrates propone revisar la propia vida 
 | Cierre | 10 min | Ticket: explica una idea de «Cierre: un mapa de preguntas y misión» con su fuente y marca cómo la domina (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Gaudium et spes 10; Eclesiastés 3,1-8; Juan 14,26 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Eclesiastés 3:1-8**
+
+> <sup>1</sup> PARA todas las cosas hay sazón, y todo lo que se quiere debajo del cielo, tiene su tiempo:  
+> <sup>2</sup> Tiempo de nacer, y tiempo de morir; tiempo de plantar, y tiempo de arrancar lo plantado;  
+> <sup>3</sup> Tiempo de matar, y tiempo de curar; tiempo de destruir, y tiempo de edificar;  
+> <sup>4</sup> Tiempo de llorar, y tiempo de reir; tiempo de endechar, y tiempo de bailar;  
+> <sup>5</sup> Tiempo de esparcir las piedras, y tiempo de allegar las piedras; tiempo de abrazar, y tiempo de alejarse de abrazar;  
+> <sup>6</sup> Tiempo de agenciar, y tiempo de perder; tiempo de guardar, y tiempo de arrojar;  
+> <sup>7</sup> Tiempo de romper, y tiempo de coser; tiempo de callar, y tiempo de hablar;  
+> <sup>8</sup> Tiempo de amar, y tiempo de aborrecer; tiempo de guerra, y tiempo de paz.  
+
+**Juan 14:26**
+
+> <sup>26</sup> Mas el Consolador, el Espíritu Santo, al cual el Padre enviará en mi nombre, él os enseñará todas las cosas, y os recordará todas las cosas que os he dicho.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

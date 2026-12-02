@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,14 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Por qué la acción de Julián va más allá de lo inmediato?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Acciones que van más allá del momento»; el docente narra Eclesiastés 3,11 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Eclesiastés 3:11**
+
+> <sup>11</sup> Todo lo hizo hermoso en su tiempo: y aun el mundo dió en su corazón, de tal manera que no alcance el hombre la obra de Dios desde el principio hasta el cabo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -268,6 +276,28 @@ Respuesta: El que corre para apoyar a su equipo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El relato: Jesús y Nicodemo»; el docente narra Juan 3,1-15 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 3:1-15**
+
+> <sup>1</sup> Y HABÍA un hombre de los Fariseos que se llamaba Nicodemo, príncipe de los Judíos.  
+> <sup>2</sup> Este vino á Jesús de noche, y díjole: Rabbí, sabemos que has venido de Dios por maestro; porque nadie puede hacer estas señales que tú haces, si no fuere Dios con él.  
+> <sup>3</sup> Respondió Jesús, y díjole: De cierto, de cierto te digo, que el que no naciere otra vez, no puede ver el reino de Dios.  
+> <sup>4</sup> Dícele Nicodemo: ¿Cómo puede el hombre nacer siendo viejo? ¿puede entrar otra vez en el vientre de su madre, y nacer?  
+> <sup>5</sup> Respondió Jesús: De cierto, de cierto te digo, que el que no naciere de agua y del Espíritu, no puede entrar en el reino de Dios.  
+> <sup>6</sup> Lo que es nacido de la carne, carne es; y lo que es nacido del Espíritu, espíritu es.  
+> <sup>7</sup> No te maravilles de que te dije: Os es necesario nacer otra vez.  
+> <sup>8</sup> El viento de donde quiere sopla, y oyes su sonido; mas ni sabes de dónde viene, ni á dónde vaya: así es todo aquel que es nacido del Espíritu.  
+> <sup>9</sup> Respondió Nicodemo, y díjole: ¿Cómo puede esto hacerse?  
+> <sup>10</sup> Respondió Jesús, y díjole: ¿Tú eres el maestro de Israel, y no sabes esto?  
+> <sup>11</sup> De cierto, de cierto te digo, que lo que sabemos hablamos, y lo que hemos visto, testificamos; y no recibís nuestro testimonio.  
+> <sup>12</sup> Si os he dicho cosas terrenas, y no creéis, ¿cómo creeréis si os dijere las celestiales?  
+> <sup>13</sup> Y nadie subió al cielo, sino el que descendió del cielo, el Hijo del hombre, que está en el cielo.  
+> <sup>14</sup> Y como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del hombre sea levantado;  
+> <sup>15</sup> Para que todo aquel que en él creyere, no se pierda, sino que tenga vida eterna.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Para algún esquema, una hoja en blanco. No necesitas comprar nada.
@@ -471,6 +501,14 @@ Respuesta: Se notan, aunque no se controla de dónde vienen ni adónde van
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Trascendencia, inmanencia, espiritualidad y religiosidad». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Trascendencia, inmanencia, espiritualidad y religiosidad»; el docente narra 2 Corintios 4,18 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**2 Corintios 4:18**
+
+> <sup>18</sup> No mirando nosotros á las cosas que se ven, sino á las que no se ven: porque las cosas que se ven son temporales, mas las que no se ven son eternas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -676,6 +714,21 @@ Respuesta: Muestra espiritualidad, no necesariamente religiosidad
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Amar a Dios y a las personas en una misma vida»; el docente narra 1 Juan 4,20-21; Mateo 22,37-39 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Juan 4:20-21**
+
+> <sup>20</sup> Si alguno dice, Yo amo á Dios, y aborrece á su hermano, es mentiroso. Porque el que no ama á su hermano al cual ha visto, ¿cómo puede amar á Dios á quien no ha visto?  
+> <sup>21</sup> Y nosotros tenemos este mandamiento de él: Que el que ama á Dios, ame también á su hermano.  
+
+**Mateo 22:37-39**
+
+> <sup>37</sup> Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.  
+> <sup>38</sup> Este es el primero y el grande mandamiento.  
+> <sup>39</sup> Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Para algún esquema, una hoja en blanco. No necesitas comprar nada.
@@ -880,6 +933,15 @@ Respuesta: Lleva a una acción de inclusión lo que expresa en la fe
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Dar razones sin respuestas fáciles»; el docente narra 1 Pedro 3,15-16 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Pedro 3:15-16**
+
+> <sup>15</sup> Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:  
+> <sup>16</sup> Teniendo buena conciencia, para que en lo que murmuran de vosotros como de malhechores, sean confundidos los que blasfeman vuestra buena conversación en Cristo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Para algún esquema, una hoja en blanco. No necesitas comprar nada.
@@ -1083,6 +1145,33 @@ Respuesta: Dar su razón con respeto y sin atacar
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos la dimensión trascendente» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos la dimensión trascendente»; el docente narra Juan 3,1-15; 1 Juan 4,20-21 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 3:1-15**
+
+> <sup>1</sup> Y HABÍA un hombre de los Fariseos que se llamaba Nicodemo, príncipe de los Judíos.  
+> <sup>2</sup> Este vino á Jesús de noche, y díjole: Rabbí, sabemos que has venido de Dios por maestro; porque nadie puede hacer estas señales que tú haces, si no fuere Dios con él.  
+> <sup>3</sup> Respondió Jesús, y díjole: De cierto, de cierto te digo, que el que no naciere otra vez, no puede ver el reino de Dios.  
+> <sup>4</sup> Dícele Nicodemo: ¿Cómo puede el hombre nacer siendo viejo? ¿puede entrar otra vez en el vientre de su madre, y nacer?  
+> <sup>5</sup> Respondió Jesús: De cierto, de cierto te digo, que el que no naciere de agua y del Espíritu, no puede entrar en el reino de Dios.  
+> <sup>6</sup> Lo que es nacido de la carne, carne es; y lo que es nacido del Espíritu, espíritu es.  
+> <sup>7</sup> No te maravilles de que te dije: Os es necesario nacer otra vez.  
+> <sup>8</sup> El viento de donde quiere sopla, y oyes su sonido; mas ni sabes de dónde viene, ni á dónde vaya: así es todo aquel que es nacido del Espíritu.  
+> <sup>9</sup> Respondió Nicodemo, y díjole: ¿Cómo puede esto hacerse?  
+> <sup>10</sup> Respondió Jesús, y díjole: ¿Tú eres el maestro de Israel, y no sabes esto?  
+> <sup>11</sup> De cierto, de cierto te digo, que lo que sabemos hablamos, y lo que hemos visto, testificamos; y no recibís nuestro testimonio.  
+> <sup>12</sup> Si os he dicho cosas terrenas, y no creéis, ¿cómo creeréis si os dijere las celestiales?  
+> <sup>13</sup> Y nadie subió al cielo, sino el que descendió del cielo, el Hijo del hombre, que está en el cielo.  
+> <sup>14</sup> Y como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del hombre sea levantado;  
+> <sup>15</sup> Para que todo aquel que en él creyere, no se pierda, sino que tenga vida eterna.  
+
+**1 Juan 4:20-21**
+
+> <sup>20</sup> Si alguno dice, Yo amo á Dios, y aborrece á su hermano, es mentiroso. Porque el que no ama á su hermano al cual ha visto, ¿cómo puede amar á Dios á quien no ha visto?  
+> <sup>21</sup> Y nosotros tenemos este mandamiento de él: Que el que ama á Dios, ame también á su hermano.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -64,6 +64,14 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Qué quiere comunicar Julia sobre su equipo con cada dibujo?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Símbolos que dicen quiénes somos»; el docente narra Génesis 41,42 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 41:42**
+
+> <sup>42</sup> Entonces Faraón quitó su anillo de su mano, y púsolo en la mano de José, é hízole vestir de ropas de lino finísimo, y puso un collar de oro en su cuello;  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -268,6 +276,20 @@ Respuesta: Mirando el anillo, la ropa de lino y el collar de oro
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Los primeros símbolos cristianos: la cruz y el pez»; el docente narra 1 Corintios 1,18; Marcos 1,16-18 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**1 Corintios 1:18**
+
+> <sup>18</sup> Porque la palabra de la cruz es locura á los que se pierden; mas á los que se salvan, es á saber, á nosotros, es potencia de Dios.  
+
+**Marcos 1:16-18**
+
+> <sup>16</sup> Y pasando junto á la mar de Galilea, vió á Simón, y á Andrés su hermano, que echaban la red en la mar; porque eran pescadores.  
+> <sup>17</sup> Y les dijo Jesús: Venid en pos de mí, y haré que seáis pescadores de hombres.  
+> <sup>18</sup> Y luego, dejadas sus redes, le siguieron.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -470,6 +492,16 @@ Respuesta: Sus letras resumían su fe en Jesús como Cristo, Hijo de Dios y Salv
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Símbolos religiosos en el barrio y en el país». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Símbolos religiosos en el barrio y en el país»; el docente narra Mateo 5,14-16 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 5:14-16**
+
+> <sup>14</sup> Vosotros sois la luz del mundo: una ciudad asentada sobre un monte no se puede esconder.  
+> <sup>15</sup> Ni se enciende una lámpara y se pone debajo de un almud, mas sobre el candelero, y alumbra á todos los que están en casa.  
+> <sup>16</sup> Así alumbre vuestra luz delante de los hombres, para que vean vuestras obras buenas, y glorifiquen á vuestro Padre que está en los cielos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -674,6 +706,29 @@ Respuesta: Es una buena obra visible, como la luz que Jesús describe
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Fiestas religiosas chilenas y su mensaje»; el docente narra Salmo 149,3; 2 Samuel 6,14-15 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmo 149**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> Aleluya. CANTAD á Jehová canción nueva: su alabanza sea en la congregación de los santos.  
+> <sup>2</sup> Alégrese Israel en su Hacedor: los hijos de Sión se gocen en su Rey.  
+> <sup>3</sup> Alaben su nombre con corro: con adufe y arpa á él canten.  
+> <sup>4</sup> Porque Jehová toma contentamiento con su pueblo: hermoseará á los humildes con salud.  
+> <sup>5</sup> Gozarse han los píos con gloria: cantarán sobre sus camas.  
+> <sup>6</sup> Ensalzamientos de Dios modularán en sus gargantas, y espadas de dos filos habrá en sus manos;  
+> <sup>7</sup> Para hacer venganza de las gentes, y castigo en los pueblos;  
+> <sup>8</sup> Para aprisionar sus reyes en grillos, y sus nobles con cadenas de hierro;  
+> <sup>9</sup> Para ejecutar en ellos el juicio escrito: gloria será esta para todos sus santos. Aleluya.  
+
+**2 Samuel 6:14-15**
+
+> <sup>14</sup> Y David saltaba con toda su fuerza delante de Jehová; y tenía vestido David un ephod de lino.  
+> <sup>15</sup> Así David y toda la casa de Israel llevaban el arca de Jehová con júbilo y sonido de trompeta.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -877,6 +932,16 @@ Respuesta: En ambos, la danza expresa fe y alabanza
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El amor comunicado con arte»; el docente narra Marcos 12,29-31 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Marcos 12:29-31**
+
+> <sup>29</sup> Y Jesús le respondió: El primer mandamiento de todos es: Oye, Israel, el Señor nuestro Dios, el Señor uno es.  
+> <sup>30</sup> Amarás pues al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente, y de todas tus fuerzas; este es el principal mandamiento.  
+> <sup>31</sup> Y el segundo es semejante á él: Amarás á tu prójimo como á ti mismo. No hay otro mandamiento mayor que éstos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -1079,6 +1144,18 @@ Respuesta: Con una escena donde un personaje ayuda a otro a llevar cajas
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos los símbolos religiosos» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos los símbolos religiosos»; el docente narra 1 Corintios 1,18; Mateo 7,12 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Corintios 1:18**
+
+> <sup>18</sup> Porque la palabra de la cruz es locura á los que se pierden; mas á los que se salvan, es á saber, á nosotros, es potencia de Dios.  
+
+**Mateo 7:12**
+
+> <sup>12</sup> Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

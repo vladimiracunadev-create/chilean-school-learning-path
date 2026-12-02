@@ -42,9 +42,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,6 +67,29 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué oficio tenía cada hermano y qué presentó cada uno?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La historia de Caín y Abel»; el docente narra Génesis 4:1-16 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 4:1-16**
+
+> <sup>1</sup> Y CONOCIÓ Adam á su mujer Eva, la cual concibió y parió á Caín, y dijo: Adquirido he varón por Jehová.  
+> <sup>2</sup> Y después parió á su hermano Abel. Y fué Abel pastor de ovejas, y Caín fué labrador de la tierra.  
+> <sup>3</sup> Y aconteció andando el tiempo, que Caín trajo del fruto de la tierra una ofrenda á Jehová.  
+> <sup>4</sup> Y Abel trajo también de los primogénitos de sus ovejas, y de su grosura. Y miró Jehová con agrado á Abel y á su ofrenda;  
+> <sup>5</sup> Mas no miró propicio á Caín y á la ofrenda suya. Y ensañóse Caín en gran manera, y decayó su semblante.  
+> <sup>6</sup> Entonces Jehová dijo á Caín: ¿Por qué te has ensañado, y por qué se ha inmutado tu rostro?  
+> <sup>7</sup> Si bien hicieres, ¿no serás ensalzado? y si no hicieres bien, el pecado está á la puerta: con todo esto, á ti será su deseo, y tú te enseñorearás de él.  
+> <sup>8</sup> Y habló Caín á su hermano Abel: y aconteció que estando ellos en el campo, Caín se levantó contra su hermano Abel, y le mató.  
+> <sup>9</sup> Y Jehová dijo á Caín: ¿Dónde está Abel tu hermano? Y él respondió: No sé; ¿soy yo guarda de mi hermano?  
+> <sup>10</sup> Y él le dijo: ¿Qué has hecho? La voz de la sangre de tu hermano clama á mí desde la tierra.  
+> <sup>11</sup> Ahora pues, maldito seas tú de la tierra que abrió su boca para recibir la sangre de tu hermano de tu mano:  
+> <sup>12</sup> Cuando labrares la tierra, no te volverá á dar su fuerza: errante y extranjero serás en la tierra.  
+> <sup>13</sup> Y dijo Caín á Jehová: Grande es mi iniquidad para ser perdonada.  
+> <sup>14</sup> He aquí me echas hoy de la faz de la tierra, y de tu presencia me esconderé; y seré errante y extranjero en la tierra; y sucederá que cualquiera que me hallare, me matará.  
+> <sup>15</sup> Y respondióle Jehová: Cierto que cualquiera que matare á Caín, siete veces será castigado. Entonces Jehová puso señal en Caín, para que no lo hiriese cualquiera que le hallara.  
+> <sup>16</sup> Y salió Caín de delante de Jehová, y habitó en tierra de Nod, al oriente de Edén.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -272,6 +295,18 @@ Respuesta: Primero las ofrendas
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La actitud de los dos hermanos»; el docente narra Génesis 4:3-7 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 4:3-7**
+
+> <sup>3</sup> Y aconteció andando el tiempo, que Caín trajo del fruto de la tierra una ofrenda á Jehová.  
+> <sup>4</sup> Y Abel trajo también de los primogénitos de sus ovejas, y de su grosura. Y miró Jehová con agrado á Abel y á su ofrenda;  
+> <sup>5</sup> Mas no miró propicio á Caín y á la ofrenda suya. Y ensañóse Caín en gran manera, y decayó su semblante.  
+> <sup>6</sup> Entonces Jehová dijo á Caín: ¿Por qué te has ensañado, y por qué se ha inmutado tu rostro?  
+> <sup>7</sup> Si bien hicieres, ¿no serás ensalzado? y si no hicieres bien, el pecado está á la puerta: con todo esto, á ti será su deseo, y tú te enseñorearás de él.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y hojas usadas. No necesitas comprar nada.
@@ -475,6 +510,18 @@ Respuesta: La que pide cuidar lo que se hace con el enojo
 | Cierre | 10 min | Ticket: responde «¿Qué cuidados de Dios cuentan estos dos versículos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Dios cubre al ser humano con su provisión»; el docente narra Génesis 3:21; Génesis 4:15 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 3:21**
+
+> <sup>21</sup> Y Jehová Dios hizo al hombre y á su mujer túnicas de pieles, y vistiólos.  
+
+**Génesis 4:15**
+
+> <sup>15</sup> Y respondióle Jehová: Cierto que cualquiera que matare á Caín, siete veces será castigado. Entonces Jehová puso señal en Caín, para que no lo hiriese cualquiera que le hallara.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -680,6 +727,25 @@ Respuesta: No, era una protección
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La religiosidad egoísta de Caín y la fe de Abel»; el docente narra Génesis 4:3-5; Hebreos 11:4; 1 Juan 3:11-12 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 4:3-5**
+
+> <sup>3</sup> Y aconteció andando el tiempo, que Caín trajo del fruto de la tierra una ofrenda á Jehová.  
+> <sup>4</sup> Y Abel trajo también de los primogénitos de sus ovejas, y de su grosura. Y miró Jehová con agrado á Abel y á su ofrenda;  
+> <sup>5</sup> Mas no miró propicio á Caín y á la ofrenda suya. Y ensañóse Caín en gran manera, y decayó su semblante.  
+
+**Hebreos 11:4**
+
+> <sup>4</sup> Por la fe Abel ofreció á Dios mayor sacrificio que Caín, por la cual alcanzó testimonio de que era justo, dando Dios testimonio á sus presentes; y difunto, aun habla por ella.  
+
+**1 Juan 3:11-12**
+
+> <sup>11</sup> Porque este es el mensaje que habéis oído desde el principio: Que nos amemos unos á otros.  
+> <sup>12</sup> No como Caín, que era del maligno, y mató á su hermano. ¿Y por qué causa le mató? Porque sus obras eran malas, y las de su hermano justas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y hojas usadas. No necesitas comprar nada.
@@ -884,6 +950,18 @@ Respuesta: La primera carta de Juan
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Abel, un ejemplo de fe»; el docente narra Hebreos 11:4; Génesis 4:4 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hebreos 11:4**
+
+> <sup>4</sup> Por la fe Abel ofreció á Dios mayor sacrificio que Caín, por la cual alcanzó testimonio de que era justo, dando Dios testimonio á sus presentes; y difunto, aun habla por ella.  
+
+**Génesis 4:4**
+
+> <sup>4</sup> Y Abel trajo también de los primogénitos de sus ovejas, y de su grosura. Y miró Jehová con agrado á Abel y á su ofrenda;  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz, lápices de colores y hojas usadas. No necesitas comprar nada.
@@ -1087,6 +1165,21 @@ Respuesta: Su ejemplo de fe todavía se recuerda y enseña
 | Cierre | 10 min | Ticket: responde «¿Cómo se muestra el amor al prójimo y cómo se nota el egoísmo?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Amar a Dios y al prójimo»; el docente narra Mateo 22:37-39; 1 Juan 4:20-21 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 22:37-39**
+
+> <sup>37</sup> Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.  
+> <sup>38</sup> Este es el primero y el grande mandamiento.  
+> <sup>39</sup> Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.  
+
+**1 Juan 4:20-21**
+
+> <sup>20</sup> Si alguno dice, Yo amo á Dios, y aborrece á su hermano, es mentiroso. Porque el que no ama á su hermano al cual ha visto, ¿cómo puede amar á Dios á quien no ha visto?  
+> <sup>21</sup> Y nosotros tenemos este mandamiento de él: Que el que ama á Dios, ame también á su hermano.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

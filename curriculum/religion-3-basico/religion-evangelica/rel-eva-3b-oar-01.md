@@ -42,9 +42,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,6 +67,61 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Quiénes formaban la familia de Isaac y cómo actuó él ante el conflicto de los pozos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La historia de Isaac y su familia»; el docente narra Génesis 25:19-28; Génesis 26:1-6; Génesis 26:12-31; Génesis 35:27-29 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 25:19-28**
+
+> <sup>19</sup> Y estas son las generaciones de Isaac, hijo de Abraham. Abraham engendró á Isaac:  
+> <sup>20</sup> Y era Isaac de cuarenta años cuando tomó por mujer á Rebeca, hija de Bethuel Arameo de Padan-aram, hermana de Labán Arameo.  
+> <sup>21</sup> Y oró Isaac á Jehová por su mujer, que era estéril; y aceptólo Jehová, y concibió Rebeca su mujer.  
+> <sup>22</sup> Y los hijos se combatían dentro de ella; y dijo: Si es así ¿para qué vivo yo? Y fué á consultar á Jehová.  
+> <sup>23</sup> Y respondióle Jehová: Dos gentes hay en tu seno, y dos pueblos serán divididos desde tus entrañas: y el un pueblo será más fuerte que el otro pueblo, y el mayor servirá al menor.  
+> <sup>24</sup> Y como se cumplieron sus días para parir, he aquí mellizos en su vientre.  
+> <sup>25</sup> Y salió el primero rubio, y todo él velludo como una pelliza; y llamaron su nombre Esaú.  
+> <sup>26</sup> Y después salió su hermano, trabada su mano al calcañar de Esaú: y fué llamado su nombre Jacob. Y era Isaac de edad de sesenta años cuando ella los parió.  
+> <sup>27</sup> Y crecieron los niños, y Esaú fué diestro en la caza, hombre del campo: Jacob empero era varón quieto, que habitaba en tiendas.  
+> <sup>28</sup> Y amó Isaac á Esaú, porque comía de su caza; mas Rebeca amaba á Jacob.  
+
+**Génesis 26:1-6**
+
+> <sup>1</sup> Y HUBO hambre en la tierra, además de la primera hambre que fué en los días de Abraham: y fuése Isaac á Abimelech rey de los Filisteos, en Gerar.  
+> <sup>2</sup> Y apareciósele Jehová, y díjole: No desciendas á Egipto: habita en la tierra que yo te diré;  
+> <sup>3</sup> Habita en esta tierra, y seré contigo, y te bendeciré; porque á ti y á tu simiente daré todas estas tierras, y confirmaré el juramento que juré á Abraham tu padre:  
+> <sup>4</sup> Y multiplicaré tu simiente como las estrellas del cielo, y daré á tu simiente todas estas tierras; y todas las gentes de la tierra serán benditas en tu simiente:  
+> <sup>5</sup> Por cuanto oyó Abraham mi voz, y guardó mi precepto, mis mandamientos, mis estatutos y mis leyes.  
+> <sup>6</sup> Habitó, pues, Isaac en Gerar.  
+
+**Génesis 26:12-31**
+
+> <sup>12</sup> Y sembró Isaac en aquella tierra, y halló aquel año ciento por uno: y bendíjole Jehová.  
+> <sup>13</sup> Y el varón se engrandeció, y fué adelantando y engrandeciéndose, hasta hacerse muy poderoso:  
+> <sup>14</sup> Y tuvo hato de ovejas, y hato de vacas, y grande apero; y los Filisteos le tuvieron envidia.  
+> <sup>15</sup> Y todos los pozos que habían abierto los criados de Abraham su padre en sus días, los Filisteos los habían cegado y llenado de tierra.  
+> <sup>16</sup> Y dijo Abimelech á Isaac: Apártate de nosotros, porque mucho más poderoso que nosotros te has hecho.  
+> <sup>17</sup> E Isaac se fué de allí; y asentó sus tiendas en el valle de Gerar, y habitó allí.  
+> <sup>18</sup> Y volvió á abrir Isaac los pozos de agua que habían abierto en los días de Abraham su padre, y que los Filisteos habían cegado, muerto Abraham; y llamólos por los nombres que su padre los había llamado.  
+> <sup>19</sup> Y los siervos de Isaac cavaron en el valle, y hallaron allí un pozo de aguas vivas.  
+> <sup>20</sup> Y los pastores de Gerar riñeron con los pastores de Isaac, diciendo: El agua es nuestra: por eso llamó el nombre del pozo Esek, porque habían altercado con él.  
+> <sup>21</sup> Y abrieron otro pozo, y también riñeron sobre él: y llamó su nombre Sitnah.  
+> <sup>22</sup> Y apartóse de allí, y abrió otro pozo, y no riñeron sobre él: y llamó su nombre Rehoboth, y dijo: Porque ahora nos ha hecho ensanchar Jehová, y fructificaremos en la tierra.  
+> <sup>23</sup> Y de allí subió á Beer-seba.  
+> <sup>24</sup> Y apareciósele Jehová aquella noche, y dijo: Yo soy el Dios de Abraham tu padre; no temas, que yo soy contigo, y yo te bendeciré, y multiplicaré tu simiente por amor de Abraham mi siervo.  
+> <sup>25</sup> Y edificó allí un altar, é invocó el nombre de Jehová, y tendió allí su tienda: y abrieron allí los siervos de Isaac un pozo.  
+> <sup>26</sup> Y Abimelech vino á él desde Gerar, y Ahuzzath, amigo suyo, y Phicol, capitán de su ejército.  
+> <sup>27</sup> Y díjoles Isaac: ¿Por qué venís á mí, pues que me habéis aborrecido, y me echasteis de entre vosotros?  
+> <sup>28</sup> Y ellos respondieron: Hemos visto que Jehová es contigo; y dijimos: Haya ahora juramento entre nosotros, entre nosotros y ti, y haremos alianza contigo:  
+> <sup>29</sup> Que no nos hagas mal, como nosotros no te hemos tocado, y como solamente te hemos hecho bien, y te enviamos en paz: tú ahora, bendito de Jehová.  
+> <sup>30</sup> Entonces él les hizo banquete, y comieron y bebieron.  
+> <sup>31</sup> Y se levantaron de madrugada, y juraron el uno al otro; é Isaac los despidió, y ellos se partieron de él en paz.  
+
+**Génesis 35:27-29**
+
+> <sup>27</sup> Y vino Jacob á Isaac su padre á Mamre, á la ciudad de Arba, que es Hebrón, donde habitaron Abraham é Isaac.  
+> <sup>28</sup> Y fueron los días de Isaac ciento ochenta años.  
+> <sup>29</sup> Y exhaló Isaac el espíritu, y murió, y fué recogido á sus pueblos, viejo y harto de días; y sepultáronlo Esaú y Jacob sus hijos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -272,6 +327,27 @@ Respuesta: Porque sin ellos faltaba el agua
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La misericordia de Dios»; el docente narra Deuteronomio 5:10; Salmo 25:6; Salmo 31:7; Génesis 32:9-10 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Deuteronomio 5:10**
+
+> <sup>10</sup> Y que hago misericordia á millares á los que me aman, y guardan mis mandamientos.  
+
+**Salmo 25:6**
+
+> <sup>6</sup> Acuérdate, oh Jehová, de tus conmiseraciones y de tus misericordias, que son perpetuas.  
+
+**Salmo 31:7**
+
+> <sup>7</sup> Me gozaré y alegraré en tu misericordia; porque has visto mi aflicción; has conocido mi alma en las angustias.  
+
+**Génesis 32:9-10**
+
+> <sup>9</sup> Y dijo Jacob: Dios de mi padre Abraham, y Dios de mi padre Isaac, Jehová, que me dijiste: Vuélvete á tu tierra y á tu parentela, y yo te haré bien;  
+> <sup>10</sup> Menor soy que todas las misericordias, y que toda la verdad que has usado para con tu siervo; que con mi bordón pasé este Jordán, y ahora estoy sobre dos cuadrillas.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -475,6 +551,54 @@ Respuesta: En el Salmo 25
 | Cierre | 10 min | Ticket: responde «¿Qué cambió entre la huida de Jacob y el abrazo de los hermanos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Dios trata con el carácter de Jacob y Esaú»; el docente narra Génesis 27:35-36; Génesis 27:41-45; Génesis 32:3-12; Génesis 33:1-11; Génesis 35:29 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 27:35-36**
+
+> <sup>35</sup> Y él dijo: Vino tu hermano con engaño, y tomó tu bendición.  
+> <sup>36</sup> Y él respondió: Bien llamaron su nombre Jacob, que ya me ha engañado dos veces; alzóse con mi primogenitura, y he aquí ahora ha tomado mi bendición. Y dijo: ¿No has guardado bendición para mí?  
+
+**Génesis 27:41-45**
+
+> <sup>41</sup> Y aborreció Esaú á Jacob por la bendición con que le había bendecido, y dijo en su corazón: Llegarán los días del luto de mi padre, y yo mataré á Jacob mi hermano.  
+> <sup>42</sup> Y fueron dichas á Rebeca las palabras de Esaú su hijo mayor: y ella envió y llamó á Jacob su hijo menor, y díjole: He aquí, Esaú tu hermano se consuela acerca de ti con la idea de matarte.  
+> <sup>43</sup> Ahora pues, hijo mío, obedece á mi voz; levántate, y húyete á Labán mi hermano, á Harán;  
+> <sup>44</sup> Y mora con él algunos días, hasta que el enojo de tu hermano se mitigue;  
+> <sup>45</sup> Hasta que se aplaque la ira de tu hermano contra ti, y se olvide de lo que le has hecho: yo enviaré entonces, y te traeré de allá: ¿por qué seré privada de vosotros ambos en un día?  
+
+**Génesis 32:3-12**
+
+> <sup>3</sup> Y envió Jacob mensajeros delante de sí á Esaú su hermano, á la tierra de Seir, campo de Edom.  
+> <sup>4</sup> Y mandóles diciendo: Así diréis á mi señor Esaú: Así dice tu siervo Jacob: Con Labán he morado, y detenídome hasta ahora;  
+> <sup>5</sup> Y tengo vacas, y asnos, y ovejas, y siervos y siervas; y envío á decirlo á mi señor, por hallar gracia en tus ojos.  
+> <sup>6</sup> Y los mensajeros volvieron á Jacob, diciendo: Vinimos á tu hermano Esaú, y él también viene á recibirte, y cuatrocientos hombres con él.  
+> <sup>7</sup> Entonces Jacob tuvo gran temor, y angustióse; y partió el pueblo que tenía consigo, y las ovejas y las vacas y los camellos, en dos cuadrillas;  
+> <sup>8</sup> Y dijo: Si viniere Esaú á la una cuadrilla y la hiriere, la otra cuadrilla escapará.  
+> <sup>9</sup> Y dijo Jacob: Dios de mi padre Abraham, y Dios de mi padre Isaac, Jehová, que me dijiste: Vuélvete á tu tierra y á tu parentela, y yo te haré bien;  
+> <sup>10</sup> Menor soy que todas las misericordias, y que toda la verdad que has usado para con tu siervo; que con mi bordón pasé este Jordán, y ahora estoy sobre dos cuadrillas.  
+> <sup>11</sup> Líbrame ahora de la mano de mi hermano, de la mano de Esaú, porque le temo; no venga quizá, y me hiera la madre con los hijos.  
+> <sup>12</sup> Y tú has dicho: Yo te haré bien, y pondré tu simiente como la arena del mar, que no se puede contar por la multitud.  
+
+**Génesis 33:1-11**
+
+> <sup>1</sup> Y ALZANDO Jacob sus ojos miró, y he aquí venía Esaú, y los cuatrocientos hombres con él: entonces repartió él los niños entre Lea y Rachêl y las dos siervas.  
+> <sup>2</sup> Y puso las siervas y sus niños delante; luego á Lea y á sus niños; y á Rachêl y á José los postreros.  
+> <sup>3</sup> Y él pasó delante de ellos, é inclinóse á tierra siete veces, hasta que llegó á su hermano.  
+> <sup>4</sup> Y Esaú corrió á su encuentro, y abrazóle, y echóse sobre su cuello, y le besó; y lloraron.  
+> <sup>5</sup> Y alzó sus ojos, y vió las mujeres y los niños, y dijo: ¿Qué te tocan éstos? Y él respondió: Son los niños que Dios ha dado á tu siervo.  
+> <sup>6</sup> Y se llegaron las siervas, ellas y sus niños, é inclináronse.  
+> <sup>7</sup> Y llegóse Lea con sus niños, é inclináronse: y después llegó José y Rachêl, y también se inclinaron.  
+> <sup>8</sup> Y él dijo: ¿Qué te propones con todas estas cuadrillas que he encontrado? Y él respondió: El hallar gracia en los ojos de mi señor.  
+> <sup>9</sup> Y dijo Esaú: Harto tengo yo, hermano mío: sea para ti lo que es tuyo.  
+> <sup>10</sup> Y dijo Jacob: No, yo te ruego, si he hallado ahora gracia en tus ojos, toma mi presente de mi mano, pues que así he visto tu rostro, como si hubiera visto el rostro de Dios; y hazme placer.  
+> <sup>11</sup> Toma, te ruego, mi dádiva que te es traída; porque Dios me ha hecho merced, y todo lo que hay aquí es mío. Y porfió con él, y tomóla.  
+
+**Génesis 35:29**
+
+> <sup>29</sup> Y exhaló Isaac el espíritu, y murió, y fué recogido á sus pueblos, viejo y harto de días; y sepultáronlo Esaú y Jacob sus hijos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -680,6 +804,47 @@ Respuesta: Se inclinó siete veces ante su hermano
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jacob aprende bajo la disciplina de Dios»; el docente narra Génesis 27:41-45; Génesis 29:15-28; Génesis 31:38-42; Hebreos 12:11 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 27:41-45**
+
+> <sup>41</sup> Y aborreció Esaú á Jacob por la bendición con que le había bendecido, y dijo en su corazón: Llegarán los días del luto de mi padre, y yo mataré á Jacob mi hermano.  
+> <sup>42</sup> Y fueron dichas á Rebeca las palabras de Esaú su hijo mayor: y ella envió y llamó á Jacob su hijo menor, y díjole: He aquí, Esaú tu hermano se consuela acerca de ti con la idea de matarte.  
+> <sup>43</sup> Ahora pues, hijo mío, obedece á mi voz; levántate, y húyete á Labán mi hermano, á Harán;  
+> <sup>44</sup> Y mora con él algunos días, hasta que el enojo de tu hermano se mitigue;  
+> <sup>45</sup> Hasta que se aplaque la ira de tu hermano contra ti, y se olvide de lo que le has hecho: yo enviaré entonces, y te traeré de allá: ¿por qué seré privada de vosotros ambos en un día?  
+
+**Génesis 29:15-28**
+
+> <sup>15</sup> Entonces dijo Labán á Jacob: ¿Por ser tú mi hermano, me has de servir de balde? declárame qué será tu salario.  
+> <sup>16</sup> Y Labán tenía dos hijas: el nombre de la mayor era Lea, y el nombre de la menor, Rachêl.  
+> <sup>17</sup> Y los ojos de Lea eran tiernos, pero Rachêl era de lindo semblante y de hermoso parecer.  
+> <sup>18</sup> Y Jacob amó á Rachêl, y dijo: Yo te serviré siete años por Rachêl tu hija menor.  
+> <sup>19</sup> Y Labán respondió: Mejor es que te la dé á ti, que no que la dé á otro hombre: estáte conmigo.  
+> <sup>20</sup> Así sirvió Jacob por Rachêl siete años: y pareciéronle como pocos días, porque la amaba.  
+> <sup>21</sup> Y dijo Jacob á Labán: Dame mi mujer, porque mi tiempo es cumplido, para que cohabite con ella.  
+> <sup>22</sup> Entonces Labán juntó á todos los varones de aquel lugar, é hizo banquete.  
+> <sup>23</sup> Y sucedió que á la noche tomó á Lea su hija, y se la trajo: y él entró á ella.  
+> <sup>24</sup> Y dió Labán su sierva Zilpa á su hija Lea por criada.  
+> <sup>25</sup> Y venida la mañana, he aquí que era Lea: y él dijo á Labán: ¿Qué es esto que me has hecho? ¿no te he servido por Rachêl? ¿por qué, pues, me has engañado?  
+> <sup>26</sup> Y Labán respondió: No se hace así en nuestro lugar, que se dé la menor antes de la mayor.  
+> <sup>27</sup> Cumple la semana de ésta, y se te dará también la otra, por el servicio que hicieres conmigo otros siete años.  
+> <sup>28</sup> E hizo Jacob así, y cumplió la semana de aquélla: y él le dió á Rachêl su hija por mujer.  
+
+**Génesis 31:38-42**
+
+> <sup>38</sup> Estos veinte años he estado contigo: tus ovejas y tus cabras nunca abortaron, ni yo comí carnero de tus ovejas.  
+> <sup>39</sup> Nunca te traje lo arrebatado por las fieras; yo pagaba el daño; lo hurtado así de día como de noche, de mi mano lo requerías.  
+> <sup>40</sup> De día me consumía el calor, y de noche la helada, y el sueño se huía de mis ojos.  
+> <sup>41</sup> Así he estado veinte años en tu casa: catorce años te serví por tus dos hijas, y seis años por tu ganado; y has mudado mi salario diez veces.  
+> <sup>42</sup> Si el Dios de mi padre, el Dios de Abraham, y el temor de Isaac, no fuera conmigo, de cierto me enviarías ahora vacío: vió Dios mi aflicción y el trabajo de mis manos, y reprendióte anoche.  
+
+**Hebreos 12:11**
+
+> <sup>11</sup> Es verdad que ningún castigo al presente parece ser causa de gozo, sino de tristeza; mas después da fruto apacible de justicia á los que en él son ejercitados.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -883,6 +1048,52 @@ Respuesta: Catorce años
 | Cierre | 10 min | Ticket: responde «¿Qué bendiciones recibió Jacob y qué hizo con ellas?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Dios concede bendiciones a Jacob»; el docente narra Génesis 28:10-15; Génesis 32:24-30; Génesis 35:9-12; Génesis 48:11-16; Deuteronomio 28:3-6 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 28:10-15**
+
+> <sup>10</sup> Y salió Jacob de Beer-seba, y fué á Harán;  
+> <sup>11</sup> Y encontró con un lugar, y durmió allí, porque ya el sol se había puesto: y tomó de las piedras de aquel paraje y puso á su cabecera, y acostóse en aquel lugar.  
+> <sup>12</sup> Y soñó, y he aquí una escala que estaba apoyada en tierra, y su cabeza tocaba en el cielo: y he aquí ángeles de Dios que subían y descendían por ella.  
+> <sup>13</sup> Y he aquí, Jehová estaba en lo alto de ella, el cual dijo: Yo soy Jehová, el Dios de Abraham tu padre, y el Dios de Isaac: la tierra en que estás acostado te la daré á ti y á tu simiente.  
+> <sup>14</sup> Y será tu simiente como el polvo de la tierra, y te extenderás al occidente, y al oriente, y al aquilón, y al mediodía; y todas las familias de la tierra serán benditas en ti y en tu simiente.  
+> <sup>15</sup> Y he aquí, yo soy contigo, y te guardaré por donde quiera que fueres, y te volveré á esta tierra; porque no te dejaré hasta tanto que haya hecho lo que te he dicho.  
+
+**Génesis 32:24-30**
+
+> <sup>24</sup> Y quedóse Jacob solo, y luchó con él un varón hasta que rayaba el alba.  
+> <sup>25</sup> Y como vió que no podía con él, tocó en el sitio del encaje de su muslo, y descoyuntóse el muslo de Jacob mientras con él luchaba.  
+> <sup>26</sup> Y dijo: Déjame, que raya el alba. Y él dijo: No te dejaré, si no me bendices.  
+> <sup>27</sup> Y él le dijo: ¿Cuál es tu nombre? Y él respondió: Jacob.  
+> <sup>28</sup> Y él dijo: No se dirá más tu nombre Jacob, sino Israel: porque has peleado con Dios y con los hombres, y has vencido.  
+> <sup>29</sup> Entonces Jacob le preguntó, y dijo: Declárame ahora tu nombre. Y él respondió: ¿Por qué preguntas por mi nombre? Y bendíjolo allí.  
+> <sup>30</sup> Y llamó Jacob el nombre de aquel lugar, Peniel: porque vi á Dios cara á cara, y fué librada mi alma.  
+
+**Génesis 35:9-12**
+
+> <sup>9</sup> Y aparecióse otra vez Dios á Jacob, cuando se había vuelto de Padan-aram, y bendíjole.  
+> <sup>10</sup> Y díjole Dios: Tu nombre es Jacob; no se llamará más tu nombre Jacob, sino Israel será tu nombre: y llamó su nombre Israel.  
+> <sup>11</sup> Y díjole Dios: Yo soy el Dios Omnipotente: crece y multiplícate; una nación y conjunto de naciones procederá de ti, y reyes saldrán de tus lomos:  
+> <sup>12</sup> Y la tierra que yo he dado á Abraham y á Isaac, la daré á ti: y á tu simiente después de ti daré la tierra.  
+
+**Génesis 48:11-16**
+
+> <sup>11</sup> Y dijo Israel á José: No pensaba yo ver tu rostro, y he aquí Dios me ha hecho ver también tu simiente.  
+> <sup>12</sup> Entonces José los sacó de entre sus rodillas, é inclinóse á tierra.  
+> <sup>13</sup> Y tomólos José á ambos, Ephraim á su diestra, á la siniestra de Israel; y á Manasés á su izquierda, á la derecha de Israel; é hízoles llegar á él.  
+> <sup>14</sup> Entonces Israel extendió su diestra, y púsola sobre la cabeza de Ephraim, que era el menor, y su siniestra sobre la cabeza de Manasés, colocando así sus manos adrede, aunque Manasés era el primogénito.  
+> <sup>15</sup> Y bendijo á José, y dijo: El Dios en cuya presencia anduvieron mis padres Abraham é Isaac, el Dios que me mantiene desde que yo soy hasta este día,  
+> <sup>16</sup> El Angel que me liberta de todo mal, bendiga á estos mozos: y mi nombre sea llamado en ellos, y el nombre de mis padres Abraham é Isaac: y multipliquen en gran manera en medio de la tierra.  
+
+**Deuteronomio 28:3-6**
+
+> <sup>3</sup> Bendito serás tú en la ciudad, y bendito tú en el campo.  
+> <sup>4</sup> Bendito el fruto de tu vientre, y el fruto de tu bestia, la cría de tus vacas, y los rebaños de tus ovejas.  
+> <sup>5</sup> Bendito tu canastillo y tus sobras.  
+> <sup>6</sup> Bendito serás en tu entrar, y bendito en tu salir.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

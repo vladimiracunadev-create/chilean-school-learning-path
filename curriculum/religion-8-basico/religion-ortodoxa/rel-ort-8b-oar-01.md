@@ -43,9 +43,9 @@
 - [Programa de Religión Ortodoxa (texto del decreto en LeyChile, BCN)](https://www.bcn.cl/leychile/navegar?idNorma=130833)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,27 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué regiones nombran los evangelios y quién gobernaba?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Palestina en tiempos de Jesús»; el docente narra Lucas 2:1-2; Lucas 3:1-2; Juan 4:3-6 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 2:1-2**
+
+> <sup>1</sup> Y ACONTECIÓ en aquellos días que salió edicto de parte de Augusto César, que toda la tierra fuese empadronada.  
+> <sup>2</sup> Este empadronamiento primero fué hecho siendo Cirenio gobernador de la Siria.  
+
+**Lucas 3:1-2**
+
+> <sup>1</sup> Y EN el año quince del imperio de Tiberio César, siendo gobernador de Judea Poncio Pilato, y Herodes tetrarca de Galilea, y su hermano Felipe tetrarca de Iturea y de la provincia de Traconite, y Lisanias tetrarca de Abilinia,  
+> <sup>2</sup> Siendo sumos sacerdotes Anás y Caifás, vino palabra del Señor sobre Juan, hijo de Zacarías, en el desierto.  
+
+**Juan 4:3-6**
+
+> <sup>3</sup> Dejó á Judea, y fuése otra vez á Galilea.  
+> <sup>4</sup> Y era menester que pasase por Samaria.  
+> <sup>5</sup> Vino, pues, á una ciudad de Samaria que se llamaba Sichâr, junto á la heredad que Jacob dió á José su hijo.  
+> <sup>6</sup> Y estaba allí la fuente de Jacob. Pues Jesús, cansado del camino, así se sentó á la fuente. Era como la hora de sexta.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -274,6 +295,38 @@ Respuesta: La autoridad máxima es la reina Sol y la local es Ariel.
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El Verbo y la espera de su llegada»; el docente narra Juan 1:1-14; Lucas 2:25-32 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 1:1-14**
+
+> <sup>1</sup> EN el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios.  
+> <sup>2</sup> Este era en el principio con Dios.  
+> <sup>3</sup> Todas las cosas por él fueron hechas; y sin él nada de lo que es hecho, fué hecho.  
+> <sup>4</sup> En él estaba la vida, y la vida era la luz de los hombres.  
+> <sup>5</sup> Y la luz en las tinieblas resplandece; mas las tinieblas no la comprendieron.  
+> <sup>6</sup> Fué un hombre enviado de Dios, el cual se llamaba Juan.  
+> <sup>7</sup> Este vino por testimonio, para que diese testimonio de la luz, para que todos creyesen por él.  
+> <sup>8</sup> No era él la luz, sino para que diese testimonio de la luz.  
+> <sup>9</sup> Aquél era la luz verdadera, que alumbra á todo hombre que viene á este mundo.  
+> <sup>10</sup> En el mundo estaba, y el mundo fué hecho por él; y el mundo no le conoció.  
+> <sup>11</sup> A lo suyo vino, y los suyos no le recibieron.  
+> <sup>12</sup> Mas á todos los que le recibieron, dióles potestad de ser hechos hijos de Dios, á los que creen en su nombre:  
+> <sup>13</sup> Los cuales no son engendrados de sangre, ni de voluntad de carne, ni de voluntad de varón, mas de Dios.  
+> <sup>14</sup> Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.  
+
+**Lucas 2:25-32**
+
+> <sup>25</sup> Y he aquí, había un hombre en Jerusalem, llamado Simeón, y este hombre, justo y pío, esperaba la consolación de Israel: y el Espíritu Santo era sobre él.  
+> <sup>26</sup> Y había recibido respuesta del Espíritu Santo, que no vería la muerte antes que viese al Cristo del Señor.  
+> <sup>27</sup> Y vino por Espíritu al templo. Y cuando metieron al niño Jesús sus padres en el templo, para hacer por él conforme á la costumbre de la ley,  
+> <sup>28</sup> Entonces él le tomó en sus brazos, y bendijo á Dios, y dijo:  
+> <sup>29</sup> Ahora despides, Señor, á tu siervo, conforme á tu palabra, en paz;  
+> <sup>30</sup> Porque han visto mis ojos tu salvación,  
+> <sup>31</sup> La cual has aparejado en presencia de todos los pueblos;  
+> <sup>32</sup> Luz para ser revelada á los Gentiles, y la gloria de tu pueblo Israel.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -478,6 +531,59 @@ Respuesta: Espera la llegada de su tía y, cuando llega, sonríe.
 | Cierre | 10 min | Ticket: responde «¿Qué anunciaba Juan Bautista y quiénes eran sus padres?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Juan Bautista y las personas que rodearon a Jesús»; el docente narra Lucas 1:5-17; Lucas 1:57-66; Mateo 3:1-17 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 1:5-17**
+
+> <sup>5</sup> HUBO en los días de Herodes, rey de Judea, un sacerdote llamado Zacarías, de la suerte de Abías; y su mujer, de las hijas de Aarón, llamada Elisabet.  
+> <sup>6</sup> Y eran ambos justos delante de Dios, andando sin reprensión en todos los mandamientos y estatutos del Señor.  
+> <sup>7</sup> Y no tenían hijo, porque Elisabet era estéril, y ambos eran avanzados en días.  
+> <sup>8</sup> Y aconteció que ejerciendo Zacarías el sacerdocio delante de Dios por el orden de su vez,  
+> <sup>9</sup> Conforme á la costumbre del sacerdocio, salió en suerte á poner el incienso, entrando en el templo del Señor.  
+> <sup>10</sup> Y toda la multitud del pueblo estaba fuera orando á la hora del incienso.  
+> <sup>11</sup> Y se le apareció el ángel del Señor puesto en pie á la derecha del altar del incienso.  
+> <sup>12</sup> Y se turbó Zacarías viéndo le, y cayó temor sobre él.  
+> <sup>13</sup> Mas el ángel le dijo: Zacarías, no temas; porque tu oración ha sido oída, y tu mujer Elisabet te parirá un hijo, y llamarás su nombre Juan.  
+> <sup>14</sup> Y tendrás gozo y alegría, y muchos se gozarán de su nacimiento.  
+> <sup>15</sup> Porque será grande delante de Dios, y no beberá vino ni sidra; y será lleno del Espíritu Santo, aun desde el seno de su madre.  
+> <sup>16</sup> Y á muchos de los hijos de Israel convertirá al Señor Dios de ellos.  
+> <sup>17</sup> Porque él irá delante de él con el espíritu y virtud de Elías, para convertir los corazones de los padres á los hijos, y los rebeldes á la prudencia de los justos, para aparejar al Señor un pueblo apercibido.  
+
+**Lucas 1:57-66**
+
+> <sup>57</sup> Y á Elisabet se le cumplió el tiempo de parir, y parió un hijo.  
+> <sup>58</sup> Y oyeron los vecinos y los parientes que Dios había hecho con ella grande misericordia, y se alegraron con ella.  
+> <sup>59</sup> Y aconteció, que al octavo día vinieron para circuncidar al niño; y le llamaban del nombre de su padre, Zacarías.  
+> <sup>60</sup> Y respondiendo su madre, dijo: No; sino Juan será llamado.  
+> <sup>61</sup> Y le dijeron: ¿Por qué? nadie hay en tu parentela que se llame de este nombre.  
+> <sup>62</sup> Y hablaron por señas á su padre, cómo le quería llamar.  
+> <sup>63</sup> Y demandando la tablilla, escribió, diciendo: Juan es su nombre. Y todos se maravillaron.  
+> <sup>64</sup> Y luego fué abierta su boca y su lengua, y habló bendiciendo á Dios.  
+> <sup>65</sup> Y fué un temor sobre todos los vecinos de ellos; y en todas las montañas de Judea fueron divulgadas todas estas cosas.  
+> <sup>66</sup> Y todos los que las oían, las conservaban en su corazón, diciendo: ¿Quién será este niño? Y la mano del Señor estaba con él.  
+
+**Mateo 3:1-17**
+
+> <sup>1</sup> Y EN aquellos días vino Juan el Bautista predicando en el desierto de Judea,  
+> <sup>2</sup> Y diciendo: Arrepentíos, que el reino de los cielos se ha acercado.  
+> <sup>3</sup> Porque éste es aquel del cual fué dicho por el profeta Isaías, que dijo: Voz de uno que clama en el desierto: Aparejad el camino del Señor, enderezad sus veredas.  
+> <sup>4</sup> Y tenía Juan su vestido de pelos de camellos, y una cinta de cuero alrededor de sus lomos; y su comida era langostas y miel silvestre.  
+> <sup>5</sup> Entonces salía á él Jerusalem, y toda Judea, y toda la provincia de alrededor del Jordán;  
+> <sup>6</sup> Y eran bautizados de él en el Jordán, confesando sus pecados.  
+> <sup>7</sup> Y viendo él muchos de los Fariseos y de los Saduceos, que venían á su bautismo, decíales: Generación de víboras, ¿quién os ha enseñado á huir de la ira que vendrá?  
+> <sup>8</sup> Haced pues frutos dignos de arrepentimiento,  
+> <sup>9</sup> Y no penséis decir dentro de vosotros: A Abraham tenemos por padre: porque yo os digo, que puede Dios despertar hijos á Abraham aun de estas piedras.  
+> <sup>10</sup> Ahora, ya también la segur está puesta á la raíz de los árboles; y todo árbol que no hace buen fruto, es cortado y echado en el fuego.  
+> <sup>11</sup> Yo á la verdad os bautizo en agua para arrepentimiento; mas el que viene tras mí, más poderoso es que yo; los zapatos del cual yo no soy digno de llevar; él os bautizará en Espíritu Santo y en fuego.  
+> <sup>12</sup> Su aventador en su mano está, y aventará su era: y allegará su trigo en el alfolí, y quemará la paja en fuego que nunca se apagará.  
+> <sup>13</sup> Entonces Jesús vino de Galilea á Juan al Jordán, para ser bautizado de él.  
+> <sup>14</sup> Mas Juan lo resistía mucho, diciendo: Yo he menester ser bautizado de ti, ¿y tú vienes á mí?  
+> <sup>15</sup> Empero respondiendo Jesús le dijo: Deja ahora; porque así nos conviene cumplir toda justicia. Entonces le dejó.  
+> <sup>16</sup> Y Jesús, después que fué bautizado, subió luego del agua; y he aquí los cielos le fueron abiertos, y vió al Espíritu de Dios que descendía como paloma, y venía sobre él.  
+> <sup>17</sup> Y he aquí una voz de los cielos que decía: Este es mi Hijo amado, en el cual tengo contentamiento.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -684,6 +790,44 @@ Respuesta: Lo sostiene el club, no un dato comprobado.
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La muerte y la resurrección según los evangelios»; el docente narra Lucas 23:50-56; Lucas 24:1-12; 1 Corintios 15:3-8 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 23:50-56**
+
+> <sup>50</sup> Y he aquí un varón llamado José, el cual era senador, varón bueno y justo,  
+> <sup>51</sup> (El cual no había consentido en el consejo ni en los hechos de ellos), de Arimatea, ciudad de la Judea, el cual también esperaba el reino de Dios;  
+> <sup>52</sup> Este llegó á Pilato, y pidió el cuerpo de Jesús.  
+> <sup>53</sup> Y quitado, lo envolvió en una sábana, y le puso en un sepulcro abierto en una peña, en el cual ninguno había aún sido puesto.  
+> <sup>54</sup> Y era día de la víspera de la Pascua; y estaba para rayar el sábado.  
+> <sup>55</sup> Y las mujeres que con él habían venido de Galilea, siguieron también y vieron el sepulcro, y cómo fué puesto su cuerpo.  
+> <sup>56</sup> Y vueltas, aparejaron drogas aromáticas y ungüentos; y reposaron el sábado, conforme al mandamiento.  
+
+**Lucas 24:1-12**
+
+> <sup>1</sup> Y EL primer día de la semana, muy de mañana, vinieron al sepulcro, trayendo las drogas aromáticas que habían aparejado, y algunas otras mujeres con ellas.  
+> <sup>2</sup> Y hallaron la piedra revuelta del sepulcro.  
+> <sup>3</sup> Y entrando, no hallaron el cuerpo del Señor Jesús.  
+> <sup>4</sup> Y aconteció, que estando ellas espantadas de esto, he aquí se pararon junto á ellas dos varones con vestiduras resplandecientes;  
+> <sup>5</sup> Y como tuviesen ellas temor, y bajasen el rostro á tierra, les dijeron: ¿Por qué buscáis entre los muertos al que vive?  
+> <sup>6</sup> No está aquí, mas ha resucitado: acordaos de lo que os habló, cuando aun estaba en Galilea,  
+> <sup>7</sup> Diciendo: Es menester que el Hijo del hombre sea entregado en manos de hombres pecadores, y que sea crucificado, y resucite al tercer día.  
+> <sup>8</sup> Entonces ellas se acordaron de sus palabras,  
+> <sup>9</sup> Y volviendo del sepulcro, dieron nuevas de todas estas cosas á los once, y á todos los demás.  
+> <sup>10</sup> Y eran María Magdalena, y Juana, y María madre de Jacobo, y las demás con ellas, las que dijeron estas cosas á los apóstoles.  
+> <sup>11</sup> Mas á ellos les parecían como locura las palabras de ellas, y no las creyeron.  
+> <sup>12</sup> Pero levantándose Pedro, corrió al sepulcro: y como miró dentro, vió solos los lienzos echados; y se fué maravillándose de lo que había sucedido.  
+
+**1 Corintios 15:3-8**
+
+> <sup>3</sup> Porque primeramente os he enseñado lo que asimismo recibí: Que Cristo fué muerto por nuestros pecados, conforme á las Escrituras;  
+> <sup>4</sup> Y que fué sepultado, y que resucitó al tercer día, conforme á las Escrituras;  
+> <sup>5</sup> Y que apareció á Cefas, y después á los doce.  
+> <sup>6</sup> Después apareció á más de quinientos hermanos juntos; de los cuales muchos viven aún, y otros son muertos.  
+> <sup>7</sup> Después apareció á Jacobo; después á todos los apóstoles.  
+> <sup>8</sup> Y el postrero de todos, como á un abortivo, me apareció á mí.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -888,6 +1032,25 @@ Respuesta: Fueron al amanecer del primer día de la semana.
 | Cierre | 10 min | Ticket: responde «¿Qué comparación usa Pablo para hablar de la comunidad?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesucristo presente en la Iglesia»; el docente narra Mateo 28:18-20; 1 Corintios 12:27; Efesios 1:22-23 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 28:18-20**
+
+> <sup>18</sup> Y llegando Jesús, les habló, diciendo: Toda potestad me es dada en el cielo y en la tierra.  
+> <sup>19</sup> Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
+> <sup>20</sup> Enseñándoles que guarden todas las cosas que os he mandado: y he aquí, yo estoy con vosotros todos los días, hasta el fin del mundo. Amén.  
+
+**1 Corintios 12:27**
+
+> <sup>27</sup> Pues vosotros sois el cuerpo de Cristo, y miembros en parte.  
+
+**Efesios 1:22-23**
+
+> <sup>22</sup> Y sometió todas las cosas debajo de sus pies, y diólo por cabeza sobre todas las cosas á la iglesia,  
+> <sup>23</sup> La cual es su cuerpo, la plenitud de Aquel que hinche todas las cosas en todos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

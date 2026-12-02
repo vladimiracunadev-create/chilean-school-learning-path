@@ -43,9 +43,9 @@
 - [Programa de Religión Ortodoxa (texto del decreto en LeyChile, BCN)](https://www.bcn.cl/leychile/navegar?idNorma=130833)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,6 +68,37 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿En qué orden aparecen Abraham, Isaac y Jacob?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Abraham, Isaac y Jacob»; el docente narra Génesis 12:1-7; Génesis 21:1-3; Génesis 25:19-26 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 12:1-7**
+
+> <sup>1</sup> EMPERO Jehová había dicho á Abram: Vete de tu tierra y de tu parentela, y de la casa de tu padre, á la tierra que te mostraré;  
+> <sup>2</sup> Y haré de ti una nación grande, y bendecirte he, y engrandeceré tu nombre, y serás bendición:  
+> <sup>3</sup> Y bendeciré á los que te bendijeren, y á los que te maldijeren maldeciré: y serán benditas en ti todas las familias de la tierra.  
+> <sup>4</sup> Y fuése Abram, como Jehová le dijo; y fué con él Lot: y era Abram de edad de setenta y cinco años cuando salió de Harán.  
+> <sup>5</sup> Y tomó Abram á Sarai su mujer, y á Lot hijo de su hermano, y toda su hacienda que habían ganado, y las almas que habían adquirido en Harán, y salieron para ir á tierra de Canaán; y á tierra de Canaán llegaron.  
+> <sup>6</sup> Y pasó Abram por aquella tierra hasta el lugar de Sichêm, hasta el valle de Moreh: y el Cananeo estaba entonces en la tierra.  
+> <sup>7</sup> Y apareció Jehová á Abram, y le dijo: A tu simiente daré esta tierra. Y edificó allí un altar á Jehová, que le había aparecido.  
+
+**Génesis 21:1-3**
+
+> <sup>1</sup> Y VISITÓ Jehová á Sara, como había dicho, é hizo Jehová con Sara como había hablado.  
+> <sup>2</sup> Y concibió y parió Sara á Abraham un hijo en su vejez, en el tiempo que Dios le había dicho.  
+> <sup>3</sup> Y llamó Abraham el nombre de su hijo que le nació, que le parió Sara, Isaac.  
+
+**Génesis 25:19-26**
+
+> <sup>19</sup> Y estas son las generaciones de Isaac, hijo de Abraham. Abraham engendró á Isaac:  
+> <sup>20</sup> Y era Isaac de cuarenta años cuando tomó por mujer á Rebeca, hija de Bethuel Arameo de Padan-aram, hermana de Labán Arameo.  
+> <sup>21</sup> Y oró Isaac á Jehová por su mujer, que era estéril; y aceptólo Jehová, y concibió Rebeca su mujer.  
+> <sup>22</sup> Y los hijos se combatían dentro de ella; y dijo: Si es así ¿para qué vivo yo? Y fué á consultar á Jehová.  
+> <sup>23</sup> Y respondióle Jehová: Dos gentes hay en tu seno, y dos pueblos serán divididos desde tus entrañas: y el un pueblo será más fuerte que el otro pueblo, y el mayor servirá al menor.  
+> <sup>24</sup> Y como se cumplieron sus días para parir, he aquí mellizos en su vientre.  
+> <sup>25</sup> Y salió el primero rubio, y todo él velludo como una pelliza; y llamaron su nombre Esaú.  
+> <sup>26</sup> Y después salió su hermano, trabada su mano al calcañar de Esaú: y fué llamado su nombre Jacob. Y era Isaac de edad de sesenta años cuando ella los parió.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -273,6 +304,37 @@ Respuesta: Génesis cuenta que Dios prometió a Abraham una descendencia grande
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «José: de la injusticia al perdón»; el docente narra Génesis 37:23-28; Génesis 41:46-49; Génesis 45:1-8 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 37:23-28**
+
+> <sup>23</sup> Y sucedió que, cuando llegó José á sus hermanos, ellos hicieron desnudar á José su ropa, la ropa de colores que tenía sobre sí;  
+> <sup>24</sup> Y tomáronlo, y echáronle en la cisterna; mas la cisterna estaba vacía, no había en ella agua.  
+> <sup>25</sup> Y sentáronse á comer pan: y alzando los ojos miraron, y he aquí una compañía de Ismaelitas que venía de Galaad, y sus camellos traían aromas y bálsamo y mirra, é iban á llevarlo á Egipto.  
+> <sup>26</sup> Entonces Judá dijo á sus hermanos: ¿Qué provecho el que matemos á nuestro hermano y encubramos su muerte?  
+> <sup>27</sup> Venid, y vendámosle á los Ismaelitas, y no sea nuestra mano sobre él; que nuestro hermano es nuestra carne. Y sus hermanos acordaron con él.  
+> <sup>28</sup> Y como pasaban los Midianitas mercaderes, sacaron ellos á José de la cisterna, y trajéronle arriba, y le vendieron á los Ismaelitas por veinte piezas de plata. Y llevaron á José á Egipto.  
+
+**Génesis 41:46-49**
+
+> <sup>46</sup> Y era José de edad de treinta años cuando fué presentado delante de Faraón, rey de Egipto: y salió José de delante de Faraón, y transitó por toda la tierra de Egipto.  
+> <sup>47</sup> E hizo la tierra en aquellos siete años de hartura á montones.  
+> <sup>48</sup> Y él juntó todo el mantenimiento de los siete años que fueron en la tierra de Egipto, y guardó mantenimiento en las ciudades, poniendo en cada ciudad el mantenimiento del campo de sus alrededores.  
+> <sup>49</sup> Y acopió José trigo como arena de la mar, mucho en extremo, hasta no poderse contar, porque no tenía número.  
+
+**Génesis 45:1-8**
+
+> <sup>1</sup> NO podía ya José contenerse delante de todos los que estaban al lado suyo, y clamó: Haced salir de conmigo á todos. Y no quedó nadie con él, al darse á conocer José á sus hermanos.  
+> <sup>2</sup> Entonces se dió á llorar á voz en grito; y oyeron los Egipcios, y oyó también la casa de Faraón.  
+> <sup>3</sup> Y dijo José á sus hermanos: Yo soy José: ¿vive aún mi padre? Y sus hermanos no pudieron responderle, porque estaban turbados delante de él.  
+> <sup>4</sup> Entonces dijo José á sus hermanos: Llegaos ahora á mí. Y ellos se llegaron. Y él dijo: Yo soy José vuestro hermano el que vendisteis para Egipto.  
+> <sup>5</sup> Ahora pues, no os entristezcáis, ni os pese de haberme vendido acá; que para preservación de vida me envió Dios delante de vosotros:  
+> <sup>6</sup> Que ya ha habido dos años de hambre en medio de la tierra, y aun quedan cinco años en que ni habrá arada ni siega.  
+> <sup>7</sup> Y Dios me envió delante de vosotros, para que vosotros quedaseis en la tierra, y para daros vida por medio de grande salvamento.  
+> <sup>8</sup> Así pues, no me enviasteis vosotros acá, sino Dios, que me ha puesto por padre de Faraón, y por señor de toda su casa, y por gobernador en toda la tierra de Egipto.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -476,6 +538,39 @@ Respuesta: Guarda alimentos para después
 | Cierre | 10 min | Ticket: responde «¿Para qué sirve una regla que cuida a todos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Moisés y los mandamientos»; el docente narra Éxodo 19:1-6; Éxodo 20:1-17 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Éxodo 19:1-6**
+
+> <sup>1</sup> AL mes tercero de la salida de los hijos de Israel de la tierra de Egipto, en aquel día vinieron al desierto de Sinaí.  
+> <sup>2</sup> Porque partieron de Rephidim, y llegaron al desierto de Sinaí, y asentaron en el desierto; y acampó allí Israel delante del monte.  
+> <sup>3</sup> Y Moisés subió á Dios; y Jehová lo llamó desde el monte, diciendo: Así dirás á la casa de Jacob, y denunciarás á los hijos de Israel:  
+> <sup>4</sup> Vosotros visteis lo que hice á los Egipcios, y cómo os tomé sobre alas de águilas, y os he traído á mí.  
+> <sup>5</sup> Ahora pues, si diereis oído á mi voz, y guardareis mi pacto, vosotros seréis mi especial tesoro sobre todos los pueblos; porque mía es toda la tierra.  
+> <sup>6</sup> Y vosotros seréis mi reino de sacerdotes, y gente santa. Estas son las palabras que dirás á los hijos de Israel.  
+
+**Éxodo 20:1-17**
+
+> <sup>1</sup> Y HABLÓ Dios todas estas palabras, diciendo:  
+> <sup>2</sup> Yo soy JEHOVÁ tu Dios, que te saqué de la tierra de Egipto, de casa de siervos.  
+> <sup>3</sup> No tendrás dioses ajenos delante de mí.  
+> <sup>4</sup> No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra, ni en las aguas debajo de la tierra:  
+> <sup>5</sup> No te inclinarás á ellas, ni las honrarás; porque yo soy Jehová tu Dios, fuerte, celoso, que visito la maldad de los padres sobre los hijos, sobre los terceros y sobre los cuartos, á los que me aborrecen,  
+> <sup>6</sup> Y que hago misericordia en millares á los que me aman, y guardan mis mandamientos.  
+> <sup>7</sup> No tomarás el nombre de Jehová tu Dios en vano; porque no dará por inocente Jehová al que tomare su nombre en vano.  
+> <sup>8</sup> Acordarte has del día del reposo, para santificarlo:  
+> <sup>9</sup> Seis días trabajarás, y harás toda tu obra;  
+> <sup>10</sup> Mas el séptimo día será reposo para Jehová tu Dios: no hagas en él obra alguna, tú, ni tu hijo, ni tu hija, ni tu siervo, ni tu criada ni tu bestia, ni tu extranjero que está dentro de tus puertas:  
+> <sup>11</sup> Porque en seis días hizo Jehová los cielos y la tierra, la mar y todas las cosas que en ellos hay, y reposó en el séptimo día: por tanto Jehová bendijo el día del reposo y lo santificó.  
+> <sup>12</sup> Honra á tu padre y á tu madre, porque tus días se alarguen en la tierra que Jehová tu Dios te da.  
+> <sup>13</sup> No matarás.  
+> <sup>14</sup> No cometerás adulterio.  
+> <sup>15</sup> No hurtarás.  
+> <sup>16</sup> No hablarás contra tu prójimo falso testimonio.  
+> <sup>17</sup> No codiciarás la casa de tu prójimo, no codiciarás la mujer de tu prójimo, ni su siervo, ni su criada, ni su buey, ni su asno, ni cosa alguna de tu prójimo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -681,6 +776,31 @@ Respuesta: No: el cartel es del curso inventado
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La liberación de Egipto»; el docente narra Éxodo 3:7-10; Éxodo 14:21-31 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Éxodo 3:7-10**
+
+> <sup>7</sup> Y dijo Jehová: Bien he visto la aflicción de mi pueblo que está en Egipto, y he oído su clamor á causa de sus exactores; pues tengo conocidas sus angustias:  
+> <sup>8</sup> Y he descendido para librarlos de mano de los Egipcios, y sacarlos de aquella tierra á una tierra buena y ancha, á tierra que fluye leche y miel, á los lugares del Cananeo, del Hetheo, del Amorrheo, del Pherezeo, del Heveo, y del Jebuseo.  
+> <sup>9</sup> El clamor, pues, de los hijos de Israel ha venido delante de mí, y también he visto la opresión con que los Egipcios los oprimen.  
+> <sup>10</sup> Ven por tanto ahora, y enviarte he á Faraón, para que saques á mi pueblo, los hijos de Israel, de Egipto.  
+
+**Éxodo 14:21-31**
+
+> <sup>21</sup> Y extendió Moisés su mano sobre la mar, é hizo Jehová que la mar se retirase por recio viento oriental toda aquella noche; y tornó la mar en seco, y las aguas quedaron divididas.  
+> <sup>22</sup> Entonces los hijos de Israel entraron por medio de la mar en seco, teniendo las aguas como muro á su diestra y á su siniestra:  
+> <sup>23</sup> Y siguiéndolos los Egipcios, entraron tras ellos hasta el medio de la mar, toda la caballería de Faraón, sus carros, y su gente de á caballo.  
+> <sup>24</sup> Y aconteció á la vela de la mañana, que Jehová miró al campo de los Egipcios desde la columna de fuego y nube, y perturbó el campo de los Egipcios.  
+> <sup>25</sup> Y quitóles las ruedas de sus carros, y trastornólos gravemente. Entonces los Egipcios dijeron: Huyamos de delante de Israel, porque Jehová pelea por ellos contra los Egipcios.  
+> <sup>26</sup> Y Jehová dijo á Moisés: Extiende tu mano sobre la mar, para que las aguas vuelvan sobre los Egipcios, sobre sus carros, y sobre su caballería.  
+> <sup>27</sup> Y Moisés extendió su mano sobre la mar, y la mar se volvió en su fuerza cuando amanecía; y los Egipcios iban hacia ella: y Jehová derribó á los Egipcios en medio de la mar.  
+> <sup>28</sup> Y volvieron las aguas, y cubrieron los carros y la caballería, y todo el ejército de Faraón que había entrado tras ellos en la mar; no quedó de ellos ni uno.  
+> <sup>29</sup> Y los hijos de Israel fueron por medio de la mar en seco, teniendo las aguas por muro á su diestra y á su siniestra.  
+> <sup>30</sup> Así salvó Jehová aquel día á Israel de mano de los Egipcios; é Israel vió á los Egipcios muertos á la orilla de la mar.  
+> <sup>31</sup> Y vió Israel aquel grande hecho que Jehová ejecutó contra los Egipcios: y el pueblo temió á Jehová, y creyeron á Jehová y á Moisés su siervo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -884,6 +1004,25 @@ Respuesta: Ahora pueden salir
 | Cierre | 10 min | Ticket: responde «¿Qué camino ayuda a todos en la historia del niño?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Un camino de vida»; el docente narra Deuteronomio 30:15-20; Salmo 1:1-3 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Deuteronomio 30:15-20**
+
+> <sup>15</sup> Mira, yo he puesto delante de ti hoy la vida y el bien, la muerte y el mal:  
+> <sup>16</sup> Porque yo te mando hoy que ames á Jehová tu Dios, que andes en sus caminos, y guardes sus mandamientos y sus estatutos y sus derechos, para que vivas y seas multiplicado, y Jehová tu Dios te bendiga en la tierra á la cual entras para poseerla.  
+> <sup>17</sup> Mas si tu corazón se apartare, y no oyeres, y fueres incitado, y te inclinares á dioses ajenos, y los sirvieres;  
+> <sup>18</sup> Protéstoos hoy que de cierto pereceréis: no tendréis largos días sobre la tierra, para ir á la cual pasas el Jordán para poseerla.  
+> <sup>19</sup> A los cielos y la tierra llamo por testigos hoy contra vosotros, que os he puesto delante la vida y la muerte, la bendición y la maldición: escoge pues la vida, porque vivas tú y tu simiente:  
+> <sup>20</sup> Que ames á Jehová tu Dios, que oigas su voz, y te allegues á él; porque él es tu vida, y la longitud de tus días; á fin de que habites sobre la tierra que juró Jehová á tus padres Abraham, Isaac, y Jacob, que les había de dar.  
+
+**Salmo 1:1-3**
+
+> <sup>1</sup> BIENAVENTURADO el varón que no anduvo en consejo de malos, ni estuvo en camino de pecadores, ni en silla de escarnecedores se ha sentado;  
+> <sup>2</sup> Antes en la ley de Jehová está su delicia, y en su ley medita de día y de noche.  
+> <sup>3</sup> Y será como el árbol plantado junto á arroyos de aguas, que da su fruto en su tiempo, y su hoja no cae; y todo lo que hace, prosperará.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -41,7 +41,7 @@
 ## Lecturas y textos
 Cada clase indica la obra o el tema de los escritos bahá'ís en que se apoya. El repositorio no reproduce textos sagrados ni documentos de la comunidad: se usa la edición que determine la comunidad bahá'í o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.

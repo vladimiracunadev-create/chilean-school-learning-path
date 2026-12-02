@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-01 · Religión: el texto de los pasajes bíblicos dentro de cada clase
+
+- Cada clase de Religión que cita pasajes (814 de 969: Católica 371, Evangélica 407, Ortodoxa 36; la Bahá'í no cita Biblia) muestra en «El pasaje de esta clase» el texto en la **Reina-Valera 1909**, de **dominio público** (eBible.org), con la licencia y la fuente a la vista, un aviso de que es una traducción antigua y la invitación a usar la Biblia que indique la comunidad o el establecimiento. Los pasajes largos se pliegan en pantalla y se abren siempre al imprimir.
+- Banco `sources/biblia/reina-valera-1909.json`: solo los 5.356 versículos citados (1.585 referencias distintas), con procedencia y licencia (`sources/biblia/README.md`, `THIRD_PARTY_NOTICES.md`). Analizador `scripts/religion_bible.py` y prueba `tests/test_religion_bible.py`, que falla si alguna referencia de las 969 clases no se interpreta o no se explica.
+- No se copian traducciones modernas, el Catecismo, el magisterio ni los escritos bahá'ís (tienen titular). Sin texto de Torres Amat digital fiable, la católica usa la Reina-Valera 1909 con aviso. Salmos con numeración católica se muestran completos; Oseas 2,21-22 se ajusta a 2:19-20.
+- Límites: sin revisión humana ni de autoridad religiosa.
 ## 2026-12-01 · Religión: claridad dentro de cada clase
 
 - Cada clase de Religión abre con la tarjeta **«Lo esencial de esta clase»**: meta para estudiantes, los pasos en orden con sus minutos (Inicio, Modelado, Práctica guiada, Desempeño individual y Ticket de salida) y qué se lleva el estudiante. Los pasos son enlaces a su lugar en la clase.

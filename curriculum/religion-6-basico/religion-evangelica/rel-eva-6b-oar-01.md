@@ -42,9 +42,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,6 +67,61 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué se anunció sobre Juan y cómo cuenta Lucas su cumplimiento?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El anuncio de un gran mensajero»; el docente narra Isaías 40:3-5; Malaquías 3:1; Lucas 1:5-25; Lucas 1:36; Lucas 1:57-66 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Isaías 40:3-5**
+
+> <sup>3</sup> Voz que clama en el desierto: Barred camino á Jehová: enderezad calzada en la soledad á nuestro Dios.  
+> <sup>4</sup> Todo valle sea alzado, y bájese todo monte y collado; y lo torcido se enderece, y lo áspero se allane.  
+> <sup>5</sup> Y manifestaráse la gloria de Jehová, y toda carne juntamente la verá; que la boca de Jehová habló.  
+
+**Malaquías 3:1**
+
+> <sup>1</sup> HE aquí, yo envío mi mensajero, el cual preparará el camino delante de mí: y luego vendrá á su templo el Señor á quien vosotros buscáis, y el ángel del pacto, á quien deseáis vosotros. He aquí viene, ha dicho Jehová de los ejércitos.  
+
+**Lucas 1:5-25**
+
+> <sup>5</sup> HUBO en los días de Herodes, rey de Judea, un sacerdote llamado Zacarías, de la suerte de Abías; y su mujer, de las hijas de Aarón, llamada Elisabet.  
+> <sup>6</sup> Y eran ambos justos delante de Dios, andando sin reprensión en todos los mandamientos y estatutos del Señor.  
+> <sup>7</sup> Y no tenían hijo, porque Elisabet era estéril, y ambos eran avanzados en días.  
+> <sup>8</sup> Y aconteció que ejerciendo Zacarías el sacerdocio delante de Dios por el orden de su vez,  
+> <sup>9</sup> Conforme á la costumbre del sacerdocio, salió en suerte á poner el incienso, entrando en el templo del Señor.  
+> <sup>10</sup> Y toda la multitud del pueblo estaba fuera orando á la hora del incienso.  
+> <sup>11</sup> Y se le apareció el ángel del Señor puesto en pie á la derecha del altar del incienso.  
+> <sup>12</sup> Y se turbó Zacarías viéndo le, y cayó temor sobre él.  
+> <sup>13</sup> Mas el ángel le dijo: Zacarías, no temas; porque tu oración ha sido oída, y tu mujer Elisabet te parirá un hijo, y llamarás su nombre Juan.  
+> <sup>14</sup> Y tendrás gozo y alegría, y muchos se gozarán de su nacimiento.  
+> <sup>15</sup> Porque será grande delante de Dios, y no beberá vino ni sidra; y será lleno del Espíritu Santo, aun desde el seno de su madre.  
+> <sup>16</sup> Y á muchos de los hijos de Israel convertirá al Señor Dios de ellos.  
+> <sup>17</sup> Porque él irá delante de él con el espíritu y virtud de Elías, para convertir los corazones de los padres á los hijos, y los rebeldes á la prudencia de los justos, para aparejar al Señor un pueblo apercibido.  
+> <sup>18</sup> Y dijo Zacarías al ángel: ¿En qué conoceré esto? porque yo soy viejo, y mi mujer avanzada en días.  
+> <sup>19</sup> Y respondiendo el ángel le dijo: Yo soy Gabriel, que estoy delante de Dios; y soy enviado á hablarte, y á darte estas buenas nuevas.  
+> <sup>20</sup> Y he aquí estarás mudo y no podrás hablar, hasta el día que esto sea hecho, por cuanto no creíste á mis palabras, las cuales se cumplirán á su tiempo.  
+> <sup>21</sup> Y el pueblo estaba esperando á Zacarías, y se maravillaban de que él se detuviese en el templo.  
+> <sup>22</sup> Y saliendo, no les podía hablar: y entendieron que había visto visión en el templo: y él les hablaba por señas, y quedó mudo.  
+> <sup>23</sup> Y fué, que cumplidos los días de su oficio, se vino á su casa.  
+> <sup>24</sup> Y después de aquellos días concibió su mujer Elisabet, y se encubrió por cinco meses, diciendo:  
+> <sup>25</sup> Porque el Señor me ha hecho así en los días en que miró para quitar mi afrenta entre los hombres.  
+
+**Lucas 1:36**
+
+> <sup>36</sup> Y he aquí, Elisabet tu parienta, también ella ha concebido hijo en su vejez; y este es el sexto mes á ella que es llamada la estéril:  
+
+**Lucas 1:57-66**
+
+> <sup>57</sup> Y á Elisabet se le cumplió el tiempo de parir, y parió un hijo.  
+> <sup>58</sup> Y oyeron los vecinos y los parientes que Dios había hecho con ella grande misericordia, y se alegraron con ella.  
+> <sup>59</sup> Y aconteció, que al octavo día vinieron para circuncidar al niño; y le llamaban del nombre de su padre, Zacarías.  
+> <sup>60</sup> Y respondiendo su madre, dijo: No; sino Juan será llamado.  
+> <sup>61</sup> Y le dijeron: ¿Por qué? nadie hay en tu parentela que se llame de este nombre.  
+> <sup>62</sup> Y hablaron por señas á su padre, cómo le quería llamar.  
+> <sup>63</sup> Y demandando la tablilla, escribió, diciendo: Juan es su nombre. Y todos se maravillaron.  
+> <sup>64</sup> Y luego fué abierta su boca y su lengua, y habló bendiciendo á Dios.  
+> <sup>65</sup> Y fué un temor sobre todos los vecinos de ellos; y en todas las montañas de Judea fueron divulgadas todas estas cosas.  
+> <sup>66</sup> Y todos los que las oían, las conservaban en su corazón, diciendo: ¿Quién será este niño? Y la mano del Señor estaba con él.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -272,6 +327,43 @@ Respuesta: Anuncio en el templo, nacimiento y nombre escrito
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Una voz que clama en el desierto»; el docente narra Isaías 40:3; Mateo 3:1-6; Juan 1:19-27; Mateo 3:13-17 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Isaías 40:3**
+
+> <sup>3</sup> Voz que clama en el desierto: Barred camino á Jehová: enderezad calzada en la soledad á nuestro Dios.  
+
+**Mateo 3:1-6**
+
+> <sup>1</sup> Y EN aquellos días vino Juan el Bautista predicando en el desierto de Judea,  
+> <sup>2</sup> Y diciendo: Arrepentíos, que el reino de los cielos se ha acercado.  
+> <sup>3</sup> Porque éste es aquel del cual fué dicho por el profeta Isaías, que dijo: Voz de uno que clama en el desierto: Aparejad el camino del Señor, enderezad sus veredas.  
+> <sup>4</sup> Y tenía Juan su vestido de pelos de camellos, y una cinta de cuero alrededor de sus lomos; y su comida era langostas y miel silvestre.  
+> <sup>5</sup> Entonces salía á él Jerusalem, y toda Judea, y toda la provincia de alrededor del Jordán;  
+> <sup>6</sup> Y eran bautizados de él en el Jordán, confesando sus pecados.  
+
+**Juan 1:19-27**
+
+> <sup>19</sup> Y éste es el testimonio de Juan, cuando los Judíos enviaron de Jerusalem sacerdotes y Levitas, que le preguntasen: ¿Tú, quién eres?  
+> <sup>20</sup> Y confesó, y no negó; mas declaró: No soy yo el Cristo.  
+> <sup>21</sup> Y le preguntaron: ¿Qué pues? ¿Eres tú Elías? Dijo: No soy. ¿Eres tú el profeta? Y respondió: No.  
+> <sup>22</sup> Dijéronle: ¿Pues quién eres? para que demos respuesta á los que nos enviaron. ¿Qué dices de ti mismo?  
+> <sup>23</sup> Dijo: Yo soy la voz del que clama en el desierto: Enderezad el camino del Señor, como dijo Isaías profeta.  
+> <sup>24</sup> Y los que habían sido enviados eran de los Fariseos.  
+> <sup>25</sup> Y preguntáronle, y dijéronle: ¿Por qué pues bautizas, si tú no eres el Cristo, ni Elías, ni el profeta?  
+> <sup>26</sup> Y Juan les respondió, diciendo: Yo bautizo con agua; mas en medio de vosotros ha estado á quien vosotros no conocéis.  
+> <sup>27</sup> Este es el que ha de venir tras mí, el cual es antes de mí: del cual yo no soy digno de desatar la correa del zapato.  
+
+**Mateo 3:13-17**
+
+> <sup>13</sup> Entonces Jesús vino de Galilea á Juan al Jordán, para ser bautizado de él.  
+> <sup>14</sup> Mas Juan lo resistía mucho, diciendo: Yo he menester ser bautizado de ti, ¿y tú vienes á mí?  
+> <sup>15</sup> Empero respondiendo Jesús le dijo: Deja ahora; porque así nos conviene cumplir toda justicia. Entonces le dejó.  
+> <sup>16</sup> Y Jesús, después que fué bautizado, subió luego del agua; y he aquí los cielos le fueron abiertos, y vió al Espíritu de Dios que descendía como paloma, y venía sobre él.  
+> <sup>17</sup> Y he aquí una voz de los cielos que decía: Este es mi Hijo amado, en el cual tengo contentamiento.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz y lápices de colores. Los relatos necesarios están contados en la clase. No necesitas internet ni comprar materiales.
@@ -476,6 +568,45 @@ Respuesta: Que reconocía la superioridad de quien venía después
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Juan llama al arrepentimiento»; el docente narra Marcos 1:1-8; Mateo 3:1-2; Mateo 3:8; Lucas 3:7-14; 1 Juan 1:9 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Marcos 1:1-8**
+
+> <sup>1</sup> PRINCIPIO del evangelio de Jesucristo, Hijo de Dios.  
+> <sup>2</sup> Como está escrito en Isaías el profeta: He aquí yo envío á mi mensajero delante de tu faz, que apareje tu camino delante de ti.  
+> <sup>3</sup> Voz del que clama en el desierto: Aparejad el camino del Señor; enderezad sus veredas.  
+> <sup>4</sup> Bautizaba Juan en el desierto, y predicaba el bautismo del arrepentimiento para remisión de pecados.  
+> <sup>5</sup> Y salía á él toda la provincia de Judea, y los de Jerusalem; y eran todos bautizados por él en el río de Jordán, confesando sus pecados.  
+> <sup>6</sup> Y Juan andaba vestido de pelos de camello, y con un cinto de cuero alrededor de sus lomos; y comía langostas y miel silvestre.  
+> <sup>7</sup> Y predicaba, diciendo: Viene tras mí el que es más poderoso que yo, al cual no soy digno de desatar encorvado la correa de sus zapatos.  
+> <sup>8</sup> Yo á la verdad os he bautizado con agua; mas él os bautizará con Espíritu Santo.  
+
+**Mateo 3:1-2**
+
+> <sup>1</sup> Y EN aquellos días vino Juan el Bautista predicando en el desierto de Judea,  
+> <sup>2</sup> Y diciendo: Arrepentíos, que el reino de los cielos se ha acercado.  
+
+**Mateo 3:8**
+
+> <sup>8</sup> Haced pues frutos dignos de arrepentimiento,  
+
+**Lucas 3:7-14**
+
+> <sup>7</sup> Y decía á las gentes que salían para ser bautizadas de él: ¡Oh generación de víboras, quién os enseñó á huir de la ira que vendrá?  
+> <sup>8</sup> Haced, pues, frutos dignos de arrepentimiento, y no comencéis á decir en vosotros mismos: Tenemos á Abraham por padre: porque os digo que puede Dios, aun de estas piedras, levantar hijos á Abraham.  
+> <sup>9</sup> Y ya también el hacha está puesta á la raíz de los árboles: todo árbol pues que no hace buen fruto, es cortado, y echado en el fuego.  
+> <sup>10</sup> Y las gentes le preguntaban, diciendo: ¿Pues qué haremos?  
+> <sup>11</sup> Y respondiendo, les dijo: El que tiene dos túnicas, dé al que no tiene; y el que tiene qué comer, haga lo mismo.  
+> <sup>12</sup> Y vinieron también publicanos para ser bautizados, y le dijeron: Maestro, ¿qué haremos?  
+> <sup>13</sup> Y él les dijo: No exijáis más de lo que os está ordenado.  
+> <sup>14</sup> Y le preguntaron también los soldados, diciendo: Y nosotros, ¿qué haremos? Y les dice: No hagáis extorsión á nadie, ni calumniéis; y contentaos con vuestras pagas.  
+
+**1 Juan 1:9**
+
+> <sup>9</sup> Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz y lápices de colores. Los relatos necesarios están contados en la clase. No necesitas internet ni comprar materiales.
@@ -679,6 +810,55 @@ Respuesta: No cobrar de más, para no abusar de quienes pagan
 | Cierre | 10 min | Ticket: responde «¿Cómo se relacionan la Ley y el Evangelio según esta tradición?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Ley y Evangelio»; el docente narra Éxodo 20:1-17; Mateo 5:17; Mateo 22:35-40; Romanos 3:20; 1 Corintios 15:1-5 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Éxodo 20:1-17**
+
+> <sup>1</sup> Y HABLÓ Dios todas estas palabras, diciendo:  
+> <sup>2</sup> Yo soy JEHOVÁ tu Dios, que te saqué de la tierra de Egipto, de casa de siervos.  
+> <sup>3</sup> No tendrás dioses ajenos delante de mí.  
+> <sup>4</sup> No te harás imagen, ni ninguna semejanza de cosa que esté arriba en el cielo, ni abajo en la tierra, ni en las aguas debajo de la tierra:  
+> <sup>5</sup> No te inclinarás á ellas, ni las honrarás; porque yo soy Jehová tu Dios, fuerte, celoso, que visito la maldad de los padres sobre los hijos, sobre los terceros y sobre los cuartos, á los que me aborrecen,  
+> <sup>6</sup> Y que hago misericordia en millares á los que me aman, y guardan mis mandamientos.  
+> <sup>7</sup> No tomarás el nombre de Jehová tu Dios en vano; porque no dará por inocente Jehová al que tomare su nombre en vano.  
+> <sup>8</sup> Acordarte has del día del reposo, para santificarlo:  
+> <sup>9</sup> Seis días trabajarás, y harás toda tu obra;  
+> <sup>10</sup> Mas el séptimo día será reposo para Jehová tu Dios: no hagas en él obra alguna, tú, ni tu hijo, ni tu hija, ni tu siervo, ni tu criada ni tu bestia, ni tu extranjero que está dentro de tus puertas:  
+> <sup>11</sup> Porque en seis días hizo Jehová los cielos y la tierra, la mar y todas las cosas que en ellos hay, y reposó en el séptimo día: por tanto Jehová bendijo el día del reposo y lo santificó.  
+> <sup>12</sup> Honra á tu padre y á tu madre, porque tus días se alarguen en la tierra que Jehová tu Dios te da.  
+> <sup>13</sup> No matarás.  
+> <sup>14</sup> No cometerás adulterio.  
+> <sup>15</sup> No hurtarás.  
+> <sup>16</sup> No hablarás contra tu prójimo falso testimonio.  
+> <sup>17</sup> No codiciarás la casa de tu prójimo, no codiciarás la mujer de tu prójimo, ni su siervo, ni su criada, ni su buey, ni su asno, ni cosa alguna de tu prójimo.  
+
+**Mateo 5:17**
+
+> <sup>17</sup> No penséis que he venido para abrogar la ley ó los profetas: no he venido para abrogar, sino á cumplir.  
+
+**Mateo 22:35-40**
+
+> <sup>35</sup> Y preguntó uno de ellos, intérprete de la ley, tentándole y diciendo:  
+> <sup>36</sup> Maestro, ¿cuál es el mandamiento grande en la ley?  
+> <sup>37</sup> Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.  
+> <sup>38</sup> Este es el primero y el grande mandamiento.  
+> <sup>39</sup> Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.  
+> <sup>40</sup> De estos dos mandamientos depende toda la ley y los profetas.  
+
+**Romanos 3:20**
+
+> <sup>20</sup> Porque por las obras de la ley ninguna carne se justificará delante de él; porque por la ley es el conocimiento del pecado.  
+
+**1 Corintios 15:1-5**
+
+> <sup>1</sup> ADEMÁS os declaro, hermanos, el evangelio que os he predicado, el cual también recibisteis, en el cual también perseveráis;  
+> <sup>2</sup> Por el cual asimismo, si retenéis la palabra que os he predicado, sois salvos, si no creísteis en vano.  
+> <sup>3</sup> Porque primeramente os he enseñado lo que asimismo recibí: Que Cristo fué muerto por nuestros pecados, conforme á las Escrituras;  
+> <sup>4</sup> Y que fué sepultado, y que resucitó al tercer día, conforme á las Escrituras;  
+> <sup>5</sup> Y que apareció á Cefas, y después á los doce.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

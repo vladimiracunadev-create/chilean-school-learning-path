@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -63,6 +63,17 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Cierra con la pregunta «¿Cuándo una capacidad se convierte en aporte al bien común?» y registra qué dudas quedan abiertas para la clase siguiente. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Capacidades distintas para el bien común»; el docente narra 1 Corintios 12,4-7 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Corintios 12:4-7**
+
+> <sup>4</sup> Empero hay repartimiento de dones; mas el mismo Espíritu es.  
+> <sup>5</sup> Y hay repartimiento de ministerios; mas el mismo Señor es.  
+> <sup>6</sup> Y hay repartimiento de operaciones; mas el mismo Dios es el que obra todas las cosas en todos.  
+> <sup>7</sup> Empero á cada uno le es dada manifestación del Espíritu para provecho.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -270,6 +281,24 @@ Respuesta: No, porque el pasaje presenta los dones orientados al provecho de tod
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Pentecostés: el Espíritu y la Iglesia que nace»; el docente narra Hechos 2,1-11 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Hechos 2:1-11**
+
+> <sup>1</sup> Y COMO se cumplieron los días de Pentecostés, estaban todos unánimes juntos;  
+> <sup>2</sup> Y de repente vino un estruendo del cielo como de un viento recio que corría, el cual hinchió toda la casa donde estaban sentados;  
+> <sup>3</sup> Y se les aparecieron lenguas repartidas, como de fuego, que se asentó sobre cada uno de ellos.  
+> <sup>4</sup> Y fueron todos llenos del Espíritu Santo, y comenzaron á hablar en otras lenguas, como el Espíritu les daba que hablasen.  
+> <sup>5</sup> Moraban entonces en Jerusalem Judíos, varones religiosos, de todas las naciones debajo del cielo.  
+> <sup>6</sup> Y hecho este estruendo, juntóse la multitud; y estaban confusos, porque cada uno les oía hablar su propia lengua.  
+> <sup>7</sup> Y estaban atónitos y maravillados, diciendo: He aquí ¿no son Galileos todos estos que hablan?  
+> <sup>8</sup> ¿Cómo, pues, les oímos nosotros hablar cada uno en nuestra lengua en que somos nacidos?  
+> <sup>9</sup> Partos y Medos, y Elamitas, y los que habitamos en Mesopotamia, en Judea y en Capadocia, en el Ponto y en Asia,  
+> <sup>10</sup> En Phrygia y Pamphylia, en Egipto y en las partes de Africa que está de la otra parte de Cirene, y Romanos extranjeros, tanto Judíos como convertidos,  
+> <sup>11</sup> Cretenses y Arabes, les oímos hablar en nuestras lenguas las maravillas de Dios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -475,6 +504,16 @@ Respuesta: Porque personas de distintos lugares los entendían en su lengua prop
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Los siete dones: sabiduría, consejo, fortaleza y más». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Los siete dones: sabiduría, consejo, fortaleza y más»; el docente narra Isaías 11,1-3 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Isaías 11:1-3**
+
+> <sup>1</sup> Y SALDRÁ una vara del tronco de Isaí, y un vástago retoñará de sus raíces.  
+> <sup>2</sup> Y reposará sobre él el espíritu de Jehová; espíritu de sabiduría y de inteligencia, espíritu de consejo y de fortaleza, espíritu de conocimiento y de temor de Jehová.  
+> <sup>3</sup> Y harále entender diligente en el temor de Jehová. No juzgará según la vista de sus ojos, ni argüirá por lo que oyeren sus oídos;  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -682,6 +721,54 @@ Respuesta: La piedad, que la tradición incorpora desde antiguas traducciones de
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Casa común y ecología integral»; el docente narra Salmo 104,24-30; Génesis 2,15 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmo 104**
+
+*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+
+> <sup>1</sup> BENDICE, alma mía, á Jehová. Jehová, Dios mío, mucho te has engrandecido; haste vestido de gloria y de magnificencia.  
+> <sup>2</sup> El que se cubre de luz como de vestidura, que extiende los cielos como una cortina;  
+> <sup>3</sup> Que establece sus aposentos entre las aguas; el que pone las nubes por su carroza, el que anda sobre las alas del viento;  
+> <sup>4</sup> El que hace á sus ángeles espíritus, sus ministros al fuego flameante.  
+> <sup>5</sup> El fundó la tierra sobre sus basas; no será jamás removida.  
+> <sup>6</sup> Con el abismo, como con vestido, la cubriste; sobre los montes estaban las aguas.  
+> <sup>7</sup> A tu reprensión huyeron; al sonido de tu trueno se apresuraron;  
+> <sup>8</sup> Subieron los montes, descendieron los valles, al lugar que tú les fundaste.  
+> <sup>9</sup> Pusísteles término, el cual no traspasarán; ni volverán á cubrir la tierra.  
+> <sup>10</sup> Tú eres el que envías las fuentes por los arroyos; van entre los montes.  
+> <sup>11</sup> Abrevan á todas las bestias del campo: quebrantan su sed los asnos montaraces.  
+> <sup>12</sup> Junto á aquellos habitarán las aves de los cielos; entre las ramas dan voces.  
+> <sup>13</sup> El que riega los montes desde sus aposentos: del fruto de sus obras se sacia la tierra.  
+> <sup>14</sup> El que hace producir el heno para las bestias, y la hierba para el servicio del hombre; sacando el pan de la tierra.  
+> <sup>15</sup> Y el vino que alegra el corazón del hombre, y el aceite que hace lucir el rostro, y el pan que sustenta el corazón del hombre.  
+> <sup>16</sup> Llénanse de jugo los árboles de Jehová, los cedros del Líbano que él plantó.  
+> <sup>17</sup> Allí anidan las aves; en las hayas hace su casa la cigüeña.  
+> <sup>18</sup> Los montes altos para las cabras monteses; las peñas, madrigueras para los conejos.  
+> <sup>19</sup> Hizo la luna para los tiempos: el sol conoce su ocaso.  
+> <sup>20</sup> Pone las tinieblas, y es la noche: en ella corretean todas las bestias de la selva.  
+> <sup>21</sup> Los leoncillos braman á la presa, y para buscar de Dios su comida.  
+> <sup>22</sup> Sale el sol, recógense, y échanse en sus cuevas.  
+> <sup>23</sup> Sale el hombre á su hacienda, y á su labranza hasta la tarde.  
+> <sup>24</sup> ¡Cuán muchas son tus obras, oh Jehová! Hiciste todas ellas con sabiduría: la tierra está llena de tus beneficios.  
+> <sup>25</sup> Asimismo esta gran mar y ancha de términos: en ella pescados sin número, animales pequeños y grandes.  
+> <sup>26</sup> Allí andan navíos; allí este leviathán que hiciste para que jugase en ella.  
+> <sup>27</sup> Todos ellos esperan en ti, para que les des su comida á su tiempo.  
+> <sup>28</sup> Les das, recogen; abres tu mano, hártanse de bien.  
+> <sup>29</sup> Escondes tu rostro, túrbanse: les quitas el espíritu, dejan de ser, y tórnanse en su polvo.  
+> <sup>30</sup> Envías tu espíritu, críanse: y renuevas la haz de la tierra.  
+> <sup>31</sup> Sea la gloria de Jehová para siempre; alégrese Jehová en sus obras;  
+> <sup>32</sup> El cual mira á la tierra, y ella tiembla; toca los montes, y humean.  
+> <sup>33</sup> A Jehová cantaré en mi vida: á mi Dios salmearé mientras viviere.  
+> <sup>34</sup> Serme ha suave hablar de él: yo me alegraré en Jehová.  
+> <sup>35</sup> Sean consumidos de la tierra los pecadores, y los impíos dejen de ser. Bendice, alma mía, á Jehová. Aleluya.  
+
+**Génesis 2:15**
+
+> <sup>15</sup> Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -888,6 +975,15 @@ Respuesta: Como criterio actual para buscar producción que a la vez cuide, sin 
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El fruto del Espíritu y la civilización del amor»; el docente narra Gálatas 5,22-23 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Gálatas 5:22-23**
+
+> <sup>22</sup> Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,  
+> <sup>23</sup> Mansedumbre, templanza: contra tales cosas no hay ley.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Una Biblia es opcional: todo lo necesario está escrito en la clase.
@@ -1093,6 +1189,27 @@ Respuesta: Cumplir con constancia un compromiso, como abrir la biblioteca vecina
 | Cierre | 10 min | Ticket: explica una idea de «Repasamos los dones y una sociedad mejor» y marca cómo se siente al explicarla (puedo, con ayuda, todavía no). |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Repasamos los dones y una sociedad mejor»; el docente narra Hechos 2,1-4; Isaías 11,2-3; Gálatas 5,22-23 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Hechos 2:1-4**
+
+> <sup>1</sup> Y COMO se cumplieron los días de Pentecostés, estaban todos unánimes juntos;  
+> <sup>2</sup> Y de repente vino un estruendo del cielo como de un viento recio que corría, el cual hinchió toda la casa donde estaban sentados;  
+> <sup>3</sup> Y se les aparecieron lenguas repartidas, como de fuego, que se asentó sobre cada uno de ellos.  
+> <sup>4</sup> Y fueron todos llenos del Espíritu Santo, y comenzaron á hablar en otras lenguas, como el Espíritu les daba que hablasen.  
+
+**Isaías 11:2-3**
+
+> <sup>2</sup> Y reposará sobre él el espíritu de Jehová; espíritu de sabiduría y de inteligencia, espíritu de consejo y de fortaleza, espíritu de conocimiento y de temor de Jehová.  
+> <sup>3</sup> Y harále entender diligente en el temor de Jehová. No juzgará según la vista de sus ojos, ni argüirá por lo que oyeren sus oídos;  
+
+**Gálatas 5:22-23**
+
+> <sup>22</sup> Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,  
+> <sup>23</sup> Mansedumbre, templanza: contra tales cosas no hay ley.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

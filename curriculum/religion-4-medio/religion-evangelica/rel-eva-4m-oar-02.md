@@ -44,9 +44,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -69,6 +69,38 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué significan «soberano» e «infinito» según el programa y qué dicen los textos citados?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Isaías 46:9-10; Salmos 139:1-16; Juan 1:3 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Isaías 46:9-10**
+
+> <sup>9</sup> Acordaos de las cosas pasadas desde el siglo; porque yo soy Dios, y no hay más Dios, y nada hay á mí semejante;  
+> <sup>10</sup> Que anuncio lo por venir desde el principio, y desde antiguo lo que aun no era hecho; que digo: Mi consejo permanecerá, y haré todo lo que quisiere;  
+
+**Salmos 139:1-16**
+
+> <sup>1</sup> Al Músico principal: Salmo de David. OH Jehová, tú me has examinado y conocido.  
+> <sup>2</sup> Tú has conocido mi sentarme y mi levantarme, has entendido desde lejos mis pensamientos.  
+> <sup>3</sup> Mi senda y mi acostarme has rodeado, y estás impuesto en todos mis caminos.  
+> <sup>4</sup> Pues aun no está la palabra en mi lengua, y he aquí, oh Jehová, tú la sabes toda.  
+> <sup>5</sup> Detrás y delante me guarneciste, y sobre mí pusiste tu mano.  
+> <sup>6</sup> Más maravillosa es la ciencia que mi capacidad; alta es, no puedo comprenderla.  
+> <sup>7</sup> ¿Adónde me iré de tu espíritu? ¿y adónde huiré de tu presencia?  
+> <sup>8</sup> Si subiere á los cielos, allí estás tú: y si en abismo hiciere mi estrado, he aquí allí tú estás.  
+> <sup>9</sup> Si tomare las alas del alba, y habitare en el extremo de la mar,  
+> <sup>10</sup> Aun allí me guiará tu mano, y me asirá tu diestra.  
+> <sup>11</sup> Si dijere: Ciertamente las tinieblas me encubrirán; aun la noche resplandecerá tocante á mí.  
+> <sup>12</sup> Aun las tinieblas no encubren de ti, y la noche resplandece como el día: lo mismo te son las tinieblas que la luz.  
+> <sup>13</sup> Porque tú poseiste mis riñones; cubrísteme en el vientre de mi madre.  
+> <sup>14</sup> Te alabaré; porque formidables, maravillosas son tus obras: estoy maravillado, y mi alma lo conoce mucho.  
+> <sup>15</sup> No fué encubierto de ti mi cuerpo, bien que en oculto fuí formado, y compaginado en lo más bajo de la tierra.  
+> <sup>16</sup> Mi embrión vieron tus ojos, y en tu libro estaban escritas todas aquellas cosas que fueron luego formadas, sin faltar una de ellas.  
+
+**Juan 1:3**
+
+> <sup>3</sup> Todas las cosas por él fueron hechas; y sin él nada de lo que es hecho, fué hecho.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -274,6 +306,15 @@ Respuesta: Que no son lo mismo: soberano es autoridad suprema e infinito es no t
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 1:26-27 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 1:26-27**
+
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -477,6 +518,36 @@ Respuesta: Porque su objetivo es distinguir los planos y no afirmar datos cient�
 | Cierre | 10 min | Ticket: responde «¿En qué consiste la dignidad humana como imagen de Dios y qué consecuencias prácticas le atribuye el programa?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 1:26-27; Génesis 9:6; Salmos 8:3-8; Santiago 3:9; Romanos 8:29 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Génesis 1:26-27**
+
+> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
+> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+
+**Génesis 9:6**
+
+> <sup>6</sup> El que derramare sangre del hombre, por el hombre su sangre será derramada; porque á imagen de Dios es hecho el hombre.  
+
+**Salmos 8:3-8**
+
+> <sup>3</sup> Cuando veo tus cielos, obra de tus dedos, la luna y las estrellas que tú formaste:  
+> <sup>4</sup> Digo: ¿Qué es el hombre, para que tengas de él memoria, y el hijo del hombre, que lo visites?  
+> <sup>5</sup> Pues le has hecho poco menor que los ángeles, y coronástelo de gloria y de lustre.  
+> <sup>6</sup> Hicístelo enseñorear de las obras de tus manos; todo lo pusiste debajo de sus pies:  
+> <sup>7</sup> Ovejas, y bueyes, todo ello; y asimismo las bestias del campo;  
+> <sup>8</sup> Las aves de los cielos, y los peces de la mar; todo cuanto pasa por los senderos de la mar.  
+
+**Santiago 3:9**
+
+> <sup>9</sup> Con ella bendecimos al Dios y Padre, y con ella maldecimos á los hombres, los cuales son hechos á la semejanza de Dios.  
+
+**Romanos 8:29**
+
+> <sup>29</sup> Porque á los que antes conoció, también predestinó para que fuesen hechos conformes á la imagen de su Hijo, para que él sea el primogénito entre muchos hermanos;  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -682,6 +753,71 @@ Respuesta: Que hay otras formas de fundamentar la dignidad, como los derechos hu
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Génesis 3; Romanos 3:9-20; Lucas 5:32; Génesis 1:28-30; Salmos 51:5; Romanos 8:20-21 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Génesis 3**
+
+> <sup>1</sup> EMPERO la serpiente era astuta, más que todos los animales del campo que Jehová Dios había hecho; la cual dijo á la mujer: ¿Conque Dios os ha dicho: No comáis de todo árbol del huerto?  
+> <sup>2</sup> Y la mujer respondió á la serpiente: Del fruto de los árboles del huerto comemos;  
+> <sup>3</sup> Mas del fruto del árbol que está en medio del huerto dijo Dios: No comeréis de él, ni le tocaréis, porque no muráis.  
+> <sup>4</sup> Entonces la serpiente dijo á la mujer: No moriréis;  
+> <sup>5</sup> Mas sabe Dios que el día que comiereis de él, serán abiertos vuestros ojos, y seréis como dioses sabiendo el bien y el mal.  
+> <sup>6</sup> Y vió la mujer que el árbol era bueno para comer, y que era agradable á los ojos, y árbol codiciable para alcanzar la sabiduría; y tomó de su fruto, y comió; y dió también á su marido, el cual comió así como ella.  
+> <sup>7</sup> Y fueron abiertos los ojos de entrambos, y conocieron que estaban desnudos: entonces cosieron hojas de higuera, y se hicieron delantales.  
+> <sup>8</sup> Y oyeron la voz de Jehová Dios que se paseaba en el huerto al aire del día: y escondióse el hombre y su mujer de la presencia de Jehová Dios entre los árboles del huerto.  
+> <sup>9</sup> Y llamó Jehová Dios al hombre, y le dijo: ¿Dónde estás tú?  
+> <sup>10</sup> Y él respondió: Oí tu voz en el huerto, y tuve miedo, porque estaba desnudo; y escondíme.  
+> <sup>11</sup> Y díjole: ¿Quién te enseñó que estabas desnudo? ¿Has comido del árbol de que yo te mandé no comieses?  
+> <sup>12</sup> Y el hombre respondió: La mujer que me diste por compañera me dió del árbol, y yo comí.  
+> <sup>13</sup> Entonces Jehová Dios dijo á la mujer: ¿Qué es lo que has hecho? Y dijo la mujer: La serpiente me engañó, y comí.  
+> <sup>14</sup> Y Jehová Dios dijo á la serpiente: Por cuanto esto hiciste, maldita serás entre todas las bestias y entre todos los animales del campo; sobre tu pecho andarás, y polvo comerás todos los días de tu vida:  
+> <sup>15</sup> Y enemistad pondré entre ti y la mujer, y entre tu simiente y la simiente suya; ésta te herirá en la cabeza, y tú le herirás en el calcañar.  
+> <sup>16</sup> A la mujer dijo: Multiplicaré en gran manera tus dolores y tus preñeces; con dolor parirás los hijos; y á tu marido será tu deseo, y él se enseñoreará de ti.  
+> <sup>17</sup> Y al hombre dijo: Por cuanto obedeciste á la voz de tu mujer, y comiste del árbol de que te mandé diciendo, No comerás de él; maldita será la tierra por amor de ti; con dolor comerás de ella todos los días de tu vida;  
+> <sup>18</sup> Espinos y cardos te producirá, y comerás hierba del campo;  
+> <sup>19</sup> En el sudor de tu rostro comerás el pan hasta que vuelvas á la tierra; porque de ella fuiste tomado: pues polvo eres, y al polvo serás tornado.  
+> <sup>20</sup> Y llamó el hombre el nombre de su mujer, Eva; por cuanto ella era madre de todos los vivientes.  
+> <sup>21</sup> Y Jehová Dios hizo al hombre y á su mujer túnicas de pieles, y vistiólos.  
+> <sup>22</sup> Y dijo Jehová Dios: He aquí el hombre es como uno de Nos sabiendo el bien y el mal: ahora, pues, porque no alargue su mano, y tome también del árbol de la vida, y coma, y viva para siempre:  
+> <sup>23</sup> Y sacólo Jehová del huerto de Edén, para que labrase la tierra de que fué tomado.  
+> <sup>24</sup> Echó, pues, fuera al hombre, y puso al oriente del huerto de Edén querubines, y una espada encendida que se revolvía á todos lados, para guardar el camino del árbol de la vida.  
+
+**Romanos 3:9-20**
+
+> <sup>9</sup> ¿Qué pues? ¿Somos mejores que ellos? En ninguna manera: porque ya hemos acusado á Judíos y á Gentiles, que todos están debajo de pecado.  
+> <sup>10</sup> Como está escrito: No hay justo, ni aun uno;  
+> <sup>11</sup> No hay quien entienda, no hay quien busque á Dios;  
+> <sup>12</sup> Todos se apartaron, á una fueron hechos inútiles; no hay quien haga lo bueno, no hay ni aun uno:  
+> <sup>13</sup> Sepulcro abierto es su garganta; con sus lenguas tratan engañosamente; veneno de áspides está debajo de sus labios;  
+> <sup>14</sup> Cuya boca está llena de maledicencia y de amargura;  
+> <sup>15</sup> Sus pies son ligeros á derramar sangre;  
+> <sup>16</sup> Quebrantamiento y desventura hay en sus caminos;  
+> <sup>17</sup> Y camino de paz no conocieron:  
+> <sup>18</sup> No hay temor de Dios delante de sus ojos.  
+> <sup>19</sup> Empero sabemos que todo lo que la ley dice, á los que están en la ley lo dice, para que toda boca se tape, y que todo el mundo se sujete á Dios:  
+> <sup>20</sup> Porque por las obras de la ley ninguna carne se justificará delante de él; porque por la ley es el conocimiento del pecado.  
+
+**Lucas 5:32**
+
+> <sup>32</sup> No he venido á llamar justos, sino pecadores á arrepentimiento.  
+
+**Génesis 1:28-30**
+
+> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
+> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
+> <sup>30</sup> Y á toda bestia de la tierra, y á todas las aves de los cielos, y á todo lo que se mueve sobre la tierra, en que hay vida, toda hierba verde les será para comer: y fué así.  
+
+**Salmos 51:5**
+
+> <sup>5</sup> He aquí, en maldad he sido formado, y en pecado me concibió mi madre.  
+
+**Romanos 8:20-21**
+
+> <sup>20</sup> Porque las criaturas sujetas fueron á vanidad, no de grado, mas por causa del que las sujetó con esperanza,  
+> <sup>21</sup> Que también las mismas criaturas serán libradas de la servidumbre de corrupción en la libertad gloriosa de los hijos de Dios.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -886,6 +1022,26 @@ Respuesta: No: la falla se puede corregir y la dignidad se mantiene
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Salmos 51:5; Efesios 1:7; 1 Juan 1:9; Romanos 3:23 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmos 51:5**
+
+> <sup>5</sup> He aquí, en maldad he sido formado, y en pecado me concibió mi madre.  
+
+**Efesios 1:7**
+
+> <sup>7</sup> En el cual tenemos redención por su sangre, la remisión de pecados por las riquezas de su gracia,  
+
+**1 Juan 1:9**
+
+> <sup>9</sup> Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.  
+
+**Romanos 3:23**
+
+> <sup>23</sup> Por cuanto todos pecaron, y están destituídos de la gloria de Dios;  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -1089,6 +1245,74 @@ Respuesta: La condición de desobedecer a Dios, según la tradición, que no eli
 | Cierre | 10 min | Ticket: responde «¿Cómo explica el programa el origen del mal y la justicia de Dios, qué responde el ateísmo y la filosofía no religiosa, y cómo se habla de esto sin culpar a quien sufre?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Ezequiel 28:11-19; Isaías 14:12-15; Génesis 3; Apocalipsis 20:11-15; Efesios 6:12; Juan 9:1-3 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Ezequiel 28:11-19**
+
+> <sup>11</sup> Y fué á mí palabra de Jehová, diciendo:  
+> <sup>12</sup> Hijo del hombre, levanta endechas sobre el rey de Tiro, y dile: Así ha dicho el Señor Jehová: Tú echas el sello á la proporción, lleno de sabiduría, y acabado de hermosura.  
+> <sup>13</sup> En Edén, en el huerto de Dios estuviste: toda piedra preciosa fué tu vestidura; el sardio, topacio, diamante, crisólito, onique, y berilo, el zafiro, carbunclo, y esmeralda, y oro, los primores de tus tamboriles y pífanos estuvieron apercibidos para ti en el día de tu creación.  
+> <sup>14</sup> Tú, querubín grande, cubridor: y yo te puse; en el santo monte de Dios estuviste; en medio de piedras de fuego has andado.  
+> <sup>15</sup> Perfecto eras en todos tus caminos desde el día que fuiste criado, hasta que se halló en ti maldad.  
+> <sup>16</sup> A causa de la multitud de tu contratación fuiste lleno de iniquidad, y pecaste: por lo que yo te eché del monte de Dios, y te arrojé de entre las piedras del fuego, oh querubín cubridor.  
+> <sup>17</sup> Enaltecióse tu corazón á causa de tu hermosura, corrompiste tu sabiduría á causa de tu resplandor: yo te arrojaré por tierra; delante de los reyes te pondré para que miren en ti.  
+> <sup>18</sup> Con la multitud de tus maldades, y con la iniquidad de tu contratación ensuciaste tu santuario: yo pues saqué fuego de en medio de ti, el cual te consumió, y púsete en ceniza sobre la tierra á los ojos de todos los que te miran.  
+> <sup>19</sup> Todos los que te conocieron de entre los pueblos, se maravillarán sobre ti: en espanto serás, y para siempre dejarás de ser.  
+
+**Isaías 14:12-15**
+
+> <sup>12</sup> ¡Cómo caiste del cielo, oh Lucero, hijo de la mañana! Cortado fuiste por tierra, tú que debilitabas las gentes.  
+> <sup>13</sup> Tú que decías en tu corazón: Subiré al cielo, en lo alto junto á las estrellas de Dios ensalzaré mi solio, y en el monte del testimonio me sentaré, á los lados del aquilón;  
+> <sup>14</sup> Sobre las alturas de las nubes subiré, y seré semejante al Altísimo.  
+> <sup>15</sup> Mas tú derribado eres en el sepulcro, á los lados de la huesa.  
+
+**Génesis 3**
+
+> <sup>1</sup> EMPERO la serpiente era astuta, más que todos los animales del campo que Jehová Dios había hecho; la cual dijo á la mujer: ¿Conque Dios os ha dicho: No comáis de todo árbol del huerto?  
+> <sup>2</sup> Y la mujer respondió á la serpiente: Del fruto de los árboles del huerto comemos;  
+> <sup>3</sup> Mas del fruto del árbol que está en medio del huerto dijo Dios: No comeréis de él, ni le tocaréis, porque no muráis.  
+> <sup>4</sup> Entonces la serpiente dijo á la mujer: No moriréis;  
+> <sup>5</sup> Mas sabe Dios que el día que comiereis de él, serán abiertos vuestros ojos, y seréis como dioses sabiendo el bien y el mal.  
+> <sup>6</sup> Y vió la mujer que el árbol era bueno para comer, y que era agradable á los ojos, y árbol codiciable para alcanzar la sabiduría; y tomó de su fruto, y comió; y dió también á su marido, el cual comió así como ella.  
+> <sup>7</sup> Y fueron abiertos los ojos de entrambos, y conocieron que estaban desnudos: entonces cosieron hojas de higuera, y se hicieron delantales.  
+> <sup>8</sup> Y oyeron la voz de Jehová Dios que se paseaba en el huerto al aire del día: y escondióse el hombre y su mujer de la presencia de Jehová Dios entre los árboles del huerto.  
+> <sup>9</sup> Y llamó Jehová Dios al hombre, y le dijo: ¿Dónde estás tú?  
+> <sup>10</sup> Y él respondió: Oí tu voz en el huerto, y tuve miedo, porque estaba desnudo; y escondíme.  
+> <sup>11</sup> Y díjole: ¿Quién te enseñó que estabas desnudo? ¿Has comido del árbol de que yo te mandé no comieses?  
+> <sup>12</sup> Y el hombre respondió: La mujer que me diste por compañera me dió del árbol, y yo comí.  
+> <sup>13</sup> Entonces Jehová Dios dijo á la mujer: ¿Qué es lo que has hecho? Y dijo la mujer: La serpiente me engañó, y comí.  
+> <sup>14</sup> Y Jehová Dios dijo á la serpiente: Por cuanto esto hiciste, maldita serás entre todas las bestias y entre todos los animales del campo; sobre tu pecho andarás, y polvo comerás todos los días de tu vida:  
+> <sup>15</sup> Y enemistad pondré entre ti y la mujer, y entre tu simiente y la simiente suya; ésta te herirá en la cabeza, y tú le herirás en el calcañar.  
+> <sup>16</sup> A la mujer dijo: Multiplicaré en gran manera tus dolores y tus preñeces; con dolor parirás los hijos; y á tu marido será tu deseo, y él se enseñoreará de ti.  
+> <sup>17</sup> Y al hombre dijo: Por cuanto obedeciste á la voz de tu mujer, y comiste del árbol de que te mandé diciendo, No comerás de él; maldita será la tierra por amor de ti; con dolor comerás de ella todos los días de tu vida;  
+> <sup>18</sup> Espinos y cardos te producirá, y comerás hierba del campo;  
+> <sup>19</sup> En el sudor de tu rostro comerás el pan hasta que vuelvas á la tierra; porque de ella fuiste tomado: pues polvo eres, y al polvo serás tornado.  
+> <sup>20</sup> Y llamó el hombre el nombre de su mujer, Eva; por cuanto ella era madre de todos los vivientes.  
+> <sup>21</sup> Y Jehová Dios hizo al hombre y á su mujer túnicas de pieles, y vistiólos.  
+> <sup>22</sup> Y dijo Jehová Dios: He aquí el hombre es como uno de Nos sabiendo el bien y el mal: ahora, pues, porque no alargue su mano, y tome también del árbol de la vida, y coma, y viva para siempre:  
+> <sup>23</sup> Y sacólo Jehová del huerto de Edén, para que labrase la tierra de que fué tomado.  
+> <sup>24</sup> Echó, pues, fuera al hombre, y puso al oriente del huerto de Edén querubines, y una espada encendida que se revolvía á todos lados, para guardar el camino del árbol de la vida.  
+
+**Apocalipsis 20:11-15**
+
+> <sup>11</sup> Y vi un gran trono blanco y al que estaba sentado sobre él, de delante del cual huyó la tierra y el cielo; y no fué hallado el lugar de ellos.  
+> <sup>12</sup> Y vi los muertos, grandes y pequeños, que estaban delante de Dios; y los libros fueron abiertos: y otro libro fué abierto, el cual es de la vida: y fueron juzgados los muertos por las cosas que estaban escritas en los libros, según sus obras.  
+> <sup>13</sup> Y el mar dió los muertos que estaban en él; y la muerte y el infierno dieron los muertos que estaban en ellos; y fué hecho juicio de cada uno según sus obras.  
+> <sup>14</sup> Y el infierno y la muerte fueron lanzados en el lago de fuego. Esta es la muerte segunda.  
+> <sup>15</sup> Y el que no fué hallado escrito en el libro de la vida, fué lanzado en el lago de fuego.  
+
+**Efesios 6:12**
+
+> <sup>12</sup> Porque no tenemos lucha contra sangre y carne; sino contra principados, contra potestades, contra señores del mundo, gobernadores de estas tinieblas, contra malicias espirituales en los aires.  
+
+**Juan 9:1-3**
+
+> <sup>1</sup> Y PASANDO Jesús, vió un hombre ciego desde su nacimiento.  
+> <sup>2</sup> Y preguntáronle sus discípulos, diciendo: Rabbí, ¿quién pecó, éste ó sus padres, para que naciese ciego?  
+> <sup>3</sup> Respondió Jesús: Ni éste pecó, ni sus padres: mas para que las obras de Dios se manifiesten en él.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

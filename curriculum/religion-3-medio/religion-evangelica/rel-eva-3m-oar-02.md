@@ -42,9 +42,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,6 +67,54 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué contraste hace el programa entre responsabilidad y hedonismo y por qué no condena el placer en sí?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Lucas 12:13-21; 2 Corintios 5:10-15; Efesios 4:17-32; Romanos 12:1 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 12:13-21**
+
+> <sup>13</sup> Y díjole uno de la compañía: Maestro, di á mi hermano que parta conmigo la herencia.  
+> <sup>14</sup> Mas él le dijo: Hombre, ¿quién me puso por juez ó partidor sobre vosotros?  
+> <sup>15</sup> Y díjoles: Mirad, y guardaos de toda avaricia; porque la vida del hombre no consiste en la abundancia de los bienes que posee.  
+> <sup>16</sup> Y refirióles una parábola, diciendo: La heredad de un hombre rico había llevado mucho;  
+> <sup>17</sup> Y él pensaba dentro de sí, diciendo: ¿Qué haré, porque no tengo donde juntar mis frutos?  
+> <sup>18</sup> Y dijo: Esto haré: derribaré mis alfolíes, y los edificaré mayores, y allí juntaré todos mis frutos y mis bienes;  
+> <sup>19</sup> Y diré á mi alma: Alma, muchos bienes tienes almacenados para muchos años; repósate, come, bebe, huélgate.  
+> <sup>20</sup> Y díjole Dios: Necio, esta noche vuelven á pedir tu alma; y lo que has prevenido, ¿de quién será?  
+> <sup>21</sup> Así es el que hace para sí tesoro, y no es rico en Dios.  
+
+**2 Corintios 5:10-15**
+
+> <sup>10</sup> Porque es menester que todos nosotros parezcamos ante el tribunal de Cristo, para que cada uno reciba según lo que hubiere hecho por medio del cuerpo, ora sea bueno ó malo.  
+> <sup>11</sup> Estando pues poseídos del temor del Señor, persuadimos á los hombres, mas á Dios somos manifiestos; y espero que también en vuestras conciencias somos manifiestos.  
+> <sup>12</sup> No nos encomendamos pues otra vez á vosotros, sino os damos ocasión de gloriaros por nosotros, para que tengáis qué responder contra los que se glorían en las apariencias, y no en el corazón.  
+> <sup>13</sup> Porque si loqueamos, es para Dios; y si estamos en seso, es para vosotros.  
+> <sup>14</sup> Porque el amor de Cristo nos constriñe, pensando esto: Que si uno murió por todos, luego todos son muertos;  
+> <sup>15</sup> Y por todos murió, para que los que viven, ya no vivan para sí, mas para aquel que murió y resucitó por ellos.  
+
+**Efesios 4:17-32**
+
+> <sup>17</sup> Esto pues digo, y requiero en el Señor, que no andéis más como los otros Gentiles, que andan en la vanidad de su sentido,  
+> <sup>18</sup> Teniendo el entendimiento entenebrecido, ajenos de la vida de Dios por la ignorancia que en ellos hay, por la dureza de su corazón:  
+> <sup>19</sup> Los cuales después que perdieron el sentido de la conciencia, se entregaron á la desvergüenza para cometer con avidez toda suerte de impureza.  
+> <sup>20</sup> Mas vosotros no habéis aprendido así á Cristo:  
+> <sup>21</sup> Si empero lo habéis oído, y habéis sido por él enseñados, como la verdad está en Jesús,  
+> <sup>22</sup> A que dejéis, cuanto á la pasada manera de vivir, el viejo hombre que está viciado conforme á los deseos de error;  
+> <sup>23</sup> Y á renovaros en el espíritu de vuestra mente,  
+> <sup>24</sup> Y vestir el nuevo hombre que es criado conforme á Dios en justicia y en santidad de verdad.  
+> <sup>25</sup> Por lo cual, dejada la mentira, hablad verdad cada uno con su prójimo; porque somos miembros los unos de los otros.  
+> <sup>26</sup> Airaos, y no pequéis; no se ponga el sol sobre vuestro enojo;  
+> <sup>27</sup> Ni deis lugar al diablo.  
+> <sup>28</sup> El que hurtaba, no hurte más; antes trabaje, obrando con sus manos lo que es bueno, para que tenga de qué dar al que padeciere necesidad.  
+> <sup>29</sup> Ninguna palabra torpe salga de vuestra boca, sino la que sea buena para edificación, para que dé gracia á los oyentes.  
+> <sup>30</sup> Y no contristéis al Espíritu Santo de Dios, con el cual estáis sellados para el día de la redención.  
+> <sup>31</sup> Toda amargura, y enojo, é ira, y voces, y maledicencia sea quitada de vosotros, y toda malicia:  
+> <sup>32</sup> Antes sed los unos con los otros benignos, misericordiosos, perdonándoos los unos á los otros, como también Dios os perdonó en Cristo.  
+
+**Romanos 12:1**
+
+> <sup>1</sup> ASÍ que, hermanos, os ruego por las misericordias de Dios, que presentéis vuestros cuerpos en sacrificio vivo, santo, agradable á Dios, que es vuestro racional culto.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -272,6 +320,31 @@ Respuesta: El relato cuenta de un hombre que acumuló para sí; el programa lo l
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Romanos 8:35-37; Juan 16:33; 2 Pedro 3:17-18; Hebreos 6:13-15 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Romanos 8:35-37**
+
+> <sup>35</sup> ¿Quién nos apartará del amor de Cristo? tribulación? ó angustia? ó persecución? ó hambre? ó desnudez? ó peligro? ó cuchillo?  
+> <sup>36</sup> Como está escrito: Por causa de ti somos muertos todo el tiempo: somos estimados como ovejas de matadero.  
+> <sup>37</sup> Antes, en todas estas cosas hacemos más que vencer por medio de aquel que nos amó.  
+
+**Juan 16:33**
+
+> <sup>33</sup> Estas cosas os he hablado, para que en mí tengáis paz. En el mundo tendréis aflicción: mas confiad, yo he vencido al mundo.  
+
+**2 Pedro 3:17-18**
+
+> <sup>17</sup> Así que vosotros, oh amados, pues estáis amonestados, guardaos que por el error de los abominables no seáis juntamente extraviados, y caigáis de vuestra firmeza.  
+> <sup>18</sup> Mas creced en la gracia y conocimiento de nuestro Señor y Salvador Jesucristo. A él sea gloria ahora y hasta el día de la eternidad. Amén.  
+
+**Hebreos 6:13-15**
+
+> <sup>13</sup> Porque prometiendo Dios á Abraham, no pudiendo jurar por otro mayor, juró por sí mismo,  
+> <sup>14</sup> Diciendo: De cierto te bendeciré bendiciendo, y multiplicando te multiplicaré.  
+> <sup>15</sup> Y así, esperando con largura de ánimo, alcanzó la promesa.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -476,6 +549,34 @@ Respuesta: El relato cuenta que Jesús avisa de aflicciones y anima; la tradici�
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Proverbios 13:1; Proverbios 12:1; 2 Pedro 1:3-11; Gálatas 6:9 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Proverbios 13:1**
+
+> <sup>1</sup> EL hijo sabio toma el consejo del padre: mas el burlador no escucha las reprensiones.  
+
+**Proverbios 12:1**
+
+> <sup>1</sup> EL que ama la corrección ama la sabiduría: mas el que aborrece la reprensión, es ignorante.  
+
+**2 Pedro 1:3-11**
+
+> <sup>3</sup> Como todas las cosas que pertenecen á la vida y á la piedad nos sean dadas de su divina potencia, por el conocimiento de aquel que nos ha llamado por su gloria y virtud:  
+> <sup>4</sup> Por las cuales nos son dadas preciosas y grandísimas promesas, para que por ellas fueseis hechos participantes de la naturaleza divina, habiendo huído de la corrupción que está en el mundo por concupiscencia.  
+> <sup>5</sup> Vosotros también, poniendo toda diligencia por esto mismo, mostrad en vuestra fe virtud, y en la virtud ciencia;  
+> <sup>6</sup> Y en la ciencia templanza, y en la templanza paciencia, y en la paciencia temor de Dios;  
+> <sup>7</sup> Y en el temor de Dios, amor fraternal, y en el amor fraternal caridad.  
+> <sup>8</sup> Porque si en vosotros hay estas cosas, y abundan, no os dejarán estar ociosos, ni estériles en el conocimiento de nuestro Señor Jesucristo.  
+> <sup>9</sup> Mas el que no tiene estas cosas, es ciego, y tiene la vista muy corta, habiendo olvidado la purificación de sus antiguos pecados.  
+> <sup>10</sup> Por lo cual, hermanos, procurad tanto más de hacer firme vuestra vocación y elección; porque haciendo estas cosas, no caeréis jamás.  
+> <sup>11</sup> Porque de esta manera os será abundantemente administrada la entrada en el reino eterno de nuestro Señor y Salvador Jesucristo.  
+
+**Gálatas 6:9**
+
+> <sup>9</sup> No nos cansemos, pues, de hacer bien; que á su tiempo segaremos, si no hubiéremos desmayado.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. La Biblia es opcional: la clase resume los pasajes que usa. Los personajes y los casos son inventados.
@@ -679,6 +780,33 @@ Respuesta: El texto anima a no cansarse de hacer el bien; el programa lo lee com
 | Cierre | 10 min | Ticket: responde «¿Qué entiende el programa por servir y qué acciones concretas de servicio caben en el entorno escolar?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Marcos 10:42-45; Romanos 12:11; Marcos 9:35; Salmos 37:23; Tito 3:8 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Marcos 10:42-45**
+
+> <sup>42</sup> Mas Jesús, llamándolos, les dice: Sabéis que los que se ven ser príncipes entre las gentes, se enseñorean de ellas, y los que entre ellas son grandes, tienen sobre ellas potestad.  
+> <sup>43</sup> Mas no será así entre vosotros: antes cualquiera que quisiere hacerse grande entre vosotros, será vuestro servidor;  
+> <sup>44</sup> Y cualquiera de vosotros que quisiere hacerse el primero, será siervo de todos.  
+> <sup>45</sup> Porque el Hijo del hombre tampoco vino para ser servido, mas para servir, y dar su vida en rescate por muchos.  
+
+**Romanos 12:11**
+
+> <sup>11</sup> En el cuidado no perezosos; ardientes en espíritu; sirviendo al Señor;  
+
+**Marcos 9:35**
+
+> <sup>35</sup> Entonces sentándose, llamó á los doce, y les dice: Si alguno quiere ser el primero, será el postrero de todos, y el servidor de todos.  
+
+**Salmos 37:23**
+
+> <sup>23</sup> Por Jehová son ordenados los pasos del hombre, y aprueba su camino.  
+
+**Tito 3:8**
+
+> <sup>8</sup> Palabra fiel, y estas cosas quiero que afirmes, para que los que creen á Dios procuren gobernarse en buenas obras. Estas cosas son buenas y útiles á los hombres.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

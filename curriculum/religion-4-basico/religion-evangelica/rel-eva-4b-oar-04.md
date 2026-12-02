@@ -45,9 +45,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -70,6 +70,19 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué enseña esta tradición sobre el origen de la Biblia?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La Biblia, un libro inspirado»; el docente narra 2 Timoteo 3:16-17; 2 Pedro 1:21 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**2 Timoteo 3:16-17**
+
+> <sup>16</sup> Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,  
+> <sup>17</sup> Para que el hombre de Dios sea perfecto, enteramente instruído para toda buena obra.  
+
+**2 Pedro 1:21**
+
+> <sup>21</sup> Porque la profecía no fué en los tiempos pasados traída por voluntad humana, sino los santos hombres de Dios hablaron siendo inspirados del Espíritu Santo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -275,6 +288,18 @@ Respuesta: Enseñar, reprender, corregir y formar en lo justo
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Las partes del Antiguo Testamento»; el docente narra Salmo 119:14; Salmo 119:16 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmo 119:14**
+
+> <sup>14</sup> Heme gozado en el camino de tus testimonios, como sobre toda riqueza.  
+
+**Salmo 119:16**
+
+> <sup>16</sup> Recrearéme en tus estatutos: no me olvidaré de tus palabras.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Si tienes una Biblia, mira su índice y ubica las citas. No necesitas comprar nada.
@@ -478,6 +503,18 @@ Respuesta: En los libros históricos
 | Cierre | 10 min | Ticket: responde «¿Qué grupos forman el Nuevo Testamento y cuál va primero?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Las partes del Nuevo Testamento»; el docente narra Juan 5:39; Lucas 24:44 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 5:39**
+
+> <sup>39</sup> Escudriñad las Escrituras, porque á vosotros os parece que en ellas tenéis la vida eterna; y ellas son las que dan testimonio de mí.  
+
+**Lucas 24:44**
+
+> <sup>44</sup> Y él les dijo: Estas son las palabras que os hablé, estando aún con vosotros: que era necesario que se cumpliesen todas las cosas que están escritas de mí en la ley de Moisés, y en los profetas, y en los salmos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -683,6 +720,24 @@ Respuesta: Después
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Cómo se transmitió la Biblia»; el docente narra Salmo 119:13-14; Deuteronomio 6:6-7; Jeremías 36:4 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Salmo 119:13-14**
+
+> <sup>13</sup> Con mis labios he contado todos los juicios de tu boca.  
+> <sup>14</sup> Heme gozado en el camino de tus testimonios, como sobre toda riqueza.  
+
+**Deuteronomio 6:6-7**
+
+> <sup>6</sup> Y estas palabras que yo te mando hoy, estarán sobre tu corazón:  
+> <sup>7</sup> Y las repetirás á tus hijos, y hablarás de ellas estando en tu casa, y andando por el camino, y al acostarte, y cuando te levantes:  
+
+**Jeremías 36:4**
+
+> <sup>4</sup> Y llamó Jeremías á Baruch hijo de Nerías, y escribió Baruch de boca de Jeremías, en un rollo de libro, todas las palabras que Jehová le había hablado.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Si tienes una Biblia, mira su índice y ubica las citas. No necesitas comprar nada.
@@ -886,6 +941,26 @@ Respuesta: 33 años
 | Cierre | 10 min | Ticket: responde «¿Qué dice cada pasaje sobre la sabiduría?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La sabiduría que enseña la Biblia»; el docente narra Proverbios 1:7; Proverbios 3:13; Eclesiastés 7:19; Salmo 119:106 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Proverbios 1:7**
+
+> <sup>7</sup> El principio de la sabiduría es el temor de Jehová: los insensatos desprecian la sabiduría y la enseñanza.  
+
+**Proverbios 3:13**
+
+> <sup>13</sup> Bienaventurado el hombre que halla la sabiduría, y que obtiene la inteligencia:  
+
+**Eclesiastés 7:19**
+
+> <sup>19</sup> La sabiduría fortifica al sabio más que diez poderosos la ciudad en que fueron.  
+
+**Salmo 119:106**
+
+> <sup>106</sup> Juré y ratifiqué el guardar los juicios de tu justicia.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1091,6 +1166,27 @@ Respuesta: Eclesiastés 7:19
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús, el centro de la Biblia»; el docente narra Juan 1:1; Juan 1:14; Colosenses 1:19-20; Lucas 24:27 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 1:1**
+
+> <sup>1</sup> EN el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios.  
+
+**Juan 1:14**
+
+> <sup>14</sup> Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.  
+
+**Colosenses 1:19-20**
+
+> <sup>19</sup> Por cuanto agradó al Padre que en él habitase toda plenitud,  
+> <sup>20</sup> Y por él reconciliar todas las cosas á sí, pacificando por la sangre de su cruz, así lo que está en la tierra como lo que está en los cielos.  
+
+**Lucas 24:27**
+
+> <sup>27</sup> Y comenzando desde Moisés, y de todos los profetas, declarábales en todas las Escrituras lo que de él decían.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno y lápiz. Si tienes una Biblia, mira su índice y ubica las citas. No necesitas comprar nada.
@@ -1294,6 +1390,45 @@ Respuesta: Lucas 24:27
 | Cierre | 10 min | Ticket: responde «¿Qué enseña cada parábola sobre el Reino de Dios?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Las parábolas de Jesús»; el docente narra Lucas 15:11-32; Mateo 13:44-50 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 15:11-32**
+
+> <sup>11</sup> Y dijo: Un hombre tenía dos hijos;  
+> <sup>12</sup> Y el menor de ellos dijo á su padre: Padre, dame la parte de la hacienda que me pertenece: y les repartió la hacienda.  
+> <sup>13</sup> Y no muchos días después, juntándolo todo el hijo menor, partió lejos á una provincia apartada; y allí desperdició su hacienda viviendo perdidamente.  
+> <sup>14</sup> Y cuando todo lo hubo malgastado, vino una grande hambre en aquella provincia, y comenzóle á faltar.  
+> <sup>15</sup> Y fué y se llegó á uno de los ciudadanos de aquella tierra, el cual le envió á su hacienda para que apacentase los puercos.  
+> <sup>16</sup> Y deseaba henchir su vientre de las algarrobas que comían los puercos; mas nadie se las daba.  
+> <sup>17</sup> Y volviendo en sí, dijo: ¡Cuántos jornaleros en casa de mi padre tienen abundancia de pan, y yo aquí perezco de hambre!  
+> <sup>18</sup> Me levantaré, é iré á mi padre, y le diré: Padre, he pecado contra el cielo, y contra ti;  
+> <sup>19</sup> Ya no soy digno de ser llamado tu hijo; hazme como á uno de tus jornaleros.  
+> <sup>20</sup> Y levantándose, vino á su padre. Y como aun estuviese lejos, viólo su padre, y fué movido á misericordia, y corrió, y echóse sobre su cuello, y besóle.  
+> <sup>21</sup> Y el hijo le dijo: Padre, he pecado contra el cielo, y contra ti, y ya no soy digno de ser llamado tu hijo.  
+> <sup>22</sup> Mas el padre dijo á sus siervos: Sacad el principal vestido, y vestidle; y poned un anillo en su mano, y zapatos en sus pies.  
+> <sup>23</sup> Y traed el becerro grueso, y matadlo, y comamos, y hagamos fiesta:  
+> <sup>24</sup> Porque este mi hijo muerto era, y ha revivido; habíase perdido, y es hallado. Y comenzaron á regocijarse.  
+> <sup>25</sup> Y su hijo el mayor estaba en el campo; el cual como vino, y llegó cerca de casa, oyó la sinfonía y las danzas;  
+> <sup>26</sup> Y llamando á uno de los criados, preguntóle qué era aquello.  
+> <sup>27</sup> Y él le dijo: Tu hermano ha venido; y tu padre ha muerto el becerro grueso, por haberle recibido salvo.  
+> <sup>28</sup> Entonces se enojó, y no quería entrar. Salió por tanto su padre, y le rogaba que entrase.  
+> <sup>29</sup> Mas él respondiendo, dijo al padre: He aquí tantos años te sirvo, no habiendo traspasado jamás tu mandamiento, y nunca me has dado un cabrito para gozarme con mis amigos:  
+> <sup>30</sup> Mas cuando vino éste tu hijo, que ha consumido tu hacienda con rameras, has matado para él el becerro grueso.  
+> <sup>31</sup> El entonces le dijo: Hijo, tú siempre estás conmigo, y todas mis cosas son tuyas.  
+> <sup>32</sup> Mas era menester hacer fiesta y holgar nos, porque este tu hermano muerto era, y ha revivido; habíase perdido, y es hallado.  
+
+**Mateo 13:44-50**
+
+> <sup>44</sup> Además, el reino de los cielos es semejante al tesoro escondido en el campo; el cual hallado, el hombre lo encubre, y de gozo de ello va, y vende todo lo que tiene, y compra aquel campo.  
+> <sup>45</sup> También el reino de los cielos es semejante al hombre tratante, que busca buenas perlas;  
+> <sup>46</sup> Que hallando una preciosa perla, fué y vendió todo lo que tenía, y la compró.  
+> <sup>47</sup> Asimismo el reino de los cielos es semejante á la red, que echada en la mar, coge de todas suertes de peces:  
+> <sup>48</sup> La cual estando llena, la sacaron á la orilla; y sentados, cogieron lo bueno en vasos, y lo malo echaron fuera.  
+> <sup>49</sup> Así será al fin del siglo: saldrán los ángeles, y apartarán á los malos de entre los justos,  
+> <sup>50</sup> Y los echarán en el horno del fuego: allí será el lloro y el crujir de dientes.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

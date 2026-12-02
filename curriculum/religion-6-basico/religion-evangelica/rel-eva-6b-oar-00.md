@@ -42,9 +42,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,6 +67,43 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué significan el pan y la copa según estos textos y esta tradición?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El significado de la última cena»; el docente narra Lucas 22:7-20; Juan 6:48-51; Juan 6:58; Colosenses 1:19-20 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Lucas 22:7-20**
+
+> <sup>7</sup> Y vino el día de los ázimos, en el cual era necesario matar la pascua.  
+> <sup>8</sup> Y envió á Pedro y á Juan, diciendo: Id, aparejadnos la pascua para que comamos.  
+> <sup>9</sup> Y ellos le dijeron: ¿Dónde quieres que aparejemos?  
+> <sup>10</sup> Y él les dijo: He aquí cuando entrareis en la ciudad, os encontrará un hombre que lleva un cántaro de agua: seguidle hasta la casa donde entrare,  
+> <sup>11</sup> Y decid al padre de la familia de la casa: El Maestro te dice: ¿Dónde está el aposento donde tengo de comer la pascua con mis discípulos?  
+> <sup>12</sup> Entonces él os mostrará un gran cenáculo aderezado; aparejad allí.  
+> <sup>13</sup> Fueron pues, y hallaron como les había dicho; y aparejaron la pascua.  
+> <sup>14</sup> Y como fué hora, sentóse á la mesa, y con él los apóstoles.  
+> <sup>15</sup> Y les dijo: En gran manera he deseado comer con vosotros esta pascua antes que padezca;  
+> <sup>16</sup> Porque os digo que no comeré más de ella, hasta que se cumpla en el reino de Dios.  
+> <sup>17</sup> Y tomando el vaso, habiendo dado gracias, dijo: Tomad esto, y partidlo entre vosotros;  
+> <sup>18</sup> Porque os digo, que no beberé más del fruto de la vid, hasta que el reino de Dios venga.  
+> <sup>19</sup> Y tomando el pan, habiendo dado gracias, partió, y les dió, diciendo: Esto es mi cuerpo, que por vosotros es dado: haced esto en memoria de mí.  
+> <sup>20</sup> Asimismo también el vaso, después que hubo cenado, diciendo: Este vaso es el nuevo pacto en mi sangre, que por vosotros se derrama.  
+
+**Juan 6:48-51**
+
+> <sup>48</sup> Yo soy el pan de vida.  
+> <sup>49</sup> Vuestros padres comieron el maná en el desierto, y son muertos.  
+> <sup>50</sup> Este es el pan que desciende del cielo, para que el que de él comiere, no muera.  
+> <sup>51</sup> Yo soy el pan vivo que he descendido del cielo: si alguno comiere de este pan, vivirá para siempre; y el pan que yo daré es mi carne, la cual yo daré por la vida del mundo.  
+
+**Juan 6:58**
+
+> <sup>58</sup> Este es el pan que descendió del cielo: no como vuestros padres comieron el maná, y son muertos: el que come de este pan, vivirá eternamente.  
+
+**Colosenses 1:19-20**
+
+> <sup>19</sup> Por cuanto agradó al Padre que en él habitase toda plenitud,  
+> <sup>20</sup> Y por él reconciliar todas las cosas á sí, pacificando por la sangre de su cruz, así lo que está en la tierra como lo que está en los cielos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -272,6 +309,36 @@ Respuesta: No. Juan lo cuenta en otro momento, anterior a la última cena
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesucristo entregó su vida por amor»; el docente narra Juan 3:16; Marcos 10:35-45; Juan 15:13; Romanos 5:8 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 3:16**
+
+> <sup>16</sup> Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.  
+
+**Marcos 10:35-45**
+
+> <sup>35</sup> Entonces Jacobo y Juan, hijos de Zebedeo, se llegaron á él, diciendo: Maestro, querríamos que nos hagas lo que pidiéremos.  
+> <sup>36</sup> Y él les dijo: ¿Qué queréis que os haga?  
+> <sup>37</sup> Y ellos le dijeron: Danos que en tu gloria nos sentemos el uno á tu diestra, y el otro á tu siniestra.  
+> <sup>38</sup> Entonces Jesús les dijo: No sabéis lo que pedís. ¿Podéis beber del vaso que yo bebo, ó ser bautizados del bautismo de que yo soy bautizado?  
+> <sup>39</sup> Y ellos dijeron: Podemos. Y Jesús les dijo: A la verdad, del vaso que yo bebo, beberéis; y del bautismo de que yo soy bautizado, seréis bautizados.  
+> <sup>40</sup> Mas que os sentéis á mi diestra y á mi siniestra, no es mío darlo, sino á quienes está aparejado.  
+> <sup>41</sup> Y como lo oyeron los diez, comenzaron á enojarse de Jacobo y de Juan.  
+> <sup>42</sup> Mas Jesús, llamándolos, les dice: Sabéis que los que se ven ser príncipes entre las gentes, se enseñorean de ellas, y los que entre ellas son grandes, tienen sobre ellas potestad.  
+> <sup>43</sup> Mas no será así entre vosotros: antes cualquiera que quisiere hacerse grande entre vosotros, será vuestro servidor;  
+> <sup>44</sup> Y cualquiera de vosotros que quisiere hacerse el primero, será siervo de todos.  
+> <sup>45</sup> Porque el Hijo del hombre tampoco vino para ser servido, mas para servir, y dar su vida en rescate por muchos.  
+
+**Juan 15:13**
+
+> <sup>13</sup> Nadie tiene mayor amor que este, que ponga alguno su vida por sus amigos.  
+
+**Romanos 5:8**
+
+> <sup>8</sup> Mas Dios encarece su caridad para con nosotros, porque siendo aún pecadores, Cristo murió por nosotros.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz y lápices de colores. Los relatos necesarios están contados en la clase. No necesitas internet ni comprar materiales.
@@ -476,6 +543,30 @@ Respuesta: Es grande quien sirve a los demás, no quien manda sobre ellos
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «El amor de Dios se muestra y se imita»; el docente narra Juan 3:16; Filipenses 2:5-8; Juan 13:34-35; Gálatas 6:2 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 3:16**
+
+> <sup>16</sup> Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.  
+
+**Filipenses 2:5-8**
+
+> <sup>5</sup> Haya, pues, en vosotros este sentir que hubo también en Cristo Jesús:  
+> <sup>6</sup> El cual, siendo en forma de Dios, no tuvo por usurpación ser igual á Dios:  
+> <sup>7</sup> Sin embargo, se anonadó á sí mismo, tomando forma de siervo, hecho semejante á los hombres;  
+> <sup>8</sup> Y hallado en la condición como hombre, se humilló á sí mismo, hecho obediente hasta la muerte, y muerte de cruz.  
+
+**Juan 13:34-35**
+
+> <sup>34</sup> Un mandamiento nuevo os doy: Que os améis unos á otros: como os he amado, que también os améis los unos á los otros.  
+> <sup>35</sup> En esto conocerán todos que sois mis discípulos, si tuviereis amor los unos con los otros.  
+
+**Gálatas 6:2**
+
+> <sup>2</sup> Sobrellevad los unos las cargas de los otros; y cumplid así la ley de Cristo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno u hojas, lápiz y lápices de colores. Los relatos necesarios están contados en la clase. No necesitas internet ni comprar materiales.
@@ -679,6 +770,90 @@ Respuesta: Ofrecerle llevar la mochila, si ella acepta
 | Cierre | 10 min | Ticket: responde «¿Por qué la resurrección es tan importante para esta tradición?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La trascendencia de la resurrección de Jesús»; el docente narra Mateo 28:1-10; Juan 20:1-29; Juan 21:1-14; 1 Corintios 15:1-11; 1 Tesalonicenses 4:14 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 28:1-10**
+
+> <sup>1</sup> Y LA víspera de sábado, que amanece para el primer día de la semana, vino María Magdalena, y la otra María, á ver el sepulcro.  
+> <sup>2</sup> Y he aquí, fué hecho un gran terremoto: porque el ángel del Señor, descendiendo del cielo y llegando, había revuelto la piedra, y estaba sentado sobre ella.  
+> <sup>3</sup> Y su aspecto era como un relámpago, y su vestido blanco como la nieve.  
+> <sup>4</sup> Y de miedo de él los guardas se asombraron, y fueron vueltos como muertos.  
+> <sup>5</sup> Y respondiendo el ángel, dijo á las mujeres: No temáis vosotras; porque yo sé que buscáis á Jesús, que fué crucificado.  
+> <sup>6</sup> No está aquí; porque ha resucitado, como dijo. Venid, ved el lugar donde fué puesto el Señor.  
+> <sup>7</sup> E id presto, decid á sus discípulos que ha resucitado de los muertos: y he aquí va delante de vosotros á Galilea; allí le veréis; he aquí, os lo he dicho.  
+> <sup>8</sup> Entonces ellas, saliendo del sepulcro con temor y gran gozo, fueron corriendo á dar las nuevas á sus discípulos. Y mientras iban á dar las nuevas á sus discípulos,  
+> <sup>9</sup> He aquí, Jesús les sale al encuentro, diciendo: Salve. Y ellas se llegaron y abrazaron sus pies, y le adoraron.  
+> <sup>10</sup> Entonces Jesús les dice: No temáis: id, dad las nuevas á mis hermanos, para que vayan á Galilea, y allí me verán.  
+
+**Juan 20:1-29**
+
+> <sup>1</sup> Y EL primer día de la semana, María Magdalena vino de mañana, siendo aún obscuro, al sepulcro; y vió la piedra quitada del sepulcro.  
+> <sup>2</sup> Entonces corrió, y vino á Simón Pedro, y al otro discípulo, al cual amaba Jesús, y les dice: Han llevado al Señor del sepulcro, y no sabemos dónde le han puesto.  
+> <sup>3</sup> Y salió Pedro, y el otro discípulo, y vinieron al sepulcro.  
+> <sup>4</sup> Y corrían los dos juntos; mas el otro discípulo corrió más presto que Pedro, y llegó primero al sepulcro.  
+> <sup>5</sup> Y bajándose á mirar, vió los lienzos echados; mas no entró.  
+> <sup>6</sup> Llegó luego Simón Pedro siguiéndole, y entró en el sepulcro, y vió los lienzos echados,  
+> <sup>7</sup> Y el sudario, que había estado sobre su cabeza, no puesto con los lienzos, sino envuelto en un lugar aparte.  
+> <sup>8</sup> Y entonces entró también el otro discípulo, que había venido primero al sepulcro, y vió, y creyó.  
+> <sup>9</sup> Porque aun no sabían la Escritura, que era necesario que él resucitase de los muertos.  
+> <sup>10</sup> Y volvieron los discípulos á los suyos.  
+> <sup>11</sup> Empero María estaba fuera llorando junto al sepulcro: y estando llorando, bajóse á mirar el sepulcro;  
+> <sup>12</sup> Y vió dos ángeles en ropas blancas que estaban sentados, el uno á la cabecera, y el otro á los pies, donde el cuerpo de Jesús había sido puesto.  
+> <sup>13</sup> Y dijéronle: Mujer, ¿por qué lloras? Díceles: Porque se han llevado á mi Señor, y no sé dónde le han puesto.  
+> <sup>14</sup> Y como hubo dicho esto, volvióse atrás, y vió á Jesús que estaba allí; mas no sabía que era Jesús.  
+> <sup>15</sup> Dícele Jesús: Mujer, ¿por qué lloras? ¿á quién buscas? Ella, pensando que era el hortelano, dícele: Señor, si tú lo has llevado, dime dónde lo has puesto, y yo lo llevaré.  
+> <sup>16</sup> Dícele Jesús: ¡María! Volviéndose ella, dícele: ¡Rabboni! que quiere decir, Maestro.  
+> <sup>17</sup> Dícele Jesús: No me toques: porque aun no he subido á mi Padre: mas ve á mis hermanos, y diles: Subo á mi Padre y á vuestro Padre, á mi Dios y á vuestro Dios.  
+> <sup>18</sup> Fué María Magdalena dando las nuevas á los discípulos de que había visto al Señor, y que él le había dicho estas cosas.  
+> <sup>19</sup> Y como fué tarde aquel día, el primero de la semana, y estando las puertas cerradas donde los discípulos estaban juntos por miedo de los Judíos, vino Jesús, y púsose en medio, y díjoles: Paz á vosotros.  
+> <sup>20</sup> Y como hubo dicho esto, mostróles las manos y el costado. Y los discípulos se gozaron viendo al Señor.  
+> <sup>21</sup> Entonces les dijo Jesús otra vez: Paz á vosotros; como me envió el Padre, así también yo os envío.  
+> <sup>22</sup> Y como hubo dicho esto, sopló, y díjoles: Tomad el Espíritu Santo:  
+> <sup>23</sup> A los que remitiereis los pecados, les son remitidos: á quienes los retuviereis, serán retenidos.  
+> <sup>24</sup> Empero Tomás, uno de los doce, que se dice el Dídimo, no estaba con ellos cuando Jesús vino.  
+> <sup>25</sup> Dijéronle pues los otros discípulos: Al Señor hemos visto. Y él les dijo: Si no viere en sus manos la señal de los clavos, y metiere mi dedo en el lugar de los clavos, y metiere mi mano en su costado, no creeré.  
+> <sup>26</sup> Y ocho días después, estaban otra vez sus discípulos dentro, y con ellos Tomás. Vino Jesús, las puertas cerradas, y púsose en medio, y dijo: Paz á vosotros.  
+> <sup>27</sup> Luego dice á Tomás: Mete tu dedo aquí, y ve mis manos: y alarga acá tu mano, y métela en mi costado: y no seas incrédulo, sino fiel.  
+> <sup>28</sup> Entonces Tomás respondió, y díjole: ¡Señor mío, y Dios mío!  
+> <sup>29</sup> Dícele Jesús: Porque me has visto, Tomás, creiste: bienaventurados los que no vieron y creyeron.  
+
+**Juan 21:1-14**
+
+> <sup>1</sup> DESPUÉS se manifestó Jesús otra vez á sus discípulos en la mar de Tiberias; y manifestóse de esta manera.  
+> <sup>2</sup> Estaban juntos Simón Pedro, y Tomás, llamado el Dídimo, y Natanael, el que era de Caná de Galilea, y los hijos de Zebedeo, y otros dos de sus discípulos.  
+> <sup>3</sup> Díceles Simón: A pescar voy. Dícenle: Vamos nosotros también contigo. Fueron, y subieron en una barca; y aquella noche no cogieron nada.  
+> <sup>4</sup> Y venida la mañana, Jesús se puso á la ribera: mas los discípulos no entendieron que era Jesús.  
+> <sup>5</sup> Y díjoles: Mozos, ¿tenéis algo de comer? Respondiéronle: No.  
+> <sup>6</sup> Y él les dice: Echad la red á la mano derecha del barco, y hallaréis. Entonces la echaron, y no la podían en ninguna manera sacar, por la multitud de los peces.  
+> <sup>7</sup> Entonces aquel discípulo, al cual amaba Jesús, dijo á Pedro: El Señor es. Y Simón Pedro, como oyó que era el Señor, ciñóse la ropa, porque estaba desnudo, y echóse á la mar.  
+> <sup>8</sup> Y los otros discípulos vinieron con el barco (porque no estaban lejos de tierra sino como doscientos codos), trayendo la red de peces.  
+> <sup>9</sup> Y como descendieron á tierra, vieron ascuas puestas, y un pez encima de ellas, y pan.  
+> <sup>10</sup> Díceles Jesús: Traed de los peces que cogisteis ahora.  
+> <sup>11</sup> Subió Simón Pedro, y trajo la red á tierra, llena de grandes peces, ciento cincuenta y tres: y siendo tantos, la red no se rompió.  
+> <sup>12</sup> Díceles Jesús: Venid, comed. Y ninguno de los discípulos osaba preguntarle: ¿Tú, quién eres? sabiendo que era el Señor.  
+> <sup>13</sup> Viene pues Jesús, y toma el pan, y les da; y asimismo del pez.  
+> <sup>14</sup> Esta era ya la tercera vez que Jesús se manifestó á sus discípulos, habiendo resucitado de los muertos.  
+
+**1 Corintios 15:1-11**
+
+> <sup>1</sup> ADEMÁS os declaro, hermanos, el evangelio que os he predicado, el cual también recibisteis, en el cual también perseveráis;  
+> <sup>2</sup> Por el cual asimismo, si retenéis la palabra que os he predicado, sois salvos, si no creísteis en vano.  
+> <sup>3</sup> Porque primeramente os he enseñado lo que asimismo recibí: Que Cristo fué muerto por nuestros pecados, conforme á las Escrituras;  
+> <sup>4</sup> Y que fué sepultado, y que resucitó al tercer día, conforme á las Escrituras;  
+> <sup>5</sup> Y que apareció á Cefas, y después á los doce.  
+> <sup>6</sup> Después apareció á más de quinientos hermanos juntos; de los cuales muchos viven aún, y otros son muertos.  
+> <sup>7</sup> Después apareció á Jacobo; después á todos los apóstoles.  
+> <sup>8</sup> Y el postrero de todos, como á un abortivo, me apareció á mí.  
+> <sup>9</sup> Porque yo soy el más pequeño de los apóstoles, que no soy digno de ser llamado apóstol, porque perseguí la iglesia de Dios.  
+> <sup>10</sup> Empero por la gracia de Dios soy lo que soy: y su gracia no ha sido en vano para conmigo; antes he trabajado más que todos ellos: pero no yo, sino la gracia de Dios que fué conmigo.  
+> <sup>11</sup> Porque, ó sea yo ó sean ellos, así predicamos, y así habéis creído.  
+
+**1 Tesalonicenses 4:14**
+
+> <sup>14</sup> Porque si creemos que Jesús murió y resucitó, así también traerá Dios con él á los que durmieron en Jesús.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

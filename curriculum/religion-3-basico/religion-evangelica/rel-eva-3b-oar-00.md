@@ -41,9 +41,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2020/03/Programa-de-ense%C3%B1anza-b%C3%A1sica.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,6 +66,54 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Cómo recibió la gente a Jesús y qué gritaba?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús es aclamado como rey en Jerusalén»; el docente narra Mateo 21:1-11; Marcos 11:1-11; Lucas 19:28-40 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 21:1-11**
+
+> <sup>1</sup> Y COMO se acercaron á Jerusalem, y vinieron á Bethfagé, al monte de las Olivas, entonces Jesús envió dos discípulos,  
+> <sup>2</sup> Diciéndoles: Id á la aldea que está delante de vosotros, y luego hallaréis una asna atada, y un pollino con ella: desatad la, y traédme los.  
+> <sup>3</sup> Y si alguno os dijere algo, decid: El Señor los ha menester. Y luego los dejará.  
+> <sup>4</sup> Y todo esto fué hecho, para que se cumpliese lo que fué dicho por el profeta, que dijo:  
+> <sup>5</sup> Decid á la hija de Sión: He aquí, tu Rey viene á ti, manso, y sentado sobre una asna, y sobre un pollino, hijo de animal de yugo.  
+> <sup>6</sup> Y los discípulos fueron, é hicieron como Jesús les mandó;  
+> <sup>7</sup> Y trajeron el asna y el pollino, y pusieron sobre ellos sus mantos; y se sentó sobre ellos.  
+> <sup>8</sup> Y la compañía, que era muy numerosa, tendía sus mantos en el camino: y otros cortaban ramos de los árboles, y los tendían por el camino.  
+> <sup>9</sup> Y las gentes que iban delante, y las que iban detrás, aclamaban diciendo: ¡Hosanna al Hijo de David! ¡Bendito el que viene en el nombre del Señor! ¡Hosanna en las alturas!  
+> <sup>10</sup> Y entrando él en Jerusalem, toda la ciudad se alborotó, diciendo: ¿Quién es éste?  
+> <sup>11</sup> Y las gentes decían: Este es Jesús, el profeta, de Nazaret de Galilea.  
+
+**Marcos 11:1-11**
+
+> <sup>1</sup> Y COMO fueron cerca de Jerusalem, de Bethphagé, y de Bethania, al monte de las Olivas, envía dos de sus discípulos,  
+> <sup>2</sup> Y les dice: Id al lugar que está delante de vosotros, y luego entrados en él, hallaréis un pollino atado, sobre el cual ningún hombre ha subido; desatadlo y traedlo.  
+> <sup>3</sup> Y si alguien os dijere: ¿Por qué hacéis eso? decid que el Señor lo ha menester: y luego lo enviará acá.  
+> <sup>4</sup> Y fueron, y hallaron el pollino atado á la puerta fuera, entre dos caminos; y le desataron.  
+> <sup>5</sup> Y unos de los que estaban allí, les dijeron: ¿Qué hacéis desatando el pollino?  
+> <sup>6</sup> Ellos entonces les dijeron como Jesús había mandado: y los dejaron.  
+> <sup>7</sup> Y trajeron el pollino á Jesús, y echaron sobre él sus vestidos, y se sentó sobre él.  
+> <sup>8</sup> Y muchos tendían sus vestidos por el camino, y otros cortaban hojas de los árboles, y las tendían por el camino.  
+> <sup>9</sup> Y los que iban delante, y los que iban detrás, daban voces diciendo: ¡Hosanna! Bendito el que viene en el nombre del Señor.  
+> <sup>10</sup> Bendito el reino de nuestro padre David que viene: ¡Hosanna en las alturas!  
+> <sup>11</sup> Y entró Jesús en Jerusalem, y en el templo: y habiendo mirado alrededor todas las cosas, y siendo ya tarde, salióse á Bethania con los doce.  
+
+**Lucas 19:28-40**
+
+> <sup>28</sup> Y dicho esto, iba delante subiendo á Jerusalem.  
+> <sup>29</sup> Y aconteció, que llegando cerca de Bethfagé, y de Bethania, al monte que se llama de las Olivas, envió dos de sus discípulos,  
+> <sup>30</sup> Diciendo: Id á la aldea de enfrente; en la cual como entrareis, hallaréis un pollino atado, en el que ningún hombre se ha sentado jamás; desatadlo, y traedlo.  
+> <sup>31</sup> Y si alguien os preguntare, ¿por qué lo desatáis? le responderéis así: Porque el Señor lo ha menester.  
+> <sup>32</sup> Y fueron los que habían sido enviados, y hallaron como les dijo.  
+> <sup>33</sup> Y desatando ellos el pollino, sus dueños les dijeron: ¿Por qué desatáis el pollino?  
+> <sup>34</sup> Y ellos dijeron: Porque el Señor lo ha menester.  
+> <sup>35</sup> Y trajéronlo á Jesús; y habiendo echado sus vestidos sobre el pollino, pusieron á Jesús encima.  
+> <sup>36</sup> Y yendo él tendían sus capas por el camino.  
+> <sup>37</sup> Y como llegasen ya cerca de la bajada del monte de las Olivas, toda la multitud de los discípulos, gozándose, comenzaron á alabar á Dios á gran voz por todas las maravillas que habían visto,  
+> <sup>38</sup> Diciendo: ¡Bendito el rey que viene en el nombre del Señor: paz en el cielo, y gloria en lo altísimo!  
+> <sup>39</sup> Entonces algunos de los Fariseos de la compañía, le dijeron: Maestro, reprende á tus discípulos.  
+> <sup>40</sup> Y él respondiendo, les dijo: Os digo que si éstos callaren, las piedras clamarán.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -271,6 +319,39 @@ Respuesta: Mateo y Marcos
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «La noche de la Última Cena»; el docente narra Lucas 22:7-20; Mateo 26:26-28; Marcos 14:22-24 con palabras sencillas. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Lucas 22:7-20**
+
+> <sup>7</sup> Y vino el día de los ázimos, en el cual era necesario matar la pascua.  
+> <sup>8</sup> Y envió á Pedro y á Juan, diciendo: Id, aparejadnos la pascua para que comamos.  
+> <sup>9</sup> Y ellos le dijeron: ¿Dónde quieres que aparejemos?  
+> <sup>10</sup> Y él les dijo: He aquí cuando entrareis en la ciudad, os encontrará un hombre que lleva un cántaro de agua: seguidle hasta la casa donde entrare,  
+> <sup>11</sup> Y decid al padre de la familia de la casa: El Maestro te dice: ¿Dónde está el aposento donde tengo de comer la pascua con mis discípulos?  
+> <sup>12</sup> Entonces él os mostrará un gran cenáculo aderezado; aparejad allí.  
+> <sup>13</sup> Fueron pues, y hallaron como les había dicho; y aparejaron la pascua.  
+> <sup>14</sup> Y como fué hora, sentóse á la mesa, y con él los apóstoles.  
+> <sup>15</sup> Y les dijo: En gran manera he deseado comer con vosotros esta pascua antes que padezca;  
+> <sup>16</sup> Porque os digo que no comeré más de ella, hasta que se cumpla en el reino de Dios.  
+> <sup>17</sup> Y tomando el vaso, habiendo dado gracias, dijo: Tomad esto, y partidlo entre vosotros;  
+> <sup>18</sup> Porque os digo, que no beberé más del fruto de la vid, hasta que el reino de Dios venga.  
+> <sup>19</sup> Y tomando el pan, habiendo dado gracias, partió, y les dió, diciendo: Esto es mi cuerpo, que por vosotros es dado: haced esto en memoria de mí.  
+> <sup>20</sup> Asimismo también el vaso, después que hubo cenado, diciendo: Este vaso es el nuevo pacto en mi sangre, que por vosotros se derrama.  
+
+**Mateo 26:26-28**
+
+> <sup>26</sup> Y comiendo ellos, tomó Jesús el pan, y bendijo, y lo partió, y dió á sus discípulos, y dijo: Tomad, comed: esto es mi cuerpo.  
+> <sup>27</sup> Y tomando el vaso, y hechas gracias, les dió, diciendo: Bebed de él todos;  
+> <sup>28</sup> Porque esto es mi sangre del nuevo pacto, la cual es derramada por muchos para remisión de los pecados.  
+
+**Marcos 14:22-24**
+
+> <sup>22</sup> Y estando ellos comiendo, tomó Jesús pan, y bendiciendo, partió y les dió, y dijo: Tomad, esto es mi cuerpo.  
+> <sup>23</sup> Y tomando el vaso, habiendo hecho gracias, les dió: y bebieron de él todos.  
+> <sup>24</sup> Y les dice: Esto es mi sangre del nuevo pacto, que por muchos es derramada.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno, lápiz y lápices de colores. No necesitas comprar nada.
@@ -474,6 +555,69 @@ Respuesta: La copa se une con el pacto nuevo
 | Cierre | 10 min | Ticket: responde «¿En qué orden ocurren los hechos y qué enseña esta tradición sobre ellos?» y comparte una duda; todas las respuestas respetuosas se escuchan. |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Jesús es tomado prisionero, muere y resucita»; el docente narra Marcos 14:43-52; Juan 18:1-19; Lucas 23:44-46; Lucas 24:1-7; Lucas 24:46; Juan 15:13 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Marcos 14:43-52**
+
+> <sup>43</sup> Y luego, aun hablando él, vino Judas, que era uno de los doce, y con él una compañía con espadas y palos, de parte de los príncipes de los sacerdotes, y de los escribas y de los ancianos.  
+> <sup>44</sup> Y el que le entregaba les había dado señal común, diciendo: Al que yo besare, aquél es: prendedle, y llevadle con seguridad.  
+> <sup>45</sup> Y como vino, se acercó luego á él, y le dice: Maestro, Maestro. Y le besó.  
+> <sup>46</sup> Entonces ellos echaron en él sus manos, y le prendieron.  
+> <sup>47</sup> Y uno de los que estaban allí, sacando la espada, hirió al siervo del sumo sacerdote, y le cortó la oreja.  
+> <sup>48</sup> Y respondiendo Jesús, les dijo: ¿Como á ladrón habéis salido con espadas y con palos á tomarme?  
+> <sup>49</sup> Cada día estaba con vosotros enseñando en el templo, y no me tomasteis; pero es así, para que se cumplan las Escrituras.  
+> <sup>50</sup> Entonces dejándole todos sus discípulos, huyeron.  
+> <sup>51</sup> Empero un mancebillo le seguía cubierto de una sábana sobre el cuerpo desnudo; y los mancebos le prendieron:  
+> <sup>52</sup> Mas él, dejando la sábana, se huyó de ellos desnudo.  
+
+**Juan 18:1-19**
+
+> <sup>1</sup> COMO Jesús hubo dicho estas cosas, salióse con sus discípulos tras el arroyo de Cedrón, donde estaba un huerto, en el cual entró Jesús y sus discípulos.  
+> <sup>2</sup> Y también Judas, el que le entregaba, sabía aquel lugar; porque muchas veces Jesús se juntaba allí con sus discípulos.  
+> <sup>3</sup> Judas pues tomando una compañía, y ministros de los pontífices y de los Fariseos, vino allí con linternas y antorchas, y con armas.  
+> <sup>4</sup> Empero Jesús, sabiendo todas las cosas que habían de venir sobre él, salió delante, y díjoles: ¿A quién buscáis?  
+> <sup>5</sup> Respondiéronle: A Jesús Nazareno. Díceles Jesús: Yo soy. (Y estaba también con ellos Judas, el que le entregaba.)  
+> <sup>6</sup> Y como les dijo, Yo soy, volvieron atrás, y cayeron en tierra.  
+> <sup>7</sup> Volvióles, pues, á preguntar: ¿A quién buscáis? Y ellos dijeron: A Jesús Nazareno.  
+> <sup>8</sup> Respondió Jesús: Os he dicho que yo soy: pues si á mí buscáis, dejad ir á éstos.  
+> <sup>9</sup> Para que se cumpliese la palabra que había dicho: De los que me diste, ninguno de ellos perdí.  
+> <sup>10</sup> Entonces Simón Pedro, que tenía espada, sacóla, é hirió al siervo del pontífice, y le cortó la oreja derecha. Y el siervo se llamaba Malco.  
+> <sup>11</sup> Jesús entonces dijo á Pedro: Mete tu espada en la vaina: el vaso que el Padre me ha dado, ¿no lo tengo de beber?  
+> <sup>12</sup> Entonces la compañía y el tribuno, y los ministros de los Judíos, prendieron á Jesús y le ataron,  
+> <sup>13</sup> Y lleváronle primeramente á Anás; porque era suegro de Caifás, el cual era pontífice de aquel año.  
+> <sup>14</sup> Y era Caifás el que había dado el consejo á los Judíos, que era necesario que un hombre muriese por el pueblo.  
+> <sup>15</sup> Y seguía á Jesús Simón Pedro, y otro discípulo. Y aquel discípulo era conocido del pontífice, y entró con Jesús al atrio del pontífice;  
+> <sup>16</sup> Mas Pedro estaba fuera á la puerta. Y salió aquel discípulo que era conocido del pontífice, y habló á la portera, y metió dentro á Pedro.  
+> <sup>17</sup> Entonces la criada portera dijo á Pedro: ¿No eres tú también de los discípulos de este hombre? Dice él: No soy.  
+> <sup>18</sup> Y estaban en pie los siervos y los ministros que habían allegado las ascuas; porque hacía frío, y calentábanse: y estaba también con ellos Pedro en pie, calentándose.  
+> <sup>19</sup> Y el pontífice preguntó á Jesús acerca de sus discípulos y de su doctrina.  
+
+**Lucas 23:44-46**
+
+> <sup>44</sup> Y cuando era como la hora de sexta, fueron hechas tinieblas sobre toda la tierra hasta la hora de nona.  
+> <sup>45</sup> Y el sol se obscureció: y el velo del templo se rompió por medio.  
+> <sup>46</sup> Entonces Jesús, clamando á gran voz, dijo: Padre, en tus manos encomiendo mi espíritu. Y habiendo dicho esto, espiró.  
+
+**Lucas 24:1-7**
+
+> <sup>1</sup> Y EL primer día de la semana, muy de mañana, vinieron al sepulcro, trayendo las drogas aromáticas que habían aparejado, y algunas otras mujeres con ellas.  
+> <sup>2</sup> Y hallaron la piedra revuelta del sepulcro.  
+> <sup>3</sup> Y entrando, no hallaron el cuerpo del Señor Jesús.  
+> <sup>4</sup> Y aconteció, que estando ellas espantadas de esto, he aquí se pararon junto á ellas dos varones con vestiduras resplandecientes;  
+> <sup>5</sup> Y como tuviesen ellas temor, y bajasen el rostro á tierra, les dijeron: ¿Por qué buscáis entre los muertos al que vive?  
+> <sup>6</sup> No está aquí, mas ha resucitado: acordaos de lo que os habló, cuando aun estaba en Galilea,  
+> <sup>7</sup> Diciendo: Es menester que el Hijo del hombre sea entregado en manos de hombres pecadores, y que sea crucificado, y resucite al tercer día.  
+
+**Lucas 24:46**
+
+> <sup>46</sup> Y díjoles: Así está escrito, y así fué necesario que el Cristo padeciese, y resucitase de los muertos al tercer día;  
+
+**Juan 15:13**
+
+> <sup>13</sup> Nadie tiene mayor amor que este, que ponga alguno su vida por sus amigos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

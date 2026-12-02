@@ -49,9 +49,9 @@
 - [Programa de Religión Evangélica (PDF publicado por la institución religiosa)](https://conaevbiobio.cl/wp-content/uploads/2025/06/Programa-Religion-Evangelica-2020.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas (libro, capítulo y versículo). El repositorio no reproduce traducciones bíblicas: se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas.
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -74,6 +74,39 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Cierre | 10 min | Ticket: responde «¿Qué dicen los textos sobre cómo se manifiesta el amor de Dios y qué ve en ello el programa?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Juan 3:16; 1 Juan 4:7-19; Romanos 5:5-10 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 3:16**
+
+> <sup>16</sup> Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.  
+
+**1 Juan 4:7-19**
+
+> <sup>7</sup> Carísimos, amémonos unos á otros; porque el amor es de Dios. Cualquiera que ama, es nacido de Dios, y conoce á Dios.  
+> <sup>8</sup> El que no ama, no conoce á Dios; porque Dios es amor.  
+> <sup>9</sup> En esto se mostró el amor de Dios para con nosotros, en que Dios envió á su Hijo unigénito al mundo, para que vivamos por él.  
+> <sup>10</sup> En esto consiste el amor: no que nosotros hayamos amado á Dios, sino que él nos amó á nosotros, y ha enviado á su Hijo en propiciación por nuestros pecados.  
+> <sup>11</sup> Amados, si Dios así nos ha amado, debemos también nosotros amarnos unos á otros.  
+> <sup>12</sup> Ninguno vió jamás á Dios. Si nos amamos unos á otros, Dios está en nosotros, y su amor es perfecto en nosotros:  
+> <sup>13</sup> En esto conocemos que estamos en él, y él en nosotros, en que nos ha dado de su Espíritu.  
+> <sup>14</sup> Y nosotros hemos visto y testificamos que el Padre ha enviado al Hijo para ser Salvador del mundo.  
+> <sup>15</sup> Cualquiera que confesare que Jesús es el Hijo de Dios, Dios está en él, y él en Dios.  
+> <sup>16</sup> Y nosotros hemos conocido y creído el amor que Dios tiene para con nosotros. Dios es amor; y el que vive en amor, vive en Dios, y Dios en él.  
+> <sup>17</sup> En esto es perfecto el amor con nosotros, para que tengamos confianza en el día del juicio; pues como él es, así somos nosotros en este mundo.  
+> <sup>18</sup> En amor no hay temor; mas el perfecto amor echa fuera el temor: porque el temor tiene pena. De donde el que teme, no está perfecto en el amor.  
+> <sup>19</sup> Nosotros le amamos á él, porque él nos amó primero.  
+
+**Romanos 5:5-10**
+
+> <sup>5</sup> Y la esperanza no avergüenza; porque el amor de Dios está derramado en nuestros corazones por el Espíritu Santo que nos es dado.  
+> <sup>6</sup> Porque Cristo, cuando aun éramos flacos, á su tiempo murió por los impíos.  
+> <sup>7</sup> Ciertamente apenas muere alguno por un justo: con todo podrá ser que alguno osara morir por el bueno.  
+> <sup>8</sup> Mas Dios encarece su caridad para con nosotros, porque siendo aún pecadores, Cristo murió por nosotros.  
+> <sup>9</sup> Luego mucho más ahora, justificados en su sangre, por él seremos salvos de la ira.  
+> <sup>10</sup> Porque si siendo enemigos, fuimos reconciliados con Dios por la muerte de su Hijo, mucho más, estando reconciliados, seremos salvos por su vida.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -280,6 +313,32 @@ Respuesta: La primera es texto y la segunda es conclusión del programa.
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Marcos 1:14-15; Hechos 20:21; Efesios 2:8-9; Juan 1:12; 1 Juan 4:19 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Marcos 1:14-15**
+
+> <sup>14</sup> Mas después que Juan fué encarcelado, Jesús vino á Galilea predicando el evangelio del reino de Dios,  
+> <sup>15</sup> Y diciendo: El tiempo es cumplido, y el reino de Dios está cerca: arrepentíos, y creed al evangelio.  
+
+**Hechos 20:21**
+
+> <sup>21</sup> Testificando á los Judíos y á los Gentiles arrepentimiento para con Dios, y la fe en nuestro Señor Jesucristo.  
+
+**Efesios 2:8-9**
+
+> <sup>8</sup> Porque por gracia sois salvos por la fe; y esto no de vosotros, pues es don de Dios:  
+> <sup>9</sup> No por obras, para que nadie se gloríe.  
+
+**Juan 1:12**
+
+> <sup>12</sup> Mas á todos los que le recibieron, dióles potestad de ser hechos hijos de Dios, á los que creen en su nombre:  
+
+**1 Juan 4:19**
+
+> <sup>19</sup> Nosotros le amamos á él, porque él nos amó primero.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y los datos están escritos y son inventados.
@@ -485,6 +544,30 @@ Respuesta: La primera se parece a la gracia; la segunda es un premio por mérito
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Deuteronomio 6:5; Lucas 10:25-28; Mateo 22:37-38; 1 Juan 4:16 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Deuteronomio 6:5**
+
+> <sup>5</sup> Y amarás á Jehová tu Dios de todo tu corazón, y de toda tu alma, y con todo tu poder.  
+
+**Lucas 10:25-28**
+
+> <sup>25</sup> Y he aquí, un doctor de la ley se levantó, tentándole y diciendo: Maestro, ¿haciendo qué cosa poseeré la vida eterna?  
+> <sup>26</sup> Y él le dijo: ¿Qué está escrito en la ley? ¿cómo lees?  
+> <sup>27</sup> Y él respondiendo, dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de todas tus fuerzas, y de todo tu entendimiento; y á tu prójimo como á ti mismo.  
+> <sup>28</sup> Y díjole: Bien has respondido: haz esto, y vivirás.  
+
+**Mateo 22:37-38**
+
+> <sup>37</sup> Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.  
+> <sup>38</sup> Este es el primero y el grande mandamiento.  
+
+**1 Juan 4:16**
+
+> <sup>16</sup> Y nosotros hemos conocido y creído el amor que Dios tiene para con nosotros. Dios es amor; y el que vive en amor, vive en Dios, y Dios en él.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y los datos están escritos y son inventados.
@@ -689,6 +772,40 @@ Respuesta: No hace falta dejar la música: el mandato ordena prioridades, no pid
 | Cierre | 10 min | Ticket: responde «¿Cómo muestran los textos que amar a Dios se refleja en el trato al prójimo?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Éxodo 20:12-17; Lucas 10:25-37; 1 Juan 4:20-21 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Éxodo 20:12-17**
+
+> <sup>12</sup> Honra á tu padre y á tu madre, porque tus días se alarguen en la tierra que Jehová tu Dios te da.  
+> <sup>13</sup> No matarás.  
+> <sup>14</sup> No cometerás adulterio.  
+> <sup>15</sup> No hurtarás.  
+> <sup>16</sup> No hablarás contra tu prójimo falso testimonio.  
+> <sup>17</sup> No codiciarás la casa de tu prójimo, no codiciarás la mujer de tu prójimo, ni su siervo, ni su criada, ni su buey, ni su asno, ni cosa alguna de tu prójimo.  
+
+**Lucas 10:25-37**
+
+> <sup>25</sup> Y he aquí, un doctor de la ley se levantó, tentándole y diciendo: Maestro, ¿haciendo qué cosa poseeré la vida eterna?  
+> <sup>26</sup> Y él le dijo: ¿Qué está escrito en la ley? ¿cómo lees?  
+> <sup>27</sup> Y él respondiendo, dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de todas tus fuerzas, y de todo tu entendimiento; y á tu prójimo como á ti mismo.  
+> <sup>28</sup> Y díjole: Bien has respondido: haz esto, y vivirás.  
+> <sup>29</sup> Mas él, queriéndose justificar á sí mismo, dijo á Jesús: ¿Y quién es mi prójimo?  
+> <sup>30</sup> Y respondiendo Jesús, dijo: Un hombre descendía de Jerusalem á Jericó, y cayó en manos de ladrones, los cuales le despojaron; é hiriéndole, se fueron, dejándole medio muerto.  
+> <sup>31</sup> Y aconteció, que descendió un sacerdote por aquel camino, y viéndole, se pasó de un lado.  
+> <sup>32</sup> Y asimismo un Levita, llegando cerca de aquel lugar, y viéndole, se pasó de un lado.  
+> <sup>33</sup> Mas un Samaritano que transitaba, viniendo cerca de él, y viéndole, fué movido á misericordia;  
+> <sup>34</sup> Y llegándose, vendó sus heridas, echándo les aceite y vino; y poniéndole sobre su cabalgadura, llevóle al mesón, y cuidó de él.  
+> <sup>35</sup> Y otro día al partir, sacó dos denarios, y diólos al huésped, y le dijo: Cuídamele; y todo lo que de más gastares, yo cuando vuelva te lo pagaré.  
+> <sup>36</sup> ¿Quién, pues, de estos tres te parece que fué el prójimo de aquél que cayó en manos de los ladrones?  
+> <sup>37</sup> Y él dijo: El que usó con él de misericordia. Entonces Jesús le dijo: Ve, y haz tú lo mismo.  
+
+**1 Juan 4:20-21**
+
+> <sup>20</sup> Si alguno dice, Yo amo á Dios, y aborrece á su hermano, es mentiroso. Porque el que no ama á su hermano al cual ha visto, ¿cómo puede amar á Dios á quien no ha visto?  
+> <sup>21</sup> Y nosotros tenemos este mandamiento de él: Que el que ama á Dios, ame también á su hermano.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -896,6 +1013,43 @@ Respuesta: Invitarlo se acerca a la parábola porque responde a su necesidad con
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Juan 15:12; Lucas 6:27-35; 1 Corintios 13:13; Cantares 2:16; Génesis 2:24; Proverbios 5:18-19 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Juan 15:12**
+
+> <sup>12</sup> Este es mi mandamiento: Que os améis los unos á los otros, como yo os he amado.  
+
+**Lucas 6:27-35**
+
+> <sup>27</sup> Mas á vosotros los que oís, digo: Amad á vuestros enemigos, haced bien á los que os aborrecen;  
+> <sup>28</sup> Bendecid á los que os maldicen, y orad por los que os calumnian.  
+> <sup>29</sup> Y al que te hiriere en la mejilla, dale también la otra; y al que te quitare la capa, ni aun el sayo le defiendas.  
+> <sup>30</sup> Y á cualquiera que te pidiere, da; y al que tomare lo que es tuyo, no vuelvas á pedir.  
+> <sup>31</sup> Y como queréis que os hagan los hombres, así hacedles también vosotros:  
+> <sup>32</sup> Porque si amáis á los que os aman, ¿qué gracias tendréis? porque también los pecadores aman á los que los aman.  
+> <sup>33</sup> Y si hiciereis bien á los que os hacen bien, ¿qué gracias tendréis? porque también los pecadores hacen lo mismo.  
+> <sup>34</sup> Y si prestareis á aquellos de quienes esperáis recibir, ¿qué gracias tendréis? porque también los pecadores prestan á los pecadores, para recibir otro tanto.  
+> <sup>35</sup> Amad, pues, á vuestros enemigos, y haced bien, y prestad, no esperando de ello nada; y será vuestro galardón grande, y seréis hijos del Altísimo: porque él es benigno para con los ingratos y malos.  
+
+**1 Corintios 13:13**
+
+> <sup>13</sup> Y ahora permanecen la fe, la esperanza, y la caridad, estas tres: empero la mayor de ellas es la caridad.  
+
+**Cantares 2:16**
+
+> <sup>16</sup> Mi amado es mío, y yo suya; él apacienta entre lirios.  
+
+**Génesis 2:24**
+
+> <sup>24</sup> Por tanto, dejará el hombre á su padre y á su madre, y allegarse ha á su mujer, y serán una sola carne.  
+
+**Proverbios 5:18-19**
+
+> <sup>18</sup> Sea bendito tu manantial; y alégrate con la mujer de tu mocedad.  
+> <sup>19</sup> Como cierva amada y graciosa corza, sus pechos te satisfagan en todo tiempo; y en su amor recréate siempre.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y los datos están escritos y son inventados.
@@ -1101,6 +1255,49 @@ Respuesta: Describe ágape, porque no depende de la atracción ni de lo que se r
 | Cierre | 10 min | Ticket: responde «¿Qué rasgos del amor ágape describen los textos y cómo se reconocen en una situación concreta?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta 1 Corintios 13:4-7; Gálatas 5:22-23; Mateo 18:21-35; Marcos 12:31; Romanos 12:9-10 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**1 Corintios 13:4-7**
+
+> <sup>4</sup> La caridad es sufrida, es benigna; la caridad no tiene envidia, la caridad no hace sinrazón, no se ensancha;  
+> <sup>5</sup> No es injuriosa, no busca lo suyo, no se irrita, no piensa el mal;  
+> <sup>6</sup> No se huelga de la injusticia, mas se huelga de la verdad;  
+> <sup>7</sup> Todo lo sufre, todo lo cree, todo lo espera, todo lo soporta.  
+
+**Gálatas 5:22-23**
+
+> <sup>22</sup> Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,  
+> <sup>23</sup> Mansedumbre, templanza: contra tales cosas no hay ley.  
+
+**Mateo 18:21-35**
+
+> <sup>21</sup> Entonces Pedro, llegándose á él, dijo: Señor, ¿cuántas veces perdonaré á mi hermano que pecare contra mí? ¿hasta siete?  
+> <sup>22</sup> Jesús le dice: No te digo hasta siete, mas aun hasta setenta veces siete.  
+> <sup>23</sup> Por lo cual, el reino de los cielos es semejante á un hombre rey, que quiso hacer cuentas con sus siervos.  
+> <sup>24</sup> Y comenzando á hacer cuentas, le fué presentado uno que le debía diez mil talentos.  
+> <sup>25</sup> Mas á éste, no pudiendo pagar, mandó su señor venderle, y á su mujer é hijos, con todo lo que tenía, y que se le pagase.  
+> <sup>26</sup> Entonces aquel siervo, postrado, le adoraba, diciendo: Señor, ten paciencia conmigo, y yo te lo pagaré todo.  
+> <sup>27</sup> El señor, movido á misericordia de aquel siervo, le soltó y le perdonó la deuda.  
+> <sup>28</sup> Y saliendo aquel siervo, halló á uno de sus consiervos, que le debía cien denarios; y trabando de él, le ahogaba, diciendo: Págame lo que debes.  
+> <sup>29</sup> Entonces su consiervo, postrándose á sus pies, le rogaba, diciendo: Ten paciencia conmigo, y yo te lo pagaré todo.  
+> <sup>30</sup> Mas él no quiso; sino fué, y le echó en la cárcel hasta que pagase la deuda.  
+> <sup>31</sup> Y viendo sus consiervos lo que pasaba, se entristecieron mucho, y viniendo, declararon á su señor todo lo que había pasado.  
+> <sup>32</sup> Entonces llamándole su señor, le dice: Siervo malvado, toda aquella deuda te perdoné, porque me rogaste:  
+> <sup>33</sup> ¿No te convenía también á ti tener misericordia de tu consiervo, como también yo tuve misericordia de ti?  
+> <sup>34</sup> Entonces su señor, enojado, le entregó á los verdugos, hasta que pagase todo lo que le debía.  
+> <sup>35</sup> Así también hará con vosotros mi Padre celestial, si no perdonareis de vuestros corazones cada uno á su hermano sus ofensas.  
+
+**Marcos 12:31**
+
+> <sup>31</sup> Y el segundo es semejante á él: Amarás á tu prójimo como á ti mismo. No hay otro mandamiento mayor que éstos.  
+
+**Romanos 12:9-10**
+
+> <sup>9</sup> El amor sea sin fingimiento: aborreciendo lo malo, llegándoos á lo bueno;  
+> <sup>10</sup> Amándoos los unos á los otros con caridad fraternal; previniéndoos con honra los unos á los otros;  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1308,6 +1505,38 @@ Respuesta: Se pone en práctica el perdón, que evita guardar rencor.
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Gálatas 2:20; Gálatas 5:16-24; Romanos 8:35-39; 1 Juan 4:18 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Gálatas 2:20**
+
+> <sup>20</sup> Con Cristo estoy juntamente crucificado, y vivo, no ya yo, mas vive Cristo en mí: y lo que ahora vivo en la carne, lo vivo en la fe del Hijo de Dios, el cual me amó, y se entregó á sí mismo por mí.  
+
+**Gálatas 5:16-24**
+
+> <sup>16</sup> Digo pues: Andad en el Espíritu, y no satisfagáis la concupiscencia de la carne.  
+> <sup>17</sup> Porque la carne codicia contra el Espíritu, y el Espíritu contra la carne: y estas cosas se oponen la una á la otra, para que no hagáis lo que quisiereis.  
+> <sup>18</sup> Mas si sois guiados del Espíritu, no estáis bajo la ley.  
+> <sup>19</sup> Y manifiestas son las obras de la carne, que son: adulterio, fornicación, inmundicia, disolución,  
+> <sup>20</sup> Idolatría, hechicerías, enemistades, pleitos, celos, iras, contiendas, disensiones, herejías,  
+> <sup>21</sup> Envidias, homicidios, borracheras, banqueteos, y cosas semejantes á éstas: de las cuales os denuncio, como ya os he anunciado, que los que hacen tales cosas no heredarán el reino de Dios.  
+> <sup>22</sup> Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,  
+> <sup>23</sup> Mansedumbre, templanza: contra tales cosas no hay ley.  
+> <sup>24</sup> Porque los que son de Cristo, han crucificado la carne con los afectos y concupiscencias.  
+
+**Romanos 8:35-39**
+
+> <sup>35</sup> ¿Quién nos apartará del amor de Cristo? tribulación? ó angustia? ó persecución? ó hambre? ó desnudez? ó peligro? ó cuchillo?  
+> <sup>36</sup> Como está escrito: Por causa de ti somos muertos todo el tiempo: somos estimados como ovejas de matadero.  
+> <sup>37</sup> Antes, en todas estas cosas hacemos más que vencer por medio de aquel que nos amó.  
+> <sup>38</sup> Por lo cual estoy cierto que ni la muerte, ni la vida, ni ángeles, ni principados, ni potestades, ni lo presente, ni lo por venir,  
+> <sup>39</sup> Ni lo alto, ni lo bajo, ni ninguna criatura nos podrá apartar del amor de Dios, que es en Cristo Jesús Señor nuestro.  
+
+**1 Juan 4:18**
+
+> <sup>18</sup> En amor no hay temor; mas el perfecto amor echa fuera el temor: porque el temor tiene pena. De donde el que teme, no está perfecto en el amor.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y los datos están escritos y son inventados.
@@ -1513,6 +1742,37 @@ Respuesta: Buscaría una ayuda desinteresada, que no dependa de que lo miren.
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 18:21-35; Hebreos 12:15; Efesios 4:31-32 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Mateo 18:21-35**
+
+> <sup>21</sup> Entonces Pedro, llegándose á él, dijo: Señor, ¿cuántas veces perdonaré á mi hermano que pecare contra mí? ¿hasta siete?  
+> <sup>22</sup> Jesús le dice: No te digo hasta siete, mas aun hasta setenta veces siete.  
+> <sup>23</sup> Por lo cual, el reino de los cielos es semejante á un hombre rey, que quiso hacer cuentas con sus siervos.  
+> <sup>24</sup> Y comenzando á hacer cuentas, le fué presentado uno que le debía diez mil talentos.  
+> <sup>25</sup> Mas á éste, no pudiendo pagar, mandó su señor venderle, y á su mujer é hijos, con todo lo que tenía, y que se le pagase.  
+> <sup>26</sup> Entonces aquel siervo, postrado, le adoraba, diciendo: Señor, ten paciencia conmigo, y yo te lo pagaré todo.  
+> <sup>27</sup> El señor, movido á misericordia de aquel siervo, le soltó y le perdonó la deuda.  
+> <sup>28</sup> Y saliendo aquel siervo, halló á uno de sus consiervos, que le debía cien denarios; y trabando de él, le ahogaba, diciendo: Págame lo que debes.  
+> <sup>29</sup> Entonces su consiervo, postrándose á sus pies, le rogaba, diciendo: Ten paciencia conmigo, y yo te lo pagaré todo.  
+> <sup>30</sup> Mas él no quiso; sino fué, y le echó en la cárcel hasta que pagase la deuda.  
+> <sup>31</sup> Y viendo sus consiervos lo que pasaba, se entristecieron mucho, y viniendo, declararon á su señor todo lo que había pasado.  
+> <sup>32</sup> Entonces llamándole su señor, le dice: Siervo malvado, toda aquella deuda te perdoné, porque me rogaste:  
+> <sup>33</sup> ¿No te convenía también á ti tener misericordia de tu consiervo, como también yo tuve misericordia de ti?  
+> <sup>34</sup> Entonces su señor, enojado, le entregó á los verdugos, hasta que pagase todo lo que le debía.  
+> <sup>35</sup> Así también hará con vosotros mi Padre celestial, si no perdonareis de vuestros corazones cada uno á su hermano sus ofensas.  
+
+**Hebreos 12:15**
+
+> <sup>15</sup> Mirando bien que ninguno se aparte de la gracia de Dios, que ninguna raíz de amargura brotando os impida, y por ella muchos sean contaminados;  
+
+**Efesios 4:31-32**
+
+> <sup>31</sup> Toda amargura, y enojo, é ira, y voces, y maledicencia sea quitada de vosotros, y toda malicia:  
+> <sup>32</sup> Antes sed los unos con los otros benignos, misericordiosos, perdonándoos los unos á los otros, como también Dios os perdonó en Cristo.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y los datos están escritos y son inventados.
@@ -1717,6 +1977,23 @@ Respuesta: Leer con calma y responder cuando esté lista ayuda sin exponerla al 
 | Cierre | 10 min | Ticket: responde «¿Qué idea del amor sostienen los textos y qué ideas erróneas distingue el programa?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Juan 15:13; Mateo 5:44-45; 1 Juan 4:18 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Juan 15:13**
+
+> <sup>13</sup> Nadie tiene mayor amor que este, que ponga alguno su vida por sus amigos.  
+
+**Mateo 5:44-45**
+
+> <sup>44</sup> Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;  
+> <sup>45</sup> Para que seáis hijos de vuestro Padre que está en los cielos: que hace que su sol salga sobre malos y buenos, y llueve sobre justos é injustos.  
+
+**1 Juan 4:18**
+
+> <sup>18</sup> En amor no hay temor; mas el perfecto amor echa fuera el temor: porque el temor tiene pena. De donde el que teme, no está perfecto en el amor.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1924,6 +2201,28 @@ Respuesta: No: la entrega busca el bien del otro y no consiste en aceptar maltra
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Proverbios 1:7; Proverbios 4:6-7; Filipenses 1:9-10; Santiago 3:17 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
 
+**El pasaje de esta clase**
+
+**Proverbios 1:7**
+
+> <sup>7</sup> El principio de la sabiduría es el temor de Jehová: los insensatos desprecian la sabiduría y la enseñanza.  
+
+**Proverbios 4:6-7**
+
+> <sup>6</sup> No la dejes, y ella te guardará; ámala, y te conservará.  
+> <sup>7</sup> Sabiduría ante todo: adquiere sabiduría: y ante toda tu posesión adquiere inteligencia.  
+
+**Filipenses 1:9-10**
+
+> <sup>9</sup> Y esto ruego, que vuestro amor abunde aun más y más en ciencia y en todo conocimiento,  
+> <sup>10</sup> Para que discernáis lo mejor; que seáis sinceros y sin ofensa para el día de Cristo;  
+
+**Santiago 3:17**
+
+> <sup>17</sup> Mas la sabiduría que es de lo alto, primeramente es pura, después pacífica, modesta, benigna, llena de misericordia y de buenos frutos, no juzgadora, no fingida.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
+
 ### Insumo concreto y consigna
 
 **Recurso listo para usar:** Cuaderno o papel y lápiz. No necesitas comprar nada ni conectarte a internet: los casos y los datos están escritos y son inventados.
@@ -2128,6 +2427,31 @@ Respuesta: ¿Qué ayuda es mejor para Rocío y no solo la más rápida?
 | Cierre | 10 min | Ticket: responde «¿Qué describen los textos como cultura del amor y cómo la presenta el programa?» con una idea de la fuente y una duda legítima. |
 
 **Materiales y preparación:** Cuaderno y pizarra; el docente presenta Mateo 5:13-16; Juan 13:34-35; Hechos 2:42-47 con palabras propias o en la edición que use el establecimiento. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Mateo 5:13-16**
+
+> <sup>13</sup> Vosotros sois la sal de la tierra: y si la sal se desvaneciere ¿con qué será salada? no vale más para nada, sino para ser echada fuera y hollada de los hombres.  
+> <sup>14</sup> Vosotros sois la luz del mundo: una ciudad asentada sobre un monte no se puede esconder.  
+> <sup>15</sup> Ni se enciende una lámpara y se pone debajo de un almud, mas sobre el candelero, y alumbra á todos los que están en casa.  
+> <sup>16</sup> Así alumbre vuestra luz delante de los hombres, para que vean vuestras obras buenas, y glorifiquen á vuestro Padre que está en los cielos.  
+
+**Juan 13:34-35**
+
+> <sup>34</sup> Un mandamiento nuevo os doy: Que os améis unos á otros: como os he amado, que también os améis los unos á los otros.  
+> <sup>35</sup> En esto conocerán todos que sois mis discípulos, si tuviereis amor los unos con los otros.  
+
+**Hechos 2:42-47**
+
+> <sup>42</sup> Y perseveraban en la doctrina de los apóstoles, y en la comunión, y en el partimiento del pan, y en las oraciones.  
+> <sup>43</sup> Y toda persona tenía temor: y muchas maravillas y señales eran hechas por los apóstoles.  
+> <sup>44</sup> Y todos los que creían estaban juntos; y tenían todas las cosas comunes;  
+> <sup>45</sup> Y vendían las posesiones, y las haciendas, y repartíanlas á todos, como cada uno había menester.  
+> <sup>46</sup> Y perseverando unánimes cada día en el templo, y partiendo el pan en las casas, comían juntos con alegría y con sencillez de corazón,  
+> <sup>47</sup> Alabando á Dios, y teniendo gracia con todo el pueblo. Y el Señor añadía cada día á la iglesia los que habían de ser salvos.  
+
+*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
