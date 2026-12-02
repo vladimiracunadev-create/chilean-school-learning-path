@@ -178,3 +178,22 @@ main{width:min(1240px,calc(100% - 40px));margin:auto}.level-feature{display:grid
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(max-width:900px){.religion-entry{grid-template-columns:1fr}}
 @media print{.religion-entry,.religion-notice{display:none}}
+
+
+/* El pasaje de esta clase (texto bíblico de dominio público) */
+.passage-block{margin:1rem 0;padding:1.2rem 1.4rem;border-left:4px solid var(--coral);background:var(--surface)}
+.passage-block h3{margin:.2rem 0 .8rem;font-size:1.05rem}
+.passage{display:flex;flex-direction:column;margin:0 0 1.1rem}
+.passage h4{margin:0 0 .4rem;font-size:.95rem;color:var(--teal)}
+.passage-text{order:1;font-family:Georgia,"Times New Roman",serif;font-size:1.02rem;line-height:1.75;color:var(--ink);max-width:68ch}
+.passage-text sup{margin-right:.2em;font:700 .66em ui-sans-serif,system-ui,sans-serif;color:var(--muted);vertical-align:super}
+.passage-chapter{display:block;margin:.9rem 0 .2rem;font:700 .72rem ui-sans-serif,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.passage-long .passage-text{max-height:11.5rem;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.passage-more{order:2;appearance:none;-webkit-appearance:none;align-self:flex-start;margin:.5rem 0 0;padding:.45rem .9rem;border:1px solid var(--teal);background:#fff;color:var(--teal);font:700 .8rem ui-sans-serif,system-ui,sans-serif;cursor:pointer}
+.passage-more::before{content:"Ver el pasaje completo"}
+.passage-more:checked::before{content:"Ocultar el pasaje"}
+.passage-more:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.passage-more:checked~.passage-text{max-height:none;overflow:visible;-webkit-mask-image:none;mask-image:none}
+.passage-numbering{order:3;margin:.4rem 0 0;font-size:.78rem;color:var(--muted)}
+.passage-license,.passage-note{margin:.5rem 0 0;font-size:.8rem;color:var(--muted)}
+@media print{.passage-block{border-left:3px solid #000;background:#fff}.passage-long .passage-text{max-height:none!important;overflow:visible!important;-webkit-mask-image:none;mask-image:none}.passage-more{display:none}}

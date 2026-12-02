@@ -5,6 +5,16 @@
   "updates": [
     {
       "date": "2026-12-01",
+      "title": "Religión: el texto de los pasajes bíblicos dentro de cada clase",
+      "summary": [
+        "Cada clase de Religión que cita pasajes (814 de 969: Católica 371, Evangélica 407, Ortodoxa 36; la Bahá'í no cita Biblia) muestra en «El pasaje de esta clase» el texto en la **Reina-Valera 1909**, de **dominio público** (eBible.org), con la licencia y la fuente a la vista, un aviso de que es una traducción antigua y la invitación a usar la Biblia que indique la comunidad o el establecimiento. Los pasajes largos se pliegan en pantalla y se abren siempre al imprimir.",
+        "Banco `sources/biblia/reina-valera-1909.json`: solo los 5.356 versículos citados (1.585 referencias distintas), con procedencia y licencia (`sources/biblia/README.md`, `THIRD_PARTY_NOTICES.md`). Analizador `scripts/religion_bible.py` y prueba `tests/test_religion_bible.py`, que falla si alguna referencia de las 969 clases no se interpreta o no se explica.",
+        "No se copian traducciones modernas, el Catecismo, el magisterio ni los escritos bahá'ís (tienen titular). Sin texto de Torres Amat digital fiable, la católica usa la Reina-Valera 1909 con aviso. Salmos con numeración católica se muestran completos; Oseas 2,21-22 se ajusta a 2:19-20.",
+        "Límites: sin revisión humana ni de autoridad religiosa."
+      ]
+    },
+    {
+      "date": "2026-12-01",
       "title": "Religión: claridad dentro de cada clase",
       "summary": [
         "Cada clase de Religión abre con la tarjeta **«Lo esencial de esta clase»**: meta para estudiantes, los pasos en orden con sus minutos (Inicio, Modelado, Práctica guiada, Desempeño individual y Ticket de salida) y qué se lleva el estudiante. Los pasos son enlaces a su lugar en la clase.",
@@ -20,15 +30,6 @@
         "Se publica Religión, asignatura optativa, en cursos propios (`religion-<nivel>`, cobertura `religion-optativa`) que no alteran las cifras de los niveles comunes ni entran en sus PDF. Religión Católica de 1.º básico: 30 clases en 5 objetivos. Religión Evangélica de 1.º básico: 39 clases en 6 objetivos. Religión Ortodoxa de 1.º básico: 4 clases en 1 objetivos. Religión Católica de 2.º básico: 30 clases en 5 objetivos. Religión Evangélica de 2.º básico: 38 clases en 5 objetivos. Religión Ortodoxa de 2.º básico: 3 clases en 1 objetivos. Religión Católica de 3.º básico: 36 clases en 6 objetivos. Religión Evangélica de 3.º básico: 38 clases en 5 objetivos. Religión Ortodoxa de 3.º básico: 4 clases en 1 objetivos. Religión Católica de 4.º básico: 36 clases en 6 objetivos. Religión Evangélica de 4.º básico: 31 clases en 5 objetivos. Religión Ortodoxa de 4.º básico: 5 clases en 1 objetivos. Religión Católica de 5.º básico: 36 clases en 6 objetivos. Religión Evangélica de 5.º básico: 39 clases en 6 objetivos. Religión Ortodoxa de 5.º básico: 5 clases en 1 objetivos. Religión Católica de 6.º básico: 36 clases en 6 objetivos. Religión Evangélica de 6.º básico: 34 clases en 5 objetivos. Religión Ortodoxa de 6.º básico: 5 clases en 1 objetivos. Religión Católica de 7.º básico: 36 clases en 6 objetivos. Religión Evangélica de 7.º básico: 36 clases en 5 objetivos. Religión Ortodoxa de 7.º básico: 6 clases en 1 objetivos. Religión Católica de 8.º básico: 36 clases en 6 objetivos. Religión Evangélica de 8.º básico: 35 clases en 6 objetivos. Religión Ortodoxa de 8.º básico: 5 clases en 1 objetivos. Religión Bahá'í de 1.º medio: 20 clases en 3 objetivos. Religión Católica de 1.º medio: 36 clases en 6 objetivos. Religión Evangélica de 1.º medio: 27 clases en 3 objetivos. Religión Bahá'í de 2.º medio: 15 clases en 3 objetivos. Religión Católica de 2.º medio: 36 clases en 6 objetivos. Religión Evangélica de 2.º medio: 31 clases en 5 objetivos. Religión Bahá'í de 3.º medio: 33 clases en 4 objetivos. Religión Católica de 3.º medio: 36 clases en 6 objetivos. Religión Evangélica de 3.º medio: 29 clases en 4 objetivos. Religión Bahá'í de 4.º medio: 37 clases en 5 objetivos. Religión Católica de 4.º medio: 36 clases en 6 objetivos. Religión Evangélica de 4.º medio: 30 clases en 5 objetivos. Catálogo: 19.951 registros (15.795 clases y 4.156 integradas) y 4.305 OA y unidades.",
         "Fuentes: programa católico de la Conferencia Episcopal (2020), programas evangélicos de CONAEV (básica 2017; básica y media, edición 2020, con documento propio para media) y programa ortodoxo (Decreto Exento 145 de 1988), publicados en sitios de las instituciones religiosas o en LeyChile; redacción propia, referencias bíblicas sin reproducir traducciones. Religión Bahá'í de media: Decreto Exento 266 de 1991 del Ministerio de Educación (LeyChile); no se reproducen textos sagrados.",
         "Límites: escrito y leído por IA; sin aprobación ni revisión de la autoridad religiosa y sin revisión humana, ambas requeridas antes del aula. Avance de la fase: 969 clases publicadas, todas con cuaderno. Detalle en [docs/RELIGION_INVENTARIO.md](docs/RELIGION_INVENTARIO.md)."
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Religión: una clase por vez",
-      "summary": [
-        "Cada página de objetivo de Religión muestra **una sola clase**: la primera al abrirla, o la que indica el enlace. Antes se apilaban las seis o más clases y costaba sentir el recorrido; ahora se avanza y se retrocede con botones grandes «← Clase anterior» y «Clase siguiente →» arriba y abajo de cada clase, que cruzan de un objetivo al siguiente y de una unidad a otra, con el título de la clase. La última clase del curso ofrece «Volver a la guía».",
-        "La barra «Clases de este OA» marca la clase que se está viendo y enlaza a la guía del curso y a la página de entrada de la religión. Funciona sin JavaScript (CSS `:target`); un script pequeño (`site/lesson-pager.js`) solo agrega `aria-current` y lleva el foco al título de la clase. Al imprimir se muestran todas las clases.",
-        "Vale para todas las religiones y niveles porque se calcula desde los datos. El contenido de las clases no cambia."
       ]
     }
   ]

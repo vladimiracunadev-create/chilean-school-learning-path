@@ -1915,6 +1915,7 @@ def guided_lesson_html(item,index,code,lesson,status,v):
  return (f'<article class="lesson guided {"lesson-developed" if v["is_developed"] else "lesson-draft"}" id="{cid}">'
   f'<header><span class="lesson-number">{index:02d}</span><div><p>Clase {index} de {len(item["phases"])}</p><h2>{esc(lesson["title"])}</h2></div><span class="status-badge {v["status_class"]}">{v["status_label"]}</span></header>'
   +essential+block("docente","Preparación y materiales","teacher",teacher)+block("clase","En la clase: paso a paso","student",inclass,lead='<p class="block-lead">Sigue los cuatro pasos en orden; con el ticket de salida suman 90 minutos; la versión de 45 minutos está en «Apoyo y profundización».</p>')
+  +passage_html(lesson)
   +f'<section class="lesson-block block-student" id="{cid}-cuaderno"><h3>Cuaderno del estudiante {tag("student")}</h3>{notebook}</section>'
   +block("evaluacion","Evaluación: ticket, criterios y pauta","teacher",evaluation)+block("apoyo","Apoyo y profundización","teacher",support)+'</article>')
 
@@ -1947,7 +1948,7 @@ def developed_lesson_html(item,index,code,lesson,status,guided=False):
 <p class="lesson-focus"><strong>Propósito docente:</strong> {esc(lesson['purpose'])}</p><p class="student-goal"><strong>Meta para estudiantes:</strong> {esc(lesson['goal'])}</p>
 <div class="lesson-grid"><section><h3>Inicio · 10 min</h3><p>{esc(lesson['opening'])}</p></section><section><h3>Modelado · 20 min</h3><p>{esc(lesson['model'])}</p></section><section><h3>Práctica guiada · 25 min</h3><p>{esc(lesson['guided'])}</p></section><section><h3>Desempeño individual · 25 min</h3><p>{esc(lesson['independent'])}</p></section></div>
 <div class="material-callout"><h3>Materiales y preparación</h3><p>{esc(lesson['materials'])}</p></div>
-{passage_html(lesson)}{app_panel}{quality_pack}{student_html(lesson["student"]) if lesson.get("student") else ""}
+{app_panel}{quality_pack}{student_html(lesson["student"]) if lesson.get("student") else ""}
 <div class="support-grid"><p><strong>Apoyo:</strong> {esc(lesson['support'])}</p><p><strong>Profundización:</strong> {esc(lesson['extension'])}</p></div>
 <div class="assessment-grid"><section><h3>Ticket de salida · 10 min</h3><p>{esc(lesson['ticket'])}</p><p><strong>Evidencia:</strong> {esc(lesson['evidence'])}</p></section><section><h3>Criterios observables</h3><ul>{criteria}</ul></section></div>
 {quality_tables}
