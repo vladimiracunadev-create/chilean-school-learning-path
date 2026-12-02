@@ -86,19 +86,6 @@ Cada religión está separada de las demás: sus clases se recorren solo entre s
 | 4.º medio | 5 | 37 | 37 | [📘 Leer guía](4-medio-religion-bahai.md) |
 | **Total Religión Bahá'í** | **15** | **105** | **105** | |
 
-## Situación de las demás religiones
-
-| Religión | Situación | Motivo |
-|---|---|---|
-| Católica | Publicada, 1.º básico a 4.º medio (420 clases) | Programa de la Conferencia Episcopal (2020) |
-| Evangélica | Publicada, 1.º básico a 4.º medio (407 clases) | Programas de CONAEV: básica 2017 y media 2020 |
-| Ortodoxa | Publicada, 1.º a 8.º básico (37 clases) | Decreto Exento 145 de 1988 (LeyChile) |
-| Bahá'í | Publicada, 1.º a 4.º medio (105 clases) | Decreto Exento 266 de 1991 (LeyChile); la básica no se obtuvo |
-| Judía | Sin programa obtenible | No se halló el texto ni un decreto verificado; ver el [inventario](../RELIGION_INVENTARIO.md) |
-| Adventista | Sin programa obtenible | Un documento escolar cita un decreto de 2019 que no se pudo verificar ni obtener |
-| Metodista | Sin programa obtenible | Decreto Exento 1.546 de 2016: LeyChile solo trae un extracto, sin el programa |
-| Anglicana, presbiteriana, luterana, musulmana, mormona y otras | Sin verificar | Fuentes secundarias las mencionan; no se buscó ni obtuvo su texto |
-
 ## Lo que no cubre
 
 - Revisión de la autoridad religiosa y revisión humana: ningún material pasó por ellas.
