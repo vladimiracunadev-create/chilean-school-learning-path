@@ -5524,6 +5524,1154 @@
      ]
     }
    ]
+  },
+  "LELI_NM2": {
+   "course_slug": "epja-media-n2",
+   "sigla": "LELI",
+   "asignatura": "Lengua y Literatura",
+   "pagina": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf",
+   "pdf": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf",
+   "version": "Programa de estudio UCE Mineduc, marzo 2022, aprobado por el Consejo Nacional de Educación (Acuerdo N.º 019/2022); consultado el 2026-12-08",
+   "oa_texto": {
+    "1": "Evaluar textos no literarios orales, escritos y audiovisuales, analizando la influencia de los contextos socioculturales de enunciador y audiencia. (Comprensión oral y escrita)",
+    "2": "Formular una interpretación de los textos literarios leídos, estableciendo relaciones intertextuales con otros referentes de la cultura y del arte. (Comprensión oral y escrita)",
+    "3": "Producir textos (orales, escritos o audiovisuales) coherentes y cohesionados para comunicar sus ideas, adecuando el texto a las convenciones del género y a las características de la audiencia. (Comunicación escrita)",
+    "4": "Dialogar argumentativamente, para construir y ampliar ideas, usando evidencia disponible para fundamentar posturas. (Comunicación oral)",
+    "5": "Realizar investigaciones para responder interrogantes propias de la asignatura procesando la información mediante herramientas digitales y comunicando sus hallazgos por medio de distintos géneros haciendo uso ético de la información. (Investigación)"
+   },
+   "modulos": [
+    {
+     "modulo": 1,
+     "horas": 24,
+     "gran_idea": "Los textos literarios se enriquecen con las visiones de mundo y perspectivas de los lectores.",
+     "oa": [
+      "2",
+      "3"
+     ],
+     "ruta": [
+      "Formulan una interpretación de una obra dramática, a partir de su relación con sus contextos de producción y recepción.",
+      "Escriben un comentario basado en la interpretación colaborativa de temas y motivos presentes en una obra literaria.",
+      "Establecen relaciones intertextuales entre las obras que leen y otros referentes de la cultura y las artes.",
+      "Formulan una interpretación a partir de los efectos estéticos que produce el uso intencionado de ciertos recursos del lenguaje."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Formulan una interpretación de una obra dramática, a partir de su relación con sus contextos de producción y recepción.",
+       "oa": [
+        "2",
+        "3"
+       ],
+       "ce": [
+        "Temas, tópicos y motivos literarios universales.",
+        "Recursos literarios (intertextualidad)."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Escriben un comentario basado en la interpretación colaborativa de temas y motivos presentes en una obra literaria.",
+       "oa": [
+        "2"
+       ],
+       "ce": [
+        "Temas, tópicos y motivos literarios universales.",
+        "Recursos literarios."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Establecen relaciones intertextuales entre las obras que leen y otros referentes de la cultura y las artes.",
+       "oa": [
+        "2",
+        "3"
+       ],
+       "ce": [
+        "Temas, tópicos y motivos literarios universales.",
+        "Recursos literarios (intertextualidad)."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Formulan una interpretación a partir de los efectos estéticos que produce el uso intencionado de ciertos recursos del lenguaje.",
+       "oa": [
+        "2",
+        "3"
+       ],
+       "ce": [
+        "Recursos literarios.",
+        "Efecto estético"
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 2,
+     "horas": 24,
+     "gran_idea": "El diálogo respetuoso les permite ampliar sus ideas y colaborar en contextos diversos, presenciales y digitales.",
+     "oa": [
+      "2",
+      "4"
+     ],
+     "ruta": [
+      "Seleccionan una interpretación y la defienden oralmente mediante una fundamentación.",
+      "Comunican sus interpretaciones y las fundamentan participando en un círculo lector sobre un cuento.",
+      "Interpretan colaborativamente un poema dialogando en grupos para consensuar una interpretación común.",
+      "Participan en un juicio ficticio a un personaje literario argumentando a partir de sus interpretaciones."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Seleccionan una interpretación y la defienden oralmente mediante una fundamentación.",
+       "oa": [
+        "2",
+        "4"
+       ],
+       "ce": [
+        "Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica.",
+        "Recursos literarios.",
+        "Efecto estético"
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Comunican sus interpretaciones y las fundamentan participando en un círculo lector sobre un cuento.",
+       "oa": [
+        "2",
+        "4"
+       ],
+       "ce": [
+        "Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica.",
+        "Temas, tópicos y motivos literarios universales.",
+        "Recursos literarios.",
+        "Efecto estético"
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Interpretan colaborativamente un poema dialogando en grupos para consensuar una interpretación común.",
+       "oa": [
+        "2",
+        "4"
+       ],
+       "ce": [
+        "Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica.",
+        "Temas, tópicos y motivos literarios universales.",
+        "Recursos literarios.",
+        "Efecto estético"
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Participan en un juicio ficticio a un personaje literario argumentando a partir de sus interpretaciones.",
+       "oa": [
+        "2",
+        "4"
+       ],
+       "ce": [
+        "Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica.",
+        "Temas, tópicos y motivos literarios universales."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 3,
+     "horas": 24,
+     "gran_idea": "Una lectura crítica permite conocer la ideología y creencias del emisor. Escribimos según nuestros propósitos y para audiencias auténticas.",
+     "oa": [
+      "1",
+      "3"
+     ],
+     "ruta": [
+      "Analizan textos de diversos géneros discursivos, considerando la influencia de los contextos socioculturales de enunciador y audiencia.",
+      "Analizar críticamente una publicación de una Red Social.",
+      "Escriben un comentario para dar a conocer su postura sobre un texto analizado.",
+      "Escriben un diálogo argumentativo, asumiendo una postura elegida previamente."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Analizan textos de diversos géneros discursivos, considerando la influencia de los contextos socioculturales de enunciador y audiencia.",
+       "oa": [
+        "1"
+       ],
+       "ce": [
+        "Posicionamiento de un emisor, su propósito, ideas implícitas, ambigüedades y sesgos.",
+        "Identidad discursiva."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Analizar críticamente una publicación de una Red Social.",
+       "oa": [
+        "1"
+       ],
+       "ce": [
+        "Posicionamiento de un emisor, su propósito, ideas implícitas, ambigüedades y sesgos.",
+        "Identidad discursiva."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Escriben un comentario para dar a conocer su postura sobre un texto analizado.",
+       "oa": [
+        "1",
+        "3"
+       ],
+       "ce": [
+        "Posicionamiento de un emisor, su propósito, ideas implícitas, ambigüedades y sesgos.",
+        "Identidad discursiva."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Escriben un diálogo argumentativo, asumiendo una postura elegida previamente.",
+       "oa": [
+        "1",
+        "3"
+       ],
+       "ce": [
+        "Posicionamiento de un emisor, su propósito, ideas implícitas, ambigüedades y sesgos.",
+        "Identidad discursiva."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 4,
+     "horas": 24,
+     "gran_idea": "Como ciudadanos necesitamos conocer la tecnología y también reflexionar sobre su impacto en las personas.",
+     "oa": [
+      "5",
+      "4"
+     ],
+     "ruta": [
+      "Investigan con un propósito en fuentes y las evalúan para verificar su confiabilidad.",
+      "Procesan la información recopilada en una investigación, en función de un propósito.",
+      "Construyen una estrategia para dialogar argumentativamente.",
+      "Participan en un panel de conversación sobre el uso de la información en redes sociales."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Investigan con un propósito en fuentes y las evalúan para verificar su confiabilidad.",
+       "oa": [
+        "5"
+       ],
+       "ce": [
+        "Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Procesan la información recopilada en una investigación, en función de un propósito.",
+       "oa": [
+        "5"
+       ],
+       "ce": [
+        "Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Construyen una estrategia para dialogar argumentativamente.",
+       "oa": [
+        "4"
+       ],
+       "ce": [
+        "Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Participan en un panel de conversación sobre el uso de la información en redes sociales.",
+       "oa": [
+        "5",
+        "4"
+       ],
+       "ce": [
+        "Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica."
+       ],
+       "horas": 6
+      }
+     ]
+    }
+   ]
+  },
+  "MATE_NM2": {
+   "course_slug": "epja-media-n2",
+   "sigla": "MATE",
+   "asignatura": "Matemática",
+   "pagina": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf",
+   "pdf": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf",
+   "version": "Programa de estudio UCE Mineduc, marzo 2022, aprobado por el Consejo Nacional de Educación (Acuerdo N.º 019/2022); consultado el 2026-12-08",
+   "oa_texto": {
+    "1": "Expresar ideas matemáticas mediante diferentes representaciones, valorando el uso de las TIC. (Representar)",
+    "2": "Representar un mismo contenido matemático transitando entre los distintos niveles de representación y aprovechando las herramientas disponibles. (Representar)",
+    "3": "Seleccionar y ajustar modelos matemáticos según el fenómeno, perseverando en torno a metas. (Modelar)",
+    "4": "Evaluar modelos, comparándolos entre sí y con la realidad, determinando sus limitaciones y tomando decisiones razonadas que contribuyan al bien común. (Modelar)",
+    "5": "Fundamentar conjeturas usando conocimientos matemáticos, trabajando colaborativamente. (Argumentar y comunicar)",
+    "6": "Realizar demostraciones simples de resultados e identificar en una demostración, si hay saltos o errores, trabajando con empatía y respeto. (Argumentar y comunicar)",
+    "7": "Variar parámetros o condiciones, comparando los cambios en los resultados obtenidos y pensando con perseverancia y proactividad. (Resolver problemas)",
+    "8": "Evaluar el proceso y comprobar resultados y soluciones dadas de un problema matemático, pensando con flexibilidad para reelaborar. (Resolver problemas)"
+   },
+   "modulos": [
+    {
+     "modulo": 1,
+     "horas": 24,
+     "gran_idea": "Utilizar el cálculo numérico permite desarrollar soluciones y fundamentar la toma de decisiones frente a los problemas financieros.",
+     "oa": [
+      "1",
+      "4",
+      "5",
+      "7"
+     ],
+     "ruta": [
+      "Evaluar modelos de interés simple y compuesto, fundamentando el procedimiento por medio de la estrategia recursiva de cálculo.",
+      "Variar las condiciones iniciales o del modelo para calcular el interés compuesto y determinar recursivamente el desarrollo del capital en una situación de pensión.",
+      "Fundamentar conjeturas sobre el desarrollo del capital en caso de disminuciones sorpresivas en situaciones de retiros anticipados o recesiones económicas del país.",
+      "Expresar recursivamente y utilizando una planilla de cálculo, la disminución de un capital o de deudas, donde el capital o deuda restante sigue generando intereses."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Evaluar modelos de interés simple y compuesto, fundamentando el procedimiento por medio de la estrategia recursiva de cálculo.",
+       "oa": [
+        "4",
+        "5"
+       ],
+       "ce": [
+        "Porcentajes.",
+        "Cambio porcentual constante.",
+        "Índices económicos.",
+        "Planilla de cálculo."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Variar las condiciones iniciales o del modelo para calcular el interés compuesto y determinar recursivamente el desarrollo del capital en una situación de pensión.",
+       "oa": [
+        "7"
+       ],
+       "ce": [
+        "Interés compuesto.",
+        "Ahorro previsional.",
+        "Planilla de cálculo."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Fundamentar conjeturas sobre el desarrollo del capital en caso de disminuciones sorpresivas en situaciones de retiros anticipados o recesiones económicas del país.",
+       "oa": [
+        "5"
+       ],
+       "ce": [
+        "Interés compuesto.",
+        "Ahorro previsional.",
+        "Planilla de cálculo."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Expresar recursivamente y utilizando una planilla de cálculo, la disminución de un capital o de deudas, donde el capital o deuda restante sigue generando intereses.",
+       "oa": [
+        "1"
+       ],
+       "ce": [
+        "Interés compuesto.",
+        "Ahorro previsional.",
+        "Pensión vitalicia.",
+        "Crédito."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 2,
+     "horas": 24,
+     "gran_idea": "El modelado de situaciones o fenómenos que involucra la función exponencial permite tomar decisiones respecto a temas relevantes para las personas y las comunidades.",
+     "oa": [
+      "3",
+      "4",
+      "7",
+      "8"
+     ],
+     "ruta": [
+      "Seleccionar y ajustar modelos de crecimiento exponencial según la situación y sus condiciones iniciales.",
+      "Variar parámetros o condiciones del modelo exponencial para comparar resultados y modelar la situación real y determinar matemáticamente el valor de un crecimiento en cualquier instante.",
+      "Evaluar modelos exponenciales comparándolos con la realidad para determinar valores de un determinado momento o determinar el momento en que se obtiene una cierta cantidad.",
+      "Seleccionar y ajustar modelos de crecimiento exponencial para que responda de mejor manera a la realidad, evaluando el proceso y comprobando los resultados para obtener un modelo logístico en su forma recursiva."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Seleccionar y ajustar modelos de crecimiento exponencial según la situación y sus condiciones iniciales.",
+       "oa": [
+        "3"
+       ],
+       "ce": [
+        "Potencias",
+        "Función exponencial",
+        "Crecimiento y decrecimiento natural",
+        "Planilla de cálculo."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Variar parámetros o condiciones del modelo exponencial para comparar resultados y modelar la situación real y determinar matemáticamente el valor de un crecimiento en cualquier instante.",
+       "oa": [
+        "7"
+       ],
+       "ce": [
+        "Función exponencial",
+        "Modelo discreto y modelo continuo",
+        "Planilla de cálculo"
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Evaluar modelos exponenciales comparándolos con la realidad para determinar valores de un determinado momento o determinar el momento en que se obtiene una cierta cantidad.",
+       "oa": [
+        "4",
+        "8"
+       ],
+       "ce": [
+        "Función exponencial",
+        "Crecimiento y decrecimiento natural",
+        "Planilla de cálculo",
+        "Ecuaciones exponenciales"
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Seleccionar y ajustar modelos de crecimiento exponencial para que responda de mejor manera a la realidad, evaluando el proceso y comprobando los resultados para obtener un modelo logístico en su forma recursiva.",
+       "oa": [
+        "4",
+        "8"
+       ],
+       "ce": [
+        "Función exponencial",
+        "Crecimiento y decrecimiento natural",
+        "Planilla de cálculo",
+        "Resolver ecuaciones exponenciales",
+        "Crecimiento limitado",
+        "Crecimiento logístico"
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 3,
+     "horas": 24,
+     "gran_idea": "La geometría provee herramientas claves que permiten resolver problemas de visualización espacial y construcción en ambientes digitales.",
+     "oa": [
+      "1",
+      "8"
+     ],
+     "ruta": [
+      "Representan objetos 3D de manera concreta, pictórica o simbólica utilizando material concreto o planillas 2D para generar imágenes mentales y visualizaciones de los objetos 3D.",
+      "Expresan objetos 3D utilizando las nociones de paralelismo y perpendicularidad para realizar dibujos de vistas en 2D de objetos 3D.",
+      "Realizan demostraciones simples de resultados utilizando secuencias de argumentos basados en las relaciones métricas entre ángulos, arcos, cuerdas y secantes en la circunferencia.",
+      "evalúan y comprueban resultados de problemas en 3D utilizando la reducción a 2D y la aplicación de las nociones de geometría analítica para rectas y circunferencias."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Representan objetos 3D de manera concreta, pictórica o simbólica utilizando material concreto o planillas 2D para generar imágenes mentales y visualizaciones de los objetos 3D.",
+       "oa": [
+        "1"
+       ],
+       "ce": [
+        "Vistas laterales, frontal, desde atrás, base y desde arriba.",
+        "Vistas de figuras 3D concretas, pictóricas y simbólicas."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Expresan objetos 3D utilizando las nociones de paralelismo y perpendicularidad para realizar dibujos de vistas en 2D de objetos 3D.",
+       "oa": [
+        "1"
+       ],
+       "ce": [
+        "Vistas laterales, frontal, desde atrás, base y desde arriba.",
+        "Proyecciones paralelas y perpendiculares a un plano: alzada, lateral y planta.",
+        "Proyecciones proyectivas."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Realizan demostraciones simples de resultados utilizando secuencias de argumentos basados en las relaciones métricas entre ángulos, arcos, cuerdas y secantes en la circunferencia.",
+       "oa": [
+        "4",
+        "5"
+       ],
+       "ce": [
+        "Arcos y sectores circulares en dependencia del ángulo central",
+        "Volumen de cilindros rectos con base que son parte de un círculo.",
+        "Figuras compuestas y estimación a cilindros."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "evalúan y comprueban resultados de problemas en 3D utilizando la reducción a 2D y la aplicación de las nociones de geometría analítica para rectas y circunferencias.",
+       "oa": [
+        "4"
+       ],
+       "ce": [
+        "Arcos y sectores circulares en dependencia del ángulo central",
+        "Volumen de cilindros rectos con base que son parte de un círculo.",
+        "Figuras compuestas y circunferencias."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 4,
+     "horas": 24,
+     "gran_idea": "La estadística entrega herramientas que permite organizar y presentar características de la población.",
+     "oa": [
+      "2",
+      "7"
+     ],
+     "ruta": [
+      "Representar información de una población para visualizar las posiciones en cuartiles y quintiles.",
+      "Representar información de dos poblaciones confeccionando diagramas de cajón utilizando las posiciones de cuartiles para comparar.",
+      "Elaborar histogramas a base de un conjunto de datos para comparar diferentes poblaciones.",
+      "Comparar la información obtenida a partir de cuartiles o quintiles con la información obtenida de gráficos de barras o histogramas."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Representar información de una población para visualizar las posiciones en cuartiles y quintiles.",
+       "oa": [
+        "1"
+       ],
+       "ce": [
+        "Cuartiles",
+        "Quintiles",
+        "Planilla de cálculo."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Representar información de dos poblaciones confeccionando diagramas de cajón utilizando las posiciones de cuartiles para comparar.",
+       "oa": [
+        "1",
+        "7"
+       ],
+       "ce": [
+        "Diagramas de cajón."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Elaborar histogramas a base de un conjunto de datos para comparar diferentes poblaciones.",
+       "oa": [
+        "1",
+        "7"
+       ],
+       "ce": [
+        "Histogramas."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Comparar la información obtenida a partir de cuartiles o quintiles con la información obtenida de gráficos de barras o histogramas.",
+       "oa": [
+        "1",
+        "7"
+       ],
+       "ce": [
+        "Histogramas",
+        "Cuartiles",
+        "Diagramas de cajón."
+       ],
+       "horas": 6
+      }
+     ]
+    }
+   ]
+  },
+  "CNAT_NM2": {
+   "course_slug": "epja-media-n2",
+   "sigla": "CNAT",
+   "asignatura": "Ciencias Naturales",
+   "pagina": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf",
+   "pdf": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf",
+   "version": "Programa de estudio UCE Mineduc, marzo 2022, aprobado por el Consejo Nacional de Educación (Acuerdo N.º 019/2022); consultado el 2026-12-08",
+   "oa_texto": {
+    "1": "Formular preguntas y problemas sobre tópicos científicos de interés, a partir de la observación de fenómenos y/o la exploración de diversas fuentes. (Observar y plantear preguntas)",
+    "2": "Diseñar y desarrollar investigaciones científicas que permitan recoger evidencias y contrastar hipótesis pensando con perseverancia y proactividad para encontrar soluciones innovadoras, considerando: • Las relaciones entre datos, información y variables • El uso adecuado de instrumentos y materiales para obtener datos confiables. • La medición y el registro de evidencias usando herramientas tecnológicas o matemáticas. (Planificar y conducir una investigación)",
+    "3": "Diseñar proyectos de investigación para encontrar soluciones a problemas científicos de manera creativa y pertinente, trabajando con honestidad, responsabilidad y liderazgo en tareas colaborativas. (Planificar y conducir una investigación)",
+    "4": "Crear, seleccionar, ajustar modelos simples basados en análisis de evidencia, para predecir y explicar mecanismos y fenómenos naturales aprovechando las herramientas disponibles para aprender y resolver problemas. (Procesar y analizar la evidencia)",
+    "5": "Analizar los resultados de una investigación científica planteando conclusiones e identificando conexiones entre variables y usando vocabulario disciplinar pertinente. (Procesar y analizar la evidencia)",
+    "6": "Evaluar el proceso de investigación científica con el fin de perfeccionarla, considerando: • La validez y confiabilidad de los resultados. • La replicabilidad de los procedimientos. • Las posibles aplicaciones tecnológicas. (Evaluar y comunicar)",
+    "7": "Analizar críticamente las implicancias sociales, éticas y ambientales de problemáticas que involucren a la ciencia (aborto, vacunas, contaminación, etc.) con honestidad, responsabilizándose por las implicancias que tiene sobre uno mismo y los otros. (Evaluar y comunicar)",
+    "8": "Evaluar procesos, resultados y conclusiones con apoyo de herramientas digitales y otros soportes pertinentes. (Evaluar y comunicar)"
+   },
+   "modulos": [
+    {
+     "modulo": 1,
+     "horas": 24,
+     "gran_idea": "La vida es el resultado de interacciones que se producen a nivel molecular y celular en todos los organismos.",
+     "oa": [
+      "1",
+      "5",
+      "7"
+     ],
+     "ruta": [
+      "Observan y formulan preguntas acerca de los conceptos de salud y enfermedad y su relación con el sistema inmune.",
+      "Analizan, por medio de investigaciones, el rol del sistema inmune en el organismo en la defensa contra las enfermedades.",
+      "Analizan, por medio de investigaciones, alteraciones del sistema inmune, como las alergias y las enfermedades autoinmunes.",
+      "Investigan las medidas de prevención que existen para evitar la aparición de enfermedades, analizando las implicancias éticas, sociales y ambientales del uso de vacunas en la población."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Observan y formulan preguntas acerca de los conceptos de salud y enfermedad y su relación con el sistema inmune.",
+       "oa": [
+        "1"
+       ],
+       "ce": [
+        "Relación entre salud y enfermedad."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Analizan, por medio de investigaciones, el rol del sistema inmune en el organismo en la defensa contra las enfermedades.",
+       "oa": [
+        "5"
+       ],
+       "ce": [
+        "Características del sistema inmune."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Analizan, por medio de investigaciones, alteraciones del sistema inmune, como las alergias y las enfermedades autoinmunes.",
+       "oa": [
+        "5"
+       ],
+       "ce": [
+        "Alteraciones del sistema inmune: alergias y enfermedades autoinmunes."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Investigan las medidas de prevención que existen para evitar la aparición de enfermedades, analizando las implicancias éticas, sociales y ambientales del uso de vacunas en la población.",
+       "oa": [
+        "7"
+       ],
+       "ce": [
+        "Medidas de prevención y uso de vacunas."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 2,
+     "horas": 24,
+     "gran_idea": "Los enlaces permiten explicar las interacciones, propiedades y cambios de la materia.",
+     "oa": [
+      "3",
+      "4",
+      "6"
+     ],
+     "ruta": [
+      "Explican a partir de modelos, las propiedades químicas y de enlace de diversas especies.",
+      "Explican las propiedades químicas y la radioactividad de los elementos, a partir de su ubicación en el sistema periódico.",
+      "Analizan evidencia sobre el uso de plaguicidas en contextos cotidianos y con connotación territorial, proponiendo alternativas de solución.",
+      "Diseñan investigaciones sobre sustancias químicas utilizadas comúnmente, evaluando su uso responsable y su manejo ante posibles riesgos."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Explican a partir de modelos, las propiedades químicas y de enlace de diversas especies.",
+       "oa": [
+        "4"
+       ],
+       "ce": [
+        "Enlace químico y reactividad en sustancias químicas."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Explican las propiedades químicas y la radioactividad de los elementos, a partir de su ubicación en el sistema periódico.",
+       "oa": [
+        "4"
+       ],
+       "ce": [
+        "Enlace químico y reactividad en sustancias químicas."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Analizan evidencia sobre el uso de plaguicidas en contextos cotidianos y con connotación territorial, proponiendo alternativas de solución.",
+       "oa": [
+        "5"
+       ],
+       "ce": [
+        "Plaguicidas, insecticidas y sustancias químicas de uso común."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Diseñan investigaciones sobre sustancias químicas utilizadas comúnmente, evaluando su uso responsable y su manejo ante posibles riesgos.",
+       "oa": [
+        "2",
+        "6"
+       ],
+       "ce": [
+        "Plaguicidas, insecticidas y sustancias químicas de uso común."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 3,
+     "horas": 24,
+     "gran_idea": "La energía en los cuerpos o sistemas en el hogar no se destruye, sino que se transforma. Los cambios en el clima y la superficie de la Tierra son producto de la acción humana y de fenómenos geológicos.",
+     "oa": [
+      "1",
+      "4",
+      "7"
+     ],
+     "ruta": [
+      "Observan y formulan preguntas acerca del cambio climático y sus efectos en el ambiente y en la sociedad.",
+      "Analizan las evidencias del cambio climático y sus impactos inmediatos y futuros, evaluando las implicancias éticas, sociales y ambientales de dichos fenómenos naturales.",
+      "Observan y formulan preguntas acerca de los conflictos socioambientales de nuestro país, evaluando la importancia de las medidas de protección y cuidado de los recursos naturales en nuestro país.",
+      "Observan y formulan preguntas acerca de la eficiencia energética, analizando las medidas relacionadas con el buen uso de la electricidad a través del desarrollo de una campaña de divulgación escolar."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Observan y formulan preguntas acerca del cambio climático y sus efectos en el ambiente y en la sociedad.",
+       "oa": [
+        "1"
+       ],
+       "ce": [
+        "Cambio climático, efecto invernadero y sus implicancias."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Analizan las evidencias del cambio climático y sus impactos inmediatos y futuros, evaluando las implicancias éticas, sociales y ambientales de dichos fenómenos naturales.",
+       "oa": [
+        "4",
+        "7"
+       ],
+       "ce": [
+        "Cambio climático, efecto invernadero y sus implicancias."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Observan y formulan preguntas acerca de los conflictos socioambientales de nuestro país, evaluando la importancia de las medidas de protección y cuidado de los recursos naturales en nuestro país.",
+       "oa": [
+        "1",
+        "7"
+       ],
+       "ce": [
+        "Sostenibilidad de recursos naturales y consumo responsable."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Observan y formulan preguntas acerca de la eficiencia energética, analizando las medidas relacionadas con el buen uso de la electricidad a través del desarrollo de una campaña de divulgación escolar.",
+       "oa": [
+        "1",
+        "7"
+       ],
+       "ce": [
+        "Eficiencia energética y medidas para el buen uso de la electricidad."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 4,
+     "horas": 24,
+     "gran_idea": "El conocimiento generado por la ciencia es usado en algunas tecnologías para crear productos que sirven a propósitos humanos.",
+     "oa": [
+      "2",
+      "5",
+      "8"
+     ],
+     "ruta": [
+      "Diseñan proyectos tecnológicos que permita resolver un problema de un ámbito de su vida, basado en evidencia científica.",
+      "Analizan los resultados de investigaciones, empleando instrumentos y herramientas digitales en el marco del desarrollo de la astronomía.",
+      "Analizan evidencias sobre fenómenos astronómicos en Chile, destacando a esta disciplina por su capacidad de interrelación con otras áreas del saber.",
+      "Comunican evidencias sobre la radiación y sus efectos en la salud, considerando medidas de prevención y mitigación."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Diseñan proyectos tecnológicos que permita resolver un problema de un ámbito de su vida, basado en evidencia científica.",
+       "oa": [
+        "3",
+        "8"
+       ],
+       "ce": [
+        "Proyectos tecnológicos que permitan resolver problemas relacionados con las Ciencias en diversos ámbitos de la vida."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Analizan los resultados de investigaciones, empleando instrumentos y herramientas digitales en el marco del desarrollo de la astronomía.",
+       "oa": [
+        "2",
+        "5"
+       ],
+       "ce": [
+        "Desarrollo astronómico en Chile y el mundo."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Analizan evidencias sobre fenómenos astronómicos en Chile, destacando a esta disciplina por su capacidad de interrelación con otras áreas del saber.",
+       "oa": [
+        "5"
+       ],
+       "ce": [
+        "Desarrollo astronómico en Chile y el mundo."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Comunican evidencias sobre la radiación y sus efectos en la salud, considerando medidas de prevención y mitigación.",
+       "oa": [
+        "5",
+        "8"
+       ],
+       "ce": [
+        "Radiación y su efecto en el ser humano y el entorno."
+       ],
+       "horas": 6
+      }
+     ]
+    }
+   ]
+  },
+  "EFIS_NM1y2": {
+   "course_slug": "epja-media-n1",
+   "sigla": "EFIS",
+   "asignatura": "Educación Física y Salud",
+   "pagina": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja",
+   "pdf": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/19340/Programa%20EPJA%20Ed%20Fisica%20y%20Salud%20N1-2%20Media.pdf",
+   "version": "Programa de estudio UCE Mineduc, marzo 2022, aprobado por el Consejo Nacional de Educación (Acuerdo N.º 019/2022); consultado el 2026-12-08",
+   "oa_texto": {
+    "1": "Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas)",
+    "2": "Aplicar y evaluar un plan de entrenamiento para mejorar su rendimiento físico, considerando sus características personales y funcionales con perseverancia y proactividad. (Vida Activa saludable)",
+    "3": "Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable)",
+    "4": "Analizar, por medio de la práctica regular de actividad física, cómo los factores sociales, culturales, económicos y tecnológicos favorecen el desarrollo de oportunidades para la adquisición de un estilo de vida activo y saludable a nivel local, regional y global. (Vida Activa saludable)"
+   },
+   "modulos": [
+    {
+     "modulo": 1,
+     "horas": 12,
+     "gran_idea": "La Educación Física y Salud regular permite apreciar el valor de la práctica constante como una necesidad inherente al bienestar humano.",
+     "oa": [
+      "1",
+      "3"
+     ],
+     "ruta": [
+      "Aplica y reconoce las Habilidades Motrices Básicas y el paso a las Habilidades Motrices Específicas en diferentes manifestaciones motrices.",
+      "Ejecuta y describe las Habilidades Motrices Especializadas y reconoce su diversidad.",
+      "Identifica y promueve acciones de autocuidado al ejecutar Habilidades Motrices Especializadas durante el juego, deporte y recreación.",
+      "Promueve el autocuidado en el juego o actividades lúdicas para resguardar la salud y calidad de vida en el juego, deporte y recreación."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Aplica y reconoce las Habilidades Motrices Básicas y el paso a las Habilidades Motrices Específicas en diferentes manifestaciones motrices.",
+       "oa": [
+        "1",
+        "3"
+       ],
+       "ce": [
+        "Reconocer las habilidades motrices desde las básicas a la especializadas en diferentes contextos, trabajándola con empatía y respeto en el contexto de la diversidad, eliminando toda expresión de prejuicio y discriminación."
+       ],
+       "horas": 3
+      },
+      {
+       "num": 2,
+       "frase": "Ejecuta y describe las Habilidades Motrices Especializadas y reconoce su diversidad.",
+       "oa": [
+        "1",
+        "3"
+       ],
+       "ce": [
+        "Reconocer las Habilidades Motrices desde las básicas a la especializadas en diferentes contextos."
+       ],
+       "horas": 3
+      },
+      {
+       "num": 3,
+       "frase": "Identifica y promueve acciones de autocuidado al ejecutar Habilidades Motrices Especializadas durante el juego, deporte y recreación.",
+       "oa": [
+        "1",
+        "3"
+       ],
+       "ce": [
+        "Reconocer las Habilidades Motrices desde las básicas a la especializadas en diferentes contextos."
+       ],
+       "horas": 3
+      },
+      {
+       "num": 4,
+       "frase": "Promueve el autocuidado en el juego o actividades lúdicas para resguardar la salud y calidad de vida en el juego, deporte y recreación.",
+       "oa": [
+        "1",
+        "3"
+       ],
+       "ce": [
+        "Reconocer las Habilidades Motrices desde las básicas a la especializadas en diferentes contextos."
+       ],
+       "horas": 3
+      }
+     ]
+    },
+    {
+     "modulo": 2,
+     "horas": 12,
+     "gran_idea": "La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano.",
+     "oa": [
+      "1",
+      "2"
+     ],
+     "ruta": [
+      "Identifica las respuestas fisiológicas en el juego, deporte y recreación.",
+      "Reconoce el método de entrenamiento continúo aplicado a diferentes manifestaciones motrices y contextos.",
+      "Aplica el método de entrenamiento interválico para la mejora de su rendimiento físico.",
+      "Diseña un programa de entrenamiento para la mejora de sus necesidades."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Identifica las respuestas fisiológicas en el juego, deporte y recreación.",
+       "oa": [
+        "1",
+        "2"
+       ],
+       "ce": [
+        "Diseñar planes de entrenamiento con sus diversidades según contextos y condiciones funcionales"
+       ],
+       "horas": 3
+      },
+      {
+       "num": 2,
+       "frase": "Reconoce el método de entrenamiento continúo aplicado a diferentes manifestaciones motrices y contextos.",
+       "oa": [
+        "1",
+        "2"
+       ],
+       "ce": [
+        "Diseñar planes de entrenamiento con sus diversidades según contextos y condiciones funcionales"
+       ],
+       "horas": 3
+      },
+      {
+       "num": 3,
+       "frase": "Aplica el método de entrenamiento interválico para la mejora de su rendimiento físico.",
+       "oa": [
+        "1",
+        "2"
+       ],
+       "ce": [
+        "Diseñar planes de entrenamiento con sus diversidades según contextos y condiciones funcionales"
+       ],
+       "horas": 3
+      },
+      {
+       "num": 4,
+       "frase": "Diseña un programa de entrenamiento para la mejora de sus necesidades.",
+       "oa": [
+        "1",
+        "2"
+       ],
+       "ce": [
+        "Diseñar planes de entrenamiento con sus diversidades según contextos y condiciones funcionales"
+       ],
+       "horas": 3
+      }
+     ]
+    },
+    {
+     "modulo": 3,
+     "horas": 12,
+     "gran_idea": "La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+     "oa": [
+      "1",
+      "3"
+     ],
+     "ruta": [
+      "Aplica diferentes estrategias de pausa activa para favorecer el estilo de vida activo.",
+      "Diseña y aplica formas de desplazamiento activo para contribuir a una mejor calidad de vida.",
+      "Seleccionan ejercicios aplicables en el espacio reducido, considerando materiales y características personales.",
+      "Promueve el autocuidado en el juego o actividades lúdicas para resguardar la salud y calidad de vida."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Aplica diferentes estrategias de pausa activa para favorecer el estilo de vida activo.",
+       "oa": [
+        "1",
+        "3"
+       ],
+       "ce": [
+        "Describir las funciones generales y específicas del organismo humano, asumiendo límites y posibilidades."
+       ],
+       "horas": 3
+      },
+      {
+       "num": 2,
+       "frase": "Diseña y aplica formas de desplazamiento activo para contribuir a una mejor calidad de vida.",
+       "oa": [
+        "1",
+        "3"
+       ],
+       "ce": [
+        "Describir las funciones generales y específicas del organismo humano, asumiendo límites y posibilidades."
+       ],
+       "horas": 3
+      },
+      {
+       "num": 3,
+       "frase": "Seleccionan ejercicios aplicables en el espacio reducido, considerando materiales y características personales.",
+       "oa": [
+        "1",
+        "3"
+       ],
+       "ce": [
+        "Describir las funciones generales y específicas del organismo humano, asumiendo límites y posibilidades."
+       ],
+       "horas": 3
+      },
+      {
+       "num": 4,
+       "frase": "Promueve el autocuidado en el juego o actividades lúdicas para resguardar la salud y calidad de vida.",
+       "oa": [
+        "1",
+        "3"
+       ],
+       "ce": [
+        "Describir las funciones generales y específicas del organismo humano, asumiendo límites y posibilidades."
+       ],
+       "horas": 3
+      }
+     ]
+    },
+    {
+     "modulo": 4,
+     "horas": 12,
+     "gran_idea": "La Educación Física y Salud es una instancia para el desarrollo de principios personales y sociales en los que se vivencian y gestionan valores inherentes a las diferentes manifestaciones culturales de la motricidad humana",
+     "oa": [
+      "1",
+      "4"
+     ],
+     "ruta": [
+      "Diseña actividades a partir de las posibilidades existentes del espacio educativo.",
+      "Diseña actividades para realizar en espacios públicos disponibles a la proximidad del centro educativo.",
+      "Ejecuta y define las oportunidades que generan realizar manifestaciones motrices alternativas de origen internacional.",
+      "Ejecuta prácticas motrices en los espacios públicos próxima a su hogar y analiza el modo de incorporar tecnología para su desarrollo."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Diseña actividades a partir de las posibilidades existentes del espacio educativo.",
+       "oa": [
+        "1",
+        "4"
+       ],
+       "ce": [
+        "Gestionar actividades motrices, desde sus fundamentos y proyecciones."
+       ],
+       "horas": 3
+      },
+      {
+       "num": 2,
+       "frase": "Diseña actividades para realizar en espacios públicos disponibles a la proximidad del centro educativo.",
+       "oa": [
+        "1",
+        "4"
+       ],
+       "ce": [
+        "Gestionar actividades motrices, desde sus fundamentos y proyecciones."
+       ],
+       "horas": 3
+      },
+      {
+       "num": 3,
+       "frase": "Ejecuta y define las oportunidades que generan realizar manifestaciones motrices alternativas de origen internacional.",
+       "oa": [
+        "1",
+        "4"
+       ],
+       "ce": [
+        "Gestionar actividades motrices, desde sus fundamentos y proyecciones."
+       ],
+       "horas": 3
+      },
+      {
+       "num": 4,
+       "frase": "Ejecuta prácticas motrices en los espacios públicos próxima a su hogar y analiza el modo de incorporar tecnología para su desarrollo.",
+       "oa": [
+        "1",
+        "4"
+       ],
+       "ce": [
+        "Gestionar actividades motrices, desde sus fundamentos y proyecciones."
+       ],
+       "horas": 3
+      }
+     ]
+    }
+   ]
   }
  }
 }

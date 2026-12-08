@@ -55,6 +55,10 @@ Tiempo escolar: 36 semanas al año; Nivel 1 básico, 5 horas semanales por asign
 | 8 | Básica N3 | Lenguaje y Comunicación | 4 | 24 | 96 | https://bibliotecadigital.mineduc.cl/handle/20.500.12365/19316 (programa 2022) |
 | 8 | Básica N3 | Matemática | 4 | 24 | 96 | https://bibliotecadigital.mineduc.cl/handle/20.500.12365/19318 (programa 2022) |
 | 8 | Básica N3 | Ciencias Naturales | 4 | 24 | 96 | https://bibliotecadigital.mineduc.cl/handle/20.500.12365/19317 (programa 2022) |
+| 9 | Media N2 | Lengua y Literatura | 4 | 24 | 96 | https://bibliotecadigital.mineduc.cl/handle/20.500.12365/19335 (programa 2022) |
+| 9 | Media N2 | Matemática | 4 | 24 | 96 | https://bibliotecadigital.mineduc.cl/handle/20.500.12365/19319 (programa 2022) |
+| 9 | Media N2 | Ciencias Naturales | 4 | 24 | 96 | https://bibliotecadigital.mineduc.cl/handle/20.500.12365/19333 (programa 2022) |
+| 9 | Media N1 y N2 | Educación Física y Salud (formación diferenciada HC) | 4 | 12 | 48 | https://bibliotecadigital.mineduc.cl/handle/20.500.12365/19340 (programa 2022) |
 
 Prefijo de todas las direcciones: `https://www.curriculumnacional.cl`.
 
@@ -68,9 +72,10 @@ Prefijo de todas las direcciones: `https://www.curriculumnacional.cl`.
 | 3 | Formación instrumental (media) | 4 | 192 |
 | 4 | Educación Básica Nivel 2 (sin Inglés) | 4 | 384 |
 | 8 | Educación Básica Nivel 3 (programas de 2022) | 3 | 288 |
+| 9 | Educación Media Nivel 2 y Educación Física (programas de 2022) | 4 | 336 |
 | 6 | Inglés optativo básico (solo Nivel 2) | 1 | 96 |
 | 7 | Educación Media Nivel 1 (general y diferenciada) | 6 | 482 |
-| | **Total publicado hoy** | **20** | **1.682** |
+| | **Total publicado hoy** | **24** | **2.018** |
 
 Reconciliación del bloque 7 (24-nov-2026): las seis asignaturas de Media Nivel 1 suman 482 y no 480. Ciencias Naturales declara 24 horas para el módulo 4, pero sus cuatro actividades de desempeño suman 26 (la tercera dura 8 horas); se publica la cifra de los desempeños, como se hizo con Lenguaje de Nivel 1 básico. Por esa misma regla, las clases efectivamente publicadas son 1.392 (Lenguaje N1 básico publica 118 y no 120, Ciencias Naturales de media 98 y no 96). La extracción automática de los programas dejó frases desordenadas u omitidas y horas o OA faltantes en Artes Visuales, Filosofía, Matemática, Lengua, Ciencias e Historia; se corrigieron contra la página de cada actividad de desempeño (herramienta `fix_fuente_nm1.py`); dos páginas de Filosofía y los conocimientos esenciales de Artes Visuales se completaron a mano desde el texto oficial. Artes Visuales y Filosofía se publican en Nivel 1 y Nivel 2 con el mismo código y los mismos cuadernos.
 
@@ -84,15 +89,14 @@ Esta cifra reemplaza la estimación inicial de 250 a 3.000 clases. Cada programa
 |---|---|
 | Nivel 3 de Educación Básica: Historia, Geografía y Ciencias Sociales | No se encontró programa de estudio del nivel (búsqueda del 2026-12-08, abajo). Haría falta el programa oficial, con módulos, actividades de desempeño y horas. |
 | Inglés optativo del Nivel 3 básico | Igual que el punto anterior: falta el programa oficial. |
-| Educación Media Nivel 2 (3.º y 4.º medio): Lengua y Literatura, Matemática, Ciencias Naturales, Educación Ciudadana | Bases publicadas; los programas publicados son de Nivel 1. Los programas de Artes Visuales, Filosofía y las cuatro asignaturas instrumentales sí cubren los niveles 1 y 2 y están incorporados. |
-| Inglés en Educación Media | No hay programa publicado. |
-| Educación Física y Salud (diferenciada HC) | Bases publicadas; sin programa. |
-| Formación en oficios y especialidades TP de la EPJA | Solo hay orientaciones para proponer oficios; no hay módulos ni horas oficiales. Se coordina con SENCE y Chilevalora sin fechas. Las especialidades TP regulares ya están en la fase B. |
+| Educación Media Nivel 2: Educación Ciudadana | No se encontró programa de estudio (búsqueda del 2026-12-08, abajo). Haría falta el programa oficial, con módulos, actividades de desempeño y horas. |
+| Inglés en Educación Media (niveles 1 y 2) | No se encontró programa de estudio (2026-12-08). Haría falta el programa oficial. |
+| Formación en oficios y especialidades TP de la EPJA | Revisado el 2026-12-08: solo hay orientaciones para proponer oficios; no hay módulos ni horas oficiales vigentes. Haría falta un programa oficial del marco actual. Las especialidades TP regulares ya están en la fase B. |
 | Módulos electivos (proyectos y resolución de problemas) | Repiten los mismos conocimientos esenciales de los obligatorios; se mencionan en las guías, no suman clases. |
 
 ### Actualización del 2026-12-08: programas de 2022
 
-En la Biblioteca Digital del Mineduc y en curriculumnacional.cl hay programas de estudio de la Unidad de Currículum, fechados en marzo de 2022 y aprobados por el Consejo Nacional de Educación (Acuerdo N.º 019/2022), que la primera revisión no había encontrado. Con ellos se publica Básica Nivel 3 (Lenguaje y Comunicación, Matemática y Ciencias Naturales, 288 clases). El Mineduc puede volver a publicar estos programas antes de su entrada en vigencia: según el Decreto 10, Básica Nivel 3 rige desde 2027.
+En la Biblioteca Digital del Mineduc y en curriculumnacional.cl hay programas de estudio de la Unidad de Currículum, fechados en marzo de 2022 y aprobados por el Consejo Nacional de Educación (Acuerdo N.º 019/2022), que la primera revisión no había encontrado. Con ellos se publican Básica Nivel 3 (Lenguaje y Comunicación, Matemática y Ciencias Naturales, 288 clases), Media Nivel 2 (Lengua y Literatura, Matemática y Ciencias Naturales, 288) y Educación Física y Salud de media (48). El Mineduc puede volver a publicar estos programas antes de su entrada en vigencia: según el Decreto 10, Básica Nivel 3 y Media Nivel 2 rigen desde 2027. En Matemática de Media Nivel 2, el módulo 4 imprime «OA1» con el texto del OA 2; se conserva como está en el documento.
 
 **Qué se buscó (2026-12-08):** página EPJA de curriculumnacional.cl, búsquedas en la Biblioteca Digital Mineduc, los recursos numerados 1 a 60 de la publicación 247927 y el Decreto 10 en BCN. El sitio epja.mineduc.cl conserva programas anteriores (marco del Decreto 257) y de oficios de ese marco derogado; no se usan.
 

@@ -1,0 +1,118 @@
+"""Educación Física y Salud EPJA Media, OAD-15: manifestaciones motrices alternativas de origen internacional."""
+from __future__ import annotations
+
+from epja_efis_cd_common import maker
+
+K = maker("EPJA-EFIS-NM1y2-OAD-15", ["Conozco algún juego, deporte o baile de mi entorno.", "Sé que en otros países se practican actividades distintas."])
+
+# clase 1
+F = ("Ficha 1 (descripciones resumidas). Sepak takraw: del Sudeste asiático; se pasa una pelota tejida sobre una red usando pies, rodillas y cabeza, sin manos. "
+     "Indiaca: se golpea con la mano un volante con plumas, por sobre una red; se relaciona con la peteca de Brasil. "
+     "Colpbol: creado en España; equipos mixtos golpean el balón con las manos, sin retenerlo, para marcar en un arco.")
+K(1, F,
+  "Hoy aprenderé qué son las manifestaciones motrices alternativas, conoceré tres de origen internacional y sus habilidades principales.",
+  ["Manifestaciones motrices son las formas en que las personas se mueven con un sentido cultural: juegos, deportes, danzas. Se llaman alternativas o no tradicionales cuando son poco practicadas en un lugar, aunque en otro país puedan ser muy conocidas.",
+   "Cada una pide habilidades distintas. Golpear con el pie, con la mano o desplazarse para recibir exige coordinación, equilibrio y atención. Probar algo nuevo pone a muchas personas en un punto de partida parecido: casi nadie domina las reglas, y eso puede favorecer la participación.",
+   "Aquí se conocen por descripciones escritas y resumidas; las reglas oficiales completas son más extensas. Si decides practicar, adapta distancias, red y ritmo, usa un espacio despejado y hazlo según tu condición y, si hay dudas o molestias, consulta en tu centro de salud."],
+  [("manifestación motriz", "forma cultural de moverse: juego, deporte o danza"), ("alternativo", "poco habitual en el lugar donde se mira"), ("volante", "objeto liviano con plumas que se golpea en el aire"), ("equipo mixto", "equipo formado por personas de distintos géneros")],
+  [("Identificar", "¿En cuál no se usan las manos?", ["En indiaca y colpbol se golpea con la mano.", "El sepak takraw usa pies, rodillas y cabeza."], "En el sepak takraw"),
+   ("Comparar", "¿En qué se parecen indiaca y voleibol?", ["Hay una red.", "Se golpea con la mano para que pase."], "En que se golpea sobre una red sin retener el objeto")],
+  [("Alternativo significa poco serio o inventado ayer.", "Se juzga por lo desconocido.", "Significa poco habitual aquí; en otro lugar puede tener larga tradición."),
+   ("Solo vale practicar deportes que ya conozco.", "Se evita lo nuevo.", "Probar con adaptaciones amplía las oportunidades de moverse.")],
+  [("{F} ¿Cuál es del Sudeste asiático?", "Sepak takraw", "Colpbol", "Indiaca", "Así lo indica la descripción de la ficha."),
+   ("{F} ¿Cuál usa un volante con plumas?", "Indiaca", "Colpbol", "Sepak takraw", "El volante es su objeto característico."),
+   ("{F} ¿Cuál se creó en España?", "Colpbol", "Indiaca", "Sepak takraw", "La ficha señala su origen español."),
+   ("Un juego poco practicado en un lugar se llama allí", "alternativo", "obligatorio", "profesional", "La palabra describe lo poco habitual en ese contexto."),
+   ("{F} En colpbol, ¿qué no está permitido según el resumen?", "Retener el balón", "Golpearlo con las manos", "Jugar en equipos mixtos", "El balón se golpea, no se toma."),
+   ("{F} ¿Qué partes del cuerpo se usan en sepak takraw?", "Pies, rodillas y cabeza", "Solo las manos", "Solo la espalda", "El resumen excluye las manos y nombra esas partes."),
+   ("¿Qué capacidad pide seguir un volante en el aire y golpearlo?", "Coordinación entre la vista y el movimiento", "Inmovilidad", "Fuerza máxima de piernas", "Hay que calcular la trayectoria y mover la mano a tiempo."),
+   ("{F} ¿En qué se parecen indiaca y sepak takraw?", "El objeto pasa sobre una red", "Ambos usan solo los pies", "Ambos se marcan en un arco", "Las dos descripciones mencionan una red."),
+   ("{F} ¿Cuál se parece más al balonmano por tener arco y manos?", "Colpbol", "Indiaca", "Sepak takraw", "Busca marcar en un arco golpeando con las manos."),
+   ("¿Por qué un deporte nuevo puede favorecer la participación?", "Muchas personas empiezan sin ventaja previa", "Nadie puede equivocarse nunca", "No tiene reglas", "El punto de partida parecido reduce la comparación."),
+   ("Una persona ficticia no puede golpear con los pies. ¿Qué adaptación del sepak takraw permite participar?", "Permitirle usar las manos o un balón blando desde su lugar, según acuerdo", "Que quede fuera", "Exigirle patear igual", "Adaptar las reglas mantiene su participación con seguridad."),
+   ("Alguien afirma: «si es de otro país, aquí no se puede jugar». ¿Qué respuesta es mejor?", "Se puede adaptar con los materiales y el espacio disponibles", "Es cierto siempre", "Hay que viajar al país de origen", "Las prácticas viajan y se ajustan a cada lugar."),
+   ("{F} Solo hay un patio sin red. ¿Qué adaptación conserva la idea de la indiaca?", "Marcar una cuerda alta y golpear el volante por sobre ella", "Jugar sentados sin volante", "Cambiarlo por una carrera", "Se mantiene golpear y pasar por sobre un límite.")],
+  ("En un centro ficticio quieren probar un juego nuevo con personas de 19 a 60 años. ¿Qué elección es prudente?", "Partir con reglas simples, ritmo suave y la opción de roles", "Exigir las reglas de competencia desde el primer día", "Separar a quienes no sepan", "La introducción gradual permite que todos aprendan."),
+  [("¿Qué es una manifestación motriz alternativa?", "Un juego, deporte o danza poco habitual en el lugar", "El carácter alternativo depende del contexto."),
+   ("Nombra las tres de la ficha.", "Sepak takraw, indiaca y colpbol", "Son los ejemplos descritos con su forma de juego."),
+   ("¿Qué se puede adaptar?", "Distancias, objetos, reglas y ritmo", "Los ajustes hacen posible practicar con seguridad.")],
+  ("{F} Compara dos de las tres prácticas: origen o relación, cómo se golpea, una habilidad que exige y una adaptación para tu grupo ficticio.",
+   "Indiaca: relacionada con Brasil, mano, coordinación; adaptación: cuerda en vez de red. Colpbol: España, manos sin retener, desplazamiento y pase; adaptación: balón blando.",
+   ["usa los datos de la ficha", "nombra habilidades", "adaptación viable"], ["cuadro comparativo"], ["inventar reglas como si fueran oficiales", "confundir orígenes"],
+   "Pide que distinga lo que dice la ficha de lo que agrega como adaptación propia."),
+  "Une cada práctica con la parte del cuerpo que golpea.",
+  "Describe un juego de tu entorno como lo explicarías a alguien de otro país.")
+
+# clase 2
+F = ("Ficha 2 (tabla de análisis, valores de ejemplo para un grupo ficticio). Escala 1 a 5. Indiaca: parecido a deportes conocidos 4, viabilidad en el patio 5, interés 3. "
+     "Colpbol: parecido 4, viabilidad 3, interés 5. Sepak takraw: parecido 2, viabilidad 3, interés 2. Materiales: indiaca necesita volante; colpbol, balón y arcos; sepak takraw, pelota y red baja.")
+K(2, F,
+  "Hoy practicaré cómo analizar una práctica nueva según parecido, viabilidad e interés, y cómo organizarla de forma cooperativa e inclusiva.",
+  ["Para decidir qué probar se puede usar una tabla: parecido con deportes conocidos (ayuda a entender), viabilidad en el espacio y con los materiales (si se puede) e interés del grupo (si se quiere). Un puntaje es una opinión ordenada, no una verdad.",
+   "El aprendizaje cooperativo reparte responsabilidades: todos dependen de todos, cada quien tiene una tarea, se animan, conversan cómo les fue y cuidan el trato. Por ejemplo, la regla de que el balón pase por varias personas antes de marcar.",
+   "El deporte ha cargado estereotipos que excluyen por género, edad, cuerpo o habilidad, incluidas personas trans y no binarias. Un espacio inclusivo permite participar según cada identidad y condición, sin burlas ni interrogatorios. Muévete según tu condición y, si hay dudas o molestias, consulta en tu centro de salud."],
+  [("viabilidad", "posibilidad real de realizar algo"), ("estereotipo", "idea fija y simplificada sobre un grupo de personas"), ("cooperativo", "que se logra con el aporte coordinado de todos"), ("inclusivo", "que permite participar a todas las personas")],
+  [("Sumar puntajes", "Indiaca: 4, 5 y 3. ¿Cuál es su total?", ["Se suman los tres criterios.", "4 + 5 + 3 = 12."], "12 puntos"),
+   ("Interpretar", "Colpbol tiene interés 5 y viabilidad 3. ¿Qué significa?", ["El grupo lo quiere mucho.", "Hay que resolver arcos o espacio."], "Interesa, pero requiere adaptar para hacerlo posible")],
+  [("El puntaje más alto decide sin conversar.", "Se toma la tabla como verdad absoluta.", "La tabla orienta; el grupo discute y acuerda."),
+   ("Armar equipos separando por supuestas habilidades de hombres y mujeres.", "Se aplica un estereotipo.", "Se forman equipos mixtos y flexibles según acuerdos.")],
+  [("{F} ¿Cuál tiene mayor viabilidad en el patio?", "Indiaca", "Colpbol", "Sepak takraw", "Obtiene cinco puntos en ese criterio."),
+   ("{F} ¿Cuál despierta más interés?", "Colpbol", "Indiaca", "Sepak takraw", "Su puntaje de interés es el más alto."),
+   ("La posibilidad real de hacer algo se llama", "viabilidad", "tradición", "origen", "Depende de espacio, materiales y tiempo."),
+   ("=", "{F} ¿Cuánto suma colpbol en los tres criterios?", "4+3+5", "Se suman parecido, viabilidad e interés.", " puntos"),
+   ("=", "{F} ¿Por cuántos puntos supera la indiaca al sepak takraw en la suma total?", "(4+5+3)-(2+3+2)", "Se comparan las sumas de ambas prácticas.", " puntos"),
+   ("{F} Sin arcos disponibles, ¿qué adaptación permite colpbol?", "Marcar los arcos con dos conos", "Usar a dos personas como postes inmóviles", "Lanzar contra una ventana", "Los conos delimitan la meta sin riesgo."),
+   ("¿Qué regla favorece la cooperación?", "El balón pasa por tres personas antes de marcar", "Solo marca el mejor", "Cada quien juega solo", "Obliga a incluir a varios en cada jugada."),
+   ("¿Cuál es un estereotipo?", "Pensar que un deporte es solo para un género", "Acordar turnos de juego", "Revisar el suelo antes", "Es una idea fija que limita quién puede participar."),
+   ("Una persona trans quiere integrarse a un juego recreativo del curso. ¿Qué es respetuoso?", "Recibirla en el equipo que le acomode, usando su nombre y sin interrogarla", "Preguntarle detalles de su cuerpo", "Pedirle que solo mire", "La inclusión respeta identidad, privacidad y participación."),
+   ("{F} El grupo tiene poco espacio y no tiene red ni arcos, solo un volante. ¿Qué elige?", "Indiaca adaptada con pases por turnos", "Colpbol con arcos", "Sepak takraw con red", "Es la que calza con el material disponible."),
+   ("En la ronda, dos personas nunca tocan el volante. ¿Qué ajuste sirve?", "Rotar posiciones y acordar que todos reciban antes de repetir", "Sacarlas del juego", "Jugar más rápido", "La regla asegura que todas las personas participen."),
+   ("¿Para qué se conversa al terminar?", "Para revisar cómo se sintieron y qué mejorar juntos", "Para elegir al peor jugador", "Para no volver a cambiar nada", "El procesamiento grupal mejora la próxima experiencia."),
+   ("{F} Alguien dice «sepak takraw tiene menos puntos, así que no sirve». ¿Qué corrige mejor?", "Los puntajes son de este grupo; con otras condiciones podría resultar", "Es correcto en todo el mundo", "Su origen lo vuelve inútil", "La valoración depende del grupo y sus recursos.")],
+  ("En un taller ficticio, un participante se ríe cada vez que otro falla. ¿Qué acuerdo cuida el grupo?", "Normas de respeto: se anima y el error es parte de aprender", "Que quien falle salga", "Premiar las burlas ingeniosas", "El buen trato permite atreverse con algo nuevo."),
+  [("¿Qué tres criterios usó la tabla?", "Parecido, viabilidad e interés", "Juntos muestran si conviene probar la práctica."),
+   ("¿Qué es un estereotipo en el deporte?", "Una idea fija sobre quién puede o no jugar", "Esas ideas excluyen sin mirar a la persona."),
+   ("Da una regla cooperativa.", "Todos tocan el objeto antes de sumar punto", "Así el logro depende del grupo completo.")],
+  ("{F} Elige una práctica para el grupo, justifica con dos puntajes y escribe una regla cooperativa y una adaptación inclusiva.",
+   "Indiaca: viabilidad 5 y parecido 4. Regla: tres toques de personas distintas antes de pasar. Adaptación: cuerda baja y opción de lanzar y atrapar al comienzo.",
+   ["usa dos puntajes", "regla cooperativa", "adaptación sin excluir"], ["decisión justificada"], ["elegir sin datos", "regla que premia solo a uno"],
+   "Revisa que la justificación cite la tabla y que la regla involucre a varios."),
+  "Suma los puntajes de las tres prácticas y ordénalas.",
+  "Agrega un criterio nuevo a la tabla y explica por qué ayudaría a decidir.")
+
+# clase 3
+F = ("Ficha 3 (organizador, caso ficticio). El curso evalúa incorporar la indiaca en el barrio. Datos de ejemplo: volante 4.000 pesos; red opcional (se puede usar una cuerda ya disponible); "
+     "cancha de vóleibol de la plaza, gratis; nadie del barrio la conoce; hay una feria cultural el próximo mes.")
+K(3, F,
+  "Hoy analizaré cómo una práctica de otro país puede aportar a la actividad regular del barrio, considerando factores culturales y económicos.",
+  ["Una práctica que llega de otro país puede abrir oportunidades: da una razón nueva para reunirse, permite conocer otra cultura y puede interesar a quienes no se sienten a gusto con los deportes habituales. También se pueden valorar los juegos propios y latinoamericanos junto a los de lejos.",
+   "Los factores económicos importan: precio de los implementos, arriendo de canchas, transporte y tiempo disponible. Una práctica de bajo costo, con materiales que se pueden compartir, es más fácil de sostener.",
+   "Los factores culturales también: gustos, costumbres, quién se siente invitado y cómo se difunde. Para pasar de una vez a una práctica regular se necesita horario, lugar, responsables y ganas de volver. Cada persona participa según su condición y, si hay dudas o molestias, consulta en su centro de salud."],
+  [("práctica regular", "actividad que se repite con cierta frecuencia"), ("factor cultural", "gustos, costumbres e ideas que influyen en lo que se hace"), ("factor económico", "costos y recursos que influyen en lo posible"), ("sostener", "mantener algo en el tiempo")],
+  [("Calcular el costo compartido", "Dos volantes de 4.000 pesos entre 8 personas, ¿cuánto cada una?", ["Total: 8.000 pesos.", "8.000 ÷ 8 = 1.000."], "1.000 pesos por persona"),
+   ("Distinguir factores", "«Nadie la conoce» ¿es económico o cultural?", ["No habla de dinero.", "Habla de costumbres y conocimiento."], "Cultural")],
+  [("Si es gratis, todos podrán participar.", "Solo se mira el dinero.", "También influyen horario, acceso, interés y trato."),
+   ("Conocer lo extranjero obliga a dejar lo propio.", "Se plantea como competencia.", "Las prácticas pueden convivir y enriquecerse.")],
+  [("{F} ¿Qué dato es un factor económico?", "El precio del volante", "Que nadie la conoce", "La feria cultural", "Indica cuánto dinero se necesita para poder practicar."),
+   ("{F} ¿Qué oportunidad de difusión hay?", "La feria cultural del próximo mes", "El precio del volante", "La cuerda", "Es una instancia para mostrar la práctica."),
+   ("Una actividad que se repite cada semana es una práctica", "regular", "aislada", "prohibida", "La repetición con frecuencia la hace regular."),
+   ("=", "{F} Con 3 volantes, ¿cuánto se gasta?", "3*4000", "Se multiplica la cantidad por el precio de cada uno.", " pesos"),
+   ("=", "{F} Si 12 personas comparten el gasto de 3 volantes, ¿cuánto pone cada una?", "12000//12", "Se divide el costo total entre las personas.", " pesos"),
+   ("{F} ¿Qué decisión reduce costos?", "Usar la cuerda disponible y la cancha gratuita", "Comprar una red cara de inmediato", "Arrendar un gimnasio", "Aprovecha recursos que ya existen sin gasto."),
+   ("¿Qué contribuye a que la práctica se mantenga?", "Un horario fijo y responsables que se turnan", "Jugar solo si alguien se acuerda", "Cambiar de lugar sin avisar", "La organización permite volver a encontrarse."),
+   ("{F} ¿Cómo atender que nadie la conozca?", "Una demostración abierta con explicación simple en la feria", "Pedir que lleguen sabiendo", "Hacerla en secreto", "Conocerla de cerca reduce la barrera cultural."),
+   ("¿Qué aporte cultural puede tener una práctica de otro país?", "Conocer otras formas de moverse y convivir", "Borrar los juegos locales", "Obligar a hablar otro idioma", "Amplía la mirada sin reemplazar lo propio."),
+   ("Una cuota para quienes quieran jugar deja a varios fuera. ¿Qué alternativa es mejor?", "Aportes voluntarios y préstamo de implementos", "Subir la cuota", "Aceptar solo a quienes paguen más", "Evita que el dinero sea una barrera de entrada."),
+   ("{F} ¿Qué plan convierte la prueba en práctica regular?", "Demostración en la feria y encuentros semanales en la plaza con responsables", "Una sola exhibición sin seguimiento", "Comprar volantes y guardarlos", "Une difusión inicial con continuidad organizada."),
+   ("¿Qué evidencia mostraría que la práctica aporta a la actividad del barrio?", "Registro de encuentros y de personas que vuelven", "El número de volantes comprados", "Una opinión de quien no participó nunca", "La asistencia sostenida muestra su efecto real."),
+   ("Un vecino propone rescatar un juego latinoamericano de su infancia junto a la indiaca. ¿Qué valor tiene?", "Une cultura propia y de otros, y suma participantes", "Quita seriedad al encuentro", "Impide jugar indiaca", "La diversidad de prácticas amplía el interés.")],
+  ("Una persona ficticia que trabaja en turnos no puede ir los sábados. ¿Qué ajuste considera el factor social?", "Ofrecer dos horarios en la semana", "Decirle que cambie de trabajo", "Mantener un solo horario sin escuchar", "Los horarios laborales influyen en las oportunidades de participar."),
+  [("Da un factor económico.", "Precio de implementos o arriendo", "El dinero disponible condiciona lo que se puede hacer."),
+   ("Da un factor cultural.", "Gustos, costumbres o desconocimiento", "Influyen en quién se interesa e invita."),
+   ("¿Qué vuelve regular una práctica?", "Horario, lugar, responsables e interés", "Sin organización queda en una experiencia aislada.")],
+  ("{F} Completa el organizador: aporte cultural, factor económico, plan para practicar regularmente y cómo sabrás si funcionó.",
+   "Cultural: conocer un juego relacionado con Brasil y mostrar uno propio. Económico: volantes compartidos y cancha gratis. Plan: demostración en la feria y sábado semanal. Evidencia: registro de asistentes que vuelven.",
+   ["cuatro partes completas", "usa datos de la ficha", "evidencia observable"], ["organizador escrito"], ["olvidar el costo", "plan de un solo día"],
+   "Verifica que el plan tenga continuidad y que la evidencia se pueda registrar."),
+  "Separa los datos de la ficha en culturales y económicos.",
+  "Analiza cómo cambiaría el plan si la cancha cobrara arriendo.")

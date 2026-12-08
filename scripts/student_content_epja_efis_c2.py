@@ -1,0 +1,118 @@
+"""Educación Física y Salud EPJA Media, OAD-10: desplazamiento activo."""
+from __future__ import annotations
+
+from epja_efis_cd_common import maker
+
+K = maker("EPJA-EFIS-NM1y2-OAD-10", ["Me traslado a algún lugar durante la semana, solo o acompañado.", "Conozco calles o caminos que me parecen más cómodos que otros."])
+
+# clase 1
+F = ("Ficha 1 (personas ficticias). Ana va al centro de estudios en micro de puerta a puerta. Beto se baja dos paraderos antes y camina. "
+     "Carla va en bicicleta por una ciclovía. Dino va en auto y estaciona en la entrada.")
+K(1, F,
+  "Hoy aprenderé qué es el desplazamiento activo, cómo se relaciona con el cuerpo y qué cuidados básicos requiere.",
+  ["Desplazarse de forma activa es ir de un lugar a otro moviéndose con el propio cuerpo, sin motor: caminar, pedalear, usar patineta o avanzar en una silla de ruedas impulsada por quien la usa. Un viaje puede ser mixto: una parte en micro o metro y otra caminando.",
+   "Al caminar o pedalear trabajan los músculos de las piernas, se mueven caderas, rodillas y tobillos, el corazón late más rápido y se respira más seguido. Así los músculos reciben oxígeno. El traslado diario es una oportunidad de actividad física que no exige un horario aparte.",
+   "También hay límites y cuidados: calzado cómodo, agua si el trayecto lo pide, respetar las señales del tránsito, ser visible de noche y, en bicicleta, usar casco y luces según la norma vigente. No todas las personas ni todos los trayectos permiten lo mismo. Decide según tu condición y, si hay dudas o molestias, consulta en tu centro de salud."],
+  [("desplazamiento activo", "traslado que se hace moviendo el cuerpo, sin motor"), ("viaje mixto", "traslado que combina transporte con motor y un tramo activo"), ("ciclovía", "vía destinada a circular en bicicleta"), ("visibilidad", "posibilidad de ser visto por quienes circulan")],
+  [("Reconocer", "Beto se baja antes y camina. ¿Es desplazamiento activo?", ["Una parte del viaje usa motor.", "El otro tramo lo hace con su cuerpo."], "Sí, es un viaje mixto con tramo activo"),
+   ("Sistemas del cuerpo", "Carla pedalea una subida suave y respira más seguido. ¿Qué explica el cambio?", ["Los músculos trabajan más.", "Necesitan más oxígeno."], "El cuerpo aumenta la respiración para entregar oxígeno a los músculos")],
+  [("Si uso micro, no puedo desplazarme activamente.", "Se piensa en todo o nada.", "Un viaje mixto incluye tramos a pie."),
+   ("Caminar para llegar a un lugar no cuenta como actividad física.", "Se asocia actividad solo con deporte.", "Todo movimiento que gasta energía es actividad física, también el traslado.")],
+  [("En Educación Física y Salud, ¿cuál es un desplazamiento activo?", "Ir caminando a la feria", "Ir en taxi a la feria", "Esperar un reparto en casa", "Caminar mueve el cuerpo y no usa motor."),
+   ("Un viaje en metro más diez cuadras a pie se llama", "viaje mixto", "viaje sedentario completo", "entrenamiento competitivo", "Combina transporte con motor y un tramo activo."),
+   ("¿Qué elemento se relaciona con ir seguro en bicicleta?", "Casco y luces", "Audífonos a todo volumen", "Ropa oscura de noche", "Protegen la cabeza y permiten ser visto en la calle."),
+   ("{F} ¿Quiénes hacen algún tramo activo?", "Beto y Carla", "Ana y Dino", "Solo Dino", "Beto camina un tramo y Carla pedalea todo el camino."),
+   ("{F} ¿Quién podría incorporar un tramo a pie estacionando más lejos, si el lugar es seguro?", "Dino", "Carla", "Ninguna persona puede", "Dino va en auto y hoy llega justo a la entrada."),
+   ("Al caminar rápido, ¿qué suele ocurrir con el corazón?", "Late más seguido", "Se detiene", "Deja de bombear a las piernas", "El corazón responde al mayor trabajo de los músculos."),
+   ("Una persona ficticia usa silla de ruedas y la impulsa hasta la plaza. ¿Qué afirmación es correcta?", "Es un desplazamiento activo, con brazos y tronco", "No cuenta porque no usa las piernas", "Es un traslado con motor", "El movimiento propio es lo que define el desplazamiento activo."),
+   ("=", "Beto camina 8 minutos de ida y 8 de vuelta. ¿Cuántos minutos camina en el día?", "8+8", "Se suman el tramo de ida y el de vuelta.", " minutos"),
+   ("Una persona ficticia vuelve de noche por una calle sin vereda ni luz. ¿Qué decisión es razonable?", "Elegir otra ruta o un transporte; caminar allí no es seguro", "Caminar igual porque lo activo siempre es mejor", "Ir por el medio de la calzada", "La seguridad pesa antes que sumar minutos de caminata."),
+   ("¿Por qué el traslado activo puede ayudar a quien no tiene tiempo para un taller deportivo?", "Usa un viaje que ya debe hacer para moverse", "Porque elimina todos los problemas de salud", "Porque evita dormir", "Aprovecha un tiempo existente sin pedir un horario extra."),
+   ("Dos trayectos duran lo mismo: uno por avenida sin cruces señalados y otro por pasaje con vereda. ¿Qué criterio usar?", "Preferir el que permite cruzar y caminar con menos riesgo", "Preferir el más ruidoso", "Elegir al azar", "El entorno determina si el desplazamiento activo es viable."),
+   ("Alguien dice: «si no puedo ir en bicicleta, no puedo hacer nada». ¿Qué respuesta es mejor?", "Hay otras formas, como caminar un tramo del viaje", "Tiene razón, solo sirve la bicicleta", "Debe comprar una bicicleta cara", "Existen varias formas de moverse y no exigen comprar."),
+   ("{F} ¿Qué dato falta para saber si Ana puede caminar parte del viaje?", "La distancia, la seguridad del camino y su condición", "Solo la hora en que pasa la micro", "Solo la distancia total en línea recta", "Son los factores que hacen posible o no un tramo a pie.")],
+  ("En una familia ficticia, el colegio de un hijo está a cinco cuadras y hoy van en auto. ¿Qué propuesta es viable?", "Probar ir a pie algunos días, revisando cruces y horario", "Que el niño vaya solo por la autopista", "No cambiar nunca el medio sin evaluarlo", "Es un cambio gradual que considera la seguridad."),
+  [("Define desplazamiento activo.", "Trasladarse moviendo el cuerpo, sin motor", "El movimiento propio es la característica central del concepto."),
+   ("Da un ejemplo de viaje mixto.", "Micro y luego varias cuadras a pie", "Une un tramo motorizado con otro hecho con el cuerpo."),
+   ("Nombra dos cuidados al desplazarte.", "Por ejemplo, respetar señales y ser visible", "Los cuidados reducen el riesgo en calles y caminos.")],
+  ("{F} Elige a una de las cuatro personas. Describe cómo se traslada, qué partes del cuerpo usa o podría usar, un cambio posible y un cuidado necesario.",
+   "Beto: viaje mixto; usa piernas, corazón y pulmones al caminar; podría agregar un paradero más si el camino es seguro; cuidado: cruzar en lugares señalados.",
+   ["clasifica el traslado", "nombra partes del cuerpo", "propone un cambio realista", "incluye un cuidado"], ["texto de cuatro frases"], ["proponer algo inseguro", "olvidar el cuidado"],
+   "Revisa que el cambio sea posible con los datos de la ficha y que el cuidado corresponda al medio elegido."),
+  "Anota tres traslados y marca cuáles son activos, mixtos o con motor.",
+  "Explica cómo cambiaría la elección de Carla si la ciclovía estuviera cerrada.")
+
+# clase 2
+F = ("Ficha 2 (rutas de ejemplo hacia el centro de estudios). Ruta A: 1.200 metros, avenida con vereda, cruce sin semáforo, bien iluminada. "
+     "Ruta B: 1.500 metros, calles con vereda, cruces señalizados, plaza con bancas, bien iluminada. Ruta C: 900 metros, sitio eriazo sin luz ni vereda. "
+     "Dato de ejemplo: Elena, persona ficticia, camina a su ritmo cómodo unos 75 metros por minuto.")
+K(2, F,
+  "Hoy practicaré cómo comparar rutas, estimar el tiempo de un trayecto y elegir con criterios.",
+  ["Diseñar un desplazamiento activo es decidir por dónde, cuánto y cómo. Primero se anotan las rutas posibles. Luego se comparan con criterios: seguridad (veredas, cruces, luz), distancia, tiempo, descansos posibles y accesibilidad, es decir, si cualquier persona puede pasar sin barreras.",
+   "El tiempo se estima dividiendo la distancia por los metros que la persona avanza en un minuto. Si avanzas 75 metros por minuto y la ruta mide 1.500 metros, tardas 1.500 ÷ 75 = 20 minutos. Es una estimación: los semáforos, una subida, la lluvia o una carga pueden alargarlo.",
+   "La ruta más corta no siempre es la mejor. Una ruta algo más larga puede ser más segura y agradable. Las cifras de la ficha pertenecen a una persona inventada; el ritmo de cada quien es distinto. Camina según tu condición y, si hay dudas o molestias, consulta en tu centro de salud."],
+  [("criterio", "aspecto que se usa para comparar y decidir"), ("accesibilidad", "posibilidad de que distintas personas puedan pasar y usar un lugar"), ("ritmo", "velocidad a la que una persona avanza"), ("estimación", "cálculo aproximado")],
+  [("Tiempo de la ruta A", "La ruta A mide 1.200 metros y Elena avanza 75 metros por minuto. ¿Cuánto tarda?", ["Se divide la distancia por el ritmo.", "1.200 ÷ 75 = 16."], "Aproximadamente 16 minutos"),
+   ("Descartar una ruta", "¿Por qué la ruta C se descarta aunque sea la más corta?", ["No tiene luz ni vereda.", "El riesgo pesa más que los metros ahorrados."], "Porque es insegura")],
+  [("Elegir siempre la ruta más corta.", "Solo se mira la distancia.", "Compara también seguridad, luz, cruces y accesibilidad."),
+   ("Creer que el tiempo calculado es exacto.", "Se olvidan esperas y condiciones.", "Es aproximado: deja un margen para imprevistos.")],
+  [("{F} ¿Qué ruta es la más corta?", "La ruta C", "La ruta A", "La ruta B", "Mide 900 metros, menos que las otras dos."),
+   ("{F} ¿Qué ruta tiene cruces señalizados?", "La ruta B", "La ruta A", "La ruta C", "Así lo declara la descripción de la ficha."),
+   ("¿Qué significa que una ruta sea accesible?", "Que distintas personas pueden recorrerla sin barreras", "Que es gratuita solo de noche", "Que es la más corta", "La accesibilidad se refiere a poder pasar y usarla."),
+   ("=", "{F} ¿Cuántos minutos tarda Elena en la ruta B?", "1500//75", "Se divide la distancia de B por el ritmo de Elena.", " minutos"),
+   ("=", "{F} ¿Cuántos metros más larga es la ruta B que la ruta A?", "1500-1200", "Se restan las dos distancias de la ficha.", " metros"),
+   ("{F} Elena prioriza cruzar con seguridad y descansar si lo necesita. ¿Qué ruta le conviene?", "La ruta B", "La ruta A", "La ruta C", "Tiene cruces señalizados, bancas y buena luz."),
+   ("=", "{F} Si Elena va y vuelve por la ruta B, ¿cuántos metros camina?", "1500*2", "El recorrido de ida y vuelta duplica la distancia.", " metros"),
+   ("=", "{F} Elena camina ida y vuelta por la ruta B tres días. ¿Cuántos minutos suma?", "20*2*3", "Cada tramo son 20 minutos, dos por día y tres días.", " minutos"),
+   ("{F} La clase empieza a las 19:00 y Elena usa la ruta B (unos 20 minutos). ¿A qué hora le conviene salir?", "A las 18:35, con unos minutos de margen", "A las 18:55", "A las 19:00", "Deja los 20 minutos del trayecto más un margen para imprevistos."),
+   ("Una persona ficticia con coche de guagua revisa la ruta A y halla una vereda rota. ¿Qué criterio falla?", "Accesibilidad", "Distancia", "Iluminación", "La barrera impide pasar con comodidad y seguridad."),
+   ("Llueve y la ruta B tarda más. ¿Qué ajuste es razonable?", "Salir antes o hacer un tramo en transporte ese día", "Correr por la calzada mojada", "Ir por el sitio eriazo", "El plan se adapta a las condiciones sin sumar riesgo."),
+   ("Alguien ficticio camina más lento que Elena. ¿Qué pasa con su tiempo en la ruta B?", "Será mayor que 20 minutos", "Será menor que 20 minutos", "Será exactamente igual", "A menor ritmo, la misma distancia requiere más minutos."),
+   ("{F} Un grupo propone C «porque así se camina menos». ¿Qué argumento es mejor?", "Ahorra metros, pero sin luz ni vereda expone a caídas y otros riesgos", "Es perfecta porque es corta", "Es igual de segura que B", "El criterio de seguridad pesa más que la diferencia de distancia.")],
+  ("En un barrio ficticio, la ruta preferida pasa frente a una obra que ocupa la vereda. ¿Qué hacer?", "Buscar un paso habilitado o una ruta alternativa", "Caminar por la calzada junto a los autos", "Atravesar la obra", "La seguridad obliga a usar pasos habilitados."),
+  [("¿Cómo se estima el tiempo de un trayecto?", "Dividiendo la distancia por los metros que se avanzan por minuto", "Esa división entrega los minutos aproximados de camino."),
+   ("Nombra tres criterios para comparar rutas.", "Por ejemplo, seguridad, distancia y accesibilidad", "Comparar con varios criterios evita decidir solo por cercanía."),
+   ("¿Por qué conviene dejar margen?", "Porque el tiempo es aproximado y hay imprevistos", "Esperas y clima pueden alargar el trayecto real.")],
+  ("{F} Compara las tres rutas en una tabla con distancia, seguridad y descanso. Elige una para Elena y justifica con dos datos; di cuándo cambiarías tu decisión.",
+   "Elijo B: tiene cruces señalizados y bancas, aunque es 300 metros más larga que A. Cambiaría a transporte si hubiera lluvia fuerte o si la plaza estuviera cerrada y oscura.",
+   ["compara las tres", "usa dos datos de la ficha", "señala una condición de cambio"], ["tabla de tres rutas y justificación"], ["elegir C sin mirar el riesgo", "justificar solo con gusto"],
+   "Pide que cada afirmación apunte a un dato de la ficha y que la condición de cambio sea concreta."),
+  "Calcula el tiempo de una ruta de 600 metros a 75 metros por minuto.",
+  "Dibuja con líneas simples una ruta imaginaria y marca cruces, luz y un punto de descanso.")
+
+# clase 3
+F = ("Ficha 3 (caso ficticio). Marcos trabaja de lunes a viernes a 3 kilómetros de su casa. Hoy usa micro de puerta a puerta (25 minutos). Puede bajarse antes y caminar 10 minutos. "
+     "Los martes y jueves sale cuando ya está oscuro y ese tramo tiene mala luz. Quiere partir con algo que pueda cumplir.")
+K(3, F,
+  "Hoy diseñaré un plan semanal de desplazamiento activo con una meta realista, registro, hidratación y revisión.",
+  ["Un plan semanal convierte la intención en acciones: qué días, qué tramo, a qué hora y qué cuidado. Una meta realista es pequeña al inicio y concreta, por ejemplo «caminar el último tramo dos días». Cuando se cumple con comodidad, se puede aumentar de a poco.",
+   "El automonitoreo es registrar lo que uno mismo hace: marcar el día, los minutos y cómo se sintió. También se puede anotar si se llevó agua y una opción de alimento sencillo, como una fruta. Esto no es una dieta ni una indicación médica: es un registro para observar hábitos.",
+   "Las barreras son lo que dificulta cumplir: oscuridad, lluvia, cansancio, cargar bultos o cuidar a alguien. Para cada barrera conviene un plan alternativo. Fallar un día no anula la semana. Ajusta la meta según tu condición y, si hay dudas o molestias, consulta en tu centro de salud."],
+  [("meta", "logro concreto que se quiere alcanzar"), ("automonitoreo", "registro que una persona hace de sus propias acciones"), ("barrera", "condición que dificulta cumplir un plan"), ("plan alternativo", "opción que se usa cuando la primera no resulta")],
+  [("Escribir una meta", "¿Cómo transformar «quiero moverme más» en una meta para Marcos?", ["Define días: lunes, miércoles y viernes.", "Define acción y duración: caminar 10 minutos del regreso."], "Caminar 10 minutos del regreso lunes, miércoles y viernes"),
+   ("Responder una barrera", "Martes y jueves está oscuro. ¿Qué hace?", ["El tramo tiene mala luz.", "La seguridad va primero."], "Usar la micro completa esos días y caminar los otros")],
+  [("Fijar una meta enorme desde el primer día.", "Se quiere cambiar todo de golpe.", "Parte con poco y aumenta cuando se cumpla con comodidad."),
+   ("Abandonar si se falla un día.", "Se piensa en todo o nada.", "Se retoma al día siguiente y se revisa la barrera.")],
+  [("{F} ¿Qué tramo puede hacer activo Marcos?", "El que queda al bajarse antes de la micro", "Los 3 kilómetros corriendo cargado", "Ninguno", "La ficha ofrece bajarse antes y caminar 10 minutos."),
+   ("¿Cuál es una meta concreta?", "Caminar 10 minutos lunes y viernes", "Ser más sano algún día", "Moverme cuando pueda", "Indica acción, duración y días que se pueden comprobar."),
+   ("Registrar los días caminados es", "automonitoreo", "competencia", "descanso", "La persona observa y anota sus propias acciones."),
+   ("{F} ¿Cuál es una barrera de Marcos?", "La mala luz de martes y jueves", "Tener un trabajo cercano", "Poder bajarse antes", "La oscuridad dificulta caminar con seguridad esos días."),
+   ("=", "{F} Si camina 10 minutos en el regreso lunes, miércoles y viernes, ¿cuántos minutos suma?", "10*3", "Son tres días con diez minutos cada uno.", " minutos"),
+   ("¿Qué acompaña bien una caminata en un día caluroso?", "Llevar agua y buscar sombra", "Evitar beber hasta llegar", "Abrigarse al máximo", "Hidratarse y protegerse del calor cuida el cuerpo."),
+   ("=", "La meta ficticia era caminar 5 tramos y Marcos hizo 3. ¿Cuántos faltaron?", "5-3", "Se compara lo planeado con lo que se cumplió.", " tramos"),
+   ("{F} ¿Qué plan respeta mejor su situación?", "Caminar lunes, miércoles y viernes; micro completa martes y jueves", "Caminar los cinco días aunque esté oscuro", "Caminar solo martes y jueves", "Elige los días sin el problema de luz."),
+   ("Tras dos semanas cumple con comodidad. ¿Qué avance es prudente?", "Agregar unos pocos minutos o un tramo corto", "Triplicar de inmediato la distancia", "Eliminar el registro y los cuidados", "El aumento gradual permite observar cómo responde el cuerpo."),
+   ("Su registro muestra que los viernes nunca camina porque carga mercadería. ¿Qué conclusión sirve?", "Cambiar ese día por otro o usar un plan alternativo", "Que no tiene voluntad", "Que el registro está de más", "El registro revela la barrera y orienta el ajuste."),
+   ("Un grupo del centro de estudios quiere motivarse. ¿Qué estrategia respeta a todos?", "Acordar caminar juntos un tramo, con ritmo y participación voluntaria", "Publicar quién camina menos", "Exigir la misma distancia a todos", "El apoyo grupal motiva sin comparar ni excluir."),
+   ("Alguien añade «comeré solo una fruta al día para estar activo». ¿Qué corresponde?", "Eso no es parte del plan; las dudas de alimentación se consultan en salud", "Es correcto para caminar mejor", "Debe hacerlo todo el curso", "Una restricción así es una decisión de salud que requiere orientación."),
+   ("{F} ¿Qué revisión semanal es más útil?", "Comparar días planeados y cumplidos, anotar la barrera y ajustar", "Mirar solo si llovió", "Borrar los días fallados", "Comparar y ajustar convierte el registro en decisiones.")],
+  ("Una trabajadora ficticia cuida a su madre y no puede alargar sus viajes. ¿Qué alternativa considera sus límites?", "Elegir un trámite corto a pie en la semana, cuando haya relevo", "Dejar sola a la persona para caminar", "Imponerle la meta de Marcos", "El plan se ajusta a las responsabilidades reales de cuidado."),
+  [("¿Cómo es una meta realista?", "Concreta, pequeña al inicio y comprobable", "Así se puede cumplir y saber si se logró."),
+   ("¿Qué anotas en el automonitoreo?", "Día, tramo o minutos y cómo me sentí", "Esos datos permiten revisar el plan con evidencia."),
+   ("¿Qué haces ante una barrera?", "Usar un plan alternativo y ajustar", "Prever alternativas evita abandonar el plan completo.")],
+  ("{F} Escribe la semana de Marcos de lunes a viernes: traslado de cada día, meta, un registro, un plan alternativo para lluvia y cómo revisará el viernes.",
+   "Lunes, miércoles y viernes: micro y 10 minutos a pie; martes y jueves: micro completa. Meta: 3 tramos. Registro: marca y cómo me sentí. Lluvia fuerte: micro completa. Viernes: cuento cumplidos y ajusto.",
+   ["respeta la mala luz", "meta comprobable", "plan alternativo y revisión"], ["tabla de cinco días"], ["meta sin días", "ignorar la oscuridad"],
+   "Revisa que cada día tenga una decisión y que la revisión compare lo planeado con lo hecho."),
+  "Redacta una meta de una sola semana con día y duración.",
+  "Propón un plan para dos barreras distintas y explica cuál es más difícil de resolver.")

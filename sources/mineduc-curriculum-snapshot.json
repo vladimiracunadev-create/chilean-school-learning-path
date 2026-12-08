@@ -36919,6 +36919,636 @@
           "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
         }
       ]
+    },
+    {
+      "course": "EPJA · Educación Media Nivel 2 (3.º y 4.º medio)",
+      "course_slug": "epja-media-n2",
+      "course_order": 20,
+      "course_url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf",
+      "subject": "Lengua y Literatura · EPJA Media N2",
+      "subject_slug": "lengua-literatura-epja-nm2",
+      "subject_url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf",
+      "coverage": "formacion-epja",
+      "approach": "partir de situaciones de la vida adulta (trabajo, familia, trámites, dinero, salud, vecindario) y de lo que cada persona ya sabe, con apoyo oral y gráfico cuando se necesite",
+      "evidence": "producción breve, oral, escrita o gráfica, que muestre lo aprendido en una situación de la vida diaria",
+      "objectives": [
+        {
+          "code": "EPJA-LELI-NM2-OAD-01",
+          "description": "Formulan una interpretación de una obra dramática, a partir de su relación con sus contextos de producción y recepción. Objetivos de aprendizaje nucleares: OA 2: Formular una interpretación de los textos literarios leídos, estableciendo relaciones intertextuales con otros referentes de la cultura y del arte. (Comprensión oral y escrita). OA 3: Producir textos (orales, escritos o audiovisuales) coherentes y cohesionados para comunicar sus ideas, adecuando el texto a las convenciones del género y a las características de la audiencia. (Comunicación escrita). Conocimientos esenciales: Temas, tópicos y motivos literarios universales. Recursos literarios (intertextualidad). Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Los textos literarios se enriquecen con las visiones de mundo y perspectivas de los lectores",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        },
+        {
+          "code": "EPJA-LELI-NM2-OAD-02",
+          "description": "Escriben un comentario basado en la interpretación colaborativa de temas y motivos presentes en una obra literaria. Objetivos de aprendizaje nucleares: OA 2: Formular una interpretación de los textos literarios leídos, estableciendo relaciones intertextuales con otros referentes de la cultura y del arte. (Comprensión oral y escrita). Conocimientos esenciales: Temas, tópicos y motivos literarios universales. Recursos literarios. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Los textos literarios se enriquecen con las visiones de mundo y perspectivas de los lectores",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        },
+        {
+          "code": "EPJA-LELI-NM2-OAD-03",
+          "description": "Establecen relaciones intertextuales entre las obras que leen y otros referentes de la cultura y las artes. Objetivos de aprendizaje nucleares: OA 2: Formular una interpretación de los textos literarios leídos, estableciendo relaciones intertextuales con otros referentes de la cultura y del arte. (Comprensión oral y escrita). OA 3: Producir textos (orales, escritos o audiovisuales) coherentes y cohesionados para comunicar sus ideas, adecuando el texto a las convenciones del género y a las características de la audiencia. (Comunicación escrita). Conocimientos esenciales: Temas, tópicos y motivos literarios universales. Recursos literarios (intertextualidad). Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Los textos literarios se enriquecen con las visiones de mundo y perspectivas de los lectores",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        },
+        {
+          "code": "EPJA-LELI-NM2-OAD-04",
+          "description": "Formulan una interpretación a partir de los efectos estéticos que produce el uso intencionado de ciertos recursos del lenguaje. Objetivos de aprendizaje nucleares: OA 2: Formular una interpretación de los textos literarios leídos, estableciendo relaciones intertextuales con otros referentes de la cultura y del arte. (Comprensión oral y escrita). OA 3: Producir textos (orales, escritos o audiovisuales) coherentes y cohesionados para comunicar sus ideas, adecuando el texto a las convenciones del género y a las características de la audiencia. (Comunicación escrita). Conocimientos esenciales: Recursos literarios. Efecto estético. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Los textos literarios se enriquecen con las visiones de mundo y perspectivas de los lectores",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        },
+        {
+          "code": "EPJA-LELI-NM2-OAD-05",
+          "description": "Seleccionan una interpretación y la defienden oralmente mediante una fundamentación. Objetivos de aprendizaje nucleares: OA 2: Formular una interpretación de los textos literarios leídos, estableciendo relaciones intertextuales con otros referentes de la cultura y del arte. (Comprensión oral y escrita). OA 4: Dialogar argumentativamente, para construir y ampliar ideas, usando evidencia disponible para fundamentar posturas. (Comunicación oral). Conocimientos esenciales: Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica. Recursos literarios. Efecto estético. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: El diálogo respetuoso les permite ampliar sus ideas y colaborar en contextos diversos, presenciales y digitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        },
+        {
+          "code": "EPJA-LELI-NM2-OAD-06",
+          "description": "Comunican sus interpretaciones y las fundamentan participando en un círculo lector sobre un cuento. Objetivos de aprendizaje nucleares: OA 2: Formular una interpretación de los textos literarios leídos, estableciendo relaciones intertextuales con otros referentes de la cultura y del arte. (Comprensión oral y escrita). OA 4: Dialogar argumentativamente, para construir y ampliar ideas, usando evidencia disponible para fundamentar posturas. (Comunicación oral). Conocimientos esenciales: Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica. Temas, tópicos y motivos literarios universales. Recursos literarios. Efecto estético. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: El diálogo respetuoso les permite ampliar sus ideas y colaborar en contextos diversos, presenciales y digitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        },
+        {
+          "code": "EPJA-LELI-NM2-OAD-07",
+          "description": "Interpretan colaborativamente un poema dialogando en grupos para consensuar una interpretación común. Objetivos de aprendizaje nucleares: OA 2: Formular una interpretación de los textos literarios leídos, estableciendo relaciones intertextuales con otros referentes de la cultura y del arte. (Comprensión oral y escrita). OA 4: Dialogar argumentativamente, para construir y ampliar ideas, usando evidencia disponible para fundamentar posturas. (Comunicación oral). Conocimientos esenciales: Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica. Temas, tópicos y motivos literarios universales. Recursos literarios. Efecto estético. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: El diálogo respetuoso les permite ampliar sus ideas y colaborar en contextos diversos, presenciales y digitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        },
+        {
+          "code": "EPJA-LELI-NM2-OAD-08",
+          "description": "Participan en un juicio ficticio a un personaje literario argumentando a partir de sus interpretaciones. Objetivos de aprendizaje nucleares: OA 2: Formular una interpretación de los textos literarios leídos, estableciendo relaciones intertextuales con otros referentes de la cultura y del arte. (Comprensión oral y escrita). OA 4: Dialogar argumentativamente, para construir y ampliar ideas, usando evidencia disponible para fundamentar posturas. (Comunicación oral). Conocimientos esenciales: Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica. Temas, tópicos y motivos literarios universales. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: El diálogo respetuoso les permite ampliar sus ideas y colaborar en contextos diversos, presenciales y digitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        },
+        {
+          "code": "EPJA-LELI-NM2-OAD-09",
+          "description": "Analizan textos de diversos géneros discursivos, considerando la influencia de los contextos socioculturales de enunciador y audiencia. Objetivos de aprendizaje nucleares: OA 1: Evaluar textos no literarios orales, escritos y audiovisuales, analizando la influencia de los contextos socioculturales de enunciador y audiencia. (Comprensión oral y escrita). Conocimientos esenciales: Posicionamiento de un emisor, su propósito, ideas implícitas, ambigüedades y sesgos. Identidad discursiva. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: Una lectura crítica permite conocer la ideología y creencias del emisor. Escribimos según nuestros propósitos y para audiencias auténticas",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        },
+        {
+          "code": "EPJA-LELI-NM2-OAD-10",
+          "description": "Analizar críticamente una publicación de una Red Social. Objetivos de aprendizaje nucleares: OA 1: Evaluar textos no literarios orales, escritos y audiovisuales, analizando la influencia de los contextos socioculturales de enunciador y audiencia. (Comprensión oral y escrita). Conocimientos esenciales: Posicionamiento de un emisor, su propósito, ideas implícitas, ambigüedades y sesgos. Identidad discursiva. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: Una lectura crítica permite conocer la ideología y creencias del emisor. Escribimos según nuestros propósitos y para audiencias auténticas",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        },
+        {
+          "code": "EPJA-LELI-NM2-OAD-11",
+          "description": "Escriben un comentario para dar a conocer su postura sobre un texto analizado. Objetivos de aprendizaje nucleares: OA 1: Evaluar textos no literarios orales, escritos y audiovisuales, analizando la influencia de los contextos socioculturales de enunciador y audiencia. (Comprensión oral y escrita). OA 3: Producir textos (orales, escritos o audiovisuales) coherentes y cohesionados para comunicar sus ideas, adecuando el texto a las convenciones del género y a las características de la audiencia. (Comunicación escrita). Conocimientos esenciales: Posicionamiento de un emisor, su propósito, ideas implícitas, ambigüedades y sesgos. Identidad discursiva. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: Una lectura crítica permite conocer la ideología y creencias del emisor. Escribimos según nuestros propósitos y para audiencias auténticas",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        },
+        {
+          "code": "EPJA-LELI-NM2-OAD-12",
+          "description": "Escriben un diálogo argumentativo, asumiendo una postura elegida previamente. Objetivos de aprendizaje nucleares: OA 1: Evaluar textos no literarios orales, escritos y audiovisuales, analizando la influencia de los contextos socioculturales de enunciador y audiencia. (Comprensión oral y escrita). OA 3: Producir textos (orales, escritos o audiovisuales) coherentes y cohesionados para comunicar sus ideas, adecuando el texto a las convenciones del género y a las características de la audiencia. (Comunicación escrita). Conocimientos esenciales: Posicionamiento de un emisor, su propósito, ideas implícitas, ambigüedades y sesgos. Identidad discursiva. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: Una lectura crítica permite conocer la ideología y creencias del emisor. Escribimos según nuestros propósitos y para audiencias auténticas",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        },
+        {
+          "code": "EPJA-LELI-NM2-OAD-13",
+          "description": "Investigan con un propósito en fuentes y las evalúan para verificar su confiabilidad. Objetivos de aprendizaje nucleares: OA 5: Realizar investigaciones para responder interrogantes propias de la asignatura procesando la información mediante herramientas digitales y comunicando sus hallazgos por medio de distintos géneros haciendo uso ético de la información. (Investigación). Conocimientos esenciales: Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: Como ciudadanos necesitamos conocer la tecnología y también reflexionar sobre su impacto en las personas",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        },
+        {
+          "code": "EPJA-LELI-NM2-OAD-14",
+          "description": "Procesan la información recopilada en una investigación, en función de un propósito. Objetivos de aprendizaje nucleares: OA 5: Realizar investigaciones para responder interrogantes propias de la asignatura procesando la información mediante herramientas digitales y comunicando sus hallazgos por medio de distintos géneros haciendo uso ético de la información. (Investigación). Conocimientos esenciales: Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: Como ciudadanos necesitamos conocer la tecnología y también reflexionar sobre su impacto en las personas",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        },
+        {
+          "code": "EPJA-LELI-NM2-OAD-15",
+          "description": "Construyen una estrategia para dialogar argumentativamente. Objetivos de aprendizaje nucleares: OA 4: Dialogar argumentativamente, para construir y ampliar ideas, usando evidencia disponible para fundamentar posturas. (Comunicación oral). Conocimientos esenciales: Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: Como ciudadanos necesitamos conocer la tecnología y también reflexionar sobre su impacto en las personas",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        },
+        {
+          "code": "EPJA-LELI-NM2-OAD-16",
+          "description": "Participan en un panel de conversación sobre el uso de la información en redes sociales. Objetivos de aprendizaje nucleares: OA 5: Realizar investigaciones para responder interrogantes propias de la asignatura procesando la información mediante herramientas digitales y comunicando sus hallazgos por medio de distintos géneros haciendo uso ético de la información. (Investigación). OA 4: Dialogar argumentativamente, para construir y ampliar ideas, usando evidencia disponible para fundamentar posturas. (Comunicación oral). Conocimientos esenciales: Argumentación: razonamientos, premisas, relaciones entre ideas y selección léxica. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: Como ciudadanos necesitamos conocer la tecnología y también reflexionar sobre su impacto en las personas",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_26.pdf"
+        }
+      ]
+    },
+    {
+      "course": "EPJA · Educación Media Nivel 2 (3.º y 4.º medio)",
+      "course_slug": "epja-media-n2",
+      "course_order": 20,
+      "course_url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf",
+      "subject": "Matemática · EPJA Media N2",
+      "subject_slug": "matematica-epja-nm2",
+      "subject_url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf",
+      "coverage": "formacion-epja",
+      "approach": "partir de situaciones de la vida adulta (trabajo, familia, trámites, dinero, salud, vecindario) y de lo que cada persona ya sabe, con apoyo oral y gráfico cuando se necesite",
+      "evidence": "producción breve, oral, escrita o gráfica, que muestre lo aprendido en una situación de la vida diaria",
+      "objectives": [
+        {
+          "code": "EPJA-MATE-NM2-OAD-01",
+          "description": "Evaluar modelos de interés simple y compuesto, fundamentando el procedimiento por medio de la estrategia recursiva de cálculo. Objetivos de aprendizaje nucleares: OA 4: Evaluar modelos, comparándolos entre sí y con la realidad, determinando sus limitaciones y tomando decisiones razonadas que contribuyan al bien común. (Modelar). OA 5: Fundamentar conjeturas usando conocimientos matemáticos, trabajando colaborativamente. (Argumentar y comunicar). Conocimientos esenciales: Porcentajes. Cambio porcentual constante. Índices económicos. Planilla de cálculo. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Utilizar el cálculo numérico permite desarrollar soluciones y fundamentar la toma de decisiones frente a los problemas financieros",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NM2-OAD-02",
+          "description": "Variar las condiciones iniciales o del modelo para calcular el interés compuesto y determinar recursivamente el desarrollo del capital en una situación de pensión. Objetivos de aprendizaje nucleares: OA 7: Variar parámetros o condiciones, comparando los cambios en los resultados obtenidos y pensando con perseverancia y proactividad. (Resolver problemas). Conocimientos esenciales: Interés compuesto. Ahorro previsional. Planilla de cálculo. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Utilizar el cálculo numérico permite desarrollar soluciones y fundamentar la toma de decisiones frente a los problemas financieros",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NM2-OAD-03",
+          "description": "Fundamentar conjeturas sobre el desarrollo del capital en caso de disminuciones sorpresivas en situaciones de retiros anticipados o recesiones económicas del país. Objetivos de aprendizaje nucleares: OA 5: Fundamentar conjeturas usando conocimientos matemáticos, trabajando colaborativamente. (Argumentar y comunicar). Conocimientos esenciales: Interés compuesto. Ahorro previsional. Planilla de cálculo. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Utilizar el cálculo numérico permite desarrollar soluciones y fundamentar la toma de decisiones frente a los problemas financieros",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NM2-OAD-04",
+          "description": "Expresar recursivamente y utilizando una planilla de cálculo, la disminución de un capital o de deudas, donde el capital o deuda restante sigue generando intereses. Objetivos de aprendizaje nucleares: OA 1: Expresar ideas matemáticas mediante diferentes representaciones, valorando el uso de las TIC. (Representar). Conocimientos esenciales: Interés compuesto. Ahorro previsional. Pensión vitalicia. Crédito. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Utilizar el cálculo numérico permite desarrollar soluciones y fundamentar la toma de decisiones frente a los problemas financieros",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NM2-OAD-05",
+          "description": "Seleccionar y ajustar modelos de crecimiento exponencial según la situación y sus condiciones iniciales. Objetivos de aprendizaje nucleares: OA 3: Seleccionar y ajustar modelos matemáticos según el fenómeno, perseverando en torno a metas. (Modelar). Conocimientos esenciales: Potencias. Función exponencial. Crecimiento y decrecimiento natural. Planilla de cálculo. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: El modelado de situaciones o fenómenos que involucra la función exponencial permite tomar decisiones respecto a temas relevantes para las personas y las comunidades",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NM2-OAD-06",
+          "description": "Variar parámetros o condiciones del modelo exponencial para comparar resultados y modelar la situación real y determinar matemáticamente el valor de un crecimiento en cualquier instante. Objetivos de aprendizaje nucleares: OA 7: Variar parámetros o condiciones, comparando los cambios en los resultados obtenidos y pensando con perseverancia y proactividad. (Resolver problemas). Conocimientos esenciales: Función exponencial. Modelo discreto y modelo continuo. Planilla de cálculo. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: El modelado de situaciones o fenómenos que involucra la función exponencial permite tomar decisiones respecto a temas relevantes para las personas y las comunidades",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NM2-OAD-07",
+          "description": "Evaluar modelos exponenciales comparándolos con la realidad para determinar valores de un determinado momento o determinar el momento en que se obtiene una cierta cantidad. Objetivos de aprendizaje nucleares: OA 4: Evaluar modelos, comparándolos entre sí y con la realidad, determinando sus limitaciones y tomando decisiones razonadas que contribuyan al bien común. (Modelar). OA 8: Evaluar el proceso y comprobar resultados y soluciones dadas de un problema matemático, pensando con flexibilidad para reelaborar. (Resolver problemas). Conocimientos esenciales: Función exponencial. Crecimiento y decrecimiento natural. Planilla de cálculo. Ecuaciones exponenciales. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: El modelado de situaciones o fenómenos que involucra la función exponencial permite tomar decisiones respecto a temas relevantes para las personas y las comunidades",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NM2-OAD-08",
+          "description": "Seleccionar y ajustar modelos de crecimiento exponencial para que responda de mejor manera a la realidad, evaluando el proceso y comprobando los resultados para obtener un modelo logístico en su forma recursiva. Objetivos de aprendizaje nucleares: OA 4: Evaluar modelos, comparándolos entre sí y con la realidad, determinando sus limitaciones y tomando decisiones razonadas que contribuyan al bien común. (Modelar). OA 8: Evaluar el proceso y comprobar resultados y soluciones dadas de un problema matemático, pensando con flexibilidad para reelaborar. (Resolver problemas). Conocimientos esenciales: Función exponencial. Crecimiento y decrecimiento natural. Planilla de cálculo. Resolver ecuaciones exponenciales. Crecimiento limitado. Crecimiento logístico. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: El modelado de situaciones o fenómenos que involucra la función exponencial permite tomar decisiones respecto a temas relevantes para las personas y las comunidades",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NM2-OAD-09",
+          "description": "Representan objetos 3D de manera concreta, pictórica o simbólica utilizando material concreto o planillas 2D para generar imágenes mentales y visualizaciones de los objetos 3D. Objetivos de aprendizaje nucleares: OA 1: Expresar ideas matemáticas mediante diferentes representaciones, valorando el uso de las TIC. (Representar). Conocimientos esenciales: Vistas laterales, frontal, desde atrás, base y desde arriba. Vistas de figuras 3D concretas, pictóricas y simbólicas. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: La geometría provee herramientas claves que permiten resolver problemas de visualización espacial y construcción en ambientes digitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NM2-OAD-10",
+          "description": "Expresan objetos 3D utilizando las nociones de paralelismo y perpendicularidad para realizar dibujos de vistas en 2D de objetos 3D. Objetivos de aprendizaje nucleares: OA 1: Expresar ideas matemáticas mediante diferentes representaciones, valorando el uso de las TIC. (Representar). Conocimientos esenciales: Vistas laterales, frontal, desde atrás, base y desde arriba. Proyecciones paralelas y perpendiculares a un plano: alzada, lateral y planta. Proyecciones proyectivas. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: La geometría provee herramientas claves que permiten resolver problemas de visualización espacial y construcción en ambientes digitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NM2-OAD-11",
+          "description": "Realizan demostraciones simples de resultados utilizando secuencias de argumentos basados en las relaciones métricas entre ángulos, arcos, cuerdas y secantes en la circunferencia. Objetivos de aprendizaje nucleares: OA 4: Evaluar modelos, comparándolos entre sí y con la realidad, determinando sus limitaciones y tomando decisiones razonadas que contribuyan al bien común. (Modelar). OA 5: Fundamentar conjeturas usando conocimientos matemáticos, trabajando colaborativamente. (Argumentar y comunicar). Conocimientos esenciales: Arcos y sectores circulares en dependencia del ángulo central. Volumen de cilindros rectos con base que son parte de un círculo. Figuras compuestas y estimación a cilindros. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: La geometría provee herramientas claves que permiten resolver problemas de visualización espacial y construcción en ambientes digitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NM2-OAD-12",
+          "description": "evalúan y comprueban resultados de problemas en 3D utilizando la reducción a 2D y la aplicación de las nociones de geometría analítica para rectas y circunferencias. Objetivos de aprendizaje nucleares: OA 4: Evaluar modelos, comparándolos entre sí y con la realidad, determinando sus limitaciones y tomando decisiones razonadas que contribuyan al bien común. (Modelar). Conocimientos esenciales: Arcos y sectores circulares en dependencia del ángulo central. Volumen de cilindros rectos con base que son parte de un círculo. Figuras compuestas y circunferencias. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: La geometría provee herramientas claves que permiten resolver problemas de visualización espacial y construcción en ambientes digitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NM2-OAD-13",
+          "description": "Representar información de una población para visualizar las posiciones en cuartiles y quintiles. Objetivos de aprendizaje nucleares: OA 1: Expresar ideas matemáticas mediante diferentes representaciones, valorando el uso de las TIC. (Representar). Conocimientos esenciales: Cuartiles. Quintiles. Planilla de cálculo. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: La estadística entrega herramientas que permite organizar y presentar características de la población",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NM2-OAD-14",
+          "description": "Representar información de dos poblaciones confeccionando diagramas de cajón utilizando las posiciones de cuartiles para comparar. Objetivos de aprendizaje nucleares: OA 1: Expresar ideas matemáticas mediante diferentes representaciones, valorando el uso de las TIC. (Representar). OA 7: Variar parámetros o condiciones, comparando los cambios en los resultados obtenidos y pensando con perseverancia y proactividad. (Resolver problemas). Conocimientos esenciales: Diagramas de cajón. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: La estadística entrega herramientas que permite organizar y presentar características de la población",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NM2-OAD-15",
+          "description": "Elaborar histogramas a base de un conjunto de datos para comparar diferentes poblaciones. Objetivos de aprendizaje nucleares: OA 1: Expresar ideas matemáticas mediante diferentes representaciones, valorando el uso de las TIC. (Representar). OA 7: Variar parámetros o condiciones, comparando los cambios en los resultados obtenidos y pensando con perseverancia y proactividad. (Resolver problemas). Conocimientos esenciales: Histogramas. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: La estadística entrega herramientas que permite organizar y presentar características de la población",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NM2-OAD-16",
+          "description": "Comparar la información obtenida a partir de cuartiles o quintiles con la información obtenida de gráficos de barras o histogramas. Objetivos de aprendizaje nucleares: OA 1: Expresar ideas matemáticas mediante diferentes representaciones, valorando el uso de las TIC. (Representar). OA 7: Variar parámetros o condiciones, comparando los cambios en los resultados obtenidos y pensando con perseverancia y proactividad. (Resolver problemas). Conocimientos esenciales: Histogramas. Cuartiles. Diagramas de cajón. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: La estadística entrega herramientas que permite organizar y presentar características de la población",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_25.pdf"
+        }
+      ]
+    },
+    {
+      "course": "EPJA · Educación Media Nivel 2 (3.º y 4.º medio)",
+      "course_slug": "epja-media-n2",
+      "course_order": 20,
+      "course_url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf",
+      "subject": "Ciencias Naturales · EPJA Media N2",
+      "subject_slug": "ciencias-naturales-epja-nm2",
+      "subject_url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf",
+      "coverage": "formacion-epja",
+      "approach": "partir de situaciones de la vida adulta (trabajo, familia, trámites, dinero, salud, vecindario) y de lo que cada persona ya sabe, con apoyo oral y gráfico cuando se necesite",
+      "evidence": "producción breve, oral, escrita o gráfica, que muestre lo aprendido en una situación de la vida diaria",
+      "objectives": [
+        {
+          "code": "EPJA-CNAT-NM2-OAD-01",
+          "description": "Observan y formulan preguntas acerca de los conceptos de salud y enfermedad y su relación con el sistema inmune. Objetivos de aprendizaje nucleares: OA 1: Formular preguntas y problemas sobre tópicos científicos de interés, a partir de la observación de fenómenos y/o la exploración de diversas fuentes. (Observar y plantear preguntas). Conocimientos esenciales: Relación entre salud y enfermedad. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: La vida es el resultado de interacciones que se producen a nivel molecular y celular en todos los organismos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NM2-OAD-02",
+          "description": "Analizan, por medio de investigaciones, el rol del sistema inmune en el organismo en la defensa contra las enfermedades. Objetivos de aprendizaje nucleares: OA 5: Analizar los resultados de una investigación científica planteando conclusiones e identificando conexiones entre variables y usando vocabulario disciplinar pertinente. (Procesar y analizar la evidencia). Conocimientos esenciales: Características del sistema inmune. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: La vida es el resultado de interacciones que se producen a nivel molecular y celular en todos los organismos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NM2-OAD-03",
+          "description": "Analizan, por medio de investigaciones, alteraciones del sistema inmune, como las alergias y las enfermedades autoinmunes. Objetivos de aprendizaje nucleares: OA 5: Analizar los resultados de una investigación científica planteando conclusiones e identificando conexiones entre variables y usando vocabulario disciplinar pertinente. (Procesar y analizar la evidencia). Conocimientos esenciales: Alteraciones del sistema inmune: alergias y enfermedades autoinmunes. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: La vida es el resultado de interacciones que se producen a nivel molecular y celular en todos los organismos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NM2-OAD-04",
+          "description": "Investigan las medidas de prevención que existen para evitar la aparición de enfermedades, analizando las implicancias éticas, sociales y ambientales del uso de vacunas en la población. Objetivos de aprendizaje nucleares: OA 7: Analizar críticamente las implicancias sociales, éticas y ambientales de problemáticas que involucren a la ciencia (aborto, vacunas, contaminación, etc.) con honestidad, responsabilizándose por las implicancias que tiene sobre uno mismo y los otros. (Evaluar y comunicar). Conocimientos esenciales: Medidas de prevención y uso de vacunas. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: La vida es el resultado de interacciones que se producen a nivel molecular y celular en todos los organismos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NM2-OAD-05",
+          "description": "Explican a partir de modelos, las propiedades químicas y de enlace de diversas especies. Objetivos de aprendizaje nucleares: OA 4: Crear, seleccionar, ajustar modelos simples basados en análisis de evidencia, para predecir y explicar mecanismos y fenómenos naturales aprovechando las herramientas disponibles para aprender y resolver problemas. (Procesar y analizar la evidencia). Conocimientos esenciales: Enlace químico y reactividad en sustancias químicas. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: Los enlaces permiten explicar las interacciones, propiedades y cambios de la materia",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NM2-OAD-06",
+          "description": "Explican las propiedades químicas y la radioactividad de los elementos, a partir de su ubicación en el sistema periódico. Objetivos de aprendizaje nucleares: OA 4: Crear, seleccionar, ajustar modelos simples basados en análisis de evidencia, para predecir y explicar mecanismos y fenómenos naturales aprovechando las herramientas disponibles para aprender y resolver problemas. (Procesar y analizar la evidencia). Conocimientos esenciales: Enlace químico y reactividad en sustancias químicas. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: Los enlaces permiten explicar las interacciones, propiedades y cambios de la materia",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NM2-OAD-07",
+          "description": "Analizan evidencia sobre el uso de plaguicidas en contextos cotidianos y con connotación territorial, proponiendo alternativas de solución. Objetivos de aprendizaje nucleares: OA 5: Analizar los resultados de una investigación científica planteando conclusiones e identificando conexiones entre variables y usando vocabulario disciplinar pertinente. (Procesar y analizar la evidencia). Conocimientos esenciales: Plaguicidas, insecticidas y sustancias químicas de uso común. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: Los enlaces permiten explicar las interacciones, propiedades y cambios de la materia",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NM2-OAD-08",
+          "description": "Diseñan investigaciones sobre sustancias químicas utilizadas comúnmente, evaluando su uso responsable y su manejo ante posibles riesgos. Objetivos de aprendizaje nucleares: OA 2: Diseñar y desarrollar investigaciones científicas que permitan recoger evidencias y contrastar hipótesis pensando con perseverancia y proactividad para encontrar soluciones innovadoras, considerando: • Las relaciones entre datos, información y variables • El uso adecuado de instrumentos y materiales para obtener datos confiables. • La medición y el registro de evidencias usando herramientas tecnológicas o matemáticas. (Planificar y conducir una investigación). OA 6: Evaluar el proceso de investigación científica con el fin de perfeccionarla, considerando: • La validez y confiabilidad de los resultados. • La replicabilidad de los procedimientos. • Las posibles aplicaciones tecnológicas. (Evaluar y comunicar). Conocimientos esenciales: Plaguicidas, insecticidas y sustancias químicas de uso común. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: Los enlaces permiten explicar las interacciones, propiedades y cambios de la materia",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NM2-OAD-09",
+          "description": "Observan y formulan preguntas acerca del cambio climático y sus efectos en el ambiente y en la sociedad. Objetivos de aprendizaje nucleares: OA 1: Formular preguntas y problemas sobre tópicos científicos de interés, a partir de la observación de fenómenos y/o la exploración de diversas fuentes. (Observar y plantear preguntas). Conocimientos esenciales: Cambio climático, efecto invernadero y sus implicancias. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: La energía en los cuerpos o sistemas en el hogar no se destruye, sino que se transforma. Los cambios en el clima y la superficie de la Tierra son producto de la acción humana y de fenómenos geológicos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NM2-OAD-10",
+          "description": "Analizan las evidencias del cambio climático y sus impactos inmediatos y futuros, evaluando las implicancias éticas, sociales y ambientales de dichos fenómenos naturales. Objetivos de aprendizaje nucleares: OA 4: Crear, seleccionar, ajustar modelos simples basados en análisis de evidencia, para predecir y explicar mecanismos y fenómenos naturales aprovechando las herramientas disponibles para aprender y resolver problemas. (Procesar y analizar la evidencia). OA 7: Analizar críticamente las implicancias sociales, éticas y ambientales de problemáticas que involucren a la ciencia (aborto, vacunas, contaminación, etc.) con honestidad, responsabilizándose por las implicancias que tiene sobre uno mismo y los otros. (Evaluar y comunicar). Conocimientos esenciales: Cambio climático, efecto invernadero y sus implicancias. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: La energía en los cuerpos o sistemas en el hogar no se destruye, sino que se transforma. Los cambios en el clima y la superficie de la Tierra son producto de la acción humana y de fenómenos geológicos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NM2-OAD-11",
+          "description": "Observan y formulan preguntas acerca de los conflictos socioambientales de nuestro país, evaluando la importancia de las medidas de protección y cuidado de los recursos naturales en nuestro país. Objetivos de aprendizaje nucleares: OA 1: Formular preguntas y problemas sobre tópicos científicos de interés, a partir de la observación de fenómenos y/o la exploración de diversas fuentes. (Observar y plantear preguntas). OA 7: Analizar críticamente las implicancias sociales, éticas y ambientales de problemáticas que involucren a la ciencia (aborto, vacunas, contaminación, etc.) con honestidad, responsabilizándose por las implicancias que tiene sobre uno mismo y los otros. (Evaluar y comunicar). Conocimientos esenciales: Sostenibilidad de recursos naturales y consumo responsable. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: La energía en los cuerpos o sistemas en el hogar no se destruye, sino que se transforma. Los cambios en el clima y la superficie de la Tierra son producto de la acción humana y de fenómenos geológicos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NM2-OAD-12",
+          "description": "Observan y formulan preguntas acerca de la eficiencia energética, analizando las medidas relacionadas con el buen uso de la electricidad a través del desarrollo de una campaña de divulgación escolar. Objetivos de aprendizaje nucleares: OA 1: Formular preguntas y problemas sobre tópicos científicos de interés, a partir de la observación de fenómenos y/o la exploración de diversas fuentes. (Observar y plantear preguntas). OA 7: Analizar críticamente las implicancias sociales, éticas y ambientales de problemáticas que involucren a la ciencia (aborto, vacunas, contaminación, etc.) con honestidad, responsabilizándose por las implicancias que tiene sobre uno mismo y los otros. (Evaluar y comunicar). Conocimientos esenciales: Eficiencia energética y medidas para el buen uso de la electricidad. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: La energía en los cuerpos o sistemas en el hogar no se destruye, sino que se transforma. Los cambios en el clima y la superficie de la Tierra son producto de la acción humana y de fenómenos geológicos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NM2-OAD-13",
+          "description": "Diseñan proyectos tecnológicos que permita resolver un problema de un ámbito de su vida, basado en evidencia científica. Objetivos de aprendizaje nucleares: OA 3: Diseñar proyectos de investigación para encontrar soluciones a problemas científicos de manera creativa y pertinente, trabajando con honestidad, responsabilidad y liderazgo en tareas colaborativas. (Planificar y conducir una investigación). OA 8: Evaluar procesos, resultados y conclusiones con apoyo de herramientas digitales y otros soportes pertinentes. (Evaluar y comunicar). Conocimientos esenciales: Proyectos tecnológicos que permitan resolver problemas relacionados con las Ciencias en diversos ámbitos de la vida. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: El conocimiento generado por la ciencia es usado en algunas tecnologías para crear productos que sirven a propósitos humanos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NM2-OAD-14",
+          "description": "Analizan los resultados de investigaciones, empleando instrumentos y herramientas digitales en el marco del desarrollo de la astronomía. Objetivos de aprendizaje nucleares: OA 2: Diseñar y desarrollar investigaciones científicas que permitan recoger evidencias y contrastar hipótesis pensando con perseverancia y proactividad para encontrar soluciones innovadoras, considerando: • Las relaciones entre datos, información y variables • El uso adecuado de instrumentos y materiales para obtener datos confiables. • La medición y el registro de evidencias usando herramientas tecnológicas o matemáticas. (Planificar y conducir una investigación). OA 5: Analizar los resultados de una investigación científica planteando conclusiones e identificando conexiones entre variables y usando vocabulario disciplinar pertinente. (Procesar y analizar la evidencia). Conocimientos esenciales: Desarrollo astronómico en Chile y el mundo. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: El conocimiento generado por la ciencia es usado en algunas tecnologías para crear productos que sirven a propósitos humanos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NM2-OAD-15",
+          "description": "Analizan evidencias sobre fenómenos astronómicos en Chile, destacando a esta disciplina por su capacidad de interrelación con otras áreas del saber. Objetivos de aprendizaje nucleares: OA 5: Analizar los resultados de una investigación científica planteando conclusiones e identificando conexiones entre variables y usando vocabulario disciplinar pertinente. (Procesar y analizar la evidencia). Conocimientos esenciales: Desarrollo astronómico en Chile y el mundo. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: El conocimiento generado por la ciencia es usado en algunas tecnologías para crear productos que sirven a propósitos humanos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NM2-OAD-16",
+          "description": "Comunican evidencias sobre la radiación y sus efectos en la salud, considerando medidas de prevención y mitigación. Objetivos de aprendizaje nucleares: OA 5: Analizar los resultados de una investigación científica planteando conclusiones e identificando conexiones entre variables y usando vocabulario disciplinar pertinente. (Procesar y analizar la evidencia). OA 8: Evaluar procesos, resultados y conclusiones con apoyo de herramientas digitales y otros soportes pertinentes. (Evaluar y comunicar). Conocimientos esenciales: Radiación y su efecto en el ser humano y el entorno. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: El conocimiento generado por la ciencia es usado en algunas tecnologías para crear productos que sirven a propósitos humanos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_27.pdf"
+        }
+      ]
+    },
+    {
+      "course": "EPJA · Educación Media Nivel 1 (1.º y 2.º medio)",
+      "course_slug": "epja-media-n1",
+      "course_order": 19,
+      "course_url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja",
+      "subject": "Educación Física y Salud · EPJA Media N1 y N2",
+      "subject_slug": "educacion-fisica-salud-epja-nm1y2",
+      "subject_url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja",
+      "coverage": "formacion-epja",
+      "approach": "partir de situaciones de la vida adulta (trabajo, familia, trámites, dinero, salud, vecindario) y de lo que cada persona ya sabe, con apoyo oral y gráfico cuando se necesite",
+      "evidence": "producción breve, oral, escrita o gráfica, que muestre lo aprendido en una situación de la vida diaria",
+      "objectives": [
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-01",
+          "description": "Aplica y reconoce las Habilidades Motrices Básicas y el paso a las Habilidades Motrices Específicas en diferentes manifestaciones motrices. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Reconocer las habilidades motrices desde las básicas a la especializadas en diferentes contextos, trabajándola con empatía y respeto en el contexto de la diversidad, eliminando toda expresión de prejuicio y discriminación. Horas pedagógicas: 3.",
+          "axis": "Módulo 1: La Educación Física y Salud regular permite apreciar el valor de la práctica constante como una necesidad inherente al bienestar humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-02",
+          "description": "Ejecuta y describe las Habilidades Motrices Especializadas y reconoce su diversidad. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Reconocer las Habilidades Motrices desde las básicas a la especializadas en diferentes contextos. Horas pedagógicas: 3.",
+          "axis": "Módulo 1: La Educación Física y Salud regular permite apreciar el valor de la práctica constante como una necesidad inherente al bienestar humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-03",
+          "description": "Identifica y promueve acciones de autocuidado al ejecutar Habilidades Motrices Especializadas durante el juego, deporte y recreación. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Reconocer las Habilidades Motrices desde las básicas a la especializadas en diferentes contextos. Horas pedagógicas: 3.",
+          "axis": "Módulo 1: La Educación Física y Salud regular permite apreciar el valor de la práctica constante como una necesidad inherente al bienestar humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-04",
+          "description": "Promueve el autocuidado en el juego o actividades lúdicas para resguardar la salud y calidad de vida en el juego, deporte y recreación. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Reconocer las Habilidades Motrices desde las básicas a la especializadas en diferentes contextos. Horas pedagógicas: 3.",
+          "axis": "Módulo 1: La Educación Física y Salud regular permite apreciar el valor de la práctica constante como una necesidad inherente al bienestar humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-05",
+          "description": "Identifica las respuestas fisiológicas en el juego, deporte y recreación. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 2: Aplicar y evaluar un plan de entrenamiento para mejorar su rendimiento físico, considerando sus características personales y funcionales con perseverancia y proactividad. (Vida Activa saludable). Conocimientos esenciales: Diseñar planes de entrenamiento con sus diversidades según contextos y condiciones funcionales. Horas pedagógicas: 3.",
+          "axis": "Módulo 2: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-06",
+          "description": "Reconoce el método de entrenamiento continúo aplicado a diferentes manifestaciones motrices y contextos. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 2: Aplicar y evaluar un plan de entrenamiento para mejorar su rendimiento físico, considerando sus características personales y funcionales con perseverancia y proactividad. (Vida Activa saludable). Conocimientos esenciales: Diseñar planes de entrenamiento con sus diversidades según contextos y condiciones funcionales. Horas pedagógicas: 3.",
+          "axis": "Módulo 2: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-07",
+          "description": "Aplica el método de entrenamiento interválico para la mejora de su rendimiento físico. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 2: Aplicar y evaluar un plan de entrenamiento para mejorar su rendimiento físico, considerando sus características personales y funcionales con perseverancia y proactividad. (Vida Activa saludable). Conocimientos esenciales: Diseñar planes de entrenamiento con sus diversidades según contextos y condiciones funcionales. Horas pedagógicas: 3.",
+          "axis": "Módulo 2: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-08",
+          "description": "Diseña un programa de entrenamiento para la mejora de sus necesidades. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 2: Aplicar y evaluar un plan de entrenamiento para mejorar su rendimiento físico, considerando sus características personales y funcionales con perseverancia y proactividad. (Vida Activa saludable). Conocimientos esenciales: Diseñar planes de entrenamiento con sus diversidades según contextos y condiciones funcionales. Horas pedagógicas: 3.",
+          "axis": "Módulo 2: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-09",
+          "description": "Aplica diferentes estrategias de pausa activa para favorecer el estilo de vida activo. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Describir las funciones generales y específicas del organismo humano, asumiendo límites y posibilidades. Horas pedagógicas: 3.",
+          "axis": "Módulo 3: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-10",
+          "description": "Diseña y aplica formas de desplazamiento activo para contribuir a una mejor calidad de vida. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Describir las funciones generales y específicas del organismo humano, asumiendo límites y posibilidades. Horas pedagógicas: 3.",
+          "axis": "Módulo 3: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-11",
+          "description": "Seleccionan ejercicios aplicables en el espacio reducido, considerando materiales y características personales. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Describir las funciones generales y específicas del organismo humano, asumiendo límites y posibilidades. Horas pedagógicas: 3.",
+          "axis": "Módulo 3: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-12",
+          "description": "Promueve el autocuidado en el juego o actividades lúdicas para resguardar la salud y calidad de vida. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Describir las funciones generales y específicas del organismo humano, asumiendo límites y posibilidades. Horas pedagógicas: 3.",
+          "axis": "Módulo 3: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-13",
+          "description": "Diseña actividades a partir de las posibilidades existentes del espacio educativo. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 4: Analizar, por medio de la práctica regular de actividad física, cómo los factores sociales, culturales, económicos y tecnológicos favorecen el desarrollo de oportunidades para la adquisición de un estilo de vida activo y saludable a nivel local, regional y global. (Vida Activa saludable). Conocimientos esenciales: Gestionar actividades motrices, desde sus fundamentos y proyecciones. Horas pedagógicas: 3.",
+          "axis": "Módulo 4: La Educación Física y Salud es una instancia para el desarrollo de principios personales y sociales en los que se vivencian y gestionan valores inherentes a las diferentes manifestaciones culturales de la motricidad humana",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-14",
+          "description": "Diseña actividades para realizar en espacios públicos disponibles a la proximidad del centro educativo. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 4: Analizar, por medio de la práctica regular de actividad física, cómo los factores sociales, culturales, económicos y tecnológicos favorecen el desarrollo de oportunidades para la adquisición de un estilo de vida activo y saludable a nivel local, regional y global. (Vida Activa saludable). Conocimientos esenciales: Gestionar actividades motrices, desde sus fundamentos y proyecciones. Horas pedagógicas: 3.",
+          "axis": "Módulo 4: La Educación Física y Salud es una instancia para el desarrollo de principios personales y sociales en los que se vivencian y gestionan valores inherentes a las diferentes manifestaciones culturales de la motricidad humana",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-15",
+          "description": "Ejecuta y define las oportunidades que generan realizar manifestaciones motrices alternativas de origen internacional. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 4: Analizar, por medio de la práctica regular de actividad física, cómo los factores sociales, culturales, económicos y tecnológicos favorecen el desarrollo de oportunidades para la adquisición de un estilo de vida activo y saludable a nivel local, regional y global. (Vida Activa saludable). Conocimientos esenciales: Gestionar actividades motrices, desde sus fundamentos y proyecciones. Horas pedagógicas: 3.",
+          "axis": "Módulo 4: La Educación Física y Salud es una instancia para el desarrollo de principios personales y sociales en los que se vivencian y gestionan valores inherentes a las diferentes manifestaciones culturales de la motricidad humana",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-16",
+          "description": "Ejecuta prácticas motrices en los espacios públicos próxima a su hogar y analiza el modo de incorporar tecnología para su desarrollo. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 4: Analizar, por medio de la práctica regular de actividad física, cómo los factores sociales, culturales, económicos y tecnológicos favorecen el desarrollo de oportunidades para la adquisición de un estilo de vida activo y saludable a nivel local, regional y global. (Vida Activa saludable). Conocimientos esenciales: Gestionar actividades motrices, desde sus fundamentos y proyecciones. Horas pedagógicas: 3.",
+          "axis": "Módulo 4: La Educación Física y Salud es una instancia para el desarrollo de principios personales y sociales en los que se vivencian y gestionan valores inherentes a las diferentes manifestaciones culturales de la motricidad humana",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        }
+      ]
+    },
+    {
+      "course": "EPJA · Educación Media Nivel 2 (3.º y 4.º medio)",
+      "course_slug": "epja-media-n2",
+      "course_order": 20,
+      "course_url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja",
+      "subject": "Educación Física y Salud · EPJA Media N1 y N2",
+      "subject_slug": "educacion-fisica-salud-epja-nm1y2",
+      "subject_url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja",
+      "coverage": "formacion-epja",
+      "approach": "partir de situaciones de la vida adulta (trabajo, familia, trámites, dinero, salud, vecindario) y de lo que cada persona ya sabe, con apoyo oral y gráfico cuando se necesite",
+      "evidence": "producción breve, oral, escrita o gráfica, que muestre lo aprendido en una situación de la vida diaria",
+      "objectives": [
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-01",
+          "description": "Aplica y reconoce las Habilidades Motrices Básicas y el paso a las Habilidades Motrices Específicas en diferentes manifestaciones motrices. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Reconocer las habilidades motrices desde las básicas a la especializadas en diferentes contextos, trabajándola con empatía y respeto en el contexto de la diversidad, eliminando toda expresión de prejuicio y discriminación. Horas pedagógicas: 3.",
+          "axis": "Módulo 1: La Educación Física y Salud regular permite apreciar el valor de la práctica constante como una necesidad inherente al bienestar humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-02",
+          "description": "Ejecuta y describe las Habilidades Motrices Especializadas y reconoce su diversidad. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Reconocer las Habilidades Motrices desde las básicas a la especializadas en diferentes contextos. Horas pedagógicas: 3.",
+          "axis": "Módulo 1: La Educación Física y Salud regular permite apreciar el valor de la práctica constante como una necesidad inherente al bienestar humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-03",
+          "description": "Identifica y promueve acciones de autocuidado al ejecutar Habilidades Motrices Especializadas durante el juego, deporte y recreación. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Reconocer las Habilidades Motrices desde las básicas a la especializadas en diferentes contextos. Horas pedagógicas: 3.",
+          "axis": "Módulo 1: La Educación Física y Salud regular permite apreciar el valor de la práctica constante como una necesidad inherente al bienestar humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-04",
+          "description": "Promueve el autocuidado en el juego o actividades lúdicas para resguardar la salud y calidad de vida en el juego, deporte y recreación. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Reconocer las Habilidades Motrices desde las básicas a la especializadas en diferentes contextos. Horas pedagógicas: 3.",
+          "axis": "Módulo 1: La Educación Física y Salud regular permite apreciar el valor de la práctica constante como una necesidad inherente al bienestar humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-05",
+          "description": "Identifica las respuestas fisiológicas en el juego, deporte y recreación. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 2: Aplicar y evaluar un plan de entrenamiento para mejorar su rendimiento físico, considerando sus características personales y funcionales con perseverancia y proactividad. (Vida Activa saludable). Conocimientos esenciales: Diseñar planes de entrenamiento con sus diversidades según contextos y condiciones funcionales. Horas pedagógicas: 3.",
+          "axis": "Módulo 2: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-06",
+          "description": "Reconoce el método de entrenamiento continúo aplicado a diferentes manifestaciones motrices y contextos. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 2: Aplicar y evaluar un plan de entrenamiento para mejorar su rendimiento físico, considerando sus características personales y funcionales con perseverancia y proactividad. (Vida Activa saludable). Conocimientos esenciales: Diseñar planes de entrenamiento con sus diversidades según contextos y condiciones funcionales. Horas pedagógicas: 3.",
+          "axis": "Módulo 2: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-07",
+          "description": "Aplica el método de entrenamiento interválico para la mejora de su rendimiento físico. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 2: Aplicar y evaluar un plan de entrenamiento para mejorar su rendimiento físico, considerando sus características personales y funcionales con perseverancia y proactividad. (Vida Activa saludable). Conocimientos esenciales: Diseñar planes de entrenamiento con sus diversidades según contextos y condiciones funcionales. Horas pedagógicas: 3.",
+          "axis": "Módulo 2: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-08",
+          "description": "Diseña un programa de entrenamiento para la mejora de sus necesidades. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 2: Aplicar y evaluar un plan de entrenamiento para mejorar su rendimiento físico, considerando sus características personales y funcionales con perseverancia y proactividad. (Vida Activa saludable). Conocimientos esenciales: Diseñar planes de entrenamiento con sus diversidades según contextos y condiciones funcionales. Horas pedagógicas: 3.",
+          "axis": "Módulo 2: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-09",
+          "description": "Aplica diferentes estrategias de pausa activa para favorecer el estilo de vida activo. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Describir las funciones generales y específicas del organismo humano, asumiendo límites y posibilidades. Horas pedagógicas: 3.",
+          "axis": "Módulo 3: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-10",
+          "description": "Diseña y aplica formas de desplazamiento activo para contribuir a una mejor calidad de vida. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Describir las funciones generales y específicas del organismo humano, asumiendo límites y posibilidades. Horas pedagógicas: 3.",
+          "axis": "Módulo 3: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-11",
+          "description": "Seleccionan ejercicios aplicables en el espacio reducido, considerando materiales y características personales. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Describir las funciones generales y específicas del organismo humano, asumiendo límites y posibilidades. Horas pedagógicas: 3.",
+          "axis": "Módulo 3: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-12",
+          "description": "Promueve el autocuidado en el juego o actividades lúdicas para resguardar la salud y calidad de vida. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 3: Promover el bienestar, el autocuidado, la vida activa y la alimentación saludable en su vida y en la comunidad, valorando la diversidad de las personas a través de la aplicación de programas y proyectos deportivos, recreativos y socioculturales. (Vida Activa saludable). Conocimientos esenciales: Describir las funciones generales y específicas del organismo humano, asumiendo límites y posibilidades. Horas pedagógicas: 3.",
+          "axis": "Módulo 3: La Educación Física y Salud genera hábitos perdurables para alcanzar una vida activa asociada al bienestar del ser humano",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-13",
+          "description": "Diseña actividades a partir de las posibilidades existentes del espacio educativo. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 4: Analizar, por medio de la práctica regular de actividad física, cómo los factores sociales, culturales, económicos y tecnológicos favorecen el desarrollo de oportunidades para la adquisición de un estilo de vida activo y saludable a nivel local, regional y global. (Vida Activa saludable). Conocimientos esenciales: Gestionar actividades motrices, desde sus fundamentos y proyecciones. Horas pedagógicas: 3.",
+          "axis": "Módulo 4: La Educación Física y Salud es una instancia para el desarrollo de principios personales y sociales en los que se vivencian y gestionan valores inherentes a las diferentes manifestaciones culturales de la motricidad humana",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-14",
+          "description": "Diseña actividades para realizar en espacios públicos disponibles a la proximidad del centro educativo. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 4: Analizar, por medio de la práctica regular de actividad física, cómo los factores sociales, culturales, económicos y tecnológicos favorecen el desarrollo de oportunidades para la adquisición de un estilo de vida activo y saludable a nivel local, regional y global. (Vida Activa saludable). Conocimientos esenciales: Gestionar actividades motrices, desde sus fundamentos y proyecciones. Horas pedagógicas: 3.",
+          "axis": "Módulo 4: La Educación Física y Salud es una instancia para el desarrollo de principios personales y sociales en los que se vivencian y gestionan valores inherentes a las diferentes manifestaciones culturales de la motricidad humana",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-15",
+          "description": "Ejecuta y define las oportunidades que generan realizar manifestaciones motrices alternativas de origen internacional. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 4: Analizar, por medio de la práctica regular de actividad física, cómo los factores sociales, culturales, económicos y tecnológicos favorecen el desarrollo de oportunidades para la adquisición de un estilo de vida activo y saludable a nivel local, regional y global. (Vida Activa saludable). Conocimientos esenciales: Gestionar actividades motrices, desde sus fundamentos y proyecciones. Horas pedagógicas: 3.",
+          "axis": "Módulo 4: La Educación Física y Salud es una instancia para el desarrollo de principios personales y sociales en los que se vivencian y gestionan valores inherentes a las diferentes manifestaciones culturales de la motricidad humana",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        },
+        {
+          "code": "EPJA-EFIS-NM1y2-OAD-16",
+          "description": "Ejecuta prácticas motrices en los espacios públicos próxima a su hogar y analiza el modo de incorporar tecnología para su desarrollo. Objetivos de aprendizaje nucleares: OA 1: Aplicar individual y colectivamente las habilidades motrices especializadas con flexibilidad y responsabilidad, en una variedad de actividades físicas que sean de su interés y en diferentes entornos. (Habilidades Motrices especializadas). OA 4: Analizar, por medio de la práctica regular de actividad física, cómo los factores sociales, culturales, económicos y tecnológicos favorecen el desarrollo de oportunidades para la adquisición de un estilo de vida activo y saludable a nivel local, regional y global. (Vida Activa saludable). Conocimientos esenciales: Gestionar actividades motrices, desde sus fundamentos y proyecciones. Horas pedagógicas: 3.",
+          "axis": "Módulo 4: La Educación Física y Salud es una instancia para el desarrollo de principios personales y sociales en los que se vivencian y gestionan valores inherentes a las diferentes manifestaciones culturales de la motricidad humana",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja"
+        }
+      ]
     }
   ],
   "readings_verified_at": "2026-09-24"

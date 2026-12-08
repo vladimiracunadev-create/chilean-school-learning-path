@@ -1,0 +1,118 @@
+"""Educación Física y Salud EPJA Media, OAD-11: selección de ejercicios para espacios reducidos."""
+from __future__ import annotations
+
+from epja_efis_cd_common import maker
+
+K = maker("EPJA-EFIS-NM1y2-OAD-11", ["He tenido que moverme u ordenar cosas en un lugar estrecho.", "Sé que algunos movimientos me resultan más fáciles que otros."])
+
+# clase 1
+F = ("Ficha 1 (ejercicios de ejemplo). M: marchar en el lugar. P: empujes contra la pared, de pie, flexionando los codos. S: pararse y sentarse de una silla firme. "
+     "T: trote largo de ida y vuelta por 30 metros. B: lanzar un balón por sobre la cabeza.")
+K(1, F,
+  "Hoy aprenderé a reconocer qué hace que un ejercicio sirva en un espacio reducido y qué capacidad física trabaja principalmente.",
+  ["Un espacio reducido es un lugar con poco sitio libre: una pieza, un pasillo ancho o un rincón del trabajo. Allí sirven ejercicios que casi no requieren desplazarse, no lanzan objetos y no hacen ruido o golpes que afecten a otros. Antes de empezar se mira el alrededor: bordes, cables, vidrios y mascotas.",
+   "Cada ejercicio trabaja sobre todo una capacidad. La resistencia permite mantener un esfuerzo por más tiempo, y en ella participan mucho el corazón y los pulmones. La fuerza permite vencer una resistencia con los músculos. La flexibilidad da amplitud al movimiento. La coordinación y el equilibrio organizan el cuerpo.",
+   "Las características personales también mandan: condición actual, molestias, indicaciones de salud, ropa, calzado y gusto. No hay un ejercicio obligatorio para todos. Se escoge según tu condición y, si hay dudas o molestias, consulta en tu centro de salud antes de practicar."],
+  [("espacio reducido", "lugar con poco sitio libre para moverse"), ("resistencia", "capacidad de mantener un esfuerzo durante un tiempo"), ("fuerza", "capacidad de los músculos para vencer una resistencia"), ("coordinación", "capacidad de organizar movimientos de distintas partes del cuerpo")],
+  [("¿Cabe en la pieza?", "¿El ejercicio T, trote por 30 metros, sirve en una pieza?", ["Requiere un largo que la pieza no tiene.", "Se puede cambiar por marcha en el lugar."], "No; se reemplaza por M"),
+   ("Capacidad principal", "¿Qué trabaja sobre todo P, empujes contra la pared?", ["Los brazos empujan el peso del cuerpo.", "Los músculos vencen una resistencia."], "La fuerza de brazos y pecho")],
+  [("En poco espacio no se puede hacer nada.", "Se asocia ejercicio con canchas.", "Hay movimientos en el lugar, con pared o silla firme."),
+   ("Cualquier ejercicio sirve si es corto.", "Solo se mira el tiempo.", "También deben revisarse espacio, objetos, ruido y condición personal.")],
+  [("{F} Entre M y T, ¿cuál se hace sin desplazarse?", "M", "T", "Los dos", "Marchar en el lugar no requiere avanzar por el espacio."),
+   ("{F} ¿Cuál necesita una pared?", "P", "M", "S", "Los empujes de la ficha se apoyan en el muro."),
+   ("La capacidad de mantener un esfuerzo por más tiempo es la", "resistencia", "flexibilidad", "puntería", "Se refiere a sostener la actividad sin detenerse pronto."),
+   ("{F} ¿Por qué B no conviene en un comedor?", "El balón puede golpear lámparas, vidrios o personas", "No se puede tocar un balón dentro de casa nunca", "Es un ejercicio demasiado suave", "Lanzar por alto en un lugar estrecho genera riesgo de golpes."),
+   ("{F} ¿Qué ejercicio fortalece sobre todo las piernas?", "S", "P", "B", "Pararse y sentarse hace trabajar los músculos de las piernas."),
+   ("Marchar en el lugar durante varios minutos trabaja principalmente", "resistencia", "flexibilidad", "lanzamiento", "Es un esfuerzo continuo que activa corazón y pulmones."),
+   ("¿Qué se revisa antes de empezar en una pieza?", "Que no haya objetos, cables o bordes en el área", "El pronóstico de la próxima semana", "La marca de la ropa", "Despejar evita tropiezos y golpes durante el movimiento."),
+   ("Una persona ficticia vive en un segundo piso y quiere no molestar abajo. ¿Qué elige?", "Movimientos sin saltos, como marcha suave", "Saltos repetidos con cuerda", "Carreras cortas con frenadas", "Evitar impactos reduce el ruido hacia los vecinos."),
+   ("¿Qué silla conviene para el ejercicio S?", "Una firme, sin ruedas, apoyada para que no se corra", "Un piso plástico inestable", "Una silla de oficina con ruedas", "Un apoyo que se mueve puede provocar una caída."),
+   ("Dos personas ficticias tienen el mismo rincón. A una le duele la muñeca. ¿Qué es correcto?", "Que cada una escoja según su condición y la molestia se consulte", "Que ambas hagan P sin cambios", "Que la de la molestia haga el doble", "La selección considera límites personales, no solo el lugar."),
+   ("¿Por qué la elección depende también del gusto?", "Es más probable repetir algo que se disfruta", "El gusto reemplaza la seguridad", "Lo agradable no sirve como ejercicio", "El interés ayuda a mantener la práctica en el tiempo."),
+   ("{F} Para trabajar piernas y brazos en un rincón, sin lanzar, ¿qué par sirve?", "S y P", "T y B", "B y M", "Usan silla y pared, sin desplazarse ni lanzar objetos."),
+   ("Alguien dice: «M no es ejercicio porque no avanzo». ¿Qué respuesta es mejor?", "Los músculos y el corazón trabajan aunque no haya desplazamiento", "Es cierto, avanzar es lo único que cuenta", "Solo cuenta si se hace al aire libre", "El gasto de energía viene del movimiento, no de la distancia.")],
+  ("En una residencia ficticia, la sala común tiene sillas y una mesa de vidrio al centro. ¿Qué haces antes de proponer ejercicios?", "Despejar o elegir una zona lejos del vidrio", "Saltar alrededor de la mesa", "Usar la mesa de vidrio como apoyo", "El vidrio es un riesgo que se aparta antes de moverse."),
+  [("Nombra dos condiciones de un ejercicio para espacio reducido.", "Casi no desplazarse y no lanzar objetos", "Así se evita chocar o golpear en lugares estrechos."),
+   ("¿Qué capacidad trabaja pararse de una silla?", "Principalmente la fuerza de piernas", "Los músculos vencen el peso del cuerpo al subir."),
+   ("¿Qué características personales consideras?", "Condición, molestias, indicaciones de salud e intereses", "La selección debe calzar con la persona y no solo con el lugar.")],
+  ("{F} Clasifica los cinco ejercicios en «sirve en una pieza» o «no sirve», con una razón para cada uno, y reemplaza los que no sirven.",
+   "Sirven M (en el lugar), P (solo pared) y S (silla firme). No sirven T (requiere largo: cambiar por M) ni B (golpes: cambiar por pasar el balón de mano en mano sin lanzar).",
+   ["clasifica los cinco", "da razones", "ofrece reemplazos seguros"], ["lista de cinco con razón"], ["decir solo sí o no", "reemplazo que también requiere espacio"],
+   "Comprueba que cada razón hable de espacio, objetos, ruido o persona."),
+  "Anota tres ejercicios sin desplazamiento y qué parte del cuerpo usan.",
+  "Describe cómo cambia tu selección si la pieza tiene el piso resbaloso.")
+
+# clase 2
+F = ("Ficha 2 (perfiles ficticios). Perfil 1: Sara quiere mejorar la fuerza de piernas; tiene una silla firme y 1 metro libre. "
+     "Perfil 2: Omar pasa sentado y quiere ganar amplitud de movimiento; tiene una toalla. "
+     "Perfil 3: Lidia quiere resistencia suave sin saltos; vive en departamento. Ejercicios: sentarse y pararse; llevar los brazos arriba y atrás sosteniendo una toalla; marcha en el lugar.")
+K(2, F,
+  "Hoy practicaré cómo seleccionar ejercicios según un objetivo, los materiales disponibles y las características de cada persona.",
+  ["Seleccionar es unir tres piezas: el objetivo (para qué), el contexto (dónde y con qué) y la persona (cómo está y qué le gusta). Si falta una, la elección puede fallar: un buen ejercicio de fuerza no sirve si pide un aparato que no existe.",
+   "Los materiales de casa pueden ayudar: una silla firme como apoyo, una toalla para guiar un estiramiento, una pared para empujar, botellas cerradas como peso liviano. Siempre se revisa que no resbalen, no se rompan y no se desplacen. No se necesita comprar nada.",
+   "La dosis se expresa con repeticiones, series o tiempo. Una serie es un grupo de repeticiones seguidas, y entre series se descansa. Las cifras de esta clase son ejemplos para aprender a leer una rutina, no una indicación personal. Practica según tu condición y, si hay dudas o molestias, consulta en tu centro de salud."],
+  [("objetivo", "lo que se quiere lograr con el ejercicio"), ("serie", "grupo de repeticiones seguidas antes de descansar"), ("dosis", "cantidad de ejercicio: repeticiones, series o tiempo"), ("progresión", "aumento gradual de la dificultad")],
+  [("Unir las tres piezas", "¿Qué ejercicio calza con Sara?", ["Objetivo: fuerza de piernas.", "Material: silla firme y poco espacio."], "Sentarse y pararse de la silla"),
+   ("Leer una dosis", "Una rutina de ejemplo dice 2 series de 6 repeticiones. ¿Cuántas son?", ["Son dos grupos.", "6 + 6 = 12."], "12 repeticiones")],
+  [("Elegir primero el ejercicio y después pensar para qué.", "Se parte de la moda.", "Define el objetivo y luego busca el ejercicio que lo atienda."),
+   ("Usar cualquier objeto como apoyo.", "No se revisa su firmeza.", "El apoyo no debe correrse ni romperse.")],
+  [("{F} ¿Qué ejercicio corresponde al perfil 2?", "Brazos arriba y atrás con toalla", "Sentarse y pararse", "Marcha en el lugar", "Omar busca amplitud de movimiento y tiene una toalla."),
+   ("{F} ¿Qué ejercicio atiende el objetivo de Lidia?", "Marcha en el lugar", "Saltos con cuerda", "Sentarse una sola vez", "Es continua, suave y sin impactos fuertes."),
+   ("Un grupo de repeticiones seguidas antes de descansar es una", "serie", "pausa", "ruta", "Así se llama cada bloque dentro de una rutina."),
+   ("=", "Una rutina de ejemplo tiene 3 series de 5 repeticiones. ¿Cuántas repeticiones son?", "3*5", "Se multiplican las series por las repeticiones.", " repeticiones"),
+   ("¿Cuál de estos materiales de casa sirve como apoyo firme?", "Una silla estable sin ruedas", "Una caja de cartón vacía", "Una silla plegable floja", "El apoyo debe soportar peso sin moverse ni ceder."),
+   ("{F} ¿Qué pieza de la selección describe «1 metro libre»?", "El contexto", "El objetivo", "El gusto", "Indica dónde se hará y cuánto lugar existe."),
+   ("=", "Lidia, ficticia, marcha 3 bloques de 2 minutos con descansos. ¿Cuántos minutos marcha?", "3*2", "Se multiplican los bloques por la duración de cada uno.", " minutos"),
+   ("{F} Omar siente dolor al llevar los brazos atrás. ¿Qué ajuste corresponde?", "Detenerse, reducir el recorrido y consultar si persiste", "Tirar más fuerte de la toalla", "Pedir a otra persona que empuje sus brazos", "El dolor marca un límite que no se debe forzar."),
+   ("Sara ya hace con comodidad su rutina. ¿Cuál es una progresión gradual?", "Agregar una o dos repeticiones y observar", "Duplicar todo y quitar los descansos", "Pararse sobre la silla", "Un cambio pequeño permite controlar cómo responde."),
+   ("Un perfil nuevo quiere equilibrio y tiene una mesa pesada. ¿Qué selección es coherente?", "Apoyarse en un pie junto a la mesa, tocándola si hace falta", "Pararse en un pie sobre la mesa", "Marchar con los ojos cerrados lejos de todo", "Trabaja equilibrio y mantiene un apoyo seguro."),
+   ("{F} Si Sara no tuviera silla, ¿qué debe conservar la nueva elección?", "El objetivo de fuerza de piernas y el poco espacio", "El nombre del ejercicio anterior", "La misma dosis aunque el ejercicio sea otro", "El objetivo y el contexto guían el reemplazo."),
+   ("Una rutina de ejemplo no incluye descansos entre series. ¿Qué problema tiene?", "No da tiempo para recuperarse y puede bajar la calidad del movimiento", "Es mejor porque termina antes", "El descanso nunca importa", "Descansar permite repetir con buena postura y control."),
+   ("Alguien copia la dosis de un atleta de internet. ¿Qué argumento la cuestiona?", "No considera su condición, objetivo ni posibilidades", "Sirve a cualquiera porque es popular", "Solo falla si no hay toalla", "La dosis ajena no responde a las características propias.")],
+  ("Un vigilante ficticio quiere moverse en una caseta de 1,5 metros. ¿Qué propuesta es viable?", "Marcha suave y empujes contra una pared firme, cuando el turno lo permita", "Trote fuera del recinto dejando el puesto", "Saltos largos dentro de la caseta", "Respeta el espacio y su responsabilidad en el puesto."),
+  [("¿Qué tres piezas unes al seleccionar?", "Objetivo, contexto y persona", "Considerarlas juntas produce una elección que se puede cumplir."),
+   ("¿Qué significa 2 series de 4?", "Dos grupos de cuatro repeticiones, con descanso entre ellos", "La serie agrupa repeticiones separadas por una pausa."),
+   ("¿Qué es progresar?", "Aumentar de a poco la dificultad", "El aumento gradual permite adaptarse y observar límites.")],
+  ("{F} Elige un perfil y escribe su minirrutina: ejercicio, dosis de ejemplo, material, cómo revisarlo y una señal para detenerse o adaptar.",
+   "Sara: sentarse y pararse, 2 series de 5, silla firme contra la pared (probar que no se corra), me detengo si hay dolor o mareo y consulto.",
+   ["respeta el objetivo del perfil", "dosis clara", "revisa el material", "incluye señal de alto"], ["ficha de cinco líneas"], ["material inseguro", "sin señal de alto"],
+   "Verifica coherencia entre objetivo, ejercicio y material; recuerda que la dosis es de ejemplo."),
+  "Une cada perfil con su ejercicio y di qué pieza te ayudó a decidir.",
+  "Crea un cuarto perfil ficticio y selecciona un ejercicio justificando las tres piezas.")
+
+# clase 3
+F = ("Ficha 3 (caso ficticio). Sala de descanso de un turno nocturno: 2 por 2 metros libres, una pared firme, dos sillas con ruedas y una banca fija. "
+     "Participan 3 personas: una quiere activar piernas, otra relajar hombros y la tercera no debe levantar peso por indicación de salud. Tienen 8 minutos.")
+K(3, F,
+  "Hoy diseñaré un circuito breve para un espacio de trabajo reducido, con alternativas, orden y revisión de seguridad.",
+  ["Un circuito es una serie de estaciones: en cada una se hace un ejercicio y luego se rota. En poco espacio permite que varias personas se muevan sin estorbarse. Cada estación necesita un lugar, una tarea clara y una alternativa.",
+   "El orden recomendado en una sesión es: comienzo suave para preparar el cuerpo (calentamiento), parte principal y cierre tranquilo (vuelta a la calma). Aun en 8 minutos se puede respetar: 2 de inicio, 4 de estaciones y 2 de cierre. Es un reparto de ejemplo.",
+   "La seguridad se revisa antes: sillas con ruedas fuera del área, piso seco, distancia entre participantes y agua disponible. Nadie explica su salud: la alternativa queda abierta a todos. Cada persona regula su esfuerzo según su condición y, si hay dudas o molestias, consulta en su centro de salud."],
+  [("circuito", "secuencia de estaciones que se recorren por turnos"), ("estación", "puesto del circuito donde se hace una tarea"), ("calentamiento", "inicio suave que prepara el cuerpo"), ("vuelta a la calma", "cierre tranquilo para bajar el ritmo")],
+  [("Repartir el tiempo", "Hay 8 minutos: 2 de inicio y 2 de cierre. ¿Cuánto queda para estaciones?", ["Inicio y cierre suman 4.", "8 − 4 = 4."], "4 minutos"),
+   ("Revisar un apoyo", "¿Se usa una silla con ruedas para apoyarse?", ["Puede desplazarse con el peso.", "Hay una banca fija disponible."], "No; se usa la banca fija")],
+  [("Saltarse el inicio suave porque hay poco tiempo.", "Se cree que calentar es opcional.", "Aun breve, el inicio suave prepara el cuerpo."),
+   ("Armar estaciones tan juntas que las personas se chocan.", "No se mide el espacio.", "Deja distancia y reduce estaciones o turnos si hace falta.")],
+  [("{F} ¿Qué apoyo es seguro?", "La banca fija", "Una silla con ruedas", "La otra silla con ruedas", "La banca no se desplaza al apoyar el peso."),
+   ("{F} ¿Qué estación atiende a quien quiere relajar hombros?", "Círculos suaves de hombros", "Pararse y sentarse", "Marcha en el lugar", "Los círculos mueven la articulación que quiere relajar."),
+   ("¿Cómo se llama el cierre tranquilo?", "Vuelta a la calma", "Calentamiento", "Estación principal", "Su función es bajar el ritmo antes de volver."),
+   ("=", "{F} Si en la parte principal hay 4 minutos y dos estaciones iguales, ¿cuánto dura cada una?", "4//2", "Se reparte el tiempo principal entre las dos estaciones.", " minutos"),
+   ("{F} ¿Qué orden es correcto?", "Inicio suave, estaciones, cierre tranquilo", "Cierre, estaciones, inicio", "Estaciones y nada más", "El cuerpo se prepara, trabaja y luego baja el ritmo."),
+   ("¿Qué ejercicio activa piernas sin desplazarse?", "Pararse y sentarse de la banca", "Giro de muñecas", "Carrera por el pasillo", "Usa los músculos de las piernas en el mismo lugar."),
+   ("{F} ¿Qué alternativa respeta a quien no debe levantar peso?", "Movilidad de brazos y marcha sin cargas", "Cargar la banca", "Levantar bidones llenos", "No usa cargas y le permite participar."),
+   ("{F} ¿Qué haces primero con las sillas con ruedas?", "Sacarlas del área de movimiento", "Ponerlas al centro como estación", "Subirse a ellas", "Retirarlas elimina un riesgo de caída o golpe."),
+   ("=", "Tres personas ficticias rotan por 3 estaciones, 1 minuto en cada una. ¿Cuántos minutos usa cada persona en recorrerlas?", "3*1", "Cada persona pasa un minuto por cada una de las estaciones.", " minutos"),
+   ("{F} En 2 por 2 metros las tres personas chocan al marchar juntas. ¿Qué ajuste sirve?", "Turnarse o usar posiciones más pequeñas y separadas", "Marchar más rápido", "Cerrar los ojos para concentrarse", "Ajustar turnos mantiene distancia en un espacio tan chico."),
+   ("Una persona ficticia se marea durante una estación. ¿Qué se hace?", "Se detiene, se acompaña y se pide ayuda de salud según corresponda", "Termina la vuelta antes de descansar", "Se le pide ir más rápido", "El mareo es una señal de alto que se atiende de inmediato."),
+   ("¿Cómo revisas si el circuito funcionó?", "Preguntando si cupieron, se sintieron cómodos y alcanzó el tiempo", "Contando solo quién sudó más", "Sin preguntar nada", "La opinión de quienes participan orienta las mejoras."),
+   ("{F} ¿Qué diseño cumple todas las condiciones?", "Hombros, banca y marcha suave por turnos, con inicio, cierre y sin cargas obligatorias", "Pesas para todos y sin cierre", "Carreras cortas entre sillas con ruedas", "Respeta espacio, apoyo firme, indicaciones y orden.")],
+  ("En una peluquería ficticia hay un pasillo de un metro entre sillones y objetos cortantes sobre un mesón. ¿Qué decisión es prudente?", "Hacer solo movimientos pequeños lejos del mesón, sin clientes alrededor", "Girar con brazos extendidos junto a las tijeras", "Saltar entre los sillones", "El espacio y los objetos limitan qué movimientos son seguros."),
+  [("En una sesión de ejercicios, ¿qué es un circuito de estaciones?", "Estaciones que se recorren por turnos", "Organiza varias tareas en poco espacio con orden."),
+   ("¿Qué tres partes tiene la sesión?", "Inicio suave, parte principal y vuelta a la calma", "Ese orden prepara el cuerpo y permite recuperarse."),
+   ("¿Qué revisas antes de empezar?", "Apoyos firmes, piso, distancia y alternativas", "Revisar antes evita accidentes y exclusiones.")],
+  ("{F} Diseña el circuito de 8 minutos: distribución del tiempo, tres estaciones con una alternativa cada una y dos revisiones de seguridad.",
+   "2 min marcha lenta y hombros; 4 min: banca (alternativa: marcha), hombros (alternativa: muñecas), empuje de pared (alternativa: brazos al frente); 2 min respiración tranquila. Seguridad: sacar sillas con ruedas y revisar el piso.",
+   ["tiempos suman 8 minutos", "alternativas por estación", "usa solo apoyos seguros"], ["esquema escrito del circuito"], ["usar sillas con ruedas", "olvidar el cierre"],
+   "Suma los tiempos y revisa estación por estación que todos puedan participar."),
+  "Escribe un circuito de dos estaciones para una pieza.",
+  "Dibuja la sala vista desde arriba y ubica las estaciones para que nadie se cruce.")

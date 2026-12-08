@@ -321,6 +321,9 @@ def _entries() -> dict[str, dict]:
                     previous = {c.split(":")[0] for c in seen[topic.lower()]}
                     own = [c.split(":")[0].strip() for c in performance.get("ce", []) if c.split(":")[0] not in previous]
                     label = own[0].lower().rstrip(".") if own else f"módulo {module['modulo']}, desempeño {performance['num']}"
+                    room = 117 - len(topic)  # el título completo no pasa de 120 caracteres
+                    if len(label) > room:
+                        label = label[:room].rsplit(" ", 1)[0].rstrip(",;:")
                     topic = f"{topic} ({label})"
                 seen[topic.lower().split(" (")[0]] = performance.get("ce", [])
                 found[code] = {

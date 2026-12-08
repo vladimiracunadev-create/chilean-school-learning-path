@@ -177,9 +177,9 @@ build(
     mistakes=[("Preparar solo los argumentos propios.", "No habrá respuesta ante las objeciones.", "Anota lo que podría decir el otro equipo."), ("Convertir el debate en historias privadas.", "Puede incomodar y desvía del texto.", "Habla de los personajes y de ejemplos generales.")],
     T=[
         ("abc", "{F} ¿Cuál es la afirmación del debate?", "Es mejor que el padre vaya a una residencia", "La hija debe dejar de trabajar", "El padre escribió la obra", "Está entre comillas en la situación."),
-        ("=", "{F} ¿Cuántos minutos suman los dos equipos?", "10 * 2", "Cada uno de los dos equipos dispone de diez minutos.", "minutos"),
+        ("=", "{F} ¿Cuántos minutos suman los dos equipos?", "10 * 2", "Cada uno de los dos equipos dispone de diez minutos.", " minutos"),
         ("abc", "{F} ¿En qué tres partes se reparte el tiempo?", "Apertura, réplica y cierre", "Lectura, dictado y copia", "Saludo, colación y despedida", "El texto de la situación las nombra."),
-        ("=", "Un equipo usa 4 minutos en la apertura y 4 en la réplica de sus 10. ¿Cuánto queda para el cierre?", "10 - 4 - 4", "Se restan al total los minutos ya usados.", "minutos"),
+        ("=", "Un equipo usa 4 minutos en la apertura y 4 en la réplica de sus 10. ¿Cuánto queda para el cierre?", "10 - 4 - 4", "Se restan al total los minutos ya usados.", " minutos"),
         ("abc", "{F} ¿Cuál es un argumento a favor de la afirmación?", "En una residencia puede haber atención durante todo el día", "El padre tiene una silla", "La obra es muy conocida", "Da una razón relacionada con el cuidado."),
         ("abc", "{F} ¿Cuál es un argumento en contra?", "En casa el padre conserva sus costumbres y afectos", "La residencia tiene puertas", "El hijo se llama hijo", "Defiende el cuidado en casa con una razón."),
         ("abc", "{F} ¿Qué objeción debe prever el equipo que defiende la casa?", "Quién cuida cuando la hija está trabajando", "Qué color tiene la casa", "Cuántas páginas tiene la obra", "Es el punto débil más probable de esa postura."),

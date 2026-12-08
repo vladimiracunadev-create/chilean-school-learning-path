@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-11-23 · Fase C (EPJA): EPJA media nivel 2
+
+- Se publica la modalidad de Educación de Personas Jóvenes y Adultas (cursos `epja-basica-n1`, `epja-basica-n2`, `epja-media-n1` y `epja-media-n2`, cobertura `formacion-epja`) con los objetivos de los [programas de estudio EPJA](https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja): cada actividad de desempeño es un objetivo y sus clases son las horas pedagógicas del programa. Catálogo: 21.483 registros (17.327 clases y 4.156 integradas) y 4.553 OA. Total EPJA publicado: 4.181 clases en 29 asignaturas; cuaderno del estudiante escrito en 4.181 de 4.181 (el resto figura como pendiente). Tono de persona adulta o joven, guía propia por asignatura y navegación entre objetivos.
+- Límites: escrito y leído por IA, sin revisión profesional humana; no se contrastó con el Currículum Nacional más allá del sitio oficial; los módulos electivos de proyecto o problemas no suman clases; el bloque de clase de 90 minutos se puede partir o acortar. Detalle en [Revisión profesional pendiente](docs/REVISION_PENDIENTE_CUADERNOS.md) y en [docs/AVANCE_ASIGNATURAS_NUEVAS.md](docs/AVANCE_ASIGNATURAS_NUEVAS.md).
+
+## 2026-12-08 · EPJA: Educación Media Nivel 2 y Educación Física y Salud
+
+- **336 clases** nuevas: Lengua y Literatura, Matemática y Ciencias Naturales de Media Nivel 2 (3.º y 4.º medio) y Educación Física y Salud de media, cada una con cuaderno del estudiante.
+- Fuente: programas de estudio de la Unidad de Currículum del Mineduc de marzo de 2022 (Acuerdo CNED N.º 019/2022). Pueden volver a publicarse antes de 2027.
+- Cada módulo pasó por un lector de IA distinto del autor.
+- Límites: sin revisión humana ni de especialista, sin audio, video, imágenes, experimentos ni práctica motriz reales. Siguen sin programa encontrado Educación Ciudadana e Inglés de media y la formación en oficios. Detalle en [docs/EPJA_INVENTARIO.md](docs/EPJA_INVENTARIO.md).
+
 ## 2026-12-08 · Diccionarios de lenguas originarias
 
 - **43 diccionarios** por nivel (1.º a 8.º básico) de mapuzugun, aymara, quechua, rapa nui, kunza, kawésqar y yagán: **5.470 entradas** copiadas de los repertorios lingüísticos de programas del Mineduc, con página.
