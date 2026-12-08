@@ -522,6 +522,7 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 | ciencias-naturales | 64 | 60 % | 5 |
 | educacion-fisica-salud | 49 | 40 % | 21 |
 | historia-geografia-ciencias-sociales | 106 | 55 % | 6 |
+| ingles | 76 | 28 % | 58 |
 | ingles-propuesta | 71 | 25 % | 63 |
 | lengua-cultura-pueblos-originarios-ancestrales | 135 | 59 % | 7 |
 | lenguaje-comunicacion | 166 | 43 % | 51 |
@@ -530,7 +531,7 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 | orientacion | 41 | 39 % | 9 |
 | tecnologia | 35 | 33 % | 20 |
 
-**Clases marcadas para lectura prioritaria (5.º básico):** 220 de 844.
+**Clases marcadas para lectura prioritaria (5.º básico):** 278 de 920.
 
 ### Segunda lectura crítica de las 844 clases
 
@@ -565,34 +566,49 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | OA | Clase | Título planificado | Cobertura OA | Cobertura título | Oración media | Señales |
 |---|---:|---|---:|---:|---:|---|
 | EN05 OA 09 | 3 | Model a communicative strategy · English sounds through oral | 5 % | 0 % | 13.5 | — |
+| IN05 OA 10 | 2 | Locate words, chunks and clues · Sounds of English through s | 5 % | 0 % | 16.5 | — |
 | AR05 OA 02 | 4 | Crear una respuesta propia · Color complementario, formas, l | 10 % | 33 % | 13.8 | — |
 | CN05 OA 14 | 3 | Construir o examinar un modelo · Actividad humana y protecci | 10 % | 12 % | 15.4 | — |
 | EN05 OA 01 | 2 | Locate words, chunks and clues · Listening comprehension acr | 11 % | 10 % | 12.0 | — |
 | TE05 OA 01 | 5 | Probar con evidencia · Design of technological objects and s | 11 % | 33 % | 13.4 | — |
 | EN05 OA 12 | 1 | Notice purpose and context · Dialogues about ability, quanti | 11 % | 12 % | 14.4 | — |
+| IN05 OA 09 | 4 | Interact or compose with support · Before, during and after  | 11 % | 0 % | 10.9 | — |
+| IN05 OA 11 | 3 | Model a communicative strategy · Supported oral interaction  | 12 % | 17 % | 8.5 | — |
 | EN05 OA 08 | 4 | Interact or compose with support · Multimodal response to re | 13 % | 0 % | 17.0 | — |
 | EN05 OA 01 | 3 | Model a communicative strategy · Listening comprehension acr | 15 % | 11 % | 7.8 | — |
 | EN05 OA 14 | 1 | Notice purpose and context · Writing for the functions of th | 15 % | 0 % | 12.5 | — |
+| IN05 OA 10 | 3 | Model a communicative strategy · Sounds of English through s | 15 % | 0 % | 11.9 | — |
+| IN05 OA 10 | 4 | Interact or compose with support · Sounds of English through | 15 % | 11 % | 13.4 | — |
+| IN05 OA 13 | 2 | Locate words, chunks and clues · Everyday vocabulary, freque | 15 % | 12 % | 10.6 | — |
+| IN05 OA 13 | 3 | Model a communicative strategy · Everyday vocabulary, freque | 15 % | 0 % | 11.6 | — |
 | EN05 OA 04 | 2 | Locate words, chunks and clues · Response and connection aft | 15 % | 0 % | 10.1 | — |
 | TE05 OA 03 | 2 | Representar una solución · Safe elaboration with tools and m | 15 % | 20 % | 12.8 | — |
+| IN05 OA 01 | 2 | Locate words, chunks and clues · Listening for explicit mean | 15 % | 22 % | 16.7 | — |
 | EN05 OA 13 | 3 | Model a communicative strategy · Model-supported literary an | 15 % | 14 % | 11.9 | — |
+| IN05 OA 14 | 3 | Model a communicative strategy · Model-supported literary an | 15 % | 14 % | 13.5 | — |
 | LE05 OA 03 | 3 | Localizar y seleccionar evidencia · Repertorio literario y v | 15 % | 0 % | 14.3 | — |
 | MU05 OA 05 | 4 | Ensayar y ajustar desde la escucha · Improvisation and creat | 15 % | 14 % | 11.4 | — |
+| IN05 OA 01 | 3 | Model a communicative strategy · Listening for explicit mean | 15 % | 12 % | 12.6 | — |
 | AR05 OA 03 | 2 | Explorar una variable visual · Dominio de materiales, herram | 16 % | 25 % | 11.6 | — |
 | EN05 OA 04 | 1 | Notice purpose and context · Response and connection after l | 16 % | 14 % | 18.2 | — |
+| IN05 OA 01 | 4 | Interact or compose with support · Listening for explicit me | 16 % | 0 % | 13.5 | — |
 | EF05 OA 07 | 2 | Modelar control y decisión motriz · Planificación regular de | 16 % | 12 % | 14.4 | — |
 | EN05 OA 12 | 2 | Locate words, chunks and clues · Dialogues about ability, qu | 16 % | 11 % | 17.9 | — |
 | EN05 OA 02 | 5 | Communicate independently · Listening for purpose, ideas and | 16 % | 0 % | 13.4 | — |
 | MU05 OA 01 | 2 | Reconocer y representar un rasgo audible · Musical language  | 17 % | 12 % | 14.1 | — |
+| IN05 OA 05 | 4 | Interact or compose with support · Reading simple texts for  | 17 % | 0 % | 21.9 | — |
 | EN05 OA 13 | 2 | Locate words, chunks and clues · Model-supported literary an | 18 % | 11 % | 9.4 | — |
 | TE05 OA 01 | 4 | Elaborar o configurar · Design of technological objects and  | 18 % | 0 % | 10.7 | — |
 | EN05 OA 12 | 5 | Communicate independently · Dialogues about ability, quantit | 18 % | 14 % | 17.1 | — |
 | EF05 OA 01 | 1 | Reconocer meta y condiciones de seguridad · Habilidades motr | 18 % | 12 % | 14.6 | — |
 | EF05 OA 01 | 3 | Ensayar con variantes accesibles · Habilidades motrices apli | 18 % | 0 % | 16.7 | — |
 | EF05 OA 08 | 1 | Reconocer meta y condiciones de seguridad · Pulso y percepci | 18 % | 33 % | 13.7 | — |
+| IN05 OA 15 | 2 | Locate words, chunks and clues · Writing for everyday commun | 18 % | 0 % | 12.7 | — |
 | LE05 OA 06 | 2 | Modelar una lectura o producción · Comprensión crítica de te | 18 % | 29 % | 16.4 | — |
 | EN05 OA 08 | 2 | Locate words, chunks and clues · Multimodal response to read | 19 % | 0 % | 14.7 | — |
+| IN05 OA 05 | 2 | Locate words, chunks and clues · Reading simple texts for co | 19 % | 0 % | 14.2 | — |
 | EN05 OA 06 | 1 | Notice purpose and context · Reading communicative functions | 19 % | 0 % | 13.2 | — |
+| IN05 OA 12 | 2 | Locate words, chunks and clues · Dialogues for everyday comm | 19 % | 12 % | 10.9 | — |
 | LE05 OA 23 | 5 | Producir una respuesta propia · Escucha literaria de obras c | 19 % | 43 % | 15.0 | — |
 | EN05 OA 05 | 4 | Interact or compose with support · Reading literary and non- | 19 % | 0 % | 13.0 | — |
 | LE05 OA 03 | 5 | Producir una respuesta propia · Repertorio literario y valor | 19 % | 0 % | 14.4 | — |
@@ -601,6 +617,12 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | EN05 OA 08 | 1 | Notice purpose and context · Multimodal response to reading | 19 % | 17 % | 13.1 | — |
 | EN05 OA 06 | 5 | Communicate independently · Reading communicative functions  | 19 % | 0 % | 14.3 | — |
 | LE05 OA 18 | 3 | Localizar y seleccionar evidencia · Revisión y edición para  | 20 % | 17 % | 13.8 | — |
+| IN05 OA 05 | 3 | Model a communicative strategy · Reading simple texts for co | 20 % | 0 % | 12.1 | — |
+| IN05 OA 12 | 3 | Model a communicative strategy · Dialogues for everyday comm | 20 % | 0 % | 8.6 | — |
+| IN05 OA 02 | 2 | Locate words, chunks and clues · Listening for topic, detail | 20 % | 0 % | 13.6 | — |
+| IN05 OA 06 | 3 | Model a communicative strategy · Reading purpose, main ideas | 20 % | 12 % | 13.6 | — |
+| IN05 OA 10 | 1 | Notice purpose and context · Sounds of English through songs | 20 % | 22 % | 13.1 | — |
+| IN05 OA 13 | 1 | Notice purpose and context · Everyday vocabulary, frequent w | 20 % | 12 % | 12.9 | — |
 | LE05 OA 05 | 5 | Producir una respuesta propia · Imágenes, figuras y forma po | 20 % | 17 % | 12.7 | — |
 | EN05 OA 02 | 3 | Model a communicative strategy · Listening for purpose, idea | 20 % | 0 % | 12.6 | — |
 | LE05 OA 05 | 6 | Revisar con retroalimentación · Imágenes, figuras y forma po | 21 % | 0 % | 14.0 | — |
@@ -608,6 +630,7 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | EF05 OA 09 | 2 | Modelar control y decisión motriz · Higiene, postura, hidrat | 21 % | 12 % | 18.7 | — |
 | LE05 OA 10 | 5 | Producir una respuesta propia · Uso autónomo y responsable d | 21 % | 33 % | 13.8 | — |
 | EN05 OA 14 | 4 | Interact or compose with support · Writing for the functions | 21 % | 0 % | 19.2 | — |
+| IN05 OA 14 | 2 | Locate words, chunks and clues · Model-supported literary an | 21 % | 11 % | 13.7 | — |
 | MA05 OA 18 | 1 | Representar y precisar el sentido · Congruencia mediante tra | 21 % | 20 % | 14.4 | — |
 | MU05 OA 01 | 1 | Escuchar antes de nombrar · Musical language and expressive  | 21 % | 14 % | 14.8 | — |
 | MU05 OA 05 | 2 | Reconocer y representar un rasgo audible · Improvisation and | 21 % | 12 % | 16.6 | — |
@@ -620,7 +643,9 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | LE05 OA 18 | 4 | Comparar interpretaciones o decisiones · Revisión y edición  | 22 % | 0 % | 9.6 | — |
 | EN05 OA 07 | 2 | Locate words, chunks and clues · Purposeful reading strategi | 22 % | 14 % | 11.1 | — |
 | EN05 OA 11 | 2 | Locate words, chunks and clues · Vocabulary for the function | 22 % | 14 % | 15.6 | — |
+| IN05 OA 06 | 2 | Locate words, chunks and clues · Reading purpose, main ideas | 22 % | 22 % | 15.8 | — |
 | LE05 OA 18 | 1 | Reconocer propósito y desafío · Revisión y edición para comu | 22 % | 33 % | 13.8 | — |
+| IN05 OA 12 | 4 | Interact or compose with support · Dialogues for everyday co | 23 % | 0 % | 9.3 | — |
 | AR05 OA 03 | 5 | Interpretar y fundamentar · Dominio de materiales, herramien | 23 % | 43 % | 14.4 | — |
 | MU05 OA 03 | 3 | Interpretar o crear con un criterio · Abundant listening acr | 23 % | 22 % | 18.3 | — |
 | EN05 OA 05 | 2 | Locate words, chunks and clues · Reading literary and non-li | 23 % | 0 % | 12.1 | — |
@@ -633,11 +658,17 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | EN05 OA 08 | 5 | Communicate independently · Multimodal response to reading | 23 % | 20 % | 9.8 | — |
 | EN05 OA 03 | 2 | Locate words, chunks and clues · Strategies for audiovisual  | 24 % | 14 % | 13.0 | — |
 | EN05 OA 11 | 3 | Model a communicative strategy · Vocabulary for the function | 24 % | 0 % | 17.7 | — |
+| IN05 OA 09 | 3 | Model a communicative strategy · Before, during and after re | 24 % | 29 % | 14.8 | — |
 | LE05 OA 13 | 3 | Localizar y seleccionar evidencia · Escritura frecuente con  | 24 % | 17 % | 16.1 | — |
 | EN05 OA 07 | 3 | Model a communicative strategy · Purposeful reading strategi | 24 % | 0 % | 13.2 | — |
+| IN05 OA 02 | 3 | Model a communicative strategy · Listening for topic, detail | 24 % | 0 % | 15.2 | — |
+| IN05 OA 02 | 4 | Interact or compose with support · Listening for topic, deta | 24 % | 12 % | 17.0 | — |
+| IN05 OA 03 | 3 | Model a communicative strategy · Prediction and contextual c | 24 % | 12 % | 17.4 | — |
 | TE05 OA 02 | 2 | Representar una solución · Planning with resources, safety a | 24 % | 0 % | 13.9 | — |
+| IN05 OA 01 | 5 | Communicate independently · Listening for explicit meaning i | 24 % | 29 % | 13.6 | — |
 | OR05 OA 09 | 1 | Examinar un caso ficticio protegido · Perseverance, honest s | 24 % | 12 % | 11.1 | — |
 | EN05 OA 15 | 5 | Communicate independently · Writing process with digital and | 24 % | 0 % | 13.5 | — |
+| IN05 OA 07 | 2 | Locate words, chunks and clues · Reading literary sequence,  | 24 % | 11 % | 13.6 | — |
 | LE05 OA 04 | 2 | Modelar una lectura o producción · Análisis profundo de narr | 24 % | 0 % | 14.2 | — |
 | LE05 OA 04 | 3 | Localizar y seleccionar evidencia · Análisis profundo de nar | 24 % | 17 % | 14.6 | — |
 | EN05 OA 02 | 2 | Locate words, chunks and clues · Listening for purpose, idea | 24 % | 11 % | 9.7 | — |
@@ -646,6 +677,8 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | EN05 OA 04 | 3 | Model a communicative strategy · Response and connection aft | 25 % | 14 % | 12.2 | — |
 | EN05 OA 10 | 1 | Notice purpose and context · Supported oral communication | 25 % | 0 % | 15.7 | — |
 | EN05 OA 14 | 2 | Locate words, chunks and clues · Writing for the functions o | 25 % | 0 % | 13.2 | — |
+| IN05 OA 08 | 2 | Locate words, chunks and clues · Personal response and conne | 25 % | 11 % | 13.1 | — |
+| IN05 OA 12 | 5 | Communicate independently · Dialogues for everyday communica | 25 % | 20 % | 12.2 | — |
 | LC05 OA 17 | 2 | Escuchar o leer con límites declarados · Manifestaciones art | 25 % | 29 % | 17.4 | — |
 | LE05 OA 02 | 3 | Localizar y seleccionar evidencia · Estrategias conscientes  | 25 % | 17 % | 15.9 | — |
 | LE05 OA 08 | 3 | Localizar y seleccionar evidencia · Síntesis y registro de i | 25 % | 29 % | 15.6 | — |
@@ -656,8 +689,10 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | TE05 OA 01 | 6 | Mejorar y comunicar · Design of technological objects and sy | 25 % | 33 % | 12.1 | — |
 | TE05 OA 05 | 4 | Elaborar o configurar · Presentations and spreadsheets for c | 25 % | 0 % | 13.1 | — |
 | EN05 OA 05 | 3 | Model a communicative strategy · Reading literary and non-li | 26 % | 17 % | 14.9 | — |
+| IN05 OA 07 | 1 | Notice purpose and context · Reading literary sequence, sett | 26 % | 12 % | 14.8 | — |
 | LE05 OA 04 | 4 | Comparar interpretaciones o decisiones · Análisis profundo d | 26 % | 33 % | 15.6 | — |
 | LE05 OA 24 | 3 | Localizar y seleccionar evidencia · Comprensión y contraste  | 26 % | 43 % | 11.0 | — |
+| IN05 OA 06 | 4 | Interact or compose with support · Reading purpose, main ide | 26 % | 0 % | 12.5 | — |
 | EN05 OA 04 | 5 | Communicate independently · Response and connection after li | 26 % | 17 % | 13.2 | — |
 | EN05 OA 08 | 3 | Model a communicative strategy · Multimodal response to read | 26 % | 33 % | 18.1 | — |
 | EF05 OA 04 | 3 | Ensayar con variantes accesibles · Actividad física y cuidad | 26 % | 25 % | 14.2 | — |
@@ -668,7 +703,10 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | EF05 OA 03 | 2 | Modelar control y decisión motriz · Estrategias ofensivas y  | 26 % | 29 % | 18.8 | — |
 | EN05 OA 09 | 2 | Locate words, chunks and clues · English sounds through oral | 26 % | 0 % | 10.1 | — |
 | EN05 OA 02 | 1 | Notice purpose and context · Listening for purpose, ideas an | 26 % | 29 % | 14.8 | — |
+| IN05 OA 15 | 3 | Model a communicative strategy · Writing for everyday commun | 26 % | 0 % | 9.5 | — |
+| IN05 OA 16 | 4 | Interact or compose with support · Planning, drafting, revis | 26 % | 25 % | 14.4 | — |
 | EN05 OA 06 | 4 | Interact or compose with support · Reading communicative fun | 26 % | 14 % | 14.4 | — |
+| IN05 OA 04 | 2 | Locate words, chunks and clues · Personal and creative respo | 26 % | 12 % | 12.9 | — |
 | LE05 OA 01 | 3 | Localizar y seleccionar evidencia · Fluidez, precisión y pro | 26 % | 17 % | 12.8 | — |
 | LE05 OA 01 | 4 | Comparar interpretaciones o decisiones · Fluidez, precisión  | 26 % | 33 % | 14.9 | — |
 | MA05 OA 22 | 2 | Conectar dos representaciones · Áreas de triángulos, paralel | 26 % | 33 % | 13.3 | — |
@@ -678,6 +716,7 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | TE05 OA 02 | 1 | Definir necesidad, usuario y criterio · Planning with resour | 27 % | 12 % | 12.8 | — |
 | LE05 OA 18 | 5 | Producir una respuesta propia · Revisión y edición para comu | 27 % | 33 % | 10.1 | — |
 | EN05 OA 07 | 4 | Interact or compose with support · Purposeful reading strate | 27 % | 0 % | 12.6 | — |
+| IN05 OA 14 | 4 | Interact or compose with support · Model-supported literary  | 27 % | 14 % | 14.4 | — |
 | MA05 OA 01 | 3 | Elegir y justificar una estrategia · Números naturales hasta | 27 % | 33 % | 12.0 | — |
 | MA05 OA 01 | 4 | Resolver un caso con una condición nueva · Números naturales | 27 % | 33 % | 11.2 | — |
 | AR05 OA 03 | 4 | Crear una respuesta propia · Dominio de materiales, herramie | 27 % | 25 % | 15.0 | — |
@@ -687,7 +726,11 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | LE05 OA 22 | 3 | Localizar y seleccionar evidencia · Ortografía al servicio d | 27 % | 17 % | 12.6 | — |
 | LE05 OA 22 | 4 | Comparar interpretaciones o decisiones · Ortografía al servi | 27 % | 0 % | 17.2 | — |
 | EN05 OA 12 | 3 | Model a communicative strategy · Dialogues about ability, qu | 27 % | 25 % | 15.2 | — |
+| IN05 OA 05 | 1 | Notice purpose and context · Reading simple texts for commun | 27 % | 12 % | 11.5 | — |
+| IN05 OA 07 | 4 | Interact or compose with support · Reading literary sequence | 28 % | 0 % | 8.2 | — |
+| IN05 OA 02 | 1 | Notice purpose and context · Listening for topic, details an | 28 % | 25 % | 12.5 | — |
 | EN05 OA 02 | 4 | Interact or compose with support · Listening for purpose, id | 28 % | 0 % | 11.6 | — |
+| IN05 OA 15 | 1 | Notice purpose and context · Writing for everyday communicat | 28 % | 0 % | 9.9 | — |
 | EF05 OA 11 | 2 | Modelar control y decisión motriz · Calentamiento, materiale | 28 % | 12 % | 14.3 | — |
 | MA05 OA 01 | 1 | Representar y precisar el sentido · Números naturales hasta  | 28 % | 33 % | 14.1 | — |
 | OR05 OA 03 | 1 | Examinar un caso ficticio protegido · Affective and sexual d | 28 % | 25 % | 17.8 | — |
@@ -712,16 +755,22 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | LE05 OA 02 | 1 | Reconocer propósito y desafío · Estrategias conscientes de c | 30 % | 17 % | 12.9 | — |
 | EN05 OA 06 | 3 | Model a communicative strategy · Reading communicative funct | 30 % | 17 % | 15.6 | — |
 | EF05 OA 05 | 4 | Resolver una situación nueva · Danzas nacionales con context | 30 % | 29 % | 14.4 | — |
+| IN05 OA 07 | 3 | Model a communicative strategy · Reading literary sequence,  | 30 % | 12 % | 11.4 | — |
+| IN05 OA 13 | 4 | Interact or compose with support · Everyday vocabulary, freq | 30 % | 38 % | 7.6 | — |
 | MA05 OA 19 | 2 | Conectar dos representaciones · Medición de longitudes en m, | 30 % | 25 % | 12.4 | — |
 | TE05 OA 05 | 3 | Planificar recursos y seguridad · Presentations and spreadsh | 30 % | 0 % | 11.7 | — |
+| IN05 OA 15 | 4 | Interact or compose with support · Writing for everyday comm | 30 % | 0 % | 10.5 | — |
 | EF05 OA 09 | 3 | Ensayar con variantes accesibles · Higiene, postura, hidrata | 30 % | 0 % | 14.3 | — |
 | EN05 OA 05 | 1 | Notice purpose and context · Reading literary and non-litera | 30 % | 17 % | 11.6 | — |
 | EN05 OA 05 | 5 | Communicate independently · Reading literary and non-literar | 30 % | 20 % | 12.6 | — |
 | LE05 OA 10 | 3 | Localizar y seleccionar evidencia · Uso autónomo y responsab | 30 % | 33 % | 12.8 | — |
+| IN05 OA 09 | 2 | Locate words, chunks and clues · Before, during and after re | 31 % | 11 % | 12.5 | — |
 | LE05 OA 29 | 3 | Localizar y seleccionar evidencia · Vocabulario nuevo en int | 31 % | 29 % | 11.6 | — |
 | MA05 OA 04 | 2 | Conectar dos representaciones · División de tres dígitos por | 31 % | 25 % | 13.2 | — |
 | TE05 OA 06 | 3 | Planificar recursos y seguridad · Word processing for purpos | 31 % | 17 % | 13.9 | — |
 | HI05 OA 12 | 2 | Interrogar fuentes y reconocer procedencia · Riesgos natural | 31 % | 38 % | 12.4 | — |
+| IN05 OA 03 | 2 | Locate words, chunks and clues · Prediction and contextual c | 31 % | 25 % | 11.0 | — |
+| IN05 OA 03 | 4 | Interact or compose with support · Prediction and contextual | 31 % | 25 % | 12.6 | — |
 | TE05 OA 02 | 5 | Probar con evidencia · Planning with resources, safety and i | 31 % | 17 % | 11.5 | — |
 | TE05 OA 05 | 5 | Probar con evidencia · Presentations and spreadsheets for co | 31 % | 17 % | 14.2 | — |
 | LE05 OA 06 | 5 | Producir una respuesta propia · Comprensión crítica de texto | 31 % | 29 % | 12.5 | — |
@@ -732,6 +781,7 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | LE05 OA 28 | 2 | Modelar una lectura o producción · Exposición oral clara y f | 31 % | 33 % | 12.7 | — |
 | LE05 OA 05 | 2 | Modelar una lectura o producción · Imágenes, figuras y forma | 31 % | 33 % | 11.4 | — |
 | AR05 OA 04 | 2 | Explorar una variable visual · Interpretación de obras y dis | 32 % | 43 % | 13.3 | — |
+| IN05 OA 08 | 1 | Notice purpose and context · Personal response and connectio | 32 % | 12 % | 18.1 | — |
 | LE05 OA 24 | 6 | Revisar con retroalimentación · Comprensión y contraste de t | 32 % | 33 % | 12.5 | — |
 | LE05 OA 25 | 2 | Modelar una lectura o producción · Apreciación de teatro y l | 32 % | 14 % | 19.4 | — |
 | LE05 OA 25 | 3 | Localizar y seleccionar evidencia · Apreciación de teatro y  | 32 % | 29 % | 13.6 | — |
@@ -739,6 +789,8 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | MU05 OA 04 | 1 | Escuchar antes de nombrar · Singing and instrumental ensembl | 32 % | 29 % | 16.4 | — |
 | OR05 OA 09 | 2 | Distinguir hechos, emociones y límites · Perseverance, hones | 32 % | 44 % | 13.5 | — |
 | TE05 OA 07 | 2 | Representar una solución · Online communication, source safe | 32 % | 14 % | 10.9 | — |
+| IN05 OA 15 | 5 | Communicate independently · Writing for everyday communicati | 32 % | 0 % | 8.5 | — |
+| IN05 OA 16 | 5 | Communicate independently · Planning, drafting, revising and | 32 % | 43 % | 13.7 | — |
 | OR05 OA 04 | 1 | Examinar un caso ficticio protegido · Autonomous self-care,  | 32 % | 29 % | 13.8 | — |
 | EN05 OA 09 | 1 | Notice purpose and context · English sounds through oral tex | 32 % | 0 % | 14.2 | — |
 | HI05 OA 18 | 2 | Interrogar fuentes y reconocer procedencia · Proyecto escola | 32 % | 43 % | 11.5 | — |
@@ -748,6 +800,10 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | TE05 OA 04 | 2 | Representar una solución · Testing quality through technical | 32 % | 12 % | 16.2 | — |
 | TE05 OA 04 | 4 | Elaborar o configurar · Testing quality through technical an | 32 % | 12 % | 14.9 | — |
 | EF05 OA 10 | 3 | Ensayar con variantes accesibles · Responsabilidad, liderazg | 32 % | 29 % | 15.4 | — |
+| IN05 OA 02 | 5 | Communicate independently · Listening for topic, details and | 32 % | 0 % | 11.5 | — |
+| IN05 OA 03 | 1 | Notice purpose and context · Prediction and contextual clues | 32 % | 29 % | 16.8 | — |
+| IN05 OA 06 | 5 | Communicate independently · Reading purpose, main ideas and  | 32 % | 0 % | 12.0 | — |
+| IN05 OA 16 | 2 | Locate words, chunks and clues · Planning, drafting, revisin | 33 % | 11 % | 12.8 | — |
 | MU05 OA 03 | 4 | Ensayar y ajustar desde la escucha · Abundant listening acro | 33 % | 33 % | 18.8 | — |
 | EF05 OA 02 | 2 | Modelar control y decisión motriz · Tácticas para resolver p | 33 % | 38 % | 16.6 | — |
 | EF05 OA 05 | 2 | Modelar control y decisión motriz · Danzas nacionales con co | 33 % | 38 % | 14.3 | — |
@@ -755,6 +811,8 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | EF05 OA 11 | 3 | Ensayar con variantes accesibles · Calentamiento, materiales | 33 % | 29 % | 13.4 | — |
 | EN05 OA 09 | 5 | Communicate independently · English sounds through oral text | 33 % | 0 % | 14.5 | — |
 | EN05 OA 15 | 4 | Interact or compose with support · Writing process with digi | 33 % | 25 % | 13.6 | — |
+| IN05 OA 11 | 2 | Locate words, chunks and clues · Supported oral interaction  | 33 % | 43 % | 10.2 | — |
+| IN05 OA 11 | 4 | Interact or compose with support · Supported oral interactio | 33 % | 25 % | 10.2 | — |
 | LE05 OA 11 | 4 | Comparar interpretaciones o decisiones · Búsqueda y selecció | 33 % | 33 % | 11.7 | — |
 | LE05 OA 19 | 3 | Localizar y seleccionar evidencia · Vocabulario nuevo en la  | 33 % | 33 % | 10.8 | — |
 | LE05 OA 23 | 4 | Comparar interpretaciones o decisiones · Escucha literaria d | 33 % | 43 % | 11.8 | — |
@@ -767,6 +825,7 @@ A diferencia de 4.º básico, los lectores de 5.º no hallaron un desajuste que 
 | OR05 OA 08 | 5 | Practicar comunicación o solicitud de ayuda · Democratic par | 33 % | 38 % | 14.5 | — |
 | TE05 OA 02 | 3 | Planificar recursos y seguridad · Planning with resources, s | 33 % | 14 % | 10.5 | — |
 | TE05 OA 06 | 2 | Representar una solución · Word processing for purposeful do | 33 % | 20 % | 12.8 | — |
+| IN05 OA 12 | 1 | Notice purpose and context · Dialogues for everyday communic | 34 % | 29 % | 13.0 | — |
 | LE05 OA 05 | 3 | Localizar y seleccionar evidencia · Imágenes, figuras y form | 37 % | 50 % | 22.1 | — |
 | LC05 OA LS06 | 1 | Situar pueblo, territorio y fuente · Registro tecnológico co | 46 % | 62 % | 21.2 | — |
 | HI05 OA 22 | 2 | Interrogar fuentes y reconocer procedencia · Información y o | 47 % | 75 % | 12.1 | respuesta «depende» en ejercicio cerrado |
@@ -797,6 +856,7 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 | ciencias-naturales | 78 | 60 % | 9 |
 | educacion-fisica-salud | 50 | 44 % | 18 |
 | historia-geografia-ciencias-sociales | 116 | 56 % | 14 |
+| ingles | 76 | 30 % | 49 |
 | ingles-propuesta | 74 | 31 % | 49 |
 | lengua-cultura-pueblos-originarios-ancestrales | 144 | 61 % | 10 |
 | lenguaje-comunicacion | 176 | 46 % | 48 |
@@ -805,7 +865,7 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 | orientacion | 41 | 42 % | 15 |
 | tecnologia | 37 | 39 % | 12 |
 
-**Clases marcadas para lectura prioritaria (6.º básico):** 231 de 876.
+**Clases marcadas para lectura prioritaria (6.º básico):** 280 de 952.
 
 ### Segunda lectura crítica de las 876 clases
 
@@ -845,8 +905,14 @@ Como en 5.º, los títulos de clase del plan son etapas genéricas («Reconocer 
 | TE06 OA 02 | 2 | Representar una solución · Planificar la elaboración de obje | 12 % | 21 % | 15.4 | — |
 | MA06 OA 04 | 2 | Conectar representaciones y lenguaje matemático · Porcentaje | 13 % | 33 % | 16.4 | — |
 | EN06 OA 14 | 1 | Notice purpose and context · Escribir para realizar las sigu | 14 % | 29 % | 20.3 | — |
+| IN06 OA 11 | 3 | Model a communicative strategy · Expresarse oralmente, ya se | 14 % | 15 % | 9.7 | — |
+| IN06 OA 05 | 2 | Locate key words and clues · Leer y demostrar comprensión de | 15 % | 8 % | 10.7 | — |
+| IN06 OA 02 | 4 | Interact or compose with support · Identificar en los textos | 15 % | 17 % | 19.3 | — |
+| IN06 OA 05 | 5 | Communicate independently · Leer y demostrar comprensión de  | 15 % | 8 % | 12.3 | — |
 | LE06 OA 30 | 2 | Modelar una lectura o producción · Incorporar de manera pert | 15 % | 15 % | 15.0 | — |
 | MA06 OA 03 | 1 | Representar y precisar el concepto · Razones entre cantidade | 15 % | 40 % | 13.0 | — |
+| IN06 OA 01 | 2 | Locate key words and clues · Escuchar y demostrar comprensió | 15 % | 27 % | 16.1 | — |
+| IN06 OA 01 | 3 | Model a communicative strategy · Escuchar y demostrar compre | 15 % | 7 % | 15.8 | — |
 | EN06 OA 09 | 2 | Locate key words and clues · Reproducir y producir textos or | 16 % | 7 % | 15.2 | — |
 | EN06 OA 12 | 1 | Notice purpose and context · Participar en diálogos con pare | 16 % | 20 % | 12.4 | — |
 | EN06 OA 06 | 2 | Locate key words and clues · Leer y demostrar comprensión de | 16 % | 17 % | 14.0 | — |
@@ -859,30 +925,45 @@ Como en 5.º, los títulos de clase del plan son etapas genéricas («Reconocer 
 | LE06 OA 29 | 4 | Comparar interpretaciones o decisiones · Expresarse de maner | 18 % | 10 % | 17.4 | — |
 | MA06 OA 02 | 3 | Elegir, ejecutar y justificar una estrategia · Operaciones c | 18 % | 25 % | 13.5 | — |
 | MA06 OA 23 | 2 | Conectar representaciones y lenguaje matemático · Tendencia  | 18 % | 14 % | 14.9 | — |
+| IN06 OA 01 | 4 | Interact or compose with support · Escuchar y demostrar comp | 18 % | 13 % | 17.2 | — |
 | LE06 OA 31 | 3 | Seleccionar evidencia o recursos · Textos orales espontáneos | 18 % | 9 % | 14.8 | — |
 | MA06 OA 24 | 3 | Elegir, ejecutar y justificar una estrategia · Gráficos de b | 18 % | 25 % | 12.9 | — |
 | OR06 OA 03 | 5 | Practicar comunicación o ayuda · Reconocer y valorar el proc | 18 % | 10 % | 14.8 | — |
 | CN06 OA 17 | 3 | Modelar el sistema o fenómeno · Investigar experimentalmente | 19 % | 18 % | 17.2 | — |
+| IN06 OA 05 | 3 | Model a communicative strategy · Leer y demostrar comprensió | 19 % | 23 % | 7.8 | — |
 | MA06 OA 07 | 3 | Elegir, ejecutar y justificar una estrategia · Multiplicació | 19 % | 29 % | 14.0 | — |
 | EN06 OA 12 | 5 | Communicate independently · Participar en diálogos con pares | 19 % | 11 % | 21.8 | — |
 | EN06 OA 06 | 5 | Communicate independently · Leer y demostrar comprensión de  | 19 % | 9 % | 15.8 | — |
 | HI06 OA 04 | 6 | Evaluar una decisión ciudadana · Investigar sobre algunos as | 19 % | 36 % | 18.9 | — |
+| IN06 OA 05 | 1 | Notice purpose and context · Leer y demostrar comprensión de | 19 % | 17 % | 11.3 | — |
 | TE06 OA 03 | 4 | Elaborar o configurar · Elaborar un producto tecnológico par | 19 % | 9 % | 13.8 | — |
 | EF06 OA 07 | 2 | Modelar control y decisión motriz · Practicar y planificar d | 20 % | 23 % | 15.7 | — |
 | EN06 OA 04 | 3 | Model a communicative strategy · Reaccionar y demostrar inte | 20 % | 27 % | 10.7 | — |
+| IN06 OA 03 | 3 | Model a communicative strategy · Escuchar textos orales en d | 20 % | 17 % | 10.6 | — |
 | MA06 OA 03 | 3 | Elegir, ejecutar y justificar una estrategia · Razones entre | 20 % | 33 % | 19.0 | — |
 | MA06 OA 04 | 3 | Elegir, ejecutar y justificar una estrategia · Porcentajes c | 20 % | 33 % | 14.8 | — |
 | MA06 OA 14 | 1 | Representar y precisar el concepto · Teselaciones mediante t | 20 % | 20 % | 16.7 | — |
+| IN06 OA 01 | 1 | Notice purpose and context · Escuchar y demostrar comprensió | 20 % | 47 % | 13.3 | — |
 | EN06 OA 08 | 5 | Communicate independently · Reaccionar y demostrar interés p | 21 % | 21 % | 8.0 | — |
 | EN06 OA 01 | 4 | Interact or compose with support · Demostrar comprensión de  | 21 % | 23 % | 11.3 | — |
+| IN06 OA 14 | 2 | Locate key words and clues · Escribir, de acuerdo a un model | 21 % | 15 % | 10.4 | — |
 | EN06 OA 06 | 3 | Model a communicative strategy · Leer y demostrar comprensió | 21 % | 17 % | 19.5 | — |
+| IN06 OA 07 | 3 | Model a communicative strategy · Leer comprensivamente texto | 21 % | 19 % | 12.2 | — |
 | EN06 OA 10 | 2 | Locate key words and clues · Expresarse oralmente, ya sea en | 21 % | 23 % | 12.6 | — |
+| IN06 OA 02 | 2 | Locate key words and clues · Identificar en los textos escuc | 21 % | 17 % | 13.8 | — |
 | MA06 OA 04 | 4 | Resolver un caso con una condición nueva · Porcentajes como  | 21 % | 40 % | 17.6 | — |
 | MA06 OA 13 | 3 | Elegir, ejecutar y justificar una estrategia · Área en cubos | 21 % | 17 % | 21.0 | — |
 | EF06 OA 02 | 2 | Modelar control y decisión motriz · Ejecutar juegos colectiv | 22 % | 21 % | 16.4 | — |
+| IN06 OA 14 | 3 | Model a communicative strategy · Escribir, de acuerdo a un m | 22 % | 17 % | 12.6 | — |
+| IN06 OA 15 | 2 | Locate key words and clues · Escribir para realizar las sigu | 22 % | 14 % | 15.6 | — |
+| IN06 OA 10 | 1 | Notice purpose and context · Reproducir y producir textos or | 22 % | 14 % | 13.3 | — |
+| IN06 OA 10 | 3 | Model a communicative strategy · Reproducir y producir texto | 22 % | 14 % | 12.7 | — |
+| IN06 OA 10 | 4 | Interact or compose with support · Reproducir y producir tex | 22 % | 14 % | 13.9 | — |
 | MA06 OA 19 | 1 | Representar y precisar el concepto · Volumen de cubos y para | 22 % | 17 % | 14.8 | — |
 | MU06 OA 01 | 2 | Reconocer un rasgo audible · Describir la música escuchada e | 22 % | 20 % | 17.9 | — |
 | LE06 OA 22 | 5 | Producir una respuesta propia · Escribir correctamente para  | 23 % | 14 % | 16.2 | — |
+| IN06 OA 06 | 5 | Communicate independently · Leer comprensivamente textos no  | 23 % | 25 % | 11.1 | — |
+| IN06 OA 09 | 2 | Locate key words and clues · Usar las siguientes estrategias | 23 % | 8 % | 12.6 | — |
 | EN06 OA 05 | 3 | Model a communicative strategy · Leer y comprender textos li | 23 % | 33 % | 11.5 | — |
 | LE06 OA 14 | 2 | Modelar una lectura o producción · Escribir creativamente na | 23 % | 27 % | 11.5 | — |
 | MU06 OA 01 | 1 | Escuchar antes de nombrar · Describir la música escuchada e  | 23 % | 36 % | 21.4 | — |
@@ -892,29 +973,43 @@ Como en 5.º, los títulos de clase del plan son etapas genéricas («Reconocer 
 | LE06 OA 24 | 5 | Producir una respuesta propia · Textos orales (explicaciones | 23 % | 6 % | 12.8 | — |
 | EN06 OA 08 | 2 | Locate key words and clues · Reaccionar y demostrar interés  | 23 % | 33 % | 12.1 | — |
 | EN06 OA 08 | 3 | Model a communicative strategy · Reaccionar y demostrar inte | 23 % | 33 % | 12.8 | — |
+| IN06 OA 03 | 4 | Interact or compose with support · Escuchar textos orales en | 23 % | 25 % | 14.0 | — |
 | LE06 OA 22 | 4 | Comparar interpretaciones o decisiones · Escribir correctame | 23 % | 21 % | 14.9 | — |
+| IN06 OA 09 | 3 | Model a communicative strategy · Usar las siguientes estrate | 24 % | 8 % | 17.7 | — |
+| IN06 OA 09 | 5 | Communicate independently · Usar las siguientes estrategias  | 24 % | 27 % | 11.3 | — |
+| IN06 OA 10 | 5 | Communicate independently · Reproducir y producir textos ora | 24 % | 15 % | 17.0 | — |
+| IN06 OA 13 | 1 | Notice purpose and context · Demostrar conocimiento y uso de | 24 % | 29 % | 15.9 | — |
+| IN06 OA 13 | 2 | Locate key words and clues · Demostrar conocimiento y uso de | 24 % | 14 % | 13.4 | — |
 | LE06 OA 20 | 3 | Seleccionar evidencia o recursos · Ampliar su capacidad expr | 24 % | 20 % | 18.0 | — |
+| IN06 OA 07 | 2 | Locate key words and clues · Leer comprensivamente textos li | 24 % | 19 % | 7.6 | — |
 | EN06 OA 06 | 1 | Notice purpose and context · Leer y demostrar comprensión de | 24 % | 27 % | 9.7 | — |
 | LE06 OA 10 | 2 | Modelar una lectura o producción · Asistir habitualmente a l | 24 % | 29 % | 12.7 | — |
 | EF06 OA 01 | 2 | Modelar control y decisión motriz · Demostrar la aplicación  | 24 % | 33 % | 16.1 | — |
 | EN06 OA 12 | 3 | Model a communicative strategy · Participar en diálogos con  | 24 % | 20 % | 34.5 | — |
 | TE06 OA 01 | 3 | Planificar recursos y seguridad · Diseños de objetos y siste | 24 % | 36 % | 15.7 | — |
 | OR06 OA 09 | 1 | Examinar un caso ficticio protegido · Practicar en forma aut | 24 % | 25 % | 14.8 | — |
+| IN06 OA 07 | 1 | Notice purpose and context · Leer comprensivamente textos li | 24 % | 20 % | 14.6 | — |
 | EN06 OA 02 | 3 | Model a communicative strategy · Textos orales acerca de tem | 24 % | 20 % | 14.5 | — |
 | EN06 OA 02 | 1 | Notice purpose and context · Textos orales acerca de temas v | 25 % | 14 % | 14.2 | — |
+| IN06 OA 02 | 3 | Model a communicative strategy · Identificar en los textos e | 25 % | 0 % | 13.7 | — |
+| IN06 OA 05 | 4 | Interact or compose with support · Leer y demostrar comprens | 25 % | 15 % | 12.6 | — |
+| IN06 OA 06 | 3 | Model a communicative strategy · Leer comprensivamente texto | 25 % | 12 % | 13.6 | — |
 | LC06 OA LR02 | 4 | Construir una respuesta atribuida · Expresar oralmente el an | 25 % | 21 % | 16.8 | — |
 | LE06 OA 19 | 2 | Modelar una lectura o producción · Incorporar de manera pert | 25 % | 25 % | 14.4 | — |
 | LE06 OA 23 | 5 | Producir una respuesta propia · Y disfrutar versiones comple | 25 % | 36 % | 15.1 | — |
 | MA06 OA 13 | 1 | Representar y precisar el concepto · Área en cubos y paralel | 25 % | 20 % | 16.6 | — |
 | TE06 OA 03 | 2 | Representar una solución · Elaborar un producto tecnológico  | 25 % | 17 % | 14.2 | — |
+| IN06 OA 01 | 5 | Communicate independently · Escuchar y demostrar comprensión | 25 % | 21 % | 14.9 | — |
 | EN06 OA 05 | 5 | Communicate independently · Leer y comprender textos literar | 26 % | 21 % | 11.4 | — |
 | EN06 OA 15 | 4 | Interact or compose with support · Utilizar los pasos del pr | 26 % | 19 % | 11.4 | — |
 | LE06 OA 22 | 1 | Reconocer propósito y desafío · Escribir correctamente para  | 26 % | 29 % | 15.1 | — |
 | LE06 OA 22 | 2 | Modelar una lectura o producción · Escribir correctamente pa | 26 % | 21 % | 11.2 | — |
 | LE06 OA 22 | 3 | Seleccionar evidencia o recursos · Escribir correctamente pa | 26 % | 21 % | 15.6 | — |
 | EF06 OA 06 | 4 | Resolver una situación nueva · Ejecutar actividades físicas  | 26 % | 15 % | 12.5 | — |
+| IN06 OA 15 | 3 | Model a communicative strategy · Escribir para realizar las  | 26 % | 14 % | 9.1 | — |
 | LE06 OA 27 | 5 | Producir una respuesta propia · Dialogar para compartir y de | 26 % | 33 % | 17.6 | — |
 | AR06 OA 01 | 6 | Revisar sin perder autoría · Trabajos de arte y diseños a pa | 26 % | 38 % | 14.5 | — |
+| IN06 OA 07 | 4 | Interact or compose with support · Leer comprensivamente tex | 26 % | 19 % | 12.0 | — |
 | LE06 OA 01 | 3 | Seleccionar evidencia o recursos · Leer de manera fluida tex | 26 % | 29 % | 14.3 | — |
 | EN06 OA 12 | 2 | Locate key words and clues · Participar en diálogos con pare | 27 % | 0 % | 51.0 | — |
 | EN06 OA 12 | 4 | Interact or compose with support · Participar en diálogos co | 27 % | 10 % | 60.7 | — |
@@ -925,18 +1020,23 @@ Como en 5.º, los títulos de clase del plan son etapas genéricas («Reconocer 
 | MA06 OA 24 | 2 | Conectar representaciones y lenguaje matemático · Gráficos d | 27 % | 38 % | 18.0 | — |
 | MU06 OA 05 | 2 | Reconocer un rasgo audible · Improvisar y crear ideas musica | 27 % | 27 % | 18.6 | — |
 | MU06 OA 05 | 4 | Ensayar y ajustar desde la escucha · Improvisar y crear idea | 27 % | 27 % | 15.8 | — |
+| IN06 OA 12 | 2 | Locate key words and clues · Participar en diálogos con pare | 27 % | 0 % | 15.1 | — |
 | EN06 OA 07 | 4 | Interact or compose with support · Usar estrategias para apo | 28 % | 38 % | 9.9 | — |
 | LE06 OA 26 | 2 | Modelar una lectura o producción · Apreciar obras de teatro, | 28 % | 25 % | 11.9 | — |
 | LE06 OA 26 | 5 | Producir una respuesta propia · Apreciar obras de teatro, pe | 28 % | 12 % | 15.5 | — |
 | LE06 OA 29 | 2 | Modelar una lectura o producción · Expresarse de manera clar | 28 % | 9 % | 14.0 | — |
 | TE06 OA 05 | 5 | Probar con evidencia · Usar software para organizar y comuni | 28 % | 9 % | 13.2 | — |
 | HI06 OA 23 | 2 | Interrogar fuentes y procedencia · Participar, mediante acci | 28 % | 31 % | 10.8 | — |
+| IN06 OA 10 | 2 | Locate key words and clues · Reproducir y producir textos or | 28 % | 21 % | 13.8 | — |
 | MA06 OA 09 | 1 | Representar y precisar el concepto · Relaciones en tablas | 28 % | 40 % | 17.7 | — |
 | LE06 OA 06 | 2 | Modelar una lectura o producción · Leer independientemente y | 28 % | 47 % | 15.6 | — |
 | EF06 OA 01 | 4 | Resolver una situación nueva · Demostrar la aplicación de la | 28 % | 8 % | 18.7 | — |
 | AR06 OA 05 | 4 | Crear una respuesta propia · Evaluar críticamente trabajos d | 29 % | 20 % | 18.0 | — |
 | EN06 OA 14 | 5 | Communicate independently · Escribir para realizar las sigui | 29 % | 33 % | 15.6 | — |
 | HI06 OA 10 | 2 | Interrogar fuentes y procedencia · Identificar elementos con | 29 % | 29 % | 12.0 | — |
+| IN06 OA 04 | 2 | Locate key words and clues · Reaccionar a los textos escucha | 29 % | 31 % | 11.2 | — |
+| IN06 OA 11 | 1 | Notice purpose and context · Expresarse oralmente, ya sea en | 29 % | 31 % | 10.3 | — |
+| IN06 OA 11 | 2 | Locate key words and clues · Expresarse oralmente, ya sea en | 29 % | 31 % | 14.3 | — |
 | LE06 OA 06 | 4 | Comparar interpretaciones o decisiones · Leer independientem | 29 % | 47 % | 16.5 | — |
 | LE06 OA 24 | 6 | Revisar para una audiencia · Textos orales (explicaciones, i | 29 % | 13 % | 13.8 | — |
 | LE06 OA 26 | 3 | Seleccionar evidencia o recursos · Apreciar obras de teatro, | 29 % | 25 % | 14.1 | — |
@@ -944,6 +1044,7 @@ Como en 5.º, los títulos de clase del plan son etapas genéricas («Reconocer 
 | MA06 OA 22 | 2 | Conectar representaciones y lenguaje matemático · Comparació | 29 % | 14 % | 19.0 | — |
 | OR06 OA 04 | 1 | Examinar un caso ficticio protegido · Practicar en forma aut | 29 % | 14 % | 14.4 | — |
 | OR06 OA 06 | 5 | Practicar comunicación o ayuda · Manifestar actitudes de sol | 29 % | 44 % | 19.1 | — |
+| IN06 OA 12 | 4 | Interact or compose with support · Participar en diálogos co | 29 % | 0 % | 11.5 | — |
 | EF06 OA 11 | 3 | Ensayar con variantes accesibles · Practicar actividades fís | 29 % | 36 % | 17.3 | — |
 | EN06 OA 05 | 4 | Interact or compose with support · Leer y comprender textos  | 29 % | 40 % | 12.2 | — |
 | EN06 OA 13 | 2 | Locate key words and clues · Escribir de acuerdo a un modelo | 29 % | 36 % | 9.9 | — |
@@ -954,6 +1055,7 @@ Como en 5.º, los títulos de clase del plan son etapas genéricas («Reconocer 
 | LE06 OA 12 | 2 | Modelar una lectura o producción · Aplicar estrategias para  | 29 % | 33 % | 15.4 | — |
 | MA06 OA 01 | 1 | Representar y precisar el concepto · Factores, múltiplos y n | 29 % | 43 % | 15.9 | — |
 | MA06 OA 09 | 4 | Resolver un caso con una condición nueva · Relaciones en tab | 29 % | 40 % | 15.8 | — |
+| IN06 OA 12 | 5 | Communicate independently · Participar en diálogos con pares | 30 % | 0 % | 11.9 | — |
 | EN06 OA 15 | 3 | Model a communicative strategy · Utilizar los pasos del proc | 30 % | 19 % | 10.4 | — |
 | LC06 OA LS01 | 4 | Construir una respuesta atribuida · Disfrutar y comprender d | 30 % | 21 % | 13.4 | — |
 | MU06 OA 03 | 1 | Escuchar antes de nombrar · Escuchar música en forma abundan | 30 % | 20 % | 21.8 | — |
@@ -970,6 +1072,8 @@ Como en 5.º, los títulos de clase del plan son etapas genéricas («Reconocer 
 | TE06 OA 04 | 3 | Planificar recursos y seguridad · Probar y evaluar la calida | 30 % | 30 % | 19.6 | — |
 | LE06 OA 24 | 3 | Seleccionar evidencia o recursos · Textos orales (explicacio | 30 % | 12 % | 12.6 | — |
 | EN06 OA 03 | 4 | Interact or compose with support · Escuchar textos orales y  | 30 % | 18 % | 12.5 | — |
+| IN06 OA 15 | 1 | Notice purpose and context · Escribir para realizar las sigu | 30 % | 14 % | 16.0 | — |
+| IN06 OA 15 | 4 | Interact or compose with support · Escribir para realizar la | 30 % | 14 % | 16.1 | — |
 | LE06 OA 27 | 2 | Modelar una lectura o producción · Dialogar para compartir y | 30 % | 33 % | 15.6 | — |
 | LE06 OA 04 | 5 | Producir una respuesta propia · Aspectos relevantes de las n | 31 % | 22 % | 14.9 | — |
 | MA06 OA 22 | 4 | Resolver un caso con una condición nueva · Comparación de di | 31 % | 33 % | 18.4 | — |
@@ -985,6 +1089,7 @@ Como en 5.º, los títulos de clase del plan son etapas genéricas («Reconocer 
 | LE06 OA 13 | 2 | Modelar una lectura o producción · Escribir frecuentemente,  | 31 % | 36 % | 12.6 | — |
 | MA06 OA 02 | 1 | Representar y precisar el concepto · Operaciones combinadas  | 31 % | 43 % | 15.2 | — |
 | MA06 OA 08 | 1 | Representar y precisar el concepto · Problemas con fraccione | 31 % | 33 % | 10.9 | — |
+| IN06 OA 09 | 4 | Interact or compose with support · Usar las siguientes estra | 31 % | 42 % | 15.0 | — |
 | AR06 OA 04 | 2 | Explorar una variable visual · E interpretar obras de arte y | 32 % | 42 % | 14.4 | — |
 | EF06 OA 04 | 4 | Resolver una situación nueva · Planificar y ejecutar activid | 32 % | 33 % | 18.4 | — |
 | EN06 OA 09 | 4 | Interact or compose with support · Reproducir y producir tex | 32 % | 27 % | 11.9 | — |
@@ -1004,9 +1109,12 @@ Como en 5.º, los títulos de clase del plan son etapas genéricas («Reconocer 
 | EF06 OA 09 | 3 | Ensayar con variantes accesibles · Practicar actividades fís | 32 % | 23 % | 21.4 | — |
 | LE06 OA 04 | 4 | Comparar interpretaciones o decisiones · Aspectos relevantes | 32 % | 44 % | 17.1 | — |
 | EN06 OA 07 | 5 | Communicate independently · Usar estrategias para apoyar la  | 32 % | 43 % | 10.5 | — |
+| IN06 OA 12 | 3 | Model a communicative strategy · Participar en diálogos con  | 32 % | 10 % | 8.9 | — |
 | EN06 OA 03 | 3 | Model a communicative strategy · Escuchar textos orales y ap | 32 % | 27 % | 15.6 | — |
 | HI06 OA 02 | 2 | Interrogar fuentes y procedencia · El desarrollo del proceso | 32 % | 25 % | 14.0 | — |
 | OR06 OA 09 | 2 | Distinguir hechos, emociones y límites · Practicar en forma  | 32 % | 31 % | 13.1 | — |
+| IN06 OA 16 | 2 | Locate key words and clues · Utilizar los pasos del proceso  | 33 % | 15 % | 13.5 | — |
+| IN06 OA 16 | 3 | Model a communicative strategy · Utilizar los pasos del proc | 33 % | 23 % | 12.4 | — |
 | LE06 OA 24 | 2 | Modelar una lectura o producción · Textos orales (explicacio | 33 % | 25 % | 12.5 | — |
 | MU06 OA 03 | 5 | Comunicar una decisión musical · Escuchar música en forma ab | 33 % | 30 % | 18.5 | — |
 | LE06 OA 04 | 1 | Reconocer propósito y desafío · Aspectos relevantes de las n | 33 % | 33 % | 13.4 | — |
@@ -1022,6 +1130,7 @@ Como en 5.º, los títulos de clase del plan son etapas genéricas («Reconocer 
 | HI06 OA 04 | 2 | Interrogar fuentes y procedencia · Investigar sobre algunos  | 33 % | 45 % | 16.6 | — |
 | HI06 OA 06 | 2 | Interrogar fuentes y procedencia · Caracterizar los principa | 33 % | 38 % | 15.8 | — |
 | HI06 OA 07 | 4 | Comparar perspectivas o territorios · Y dar ejemplos de la p | 33 % | 17 % | 16.2 | — |
+| IN06 OA 06 | 4 | Interact or compose with support · Leer comprensivamente tex | 33 % | 18 % | 12.4 | — |
 | LC06 OA LR01 | 3 | Reconocer relaciones culturales · Disfrutar y comprender dif | 33 % | 23 % | 16.2 | — |
 | LC06 OA LS02 | 2 | Escuchar o leer con límites declarados · Describir oralmente | 33 % | 43 % | 13.9 | — |
 | LE06 OA 04 | 6 | Revisar para una audiencia · Aspectos relevantes de las narr | 33 % | 38 % | 18.5 | — |

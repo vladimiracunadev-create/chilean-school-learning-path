@@ -4,7 +4,7 @@ Este panel cuenta únicamente clases que publican un **cuaderno del estudiante**
 
 Se informa por separado la **validación automática** (estructura, cantidad, verificación aritmética de las respuestas calculables, ejercicios repetidos y plantillas dominantes) y la **revisión profesional**. Ninguna clase de este panel tiene revisión disciplinar humana documentada: el estado de revisión es *pendiente*.
 
-**Resumen:** 17091 de 17.327 clases desarrolladas tienen cuaderno del estudiante (98,6 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
+**Resumen:** 17243 de 17.327 clases desarrolladas tienen cuaderno del estudiante (99,5 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
 
 ## Cobertura por nivel
 
@@ -16,8 +16,8 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | 2.º básico | 721 | 721 | 0 | completo | 351 | 12.257 | 1.443 | pendiente |
 | 3.º básico | 757 | 757 | 0 | completo | 379 | 12.859 | 1.515 | pendiente |
 | 4.º básico | 811 | 811 | 0 | completo | 384 | 13.787 | 1.623 | pendiente |
-| 5.º básico | 920 | 844 | 76 | en curso | 420 | 14.349 | 1.688 | pendiente |
-| 6.º básico | 952 | 876 | 76 | en curso | 422 | 14.939 | 1.753 | pendiente |
+| 5.º básico | 920 | 920 | 0 | completo | 420 | 15.641 | 1.840 | pendiente |
+| 6.º básico | 952 | 952 | 0 | completo | 422 | 16.231 | 1.905 | pendiente |
 | 7.º básico | 760 | 719 | 41 | en curso | 515 | 12.250 | 1.438 | pendiente |
 | 8.º básico | 771 | 728 | 43 | en curso | 430 | 12.404 | 1.456 | pendiente |
 | 1.º medio | 753 | 753 | 0 | completo | 456 | 12.857 | 1.506 | pendiente |
@@ -1763,6 +1763,38 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | Idiomas 8.º básico | frances | IDI-FRA-8B-OAM-13 | 8 | 8 | 136 | 16 |
 | Idiomas 8.º básico | frances | IDI-FRA-8B-OAM-14 | 8 | 8 | 136 | 16 |
 | Idiomas 8.º básico | frances | IDI-FRA-8B-OAM-15 | 8 | 8 | 136 | 16 |
+| 5.º básico | ingles | IN05 OA 01 | 5 | 5 | 85 | 10 |
+| 5.º básico | ingles | IN05 OA 02 | 5 | 5 | 85 | 10 |
+| 5.º básico | ingles | IN05 OA 03 | 5 | 5 | 85 | 10 |
+| 5.º básico | ingles | IN05 OA 04 | 4 | 4 | 68 | 8 |
+| 5.º básico | ingles | IN05 OA 05 | 5 | 5 | 85 | 10 |
+| 5.º básico | ingles | IN05 OA 06 | 5 | 5 | 85 | 10 |
+| 5.º básico | ingles | IN05 OA 07 | 5 | 5 | 85 | 10 |
+| 5.º básico | ingles | IN05 OA 08 | 4 | 4 | 68 | 8 |
+| 5.º básico | ingles | IN05 OA 09 | 5 | 5 | 85 | 10 |
+| 5.º básico | ingles | IN05 OA 10 | 5 | 5 | 85 | 10 |
+| 5.º básico | ingles | IN05 OA 11 | 4 | 4 | 68 | 8 |
+| 5.º básico | ingles | IN05 OA 12 | 5 | 5 | 85 | 10 |
+| 5.º básico | ingles | IN05 OA 13 | 4 | 4 | 68 | 8 |
+| 5.º básico | ingles | IN05 OA 14 | 5 | 5 | 85 | 10 |
+| 5.º básico | ingles | IN05 OA 15 | 5 | 5 | 85 | 10 |
+| 5.º básico | ingles | IN05 OA 16 | 5 | 5 | 85 | 10 |
+| 6.º básico | ingles | IN06 OA 01 | 5 | 5 | 85 | 10 |
+| 6.º básico | ingles | IN06 OA 02 | 5 | 5 | 85 | 10 |
+| 6.º básico | ingles | IN06 OA 03 | 5 | 5 | 85 | 10 |
+| 6.º básico | ingles | IN06 OA 04 | 4 | 4 | 68 | 8 |
+| 6.º básico | ingles | IN06 OA 05 | 5 | 5 | 85 | 10 |
+| 6.º básico | ingles | IN06 OA 06 | 5 | 5 | 85 | 10 |
+| 6.º básico | ingles | IN06 OA 07 | 5 | 5 | 85 | 10 |
+| 6.º básico | ingles | IN06 OA 08 | 4 | 4 | 68 | 8 |
+| 6.º básico | ingles | IN06 OA 09 | 5 | 5 | 85 | 10 |
+| 6.º básico | ingles | IN06 OA 10 | 5 | 5 | 85 | 10 |
+| 6.º básico | ingles | IN06 OA 11 | 4 | 4 | 68 | 8 |
+| 6.º básico | ingles | IN06 OA 12 | 5 | 5 | 85 | 10 |
+| 6.º básico | ingles | IN06 OA 13 | 4 | 4 | 68 | 8 |
+| 6.º básico | ingles | IN06 OA 14 | 4 | 4 | 68 | 8 |
+| 6.º básico | ingles | IN06 OA 15 | 5 | 5 | 85 | 10 |
+| 6.º básico | ingles | IN06 OA 16 | 6 | 6 | 102 | 12 |
 | 7.º básico | ingles | IN07 OA 01 | 5 | 5 | 85 | 10 |
 | 7.º básico | ingles | IN07 OA 02 | 5 | 5 | 85 | 10 |
 | 7.º básico | ingles | IN07 OA 03 | 5 | 5 | 85 | 10 |

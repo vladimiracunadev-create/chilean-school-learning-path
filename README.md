@@ -187,7 +187,7 @@ El registro curricular fue comprobado el **2026-09-24** y conserva 595 enlaces d
 
 **Límites que valen para todo:** material escrito y leído por IA, **sin revisión humana** ni de autoridades religiosas o hablantes; la vigencia de los programas de Francés (2002) no está comprobada y las pronunciaciones de los diccionarios de consulta no se cotejaron.
 
-**Pendiente:** 236 clases desarrolladas todavía **sin cuaderno del estudiante** (Inglés de 5.º y 6.º básico, 152; Lengua Indígena de 7.º y 8.º, 84), según la [cobertura de cuadernos](docs/COBERTURA_ESTUDIANTE.md); la navegación «una clase por vez» está en Religión y Francés, no en el resto de las asignaturas; Historia de Básica Nivel 3, Educación Ciudadana e Inglés de EPJA y la formación en oficios no tienen programa encontrado; colla y diaguita no tienen diccionario.
+**Pendiente:** 84 clases desarrolladas todavía **sin cuaderno del estudiante** (Lengua Indígena de 7.º y 8.º básico, 84), según la [cobertura de cuadernos](docs/COBERTURA_ESTUDIANTE.md); la navegación «una clase por vez» está en Religión y Francés, no en el resto de las asignaturas; Historia de Básica Nivel 3, Educación Ciudadana e Inglés de EPJA y la formación en oficios no tienen programa encontrado; colla y diaguita no tienen diccionario.
 <!-- /HOY -->
 
 ### Estado actual por nivel

@@ -18,8 +18,8 @@ Las columnas de plantillas consideran sólo las clases **sin** cuaderno; una pla
 | 2.º básico | 721 | 721 | 0 | 0 |
 | 3.º básico | 757 | 757 | 0 | 0 |
 | 4.º básico | 811 | 811 | 0 | 0 |
-| 5.º básico | 920 | 844 | 76 | 1 |
-| 6.º básico | 952 | 876 | 76 | 1 |
+| 5.º básico | 920 | 920 | 0 | 0 |
+| 6.º básico | 952 | 952 | 0 | 0 |
 | 7.º básico | 760 | 719 | 1 | 41 |
 | 8.º básico | 771 | 728 | 1 | 43 |
 | 1.º medio | 753 | 753 | 0 | 0 |
@@ -27,7 +27,7 @@ Las columnas de plantillas consideran sólo las clases **sin** cuaderno; una pla
 | 3.º medio | 495 | 495 | 0 | 0 |
 | 4.º medio | 466 | 466 | 0 | 0 |
 
-**Total:** 17327 clases con consigna exacta; 17091 con cuaderno del estudiante.
+**Total:** 17327 clases con consigna exacta; 17243 con cuaderno del estudiante.
 
 ## Qué se corrige y en qué orden
 
