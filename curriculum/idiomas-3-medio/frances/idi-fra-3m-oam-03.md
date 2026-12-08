@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20588) · [Clase 2](#cl-20589) · [Clase 3](#cl-20590) · [Clase 4](#cl-20591) · [Clase 5](#cl-20592) · [Clase 6](#cl-20593) · [Clase 7](#cl-20594) · [Clase 8](#cl-20595)
+**Clases de este OA:** [Clase 1](#cl-20876) · [Clase 2](#cl-20877) · [Clase 3](#cl-20878) · [Clase 4](#cl-20879) · [Clase 5](#cl-20880) · [Clase 6](#cl-20881) · [Clase 7](#cl-20882) · [Clase 8](#cl-20883)
 
-### Clase 1 de 8: Anatomía de una carta comercial {#cl-20588}
+### Clase 1 de 8: Anatomía de una carta comercial {#cl-20876}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ubicar membrete, referencia, objeto, saludo y despedida en una carta inventada. Pertenece al módulo «Dominar el código epistolar» de la unidad «Écrire et réagir», donde se aprende a identificar y emplear las fórmulas de la carta formal y reportar en pasado lo que se dijo o escribió.
@@ -295,9 +295,9 @@ Respuesta: Nous avons le regret de vous informer.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-3m-oam-02.md#cl-20587) · [Clase siguiente →](#cl-20589)
+[← Última clase del OA anterior](idi-fra-3m-oam-02.md#cl-20875) · [Clase siguiente →](#cl-20877)
 
-### Clase 2 de 8: Hilo de correspondencia sobre una reserva {#cl-20589}
+### Clase 2 de 8: Hilo de correspondencia sobre una reserva {#cl-20877}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ordenar cartas y respuestas según la cronología de los hechos. Pertenece al módulo «Dominar el código epistolar» de la unidad «Écrire et réagir», donde se aprende a identificar y emplear las fórmulas de la carta formal y reportar en pasado lo que se dijo o escribió.
@@ -526,9 +526,9 @@ Respuesta: Aún no.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20588) · [Clase siguiente →](#cl-20590)
+[← Clase anterior](#cl-20876) · [Clase siguiente →](#cl-20878)
 
-### Clase 3 de 8: Recado de un jefe a su practicante {#cl-20590}
+### Clase 3 de 8: Recado de un jefe a su practicante {#cl-20878}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: captar lo que se debe escribir y en qué tono. Pertenece al módulo «Dominar el código epistolar» de la unidad «Écrire et réagir», donde se aprende a identificar y emplear las fórmulas de la carta formal y reportar en pasado lo que se dijo o escribió.
@@ -755,9 +755,9 @@ Respuesta: Nous vous précisons que le prix restera inchangé jusqu’à la fin 
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20589) · [Clase siguiente →](#cl-20591)
+[← Clase anterior](#cl-20877) · [Clase siguiente →](#cl-20879)
 
-### Clase 4 de 8: Dijo que enviaría el formulario {#cl-20591}
+### Clase 4 de 8: Dijo que enviaría el formulario {#cl-20879}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: pasar un mensaje oral a un informe en discurso indirecto en pasado. Pertenece al módulo «Dominar el código epistolar» de la unidad «Écrire et réagir», donde se aprende a identificar y emplear las fórmulas de la carta formal y reportar en pasado lo que se dijo o escribió.
@@ -990,9 +990,9 @@ Respuesta: Elle a demandé à Samir d’appeler le traiteur.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20590) · [Clase siguiente →](#cl-20592)
+[← Clase anterior](#cl-20878) · [Clase siguiente →](#cl-20880)
 
-### Clase 5 de 8: Fórmulas de entrada y de cierre según el destinatario {#cl-20592}
+### Clase 5 de 8: Fórmulas de entrada y de cierre según el destinatario {#cl-20880}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: elegir la fórmula adecuada a una institución, una empresa o un particular. Pertenece al módulo «Dominar el código epistolar» de la unidad «Écrire et réagir», donde se aprende a identificar y emplear las fórmulas de la carta formal y reportar en pasado lo que se dijo o escribió.
@@ -1239,9 +1239,9 @@ Respuesta: Mejor: «Dans l’attente de votre réponse, je vous prie d’agréer
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20591) · [Clase siguiente →](#cl-20593)
+[← Clase anterior](#cl-20879) · [Clase siguiente →](#cl-20881)
 
-### Clase 6 de 8: Borrador con tropiezos {#cl-20593}
+### Clase 6 de 8: Borrador con tropiezos {#cl-20881}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: detectar en una carta mal escrita las faltas de registro, orden y coherencia y elegir la corrección. Pertenece al módulo «Dominar el código epistolar» de la unidad «Écrire et réagir», donde se aprende a identificar y emplear las fórmulas de la carta formal y reportar en pasado lo que se dijo o escribió.
@@ -1488,9 +1488,9 @@ Respuesta: Unificar el mes antes de enviar.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20592) · [Clase siguiente →](#cl-20594)
+[← Clase anterior](#cl-20880) · [Clase siguiente →](#cl-20882)
 
-### Clase 7 de 8: Informar lo que respondió la oficina {#cl-20594}
+### Clase 7 de 8: Informar lo que respondió la oficina {#cl-20882}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: relatar oralmente el contenido de una respuesta escrita. Pertenece al módulo «Dominar el código epistolar» de la unidad «Écrire et réagir», donde se aprende a identificar y emplear las fórmulas de la carta formal y reportar en pasado lo que se dijo o escribió.
@@ -1737,9 +1737,9 @@ Respuesta: Malheureusement, ils ont dit qu’ils ne pourraient pas nous en prêt
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20593) · [Clase siguiente →](#cl-20595)
+[← Clase anterior](#cl-20881) · [Clase siguiente →](#cl-20883)
 
-### Clase 8 de 8: Carta para entregar datos de una actividad {#cl-20595}
+### Clase 8 de 8: Carta para entregar datos de una actividad {#cl-20883}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar una respuesta formal con informaciones precisas y fórmulas completas. Pertenece al módulo «Dominar el código epistolar» de la unidad «Écrire et réagir», donde se aprende a identificar y emplear las fórmulas de la carta formal y reportar en pasado lo que se dijo o escribió.
@@ -1982,7 +1982,7 @@ Respuesta: Soixante personnes peuvent être accueillies.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20594) · [Primera clase del OA siguiente →](idi-fra-3m-oam-04.md#cl-20596)
+[← Clase anterior](#cl-20882) · [Primera clase del OA siguiente →](idi-fra-3m-oam-04.md#cl-20884)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20716) · [Clase 2](#cl-20717) · [Clase 3](#cl-20718) · [Clase 4](#cl-20719) · [Clase 5](#cl-20720) · [Clase 6](#cl-20721) · [Clase 7](#cl-20722) · [Clase 8](#cl-20723)
+**Clases de este OA:** [Clase 1](#cl-21004) · [Clase 2](#cl-21005) · [Clase 3](#cl-21006) · [Clase 4](#cl-21007) · [Clase 5](#cl-21008) · [Clase 6](#cl-21009) · [Clase 7](#cl-21010) · [Clase 8](#cl-21011)
 
-### Clase 1 de 8: Escucho ánimos antes de una competencia {#cl-20716}
+### Clase 1 de 8: Escucho ánimos antes de una competencia {#cl-21004}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar a quién se anima y qué se le augura. Pertenece al módulo «Alentar y prometer» de la unidad «S’informer et décider», donde se aprende a dar ánimo y felicitar, hacer y pedir promesas, y comprometerse con un plazo.
@@ -301,9 +301,9 @@ Respuesta: Se augura que estará en forma.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-4m-oam-03.md#cl-20715) · [Clase siguiente →](#cl-20717)
+[← Última clase del OA anterior](idi-fra-4m-oam-03.md#cl-21003) · [Clase siguiente →](#cl-21005)
 
-### Clase 2 de 8: Doy ánimo a quien quiere rendirse {#cl-20717}
+### Clase 2 de 8: Doy ánimo a quien quiere rendirse {#cl-21005}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: alentar con razones y felicitar los avances. Pertenece al módulo «Alentar y prometer» de la unidad «S’informer et décider», donde se aprende a dar ánimo y felicitar, hacer y pedir promesas, y comprometerse con un plazo.
@@ -544,9 +544,9 @@ Respuesta: Quand tu auras fini, tu te reposeras.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20716) · [Clase siguiente →](#cl-20718)
+[← Clase anterior](#cl-21004) · [Clase siguiente →](#cl-21006)
 
-### Clase 3 de 8: Leo el compromiso de un equipo escolar {#cl-20718}
+### Clase 3 de 8: Leo el compromiso de un equipo escolar {#cl-21006}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: localizar quién promete qué y para cuándo. Pertenece al módulo «Alentar y prometer» de la unidad «S’informer et décider», donde se aprende a dar ánimo y felicitar, hacer y pedir promesas, y comprometerse con un plazo.
@@ -813,9 +813,9 @@ Respuesta: Primero lee, después corrige.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20717) · [Clase siguiente →](#cl-20719)
+[← Clase anterior](#cl-21005) · [Clase siguiente →](#cl-21007)
 
-### Clase 4 de 8: Escribo promesas con futuro anterior {#cl-20719}
+### Clase 4 de 8: Escribo promesas con futuro anterior {#cl-21007}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: ordenar dos acciones futuras con quand y dès que. Pertenece al módulo «Alentar y prometer» de la unidad «S’informer et décider», donde se aprende a dar ánimo y felicitar, hacer y pedir promesas, y comprometerse con un plazo.
@@ -1052,9 +1052,9 @@ Respuesta: Quand je serai arrivée, je me reposerai.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20718) · [Clase siguiente →](#cl-20720)
+[← Clase anterior](#cl-21006) · [Clase siguiente →](#cl-21008)
 
-### Clase 5 de 8: Escribo una tarjeta de aliento y felicitación {#cl-20720}
+### Clase 5 de 8: Escribo una tarjeta de aliento y felicitación {#cl-21008}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: felicitar un logro y animar ante el siguiente en unas 80 palabras. Pertenece al módulo «Alentar y prometer» de la unidad «S’informer et décider», donde se aprende a dar ánimo y felicitar, hacer y pedir promesas, y comprometerse con un plazo.
@@ -1297,9 +1297,9 @@ Respuesta: Bravo pour votre travail, vous pouvez être fier.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20719) · [Clase siguiente →](#cl-20721)
+[← Clase anterior](#cl-21007) · [Clase siguiente →](#cl-21009)
 
-### Clase 6 de 8: Escucho promesas de candidatos al centro de alumnos {#cl-20721}
+### Clase 6 de 8: Escucho promesas de candidatos al centro de alumnos {#cl-21009}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: separar compromisos concretos de frases vagas. Pertenece al módulo «Alentar y prometer» de la unidad «S’informer et décider», donde se aprende a dar ánimo y felicitar, hacer y pedir promesas, y comprometerse con un plazo.
@@ -1548,9 +1548,9 @@ Respuesta: Es concreta.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20720) · [Clase siguiente →](#cl-20722)
+[← Clase anterior](#cl-21008) · [Clase siguiente →](#cl-21010)
 
-### Clase 7 de 8: Leo cartas a uno mismo para dentro de diez años {#cl-20722}
+### Clase 7 de 8: Leo cartas a uno mismo para dentro de diez años {#cl-21010}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: distinguir deseos, promesas y planes en unas 260 palabras. Pertenece al módulo «Alentar y prometer» de la unidad «S’informer et décider», donde se aprende a dar ánimo y felicitar, hacer y pedir promesas, y comprometerse con un plazo.
@@ -1819,9 +1819,9 @@ Respuesta: Es un plan.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20721) · [Clase siguiente →](#cl-20723)
+[← Clase anterior](#cl-21009) · [Clase siguiente →](#cl-21011)
 
-### Clase 8 de 8: Escribo un pacto de estudio con plazos {#cl-20723}
+### Clase 8 de 8: Escribo un pacto de estudio con plazos {#cl-21011}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: pedir y formular compromisos con promettre de y s’engager à. Pertenece al módulo «Alentar y prometer» de la unidad «S’informer et décider», donde se aprende a dar ánimo y felicitar, hacer y pedir promesas, y comprometerse con un plazo.
@@ -2062,7 +2062,7 @@ Respuesta: Je m’engage à l’envoyer lundi.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20722) · [Primera clase del OA siguiente →](idi-fra-4m-oam-05.md#cl-20724)
+[← Clase anterior](#cl-21010) · [Primera clase del OA siguiente →](idi-fra-4m-oam-05.md#cl-21012)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

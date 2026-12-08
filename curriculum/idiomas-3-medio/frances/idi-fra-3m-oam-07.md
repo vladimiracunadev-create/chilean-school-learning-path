@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20620) · [Clase 2](#cl-20621) · [Clase 3](#cl-20622) · [Clase 4](#cl-20623) · [Clase 5](#cl-20624) · [Clase 6](#cl-20625) · [Clase 7](#cl-20626) · [Clase 8](#cl-20627)
+**Clases de este OA:** [Clase 1](#cl-20908) · [Clase 2](#cl-20909) · [Clase 3](#cl-20910) · [Clase 4](#cl-20911) · [Clase 5](#cl-20912) · [Clase 6](#cl-20913) · [Clase 7](#cl-20914) · [Clase 8](#cl-20915)
 
-### Clase 1 de 8: Cuaderno de sugerencias de una biblioteca inventada {#cl-20620}
+### Clase 1 de 8: Cuaderno de sugerencias de una biblioteca inventada {#cl-20908}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: clasificar observaciones en positivas, negativas y neutras. Pertenece al módulo «Identificar y clasificar ideas y puntos de vista» de la unidad «Analyser et raisonner», donde se aprende a identificar y clasificar informaciones, ideas y puntos de vista de varios documentos.
@@ -296,9 +296,9 @@ Respuesta: Porque solo pide información.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-3m-oam-06.md#cl-20619) · [Clase siguiente →](#cl-20621)
+[← Última clase del OA anterior](idi-fra-3m-oam-06.md#cl-20907) · [Clase siguiente →](#cl-20909)
 
-### Clase 2 de 8: Respuestas de la encargada {#cl-20621}
+### Clase 2 de 8: Respuestas de la encargada {#cl-20909}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: asociar cada respuesta con la observación que la provocó. Pertenece al módulo «Identificar y clasificar ideas y puntos de vista» de la unidad «Analyser et raisonner», donde se aprende a identificar y clasificar informaciones, ideas y puntos de vista de varios documentos.
@@ -544,9 +544,9 @@ Respuesta: El letrero de horarios.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20620) · [Clase siguiente →](#cl-20622)
+[← Clase anterior](#cl-20908) · [Clase siguiente →](#cl-20910)
 
-### Clase 3 de 8: Reunión de usuarios de un polideportivo {#cl-20622}
+### Clase 3 de 8: Reunión de usuarios de un polideportivo {#cl-20910}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: ordenar quejas, propuestas y preguntas por tema. Pertenece al módulo «Identificar y clasificar ideas y puntos de vista» de la unidad «Analyser et raisonner», donde se aprende a identificar y clasificar informaciones, ideas y puntos de vista de varios documentos.
@@ -796,9 +796,9 @@ Respuesta: En horarios.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20621) · [Clase siguiente →](#cl-20623)
+[← Clase anterior](#cl-20909) · [Clase siguiente →](#cl-20911)
 
-### Clase 4 de 8: Sería preferible que abrieran antes {#cl-20623}
+### Clase 4 de 8: Sería preferible que abrieran antes {#cl-20911}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar observaciones personales con condicional y subjuntivo. Pertenece al módulo «Identificar y clasificar ideas y puntos de vista» de la unidad «Analyser et raisonner», donde se aprende a identificar y clasificar informaciones, ideas y puntos de vista de varios documentos.
@@ -1048,9 +1048,9 @@ Respuesta: nous pourrions
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20622) · [Clase siguiente →](#cl-20624)
+[← Clase anterior](#cl-20910) · [Clase siguiente →](#cl-20912)
 
-### Clase 5 de 8: Encuesta sobre el transporte nocturno {#cl-20624}
+### Clase 5 de 8: Encuesta sobre el transporte nocturno {#cl-20912}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: trasladar cifras y opiniones de una ciudad inventada a un cuadro. Pertenece al módulo «Identificar y clasificar ideas y puntos de vista» de la unidad «Analyser et raisonner», donde se aprende a identificar y clasificar informaciones, ideas y puntos de vista de varios documentos.
@@ -1292,9 +1292,9 @@ Respuesta: Travailleurs de l’hôpital / avis mitigé / un seul bus par heure.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20623) · [Clase siguiente →](#cl-20625)
+[← Clase anterior](#cl-20911) · [Clase siguiente →](#cl-20913)
 
-### Clase 6 de 8: Dos testimonios sobre estudiar de noche {#cl-20625}
+### Clase 6 de 8: Dos testimonios sobre estudiar de noche {#cl-20913}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: anotar coincidencias y diferencias de punto de vista. Pertenece al módulo «Identificar y clasificar ideas y puntos de vista» de la unidad «Analyser et raisonner», donde se aprende a identificar y clasificar informaciones, ideas y puntos de vista de varios documentos.
@@ -1524,9 +1524,9 @@ Respuesta: A ella le funciona y a él no.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20624) · [Clase siguiente →](#cl-20626)
+[← Clase anterior](#cl-20912) · [Clase siguiente →](#cl-20914)
 
-### Clase 7 de 8: Informe sobre las decisiones que se tomaron {#cl-20626}
+### Clase 7 de 8: Informe sobre las decisiones que se tomaron {#cl-20914}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar acciones realizadas y su concordancia. Pertenece al módulo «Identificar y clasificar ideas y puntos de vista» de la unidad «Analyser et raisonner», donde se aprende a identificar y clasificar informaciones, ideas y puntos de vista de varios documentos.
@@ -1770,9 +1770,9 @@ Respuesta: Porque el complemento va después.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20625) · [Clase siguiente →](#cl-20627)
+[← Clase anterior](#cl-20913) · [Clase siguiente →](#cl-20915)
 
-### Clase 8 de 8: Tabla comentada de ideas a favor y en contra {#cl-20627}
+### Clase 8 de 8: Tabla comentada de ideas a favor y en contra {#cl-20915}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: organizar ideas y comentarlas en un párrafo de cuatro oraciones. Pertenece al módulo «Identificar y clasificar ideas y puntos de vista» de la unidad «Analyser et raisonner», donde se aprende a identificar y clasificar informaciones, ideas y puntos de vista de varios documentos.
@@ -2024,7 +2024,7 @@ Respuesta: Il serait préférable que la médiathèque ouvre un dimanche sur deu
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20626) · [Primera clase del OA siguiente →](idi-fra-3m-oam-08.md#cl-20628)
+[← Clase anterior](#cl-20914) · [Primera clase del OA siguiente →](idi-fra-3m-oam-08.md#cl-20916)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20676) · [Clase 2](#cl-20677) · [Clase 3](#cl-20678) · [Clase 4](#cl-20679) · [Clase 5](#cl-20680) · [Clase 6](#cl-20681) · [Clase 7](#cl-20682) · [Clase 8](#cl-20683)
+**Clases de este OA:** [Clase 1](#cl-20964) · [Clase 2](#cl-20965) · [Clase 3](#cl-20966) · [Clase 4](#cl-20967) · [Clase 5](#cl-20968) · [Clase 6](#cl-20969) · [Clase 7](#cl-20970) · [Clase 8](#cl-20971)
 
-### Clase 1 de 8: Publicidad de un abono de transporte {#cl-20676}
+### Clase 1 de 8: Publicidad de un abono de transporte {#cl-20964}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar los recursos con que busca convencer. Pertenece al módulo «Convencer, persuadir y reclamar» de la unidad «Vers le DELF 1 A3», donde se aprende a persuadir con recomendaciones y reclamar o protestar con firmeza ante situaciones inadmisibles.
@@ -291,9 +291,9 @@ Respuesta: 41 euros.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-3m-oam-13.md#cl-20675) · [Clase siguiente →](#cl-20677)
+[← Última clase del OA anterior](idi-fra-3m-oam-13.md#cl-20963) · [Clase siguiente →](#cl-20965)
 
-### Clase 2 de 8: Vendedor insistente y cliente firme {#cl-20677}
+### Clase 2 de 8: Vendedor insistente y cliente firme {#cl-20965}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer técnicas de persuasión y respuestas de rechazo. Pertenece al módulo «Convencer, persuadir y reclamar» de la unidad «Vers le DELF 1 A3», donde se aprende a persuadir con recomendaciones y reclamar o protestar con firmeza ante situaciones inadmisibles.
@@ -534,9 +534,9 @@ Respuesta: Cierra la conversación sin agredir.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20676) · [Clase siguiente →](#cl-20678)
+[← Clase anterior](#cl-20964) · [Clase siguiente →](#cl-20966)
 
-### Clase 3 de 8: Carta de reclamo por un viaje suspendido {#cl-20678}
+### Clase 3 de 8: Carta de reclamo por un viaje suspendido {#cl-20966}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ubicar hechos, perjuicio, exigencia y plazo. Pertenece al módulo «Convencer, persuadir y reclamar» de la unidad «Vers le DELF 1 A3», donde se aprende a persuadir con recomendaciones y reclamar o protestar con firmeza ante situaciones inadmisibles.
@@ -779,9 +779,9 @@ Respuesta: No: es protesta.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20677) · [Clase siguiente →](#cl-20679)
+[← Clase anterior](#cl-20965) · [Clase siguiente →](#cl-20967)
 
-### Clase 4 de 8: Convencer al jurado de financiar la radio escolar {#cl-20679}
+### Clase 4 de 8: Convencer al jurado de financiar la radio escolar {#cl-20967}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: persuadir con dos argumentos y responder una objeción. Pertenece al módulo «Convencer, persuadir y reclamar» de la unidad «Vers le DELF 1 A3», donde se aprende a persuadir con recomendaciones y reclamar o protestar con firmeza ante situaciones inadmisibles.
@@ -1020,9 +1020,9 @@ Respuesta: La radio da confianza: Hugo, que no hablaba, presentó una crónica.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20678) · [Clase siguiente →](#cl-20680)
+[← Clase anterior](#cl-20966) · [Clase siguiente →](#cl-20968)
 
-### Clase 5 de 8: Respuesta de la empresa de buses imaginaria {#cl-20680}
+### Clase 5 de 8: Respuesta de la empresa de buses imaginaria {#cl-20968}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: evaluar si la respuesta satisface cada punto del reclamo. Pertenece al módulo «Convencer, persuadir y reclamar» de la unidad «Vers le DELF 1 A3», donde se aprende a persuadir con recomendaciones y reclamar o protestar con firmeza ante situaciones inadmisibles.
@@ -1265,9 +1265,9 @@ Respuesta: No de manera concreta.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20679) · [Clase siguiente →](#cl-20681)
+[← Clase anterior](#cl-20967) · [Clase siguiente →](#cl-20969)
 
-### Clase 6 de 8: Reclamo por una matrícula mal cobrada {#cl-20681}
+### Clase 6 de 8: Reclamo por una matrícula mal cobrada {#cl-20969}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar unas 120 palabras con descripción, protesta y petición. Pertenece al módulo «Convencer, persuadir y reclamar» de la unidad «Vers le DELF 1 A3», donde se aprende a persuadir con recomendaciones y reclamar o protestar con firmeza ante situaciones inadmisibles.
@@ -1506,9 +1506,9 @@ Respuesta: Je suis surpris que vous ne répondiez pas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20680) · [Clase siguiente →](#cl-20682)
+[← Clase anterior](#cl-20968) · [Clase siguiente →](#cl-20970)
 
-### Clase 7 de 8: Reglamento de reembolsos con excepciones {#cl-20682}
+### Clase 7 de 8: Reglamento de reembolsos con excepciones {#cl-20970}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: localizar condición, resultado y excepción para decidir un caso. Pertenece al módulo «Convencer, persuadir y reclamar» de la unidad «Vers le DELF 1 A3», donde se aprende a persuadir con recomendaciones y reclamar o protestar con firmeza ante situaciones inadmisibles.
@@ -1747,9 +1747,9 @@ Respuesta: No.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20681) · [Clase siguiente →](#cl-20683)
+[← Clase anterior](#cl-20969) · [Clase siguiente →](#cl-20971)
 
-### Clase 8 de 8: Folleto que persuade sin engañar {#cl-20683}
+### Clase 8 de 8: Folleto que persuade sin engañar {#cl-20971}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir un texto breve de promoción con consejos y datos comprobables. Pertenece al módulo «Convencer, persuadir y reclamar» de la unidad «Vers le DELF 1 A3», donde se aprende a persuadir con recomendaciones y reclamar o protestar con firmeza ante situaciones inadmisibles.
@@ -1992,7 +1992,7 @@ Respuesta: Vous devriez réparer avant d’acheter.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20682) · [Primera clase del OA siguiente →](idi-fra-3m-oam-15.md#cl-20684)
+[← Clase anterior](#cl-20970) · [Primera clase del OA siguiente →](idi-fra-3m-oam-15.md#cl-20972)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

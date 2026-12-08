@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20668) · [Clase 2](#cl-20669) · [Clase 3](#cl-20670) · [Clase 4](#cl-20671) · [Clase 5](#cl-20672) · [Clase 6](#cl-20673) · [Clase 7](#cl-20674) · [Clase 8](#cl-20675)
+**Clases de este OA:** [Clase 1](#cl-20956) · [Clase 2](#cl-20957) · [Clase 3](#cl-20958) · [Clase 4](#cl-20959) · [Clase 5](#cl-20960) · [Clase 6](#cl-20961) · [Clase 7](#cl-20962) · [Clase 8](#cl-20963)
 
-### Clase 1 de 8: Cartelera de verano con cinco espectáculos {#cl-20668}
+### Clase 1 de 8: Cartelera de verano con cinco espectáculos {#cl-20956}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: seleccionar el que conviene a tres perfiles distintos. Pertenece al módulo «Reaccionar, elegir y mostrar interés» de la unidad «Vers le DELF 1 A3», donde se aprende a reaccionar con una actitud personal, seleccionar e interpretar información y expresar interés.
@@ -287,9 +287,9 @@ Respuesta: No: el horario no le sirve.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-3m-oam-12.md#cl-20667) · [Clase siguiente →](#cl-20669)
+[← Última clase del OA anterior](idi-fra-3m-oam-12.md#cl-20955) · [Clase siguiente →](#cl-20957)
 
-### Clase 2 de 8: Avisos publicitarios de cursos intensivos {#cl-20669}
+### Clase 2 de 8: Avisos publicitarios de cursos intensivos {#cl-20957}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: elegir según horario, precio e interés y justificar descartes. Pertenece al módulo «Reaccionar, elegir y mostrar interés» de la unidad «Vers le DELF 1 A3», donde se aprende a reaccionar con una actitud personal, seleccionar e interpretar información y expresar interés.
@@ -520,9 +520,9 @@ Respuesta: «La plus complète» es elogio; 280 euros y 18 a 21 h son datos.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20668) · [Clase siguiente →](#cl-20670)
+[← Clase anterior](#cl-20956) · [Clase siguiente →](#cl-20958)
 
-### Clase 3 de 8: Reseñas del montaje de una compañía ficticia {#cl-20670}
+### Clase 3 de 8: Reseñas del montaje de una compañía ficticia {#cl-20958}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: interpretar la actitud de cada crítico. Pertenece al módulo «Reaccionar, elegir y mostrar interés» de la unidad «Vers le DELF 1 A3», donde se aprende a reaccionar con una actitud personal, seleccionar e interpretar información y expresar interés.
@@ -755,9 +755,9 @@ Respuesta: No: es una burla.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20669) · [Clase siguiente →](#cl-20671)
+[← Clase anterior](#cl-20957) · [Clase siguiente →](#cl-20959)
 
-### Clase 4 de 8: El que más me atrae y el que menos {#cl-20671}
+### Clase 4 de 8: El que más me atrae y el que menos {#cl-20959}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir una selección razonada con superlativos y relativos. Pertenece al módulo «Reaccionar, elegir y mostrar interés» de la unidad «Vers le DELF 1 A3», donde se aprende a reaccionar con una actitud personal, seleccionar e interpretar información y expresar interés.
@@ -998,9 +998,9 @@ Respuesta: Ce sujet me passionne parce que c’est l’atelier le plus original.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20670) · [Clase siguiente →](#cl-20672)
+[← Clase anterior](#cl-20958) · [Clase siguiente →](#cl-20960)
 
-### Clase 5 de 8: Correo de un amigo que duda entre dos carreras {#cl-20672}
+### Clase 5 de 8: Correo de un amigo que duda entre dos carreras {#cl-20960}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: inferir lo que prefiere aunque no lo diga. Pertenece al módulo «Reaccionar, elegir y mostrar interés» de la unidad «Vers le DELF 1 A3», donde se aprende a reaccionar con una actitud personal, seleccionar e interpretar información y expresar interés.
@@ -1241,9 +1241,9 @@ Respuesta: Prefiere la horticultura.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20671) · [Clase siguiente →](#cl-20673)
+[← Clase anterior](#cl-20959) · [Clase siguiente →](#cl-20961)
 
-### Clase 6 de 8: Reacciones del público al final de una obra {#cl-20673}
+### Clase 6 de 8: Reacciones del público al final de una obra {#cl-20961}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: clasificar entusiasmo, reserva y rechazo. Pertenece al módulo «Reaccionar, elegir y mostrar interés» de la unidad «Vers le DELF 1 A3», donde se aprende a reaccionar con una actitud personal, seleccionar e interpretar información y expresar interés.
@@ -1482,9 +1482,9 @@ Respuesta: No: es reserva.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20672) · [Clase siguiente →](#cl-20674)
+[← Clase anterior](#cl-20960) · [Clase siguiente →](#cl-20962)
 
-### Clase 7 de 8: Programa de un encuentro de jóvenes cineastas {#cl-20674}
+### Clase 7 de 8: Programa de un encuentro de jóvenes cineastas {#cl-20962}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: armar un itinerario respetando horarios y condiciones. Pertenece al módulo «Reaccionar, elegir y mostrar interés» de la unidad «Vers le DELF 1 A3», donde se aprende a reaccionar con una actitud personal, seleccionar e interpretar información y expresar interés.
@@ -1729,9 +1729,9 @@ Respuesta: Debe hacer antes el taller de sonido.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20673) · [Clase siguiente →](#cl-20675)
+[← Clase anterior](#cl-20961) · [Clase siguiente →](#cl-20963)
 
-### Clase 8 de 8: Mensaje para inscribirme en un taller de escena {#cl-20675}
+### Clase 8 de 8: Mensaje para inscribirme en un taller de escena {#cl-20963}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: expresar interés y preferencia en un correo breve y formal. Pertenece al módulo «Reaccionar, elegir y mostrar interés» de la unidad «Vers le DELF 1 A3», donde se aprende a reaccionar con una actitud personal, seleccionar e interpretar información y expresar interés.
@@ -1972,7 +1972,7 @@ Respuesta: Si le samedi était complet, je serais disponible le lundi.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20674) · [Primera clase del OA siguiente →](idi-fra-3m-oam-14.md#cl-20676)
+[← Clase anterior](#cl-20962) · [Primera clase del OA siguiente →](idi-fra-3m-oam-14.md#cl-20964)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

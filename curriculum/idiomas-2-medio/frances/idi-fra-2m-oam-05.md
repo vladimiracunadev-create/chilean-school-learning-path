@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20484) · [Clase 2](#cl-20485) · [Clase 3](#cl-20486) · [Clase 4](#cl-20487) · [Clase 5](#cl-20488) · [Clase 6](#cl-20489) · [Clase 7](#cl-20490) · [Clase 8](#cl-20491)
+**Clases de este OA:** [Clase 1](#cl-20772) · [Clase 2](#cl-20773) · [Clase 3](#cl-20774) · [Clase 4](#cl-20775) · [Clase 5](#cl-20776) · [Clase 6](#cl-20777) · [Clase 7](#cl-20778) · [Clase 8](#cl-20779)
 
-### Clase 1 de 8: Escucho a dos hermanos que no se ponen de acuerdo {#cl-20484}
+### Clase 1 de 8: Escucho a dos hermanos que no se ponen de acuerdo {#cl-20772}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: atribuir cada postura y cada razón a quien la dice. Pertenece al módulo «Defender un punto de vista y apoyar» de la unidad «Conseiller et raconter», donde se aprende a sostener una posición, contradecir con respeto y dar apoyo a otra persona.
@@ -285,9 +285,9 @@ Respuesta: Mantiene su plan a pesar de la lluvia.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-2m-oam-04.md#cl-20483) · [Clase siguiente →](#cl-20485)
+[← Última clase del OA anterior](idi-fra-2m-oam-04.md#cl-20771) · [Clase siguiente →](#cl-20773)
 
-### Clase 2 de 8: Leo cartas sobre el uniforme escolar {#cl-20485}
+### Clase 2 de 8: Leo cartas sobre el uniforme escolar {#cl-20773}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar la posición y un argumento de cada carta. Pertenece al módulo «Defender un punto de vista y apoyar» de la unidad «Conseiller et raconter», donde se aprende a sostener una posición, contradecir con respeto y dar apoyo a otra persona.
@@ -534,9 +534,9 @@ Respuesta: La bicicleta no contamina.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20484) · [Clase siguiente →](#cl-20486)
+[← Clase anterior](#cl-20772) · [Clase siguiente →](#cl-20774)
 
-### Clase 3 de 8: Escribo una nota de apoyo a un compañero {#cl-20486}
+### Clase 3 de 8: Escribo una nota de apoyo a un compañero {#cl-20774}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: expresar aprobación y ánimo con una razón. Pertenece al módulo «Defender un punto de vista y apoyar» de la unidad «Conseiller et raconter», donde se aprende a sostener una posición, contradecir con respeto y dar apoyo a otra persona.
@@ -773,9 +773,9 @@ Respuesta: Je te soutiens, parce que tu prépares tout avec soin.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20485) · [Clase siguiente →](#cl-20487)
+[← Clase anterior](#cl-20773) · [Clase siguiente →](#cl-20775)
 
-### Clase 4 de 8: Defiendo mi idea para el paseo de curso {#cl-20487}
+### Clase 4 de 8: Defiendo mi idea para el paseo de curso {#cl-20775}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: sostener una propuesta ante una objeción. Pertenece al módulo «Defender un punto de vista y apoyar» de la unidad «Conseiller et raconter», donde se aprende a sostener una posición, contradecir con respeto y dar apoyo a otra persona.
@@ -1014,9 +1014,9 @@ Respuesta: C’est vrai, mais il y a un train direct.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20486) · [Clase siguiente →](#cl-20488)
+[← Clase anterior](#cl-20774) · [Clase siguiente →](#cl-20776)
 
-### Clase 5 de 8: Leo un debate sobre las tareas en casa {#cl-20488}
+### Clase 5 de 8: Leo un debate sobre las tareas en casa {#cl-20776}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: distinguir afirmaciones de ejemplos en unas 230 palabras. Pertenece al módulo «Defender un punto de vista y apoyar» de la unidad «Conseiller et raconter», donde se aprende a sostener una posición, contradecir con respeto y dar apoyo a otra persona.
@@ -1257,9 +1257,9 @@ Respuesta: No: es una consecuencia.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20487) · [Clase siguiente →](#cl-20489)
+[← Clase anterior](#cl-20775) · [Clase siguiente →](#cl-20777)
 
-### Clase 6 de 8: Escucho quién apoya y quién critica un proyecto {#cl-20489}
+### Clase 6 de 8: Escucho quién apoya y quién critica un proyecto {#cl-20777}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer expresiones de aprobación y de rechazo. Pertenece al módulo «Defender un punto de vista y apoyar» de la unidad «Conseiller et raconter», donde se aprende a sostener una posición, contradecir con respeto y dar apoyo a otra persona.
@@ -1498,9 +1498,9 @@ Respuesta: Acepta solo si no es de noche.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20488) · [Clase siguiente →](#cl-20490)
+[← Clase anterior](#cl-20776) · [Clase siguiente →](#cl-20778)
 
-### Clase 7 de 8: Escribo mi postura sobre las pantallas en clase {#cl-20490}
+### Clase 7 de 8: Escribo mi postura sobre las pantallas en clase {#cl-20778}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar unas 100 palabras con posición, dos argumentos y cierre. Pertenece al módulo «Defender un punto de vista y apoyar» de la unidad «Conseiller et raconter», donde se aprende a sostener una posición, contradecir con respeto y dar apoyo a otra persona.
@@ -1735,9 +1735,9 @@ Respuesta: Ensuite, on peut écouter la prononciation d’un mot.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20489) · [Clase siguiente →](#cl-20491)
+[← Clase anterior](#cl-20777) · [Clase siguiente →](#cl-20779)
 
-### Clase 8 de 8: Debatimos y damos la razón a quien la tiene {#cl-20491}
+### Clase 8 de 8: Debatimos y damos la razón a quien la tiene {#cl-20779}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: aceptar o refutar el argumento de un compañero. Pertenece al módulo «Defender un punto de vista y apoyar» de la unidad «Conseiller et raconter», donde se aprende a sostener una posición, contradecir con respeto y dar apoyo a otra persona.
@@ -1974,7 +1974,7 @@ Respuesta: Ce n’est pas toujours vrai : certains préfèrent dessiner.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20490) · [Primera clase del OA siguiente →](idi-fra-2m-oam-06.md#cl-20492)
+[← Clase anterior](#cl-20778) · [Primera clase del OA siguiente →](idi-fra-2m-oam-06.md#cl-20780)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

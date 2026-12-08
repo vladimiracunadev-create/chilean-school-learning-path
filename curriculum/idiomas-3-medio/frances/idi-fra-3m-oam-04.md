@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20596) · [Clase 2](#cl-20597) · [Clase 3](#cl-20598) · [Clase 4](#cl-20599) · [Clase 5](#cl-20600) · [Clase 6](#cl-20601) · [Clase 7](#cl-20602) · [Clase 8](#cl-20603)
+**Clases de este OA:** [Clase 1](#cl-20884) · [Clase 2](#cl-20885) · [Clase 3](#cl-20886) · [Clase 4](#cl-20887) · [Clase 5](#cl-20888) · [Clase 6](#cl-20889) · [Clase 7](#cl-20890) · [Clase 8](#cl-20891)
 
-### Clase 1 de 8: Petición para salvar un humedal inventado {#cl-20596}
+### Clase 1 de 8: Petición para salvar un humedal inventado {#cl-20884}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar quién protesta, ante quién y con qué finalidad. Pertenece al módulo «Protestar, objetar y oponerse» de la unidad «Écrire et réagir», donde se aprende a reclamar, protestar y cuestionar con finalidad y oposición en situaciones variadas.
@@ -293,9 +293,9 @@ Respuesta: Se pide un estudio independiente para conocer el valor del humedal.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-3m-oam-03.md#cl-20595) · [Clase siguiente →](#cl-20597)
+[← Última clase del OA anterior](idi-fra-3m-oam-03.md#cl-20883) · [Clase siguiente →](#cl-20885)
 
-### Clase 2 de 8: Audiencia vecinal sobre una antena {#cl-20597}
+### Clase 2 de 8: Audiencia vecinal sobre una antena {#cl-20885}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir objeciones, finalidades y concesiones en las intervenciones. Pertenece al módulo «Protestar, objetar y oponerse» de la unidad «Écrire et réagir», donde se aprende a reclamar, protestar y cuestionar con finalidad y oposición en situaciones variadas.
@@ -530,9 +530,9 @@ Respuesta: Hay una petición con finalidad: que cualquiera pueda verificar.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20596) · [Clase siguiente →](#cl-20598)
+[← Clase anterior](#cl-20884) · [Clase siguiente →](#cl-20886)
 
-### Clase 3 de 8: Carta abierta contra el cierre de una piscina {#cl-20598}
+### Clase 3 de 8: Carta abierta contra el cierre de una piscina {#cl-20886}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: subrayar los marcadores de oposición y lo que enfrentan. Pertenece al módulo «Protestar, objetar y oponerse» de la unidad «Écrire et réagir», donde se aprende a reclamar, protestar y cuestionar con finalidad y oposición en situaciones variadas.
@@ -771,9 +771,9 @@ Respuesta: La alternativa no es realmente accesible.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20597) · [Clase siguiente →](#cl-20599)
+[← Clase anterior](#cl-20885) · [Clase siguiente →](#cl-20887)
 
-### Clase 4 de 8: Para que nos escuchen {#cl-20599}
+### Clase 4 de 8: Para que nos escuchen {#cl-20887}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir demandas con pour que y afin que y su subjuntivo. Pertenece al módulo «Protestar, objetar y oponerse» de la unidad «Écrire et réagir», donde se aprende a reclamar, protestar y cuestionar con finalidad y oposición en situaciones variadas.
@@ -1020,9 +1020,9 @@ Respuesta: qu’ils choisissent
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20598) · [Clase siguiente →](#cl-20600)
+[← Clase anterior](#cl-20886) · [Clase siguiente →](#cl-20888)
 
-### Clase 5 de 8: Réplica de una autoridad a los reclamos {#cl-20600}
+### Clase 5 de 8: Réplica de una autoridad a los reclamos {#cl-20888}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: separar lo que se acepta, lo que se rechaza y lo que se evita contestar. Pertenece al módulo «Protestar, objetar y oponerse» de la unidad «Écrire et réagir», donde se aprende a reclamar, protestar y cuestionar con finalidad y oposición en situaciones variadas.
@@ -1265,9 +1265,9 @@ Respuesta: No responde: es el punto evitado.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20599) · [Clase siguiente →](#cl-20601)
+[← Clase anterior](#cl-20887) · [Clase siguiente →](#cl-20889)
 
-### Clase 6 de 8: Firmo o no firmo esta petición {#cl-20601}
+### Clase 6 de 8: Firmo o no firmo esta petición {#cl-20889}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: tomar posición en grupo y justificarla frente a objeciones. Pertenece al módulo «Protestar, objetar y oponerse» de la unidad «Écrire et réagir», donde se aprende a reclamar, protestar y cuestionar con finalidad y oposición en situaciones variadas.
@@ -1517,9 +1517,9 @@ Respuesta: Je comprends, mais on peut aussi l’utiliser pour traduire un mot.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20600) · [Clase siguiente →](#cl-20602)
+[← Clase anterior](#cl-20888) · [Clase siguiente →](#cl-20890)
 
-### Clase 7 de 8: Reclamo cortés y reclamo agresivo {#cl-20602}
+### Clase 7 de 8: Reclamo cortés y reclamo agresivo {#cl-20890}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer el registro y la eficacia de dos intervenciones. Pertenece al módulo «Protestar, objetar y oponerse» de la unidad «Écrire et réagir», donde se aprende a reclamar, protestar y cuestionar con finalidad y oposición en situaciones variadas.
@@ -1752,9 +1752,9 @@ Respuesta: «Pourriez-vous me rappeler avant vendredi ?»
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20601) · [Clase siguiente →](#cl-20603)
+[← Clase anterior](#cl-20889) · [Clase siguiente →](#cl-20891)
 
-### Clase 8 de 8: Afiches de una campaña por el agua {#cl-20603}
+### Clase 8 de 8: Afiches de una campaña por el agua {#cl-20891}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: inferir el mensaje y la finalidad a partir de imagen descrita y lema. Pertenece al módulo «Protestar, objetar y oponerse» de la unidad «Écrire et réagir», donde se aprende a reclamar, protestar y cuestionar con finalidad y oposición en situaciones variadas.
@@ -2009,7 +2009,7 @@ Respuesta: El río, que carga las botellas sin haberlo pedido.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20602) · [Primera clase del OA siguiente →](idi-fra-3m-oam-05.md#cl-20604)
+[← Clase anterior](#cl-20890) · [Primera clase del OA siguiente →](idi-fra-3m-oam-05.md#cl-20892)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

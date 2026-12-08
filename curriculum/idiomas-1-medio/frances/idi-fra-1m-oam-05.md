@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20364) · [Clase 2](#cl-20365) · [Clase 3](#cl-20366) · [Clase 4](#cl-20367) · [Clase 5](#cl-20368) · [Clase 6](#cl-20369) · [Clase 7](#cl-20370) · [Clase 8](#cl-20371)
+**Clases de este OA:** [Clase 1](#cl-20652) · [Clase 2](#cl-20653) · [Clase 3](#cl-20654) · [Clase 4](#cl-20655) · [Clase 5](#cl-20656) · [Clase 6](#cl-20657) · [Clase 7](#cl-20658) · [Clase 8](#cl-20659)
 
-### Clase 1 de 8: Control auditivo: tiempo, lugar y recuerdos {#cl-20364}
+### Clase 1 de 8: Control auditivo: tiempo, lugar y recuerdos {#cl-20652}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: resolver preguntas de selección sobre tres documentos breves escuchados. Pertenece al módulo «Evaluación de la unidad 1» de la unidad «Hier et aujourd’hui», donde se aprende a demostrar en las cuatro habilidades lo aprendido sobre caracterizar, opinar, recordar y expresar certezas y emociones.
@@ -287,9 +287,9 @@ Respuesta: Un banco.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-1m-oam-04.md#cl-20363) · [Clase siguiente →](#cl-20365)
+[← Última clase del OA anterior](idi-fra-1m-oam-04.md#cl-20651) · [Clase siguiente →](#cl-20653)
 
-### Clase 2 de 8: Control de lectura: un testimonio de infancia {#cl-20365}
+### Clase 2 de 8: Control de lectura: un testimonio de infancia {#cl-20653}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: responder un cuestionario sobre hechos, emociones y comparación entre épocas. Pertenece al módulo «Evaluación de la unidad 1» de la unidad «Hier et aujourd’hui», donde se aprende a demostrar en las cuatro habilidades lo aprendido sobre caracterizar, opinar, recordar y expresar certezas y emociones.
@@ -522,9 +522,9 @@ Respuesta: Alegría o ilusión.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20364) · [Clase siguiente →](#cl-20366)
+[← Clase anterior](#cl-20652) · [Clase siguiente →](#cl-20654)
 
-### Clase 3 de 8: Control oral: recuerdo y opinión {#cl-20366}
+### Clase 3 de 8: Control oral: recuerdo y opinión {#cl-20654}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: contar un recuerdo y reaccionar a una afirmación del interlocutor. Pertenece al módulo «Evaluación de la unidad 1» de la unidad «Hier et aujourd’hui», donde se aprende a demostrar en las cuatro habilidades lo aprendido sobre caracterizar, opinar, recordar y expresar certezas y emociones.
@@ -762,9 +762,9 @@ Respuesta: Je ne suis pas d’accord parce qu’ils aident à réviser, par exem
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20365) · [Clase siguiente →](#cl-20367)
+[← Clase anterior](#cl-20653) · [Clase siguiente →](#cl-20655)
 
-### Clase 4 de 8: Control escrito: antes yo pensaba {#cl-20367}
+### Clase 4 de 8: Control escrito: antes yo pensaba {#cl-20655}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar unas 60 palabras que comparen una idea pasada con la actual. Pertenece al módulo «Evaluación de la unidad 1» de la unidad «Hier et aujourd’hui», donde se aprende a demostrar en las cuatro habilidades lo aprendido sobre caracterizar, opinar, recordar y expresar certezas y emociones.
@@ -1002,9 +1002,9 @@ Respuesta: Seis palabras.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20366) · [Clase siguiente →](#cl-20368)
+[← Clase anterior](#cl-20654) · [Clase siguiente →](#cl-20656)
 
-### Clase 5 de 8: Revisión de errores de escucha {#cl-20368}
+### Clase 5 de 8: Revisión de errores de escucha {#cl-20656}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: volver a oír los pasajes difíciles y justificar cada respuesta. Pertenece al módulo «Evaluación de la unidad 1» de la unidad «Hier et aujourd’hui», donde se aprende a demostrar en las cuatro habilidades lo aprendido sobre caracterizar, opinar, recordar y expresar certezas y emociones.
@@ -1245,9 +1245,9 @@ Respuesta: Es un error de sonido.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20367) · [Clase siguiente →](#cl-20369)
+[← Clase anterior](#cl-20655) · [Clase siguiente →](#cl-20657)
 
-### Clase 6 de 8: Autocorrección con pistas del texto {#cl-20369}
+### Clase 6 de 8: Autocorrección con pistas del texto {#cl-20657}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: localizar en el texto la prueba de cada respuesta y corregir las erradas. Pertenece al módulo «Evaluación de la unidad 1» de la unidad «Hier et aujourd’hui», donde se aprende a demostrar en las cuatro habilidades lo aprendido sobre caracterizar, opinar, recordar y expresar certezas y emociones.
@@ -1510,9 +1510,9 @@ Respuesta: ?: el texto no informa su carácter.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20368) · [Clase siguiente →](#cl-20370)
+[← Clase anterior](#cl-20656) · [Clase siguiente →](#cl-20658)
 
-### Clase 7 de 8: Coevaluación de intervenciones {#cl-20370}
+### Clase 7 de 8: Coevaluación de intervenciones {#cl-20658}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: comentar la exposición de un par con criterios claros y amables. Pertenece al módulo «Evaluación de la unidad 1» de la unidad «Hier et aujourd’hui», donde se aprende a demostrar en las cuatro habilidades lo aprendido sobre caracterizar, opinar, recordar y expresar certezas y emociones.
@@ -1755,9 +1755,9 @@ Respuesta: Tu pourrais parler plus fort.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20369) · [Clase siguiente →](#cl-20371)
+[← Clase anterior](#cl-20657) · [Clase siguiente →](#cl-20659)
 
-### Clase 8 de 8: Reescritura con lista de cotejo {#cl-20371}
+### Clase 8 de 8: Reescritura con lista de cotejo {#cl-20659}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: mejorar el texto del control revisando tiempos y negaciones. Pertenece al módulo «Evaluación de la unidad 1» de la unidad «Hier et aujourd’hui», donde se aprende a demostrar en las cuatro habilidades lo aprendido sobre caracterizar, opinar, recordar y expresar certezas y emociones.
@@ -1992,7 +1992,7 @@ Respuesta: Je ne mange jamais là.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20370) · [Primera clase del OA siguiente →](idi-fra-1m-oam-06.md#cl-20372)
+[← Clase anterior](#cl-20658) · [Primera clase del OA siguiente →](idi-fra-1m-oam-06.md#cl-20660)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

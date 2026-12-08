@@ -4,7 +4,7 @@ Este panel cuenta únicamente clases que publican un **cuaderno del estudiante**
 
 Se informa por separado la **validación automática** (estructura, cantidad, verificación aritmética de las respuestas calculables, ejercicios repetidos y plantillas dominantes) y la **revisión profesional**. Ninguna clase de este panel tiene revisión disciplinar humana documentada: el estado de revisión es *pendiente*.
 
-**Resumen:** 16419 de 16.655 clases desarrolladas tienen cuaderno del estudiante (98,6 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
+**Resumen:** 16707 de 16.943 clases desarrolladas tienen cuaderno del estudiante (98,6 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
 
 ## Cobertura por nivel
 
@@ -30,6 +30,7 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | 4.º medio TP | 1.464 | 1.464 | 0 | completo | 0 | 24.888 | 2.928 | pendiente |
 | EPJA básica N1 | 238 | 238 | 0 | completo | 0 | 4.046 | 476 | pendiente |
 | EPJA básica N2 | 480 | 480 | 0 | completo | 0 | 8.160 | 960 | pendiente |
+| EPJA básica N3 | 288 | 288 | 0 | completo | 0 | 4.896 | 576 | pendiente |
 | EPJA media N1 | 674 | 674 | 0 | completo | 0 | 11.458 | 1.348 | pendiente |
 | EPJA media N2 | 288 | 288 | 0 | completo | 0 | 4.896 | 576 | pendiente |
 | Religión 1.º básico | 73 | 73 | 0 | completo | 0 | 1.241 | 146 | pendiente |
@@ -723,6 +724,22 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | EPJA básica N2 | ciencias-naturales-epja-nb2 | EPJA-CNAT-NB2-OAD-14 | 6 | 6 | 102 | 12 |
 | EPJA básica N2 | ciencias-naturales-epja-nb2 | EPJA-CNAT-NB2-OAD-15 | 6 | 6 | 102 | 12 |
 | EPJA básica N2 | ciencias-naturales-epja-nb2 | EPJA-CNAT-NB2-OAD-16 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-01 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-02 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-03 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-04 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-05 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-06 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-07 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-08 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-09 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-10 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-11 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-12 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-13 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-14 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-15 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | ciencias-naturales-epja-nb3 | EPJA-CNAT-NB3-OAD-16 | 6 | 6 | 102 | 12 |
 | EPJA media N1 | ciencias-naturales-epja-nm1 | EPJA-CNAT-NM1-OAD-01 | 6 | 6 | 102 | 12 |
 | EPJA media N1 | ciencias-naturales-epja-nm1 | EPJA-CNAT-NM1-OAD-02 | 6 | 6 | 102 | 12 |
 | EPJA media N1 | ciencias-naturales-epja-nm1 | EPJA-CNAT-NM1-OAD-03 | 6 | 6 | 102 | 12 |
@@ -915,6 +932,22 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | EPJA básica N2 | lenguaje-comunicacion-epja-nb2 | EPJA-LECO-NB2-OAD-14 | 6 | 6 | 102 | 12 |
 | EPJA básica N2 | lenguaje-comunicacion-epja-nb2 | EPJA-LECO-NB2-OAD-15 | 6 | 6 | 102 | 12 |
 | EPJA básica N2 | lenguaje-comunicacion-epja-nb2 | EPJA-LECO-NB2-OAD-16 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-01 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-02 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-03 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-04 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-05 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-06 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-07 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-08 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-09 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-10 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-11 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-12 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-13 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-14 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-15 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | lenguaje-comunicacion-epja-nb3 | EPJA-LECO-NB3-OAD-16 | 6 | 6 | 102 | 12 |
 | EPJA media N1 | lengua-literatura-epja-nm1 | EPJA-LELI-NM1-OAD-01 | 6 | 6 | 102 | 12 |
 | EPJA media N1 | lengua-literatura-epja-nm1 | EPJA-LELI-NM1-OAD-02 | 6 | 6 | 102 | 12 |
 | EPJA media N1 | lengua-literatura-epja-nm1 | EPJA-LELI-NM1-OAD-03 | 6 | 6 | 102 | 12 |
@@ -963,6 +996,22 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | EPJA básica N2 | matematica-epja-nb2 | EPJA-MATE-NB2-OAD-14 | 6 | 6 | 102 | 12 |
 | EPJA básica N2 | matematica-epja-nb2 | EPJA-MATE-NB2-OAD-15 | 6 | 6 | 102 | 12 |
 | EPJA básica N2 | matematica-epja-nb2 | EPJA-MATE-NB2-OAD-16 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-01 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-02 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-03 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-04 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-05 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-06 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-07 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-08 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-09 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-10 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-11 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-12 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-13 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-14 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-15 | 6 | 6 | 102 | 12 |
+| EPJA básica N3 | matematica-epja-nb3 | EPJA-MATE-NB3-OAD-16 | 6 | 6 | 102 | 12 |
 | EPJA media N1 | matematica-epja-nm1 | EPJA-MATE-NM1-OAD-01 | 6 | 6 | 102 | 12 |
 | EPJA media N1 | matematica-epja-nm1 | EPJA-MATE-NM1-OAD-02 | 6 | 6 | 102 | 12 |
 | EPJA media N1 | matematica-epja-nm1 | EPJA-MATE-NM1-OAD-03 | 6 | 6 | 102 | 12 |
@@ -3451,6 +3500,6 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 - Al menos 12 ejercicios cerrados repartidos en los 5 niveles (recuperación, comprensión, aplicación, razonamiento y desafío), más una situación auténtica y 3 preguntas de autoevaluación.
 - Respuesta y explicación de cada ejercicio; las respuestas aritméticas se recalculan automáticamente.
 - Actividad abierta con ejemplo de respuesta, criterios, evidencias aceptables, errores frecuentes y retroalimentación.
-- Ninguna plantilla de enunciado puede superar el 50 % de los ejercicios de una clase. Un enunciado idéntico entre asignaturas distintas es un error; dentro de una misma asignatura se admite como repaso de un concepto que reaparece (1898 preguntas de repaso hoy).
+- Ninguna plantilla de enunciado puede superar el 50 % de los ejercicios de una clase. Un enunciado idéntico entre asignaturas distintas es un error; dentro de una misma asignatura se admite como repaso de un concepto que reaparece (1910 preguntas de repaso hoy).
 
 Los mínimos son un piso, no una meta: una clase no mejora por tener más ejercicios si éstos repiten la misma idea.

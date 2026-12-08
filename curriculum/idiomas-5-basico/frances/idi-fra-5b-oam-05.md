@@ -44,9 +44,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19968) · [Clase 2](#cl-19969) · [Clase 3](#cl-19970) · [Clase 4](#cl-19971)
+**Clases de este OA:** [Clase 1](#cl-20256) · [Clase 2](#cl-20257) · [Clase 3](#cl-20258) · [Clase 4](#cl-20259)
 
-### Clase 1 de 4: Escucho qué les gusta comer {#cl-19968}
+### Clase 1 de 4: Escucho qué les gusta comer {#cl-20256}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir afirmación y negación sobre alimentos. Pertenece al módulo «Mis gustos» de la unidad «Salut les amis», donde se aprende a preguntar lo que le gusta a alguien y expresar gustos.
@@ -278,9 +278,9 @@ Respuesta: No, no le gusta la sopa.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-5b-oam-04.md#cl-19967) · [Clase siguiente →](#cl-19969)
+[← Última clase del OA anterior](idi-fra-5b-oam-04.md#cl-20255) · [Clase siguiente →](#cl-20257)
 
-### Clase 2 de 4: Leo un cuadro de gustos {#cl-19969}
+### Clase 2 de 4: Leo un cuadro de gustos {#cl-20257}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer una tabla y un texto corto sobre preferencias. Pertenece al módulo «Mis gustos» de la unidad «Salut les amis», donde se aprende a preguntar lo que le gusta a alguien y expresar gustos.
@@ -516,9 +516,9 @@ Respuesta: Je n’aime pas le chocolat chaud.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19968) · [Clase siguiente →](#cl-19970)
+[← Clase anterior](#cl-20256) · [Clase siguiente →](#cl-20258)
 
-### Clase 3 de 4: Pregunto y digo mis gustos {#cl-19970}
+### Clase 3 de 4: Pregunto y digo mis gustos {#cl-20258}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y responder con j’aime y je n’aime pas. Pertenece al módulo «Mis gustos» de la unidad «Salut les amis», donde se aprende a preguntar lo que le gusta a alguien y expresar gustos.
@@ -748,9 +748,9 @@ Respuesta: Non, je n’aime pas les carottes.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19969) · [Clase siguiente →](#cl-19971)
+[← Clase anterior](#cl-20257) · [Clase siguiente →](#cl-20259)
 
-### Clase 4 de 4: Repaso la unidad con una historieta {#cl-19971}
+### Clase 4 de 4: Repaso la unidad con una historieta {#cl-20259}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: integrar saludo, nombre, edad, números y gustos en una lectura. Pertenece al módulo «Mis gustos» de la unidad «Salut les amis», donde se aprende a preguntar lo que le gusta a alguien y expresar gustos.
@@ -984,7 +984,7 @@ Respuesta: Tiene diez años y le gustan las manzanas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19970) · [Primera clase del OA siguiente →](idi-fra-5b-oam-06.md#cl-19972)
+[← Clase anterior](#cl-20258) · [Primera clase del OA siguiente →](idi-fra-5b-oam-06.md#cl-20260)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

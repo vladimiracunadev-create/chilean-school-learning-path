@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20652) · [Clase 2](#cl-20653) · [Clase 3](#cl-20654) · [Clase 4](#cl-20655) · [Clase 5](#cl-20656) · [Clase 6](#cl-20657) · [Clase 7](#cl-20658) · [Clase 8](#cl-20659)
+**Clases de este OA:** [Clase 1](#cl-20940) · [Clase 2](#cl-20941) · [Clase 3](#cl-20942) · [Clase 4](#cl-20943) · [Clase 5](#cl-20944) · [Clase 6](#cl-20945) · [Clase 7](#cl-20946) · [Clase 8](#cl-20947)
 
-### Clase 1 de 8: Carta a los suscriptores de una revista inventada {#cl-20652}
+### Clase 1 de 8: Carta a los suscriptores de una revista inventada {#cl-20940}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar emisor, destinatario, objeto y condiciones. Pertenece al módulo «Identificar y describir un documento» de la unidad «Vers le DELF 1 A3», donde se aprende a presentar, describir e identificar documentos y dar o pedir información general y detallada.
@@ -293,9 +293,9 @@ Respuesta: Solo si se renueva antes del 15 de febrero.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-3m-oam-10.md#cl-20651) · [Clase siguiente →](#cl-20653)
+[← Última clase del OA anterior](idi-fra-3m-oam-10.md#cl-20939) · [Clase siguiente →](#cl-20941)
 
-### Clase 2 de 8: Presentación grabada de un periódico escolar {#cl-20653}
+### Clase 2 de 8: Presentación grabada de un periódico escolar {#cl-20941}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: marcar afirmaciones como verdaderas, falsas o no dichas. Pertenece al módulo «Identificar y describir un documento» de la unidad «Vers le DELF 1 A3», donde se aprende a presentar, describir e identificar documentos y dar o pedir información general y detallada.
@@ -530,9 +530,9 @@ Respuesta: Falso: no hay ninguna publicidad.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20652) · [Clase siguiente →](#cl-20654)
+[← Clase anterior](#cl-20940) · [Clase siguiente →](#cl-20942)
 
-### Clase 3 de 8: Prospecto de una residencia estudiantil {#cl-20654}
+### Clase 3 de 8: Prospecto de una residencia estudiantil {#cl-20942}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: buscar datos generales y detallados y justificar con una cita. Pertenece al módulo «Identificar y describir un documento» de la unidad «Vers le DELF 1 A3», donde se aprende a presentar, describir e identificar documentos y dar o pedir información general y detallada.
@@ -781,9 +781,9 @@ Respuesta: 780 euros.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20653) · [Clase siguiente →](#cl-20655)
+[← Clase anterior](#cl-20941) · [Clase siguiente →](#cl-20943)
 
-### Clase 4 de 8: Este documento trata de {#cl-20655}
+### Clase 4 de 8: Este documento trata de {#cl-20943}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: presentar naturaleza, origen y tema reformulando sin leer. Pertenece al módulo «Identificar y describir un documento» de la unidad «Vers le DELF 1 A3», donde se aprende a presentar, describir e identificar documentos y dar o pedir información general y detallada.
@@ -1026,9 +1026,9 @@ Respuesta: Que no se precisa y presenta su idea como suposición.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20654) · [Clase siguiente →](#cl-20656)
+[← Clase anterior](#cl-20942) · [Clase siguiente →](#cl-20944)
 
-### Clase 5 de 8: Preguntas sin respuesta en un folleto turístico {#cl-20656}
+### Clase 5 de 8: Preguntas sin respuesta en un folleto turístico {#cl-20944}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: determinar qué precisa el texto y qué calla. Pertenece al módulo «Identificar y describir un documento» de la unidad «Vers le DELF 1 A3», donde se aprende a presentar, describir e identificar documentos y dar o pedir información general y detallada.
@@ -1279,9 +1279,9 @@ Respuesta: Solo en parte.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20655) · [Clase siguiente →](#cl-20657)
+[← Clase anterior](#cl-20943) · [Clase siguiente →](#cl-20945)
 
-### Clase 6 de 8: Lo que me interesa saber es {#cl-20657}
+### Clase 6 de 8: Lo que me interesa saber es {#cl-20945}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir pedidos de información con puesta en relieve. Pertenece al módulo «Identificar y describir un documento» de la unidad «Vers le DELF 1 A3», donde se aprende a presentar, describir e identificar documentos y dar o pedir información general y detallada.
@@ -1522,9 +1522,9 @@ Respuesta: Pouvez-vous m’indiquer si le bus circule en mai ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20656) · [Clase siguiente →](#cl-20658)
+[← Clase anterior](#cl-20944) · [Clase siguiente →](#cl-20946)
 
-### Clase 7 de 8: Informaciones cruzadas en una oficina de turismo {#cl-20658}
+### Clase 7 de 8: Informaciones cruzadas en una oficina de turismo {#cl-20946}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: completar fichas según lo que pide cada visitante. Pertenece al módulo «Identificar y describir un documento» de la unidad «Vers le DELF 1 A3», donde se aprende a presentar, describir e identificar documentos y dar o pedir información general y detallada.
@@ -1765,9 +1765,9 @@ Respuesta: Miércoles.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20657) · [Clase siguiente →](#cl-20659)
+[← Clase anterior](#cl-20945) · [Clase siguiente →](#cl-20947)
 
-### Clase 8 de 8: Examen de un artículo sobre bicicletas compartidas {#cl-20659}
+### Clase 8 de 8: Examen de un artículo sobre bicicletas compartidas {#cl-20947}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: responder selección múltiple sobre tipo, función y puntos esenciales. Pertenece al módulo «Identificar y describir un documento» de la unidad «Vers le DELF 1 A3», donde se aprende a presentar, describir e identificar documentos y dar o pedir información general y detallada.
@@ -2004,7 +2004,7 @@ Respuesta: Unos 4 500 préstamos.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20658) · [Primera clase del OA siguiente →](idi-fra-3m-oam-12.md#cl-20660)
+[← Clase anterior](#cl-20946) · [Primera clase del OA siguiente →](idi-fra-3m-oam-12.md#cl-20948)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

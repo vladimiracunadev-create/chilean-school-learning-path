@@ -44,9 +44,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19952) · [Clase 2](#cl-19953) · [Clase 3](#cl-19954) · [Clase 4](#cl-19955)
+**Clases de este OA:** [Clase 1](#cl-20240) · [Clase 2](#cl-20241) · [Clase 3](#cl-20242) · [Clase 4](#cl-20243)
 
-### Clase 1 de 4: Escucho saludos y reconozco el francés {#cl-19952}
+### Clase 1 de 4: Escucho saludos y reconozco el francés {#cl-20240}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir el francés de otras lenguas e identificar saludos y despedidas en diálogos breves. Pertenece al módulo «Saludar y despedirse» de la unidad «Salut les amis», donde se aprende a saludar y despedirse según la persona y el momento del día.
@@ -278,9 +278,9 @@ Respuesta: Se está yendo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[Clase siguiente →](#cl-19953)
+[Clase siguiente →](#cl-20241)
 
-### Clase 2 de 4: Leo viñetas de saludos {#cl-19953}
+### Clase 2 de 4: Leo viñetas de saludos {#cl-20241}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer una historieta corta y decidir quién saluda y quién se despide. Pertenece al módulo «Saludar y despedirse» de la unidad «Salut les amis», donde se aprende a saludar y despedirse según la persona y el momento del día.
@@ -521,9 +521,9 @@ Respuesta: Porque ya es tarde.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19952) · [Clase siguiente →](#cl-19954)
+[← Clase anterior](#cl-20240) · [Clase siguiente →](#cl-20242)
 
-### Clase 3 de 4: Saludo a mis compañeros y a un adulto {#cl-19954}
+### Clase 3 de 4: Saludo a mis compañeros y a un adulto {#cl-20242}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: producir saludos y despedidas con la entonación adecuada. Pertenece al módulo «Saludar y despedirse» de la unidad «Salut les amis», donde se aprende a saludar y despedirse según la persona y el momento del día.
@@ -754,9 +754,9 @@ Respuesta: En «DAM».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19953) · [Clase siguiente →](#cl-19955)
+[← Clase anterior](#cl-20241) · [Clase siguiente →](#cl-20243)
 
-### Clase 4 de 4: Canto y copio los saludos {#cl-19955}
+### Clase 4 de 4: Canto y copio los saludos {#cl-20243}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: escuchar una rima original de saludo, reconocer sus palabras y copiarlas. Pertenece al módulo «Saludar y despedirse» de la unidad «Salut les amis», donde se aprende a saludar y despedirse según la persona y el momento del día.
@@ -981,7 +981,7 @@ Respuesta: «Au revoir, Lina».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19954) · [Primera clase del OA siguiente →](idi-fra-5b-oam-02.md#cl-19956)
+[← Clase anterior](#cl-20242) · [Primera clase del OA siguiente →](idi-fra-5b-oam-02.md#cl-20244)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

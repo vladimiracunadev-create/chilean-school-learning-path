@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20380) · [Clase 2](#cl-20381) · [Clase 3](#cl-20382) · [Clase 4](#cl-20383) · [Clase 5](#cl-20384) · [Clase 6](#cl-20385) · [Clase 7](#cl-20386) · [Clase 8](#cl-20387)
+**Clases de este OA:** [Clase 1](#cl-20668) · [Clase 2](#cl-20669) · [Clase 3](#cl-20670) · [Clase 4](#cl-20671) · [Clase 5](#cl-20672) · [Clase 6](#cl-20673) · [Clase 7](#cl-20674) · [Clase 8](#cl-20675)
 
-### Clase 1 de 8: El recado que dejó el entrenador {#cl-20380}
+### Clase 1 de 8: El recado que dejó el entrenador {#cl-20668}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: anotar qué dice, qué pide y qué pregunta una persona en un mensaje. Pertenece al módulo «Contar lo que otros dicen» de la unidad «À mon avis», donde se aprende a reportar opiniones y conversaciones de otras personas y explicar sus razones.
@@ -303,9 +303,9 @@ Respuesta: Il demande si sa mère peut conduire deux joueurs.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-1m-oam-06.md#cl-20379) · [Clase siguiente →](#cl-20381)
+[← Última clase del OA anterior](idi-fra-1m-oam-06.md#cl-20667) · [Clase siguiente →](#cl-20669)
 
-### Clase 2 de 8: Resumen de una reunión de vecinos {#cl-20381}
+### Clase 2 de 8: Resumen de una reunión de vecinos {#cl-20669}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer un acta sencilla y atribuir cada opinión a quien la dijo. Pertenece al módulo «Contar lo que otros dicen» de la unidad «À mon avis», donde se aprende a reportar opiniones y conversaciones de otras personas y explicar sus razones.
@@ -556,9 +556,9 @@ Respuesta: Porque el sábado hay más tráfico.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20380) · [Clase siguiente →](#cl-20382)
+[← Clase anterior](#cl-20668) · [Clase siguiente →](#cl-20670)
 
-### Clase 3 de 8: Teléfono con intérprete {#cl-20382}
+### Clase 3 de 8: Teléfono con intérprete {#cl-20670}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: transmitir a un tercero las frases de un compañero con il dit que. Pertenece al módulo «Contar lo que otros dicen» de la unidad «À mon avis», donde se aprende a reportar opiniones y conversaciones de otras personas y explicar sus razones.
@@ -811,9 +811,9 @@ Respuesta: Il dit qu’il a faim et qu’il veut un sandwich.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20381) · [Clase siguiente →](#cl-20383)
+[← Clase anterior](#cl-20669) · [Clase siguiente →](#cl-20671)
 
-### Clase 4 de 8: Quiere saber si vienes {#cl-20383}
+### Clase 4 de 8: Quiere saber si vienes {#cl-20671}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: reportar preguntas ajenas y entregar la respuesta de vuelta. Pertenece al módulo «Contar lo que otros dicen» de la unidad «À mon avis», donde se aprende a reportar opiniones y conversaciones de otras personas y explicar sus razones.
@@ -1062,9 +1062,9 @@ Respuesta: Elle demande s’il pleut là-bas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20382) · [Clase siguiente →](#cl-20384)
+[← Clase anterior](#cl-20670) · [Clase siguiente →](#cl-20672)
 
-### Clase 5 de 8: Rumor en el patio {#cl-20384}
+### Clase 5 de 8: Rumor en el patio {#cl-20672}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: comparar la versión original con la repetida y detectar cambios. Pertenece al módulo «Contar lo que otros dicen» de la unidad «À mon avis», donde se aprende a reportar opiniones y conversaciones de otras personas y explicar sus razones.
@@ -1323,9 +1323,9 @@ Respuesta: Agrega «toute la semaine».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20383) · [Clase siguiente →](#cl-20385)
+[← Clase anterior](#cl-20671) · [Clase siguiente →](#cl-20673)
 
-### Clase 6 de 8: Citas de una entrevista a una actriz inventada {#cl-20385}
+### Clase 6 de 8: Citas de una entrevista a una actriz inventada {#cl-20673}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: distinguir palabras textuales de palabras referidas. Pertenece al módulo «Contar lo que otros dicen» de la unidad «À mon avis», donde se aprende a reportar opiniones y conversaciones de otras personas y explicar sus razones.
@@ -1578,9 +1578,9 @@ Respuesta: Elle dit qu’elle ferme les yeux.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20384) · [Clase siguiente →](#cl-20386)
+[← Clase anterior](#cl-20672) · [Clase siguiente →](#cl-20674)
 
-### Clase 7 de 8: Informar una discusión familiar {#cl-20386}
+### Clase 7 de 8: Informar una discusión familiar {#cl-20674}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: relatar posturas de dos personas y sus causas sin tomar partido. Pertenece al módulo «Contar lo que otros dicen» de la unidad «À mon avis», donde se aprende a reportar opiniones y conversaciones de otras personas y explicar sus razones.
@@ -1835,9 +1835,9 @@ Respuesta: Sofiane dit que le chien a peur à cause des orages.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20385) · [Clase siguiente →](#cl-20387)
+[← Clase anterior](#cl-20673) · [Clase siguiente →](#cl-20675)
 
-### Clase 8 de 8: Del diálogo al informe {#cl-20387}
+### Clase 8 de 8: Del diálogo al informe {#cl-20675}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: transformar una conversación en un texto en discurso indirecto. Pertenece al módulo «Contar lo que otros dicen» de la unidad «À mon avis», donde se aprende a reportar opiniones y conversaciones de otras personas y explicar sus razones.
@@ -2090,7 +2090,7 @@ Respuesta: Rémi propose d’utiliser la cour.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20386) · [Primera clase del OA siguiente →](idi-fra-1m-oam-08.md#cl-20388)
+[← Clase anterior](#cl-20674) · [Primera clase del OA siguiente →](idi-fra-1m-oam-08.md#cl-20676)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

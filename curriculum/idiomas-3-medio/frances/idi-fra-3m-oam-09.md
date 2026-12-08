@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20636) · [Clase 2](#cl-20637) · [Clase 3](#cl-20638) · [Clase 4](#cl-20639) · [Clase 5](#cl-20640) · [Clase 6](#cl-20641) · [Clase 7](#cl-20642) · [Clase 8](#cl-20643)
+**Clases de este OA:** [Clase 1](#cl-20924) · [Clase 2](#cl-20925) · [Clase 3](#cl-20926) · [Clase 4](#cl-20927) · [Clase 5](#cl-20928) · [Clase 6](#cl-20929) · [Clase 7](#cl-20930) · [Clase 8](#cl-20931)
 
-### Clase 1 de 8: Por qué desaparecieron las abejas del huerto {#cl-20636}
+### Clase 1 de 8: Por qué desaparecieron las abejas del huerto {#cl-20924}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconstruir la cadena de causas y efectos de un caso inventado. Pertenece al módulo «Argumentar con causas y consecuencias» de la unidad «Analyser et raisonner», donde se aprende a construir un discurso lógico que explique causas, saque consecuencias y plantee hipótesis.
@@ -284,9 +284,9 @@ Respuesta: No: es un factor posible.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-3m-oam-08.md#cl-20635) · [Clase siguiente →](#cl-20637)
+[← Última clase del OA anterior](idi-fra-3m-oam-08.md#cl-20923) · [Clase siguiente →](#cl-20925)
 
-### Clase 2 de 8: Investigación de un corte de agua {#cl-20637}
+### Clase 2 de 8: Investigación de un corte de agua {#cl-20925}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir lo que había ocurrido antes de lo que pasó después. Pertenece al módulo «Argumentar con causas y consecuencias» de la unidad «Analyser et raisonner», donde se aprende a construir un discurso lógico que explique causas, saque consecuencias y plantee hipótesis.
@@ -532,9 +532,9 @@ Respuesta: avait signalé
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20636) · [Clase siguiente →](#cl-20638)
+[← Clase anterior](#cl-20924) · [Clase siguiente →](#cl-20926)
 
-### Clase 3 de 8: Tribuna sobre la semana de cuatro días {#cl-20638}
+### Clase 3 de 8: Tribuna sobre la semana de cuatro días {#cl-20926}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar tesis, razones, consecuencias y conclusión. Pertenece al módulo «Argumentar con causas y consecuencias» de la unidad «Analyser et raisonner», donde se aprende a construir un discurso lógico que explique causas, saque consecuencias y plantee hipótesis.
@@ -774,9 +774,9 @@ Respuesta: Causa: un día libre más; resultado esperado: menos interrupciones.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20637) · [Clase siguiente →](#cl-20639)
+[← Clase anterior](#cl-20925) · [Clase siguiente →](#cl-20927)
 
-### Clase 4 de 8: Si el liceo tuviera un huerto {#cl-20639}
+### Clase 4 de 8: Si el liceo tuviera un huerto {#cl-20927}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir hipótesis irreales y sus consecuencias. Pertenece al módulo «Argumentar con causas y consecuencias» de la unidad «Analyser et raisonner», donde se aprende a construir un discurso lógico que explique causas, saque consecuencias y plantee hipótesis.
@@ -1020,9 +1020,9 @@ Respuesta: S’il accepte, nous planterons.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20638) · [Clase siguiente →](#cl-20640)
+[← Clase anterior](#cl-20926) · [Clase siguiente →](#cl-20928)
 
-### Clase 5 de 8: Error y descubrimiento en un laboratorio escolar {#cl-20640}
+### Clase 5 de 8: Error y descubrimiento en un laboratorio escolar {#cl-20928}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: inferir condiciones y resultados en un relato con plus-que-parfait. Pertenece al módulo «Argumentar con causas y consecuencias» de la unidad «Analyser et raisonner», donde se aprende a construir un discurso lógico que explique causas, saque consecuencias y plantee hipótesis.
@@ -1258,9 +1258,9 @@ Respuesta: Porque habían cambiado varios factores a la vez.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20639) · [Clase siguiente →](#cl-20641)
+[← Clase anterior](#cl-20927) · [Clase siguiente →](#cl-20929)
 
-### Clase 6 de 8: Un razonamiento en tres eslabones {#cl-20641}
+### Clase 6 de 8: Un razonamiento en tres eslabones {#cl-20929}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: exponer una causa, un ejemplo y una consecuencia ante el curso. Pertenece al módulo «Argumentar con causas y consecuencias» de la unidad «Analyser et raisonner», donde se aprende a construir un discurso lógico que explique causas, saque consecuencias y plantee hipótesis.
@@ -1508,9 +1508,9 @@ Respuesta: C’est vrai, mais en attendant on peut installer une toile.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20640) · [Clase siguiente →](#cl-20642)
+[← Clase anterior](#cl-20928) · [Clase siguiente →](#cl-20930)
 
-### Clase 7 de 8: Entrevista escrita sobre las pantallas y el sueño {#cl-20642}
+### Clase 7 de 8: Entrevista escrita sobre las pantallas y el sueño {#cl-20930}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: separar causas comprobadas de suposiciones del entrevistado. Pertenece al módulo «Argumentar con causas y consecuencias» de la unidad «Analyser et raisonner», donde se aprende a construir un discurso lógico que explique causas, saque consecuencias y plantee hipótesis.
@@ -1760,9 +1760,9 @@ Respuesta: No: la relación puede ir en ambos sentidos.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20641) · [Clase siguiente →](#cl-20643)
+[← Clase anterior](#cl-20929) · [Clase siguiente →](#cl-20931)
 
-### Clase 8 de 8: Párrafo argumentado con conectores lógicos {#cl-20643}
+### Clase 8 de 8: Párrafo argumentado con conectores lógicos {#cl-20931}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar una posición con causa, consecuencia e hipótesis. Pertenece al módulo «Argumentar con causas y consecuencias» de la unidad «Analyser et raisonner», donde se aprende a construir un discurso lógico que explique causas, saque consecuencias y plantee hipótesis.
@@ -2008,7 +2008,7 @@ Respuesta: Certes, les arbres coûtent de l’argent, mais on peut commencer par
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20642) · [Primera clase del OA siguiente →](idi-fra-3m-oam-10.md#cl-20644)
+[← Clase anterior](#cl-20930) · [Primera clase del OA siguiente →](idi-fra-3m-oam-10.md#cl-20932)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20572) · [Clase 2](#cl-20573) · [Clase 3](#cl-20574) · [Clase 4](#cl-20575) · [Clase 5](#cl-20576) · [Clase 6](#cl-20577) · [Clase 7](#cl-20578) · [Clase 8](#cl-20579)
+**Clases de este OA:** [Clase 1](#cl-20860) · [Clase 2](#cl-20861) · [Clase 3](#cl-20862) · [Clase 4](#cl-20863) · [Clase 5](#cl-20864) · [Clase 6](#cl-20865) · [Clase 7](#cl-20866) · [Clase 8](#cl-20867)
 
-### Clase 1 de 8: Cuatro papeles en un tablón {#cl-20572}
+### Clase 1 de 8: Cuatro papeles en un tablón {#cl-20860}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar tipo, emisor y destinatario de un aviso, un folleto, un boletín y una carta. Pertenece al módulo «Reconocer documentos auténticos» de la unidad «Écrire et réagir», donde se aprende a reconocer el tipo, el origen, el destinatario y la función de artículos, boletines, avisos y cartas, y adaptar un texto.
@@ -281,9 +281,9 @@ Respuesta: Sa fonction est de convaincre les jeunes de partir en séjour.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[Clase siguiente →](#cl-20573)
+[Clase siguiente →](#cl-20861)
 
-### Clase 2 de 8: Catálogo de talleres de una mediateca {#cl-20573}
+### Clase 2 de 8: Catálogo de talleres de una mediateca {#cl-20861}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: buscar condiciones y fechas con apoyo de títulos y rúbricas. Pertenece al módulo «Reconocer documentos auténticos» de la unidad «Écrire et réagir», donde se aprende a reconocer el tipo, el origen, el destinatario y la función de artículos, boletines, avisos y cartas, y adaptar un texto.
@@ -526,9 +526,9 @@ Respuesta: No, si está inscrita como socia.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20572) · [Clase siguiente →](#cl-20574)
+[← Clase anterior](#cl-20860) · [Clase siguiente →](#cl-20862)
 
-### Clase 3 de 8: Anuncio radial de una feria de oficios {#cl-20574}
+### Clase 3 de 8: Anuncio radial de una feria de oficios {#cl-20862}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: predecir el medio y el público y anotar datos esenciales. Pertenece al módulo «Reconocer documentos auténticos» de la unidad «Écrire et réagir», donde se aprende a reconocer el tipo, el origen, el destinatario y la función de artículos, boletines, avisos y cartas, y adaptar un texto.
@@ -757,9 +757,9 @@ Respuesta: 25 es el día de la feria; 20 es el cierre de inscripciones.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20573) · [Clase siguiente →](#cl-20575)
+[← Clase anterior](#cl-20861) · [Clase siguiente →](#cl-20863)
 
-### Clase 4 de 8: Boletín municipal en voz pasiva {#cl-20575}
+### Clase 4 de 8: Boletín municipal en voz pasiva {#cl-20863}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ubicar quién hace cada acción en noticias de una comuna inventada. Pertenece al módulo «Reconocer documentos auténticos» de la unidad «Écrire et réagir», donde se aprende a reconocer el tipo, el origen, el destinatario y la función de artículos, boletines, avisos y cartas, y adaptar un texto.
@@ -992,9 +992,9 @@ Respuesta: Al traslado del mercado a la plaza.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20574) · [Clase siguiente →](#cl-20576)
+[← Clase anterior](#cl-20862) · [Clase siguiente →](#cl-20864)
 
-### Clase 5 de 8: Del artículo al aviso breve {#cl-20576}
+### Clase 5 de 8: Del artículo al aviso breve {#cl-20864}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: transformar una noticia en un aviso conservando lo esencial. Pertenece al módulo «Reconocer documentos auténticos» de la unidad «Écrire et réagir», donde se aprende a reconocer el tipo, el origen, el destinatario y la función de artículos, boletines, avisos y cartas, y adaptar un texto.
@@ -1235,9 +1235,9 @@ Respuesta: En raison de travaux, la piscine sera fermée…
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20575) · [Clase siguiente →](#cl-20577)
+[← Clase anterior](#cl-20863) · [Clase siguiente →](#cl-20865)
 
-### Clase 6 de 8: Manual de uso de una sala de impresión {#cl-20577}
+### Clase 6 de 8: Manual de uso de una sala de impresión {#cl-20865}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: seguir instrucciones y relacionar cada paso con su finalidad. Pertenece al módulo «Reconocer documentos auténticos» de la unidad «Écrire et réagir», donde se aprende a reconocer el tipo, el origen, el destinatario y la función de artículos, boletines, avisos y cartas, y adaptar un texto.
@@ -1490,9 +1490,9 @@ Respuesta: Apretando el botón verde.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20576) · [Clase siguiente →](#cl-20578)
+[← Clase anterior](#cl-20864) · [Clase siguiente →](#cl-20866)
 
-### Clase 7 de 8: Mensajes telefónicos de una institución {#cl-20578}
+### Clase 7 de 8: Mensajes telefónicos de una institución {#cl-20866}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer quién llama, por qué y qué se debe hacer. Pertenece al módulo «Reconocer documentos auténticos» de la unidad «Écrire et réagir», donde se aprende a reconocer el tipo, el origen, el destinatario y la función de artículos, boletines, avisos y cartas, y adaptar un texto.
@@ -1721,9 +1721,9 @@ Respuesta: Motivo: cita anulada; petición: volver a llamar.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20577) · [Clase siguiente →](#cl-20579)
+[← Clase anterior](#cl-20865) · [Clase siguiente →](#cl-20867)
 
-### Clase 8 de 8: Ficha de identificación de un documento {#cl-20579}
+### Clase 8 de 8: Ficha de identificación de un documento {#cl-20867}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar tipo, origen, función y tema y resumirlos en cuatro oraciones. Pertenece al módulo «Reconocer documentos auténticos» de la unidad «Écrire et réagir», donde se aprende a reconocer el tipo, el origen, el destinatario y la función de artículos, boletines, avisos y cartas, y adaptar un texto.
@@ -1970,7 +1970,7 @@ Respuesta: La dirección del centro.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20578) · [Primera clase del OA siguiente →](idi-fra-3m-oam-02.md#cl-20580)
+[← Clase anterior](#cl-20866) · [Primera clase del OA siguiente →](idi-fra-3m-oam-02.md#cl-20868)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

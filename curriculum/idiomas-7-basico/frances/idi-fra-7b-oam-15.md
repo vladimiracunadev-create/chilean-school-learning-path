@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20204) · [Clase 2](#cl-20205) · [Clase 3](#cl-20206) · [Clase 4](#cl-20207) · [Clase 5](#cl-20208) · [Clase 6](#cl-20209) · [Clase 7](#cl-20210) · [Clase 8](#cl-20211)
+**Clases de este OA:** [Clase 1](#cl-20492) · [Clase 2](#cl-20493) · [Clase 3](#cl-20494) · [Clase 4](#cl-20495) · [Clase 5](#cl-20496) · [Clase 6](#cl-20497) · [Clase 7](#cl-20498) · [Clase 8](#cl-20499)
 
-### Clase 1 de 8: Por qué llegó tarde {#cl-20204}
+### Clase 1 de 8: Por qué llegó tarde {#cl-20492}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: entender preguntas con pourquoi y las razones. Pertenece al módulo «Informar, explicar y contar» de la unidad «Décrire, expliquer, raconter», donde se aprende a dar y recibir informaciones, explicar por qué y contar un hecho pasado con être, para cerrar el año.
@@ -300,9 +300,9 @@ Respuesta: Parce qu’il pleuvait.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-7b-oam-14.md#cl-20203) · [Clase siguiente →](#cl-20205)
+[← Última clase del OA anterior](idi-fra-7b-oam-14.md#cl-20491) · [Clase siguiente →](#cl-20493)
 
-### Clase 2 de 8: Un amigo que vive en Niza {#cl-20205}
+### Clase 2 de 8: Un amigo que vive en Niza {#cl-20493}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer una carta con qui y localizar información. Pertenece al módulo «Informar, explicar y contar» de la unidad «Décrire, expliquer, raconter», donde se aprende a dar y recibir informaciones, explicar por qué y contar un hecho pasado con être, para cerrar el año.
@@ -546,9 +546,9 @@ Respuesta: Hugo, el vecino.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20204) · [Clase siguiente →](#cl-20206)
+[← Clase anterior](#cl-20492) · [Clase siguiente →](#cl-20494)
 
-### Clase 3 de 8: Explico mis razones {#cl-20206}
+### Clase 3 de 8: Explico mis razones {#cl-20494}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar por qué y responder con parce que. Pertenece al módulo «Informar, explicar y contar» de la unidad «Décrire, expliquer, raconter», donde se aprende a dar y recibir informaciones, explicar por qué y contar un hecho pasado con être, para cerrar el año.
@@ -800,9 +800,9 @@ Respuesta: Au printemps, en hiver.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20205) · [Clase siguiente →](#cl-20207)
+[← Clase anterior](#cl-20493) · [Clase siguiente →](#cl-20495)
 
-### Clase 4 de 8: Fui, llegué, partí {#cl-20207}
+### Clase 4 de 8: Fui, llegué, partí {#cl-20495}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir en passé composé con être y concordancia. Pertenece al módulo «Informar, explicar y contar» de la unidad «Décrire, expliquer, raconter», donde se aprende a dar y recibir informaciones, explicar por qué y contar un hecho pasado con être, para cerrar el año.
@@ -1046,9 +1046,9 @@ Respuesta: Il est venu.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20206) · [Clase siguiente →](#cl-20208)
+[← Clase anterior](#cl-20494) · [Clase siguiente →](#cl-20496)
 
-### Clase 5 de 8: Cómo estuvo el viaje {#cl-20208}
+### Clase 5 de 8: Cómo estuvo el viaje {#cl-20496}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer en un relato hechos y descripciones con c’était e il faisait. Pertenece al módulo «Informar, explicar y contar» de la unidad «Décrire, expliquer, raconter», donde se aprende a dar y recibir informaciones, explicar por qué y contar un hecho pasado con être, para cerrar el año.
@@ -1296,9 +1296,9 @@ Respuesta: Il faisait froid.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20207) · [Clase siguiente →](#cl-20209)
+[← Clase anterior](#cl-20495) · [Clase siguiente →](#cl-20497)
 
-### Clase 6 de 8: Estaciones en Chile y en Francia {#cl-20209}
+### Clase 6 de 8: Estaciones en Chile y en Francia {#cl-20497}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer un texto comparativo y completar una tabla. Pertenece al módulo «Informar, explicar y contar» de la unidad «Décrire, expliquer, raconter», donde se aprende a dar y recibir informaciones, explicar por qué y contar un hecho pasado con être, para cerrar el año.
@@ -1544,9 +1544,9 @@ Respuesta: Au Chili, en France.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20208) · [Clase siguiente →](#cl-20210)
+[← Clase anterior](#cl-20496) · [Clase siguiente →](#cl-20498)
 
-### Clase 7 de 8: Conversación sobre un tema cotidiano {#cl-20210}
+### Clase 7 de 8: Conversación sobre un tema cotidiano {#cl-20498}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preparar notas y sostener una conversación breve. Pertenece al módulo «Informar, explicar y contar» de la unidad «Décrire, expliquer, raconter», donde se aprende a dar y recibir informaciones, explicar por qué y contar un hecho pasado con être, para cerrar el año.
@@ -1806,9 +1806,9 @@ Respuesta: C’était comment ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20209) · [Clase siguiente →](#cl-20211)
+[← Clase anterior](#cl-20497) · [Clase siguiente →](#cl-20499)
 
-### Clase 8 de 8: Evaluación de la unidad 3 y del año {#cl-20211}
+### Clase 8 de 8: Evaluación de la unidad 3 y del año {#cl-20499}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir una carta amistosa de unas 70 palabras sobre un hecho reciente. Pertenece al módulo «Informar, explicar y contar» de la unidad «Décrire, expliquer, raconter», donde se aprende a dar y recibir informaciones, explicar por qué y contar un hecho pasado con être, para cerrar el año.
@@ -2072,7 +2072,7 @@ Respuesta: Je suis allée.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20210)
+[← Clase anterior](#cl-20498)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

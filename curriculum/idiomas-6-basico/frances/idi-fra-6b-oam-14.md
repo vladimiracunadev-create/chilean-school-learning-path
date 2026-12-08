@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20082) · [Clase 2](#cl-20083) · [Clase 3](#cl-20084) · [Clase 4](#cl-20085) · [Clase 5](#cl-20086)
+**Clases de este OA:** [Clase 1](#cl-20370) · [Clase 2](#cl-20371) · [Clase 3](#cl-20372) · [Clase 4](#cl-20373) · [Clase 5](#cl-20374)
 
-### Clase 1 de 5: Escucho el pronóstico del tiempo {#cl-20082}
+### Clase 1 de 5: Escucho el pronóstico del tiempo {#cl-20370}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: relacionar ciudades con el clima de hoy y de mañana. Pertenece al módulo «El tiempo que hace» de la unidad «Les vacances, les fêtes», donde se aprende a hablar del clima de hoy y de mañana, y decir cómo se siente uno con él.
@@ -290,9 +290,9 @@ Respuesta: No: uno es hoy y el otro es después.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-6b-oam-13.md#cl-20081) · [Clase siguiente →](#cl-20083)
+[← Última clase del OA anterior](idi-fra-6b-oam-13.md#cl-20369) · [Clase siguiente →](#cl-20371)
 
-### Clase 2 de 5: Leo un boletín meteorológico {#cl-20083}
+### Clase 2 de 5: Leo un boletín meteorológico {#cl-20371}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer una tabla de pronóstico y sacar conclusiones. Pertenece al módulo «El tiempo que hace» de la unidad «Les vacances, les fêtes», donde se aprende a hablar del clima de hoy y de mañana, y decir cómo se siente uno con él.
@@ -535,9 +535,9 @@ Respuesta: El viernes.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20082) · [Clase siguiente →](#cl-20084)
+[← Clase anterior](#cl-20370) · [Clase siguiente →](#cl-20372)
 
-### Clase 3 de 5: Escucho consejos según el clima {#cl-20084}
+### Clase 3 de 5: Escucho consejos según el clima {#cl-20372}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: unir cada tiempo con la ropa u objeto recomendado. Pertenece al módulo «El tiempo que hace» de la unidad «Les vacances, les fêtes», donde se aprende a hablar del clima de hoy y de mañana, y decir cómo se siente uno con él.
@@ -790,9 +790,9 @@ Respuesta: De la persona.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20083) · [Clase siguiente →](#cl-20085)
+[← Clase anterior](#cl-20371) · [Clase siguiente →](#cl-20373)
 
-### Clase 4 de 5: Leo un poema original sobre las estaciones {#cl-20085}
+### Clase 4 de 5: Leo un poema original sobre las estaciones {#cl-20373}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconocer estaciones, clima y sensaciones en versos propios. Pertenece al módulo «El tiempo que hace» de la unidad «Les vacances, les fêtes», donde se aprende a hablar del clima de hoy y de mañana, y decir cómo se siente uno con él.
@@ -1045,9 +1045,9 @@ Respuesta: Con «eau».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20084) · [Clase siguiente →](#cl-20086)
+[← Clase anterior](#cl-20372) · [Clase siguiente →](#cl-20374)
 
-### Clase 5 de 5: Presento el tiempo como en un noticiero {#cl-20086}
+### Clase 5 de 5: Presento el tiempo como en un noticiero {#cl-20374}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: anunciar el clima de hoy y de mañana y cómo me siento. Pertenece al módulo «El tiempo que hace» de la unidad «Les vacances, les fêtes», donde se aprende a hablar del clima de hoy y de mañana, y decir cómo se siente uno con él.
@@ -1300,7 +1300,7 @@ Respuesta: «Il va y avoir du vent».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20085) · [Primera clase del OA siguiente →](idi-fra-6b-oam-15.md#cl-20087)
+[← Clase anterior](#cl-20373) · [Primera clase del OA siguiente →](idi-fra-6b-oam-15.md#cl-20375)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

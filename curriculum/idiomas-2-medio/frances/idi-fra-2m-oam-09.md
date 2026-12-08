@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20516) · [Clase 2](#cl-20517) · [Clase 3](#cl-20518) · [Clase 4](#cl-20519) · [Clase 5](#cl-20520) · [Clase 6](#cl-20521) · [Clase 7](#cl-20522) · [Clase 8](#cl-20523)
+**Clases de este OA:** [Clase 1](#cl-20804) · [Clase 2](#cl-20805) · [Clase 3](#cl-20806) · [Clase 4](#cl-20807) · [Clase 5](#cl-20808) · [Clase 6](#cl-20809) · [Clase 7](#cl-20810) · [Clase 8](#cl-20811)
 
-### Clase 1 de 8: Escucho una consulta de orientación vocacional {#cl-20516}
+### Clase 1 de 8: Escucho una consulta de orientación vocacional {#cl-20804}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar la duda y los consejos que se proponen. Pertenece al módulo «Pedir, dar y seguir consejos» de la unidad «Réagir et argumenter», donde se aprende a pedir consejo con cortesía, darlo, seguirlo y completarlo con instrucciones.
@@ -297,9 +297,9 @@ Respuesta: Es un consejo: hablar con un enfermero.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-2m-oam-08.md#cl-20515) · [Clase siguiente →](#cl-20517)
+[← Última clase del OA anterior](idi-fra-2m-oam-08.md#cl-20803) · [Clase siguiente →](#cl-20805)
 
-### Clase 2 de 8: Leo consejos para preparar un examen {#cl-20517}
+### Clase 2 de 8: Leo consejos para preparar un examen {#cl-20805}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: relacionar cada problema con su consejo y detectar el más importante. Pertenece al módulo «Pedir, dar y seguir consejos» de la unidad «Réagir et argumenter», donde se aprende a pedir consejo con cortesía, darlo, seguirlo y completarlo con instrucciones.
@@ -554,9 +554,9 @@ Respuesta: La palabra es «surtout».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20516) · [Clase siguiente →](#cl-20518)
+[← Clase anterior](#cl-20804) · [Clase siguiente →](#cl-20806)
 
-### Clase 3 de 8: Escribo para pedir consejo a una orientadora {#cl-20518}
+### Clase 3 de 8: Escribo para pedir consejo a una orientadora {#cl-20806}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar una carta formal breve con situación y pregunta. Pertenece al módulo «Pedir, dar y seguir consejos» de la unidad «Réagir et argumenter», donde se aprende a pedir consejo con cortesía, darlo, seguirlo y completarlo con instrucciones.
@@ -805,9 +805,9 @@ Respuesta: J’hésite entre le théâtre et le droit.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20517) · [Clase siguiente →](#cl-20519)
+[← Clase anterior](#cl-20805) · [Clase siguiente →](#cl-20807)
 
-### Clase 4 de 8: Pido orientación en una oficina {#cl-20519}
+### Clase 4 de 8: Pido orientación en una oficina {#cl-20807}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: formular peticiones corteses y confirmar lo entendido. Pertenece al módulo «Pedir, dar y seguir consejos» de la unidad «Réagir et argumenter», donde se aprende a pedir consejo con cortesía, darlo, seguirlo y completarlo con instrucciones.
@@ -1054,9 +1054,9 @@ Respuesta: Pourriez-vous répéter le nom du lycée, s’il vous plaît ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20518) · [Clase siguiente →](#cl-20520)
+[← Clase anterior](#cl-20806) · [Clase siguiente →](#cl-20808)
 
-### Clase 5 de 8: Escucho instrucciones para organizar una mochila de viaje {#cl-20520}
+### Clase 5 de 8: Escucho instrucciones para organizar una mochila de viaje {#cl-20808}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: marcar objetos y seguir indicaciones con en e y. Pertenece al módulo «Pedir, dar y seguir consejos» de la unidad «Réagir et argumenter», donde se aprende a pedir consejo con cortesía, darlo, seguirlo y completarlo con instrucciones.
@@ -1303,9 +1303,9 @@ Respuesta: Dentro del neceser.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20519) · [Clase siguiente →](#cl-20521)
+[← Clase anterior](#cl-20807) · [Clase siguiente →](#cl-20809)
 
-### Clase 6 de 8: Leo un folleto de un albergue de montaña {#cl-20521}
+### Clase 6 de 8: Leo un folleto de un albergue de montaña {#cl-20809}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: buscar la mejor opción usando condiciones y superlativos. Pertenece al módulo «Pedir, dar y seguir consejos» de la unidad «Réagir et argumenter», donde se aprende a pedir consejo con cortesía, darlo, seguirlo y completarlo con instrucciones.
@@ -1558,9 +1558,9 @@ Respuesta: Sí, paga la bicicleta.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20520) · [Clase siguiente →](#cl-20522)
+[← Clase anterior](#cl-20808) · [Clase siguiente →](#cl-20810)
 
-### Clase 7 de 8: Escribo recomendaciones para un recién llegado {#cl-20522}
+### Clase 7 de 8: Escribo recomendaciones para un recién llegado {#cl-20810}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: dar consejos con hipótesis en presente y en imperfecto. Pertenece al módulo «Pedir, dar y seguir consejos» de la unidad «Réagir et argumenter», donde se aprende a pedir consejo con cortesía, darlo, seguirlo y completarlo con instrucciones.
@@ -1809,9 +1809,9 @@ Respuesta: Si j’étais toi, je me reposerais.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20521) · [Clase siguiente →](#cl-20523)
+[← Clase anterior](#cl-20809) · [Clase siguiente →](#cl-20811)
 
-### Clase 8 de 8: Sigo o descarto los consejos que me dan {#cl-20523}
+### Clase 8 de 8: Sigo o descarto los consejos que me dan {#cl-20811}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: decir qué consejo se seguirá y por qué. Pertenece al módulo «Pedir, dar y seguir consejos» de la unidad «Réagir et argumenter», donde se aprende a pedir consejo con cortesía, darlo, seguirlo y completarlo con instrucciones.
@@ -2054,7 +2054,7 @@ Respuesta: Je ne vais pas le faire.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20522) · [Primera clase del OA siguiente →](idi-fra-2m-oam-10.md#cl-20524)
+[← Clase anterior](#cl-20810) · [Primera clase del OA siguiente →](idi-fra-2m-oam-10.md#cl-20812)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

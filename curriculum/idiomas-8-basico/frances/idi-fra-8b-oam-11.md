@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20292) · [Clase 2](#cl-20293) · [Clase 3](#cl-20294) · [Clase 4](#cl-20295) · [Clase 5](#cl-20296) · [Clase 6](#cl-20297) · [Clase 7](#cl-20298) · [Clase 8](#cl-20299)
+**Clases de este OA:** [Clase 1](#cl-20580) · [Clase 2](#cl-20581) · [Clase 3](#cl-20582) · [Clase 4](#cl-20583) · [Clase 5](#cl-20584) · [Clase 6](#cl-20585) · [Clase 7](#cl-20586) · [Clase 8](#cl-20587)
 
-### Clase 1 de 8: Leo la carta de alguien con un problema {#cl-20292}
+### Clase 1 de 8: Leo la carta de alguien con un problema {#cl-20580}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar el problema y completar sus causas. Pertenece al módulo «Justificar lo que siento y lo que no puedo» de la unidad «Vers le DELF A1», donde se aprende a explicar un problema, justificar una negativa y expresar un sentimiento.
@@ -297,9 +297,9 @@ Respuesta: La causa es que el autobús está averiado.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-8b-oam-10.md#cl-20291) · [Clase siguiente →](#cl-20293)
+[← Última clase del OA anterior](idi-fra-8b-oam-10.md#cl-20579) · [Clase siguiente →](#cl-20581)
 
-### Clase 2 de 8: Escucho excusas y ordeno los hechos {#cl-20293}
+### Clase 2 de 8: Escucho excusas y ordeno los hechos {#cl-20581}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: numerar frases según la cronología del relato. Pertenece al módulo «Justificar lo que siento y lo que no puedo» de la unidad «Vers le DELF A1», donde se aprende a explicar un problema, justificar una negativa y expresar un sentimiento.
@@ -538,9 +538,9 @@ Respuesta: Primero corrió; después está cansado.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20292) · [Clase siguiente →](#cl-20294)
+[← Clase anterior](#cl-20580) · [Clase siguiente →](#cl-20582)
 
-### Clase 3 de 8: Escribo causas y consecuencias {#cl-20294}
+### Clase 3 de 8: Escribo causas y consecuencias {#cl-20582}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: unir frases con parce que, car y alors. Pertenece al módulo «Justificar lo que siento y lo que no puedo» de la unidad «Vers le DELF A1», donde se aprende a explicar un problema, justificar una negativa y expresar un sentimiento.
@@ -773,9 +773,9 @@ Respuesta: J’ai faim, alors je prépare un sandwich.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20293) · [Clase siguiente →](#cl-20295)
+[← Clase anterior](#cl-20581) · [Clase siguiente →](#cl-20583)
 
-### Clase 4 de 8: Rechazo una invitación explicándome {#cl-20295}
+### Clase 4 de 8: Rechazo una invitación explicándome {#cl-20583}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: justificar una negativa y proponer otra ocasión. Pertenece al módulo «Justificar lo que siento y lo que no puedo» de la unidad «Vers le DELF A1», donde se aprende a explicar un problema, justificar una negativa y expresar un sentimiento.
@@ -1014,9 +1014,9 @@ Respuesta: On peut y aller dimanche, si vous voulez.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20294) · [Clase siguiente →](#cl-20296)
+[← Clase anterior](#cl-20582) · [Clase siguiente →](#cl-20584)
 
-### Clase 5 de 8: Escucho qué acaban de hacer {#cl-20296}
+### Clase 5 de 8: Escucho qué acaban de hacer {#cl-20584}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir lo recién hecho de lo que se está haciendo. Pertenece al módulo «Justificar lo que siento y lo que no puedo» de la unidad «Vers le DELF A1», donde se aprende a explicar un problema, justificar una negativa y expresar un sentimiento.
@@ -1259,9 +1259,9 @@ Respuesta: Je suis en train de dessiner.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20295) · [Clase siguiente →](#cl-20297)
+[← Clase anterior](#cl-20583) · [Clase siguiente →](#cl-20585)
 
-### Clase 6 de 8: Leo la columna de consejos de una revista {#cl-20297}
+### Clase 6 de 8: Leo la columna de consejos de una revista {#cl-20585}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: relacionar cada problema con su respuesta. Pertenece al módulo «Justificar lo que siento y lo que no puedo» de la unidad «Vers le DELF A1», donde se aprende a explicar un problema, justificar una negativa y expresar un sentimiento.
@@ -1494,9 +1494,9 @@ Respuesta: Sí, responde al problema.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20296) · [Clase siguiente →](#cl-20298)
+[← Clase anterior](#cl-20584) · [Clase siguiente →](#cl-20586)
 
-### Clase 7 de 8: Escribo a un amigo para pedirle consejo {#cl-20298}
+### Clase 7 de 8: Escribo a un amigo para pedirle consejo {#cl-20586}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar cerca de cien palabras con problema, sentimiento y pregunta. Pertenece al módulo «Justificar lo que siento y lo que no puedo» de la unidad «Vers le DELF A1», donde se aprende a explicar un problema, justificar una negativa y expresar un sentimiento.
@@ -1730,9 +1730,9 @@ Respuesta: Je suis triste, car mon ami part.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20297) · [Clase siguiente →](#cl-20299)
+[← Clase anterior](#cl-20585) · [Clase siguiente →](#cl-20587)
 
-### Clase 8 de 8: Describo mi situación con qui y que {#cl-20299}
+### Clase 8 de 8: Describo mi situación con qui y que {#cl-20587}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: explicar quién o qué causa un sentimiento. Pertenece al módulo «Justificar lo que siento y lo que no puedo» de la unidad «Vers le DELF A1», donde se aprende a explicar un problema, justificar una negativa y expresar un sentimiento.
@@ -1967,7 +1967,7 @@ Respuesta: C’est un jeu que j’adore.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20298) · [Primera clase del OA siguiente →](idi-fra-8b-oam-12.md#cl-20300)
+[← Clase anterior](#cl-20586) · [Primera clase del OA siguiente →](idi-fra-8b-oam-12.md#cl-20588)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

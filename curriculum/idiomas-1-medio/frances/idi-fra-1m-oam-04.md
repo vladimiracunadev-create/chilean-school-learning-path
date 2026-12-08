@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20356) · [Clase 2](#cl-20357) · [Clase 3](#cl-20358) · [Clase 4](#cl-20359) · [Clase 5](#cl-20360) · [Clase 6](#cl-20361) · [Clase 7](#cl-20362) · [Clase 8](#cl-20363)
+**Clases de este OA:** [Clase 1](#cl-20644) · [Clase 2](#cl-20645) · [Clase 3](#cl-20646) · [Clase 4](#cl-20647) · [Clase 5](#cl-20648) · [Clase 6](#cl-20649) · [Clase 7](#cl-20650) · [Clase 8](#cl-20651)
 
-### Clase 1 de 8: Quién será el autor de la nota {#cl-20356}
+### Clase 1 de 8: Quién será el autor de la nota {#cl-20644}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir en una conversación lo seguro, lo dudoso y lo supuesto. Pertenece al módulo «Dudas, certezas, emociones y juicios» de la unidad «Hier et aujourd’hui», donde se aprende a expresar duda, certeza y suposición, nombrar emociones y dar una opinión positiva o negativa.
@@ -303,9 +303,9 @@ Nadia : Je ne suis pas certaine.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-1m-oam-03.md#cl-20355) · [Clase siguiente →](#cl-20357)
+[← Última clase del OA anterior](idi-fra-1m-oam-03.md#cl-20643) · [Clase siguiente →](#cl-20645)
 
-### Clase 2 de 8: Diario de una semana difícil {#cl-20357}
+### Clase 2 de 8: Diario de una semana difícil {#cl-20645}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar las emociones de un personaje y los hechos que las provocan. Pertenece al módulo «Dudas, certezas, emociones y juicios» de la unidad «Hier et aujourd’hui», donde se aprende a expresar duda, certeza y suposición, nombrar emociones y dar una opinión positiva o negativa.
@@ -548,9 +548,9 @@ Respuesta: «J’ai mangé seule près de la fenêtre».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20356) · [Clase siguiente →](#cl-20358)
+[← Clase anterior](#cl-20644) · [Clase siguiente →](#cl-20646)
 
-### Clase 3 de 8: Hipótesis sobre un objeto misterioso {#cl-20358}
+### Clase 3 de 8: Hipótesis sobre un objeto misterioso {#cl-20646}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: proponer explicaciones con je suppose y j’imagine y señalar el grado de certeza. Pertenece al módulo «Dudas, certezas, emociones y juicios» de la unidad «Hier et aujourd’hui», donde se aprende a expresar duda, certeza y suposición, nombrar emociones y dar una opinión positiva o negativa.
@@ -796,9 +796,9 @@ Respuesta: On le tourne.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20357) · [Clase siguiente →](#cl-20359)
+[← Clase anterior](#cl-20645) · [Clase siguiente →](#cl-20647)
 
-### Clase 4 de 8: Cómo te sientes y por qué {#cl-20359}
+### Clase 4 de 8: Cómo te sientes y por qué {#cl-20647}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: conversar sobre estados de ánimo de personajes y reaccionar con tacto. Pertenece al módulo «Dudas, certezas, emociones y juicios» de la unidad «Hier et aujourd’hui», donde se aprende a expresar duda, certeza y suposición, nombrar emociones y dar una opinión positiva o negativa.
@@ -1046,9 +1046,9 @@ Respuesta: Tu as l’air triste. Ça va ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20358) · [Clase siguiente →](#cl-20360)
+[← Clase anterior](#cl-20646) · [Clase siguiente →](#cl-20648)
 
-### Clase 5 de 8: Mensajes de voz con emoción {#cl-20360}
+### Clase 5 de 8: Mensajes de voz con emoción {#cl-20648}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer tristeza, afecto o esperanza y la causa en cada mensaje. Pertenece al módulo «Dudas, certezas, emociones y juicios» de la unidad «Hier et aujourd’hui», donde se aprende a expresar duda, certeza y suposición, nombrar emociones y dar una opinión positiva o negativa.
@@ -1291,9 +1291,9 @@ Respuesta: Porque suspendieron el concierto.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20359) · [Clase siguiente →](#cl-20361)
+[← Clase anterior](#cl-20647) · [Clase siguiente →](#cl-20649)
 
-### Clase 6 de 8: Reseñas encontradas de una canción inventada {#cl-20361}
+### Clase 6 de 8: Reseñas encontradas de una canción inventada {#cl-20649}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: separar opiniones positivas y negativas y los pronombres que remiten a la canción. Pertenece al módulo «Dudas, certezas, emociones y juicios» de la unidad «Hier et aujourd’hui», donde se aprende a expresar duda, certeza y suposición, nombrar emociones y dar una opinión positiva o negativa.
@@ -1539,9 +1539,9 @@ Respuesta: Principalmente positiva, con un reparo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20360) · [Clase siguiente →](#cl-20362)
+[← Clase anterior](#cl-20648) · [Clase siguiente →](#cl-20650)
 
-### Clase 7 de 8: Lo adoro, no lo soporto {#cl-20362}
+### Clase 7 de 8: Lo adoro, no lo soporto {#cl-20650}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: dar un juicio sobre actividades usando pronombres directos. Pertenece al módulo «Dudas, certezas, emociones y juicios» de la unidad «Hier et aujourd’hui», donde se aprende a expresar duda, certeza y suposición, nombrar emociones y dar una opinión positiva o negativa.
@@ -1786,9 +1786,9 @@ Respuesta: Je le déteste, mais je dois le faire.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20361) · [Clase siguiente →](#cl-20363)
+[← Clase anterior](#cl-20649) · [Clase siguiente →](#cl-20651)
 
-### Clase 8 de 8: Carta de apoyo a un amigo {#cl-20363}
+### Clase 8 de 8: Carta de apoyo a un amigo {#cl-20651}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir una carta que exprese preocupación, esperanza y una opinión. Pertenece al módulo «Dudas, certezas, emociones y juicios» de la unidad «Hier et aujourd’hui», donde se aprende a expresar duda, certeza y suposición, nombrar emociones y dar una opinión positiva o negativa.
@@ -2040,7 +2040,7 @@ Tom
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20362) · [Primera clase del OA siguiente →](idi-fra-1m-oam-05.md#cl-20364)
+[← Clase anterior](#cl-20650) · [Primera clase del OA siguiente →](idi-fra-1m-oam-05.md#cl-20652)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

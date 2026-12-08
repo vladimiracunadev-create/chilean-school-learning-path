@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20628) · [Clase 2](#cl-20629) · [Clase 3](#cl-20630) · [Clase 4](#cl-20631) · [Clase 5](#cl-20632) · [Clase 6](#cl-20633) · [Clase 7](#cl-20634) · [Clase 8](#cl-20635)
+**Clases de este OA:** [Clase 1](#cl-20916) · [Clase 2](#cl-20917) · [Clase 3](#cl-20918) · [Clase 4](#cl-20919) · [Clase 5](#cl-20920) · [Clase 6](#cl-20921) · [Clase 7](#cl-20922) · [Clase 8](#cl-20923)
 
-### Clase 1 de 8: Artículo sobre jardines en los techos {#cl-20628}
+### Clase 1 de 8: Artículo sobre jardines en los techos {#cl-20916}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: marcar la idea principal de cada párrafo y descartar ejemplos. Pertenece al módulo «Sintetizar y reformular» de la unidad «Analyser et raisonner», donde se aprende a sintetizar y reformular con palabras propias el contenido de documentos variados.
@@ -286,9 +286,9 @@ Respuesta: La création de liens.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-3m-oam-07.md#cl-20627) · [Clase siguiente →](#cl-20629)
+[← Última clase del OA anterior](idi-fra-3m-oam-07.md#cl-20915) · [Clase siguiente →](#cl-20917)
 
-### Clase 2 de 8: Charla sobre baterías recicladas {#cl-20629}
+### Clase 2 de 8: Charla sobre baterías recicladas {#cl-20917}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: tomar notas con abreviaturas y esquema. Pertenece al módulo «Sintetizar y reformular» de la unidad «Analyser et raisonner», donde se aprende a sintetizar y reformular con palabras propias el contenido de documentos variados.
@@ -516,9 +516,9 @@ Respuesta: A la batería.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20628) · [Clase siguiente →](#cl-20630)
+[← Clase anterior](#cl-20916) · [Clase siguiente →](#cl-20918)
 
-### Clase 3 de 8: Decirlo con otras palabras {#cl-20630}
+### Clase 3 de 8: Decirlo con otras palabras {#cl-20918}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: reformular frases sin copiar usando sinónimos y nominalización. Pertenece al módulo «Sintetizar y reformular» de la unidad «Analyser et raisonner», donde se aprende a sintetizar y reformular con palabras propias el contenido de documentos variados.
@@ -760,9 +760,9 @@ Respuesta: Le public a augmenté.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20629) · [Clase siguiente →](#cl-20631)
+[← Clase anterior](#cl-20917) · [Clase siguiente →](#cl-20919)
 
-### Clase 4 de 8: Texto de innovación tecnológica en la pesca artesanal {#cl-20631}
+### Clase 4 de 8: Texto de innovación tecnológica en la pesca artesanal {#cl-20919}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: completar un esquema de problema, solución y efecto. Pertenece al módulo «Sintetizar y reformular» de la unidad «Analyser et raisonner», donde se aprende a sintetizar y reformular con palabras propias el contenido de documentos variados.
@@ -998,9 +998,9 @@ Respuesta: La régularité des revenus.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20630) · [Clase siguiente →](#cl-20632)
+[← Clase anterior](#cl-20918) · [Clase siguiente →](#cl-20920)
 
-### Clase 5 de 8: Calendario de obras de una cooperativa solar {#cl-20632}
+### Clase 5 de 8: Calendario de obras de una cooperativa solar {#cl-20920}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ubicar qué estará terminado antes de cada etapa gracias al futur antérieur. Pertenece al módulo «Sintetizar y reformular» de la unidad «Analyser et raisonner», donde se aprende a sintetizar y reformular con palabras propias el contenido de documentos variados.
@@ -1248,9 +1248,9 @@ Respuesta: l’équipe aura terminé
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20631) · [Clase siguiente →](#cl-20633)
+[← Clase anterior](#cl-20919) · [Clase siguiente →](#cl-20921)
 
-### Clase 6 de 8: Dos resúmenes del mismo informe {#cl-20633}
+### Clase 6 de 8: Dos resúmenes del mismo informe {#cl-20921}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: decidir cuál es fiel y señalar las deformaciones del otro. Pertenece al módulo «Sintetizar y reformular» de la unidad «Analyser et raisonner», donde se aprende a sintetizar y reformular con palabras propias el contenido de documentos variados.
@@ -1484,9 +1484,9 @@ Respuesta: No: es opinión de quien resume.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20632) · [Clase siguiente →](#cl-20634)
+[← Clase anterior](#cl-20920) · [Clase siguiente →](#cl-20922)
 
-### Clase 7 de 8: Contar un hallazgo en un minuto {#cl-20634}
+### Clase 7 de 8: Contar un hallazgo en un minuto {#cl-20922}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: reformular de viva voz una noticia científica leída, sin repetir sus frases. Pertenece al módulo «Sintetizar y reformular» de la unidad «Analyser et raisonner», donde se aprende a sintetizar y reformular con palabras propias el contenido de documentos variados.
@@ -1732,9 +1732,9 @@ Respuesta: couleur, insectes, compter, jaune, limité
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20633) · [Clase siguiente →](#cl-20635)
+[← Clase anterior](#cl-20921) · [Clase siguiente →](#cl-20923)
 
-### Clase 8 de 8: Síntesis de dos fuentes sobre la energía {#cl-20635}
+### Clase 8 de 8: Síntesis de dos fuentes sobre la energía {#cl-20923}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar unas 100 palabras que reúnan ambas sin opinar. Pertenece al módulo «Sintetizar y reformular» de la unidad «Analyser et raisonner», donde se aprende a sintetizar y reformular con palabras propias el contenido de documentos variados.
@@ -1970,7 +1970,7 @@ Respuesta: Selon la commune, ses dépenses d’électricité ont baissé.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20634) · [Primera clase del OA siguiente →](idi-fra-3m-oam-09.md#cl-20636)
+[← Clase anterior](#cl-20922) · [Primera clase del OA siguiente →](idi-fra-3m-oam-09.md#cl-20924)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

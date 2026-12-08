@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20308) · [Clase 2](#cl-20309) · [Clase 3](#cl-20310) · [Clase 4](#cl-20311) · [Clase 5](#cl-20312) · [Clase 6](#cl-20313) · [Clase 7](#cl-20314) · [Clase 8](#cl-20315)
+**Clases de este OA:** [Clase 1](#cl-20596) · [Clase 2](#cl-20597) · [Clase 3](#cl-20598) · [Clase 4](#cl-20599) · [Clase 5](#cl-20600) · [Clase 6](#cl-20601) · [Clase 7](#cl-20602) · [Clase 8](#cl-20603)
 
-### Clase 1 de 8: Leo la agenda de un viaje {#cl-20308}
+### Clase 1 de 8: Leo la agenda de un viaje {#cl-20596}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ubicar actividades antes, durante y después. Pertenece al módulo «Desde cuándo, hace cuánto y dentro de cuánto» de la unidad «Vers le DELF A1», donde se aprende a situar hechos en el tiempo y el espacio usando duración, pasado y futuro.
@@ -286,9 +286,9 @@ Respuesta: Habla el lunes.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-8b-oam-12.md#cl-20307) · [Clase siguiente →](#cl-20309)
+[← Última clase del OA anterior](idi-fra-8b-oam-12.md#cl-20595) · [Clase siguiente →](#cl-20597)
 
-### Clase 2 de 8: Escucho desde cuándo lo hacen {#cl-20309}
+### Clase 2 de 8: Escucho desde cuándo lo hacen {#cl-20597}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir depuis, il y a y dans. Pertenece al módulo «Desde cuándo, hace cuánto y dentro de cuánto» de la unidad «Vers le DELF A1», donde se aprende a situar hechos en el tiempo y el espacio usando duración, pasado y futuro.
@@ -525,9 +525,9 @@ Respuesta: «Il y a un mois» ya pasó; «dans un mois» vendrá.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20308) · [Clase siguiente →](#cl-20310)
+[← Clase anterior](#cl-20596) · [Clase siguiente →](#cl-20598)
 
-### Clase 3 de 8: Escribo mi línea de tiempo imaginaria {#cl-20310}
+### Clase 3 de 8: Escribo mi línea de tiempo imaginaria {#cl-20598}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar hechos con duración y fecha. Pertenece al módulo «Desde cuándo, hace cuánto y dentro de cuánto» de la unidad «Vers le DELF A1», donde se aprende a situar hechos en el tiempo y el espacio usando duración, pasado y futuro.
@@ -765,9 +765,9 @@ Respuesta: je chanterai
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20309) · [Clase siguiente →](#cl-20311)
+[← Clase anterior](#cl-20597) · [Clase siguiente →](#cl-20599)
 
-### Clase 4 de 8: Entrevisto sobre fechas y duraciones {#cl-20311}
+### Clase 4 de 8: Entrevisto sobre fechas y duraciones {#cl-20599}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar desde cuándo y hace cuánto. Pertenece al módulo «Desde cuándo, hace cuánto y dentro de cuánto» de la unidad «Vers le DELF A1», donde se aprende a situar hechos en el tiempo y el espacio usando duración, pasado y futuro.
@@ -1006,9 +1006,9 @@ Respuesta: Depuis l’âge de six ans.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20310) · [Clase siguiente →](#cl-20312)
+[← Clase anterior](#cl-20598) · [Clase siguiente →](#cl-20600)
 
-### Clase 5 de 8: Escucho pronósticos y promesas {#cl-20312}
+### Clase 5 de 8: Escucho pronósticos y promesas {#cl-20600}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer el futuro simple en anuncios breves. Pertenece al módulo «Desde cuándo, hace cuánto y dentro de cuánto» de la unidad «Vers le DELF A1», donde se aprende a situar hechos en el tiempo y el espacio usando duración, pasado y futuro.
@@ -1248,9 +1248,9 @@ Respuesta: La primera es promesa; la segunda, pronóstico.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20311) · [Clase siguiente →](#cl-20313)
+[← Clase anterior](#cl-20599) · [Clase siguiente →](#cl-20601)
 
-### Clase 6 de 8: Escribo una guía breve para turistas {#cl-20313}
+### Clase 6 de 8: Escribo una guía breve para turistas {#cl-20601}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: ubicar lugares y horarios en un texto de turismo propio. Pertenece al módulo «Desde cuándo, hace cuánto y dentro de cuánto» de la unidad «Vers le DELF A1», donde se aprende a situar hechos en el tiempo y el espacio usando duración, pasado y futuro.
@@ -1488,9 +1488,9 @@ Respuesta: Visitez le parc l’après-midi.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20312) · [Clase siguiente →](#cl-20314)
+[← Clase anterior](#cl-20600) · [Clase siguiente →](#cl-20602)
 
-### Clase 7 de 8: Escribo cómo será mi próximo verano {#cl-20314}
+### Clase 7 de 8: Escribo cómo será mi próximo verano {#cl-20602}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: usar el futuro simple con marcadores de tiempo y lugar. Pertenece al módulo «Desde cuándo, hace cuánto y dentro de cuánto» de la unidad «Vers le DELF A1», donde se aprende a situar hechos en el tiempo y el espacio usando duración, pasado y futuro.
@@ -1728,9 +1728,9 @@ Respuesta: Il fera froid, alors je mettrai un manteau.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20313) · [Clase siguiente →](#cl-20315)
+[← Clase anterior](#cl-20601) · [Clase siguiente →](#cl-20603)
 
-### Clase 8 de 8: Pido datos de un curso por teléfono {#cl-20315}
+### Clase 8 de 8: Pido datos de un curso por teléfono {#cl-20603}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: averiguar precios, fechas, horarios y duración. Pertenece al módulo «Desde cuándo, hace cuánto y dentro de cuánto» de la unidad «Vers le DELF A1», donde se aprende a situar hechos en el tiempo y el espacio usando duración, pasado y futuro.
@@ -1975,7 +1975,7 @@ Respuesta: À seize heures, c’est ça ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20314) · [Primera clase del OA siguiente →](idi-fra-8b-oam-14.md#cl-20316)
+[← Clase anterior](#cl-20602) · [Primera clase del OA siguiente →](idi-fra-8b-oam-14.md#cl-20604)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

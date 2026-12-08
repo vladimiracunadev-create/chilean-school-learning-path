@@ -1,6 +1,6 @@
 # Responsabilidad Personal y Social · EPJA Media N1 y N2
 
-[⬅️ Índice de asignaturas EPJA](README.md) · [← Pensamiento Computacional · EPJA Media N1 y N2](pensamiento-computacional-epja-nm1y2.md)
+[⬅️ Índice de asignaturas EPJA](README.md) · [← Pensamiento Computacional · EPJA Media N1 y N2](pensamiento-computacional-epja-nm1y2.md) · [Ciencias Naturales · EPJA Básica N3 →](ciencias-naturales-epja-nb3.md)
 
 **16 actividades de desempeño (objetivos) · 48 clases · cuaderno del estudiante escrito en 48 de 48 clases · revisión humana pendiente**
 

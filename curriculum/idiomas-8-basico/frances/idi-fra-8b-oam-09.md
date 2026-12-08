@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20276) · [Clase 2](#cl-20277) · [Clase 3](#cl-20278) · [Clase 4](#cl-20279) · [Clase 5](#cl-20280) · [Clase 6](#cl-20281) · [Clase 7](#cl-20282) · [Clase 8](#cl-20283)
+**Clases de este OA:** [Clase 1](#cl-20564) · [Clase 2](#cl-20565) · [Clase 3](#cl-20566) · [Clase 4](#cl-20567) · [Clase 5](#cl-20568) · [Clase 6](#cl-20569) · [Clase 7](#cl-20570) · [Clase 8](#cl-20571)
 
-### Clase 1 de 8: Escucho un itinerario y lo sigo {#cl-20276}
+### Clase 1 de 8: Escucho un itinerario y lo sigo {#cl-20564}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: marcar el recorrido indicado en un plano descrito. Pertenece al módulo «Instrucciones, consejos y planes» de la unidad «Vivre ensemble», donde se aprende a dar y seguir instrucciones, aconsejar e invitar hablando de lo que se va a hacer.
@@ -296,9 +296,9 @@ Respuesta: Doblas a la izquierda en la tercera calle.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-8b-oam-08.md#cl-20275) · [Clase siguiente →](#cl-20277)
+[← Última clase del OA anterior](idi-fra-8b-oam-08.md#cl-20563) · [Clase siguiente →](#cl-20565)
 
-### Clase 2 de 8: Leo la receta de unas crêpes {#cl-20277}
+### Clase 2 de 8: Leo la receta de unas crêpes {#cl-20565}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ordenar pasos e ingredientes de una receta. Pertenece al módulo «Instrucciones, consejos y planes» de la unidad «Vivre ensemble», donde se aprende a dar y seguir instrucciones, aconsejar e invitar hablando de lo que se va a hacer.
@@ -538,9 +538,9 @@ Respuesta: No viertas todo de una vez.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20276) · [Clase siguiente →](#cl-20278)
+[← Clase anterior](#cl-20564) · [Clase siguiente →](#cl-20566)
 
-### Clase 3 de 8: Escribo cómo llegar a mi barrio inventado {#cl-20278}
+### Clase 3 de 8: Escribo cómo llegar a mi barrio inventado {#cl-20566}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar una carta que indica dónde vive un personaje. Pertenece al módulo «Instrucciones, consejos y planes» de la unidad «Vivre ensemble», donde se aprende a dar y seguir instrucciones, aconsejar e invitar hablando de lo que se va a hacer.
@@ -783,9 +783,9 @@ Respuesta: près du cinéma.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20277) · [Clase siguiente →](#cl-20279)
+[← Clase anterior](#cl-20565) · [Clase siguiente →](#cl-20567)
 
-### Clase 4 de 8: Respondo preguntas de turistas {#cl-20279}
+### Clase 4 de 8: Respondo preguntas de turistas {#cl-20567}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: dar un itinerario oral con imperativo y puntos de referencia. Pertenece al módulo «Instrucciones, consejos y planes» de la unidad «Vivre ensemble», donde se aprende a dar y seguir instrucciones, aconsejar e invitar hablando de lo que se va a hacer.
@@ -1026,9 +1026,9 @@ Respuesta: Tournez à gauche.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20278) · [Clase siguiente →](#cl-20280)
+[← Clase anterior](#cl-20566) · [Clase siguiente →](#cl-20568)
 
-### Clase 5 de 8: Escucho consejos para estudiar mejor {#cl-20280}
+### Clase 5 de 8: Escucho consejos para estudiar mejor {#cl-20568}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer consejo, orden y advertencia. Pertenece al módulo «Instrucciones, consejos y planes» de la unidad «Vivre ensemble», donde se aprende a dar y seguir instrucciones, aconsejar e invitar hablando de lo que se va a hacer.
@@ -1275,9 +1275,9 @@ Respuesta: Una orden.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20279) · [Clase siguiente →](#cl-20281)
+[← Clase anterior](#cl-20567) · [Clase siguiente →](#cl-20569)
 
-### Clase 6 de 8: Escribo consejos para quien empieza francés {#cl-20281}
+### Clase 6 de 8: Escribo consejos para quien empieza francés {#cl-20569}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: usar il faut, tu dois, tu devrais y je te conseille. Pertenece al módulo «Instrucciones, consejos y planes» de la unidad «Vivre ensemble», donde se aprende a dar y seguir instrucciones, aconsejar e invitar hablando de lo que se va a hacer.
@@ -1518,9 +1518,9 @@ Respuesta: Tu devrais lire chaque soir.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20280) · [Clase siguiente →](#cl-20282)
+[← Clase anterior](#cl-20568) · [Clase siguiente →](#cl-20570)
 
-### Clase 7 de 8: Escribo el plan de una tarde con amigos {#cl-20282}
+### Clase 7 de 8: Escribo el plan de una tarde con amigos {#cl-20570}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: anunciar actividades en futuro cercano e invitar. Pertenece al módulo «Instrucciones, consejos y planes» de la unidad «Vivre ensemble», donde se aprende a dar y seguir instrucciones, aconsejar e invitar hablando de lo que se va a hacer.
@@ -1763,9 +1763,9 @@ Respuesta: Prête-moi ton ballon.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20281) · [Clase siguiente →](#cl-20283)
+[← Clase anterior](#cl-20569) · [Clase siguiente →](#cl-20571)
 
-### Clase 8 de 8: Enseño paso a paso un juego {#cl-20283}
+### Clase 8 de 8: Enseño paso a paso un juego {#cl-20571}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: explicar instrucciones y comprobar que se entendieron. Pertenece al módulo «Instrucciones, consejos y planes» de la unidad «Vivre ensemble», donde se aprende a dar y seguir instrucciones, aconsejar e invitar hablando de lo que se va a hacer.
@@ -2004,7 +2004,7 @@ Respuesta: Tu as compris ? y repito la regla.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20282) · [Primera clase del OA siguiente →](idi-fra-8b-oam-10.md#cl-20284)
+[← Clase anterior](#cl-20570) · [Primera clase del OA siguiente →](idi-fra-8b-oam-10.md#cl-20572)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

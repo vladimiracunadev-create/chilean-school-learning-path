@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20140) · [Clase 2](#cl-20141) · [Clase 3](#cl-20142) · [Clase 4](#cl-20143) · [Clase 5](#cl-20144) · [Clase 6](#cl-20145) · [Clase 7](#cl-20146) · [Clase 8](#cl-20147)
+**Clases de este OA:** [Clase 1](#cl-20428) · [Clase 2](#cl-20429) · [Clase 3](#cl-20430) · [Clase 4](#cl-20431) · [Clase 5](#cl-20432) · [Clase 6](#cl-20433) · [Clase 7](#cl-20434) · [Clase 8](#cl-20435)
 
-### Clase 1 de 8: Una ciudad por la radio {#cl-20140}
+### Clase 1 de 8: Una ciudad por la radio {#cl-20428}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar ubicación, población aproximada y lugares de una ciudad. Pertenece al módulo «Hablar de un lugar» de la unidad «En ville et en route», donde se aprende a pedir y dar información general sobre una ciudad o un pueblo.
@@ -289,9 +289,9 @@ Respuesta: Il n’y a pas d’aéroport.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-7b-oam-06.md#cl-20139) · [Clase siguiente →](#cl-20141)
+[← Última clase del OA anterior](idi-fra-7b-oam-06.md#cl-20427) · [Clase siguiente →](#cl-20429)
 
-### Clase 2 de 8: Folleto turístico de un pueblo inventado {#cl-20141}
+### Clase 2 de 8: Folleto turístico de un pueblo inventado {#cl-20429}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer un folleto y completar una ficha del lugar. Pertenece al módulo «Hablar de un lugar» de la unidad «En ville et en route», donde se aprende a pedir y dar información general sobre una ciudad o un pueblo.
@@ -534,9 +534,9 @@ Respuesta: Hay que ver el castillo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20140) · [Clase siguiente →](#cl-20142)
+[← Clase anterior](#cl-20428) · [Clase siguiente →](#cl-20430)
 
-### Clase 3 de 8: Qué hay en mi barrio inventado {#cl-20142}
+### Clase 3 de 8: Qué hay en mi barrio inventado {#cl-20430}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: describir los lugares de un barrio con il y a. Pertenece al módulo «Hablar de un lugar» de la unidad «En ville et en route», donde se aprende a pedir y dar información general sobre una ciudad o un pueblo.
@@ -775,9 +775,9 @@ Respuesta: Il n’y a pas de musée, mais il y a une bibliothèque.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20141) · [Clase siguiente →](#cl-20143)
+[← Clase anterior](#cl-20429) · [Clase siguiente →](#cl-20431)
 
-### Clase 4 de 8: Este, esta, estos {#cl-20143}
+### Clase 4 de 8: Este, esta, estos {#cl-20431}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: usar los demostrativos al señalar lugares. Pertenece al módulo «Hablar de un lugar» de la unidad «En ville et en route», donde se aprende a pedir y dar información general sobre una ciudad o un pueblo.
@@ -1020,9 +1020,9 @@ Respuesta: Ces rues sont calmes.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20142) · [Clase siguiente →](#cl-20144)
+[← Clase anterior](#cl-20430) · [Clase siguiente →](#cl-20432)
 
-### Clase 5 de 8: En la oficina de turismo {#cl-20144}
+### Clase 5 de 8: En la oficina de turismo {#cl-20432}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: entender peticiones con je voudrais y las recomendaciones. Pertenece al módulo «Hablar de un lugar» de la unidad «En ville et en route», donde se aprende a pedir y dar información general sobre una ciudad o un pueblo.
@@ -1259,9 +1259,9 @@ Respuesta: No, ese día está cerrado.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20143) · [Clase siguiente →](#cl-20145)
+[← Clase anterior](#cl-20431) · [Clase siguiente →](#cl-20433)
 
-### Clase 6 de 8: Guía breve de Bruselas {#cl-20145}
+### Clase 6 de 8: Guía breve de Bruselas {#cl-20433}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer datos verificables de una ciudad y localizar información. Pertenece al módulo «Hablar de un lugar» de la unidad «En ville et en route», donde se aprende a pedir y dar información general sobre una ciudad o un pueblo.
@@ -1504,9 +1504,9 @@ Respuesta: No, la guía dice 1958.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20144) · [Clase siguiente →](#cl-20146)
+[← Clase anterior](#cl-20432) · [Clase siguiente →](#cl-20434)
 
-### Clase 7 de 8: Recomiendo mi ciudad {#cl-20146}
+### Clase 7 de 8: Recomiendo mi ciudad {#cl-20434}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: recomendar visitas con il faut y vous devez. Pertenece al módulo «Hablar de un lugar» de la unidad «En ville et en route», donde se aprende a pedir y dar información general sobre una ciudad o un pueblo.
@@ -1745,9 +1745,9 @@ Respuesta: Il faut voir le parc parce qu’il est calme.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20145) · [Clase siguiente →](#cl-20147)
+[← Clase anterior](#cl-20433) · [Clase siguiente →](#cl-20435)
 
-### Clase 8 de 8: Una postal del lugar {#cl-20147}
+### Clase 8 de 8: Una postal del lugar {#cl-20435}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir una postal que describa un lugar. Pertenece al módulo «Hablar de un lugar» de la unidad «En ville et en route», donde se aprende a pedir y dar información general sobre una ciudad o un pueblo.
@@ -1990,7 +1990,7 @@ Respuesta: Il y a un musée. J’adore ce musée !
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20146) · [Primera clase del OA siguiente →](idi-fra-7b-oam-08.md#cl-20148)
+[← Clase anterior](#cl-20434) · [Primera clase del OA siguiente →](idi-fra-7b-oam-08.md#cl-20436)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

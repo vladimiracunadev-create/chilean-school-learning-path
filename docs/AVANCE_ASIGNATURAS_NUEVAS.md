@@ -159,6 +159,14 @@ Fuente: [programas de estudio EPJA](https://www.curriculumnacional.cl/Curriculum
 | Matemática · EPJA Media N1 | 16 | 96 | 96 | 0 | 100 % |
 | Pensamiento Computacional · EPJA Media N1 y N2 | 16 | 96 | 96 | 0 | 100 % |
 | Responsabilidad Personal y Social · EPJA Media N1 y N2 | 16 | 96 | 96 | 0 | 100 % |
+| Religión Católica | 70 | 420 | 420 | 0 | 100 % |
+| Religión Evangélica | 60 | 407 | 407 | 0 | 100 % |
+| Religión Ortodoxa | 8 | 37 | 37 | 0 | 100 % |
+| Religión Bahá'í | 15 | 105 | 105 | 0 | 100 % |
+| Ciencias Naturales · EPJA Básica N3 | 16 | 96 | 96 | 0 | 100 % |
+| Lenguaje y Comunicación · EPJA Básica N3 | 16 | 96 | 96 | 0 | 100 % |
+| Matemática · EPJA Básica N3 | 16 | 96 | 96 | 0 | 100 % |
+| Francés | 120 | 860 | 860 | 0 | 100 % |
 
 <!-- /EPJA:avance -->
 

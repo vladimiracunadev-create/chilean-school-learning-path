@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20188) · [Clase 2](#cl-20189) · [Clase 3](#cl-20190) · [Clase 4](#cl-20191) · [Clase 5](#cl-20192) · [Clase 6](#cl-20193) · [Clase 7](#cl-20194) · [Clase 8](#cl-20195)
+**Clases de este OA:** [Clase 1](#cl-20476) · [Clase 2](#cl-20477) · [Clase 3](#cl-20478) · [Clase 4](#cl-20479) · [Clase 5](#cl-20480) · [Clase 6](#cl-20481) · [Clase 7](#cl-20482) · [Clase 8](#cl-20483)
 
-### Clase 1 de 8: En la oficina de objetos perdidos {#cl-20188}
+### Clase 1 de 8: En la oficina de objetos perdidos {#cl-20476}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar un objeto por su forma, color y material. Pertenece al módulo «Describir objetos simples» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir objetos por forma, tamaño, color y uso, y preguntar el precio.
@@ -306,9 +306,9 @@ Respuesta: Entrega el material: metal.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-7b-oam-12.md#cl-20187) · [Clase siguiente →](#cl-20189)
+[← Última clase del OA anterior](idi-fra-7b-oam-12.md#cl-20475) · [Clase siguiente →](#cl-20477)
 
-### Clase 2 de 8: Un catálogo de segunda mano {#cl-20189}
+### Clase 2 de 8: Un catálogo de segunda mano {#cl-20477}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer anuncios y comparar tamaño y precio. Pertenece al módulo «Describir objetos simples» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir objetos por forma, tamaño, color y uso, y preguntar el precio.
@@ -568,9 +568,9 @@ Respuesta: La caja es más pequeña.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20188) · [Clase siguiente →](#cl-20190)
+[← Clase anterior](#cl-20476) · [Clase siguiente →](#cl-20478)
 
-### Clase 3 de 8: Qué objeto es {#cl-20190}
+### Clase 3 de 8: Qué objeto es {#cl-20478}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: describir un objeto sin nombrarlo para que lo adivinen. Pertenece al módulo «Describir objetos simples» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir objetos por forma, tamaño, color y uso, y preguntar el precio.
@@ -820,9 +820,9 @@ Respuesta: C’est un objet en métal. Ça sert à couper.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20189) · [Clase siguiente →](#cl-20191)
+[← Clase anterior](#cl-20477) · [Clase siguiente →](#cl-20479)
 
-### Clase 4 de 8: Ficha de un objeto {#cl-20191}
+### Clase 4 de 8: Ficha de un objeto {#cl-20479}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir la ficha de un objeto con forma, material y uso. Pertenece al módulo «Describir objetos simples» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir objetos por forma, tamaño, color y uso, y preguntar el precio.
@@ -1076,9 +1076,9 @@ Respuesta: Une vieille gourde grise.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20190) · [Clase siguiente →](#cl-20192)
+[← Clase anterior](#cl-20478) · [Clase siguiente →](#cl-20480)
 
-### Clase 5 de 8: Cuánto cuesta {#cl-20192}
+### Clase 5 de 8: Cuánto cuesta {#cl-20480}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: entender precios con números hasta cien. Pertenece al módulo «Describir objetos simples» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir objetos por forma, tamaño, color y uso, y preguntar el precio.
@@ -1340,9 +1340,9 @@ Respuesta: Trois euros.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20191) · [Clase siguiente →](#cl-20193)
+[← Clase anterior](#cl-20479) · [Clase siguiente →](#cl-20481)
 
-### Clase 6 de 8: Las piezas de un juego {#cl-20193}
+### Clase 6 de 8: Las piezas de un juego {#cl-20481}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: leer la descripción de un juego y escribir qué piezas trae y cómo son. Pertenece al módulo «Describir objetos simples» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir objetos por forma, tamaño, color y uso, y preguntar el precio.
@@ -1594,9 +1594,9 @@ Respuesta: Six (seis).
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20192) · [Clase siguiente →](#cl-20194)
+[← Clase anterior](#cl-20480) · [Clase siguiente →](#cl-20482)
 
-### Clase 7 de 8: Compro en el mercado {#cl-20194}
+### Clase 7 de 8: Compro en el mercado {#cl-20482}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar precios, comparar y decidir una compra con dinero de juego. Pertenece al módulo «Describir objetos simples» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir objetos por forma, tamaño, color y uso, y preguntar el precio.
@@ -1844,9 +1844,9 @@ Respuesta: El juego de 8 euros: «Je prends le jeu de huit euros».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20193) · [Clase siguiente →](#cl-20195)
+[← Clase anterior](#cl-20481) · [Clase siguiente →](#cl-20483)
 
-### Clase 8 de 8: Anuncio para vender {#cl-20195}
+### Clase 8 de 8: Anuncio para vender {#cl-20483}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar un anuncio breve de un objeto. Pertenece al módulo «Describir objetos simples» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir objetos por forma, tamaño, color y uso, y preguntar el precio.
@@ -2096,7 +2096,7 @@ Respuesta: Une belle trottinette.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20194) · [Primera clase del OA siguiente →](idi-fra-7b-oam-14.md#cl-20196)
+[← Clase anterior](#cl-20482) · [Primera clase del OA siguiente →](idi-fra-7b-oam-14.md#cl-20484)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

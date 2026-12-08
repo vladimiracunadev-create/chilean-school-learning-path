@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20740) · [Clase 2](#cl-20741) · [Clase 3](#cl-20742) · [Clase 4](#cl-20743) · [Clase 5](#cl-20744) · [Clase 6](#cl-20745) · [Clase 7](#cl-20746) · [Clase 8](#cl-20747)
+**Clases de este OA:** [Clase 1](#cl-21028) · [Clase 2](#cl-21029) · [Clase 3](#cl-21030) · [Clase 4](#cl-21031) · [Clase 5](#cl-21032) · [Clase 6](#cl-21033) · [Clase 7](#cl-21034) · [Clase 8](#cl-21035)
 
-### Clase 1 de 8: Leo predicciones sobre los oficios del futuro {#cl-20740}
+### Clase 1 de 8: Leo predicciones sobre los oficios del futuro {#cl-21028}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: clasificar lo seguro, lo probable y lo dudoso. Pertenece al módulo «Imaginar hipótesis y poner condiciones» de la unidad «Raisonner et synthétiser», donde se aprende a formular hipótesis en presente, futuro y pasado, y poner condiciones al proponer.
@@ -301,9 +301,9 @@ Respuesta: Probable.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-4m-oam-06.md#cl-20739) · [Clase siguiente →](#cl-20741)
+[← Última clase del OA anterior](idi-fra-4m-oam-06.md#cl-21027) · [Clase siguiente →](#cl-21029)
 
-### Clase 2 de 8: Escucho a quien lamenta lo que no estudió {#cl-20741}
+### Clase 2 de 8: Escucho a quien lamenta lo que no estudió {#cl-21029}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir lo que ocurrió de lo que habría ocurrido. Pertenece al módulo «Imaginar hipótesis y poner condiciones» de la unidad «Raisonner et synthétiser», donde se aprende a formular hipótesis en presente, futuro y pasado, y poner condiciones al proponer.
@@ -552,9 +552,9 @@ Respuesta: Todavía puede ocurrir.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20740) · [Clase siguiente →](#cl-20742)
+[← Clase anterior](#cl-21028) · [Clase siguiente →](#cl-21030)
 
-### Clase 3 de 8: Escribo tres tiempos de una misma hipótesis {#cl-20742}
+### Clase 3 de 8: Escribo tres tiempos de una misma hipótesis {#cl-21030}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: transformar frases con si entre presente, imperfecto y pluscuamperfecto. Pertenece al módulo «Imaginar hipótesis y poner condiciones» de la unidad «Raisonner et synthétiser», donde se aprende a formular hipótesis en presente, futuro y pasado, y poner condiciones al proponer.
@@ -797,9 +797,9 @@ Respuesta: S’ils étaient partis tôt, ils seraient arrivés à l’heure.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20741) · [Clase siguiente →](#cl-20743)
+[← Clase anterior](#cl-21029) · [Clase siguiente →](#cl-21031)
 
-### Clase 4 de 8: Imagino qué haría con una beca en el extranjero {#cl-20743}
+### Clase 4 de 8: Imagino qué haría con una beca en el extranjero {#cl-21031}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: encadenar hipótesis y responder repreguntas. Pertenece al módulo «Imaginar hipótesis y poner condiciones» de la unidad «Raisonner et synthétiser», donde se aprende a formular hipótesis en presente, futuro y pasado, y poner condiciones al proponer.
@@ -1042,9 +1042,9 @@ Respuesta: Je chercherais un petit travail à l’université ou je dépenserais
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20742) · [Clase siguiente →](#cl-20744)
+[← Clase anterior](#cl-21030) · [Clase siguiente →](#cl-21032)
 
-### Clase 5 de 8: Escribo las condiciones para compartir departamento {#cl-20744}
+### Clase 5 de 8: Escribo las condiciones para compartir departamento {#cl-21032}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: fijar condiciones con si, pourvu que y au cas où. Pertenece al módulo «Imaginar hipótesis y poner condiciones» de la unidad «Raisonner et synthétiser», donde se aprende a formular hipótesis en presente, futuro y pasado, y poner condiciones al proponer.
@@ -1283,9 +1283,9 @@ Respuesta: Au cas où le chauffage tomberait en panne, nous appellerions le prop
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20743) · [Clase siguiente →](#cl-20745)
+[← Clase anterior](#cl-21031) · [Clase siguiente →](#cl-21033)
 
-### Clase 6 de 8: Escucho un plan de viaje con muchas condiciones {#cl-20745}
+### Clase 6 de 8: Escucho un plan de viaje con muchas condiciones {#cl-21033}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: anotar qué se hará en cada caso. Pertenece al módulo «Imaginar hipótesis y poner condiciones» de la unidad «Raisonner et synthétiser», donde se aprende a formular hipótesis en presente, futuro y pasado, y poner condiciones al proponer.
@@ -1532,9 +1532,9 @@ Respuesta: Si no reservan hoy, pagarán más.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20744) · [Clase siguiente →](#cl-20746)
+[← Clase anterior](#cl-21032) · [Clase siguiente →](#cl-21034)
 
-### Clase 7 de 8: Leo un relato sobre un invento que nunca existió {#cl-20746}
+### Clase 7 de 8: Leo un relato sobre un invento que nunca existió {#cl-21034}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: seguir las hipótesis sobre el pasado en unas 270 palabras. Pertenece al módulo «Imaginar hipótesis y poner condiciones» de la unidad «Raisonner et synthétiser», donde se aprende a formular hipótesis en presente, futuro y pasado, y poner condiciones al proponer.
@@ -1793,9 +1793,9 @@ Respuesta: Es una suposición de quien habla, no un hecho.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20745) · [Clase siguiente →](#cl-20747)
+[← Clase anterior](#cl-21033) · [Clase siguiente →](#cl-21035)
 
-### Clase 8 de 8: Negocio con condiciones un préstamo de equipo {#cl-20747}
+### Clase 8 de 8: Negocio con condiciones un préstamo de equipo {#cl-21035}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: proponer, aceptar o rechazar según lo que se ofrezca. Pertenece al módulo «Imaginar hipótesis y poner condiciones» de la unidad «Raisonner et synthétiser», donde se aprende a formular hipótesis en presente, futuro y pasado, y poner condiciones al proponer.
@@ -2036,7 +2036,7 @@ Respuesta: Je regrette, ce n’est pas possible, à moins que vous veniez plus t
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20746) · [Primera clase del OA siguiente →](idi-fra-4m-oam-08.md#cl-20748)
+[← Clase anterior](#cl-21034) · [Primera clase del OA siguiente →](idi-fra-4m-oam-08.md#cl-21036)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

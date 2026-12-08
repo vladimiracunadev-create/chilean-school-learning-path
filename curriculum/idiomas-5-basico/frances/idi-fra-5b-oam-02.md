@@ -44,9 +44,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19956) · [Clase 2](#cl-19957) · [Clase 3](#cl-19958) · [Clase 4](#cl-19959)
+**Clases de este OA:** [Clase 1](#cl-20244) · [Clase 2](#cl-20245) · [Clase 3](#cl-20246) · [Clase 4](#cl-20247)
 
-### Clase 1 de 4: Escucho cómo se presentan {#cl-19956}
+### Clase 1 de 4: Escucho cómo se presentan {#cl-20244}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer nombres y las preguntas de presentación en un diálogo. Pertenece al módulo «Presentarse» de la unidad «Salut les amis», donde se aprende a preguntar el nombre y presentarse.
@@ -276,9 +276,9 @@ Respuesta: Pregunta el nombre.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-5b-oam-01.md#cl-19955) · [Clase siguiente →](#cl-19957)
+[← Última clase del OA anterior](idi-fra-5b-oam-01.md#cl-20243) · [Clase siguiente →](#cl-20245)
 
-### Clase 2 de 4: Leo fichas de nuevos amigos {#cl-19957}
+### Clase 2 de 4: Leo fichas de nuevos amigos {#cl-20245}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: encontrar el nombre y relacionar texto con dibujo descrito. Pertenece al módulo «Presentarse» de la unidad «Salut les amis», donde se aprende a preguntar el nombre y presentarse.
@@ -511,9 +511,9 @@ Respuesta: Escribe Yanis.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19956) · [Clase siguiente →](#cl-19958)
+[← Clase anterior](#cl-20244) · [Clase siguiente →](#cl-20246)
 
-### Clase 3 de 4: Me presento en cadena {#cl-19958}
+### Clase 3 de 4: Me presento en cadena {#cl-20246}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y decir el nombre en parejas. Pertenece al módulo «Presentarse» de la unidad «Salut les amis», donde se aprende a preguntar el nombre y presentarse.
@@ -738,9 +738,9 @@ Respuesta: «Léa ?».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19957) · [Clase siguiente →](#cl-19959)
+[← Clase anterior](#cl-20245) · [Clase siguiente →](#cl-20247)
 
-### Clase 4 de 4: Armo mi tarjeta de presentación {#cl-19959}
+### Clase 4 de 4: Armo mi tarjeta de presentación {#cl-20247}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: reconstituir y copiar las frases de presentación. Pertenece al módulo «Presentarse» de la unidad «Salut les amis», donde se aprende a preguntar el nombre y presentarse.
@@ -967,7 +967,7 @@ Respuesta: «c’est».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19958) · [Primera clase del OA siguiente →](idi-fra-5b-oam-03.md#cl-19960)
+[← Clase anterior](#cl-20246) · [Primera clase del OA siguiente →](idi-fra-5b-oam-03.md#cl-20248)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

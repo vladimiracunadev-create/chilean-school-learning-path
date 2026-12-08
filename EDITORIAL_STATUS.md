@@ -4,13 +4,13 @@ Fecha de corte: **2026-10-02**. Los conteos provienen de `curriculum/catalog.jso
 
 | Estado | Clases | Significado |
 |---|---:|---|
-| Inventariada | 20.811 | OA, nivel, asignatura, eje y fuente oficial identificados |
-| Secuenciada | 20.811 | posición, fase y duración propuestas dentro del OA |
+| Inventariada | 21.099 | OA, nivel, asignatura, eje y fuente oficial identificados |
+| Secuenciada | 21.099 | posición, fase y duración propuestas dentro del OA |
 | Borrador | 0 | no quedan borradores |
-| Desarrollada | 16.655 | contenido disciplinar específico validado contra el contrato estructural |
+| Desarrollada | 16.943 | contenido disciplinar específico validado contra el contrato estructural |
 | Integrada | 4.156 | habilidades o actitudes incorporadas dentro de las clases de contenido |
 | Revisada | 0 | control pedagógico, disciplinar, documental y técnico humano |
-| Publicada | 20.811 | Markdown y HTML accesibles, enlazados y verificados automáticamente |
+| Publicada | 21.099 | Markdown y HTML accesibles, enlazados y verificados automáticamente |
 
 “Publicada” describe disponibilidad técnica; no sustituye “desarrollada” ni “revisada”. **Desde 1° básico hasta 4° medio, los doce niveles tienen desarrollo interno completo**. La revisión humana permanece separada y pendiente.
 
@@ -317,9 +317,17 @@ Los objetivos son los perfiles de egreso de las Bases Curriculares de Formación
 | EPJA | Matemática · EPJA Media N1 | 16 | 96 | 96 |
 | EPJA | Pensamiento Computacional · EPJA Media N1 y N2 | 16 | 96 | 96 |
 | EPJA | Responsabilidad Personal y Social · EPJA Media N1 y N2 | 16 | 96 | 96 |
-| **Total** | **17 asignaturas** | **272** | **1680** | **1680** |
+| EPJA | Religión Católica | 70 | 420 | 420 |
+| EPJA | Religión Evangélica | 60 | 407 | 407 |
+| EPJA | Religión Ortodoxa | 8 | 37 | 37 |
+| EPJA | Religión Bahá'í | 15 | 105 | 105 |
+| EPJA | Ciencias Naturales · EPJA Básica N3 | 16 | 96 | 96 |
+| EPJA | Lenguaje y Comunicación · EPJA Básica N3 | 16 | 96 | 96 |
+| EPJA | Matemática · EPJA Básica N3 | 16 | 96 | 96 |
+| EPJA | Francés | 120 | 860 | 860 |
+| **Total** | **25 asignaturas** | **593** | **3797** | **3797** |
 
-Los objetivos son las actividades de desempeño de los programas de estudio EPJA oficiales (4 módulos obligatorios con 4 actividades cada uno); las clases de cada objetivo son las horas pedagógicas que el programa le asigna. Las clases con cuaderno del estudiante son 1680 de 1680; el resto figura como pendiente en [docs/COBERTURA_ESTUDIANTE.md](docs/COBERTURA_ESTUDIANTE.md). Los módulos electivos de proyecto o de problemas reutilizan los mismos conocimientos y no suman clases. Tono de persona adulta o joven, sin infantilizar. Escrito por IA, revisión humana pendiente. Índice en [docs/formacion-epja/README.md](docs/formacion-epja/README.md) e [inventario](docs/EPJA_INVENTARIO.md).
+Los objetivos son las actividades de desempeño de los programas de estudio EPJA oficiales (4 módulos obligatorios con 4 actividades cada uno); las clases de cada objetivo son las horas pedagógicas que el programa le asigna. Las clases con cuaderno del estudiante son 3797 de 3797; el resto figura como pendiente en [docs/COBERTURA_ESTUDIANTE.md](docs/COBERTURA_ESTUDIANTE.md). Los módulos electivos de proyecto o de problemas reutilizan los mismos conocimientos y no suman clases. Tono de persona adulta o joven, sin infantilizar. Escrito por IA, revisión humana pendiente. Índice en [docs/formacion-epja/README.md](docs/formacion-epja/README.md) e [inventario](docs/EPJA_INVENTARIO.md).
 
 <!-- /EPJA:estado -->
 
@@ -393,10 +401,10 @@ Avance de la fase: 969 clases publicadas, todas con cuaderno (100 %). Cursos pro
 ## Cobertura publicada
 
 - 12 niveles, desde 1° básico hasta 4° medio, más 27 electivos HC, especialidades técnico-profesionales de 3° y 4° medio, asignaturas de EPJA y cursos optativos de Religión.
-- 136 asignaturas o denominaciones curriculares (35 de formación general, 27 electivos HC, 53 de formación técnico-profesional contando las menciones como denominaciones propias, y 17 de EPJA, más 4 de Religión).
-- 4.425 objetivos: 4.152 OA oficiales y 153 objetivos o unidades de Religión (optativa).
+- 140 asignaturas o denominaciones curriculares (35 de formación general, 27 electivos HC, 53 de formación técnico-profesional contando las menciones como denominaciones propias, y 25 de EPJA).
+- 4.473 objetivos: 4.152 OA oficiales y 153 objetivos o unidades de Religión (optativa).
 - 595 vínculos de lectura asociados por MINEDUC.
-- 4.425 páginas HTML de OA con anclas estables para 20.811 registros pedagógicos: 16.655 clases y 4.156 experiencias integradas.
+- 4.473 páginas HTML de OA con anclas estables para 21.099 registros pedagógicos: 16.943 clases y 4.156 experiencias integradas.
 
 ## Próximo gate editorial
 

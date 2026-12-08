@@ -6,6 +6,11 @@
 - Solo fuentes que permiten reutilizar: fichas CC BY-NC-SA (1.º a 6.º) o Dominio público (7.º y 8.º). Quedan fuera los 7 programas sin obras derivadas, Lengua Indígena aymara de 7.º, colla y diaguita; ver `docs/LENGUAS_ORIGINARIAS_FUENTES.md`.
 - Cotejo contra los PDF por lectores de IA. Sin revisión humana, de hablantes ni de las comunidades; sin pronunciación ni ejemplos.
 - Página nueva `docs/IDIOMAS_SIN_PROGRAMA.md`: qué idiomas no tienen programa vigente, qué se encontró y cómo puede enseñarlos un colegio. Sin revisión legal profesional.
+## 2026-11-23 · Fase C (EPJA): EPJA basica nivel 3
+
+- Se publica la modalidad de Educación de Personas Jóvenes y Adultas (cursos `epja-basica-n1`, `epja-basica-n2`, `epja-media-n1` y `epja-media-n2`, cobertura `formacion-epja`) con los objetivos de los [programas de estudio EPJA](https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja): cada actividad de desempeño es un objetivo y sus clases son las horas pedagógicas del programa. Catálogo: 21.099 registros (16.943 clases y 4.156 integradas) y 4.473 OA. Total EPJA publicado: 3.797 clases en 25 asignaturas; cuaderno del estudiante escrito en 3.797 de 3.797 (el resto figura como pendiente). Tono de persona adulta o joven, guía propia por asignatura y navegación entre objetivos.
+- Límites: escrito y leído por IA, sin revisión profesional humana; no se contrastó con el Currículum Nacional más allá del sitio oficial; los módulos electivos de proyecto o problemas no suman clases; el bloque de clase de 90 minutos se puede partir o acortar. Detalle en [Revisión profesional pendiente](docs/REVISION_PENDIENTE_CUADERNOS.md) y en [docs/AVANCE_ASIGNATURAS_NUEVAS.md](docs/AVANCE_ASIGNATURAS_NUEVAS.md).
+
 ## 2026-12-08 · EPJA: Educación Básica Nivel 3
 
 - **288 clases** nuevas de Lenguaje y Comunicación, Matemática y Ciencias Naturales (equivale a 7.º y 8.º básico), cada una con cuaderno del estudiante.

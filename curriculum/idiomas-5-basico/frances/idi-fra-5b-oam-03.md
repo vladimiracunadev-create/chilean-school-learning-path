@@ -44,9 +44,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19960) · [Clase 2](#cl-19961) · [Clase 3](#cl-19962) · [Clase 4](#cl-19963)
+**Clases de este OA:** [Clase 1](#cl-20248) · [Clase 2](#cl-20249) · [Clase 3](#cl-20250) · [Clase 4](#cl-20251)
 
-### Clase 1 de 4: Escucho letras y deletreo {#cl-19960}
+### Clase 1 de 4: Escucho letras y deletreo {#cl-20248}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer letras dichas en francés y reconstruir una palabra. Pertenece al módulo «El alfabeto y los números» de la unidad «Salut les amis», donde se aprende a deletrear palabras y decir números hasta 30.
@@ -277,9 +277,9 @@ Respuesta: La J.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-5b-oam-02.md#cl-19959) · [Clase siguiente →](#cl-19961)
+[← Última clase del OA anterior](idi-fra-5b-oam-02.md#cl-20247) · [Clase siguiente →](#cl-20249)
 
-### Clase 2 de 4: Leo números y jugamos lotería {#cl-19961}
+### Clase 2 de 4: Leo números y jugamos lotería {#cl-20249}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: asociar la palabra escrita del número con la cifra hasta 30. Pertenece al módulo «El alfabeto y los números» de la unidad «Salut les amis», donde se aprende a deletrear palabras y decir números hasta 30.
@@ -507,9 +507,9 @@ Respuesta: Se marca la casilla «douze».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19960) · [Clase siguiente →](#cl-19962)
+[← Clase anterior](#cl-20248) · [Clase siguiente →](#cl-20250)
 
-### Clase 3 de 4: Escucho y distingo números parecidos {#cl-19962}
+### Clase 3 de 4: Escucho y distingo números parecidos {#cl-20250}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: discriminar deux/douze, trois/treize, cinq/quinze. Pertenece al módulo «El alfabeto y los números» de la unidad «Salut les amis», donde se aprende a deletrear palabras y decir números hasta 30.
@@ -738,9 +738,9 @@ Respuesta: Es 15.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19961) · [Clase siguiente →](#cl-19963)
+[← Clase anterior](#cl-20249) · [Clase siguiente →](#cl-20251)
 
-### Clase 4 de 4: Deletreo mi nombre y cuento {#cl-19963}
+### Clase 4 de 4: Deletreo mi nombre y cuento {#cl-20251}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: deletrear en voz alta y contar de 0 a 30. Pertenece al módulo «El alfabeto y los números» de la unidad «Salut les amis», donde se aprende a deletrear palabras y decir números hasta 30.
@@ -967,7 +967,7 @@ Respuesta: huit, dix.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19962) · [Primera clase del OA siguiente →](idi-fra-5b-oam-04.md#cl-19964)
+[← Clase anterior](#cl-20250) · [Primera clase del OA siguiente →](idi-fra-5b-oam-04.md#cl-20252)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

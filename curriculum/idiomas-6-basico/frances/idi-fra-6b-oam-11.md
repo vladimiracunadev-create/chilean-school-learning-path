@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20067) · [Clase 2](#cl-20068) · [Clase 3](#cl-20069) · [Clase 4](#cl-20070) · [Clase 5](#cl-20071)
+**Clases de este OA:** [Clase 1](#cl-20355) · [Clase 2](#cl-20356) · [Clase 3](#cl-20357) · [Clase 4](#cl-20358) · [Clase 5](#cl-20359)
 
-### Clase 1 de 5: Escucho una invitación por teléfono {#cl-20067}
+### Clase 1 de 5: Escucho una invitación por teléfono {#cl-20355}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar fiesta, día, hora y respuesta. Pertenece al módulo «Invitaciones a una fiesta» de la unidad «Les vacances, les fêtes», donde se aprende a invitar a alguien y contestar una invitación.
@@ -288,9 +288,9 @@ Respuesta: No: el partido es en la mañana y acepta ir en la tarde.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-6b-oam-10.md#cl-20066) · [Clase siguiente →](#cl-20068)
+[← Última clase del OA anterior](idi-fra-6b-oam-10.md#cl-20354) · [Clase siguiente →](#cl-20356)
 
-### Clase 2 de 5: Leo tarjetas de invitación {#cl-20068}
+### Clase 2 de 5: Leo tarjetas de invitación {#cl-20356}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comparar invitaciones y localizar lo que hay que llevar. Pertenece al módulo «Invitaciones a una fiesta» de la unidad «Les vacances, les fêtes», donde se aprende a invitar a alguien y contestar una invitación.
@@ -533,9 +533,9 @@ Respuesta: Probablemente jugar con agua o bañarse.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20067) · [Clase siguiente →](#cl-20069)
+[← Clase anterior](#cl-20355) · [Clase siguiente →](#cl-20357)
 
-### Clase 3 de 5: Escucho qué hay que hacer para la fiesta {#cl-20069}
+### Clase 3 de 5: Escucho qué hay que hacer para la fiesta {#cl-20357}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer obligaciones con il faut y devoir. Pertenece al módulo «Invitaciones a una fiesta» de la unidad «Les vacances, les fêtes», donde se aprende a invitar a alguien y contestar una invitación.
@@ -774,9 +774,9 @@ Respuesta: Nous devons décorer.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20068) · [Clase siguiente →](#cl-20070)
+[← Clase anterior](#cl-20356) · [Clase siguiente →](#cl-20358)
 
-### Clase 4 de 5: Leo las respuestas de los invitados {#cl-20070}
+### Clase 4 de 5: Leo las respuestas de los invitados {#cl-20358}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: distinguir quién acepta, quién no puede y por qué. Pertenece al módulo «Invitaciones a una fiesta» de la unidad «Les vacances, les fêtes», donde se aprende a invitar a alguien y contestar una invitación.
@@ -1015,9 +1015,9 @@ Respuesta: En la columna «todavía no sé».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20069) · [Clase siguiente →](#cl-20071)
+[← Clase anterior](#cl-20357) · [Clase siguiente →](#cl-20359)
 
-### Clase 5 de 5: Escribo mi carta de invitación {#cl-20071}
+### Clase 5 de 5: Escribo mi carta de invitación {#cl-20359}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar una invitación completa a partir de un modelo. Pertenece al módulo «Invitaciones a una fiesta» de la unidad «Les vacances, les fêtes», donde se aprende a invitar a alguien y contestar una invitación.
@@ -1254,7 +1254,7 @@ Respuesta: Vous voulez venir ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20070) · [Primera clase del OA siguiente →](idi-fra-6b-oam-12.md#cl-20072)
+[← Clase anterior](#cl-20358) · [Primera clase del OA siguiente →](idi-fra-6b-oam-12.md#cl-20360)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20108) · [Clase 2](#cl-20109) · [Clase 3](#cl-20110) · [Clase 4](#cl-20111) · [Clase 5](#cl-20112) · [Clase 6](#cl-20113) · [Clase 7](#cl-20114) · [Clase 8](#cl-20115)
+**Clases de este OA:** [Clase 1](#cl-20396) · [Clase 2](#cl-20397) · [Clase 3](#cl-20398) · [Clase 4](#cl-20399) · [Clase 5](#cl-20400) · [Clase 6](#cl-20401) · [Clase 7](#cl-20402) · [Clase 8](#cl-20403)
 
-### Clase 1 de 8: Te presento a mi primo {#cl-20108}
+### Clase 1 de 8: Te presento a mi primo {#cl-20396}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer a quién se presenta y qué relación tiene con quien habla. Pertenece al módulo «Presentar a alguien» de la unidad «Moi et les autres», donde se aprende a presentar a otra persona y decir cómo es en pocas palabras.
@@ -293,9 +293,9 @@ Respuesta: No, habla de Lou.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-7b-oam-02.md#cl-20107) · [Clase siguiente →](#cl-20109)
+[← Última clase del OA anterior](idi-fra-7b-oam-02.md#cl-20395) · [Clase siguiente →](#cl-20397)
 
-### Clase 2 de 8: El árbol de la familia de Nora {#cl-20109}
+### Clase 2 de 8: El árbol de la familia de Nora {#cl-20397}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer descripciones y completar un árbol familiar. Pertenece al módulo «Presentar a alguien» de la unidad «Moi et les autres», donde se aprende a presentar a otra persona y decir cómo es en pocas palabras.
@@ -550,9 +550,9 @@ Respuesta: Su tía.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20108) · [Clase siguiente →](#cl-20110)
+[← Clase anterior](#cl-20396) · [Clase siguiente →](#cl-20398)
 
-### Clase 3 de 8: Presento a un compañero {#cl-20110}
+### Clase 3 de 8: Presento a un compañero {#cl-20398}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: presentar oralmente a un personaje en tercera persona. Pertenece al módulo «Presentar a alguien» de la unidad «Moi et les autres», donde se aprende a presentar a otra persona y decir cómo es en pocas palabras.
@@ -803,9 +803,9 @@ Respuesta: Elle est gentille.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20109) · [Clase siguiente →](#cl-20111)
+[← Clase anterior](#cl-20397) · [Clase siguiente →](#cl-20399)
 
-### Clase 4 de 8: Su o sus {#cl-20111}
+### Clase 4 de 8: Su o sus {#cl-20399}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: elegir son, sa y ses y escribir frases sobre una persona. Pertenece al módulo «Presentar a alguien» de la unidad «Moi et les autres», donde se aprende a presentar a otra persona y decir cómo es en pocas palabras.
@@ -1052,9 +1052,9 @@ Respuesta: son amie
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20110) · [Clase siguiente →](#cl-20112)
+[← Clase anterior](#cl-20398) · [Clase siguiente →](#cl-20400)
 
-### Clase 5 de 8: Quién es quién en la foto {#cl-20112}
+### Clase 5 de 8: Quién es quién en la foto {#cl-20400}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar a cada persona de una foto descrita por su carácter y edad. Pertenece al módulo «Presentar a alguien» de la unidad «Moi et les autres», donde se aprende a presentar a otra persona y decir cómo es en pocas palabras.
@@ -1299,9 +1299,9 @@ Respuesta: Il y a un chat.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20111) · [Clase siguiente →](#cl-20113)
+[← Clase anterior](#cl-20399) · [Clase siguiente →](#cl-20401)
 
-### Clase 6 de 8: Biografía de una deportista inventada {#cl-20113}
+### Clase 6 de 8: Biografía de una deportista inventada {#cl-20401}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: leer datos sueltos de un personaje y escribir su biografía breve. Pertenece al módulo «Presentar a alguien» de la unidad «Moi et les autres», donde se aprende a presentar a otra persona y decir cómo es en pocas palabras.
@@ -1560,9 +1560,9 @@ Respuesta: courageuse
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20112) · [Clase siguiente →](#cl-20114)
+[← Clase anterior](#cl-20400) · [Clase siguiente →](#cl-20402)
 
-### Clase 7 de 8: C’est o il est {#cl-20114}
+### Clase 7 de 8: C’est o il est {#cl-20402}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: distinguir y usar c’est y il est al presentar a varias personas. Pertenece al módulo «Presentar a alguien» de la unidad «Moi et les autres», donde se aprende a presentar a otra persona y decir cómo es en pocas palabras.
@@ -1813,9 +1813,9 @@ Respuesta: Elle est patiente.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20113) · [Clase siguiente →](#cl-20115)
+[← Clase anterior](#cl-20401) · [Clase siguiente →](#cl-20403)
 
-### Clase 8 de 8: Retrato de alguien que admiro {#cl-20115}
+### Clase 8 de 8: Retrato de alguien que admiro {#cl-20403}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir un párrafo sobre un personaje con concordancia. Pertenece al módulo «Presentar a alguien» de la unidad «Moi et les autres», donde se aprende a presentar a otra persona y decir cómo es en pocas palabras.
@@ -2064,7 +2064,7 @@ Respuesta: Je l’admire parce qu’il est courageux.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20114) · [Primera clase del OA siguiente →](idi-fra-7b-oam-04.md#cl-20116)
+[← Clase anterior](#cl-20402) · [Primera clase del OA siguiente →](idi-fra-7b-oam-04.md#cl-20404)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20332) · [Clase 2](#cl-20333) · [Clase 3](#cl-20334) · [Clase 4](#cl-20335) · [Clase 5](#cl-20336) · [Clase 6](#cl-20337) · [Clase 7](#cl-20338) · [Clase 8](#cl-20339)
+**Clases de este OA:** [Clase 1](#cl-20620) · [Clase 2](#cl-20621) · [Clase 3](#cl-20622) · [Clase 4](#cl-20623) · [Clase 5](#cl-20624) · [Clase 6](#cl-20625) · [Clase 7](#cl-20626) · [Clase 8](#cl-20627)
 
-### Clase 1 de 8: El boletín del tiempo por regiones {#cl-20332}
+### Clase 1 de 8: El boletín del tiempo por regiones {#cl-20620}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: completar un mapa descrito con el tiempo de la mañana y de la tarde en cada zona. Pertenece al módulo «Caracterizar cosas, lugares y el clima» de la unidad «Hier et aujourd’hui», donde se aprende a presentar y caracterizar objetos y lugares, entender un informe del tiempo y situarse en el espacio.
@@ -297,9 +297,9 @@ Respuesta: Il y a du brouillard.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[Clase siguiente →](#cl-20333)
+[Clase siguiente →](#cl-20621)
 
-### Clase 2 de 8: Anuncio de un invento escolar {#cl-20333}
+### Clase 2 de 8: Anuncio de un invento escolar {#cl-20621}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer la presentación de un objeto original y extraer para qué sirve, dónde se usa y cómo es. Pertenece al módulo «Caracterizar cosas, lugares y el clima» de la unidad «Hier et aujourd’hui», donde se aprende a presentar y caracterizar objetos y lugares, entender un informe del tiempo y situarse en el espacio.
@@ -552,9 +552,9 @@ Respuesta: No, porque ya hay mesas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20332) · [Clase siguiente →](#cl-20334)
+[← Clase anterior](#cl-20620) · [Clase siguiente →](#cl-20622)
 
-### Clase 3 de 8: Adivinanza por la función {#cl-20334}
+### Clase 3 de 8: Adivinanza por la función {#cl-20622}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: hacer preguntas sobre uso y ubicación hasta descubrir un objeto. Pertenece al módulo «Caracterizar cosas, lugares y el clima» de la unidad «Hier et aujourd’hui», donde se aprende a presentar y caracterizar objetos y lugares, entender un informe del tiempo y situarse en el espacio.
@@ -805,9 +805,9 @@ Respuesta: Oui, parce qu’on reste dessous.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20333) · [Clase siguiente →](#cl-20335)
+[← Clase anterior](#cl-20621) · [Clase siguiente →](#cl-20623)
 
-### Clase 4 de 8: Definir sin nombrar {#cl-20335}
+### Clase 4 de 8: Definir sin nombrar {#cl-20623}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar definiciones de objetos y lugares con ça sert à y ça permet de. Pertenece al módulo «Caracterizar cosas, lugares y el clima» de la unidad «Hier et aujourd’hui», donde se aprende a presentar y caracterizar objetos y lugares, entender un informe del tiempo y situarse en el espacio.
@@ -1056,9 +1056,9 @@ Respuesta: Ça permet d’ouvrir une boîte.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20334) · [Clase siguiente →](#cl-20336)
+[← Clase anterior](#cl-20622) · [Clase siguiente →](#cl-20624)
 
-### Clase 5 de 8: Avisos de salida en un andén {#cl-20336}
+### Clase 5 de 8: Avisos de salida en un andén {#cl-20624}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar destino, andén, hora y paradas en anuncios ferroviarios inventados. Pertenece al módulo «Caracterizar cosas, lugares y el clima» de la unidad «Hier et aujourd’hui», donde se aprende a presentar y caracterizar objetos y lugares, entender un informe del tiempo y situarse en el espacio.
@@ -1299,9 +1299,9 @@ Respuesta: El andén es el 3.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20335) · [Clase siguiente →](#cl-20337)
+[← Clase anterior](#cl-20623) · [Clase siguiente →](#cl-20625)
 
-### Clase 6 de 8: Mapa meteorológico y planes posibles {#cl-20337}
+### Clase 6 de 8: Mapa meteorológico y planes posibles {#cl-20625}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: relacionar el pronóstico de cada región con la actividad que conviene hacer. Pertenece al módulo «Caracterizar cosas, lugares y el clima» de la unidad «Hier et aujourd’hui», donde se aprende a presentar y caracterizar objetos y lugares, entender un informe del tiempo y situarse en el espacio.
@@ -1552,9 +1552,9 @@ Respuesta: Para volver antes de que llegue la niebla.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20336) · [Clase siguiente →](#cl-20338)
+[← Clase anterior](#cl-20624) · [Clase siguiente →](#cl-20626)
 
-### Clase 7 de 8: Presentador del tiempo {#cl-20338}
+### Clase 7 de 8: Presentador del tiempo {#cl-20626}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: exponer un pronóstico con puntos cardinales y expresiones impersonales. Pertenece al módulo «Caracterizar cosas, lugares y el clima» de la unidad «Hier et aujourd’hui», donde se aprende a presentar y caracterizar objetos y lugares, entender un informe del tiempo y situarse en el espacio.
@@ -1797,9 +1797,9 @@ Respuesta: Pour résumer, le sud est la région la plus agréable.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20337) · [Clase siguiente →](#cl-20339)
+[← Clase anterior](#cl-20625) · [Clase siguiente →](#cl-20627)
 
-### Clase 8 de 8: Preguntas para respuestas sobre el clima {#cl-20339}
+### Clase 8 de 8: Preguntas para respuestas sobre el clima {#cl-20627}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir la pregunta que corresponde a cada respuesta, con negaciones incluidas. Pertenece al módulo «Caracterizar cosas, lugares y el clima» de la unidad «Hier et aujourd’hui», donde se aprende a presentar y caracterizar objetos y lugares, entender un informe del tiempo y situarse en el espacio.
@@ -2044,7 +2044,7 @@ Respuesta: Si, il pleut presque chaque semaine.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20338) · [Primera clase del OA siguiente →](idi-fra-1m-oam-02.md#cl-20340)
+[← Clase anterior](#cl-20626) · [Primera clase del OA siguiente →](idi-fra-1m-oam-02.md#cl-20628)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

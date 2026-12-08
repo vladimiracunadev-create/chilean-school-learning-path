@@ -44,9 +44,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20034) · [Clase 2](#cl-20035) · [Clase 3](#cl-20036) · [Clase 4](#cl-20037)
+**Clases de este OA:** [Clase 1](#cl-20322) · [Clase 2](#cl-20323) · [Clase 3](#cl-20324) · [Clase 4](#cl-20325)
 
-### Clase 1 de 4: Escucho el primer día de clases {#cl-20034}
+### Clase 1 de 4: Escucho el primer día de clases {#cl-20322}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir lo que pasa hoy de lo que pasaba en vacaciones. Pertenece al módulo «La vuelta a clases y mi horario» de la unidad «Moi, ma famille, mes amis», donde se aprende a situarse en el tiempo: contar qué día es, qué asignaturas hay hoy y cómo eran las vacaciones.
@@ -316,9 +316,9 @@ Respuesta: No, es algo de hoy.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-6b-oam-03.md#cl-20033) · [Clase siguiente →](#cl-20035)
+[← Última clase del OA anterior](idi-fra-6b-oam-03.md#cl-20321) · [Clase siguiente →](#cl-20323)
 
-### Clase 2 de 4: Leo un horario escolar {#cl-20035}
+### Clase 2 de 4: Leo un horario escolar {#cl-20323}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: localizar día, momento y asignatura en una tabla. Pertenece al módulo «La vuelta a clases y mi horario» de la unidad «Moi, ma famille, mes amis», donde se aprende a situarse en el tiempo: contar qué día es, qué asignaturas hay hoy y cómo eran las vacaciones.
@@ -564,9 +564,9 @@ Respuesta: El martes en la mañana y el jueves en la tarde.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20034) · [Clase siguiente →](#cl-20036)
+[← Clase anterior](#cl-20322) · [Clase siguiente →](#cl-20324)
 
-### Clase 3 de 4: Escribo las asignaturas que me gustan {#cl-20036}
+### Clase 3 de 4: Escribo las asignaturas que me gustan {#cl-20324}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar un horario y escribir preferencias y fortalezas escolares. Pertenece al módulo «La vuelta a clases y mi horario» de la unidad «Moi, ma famille, mes amis», donde se aprende a situarse en el tiempo: contar qué día es, qué asignaturas hay hoy y cómo eran las vacaciones.
@@ -807,9 +807,9 @@ Respuesta: Je préfère l’histoire. Je suis fort en histoire.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20035) · [Clase siguiente →](#cl-20037)
+[← Clase anterior](#cl-20323) · [Clase siguiente →](#cl-20325)
 
-### Clase 4 de 4: Escucho lo que cada uno prefiere en la escuela {#cl-20037}
+### Clase 4 de 4: Escucho lo que cada uno prefiere en la escuela {#cl-20325}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: relacionar personajes con las asignaturas que les gustan o no. Pertenece al módulo «La vuelta a clases y mi horario» de la unidad «Moi, ma famille, mes amis», donde se aprende a situarse en el tiempo: contar qué día es, qué asignaturas hay hoy y cómo eran las vacaciones.
@@ -1078,7 +1078,7 @@ Respuesta: Les maths.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20036) · [Primera clase del OA siguiente →](idi-fra-6b-oam-05.md#cl-20038)
+[← Clase anterior](#cl-20324) · [Primera clase del OA siguiente →](idi-fra-6b-oam-05.md#cl-20326)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

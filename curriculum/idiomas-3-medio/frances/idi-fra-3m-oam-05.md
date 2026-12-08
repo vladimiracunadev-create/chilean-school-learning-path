@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20604) · [Clase 2](#cl-20605) · [Clase 3](#cl-20606) · [Clase 4](#cl-20607) · [Clase 5](#cl-20608) · [Clase 6](#cl-20609) · [Clase 7](#cl-20610) · [Clase 8](#cl-20611)
+**Clases de este OA:** [Clase 1](#cl-20892) · [Clase 2](#cl-20893) · [Clase 3](#cl-20894) · [Clase 4](#cl-20895) · [Clase 5](#cl-20896) · [Clase 6](#cl-20897) · [Clase 7](#cl-20898) · [Clase 8](#cl-20899)
 
-### Clase 1 de 8: Crónica sobre una cantautora imaginaria {#cl-20604}
+### Clase 1 de 8: Crónica sobre una cantautora imaginaria {#cl-20892}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: distinguir hechos de opiniones en un retrato de prensa. Pertenece al módulo «Matizar opiniones y cerrar la unidad 1» de la unidad «Écrire et réagir», donde se aprende a expresar puntos de vista con variedad de tonos y registros y demostrar lo aprendido en la unidad.
@@ -289,9 +289,9 @@ Respuesta: Es una opinión del cronista.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-3m-oam-04.md#cl-20603) · [Clase siguiente →](#cl-20605)
+[← Última clase del OA anterior](idi-fra-3m-oam-04.md#cl-20891) · [Clase siguiente →](#cl-20893)
 
-### Clase 2 de 8: Foro de opiniones sobre las lenguas en las canciones {#cl-20605}
+### Clase 2 de 8: Foro de opiniones sobre las lenguas en las canciones {#cl-20893}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ordenar las posturas según su tono y grado de certeza. Pertenece al módulo «Matizar opiniones y cerrar la unidad 1» de la unidad «Écrire et réagir», donde se aprende a expresar puntos de vista con variedad de tonos y registros y demostrar lo aprendido en la unidad.
@@ -530,9 +530,9 @@ Respuesta: Bromea antes de dar su opinión real.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20604) · [Clase siguiente →](#cl-20606)
+[← Clase anterior](#cl-20892) · [Clase siguiente →](#cl-20894)
 
-### Clase 3 de 8: Dos hermanas que ya no se hablan {#cl-20606}
+### Clase 3 de 8: Dos hermanas que ya no se hablan {#cl-20894}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: distinguir en un relato las acciones reflexivas de las recíprocas. Pertenece al módulo «Matizar opiniones y cerrar la unidad 1» de la unidad «Écrire et réagir», donde se aprende a expresar puntos de vista con variedad de tonos y registros y demostrar lo aprendido en la unidad.
@@ -767,9 +767,9 @@ Respuesta: Reflexivo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20605) · [Clase siguiente →](#cl-20607)
+[← Clase anterior](#cl-20893) · [Clase siguiente →](#cl-20895)
 
-### Clase 4 de 8: La misma opinión en dos registros {#cl-20607}
+### Clase 4 de 8: La misma opinión en dos registros {#cl-20895}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: decir un juicio a un amigo y luego ante un jurado. Pertenece al módulo «Matizar opiniones y cerrar la unidad 1» de la unidad «Écrire et réagir», donde se aprende a expresar puntos de vista con variedad de tonos y registros y demostrar lo aprendido en la unidad.
@@ -1022,9 +1022,9 @@ Respuesta: D’abord, ensuite, cependant y en conclusion.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20606) · [Clase siguiente →](#cl-20608)
+[← Clase anterior](#cl-20894) · [Clase siguiente →](#cl-20896)
 
-### Clase 5 de 8: Prueba de escucha: programa cultural de radio {#cl-20608}
+### Clase 5 de 8: Prueba de escucha: programa cultural de radio {#cl-20896}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: responder preguntas cerradas sobre tema, tono y opiniones. Pertenece al módulo «Matizar opiniones y cerrar la unidad 1» de la unidad «Écrire et réagir», donde se aprende a expresar puntos de vista con variedad de tonos y registros y demostrar lo aprendido en la unidad.
@@ -1259,9 +1259,9 @@ Respuesta: Es una opinión.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20607) · [Clase siguiente →](#cl-20609)
+[← Clase anterior](#cl-20895) · [Clase siguiente →](#cl-20897)
 
-### Clase 6 de 8: Prueba de lectura: una navegante de ficción {#cl-20609}
+### Clase 6 de 8: Prueba de lectura: una navegante de ficción {#cl-20897}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar el documento y clasificar sus datos principales. Pertenece al módulo «Matizar opiniones y cerrar la unidad 1» de la unidad «Écrire et réagir», donde se aprende a expresar puntos de vista con variedad de tonos y registros y demostrar lo aprendido en la unidad.
@@ -1496,9 +1496,9 @@ Respuesta: Viaje.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20608) · [Clase siguiente →](#cl-20610)
+[← Clase anterior](#cl-20896) · [Clase siguiente →](#cl-20898)
 
-### Clase 7 de 8: Prueba escrita: reclamo con petición de informes {#cl-20610}
+### Clase 7 de 8: Prueba escrita: reclamo con petición de informes {#cl-20898}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar unas 100 palabras con las convenciones de la carta formal. Pertenece al módulo «Matizar opiniones y cerrar la unidad 1» de la unidad «Écrire et réagir», donde se aprende a expresar puntos de vista con variedad de tonos y registros y demostrar lo aprendido en la unidad.
@@ -1739,9 +1739,9 @@ Respuesta: Je regrette de ne pas avoir été informé.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20609) · [Clase siguiente →](#cl-20611)
+[← Clase anterior](#cl-20897) · [Clase siguiente →](#cl-20899)
 
-### Clase 8 de 8: Dictado comparado para corregir el oído {#cl-20611}
+### Clase 8 de 8: Dictado comparado para corregir el oído {#cl-20899}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: detectar diferencias entre lo escrito y lo escuchado y revisar los errores de la prueba. Pertenece al módulo «Matizar opiniones y cerrar la unidad 1» de la unidad «Écrire et réagir», donde se aprende a expresar puntos de vista con variedad de tonos y registros y demostrar lo aprendido en la unidad.
@@ -1976,7 +1976,7 @@ Respuesta: Regla: «bien que» + subjuntivo, «soit».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20610) · [Primera clase del OA siguiente →](idi-fra-3m-oam-06.md#cl-20612)
+[← Clase anterior](#cl-20898) · [Primera clase del OA siguiente →](idi-fra-3m-oam-06.md#cl-20900)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20180) · [Clase 2](#cl-20181) · [Clase 3](#cl-20182) · [Clase 4](#cl-20183) · [Clase 5](#cl-20184) · [Clase 6](#cl-20185) · [Clase 7](#cl-20186) · [Clase 8](#cl-20187)
+**Clases de este OA:** [Clase 1](#cl-20468) · [Clase 2](#cl-20469) · [Clase 3](#cl-20470) · [Clase 4](#cl-20471) · [Clase 5](#cl-20472) · [Clase 6](#cl-20473) · [Clase 7](#cl-20474) · [Clase 8](#cl-20475)
 
-### Clase 1 de 8: Dos hermanos muy distintos {#cl-20180}
+### Clase 1 de 8: Dos hermanos muy distintos {#cl-20468}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: comparar el carácter de dos personajes a partir de un diálogo. Pertenece al módulo «Carácter y maneras de actuar» de la unidad «Décrire, expliquer, raconter», donde se aprende a caracterizar a una persona, describir su comportamiento y comparar.
@@ -295,9 +295,9 @@ Respuesta: Jules.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-7b-oam-11.md#cl-20179) · [Clase siguiente →](#cl-20181)
+[← Última clase del OA anterior](idi-fra-7b-oam-11.md#cl-20467) · [Clase siguiente →](#cl-20469)
 
-### Clase 2 de 8: Un test de personalidad {#cl-20181}
+### Clase 2 de 8: Un test de personalidad {#cl-20469}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer un test de revista e interpretar los resultados. Pertenece al módulo «Carácter y maneras de actuar» de la unidad «Décrire, expliquer, raconter», donde se aprende a caracterizar a una persona, describir su comportamiento y comparar.
@@ -550,9 +550,9 @@ Respuesta: Tu es calme et attentive.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20180) · [Clase siguiente →](#cl-20182)
+[← Clase anterior](#cl-20468) · [Clase siguiente →](#cl-20470)
 
-### Clase 3 de 8: Más que, menos que {#cl-20182}
+### Clase 3 de 8: Más que, menos que {#cl-20470}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: comparar a dos personajes oralmente. Pertenece al módulo «Carácter y maneras de actuar» de la unidad «Décrire, expliquer, raconter», donde se aprende a caracterizar a una persona, describir su comportamiento y comparar.
@@ -801,9 +801,9 @@ Respuesta: Boris est aussi drôle que Rusca.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20181) · [Clase siguiente →](#cl-20183)
+[← Clase anterior](#cl-20469) · [Clase siguiente →](#cl-20471)
 
-### Clase 4 de 8: Femenino de -eux y -if {#cl-20183}
+### Clase 4 de 8: Femenino de -eux y -if {#cl-20471}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: formar adjetivos de carácter y escribir frases. Pertenece al módulo «Carácter y maneras de actuar» de la unidad «Décrire, expliquer, raconter», donde se aprende a caracterizar a una persona, describir su comportamiento y comparar.
@@ -1050,9 +1050,9 @@ Respuesta: mon amie ; ma sœur
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20182) · [Clase siguiente →](#cl-20184)
+[← Clase anterior](#cl-20470) · [Clase siguiente →](#cl-20472)
 
-### Clase 5 de 8: Cómo lo hace {#cl-20184}
+### Clase 5 de 8: Cómo lo hace {#cl-20472}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar la manera de actuar con adverbios. Pertenece al módulo «Carácter y maneras de actuar» de la unidad «Décrire, expliquer, raconter», donde se aprende a caracterizar a una persona, describir su comportamiento y comparar.
@@ -1309,9 +1309,9 @@ Respuesta: Lentement.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20183) · [Clase siguiente →](#cl-20185)
+[← Clase anterior](#cl-20471) · [Clase siguiente →](#cl-20473)
 
-### Clase 6 de 8: Cartas a la consejera de la revista {#cl-20185}
+### Clase 6 de 8: Cartas a la consejera de la revista {#cl-20473}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer una carta y decidir qué comportamiento se describe. Pertenece al módulo «Carácter y maneras de actuar» de la unidad «Décrire, expliquer, raconter», donde se aprende a caracterizar a una persona, describir su comportamiento y comparar.
@@ -1550,9 +1550,9 @@ Respuesta: Un consejo en imperativo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20184) · [Clase siguiente →](#cl-20186)
+[← Clase anterior](#cl-20472) · [Clase siguiente →](#cl-20474)
 
-### Clase 7 de 8: Retrato de un buen compañero {#cl-20186}
+### Clase 7 de 8: Retrato de un buen compañero {#cl-20474}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: explicar qué cualidades se valoran y por qué. Pertenece al módulo «Carácter y maneras de actuar» de la unidad «Décrire, expliquer, raconter», donde se aprende a caracterizar a una persona, describir su comportamiento y comparar.
@@ -1801,9 +1801,9 @@ Respuesta: Une bonne camarade est généreuse.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20185) · [Clase siguiente →](#cl-20187)
+[← Clase anterior](#cl-20473) · [Clase siguiente →](#cl-20475)
 
-### Clase 8 de 8: Comparo dos personajes {#cl-20187}
+### Clase 8 de 8: Comparo dos personajes {#cl-20475}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir un párrafo comparativo con conectores et y ou. Pertenece al módulo «Carácter y maneras de actuar» de la unidad «Décrire, expliquer, raconter», donde se aprende a caracterizar a una persona, describir su comportamiento y comparar.
@@ -2046,7 +2046,7 @@ Respuesta: Leurs idées sont différentes.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20186) · [Primera clase del OA siguiente →](idi-fra-7b-oam-13.md#cl-20188)
+[← Clase anterior](#cl-20474) · [Primera clase del OA siguiente →](idi-fra-7b-oam-13.md#cl-20476)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

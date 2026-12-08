@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20388) · [Clase 2](#cl-20389) · [Clase 3](#cl-20390) · [Clase 4](#cl-20391) · [Clase 5](#cl-20392) · [Clase 6](#cl-20393) · [Clase 7](#cl-20394) · [Clase 8](#cl-20395)
+**Clases de este OA:** [Clase 1](#cl-20676) · [Clase 2](#cl-20677) · [Clase 3](#cl-20678) · [Clase 4](#cl-20679) · [Clase 5](#cl-20680) · [Clase 6](#cl-20681) · [Clase 7](#cl-20682) · [Clase 8](#cl-20683)
 
-### Clase 1 de 8: Reclamos en la recepción de un hotel {#cl-20388}
+### Clase 1 de 8: Reclamos en la recepción de un hotel {#cl-20676}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar el problema, el tono y la solución ofrecida a cada cliente. Pertenece al módulo «Quejarse, reclamar y criticar» de la unidad «À mon avis», donde se aprende a reprochar, quejarse, reclamar y criticar de manera firme y respetuosa.
@@ -299,9 +299,9 @@ Respuesta: Problema: agua fría. Solución: otra habitación.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-1m-oam-07.md#cl-20387) · [Clase siguiente →](#cl-20389)
+[← Última clase del OA anterior](idi-fra-1m-oam-07.md#cl-20675) · [Clase siguiente →](#cl-20677)
 
-### Clase 2 de 8: Correo por un pedido equivocado {#cl-20389}
+### Clase 2 de 8: Correo por un pedido equivocado {#cl-20677}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer un reclamo y ubicar hechos, queja y exigencia. Pertenece al módulo «Quejarse, reclamar y criticar» de la unidad «À mon avis», donde se aprende a reprochar, quejarse, reclamar y criticar de manera firme y respetuosa.
@@ -554,9 +554,9 @@ Respuesta: Estaba anunciado para el 8 de abril.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20388) · [Clase siguiente →](#cl-20390)
+[← Clase anterior](#cl-20676) · [Clase siguiente →](#cl-20678)
 
-### Clase 3 de 8: Reproches entre compañeros de equipo {#cl-20390}
+### Clase 3 de 8: Reproches entre compañeros de equipo {#cl-20678}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: reprochar con tu devrais sin insultar y responder. Pertenece al módulo «Quejarse, reclamar y criticar» de la unidad «À mon avis», donde se aprende a reprochar, quejarse, reclamar y criticar de manera firme y respetuosa.
@@ -809,9 +809,9 @@ Respuesta: Tu as raison, mais j’avais un rendez-vous ; je préviendrai.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20389) · [Clase siguiente →](#cl-20391)
+[← Clase anterior](#cl-20677) · [Clase siguiente →](#cl-20679)
 
-### Clase 4 de 8: Del enojo a la cortesía {#cl-20391}
+### Clase 4 de 8: Del enojo a la cortesía {#cl-20679}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: reescribir quejas bruscas en versiones formales con condicional. Pertenece al módulo «Quejarse, reclamar y criticar» de la unidad «À mon avis», donde se aprende a reprochar, quejarse, reclamar y criticar de manera firme y respetuosa.
@@ -1066,9 +1066,9 @@ Respuesta: Le site ne permet pas de payer.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20390) · [Clase siguiente →](#cl-20392)
+[← Clase anterior](#cl-20678) · [Clase siguiente →](#cl-20680)
 
-### Clase 5 de 8: Vecinos que no se aguantan {#cl-20392}
+### Clase 5 de 8: Vecinos que no se aguantan {#cl-20680}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer motivos de queja y grado de molestia por las expresiones usadas. Pertenece al módulo «Quejarse, reclamar y criticar» de la unidad «À mon avis», donde se aprende a reprochar, quejarse, reclamar y criticar de manera firme y respetuosa.
@@ -1311,9 +1311,9 @@ Respuesta: Porque su madre camina con bastón.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20391) · [Clase siguiente →](#cl-20393)
+[← Clase anterior](#cl-20679) · [Clase siguiente →](#cl-20681)
 
-### Clase 6 de 8: Críticas a un comedor escolar {#cl-20393}
+### Clase 6 de 8: Críticas a un comedor escolar {#cl-20681}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: clasificar comentarios en críticas útiles y simples descargas. Pertenece al módulo «Quejarse, reclamar y criticar» de la unidad «À mon avis», donde se aprende a reprochar, quejarse, reclamar y criticar de manera firme y respetuosa.
@@ -1564,9 +1564,9 @@ Respuesta: Es una descarga.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20392) · [Clase siguiente →](#cl-20394)
+[← Clase anterior](#cl-20680) · [Clase siguiente →](#cl-20682)
 
-### Clase 7 de 8: Mostrador de reclamos {#cl-20394}
+### Clase 7 de 8: Mostrador de reclamos {#cl-20682}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: representar un reclamo con explicación, exigencia y acuerdo final. Pertenece al módulo «Quejarse, reclamar y criticar» de la unidad «À mon avis», donde se aprende a reprochar, quejarse, reclamar y criticar de manera firme y respetuosa.
@@ -1823,9 +1823,9 @@ Respuesta: Merci, mais je voudrais être remboursée.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20393) · [Clase siguiente →](#cl-20395)
+[← Clase anterior](#cl-20681) · [Clase siguiente →](#cl-20683)
 
-### Clase 8 de 8: Carta de reclamo completa {#cl-20395}
+### Clase 8 de 8: Carta de reclamo completa {#cl-20683}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar unas 100 palabras con saludo formal, problema, petición y despedida. Pertenece al módulo «Quejarse, reclamar y criticar» de la unidad «À mon avis», donde se aprende a reprochar, quejarse, reclamar y criticar de manera firme y respetuosa.
@@ -2074,7 +2074,7 @@ Respuesta: À cause du retard, nous avons manqué la visite.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20394) · [Primera clase del OA siguiente →](idi-fra-1m-oam-09.md#cl-20396)
+[← Clase anterior](#cl-20682) · [Primera clase del OA siguiente →](idi-fra-1m-oam-09.md#cl-20684)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

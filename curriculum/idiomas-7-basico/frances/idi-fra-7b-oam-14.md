@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20196) · [Clase 2](#cl-20197) · [Clase 3](#cl-20198) · [Clase 4](#cl-20199) · [Clase 5](#cl-20200) · [Clase 6](#cl-20201) · [Clase 7](#cl-20202) · [Clase 8](#cl-20203)
+**Clases de este OA:** [Clase 1](#cl-20484) · [Clase 2](#cl-20485) · [Clase 3](#cl-20486) · [Clase 4](#cl-20487) · [Clase 5](#cl-20488) · [Clase 6](#cl-20489) · [Clase 7](#cl-20490) · [Clase 8](#cl-20491)
 
-### Clase 1 de 8: Las reglas de la biblioteca {#cl-20196}
+### Clase 1 de 8: Las reglas de la biblioteca {#cl-20484}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: entender qué está permitido y qué no. Pertenece al módulo «Dar y recibir instrucciones» de la unidad «Décrire, expliquer, raconter», donde se aprende a pedir, dar y seguir instrucciones en la casa, la escuela y la cocina.
@@ -304,9 +304,9 @@ Respuesta: Devez obliga y pouvez permite.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-7b-oam-13.md#cl-20195) · [Clase siguiente →](#cl-20197)
+[← Última clase del OA anterior](idi-fra-7b-oam-13.md#cl-20483) · [Clase siguiente →](#cl-20485)
 
-### Clase 2 de 8: Una receta de ensalada de fruta {#cl-20197}
+### Clase 2 de 8: Una receta de ensalada de fruta {#cl-20485}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer una receta y ordenar los pasos. Pertenece al módulo «Dar y recibir instrucciones» de la unidad «Décrire, expliquer, raconter», donde se aprende a pedir, dar y seguir instrucciones en la casa, la escuela y la cocina.
@@ -572,9 +572,9 @@ Respuesta: Primero lava.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20196) · [Clase siguiente →](#cl-20198)
+[← Clase anterior](#cl-20484) · [Clase siguiente →](#cl-20486)
 
-### Clase 3 de 8: Instrucciones para un juego {#cl-20198}
+### Clase 3 de 8: Instrucciones para un juego {#cl-20486}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: explicar las reglas de un juego sencillo. Pertenece al módulo «Dar y recibir instrucciones» de la unidad «Décrire, expliquer, raconter», donde se aprende a pedir, dar y seguir instrucciones en la casa, la escuela y la cocina.
@@ -824,9 +824,9 @@ Respuesta: Ne la touche pas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20197) · [Clase siguiente →](#cl-20199)
+[← Clase anterior](#cl-20485) · [Clase siguiente →](#cl-20487)
 
-### Clase 4 de 8: Il faut o tu dois {#cl-20199}
+### Clase 4 de 8: Il faut o tu dois {#cl-20487}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir reglas con distintas fórmulas y cortesía. Pertenece al módulo «Dar y recibir instrucciones» de la unidad «Décrire, expliquer, raconter», donde se aprende a pedir, dar y seguir instrucciones en la casa, la escuela y la cocina.
@@ -1088,9 +1088,9 @@ Respuesta: Je vous demande de ne pas crier.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20198) · [Clase siguiente →](#cl-20200)
+[← Clase anterior](#cl-20486) · [Clase siguiente →](#cl-20488)
 
-### Clase 5 de 8: Qué falta para cocinar {#cl-20200}
+### Clase 5 de 8: Qué falta para cocinar {#cl-20488}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar qué hay y qué no hay en la cocina. Pertenece al módulo «Dar y recibir instrucciones» de la unidad «Décrire, expliquer, raconter», donde se aprende a pedir, dar y seguir instrucciones en la casa, la escuela y la cocina.
@@ -1342,9 +1342,9 @@ Respuesta: Du pain et de l’eau.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20199) · [Clase siguiente →](#cl-20201)
+[← Clase anterior](#cl-20487) · [Clase siguiente →](#cl-20489)
 
-### Clase 6 de 8: Instrucciones de un aparato inventado {#cl-20201}
+### Clase 6 de 8: Instrucciones de un aparato inventado {#cl-20489}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: leer un modelo de instrucciones y redactar pasos y prohibiciones. Pertenece al módulo «Dar y recibir instrucciones» de la unidad «Décrire, expliquer, raconter», donde se aprende a pedir, dar y seguir instrucciones en la casa, la escuela y la cocina.
@@ -1608,9 +1608,9 @@ Respuesta: Il ne faut pas ouvrir la porte pendant le travail.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20200) · [Clase siguiente →](#cl-20202)
+[← Clase anterior](#cl-20488) · [Clase siguiente →](#cl-20490)
 
-### Clase 7 de 8: Peticiones corteses {#cl-20202}
+### Clase 7 de 8: Peticiones corteses {#cl-20490}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: pedir ayuda en la escuela con fórmulas de ruego. Pertenece al módulo «Dar y recibir instrucciones» de la unidad «Décrire, expliquer, raconter», donde se aprende a pedir, dar y seguir instrucciones en la casa, la escuela y la cocina.
@@ -1858,9 +1858,9 @@ Respuesta: … parce que j’ai froid.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20201) · [Clase siguiente →](#cl-20203)
+[← Clase anterior](#cl-20489) · [Clase siguiente →](#cl-20491)
 
-### Clase 8 de 8: Mi receta paso a paso {#cl-20203}
+### Clase 8 de 8: Mi receta paso a paso {#cl-20491}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar una receta sin fuego con conectores. Pertenece al módulo «Dar y recibir instrucciones» de la unidad «Décrire, expliquer, raconter», donde se aprende a pedir, dar y seguir instrucciones en la casa, la escuela y la cocina.
@@ -2128,7 +2128,7 @@ Respuesta: Avant de couper, appelle un adulte.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20202) · [Primera clase del OA siguiente →](idi-fra-7b-oam-15.md#cl-20204)
+[← Clase anterior](#cl-20490) · [Primera clase del OA siguiente →](idi-fra-7b-oam-15.md#cl-20492)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

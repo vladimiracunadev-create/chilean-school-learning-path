@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20072) · [Clase 2](#cl-20073) · [Clase 3](#cl-20074) · [Clase 4](#cl-20075) · [Clase 5](#cl-20076)
+**Clases de este OA:** [Clase 1](#cl-20360) · [Clase 2](#cl-20361) · [Clase 3](#cl-20362) · [Clase 4](#cl-20363) · [Clase 5](#cl-20364)
 
-### Clase 1 de 5: Escucho un itinerario y lo sigo en un plano {#cl-20072}
+### Clase 1 de 5: Escucho un itinerario y lo sigo en un plano {#cl-20360}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: trazar el camino a partir de indicaciones orales. Pertenece al módulo «Cómo llegar a la fiesta» de la unidad «Les vacances, les fêtes», donde se aprende a pedir e indicar un itinerario con varios pasos.
@@ -292,9 +292,9 @@ Respuesta: Il faut prendre la deuxième à droite.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-6b-oam-11.md#cl-20071) · [Clase siguiente →](#cl-20073)
+[← Última clase del OA anterior](idi-fra-6b-oam-11.md#cl-20359) · [Clase siguiente →](#cl-20361)
 
-### Clase 2 de 5: Escucho dónde queda cada lugar {#cl-20073}
+### Clase 2 de 5: Escucho dónde queda cada lugar {#cl-20361}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer posiciones relativas entre lugares. Pertenece al módulo «Cómo llegar a la fiesta» de la unidad «Les vacances, les fêtes», donde se aprende a pedir e indicar un itinerario con varios pasos.
@@ -533,9 +533,9 @@ Respuesta: El café queda entre ambos.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20072) · [Clase siguiente →](#cl-20074)
+[← Clase anterior](#cl-20360) · [Clase siguiente →](#cl-20362)
 
-### Clase 3 de 5: Leo cómo llegar a una casa {#cl-20074}
+### Clase 3 de 5: Leo cómo llegar a una casa {#cl-20362}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: seguir instrucciones escritas y encontrar el destino. Pertenece al módulo «Cómo llegar a la fiesta» de la unidad «Les vacances, les fêtes», donde se aprende a pedir e indicar un itinerario con varios pasos.
@@ -773,9 +773,9 @@ Respuesta: La casa azul.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20073) · [Clase siguiente →](#cl-20075)
+[← Clase anterior](#cl-20361) · [Clase siguiente →](#cl-20363)
 
-### Clase 4 de 5: Leo un plano con leyenda {#cl-20075}
+### Clase 4 de 5: Leo un plano con leyenda {#cl-20363}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: relacionar leyendas, calles y lugares. Pertenece al módulo «Cómo llegar a la fiesta» de la unidad «Les vacances, les fêtes», donde se aprende a pedir e indicar un itinerario con varios pasos.
@@ -1014,9 +1014,9 @@ Respuesta: Il faut prendre la troisième à gauche.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20074) · [Clase siguiente →](#cl-20076)
+[← Clase anterior](#cl-20362) · [Clase siguiente →](#cl-20364)
 
-### Clase 5 de 5: Guío a un compañero por un plano {#cl-20076}
+### Clase 5 de 5: Guío a un compañero por un plano {#cl-20364}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: indicar un itinerario con tú y con usted. Pertenece al módulo «Cómo llegar a la fiesta» de la unidad «Les vacances, les fêtes», donde se aprende a pedir e indicar un itinerario con varios pasos.
@@ -1257,7 +1257,7 @@ Respuesta: La deuxième, à gauche.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20075) · [Primera clase del OA siguiente →](idi-fra-6b-oam-13.md#cl-20077)
+[← Clase anterior](#cl-20363) · [Primera clase del OA siguiente →](idi-fra-6b-oam-13.md#cl-20365)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

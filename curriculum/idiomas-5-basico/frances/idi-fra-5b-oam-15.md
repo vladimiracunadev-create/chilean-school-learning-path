@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20017) · [Clase 2](#cl-20018) · [Clase 3](#cl-20019) · [Clase 4](#cl-20020) · [Clase 5](#cl-20021)
+**Clases de este OA:** [Clase 1](#cl-20305) · [Clase 2](#cl-20306) · [Clase 3](#cl-20307) · [Clase 4](#cl-20308) · [Clase 5](#cl-20309)
 
-### Clase 1 de 5: Escucho qué comió ayer y qué come hoy {#cl-20017}
+### Clase 1 de 5: Escucho qué comió ayer y qué come hoy {#cl-20305}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir presente y pasado por la forma y el adverbio. Pertenece al módulo «Hoy y ayer: la comida» de la unidad «Là où je vis», donde se aprende a expresar acontecimientos presentes y pasados, y comprender una receta.
@@ -298,9 +298,9 @@ Respuesta: Hier, j’ai joué.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-5b-oam-14.md#cl-20016) · [Clase siguiente →](#cl-20018)
+[← Última clase del OA anterior](idi-fra-5b-oam-14.md#cl-20304) · [Clase siguiente →](#cl-20306)
 
-### Clase 2 de 5: Leo una receta de crêpes {#cl-20018}
+### Clase 2 de 5: Leo una receta de crêpes {#cl-20306}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ordenar ingredientes y pasos. Pertenece al módulo «Hoy y ayer: la comida» de la unidad «Là où je vis», donde se aprende a expresar acontecimientos presentes y pasados, y comprender una receta.
@@ -571,9 +571,9 @@ Respuesta: Primero la harina y después los huevos.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20017) · [Clase siguiente →](#cl-20019)
+[← Clase anterior](#cl-20305) · [Clase siguiente →](#cl-20307)
 
-### Clase 3 de 5: Escucho un menú {#cl-20019}
+### Clase 3 de 5: Escucho un menú {#cl-20307}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer platos y preferencias. Pertenece al módulo «Hoy y ayer: la comida» de la unidad «Là où je vis», donde se aprende a expresar acontecimientos presentes y pasados, y comprender una receta.
@@ -816,9 +816,9 @@ Respuesta: J’aime la salade.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20018) · [Clase siguiente →](#cl-20020)
+[← Clase anterior](#cl-20306) · [Clase siguiente →](#cl-20308)
 
-### Clase 4 de 5: Cuento qué hago hoy y qué hice ayer {#cl-20020}
+### Clase 4 de 5: Cuento qué hago hoy y qué hice ayer {#cl-20308}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: usar je mange / j’ai mangé como bloques. Pertenece al módulo «Hoy y ayer: la comida» de la unidad «Là où je vis», donde se aprende a expresar acontecimientos presentes y pasados, y comprender una receta.
@@ -1068,9 +1068,9 @@ Respuesta: Aujourd’hui, je joue. Hier, j’ai dessiné.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20019) · [Clase siguiente →](#cl-20021)
+[← Clase anterior](#cl-20307) · [Clase siguiente →](#cl-20309)
 
-### Clase 5 de 5: Escribo una receta ilustrada {#cl-20021}
+### Clase 5 de 5: Escribo una receta ilustrada {#cl-20309}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar y copiar pasos de una receta. Pertenece al módulo «Hoy y ayer: la comida» de la unidad «Là où je vis», donde se aprende a expresar acontecimientos presentes y pasados, y comprender una receta.
@@ -1341,7 +1341,7 @@ Respuesta: une orange
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20020)
+[← Clase anterior](#cl-20308)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

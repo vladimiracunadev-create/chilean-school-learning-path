@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20062) · [Clase 2](#cl-20063) · [Clase 3](#cl-20064) · [Clase 4](#cl-20065) · [Clase 5](#cl-20066)
+**Clases de este OA:** [Clase 1](#cl-20350) · [Clase 2](#cl-20351) · [Clase 3](#cl-20352) · [Clase 4](#cl-20353) · [Clase 5](#cl-20354)
 
-### Clase 1 de 5: Escucho qué le duele a cada quien {#cl-20062}
+### Clase 1 de 5: Escucho qué le duele a cada quien {#cl-20350}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: relacionar personajes con la parte del cuerpo. Pertenece al módulo «¿Cómo te sientes?» de la unidad «Les loisirs, les sports», donde se aprende a hablar de la salud y del estado de ánimo.
@@ -286,9 +286,9 @@ Respuesta: J’ai mal au dos.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-6b-oam-09.md#cl-20061) · [Clase siguiente →](#cl-20063)
+[← Última clase del OA anterior](idi-fra-6b-oam-09.md#cl-20349) · [Clase siguiente →](#cl-20351)
 
-### Clase 2 de 5: Leo una historieta en la enfermería {#cl-20063}
+### Clase 2 de 5: Leo una historieta en la enfermería {#cl-20351}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comprender una historieta y el ánimo de sus personajes. Pertenece al módulo «¿Cómo te sientes?» de la unidad «Les loisirs, les sports», donde se aprende a hablar de la salud y del estado de ánimo.
@@ -531,9 +531,9 @@ Respuesta: Una niña o mujer, como Capucine.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20062) · [Clase siguiente →](#cl-20064)
+[← Clase anterior](#cl-20350) · [Clase siguiente →](#cl-20352)
 
-### Clase 3 de 5: Leo la carta de alguien que cuenta cómo está {#cl-20064}
+### Clase 3 de 5: Leo la carta de alguien que cuenta cómo está {#cl-20352}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconocer estado de salud y ánimo en una carta. Pertenece al módulo «¿Cómo te sientes?» de la unidad «Les loisirs, les sports», donde se aprende a hablar de la salud y del estado de ánimo.
@@ -775,9 +775,9 @@ Respuesta: Porque el sábado es el concierto y quizá no pueda ir.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20063) · [Clase siguiente →](#cl-20065)
+[← Clase anterior](#cl-20351) · [Clase siguiente →](#cl-20353)
 
-### Clase 4 de 5: Represento una consulta con el médico {#cl-20065}
+### Clase 4 de 5: Represento una consulta con el médico {#cl-20353}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y explicar un malestar en una dramatización. Pertenece al módulo «¿Cómo te sientes?» de la unidad «Les loisirs, les sports», donde se aprende a hablar de la salud y del estado de ánimo.
@@ -1012,9 +1012,9 @@ Respuesta: Où avez-vous mal ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20064) · [Clase siguiente →](#cl-20066)
+[← Clase anterior](#cl-20352) · [Clase siguiente →](#cl-20354)
 
-### Clase 5 de 5: Repaso la unidad escribiendo una carta breve {#cl-20066}
+### Clase 5 de 5: Repaso la unidad escribiendo una carta breve {#cl-20354}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir cómo estoy y qué hago en una carta con modelo. Pertenece al módulo «¿Cómo te sientes?» de la unidad «Les loisirs, les sports», donde se aprende a hablar de la salud y del estado de ánimo.
@@ -1251,7 +1251,7 @@ Respuesta: Je joue au football.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20065) · [Primera clase del OA siguiente →](idi-fra-6b-oam-11.md#cl-20067)
+[← Clase anterior](#cl-20353) · [Primera clase del OA siguiente →](idi-fra-6b-oam-11.md#cl-20355)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

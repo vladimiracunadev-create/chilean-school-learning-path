@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20412) · [Clase 2](#cl-20413) · [Clase 3](#cl-20414) · [Clase 4](#cl-20415) · [Clase 5](#cl-20416) · [Clase 6](#cl-20417) · [Clase 7](#cl-20418) · [Clase 8](#cl-20419)
+**Clases de este OA:** [Clase 1](#cl-20700) · [Clase 2](#cl-20701) · [Clase 3](#cl-20702) · [Clase 4](#cl-20703) · [Clase 5](#cl-20704) · [Clase 6](#cl-20705) · [Clase 7](#cl-20706) · [Clase 8](#cl-20707)
 
-### Clase 1 de 8: Vacaciones en familia o con amigos {#cl-20412}
+### Clase 1 de 8: Vacaciones en familia o con amigos {#cl-20700}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: descubrir qué prefiere cada joven y cómo se siente con su plan. Pertenece al módulo «Preferencias e intenciones ajenas» de la unidad «Choisir, conseiller, accueillir», donde se aprende a hablar con detalle de gustos y preferencias e identificar opiniones y sentimientos de otras personas.
@@ -287,9 +287,9 @@ Respuesta: Sí: antes lo veía aburrido y ahora interesante.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-1m-oam-10.md#cl-20411) · [Clase siguiente →](#cl-20413)
+[← Última clase del OA anterior](idi-fra-1m-oam-10.md#cl-20699) · [Clase siguiente →](#cl-20701)
 
-### Clase 2 de 8: Testimonios sobre los juegos de azar {#cl-20413}
+### Clase 2 de 8: Testimonios sobre los juegos de azar {#cl-20701}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: determinar quién está a favor, quién en contra y quién duda. Pertenece al módulo «Preferencias e intenciones ajenas» de la unidad «Choisir, conseiller, accueillir», donde se aprende a hablar con detalle de gustos y preferencias e identificar opiniones y sentimientos de otras personas.
@@ -526,9 +526,9 @@ Respuesta: « Je ne sais pas trop. »
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20412) · [Clase siguiente →](#cl-20414)
+[← Clase anterior](#cl-20700) · [Clase siguiente →](#cl-20702)
 
-### Clase 3 de 8: Qué plan me tienta {#cl-20414}
+### Clase 3 de 8: Qué plan me tienta {#cl-20702}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: comparar ofertas de viaje diciendo cuál se prefiere y qué da miedo. Pertenece al módulo «Preferencias e intenciones ajenas» de la unidad «Choisir, conseiller, accueillir», donde se aprende a hablar con detalle de gustos y preferencias e identificar opiniones y sentimientos de otras personas.
@@ -771,9 +771,9 @@ Respuesta: Tu trouves ça plus intéressant que la mer ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20413) · [Clase siguiente →](#cl-20415)
+[← Clase anterior](#cl-20701) · [Clase siguiente →](#cl-20703)
 
-### Clase 4 de 8: Es genial hacerlo {#cl-20415}
+### Clase 4 de 8: Es genial hacerlo {#cl-20703}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir juicios con c’est + adjetivo + de + infinitivo y con en. Pertenece al módulo «Preferencias e intenciones ajenas» de la unidad «Choisir, conseiller, accueillir», donde se aprende a hablar con detalle de gustos y preferencias e identificar opiniones y sentimientos de otras personas.
@@ -1014,9 +1014,9 @@ Respuesta: Elisa en achète.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20414) · [Clase siguiente →](#cl-20416)
+[← Clase anterior](#cl-20702) · [Clase siguiente →](#cl-20704)
 
-### Clase 5 de 8: Ironía o entusiasmo {#cl-20416}
+### Clase 5 de 8: Ironía o entusiasmo {#cl-20704}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: interpretar el sentimiento real de un hablante por tono y palabras. Pertenece al módulo «Preferencias e intenciones ajenas» de la unidad «Choisir, conseiller, accueillir», donde se aprende a hablar con detalle de gustos y preferencias e identificar opiniones y sentimientos de otras personas.
@@ -1253,9 +1253,9 @@ Respuesta: Su alegría es sincera.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20415) · [Clase siguiente →](#cl-20417)
+[← Clase anterior](#cl-20703) · [Clase siguiente →](#cl-20705)
 
-### Clase 6 de 8: Correo desde una clase en la nieve {#cl-20417}
+### Clase 6 de 8: Correo desde una clase en la nieve {#cl-20705}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: inferir el estado de ánimo del autor a partir de indicios. Pertenece al módulo «Preferencias e intenciones ajenas» de la unidad «Choisir, conseiller, accueillir», donde se aprende a hablar con detalle de gustos y preferencias e identificar opiniones y sentimientos de otras personas.
@@ -1498,9 +1498,9 @@ Respuesta: Que el tiempo se le pasó volando y no quiere irse.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20416) · [Clase siguiente →](#cl-20418)
+[← Clase anterior](#cl-20704) · [Clase siguiente →](#cl-20706)
 
-### Clase 7 de 8: Sondeo sobre viajar solo {#cl-20418}
+### Clase 7 de 8: Sondeo sobre viajar solo {#cl-20706}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar preferencias, repreguntar y resumir las respuestas del grupo. Pertenece al módulo «Preferencias e intenciones ajenas» de la unidad «Choisir, conseiller, accueillir», donde se aprende a hablar con detalle de gustos y preferencias e identificar opiniones y sentimientos de otras personas.
@@ -1743,9 +1743,9 @@ Respuesta: Une veut partir seule, une avec un ami et une hésite.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20417) · [Clase siguiente →](#cl-20419)
+[← Clase anterior](#cl-20705) · [Clase siguiente →](#cl-20707)
 
-### Clase 8 de 8: Carta sobre el viaje que prefiero {#cl-20419}
+### Clase 8 de 8: Carta sobre el viaje que prefiero {#cl-20707}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar una carta que explique una preferencia y los sentimientos que despierta. Pertenece al módulo «Preferencias e intenciones ajenas» de la unidad «Choisir, conseiller, accueillir», donde se aprende a hablar con detalle de gustos y preferencias e identificar opiniones y sentimientos de otras personas.
@@ -1984,7 +1984,7 @@ Respuesta: Presenta de inmediato una solución.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20418) · [Primera clase del OA siguiente →](idi-fra-1m-oam-12.md#cl-20420)
+[← Clase anterior](#cl-20706) · [Primera clase del OA siguiente →](idi-fra-1m-oam-12.md#cl-20708)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

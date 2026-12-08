@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20047) · [Clase 2](#cl-20048) · [Clase 3](#cl-20049) · [Clase 4](#cl-20050) · [Clase 5](#cl-20051)
+**Clases de este OA:** [Clase 1](#cl-20335) · [Clase 2](#cl-20336) · [Clase 3](#cl-20337) · [Clase 4](#cl-20338) · [Clase 5](#cl-20339)
 
-### Clase 1 de 5: Escucho qué deporte practican {#cl-20047}
+### Clase 1 de 5: Escucho qué deporte practican {#cl-20335}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar la actividad y quiénes la hacen. Pertenece al módulo «Deportes y tiempo libre» de la unidad «Les loisirs, les sports», donde se aprende a pedir y decir qué se está haciendo en el tiempo libre.
@@ -284,9 +284,9 @@ Respuesta: Son dos personas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-6b-oam-06.md#cl-20046) · [Clase siguiente →](#cl-20048)
+[← Última clase del OA anterior](idi-fra-6b-oam-06.md#cl-20334) · [Clase siguiente →](#cl-20336)
 
-### Clase 2 de 5: Leo el afiche de un club deportivo {#cl-20048}
+### Clase 2 de 5: Leo el afiche de un club deportivo {#cl-20336}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: localizar días, actividades y condiciones en un afiche. Pertenece al módulo «Deportes y tiempo libre» de la unidad «Les loisirs, les sports», donde se aprende a pedir y decir qué se está haciendo en el tiempo libre.
@@ -524,9 +524,9 @@ Respuesta: No puede: le faltan años.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20047) · [Clase siguiente →](#cl-20049)
+[← Clase anterior](#cl-20335) · [Clase siguiente →](#cl-20337)
 
-### Clase 3 de 5: Escucho si habla de nosotros o de ustedes {#cl-20049}
+### Clase 3 de 5: Escucho si habla de nosotros o de ustedes {#cl-20337}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: discriminar al oído nous, vous y on con sus verbos. Pertenece al módulo «Deportes y tiempo libre» de la unidad «Les loisirs, les sports», donde se aprende a pedir y decir qué se está haciendo en el tiempo libre.
@@ -766,9 +766,9 @@ Respuesta: On nage.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20048) · [Clase siguiente →](#cl-20050)
+[← Clase anterior](#cl-20336) · [Clase siguiente →](#cl-20338)
 
-### Clase 4 de 5: Hago una encuesta de tiempo libre {#cl-20050}
+### Clase 4 de 5: Hago una encuesta de tiempo libre {#cl-20338}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y responder sobre actividades en grupo. Pertenece al módulo «Deportes y tiempo libre» de la unidad «Les loisirs, les sports», donde se aprende a pedir y decir qué se está haciendo en el tiempo libre.
@@ -1009,9 +1009,9 @@ Respuesta: Oui, nous faisons du judo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20049) · [Clase siguiente →](#cl-20051)
+[← Clase anterior](#cl-20337) · [Clase siguiente →](#cl-20339)
 
-### Clase 5 de 5: Escribo qué hacemos el sábado {#cl-20051}
+### Clase 5 de 5: Escribo qué hacemos el sábado {#cl-20339}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar frases con on y nous a partir de un modelo. Pertenece al módulo «Deportes y tiempo libre» de la unidad «Les loisirs, les sports», donde se aprende a pedir y decir qué se está haciendo en el tiempo libre.
@@ -1249,7 +1249,7 @@ Respuesta: L’après-midi, nous nageons.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20050) · [Primera clase del OA siguiente →](idi-fra-6b-oam-08.md#cl-20052)
+[← Clase anterior](#cl-20338) · [Primera clase del OA siguiente →](idi-fra-6b-oam-08.md#cl-20340)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

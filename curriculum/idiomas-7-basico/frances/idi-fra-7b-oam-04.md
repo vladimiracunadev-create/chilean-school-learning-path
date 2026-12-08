@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20116) · [Clase 2](#cl-20117) · [Clase 3](#cl-20118) · [Clase 4](#cl-20119) · [Clase 5](#cl-20120) · [Clase 6](#cl-20121) · [Clase 7](#cl-20122) · [Clase 8](#cl-20123)
+**Clases de este OA:** [Clase 1](#cl-20404) · [Clase 2](#cl-20405) · [Clase 3](#cl-20406) · [Clase 4](#cl-20407) · [Clase 5](#cl-20408) · [Clase 6](#cl-20409) · [Clase 7](#cl-20410) · [Clase 8](#cl-20411)
 
-### Clase 1 de 8: Una encuesta de gustos {#cl-20116}
+### Clase 1 de 8: Una encuesta de gustos {#cl-20404}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar qué le gusta y qué no a cada entrevistado. Pertenece al módulo «Gustos, deportes y tiempo libre» de la unidad «Moi et les autres», donde se aprende a expresar gustos y preferencias y contar qué actividades se practican.
@@ -294,9 +294,9 @@ Respuesta: No: le gusta solo un poco.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-7b-oam-03.md#cl-20115) · [Clase siguiente →](#cl-20117)
+[← Última clase del OA anterior](idi-fra-7b-oam-03.md#cl-20403) · [Clase siguiente →](#cl-20405)
 
-### Clase 2 de 8: El programa del centro de ocio {#cl-20117}
+### Clase 2 de 8: El programa del centro de ocio {#cl-20405}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer un programa de actividades y elegir según los gustos de un personaje. Pertenece al módulo «Gustos, deportes y tiempo libre» de la unidad «Moi et les autres», donde se aprende a expresar gustos y preferencias y contar qué actividades se practican.
@@ -542,9 +542,9 @@ Respuesta: Paga 4 euros.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20116) · [Clase siguiente →](#cl-20118)
+[← Clase anterior](#cl-20404) · [Clase siguiente →](#cl-20406)
 
-### Clase 3 de 8: Me gusta, prefiero, detesto {#cl-20118}
+### Clase 3 de 8: Me gusta, prefiero, detesto {#cl-20406}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: dar preferencias y reaccionar con moi aussi, moi non plus o si. Pertenece al módulo «Gustos, deportes y tiempo libre» de la unidad «Moi et les autres», donde se aprende a expresar gustos y preferencias y contar qué actividades se practican.
@@ -791,9 +791,9 @@ Respuesta: Si, j’aime le chocolat.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20117) · [Clase siguiente →](#cl-20119)
+[← Clase anterior](#cl-20405) · [Clase siguiente →](#cl-20407)
 
-### Clase 4 de 8: Faire du, de la, de l’ {#cl-20119}
+### Clase 4 de 8: Faire du, de la, de l’ {#cl-20407}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar y escribir frases sobre actividades con partitivos. Pertenece al módulo «Gustos, deportes y tiempo libre» de la unidad «Moi et les autres», donde se aprende a expresar gustos y preferencias y contar qué actividades se practican.
@@ -1046,9 +1046,9 @@ Respuesta: Je ne fais pas d’escalade.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20118) · [Clase siguiente →](#cl-20120)
+[← Clase anterior](#cl-20406) · [Clase siguiente →](#cl-20408)
 
-### Clase 5 de 8: Planes para el miércoles {#cl-20120}
+### Clase 5 de 8: Planes para el miércoles {#cl-20408}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: entender adónde va cada personaje y a qué actividad. Pertenece al módulo «Gustos, deportes y tiempo libre» de la unidad «Moi et les autres», donde se aprende a expresar gustos y preferencias y contar qué actividades se practican.
@@ -1300,9 +1300,9 @@ Respuesta: Je vais au parc.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20119) · [Clase siguiente →](#cl-20121)
+[← Clase anterior](#cl-20407) · [Clase siguiente →](#cl-20409)
 
-### Clase 6 de 8: Anuncios de clubes {#cl-20121}
+### Clase 6 de 8: Anuncios de clubes {#cl-20409}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comparar anuncios y extraer día, hora y actividad. Pertenece al módulo «Gustos, deportes y tiempo libre» de la unidad «Moi et les autres», donde se aprende a expresar gustos y preferencias y contar qué actividades se practican.
@@ -1548,9 +1548,9 @@ Respuesta: El club Micrófono abierto.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20120) · [Clase siguiente →](#cl-20122)
+[← Clase anterior](#cl-20408) · [Clase siguiente →](#cl-20410)
 
-### Clase 7 de 8: Sondeo en parejas {#cl-20122}
+### Clase 7 de 8: Sondeo en parejas {#cl-20410}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar a un compañero por sus pasatiempos de varias formas. Pertenece al módulo «Gustos, deportes y tiempo libre» de la unidad «Moi et les autres», donde se aprende a expresar gustos y preferencias y contar qué actividades se practican.
@@ -1799,9 +1799,9 @@ Respuesta: Tom joue du piano.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20121) · [Clase siguiente →](#cl-20123)
+[← Clase anterior](#cl-20409) · [Clase siguiente →](#cl-20411)
 
-### Clase 8 de 8: Mi sección de gustos {#cl-20123}
+### Clase 8 de 8: Mi sección de gustos {#cl-20411}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir un párrafo de gustos con afirmación, negación y cantidad. Pertenece al módulo «Gustos, deportes y tiempo libre» de la unidad «Moi et les autres», donde se aprende a expresar gustos y preferencias y contar qué actividades se practican.
@@ -2040,7 +2040,7 @@ Respuesta: J’aime un peu le vélo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20122) · [Primera clase del OA siguiente →](idi-fra-7b-oam-05.md#cl-20124)
+[← Clase anterior](#cl-20410) · [Primera clase del OA siguiente →](idi-fra-7b-oam-05.md#cl-20412)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

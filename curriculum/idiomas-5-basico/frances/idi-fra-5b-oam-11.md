@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19997) · [Clase 2](#cl-19998) · [Clase 3](#cl-19999) · [Clase 4](#cl-20000) · [Clase 5](#cl-20001)
+**Clases de este OA:** [Clase 1](#cl-20285) · [Clase 2](#cl-20286) · [Clase 3](#cl-20287) · [Clase 4](#cl-20288) · [Clase 5](#cl-20289)
 
-### Clase 1 de 5: Escucho dónde vive cada personaje {#cl-19997}
+### Clase 1 de 5: Escucho dónde vive cada personaje {#cl-20285}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar ciudad y tipo de vivienda. Pertenece al módulo «Dónde vivo» de la unidad «Là où je vis», donde se aprende a pedir y dar información sobre el domicilio.
@@ -290,9 +290,9 @@ Respuesta: Dans un appartement (un departamento).
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-5b-oam-10.md#cl-19996) · [Clase siguiente →](#cl-19998)
+[← Última clase del OA anterior](idi-fra-5b-oam-10.md#cl-20284) · [Clase siguiente →](#cl-20286)
 
-### Clase 2 de 5: Leo la descripción de una casa {#cl-19998}
+### Clase 2 de 5: Leo la descripción de una casa {#cl-20286}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconocer las habitaciones y sus muebles. Pertenece al módulo «Dónde vivo» de la unidad «Là où je vis», donde se aprende a pedir y dar información sobre el domicilio.
@@ -541,9 +541,9 @@ Respuesta: Une table et un frigo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19997) · [Clase siguiente →](#cl-19999)
+[← Clase anterior](#cl-20285) · [Clase siguiente →](#cl-20287)
 
-### Clase 3 de 5: Escucho un recorrido por la casa {#cl-19999}
+### Clase 3 de 5: Escucho un recorrido por la casa {#cl-20287}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: seguir el orden de las habitaciones. Pertenece al módulo «Dónde vivo» de la unidad «Là où je vis», donde se aprende a pedir y dar información sobre el domicilio.
@@ -792,9 +792,9 @@ Respuesta: chez Malik
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19998) · [Clase siguiente →](#cl-20000)
+[← Clase anterior](#cl-20286) · [Clase siguiente →](#cl-20288)
 
-### Clase 4 de 5: Presento una casa imaginaria {#cl-20000}
+### Clase 4 de 5: Presento una casa imaginaria {#cl-20288}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: decir dónde vive un personaje y qué hay. Pertenece al módulo «Dónde vivo» de la unidad «Là où je vis», donde se aprende a pedir y dar información sobre el domicilio.
@@ -1045,9 +1045,9 @@ Respuesta: Tom habite à Québec, dans une maison.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19999) · [Clase siguiente →](#cl-20001)
+[← Clase anterior](#cl-20287) · [Clase siguiente →](#cl-20289)
 
-### Clase 5 de 5: Rotulo el plano de una casa {#cl-20001}
+### Clase 5 de 5: Rotulo el plano de una casa {#cl-20289}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir habitaciones con su artículo. Pertenece al módulo «Dónde vivo» de la unidad «Là où je vis», donde se aprende a pedir y dar información sobre el domicilio.
@@ -1306,7 +1306,7 @@ Respuesta: une
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20000) · [Primera clase del OA siguiente →](idi-fra-5b-oam-12.md#cl-20002)
+[← Clase anterior](#cl-20288) · [Primera clase del OA siguiente →](idi-fra-5b-oam-12.md#cl-20290)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20420) · [Clase 2](#cl-20421) · [Clase 3](#cl-20422) · [Clase 4](#cl-20423) · [Clase 5](#cl-20424) · [Clase 6](#cl-20425) · [Clase 7](#cl-20426) · [Clase 8](#cl-20427)
+**Clases de este OA:** [Clase 1](#cl-20708) · [Clase 2](#cl-20709) · [Clase 3](#cl-20710) · [Clase 4](#cl-20711) · [Clase 5](#cl-20712) · [Clase 6](#cl-20713) · [Clase 7](#cl-20714) · [Clase 8](#cl-20715)
 
-### Clase 1 de 8: Al salir del concierto {#cl-20420}
+### Clase 1 de 8: Al salir del concierto {#cl-20708}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer entusiasmo, decepción o incomprensión en comentarios del público. Pertenece al módulo «Admirar, advertir y no entender» de la unidad «Choisir, conseiller, accueillir», donde se aprende a expresar entusiasmo, admiración, advertencia fuerte e incomprensión, y pedir aclaraciones.
@@ -291,9 +291,9 @@ Respuesta: « Je ne comprends pas. »
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-1m-oam-11.md#cl-20419) · [Clase siguiente →](#cl-20421)
+[← Última clase del OA anterior](idi-fra-1m-oam-11.md#cl-20707) · [Clase siguiente →](#cl-20709)
 
-### Clase 2 de 8: Historieta de un malentendido {#cl-20421}
+### Clase 2 de 8: Historieta de un malentendido {#cl-20709}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: interpretar globos con admiración, amenaza y confusión y ordenar la escena. Pertenece al módulo «Admirar, advertir y no entender» de la unidad «Choisir, conseiller, accueillir», donde se aprende a expresar entusiasmo, admiración, advertencia fuerte e incomprensión, y pedir aclaraciones.
@@ -538,9 +538,9 @@ Respuesta: « Ça ne se passera pas comme ça ! »
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20420) · [Clase siguiente →](#cl-20422)
+[← Clase anterior](#cl-20708) · [Clase siguiente →](#cl-20710)
 
-### Clase 3 de 8: Reaccionar ante una hazaña {#cl-20422}
+### Clase 3 de 8: Reaccionar ante una hazaña {#cl-20710}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: mostrar admiración creciente ante noticias inventadas. Pertenece al módulo «Admirar, advertir y no entender» de la unidad «Choisir, conseiller, accueillir», donde se aprende a expresar entusiasmo, admiración, advertencia fuerte e incomprensión, y pedir aclaraciones.
@@ -777,9 +777,9 @@ Respuesta: Quelle énergie !
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20421) · [Clase siguiente →](#cl-20423)
+[← Clase anterior](#cl-20709) · [Clase siguiente →](#cl-20711)
 
-### Clase 4 de 8: No te sigo, explícame {#cl-20423}
+### Clase 4 de 8: No te sigo, explícame {#cl-20711}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: pedir aclaraciones y reformular hasta resolver un malentendido. Pertenece al módulo «Admirar, advertir y no entender» de la unidad «Choisir, conseiller, accueillir», donde se aprende a expresar entusiasmo, admiración, advertencia fuerte e incomprensión, y pedir aclaraciones.
@@ -1014,9 +1014,9 @@ Respuesta: Donc j’apporte le fruit, pas un costume.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20422) · [Clase siguiente →](#cl-20424)
+[← Clase anterior](#cl-20710) · [Clase siguiente →](#cl-20712)
 
-### Clase 5 de 8: Advertencia o broma {#cl-20424}
+### Clase 5 de 8: Advertencia o broma {#cl-20712}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: decidir por la entonación si una frase amenaza, aconseja o juega. Pertenece al módulo «Admirar, advertir y no entender» de la unidad «Choisir, conseiller, accueillir», donde se aprende a expresar entusiasmo, admiración, advertencia fuerte e incomprensión, y pedir aclaraciones.
@@ -1253,9 +1253,9 @@ Respuesta: Sí, es un consejo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20423) · [Clase siguiente →](#cl-20425)
+[← Clase anterior](#cl-20711) · [Clase siguiente →](#cl-20713)
 
-### Clase 6 de 8: Comentarios sobre una exposición de arquitectura {#cl-20425}
+### Clase 6 de 8: Comentarios sobre una exposición de arquitectura {#cl-20713}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: distinguir admiración de crítica y precisar qué se elogia. Pertenece al módulo «Admirar, advertir y no entender» de la unidad «Choisir, conseiller, accueillir», donde se aprende a expresar entusiasmo, admiración, advertencia fuerte e incomprensión, y pedir aclaraciones.
@@ -1494,9 +1494,9 @@ Respuesta: La torre de madera.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20424) · [Clase siguiente →](#cl-20426)
+[← Clase anterior](#cl-20712) · [Clase siguiente →](#cl-20714)
 
-### Clase 7 de 8: Escena de conflicto que se calma {#cl-20426}
+### Clase 7 de 8: Escena de conflicto que se calma {#cl-20714}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: improvisar una discusión con advertencia, aclaración y disculpa. Pertenece al módulo «Admirar, advertir y no entender» de la unidad «Choisir, conseiller, accueillir», donde se aprende a expresar entusiasmo, admiración, advertencia fuerte e incomprensión, y pedir aclaraciones.
@@ -1733,9 +1733,9 @@ Respuesta: La fórmula y el reconocimiento de haber hablado rápido.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20425) · [Clase siguiente →](#cl-20427)
+[← Clase anterior](#cl-20713) · [Clase siguiente →](#cl-20715)
 
-### Clase 8 de 8: Mensaje entusiasta desde un festival {#cl-20427}
+### Clase 8 de 8: Mensaje entusiasta desde un festival {#cl-20715}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir un mensaje con exclamaciones y comparaciones. Pertenece al módulo «Admirar, advertir y no entender» de la unidad «Choisir, conseiller, accueillir», donde se aprende a expresar entusiasmo, admiración, advertencia fuerte e incomprensión, y pedir aclaraciones.
@@ -1978,7 +1978,7 @@ Respuesta: Con una frase de duda seguida de una pregunta a Ambre.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20426) · [Primera clase del OA siguiente →](idi-fra-1m-oam-13.md#cl-20428)
+[← Clase anterior](#cl-20714) · [Primera clase del OA siguiente →](idi-fra-1m-oam-13.md#cl-20716)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

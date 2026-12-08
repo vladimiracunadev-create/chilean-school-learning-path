@@ -33,7 +33,7 @@
 [![Formación técnico-profesional](https://img.shields.io/badge/formaci%C3%B3n%20t%C3%A9cnico--profesional-2.745%20clases%20%C2%B7%2035%20especialidades-b45309?style=for-the-badge)](docs/formacion-tp/README.md)
 <!-- /TP:badge -->
 <!-- EPJA:badge -->
-[![Educación de Personas Jóvenes y Adultas](https://img.shields.io/badge/EPJA-1.680%20clases%20%C2%B7%2017%20asignaturas-0369a1?style=for-the-badge)](docs/formacion-epja/README.md)
+[![Educación de Personas Jóvenes y Adultas](https://img.shields.io/badge/EPJA-3.797%20clases%20%C2%B7%2025%20asignaturas-0369a1?style=for-the-badge)](docs/formacion-epja/README.md)
 <!-- /EPJA:badge -->
 <!-- REL:badge -->
 [![Religión optativa](https://img.shields.io/badge/religi%C3%B3n%20(optativa)-969%20clases%20%C2%B7%204%20asignaturas-7c2d12?style=for-the-badge)](docs/religion/README.md)
@@ -95,16 +95,15 @@ Este repositorio ofrece hoy los siguientes recorridos, expresados sin mezclar cl
 - **Usar la formación técnico-profesional de 3° y 4° medio:** publica 2.745 clases (1.281 en 3° y 1.464 en 4° medio) de 35 especialidades de los sectores Administración, Agropecuario, Alimentación, Confección, Construcción, Electricidad, Gráfico, Hotelería y Turismo, Maderero, Marítimo, Metalmecánica, Minero, Química e Industria, Salud y Educación, Tecnología y Comunicaciones, Transversal, con los objetivos de aprendizaje de las Bases Curriculares (Decreto Supremo de Educación N.º 452/2013 según el propio documento) y cuaderno del estudiante en cada clase; solo conceptos y casos en papel, sin taller ni práctica, y no habilita para trabajar. Ver el [índice de especialidades](docs/formacion-tp/README.md) y el [avance de las asignaturas nuevas](docs/AVANCE_ASIGNATURAS_NUEVAS.md).
 <!-- /TP:bullet -->
 <!-- EPJA:bullet -->
-- **Usar la Educación de Personas Jóvenes y Adultas (EPJA):** publica 1.680 clases en 17 asignaturas (Artes Visuales, Ciencias Naturales, Educación Financiera, Emprendimiento y Empleabilidad, Filosofía, Historia, Geografía y Ciencias Sociales, Inglés, Lengua y Literatura, Lenguaje y Comunicación, Matemática, Pensamiento Computacional, Responsabilidad Personal y Social) de Educación Básica Nivel 1 (1.º a 4.º básico), Educación Básica Nivel 2 (5.º y 6.º básico), Educación Media Nivel 1 (1.º y 2.º medio), Educación Media Nivel 2 (3.º y 4.º medio), con los objetivos de los programas de estudio oficiales (cada actividad de desempeño es un objetivo y sus clases son sus horas pedagógicas) y tono de persona adulta; cuaderno del estudiante escrito en 1.680 de 1.680 clases (el resto figura como pendiente). Ver el [índice de asignaturas EPJA](docs/formacion-epja/README.md) y el [inventario de la fase](docs/EPJA_INVENTARIO.md).
+- **Usar la Educación de Personas Jóvenes y Adultas (EPJA):** publica 3.797 clases en 25 asignaturas (Artes Visuales, Ciencias Naturales, Educación Financiera, Emprendimiento y Empleabilidad, Filosofía, Historia, Geografía y Ciencias Sociales, Inglés, Lengua y Literatura, Lenguaje y Comunicación, Matemática, Pensamiento Computacional, Responsabilidad Personal y Social) de Educación Básica Nivel 1 (1.º a 4.º básico), Educación Básica Nivel 2 (5.º y 6.º básico), Educación Media Nivel 1 (1.º y 2.º medio), Educación Media Nivel 2 (3.º y 4.º medio), Religión (optativa) · 1.º básico, Religión (optativa) · 2.º básico, Religión (optativa) · 3.º básico, Religión (optativa) · 4.º básico, Religión (optativa) · 5.º básico, Religión (optativa) · 6.º básico, Religión (optativa) · 7.º básico, Religión (optativa) · 8.º básico, Religión (optativa) · 1.º medio, Religión (optativa) · 2.º medio, Religión (optativa) · 3.º medio, Religión (optativa) · 4.º medio, Educación Básica Nivel 3 (7.º y 8.º básico), Idiomas (optativo) · 5.º básico, Idiomas (optativo) · 6.º básico, Idiomas (optativo) · 7.º básico, Idiomas (optativo) · 8.º básico, Idiomas (optativo) · 1.º medio, Idiomas (optativo) · 2.º medio, Idiomas (optativo) · 3.º medio, Idiomas (optativo) · 4.º medio, con los objetivos de los programas de estudio oficiales (cada actividad de desempeño es un objetivo y sus clases son sus horas pedagógicas) y tono de persona adulta; cuaderno del estudiante escrito en 3.797 de 3.797 clases (el resto figura como pendiente). Ver el [índice de asignaturas EPJA](docs/formacion-epja/README.md) y el [inventario de la fase](docs/EPJA_INVENTARIO.md).
 <!-- /EPJA:bullet -->
 <!-- REL:bullet -->
 - **Usar Religión (asignatura optativa):** publica 969 clases con cuaderno del estudiante en 969 de ellas, de Religión Bahá'í, Religión Católica, Religión Evangélica y Religión Ortodoxa, para 1.º básico, 2.º básico, 3.º básico, 4.º básico, 5.º básico, 6.º básico, 7.º básico, 8.º básico, 1.º medio, 2.º medio, 3.º medio, 4.º medio, en cursos propios separados de los niveles comunes. Material sin aprobación ni revisión de la autoridad religiosa y sin revisión humana. Ver el [índice de Religión](docs/religion/README.md) y el [inventario de la fase](docs/RELIGION_INVENTARIO.md).
 <!-- /REL:bullet -->
 - **Usar Francés (curso optativo, Fase E):** publica 5.º, 6.º, 7.º y 8.º básico, y 1.º, 2.º, 3.º y 4.º medio completos, 860 clases con cuaderno del estudiante (100,0 % de las 860 de la fase), recorridas una por vez, con [diccionarios de francés por nivel](docs/diccionarios/README.md). Sigue el programa del Mineduc de 2002, cuya vigencia no se comprobó; sin audio y sin revisión humana. Ver el [índice de Idiomas](docs/idiomas/README.md) y el [inventario de la fase](docs/IDIOMAS_INVENTARIO.md).
 - **Diccionarios de consulta (no son asignaturas):** idiomas para los que no se encontró un programa vigente del Mineduc, solo como diccionarios por etapas A1, A2 y B1, sin clases ni objetivos, escritos por IA y sin revisión humana. Cada uno explica cómo lo implementan los colegios. Ver [Diccionarios de consulta](docs/diccionarios/README.md#diccionarios-de-consulta).
-- **Consultar vocabulario de lenguas originarias:** 43 [diccionarios por nivel](docs/diccionarios/README.md#lenguas-de-los-pueblos-originarios) de mapuzugun, aymara, quechua, rapa nui, kunza, kawésqar y yagán (1.º a 8.º básico, según disponibilidad), con 5.470 entradas copiadas de programas del Mineduc con licencia reutilizable. Sin revisión de hablantes ni de las comunidades; ver [fuentes y licencias](docs/LENGUAS_ORIGINARIAS_FUENTES.md) e [idiomas sin programa vigente](docs/IDIOMAS_SIN_PROGRAMA.md).
-- **Consultar el currículo:** organiza 4.425 objetivos: 4.152 OA oficiales, 153 objetivos o unidades de Religión (optativa) y 90 módulos de Francés (optativo), desde 1° básico hasta 4° medio.
-- **Recorrer la trayectoria completa:** los 20.811 registros están desarrollados o integrados; no quedan propuestas solo secuenciadas ni borradores.
+- **Consultar el currículo:** organiza 4.473 objetivos: 4.152 OA oficiales, 153 objetivos o unidades de Religión (optativa) y 90 módulos de Francés (optativo), desde 1° básico hasta 4° medio.
+- **Recorrer la trayectoria completa:** los 21.099 registros están desarrollados o integrados; no quedan propuestas solo secuenciadas ni borradores.
 
 Si vienes a preparar clases, abre el mapa de **[1°](docs/1-basico/README.md)**, **[2°](docs/2-basico/README.md)**, **[3°](docs/3-basico/README.md)**, **[4°](docs/4-basico/README.md)**, **[5°](docs/5-basico/README.md)**, **[6°](docs/6-basico/README.md)**, **[7°](docs/7-basico/README.md)**, **[8° básico completo](docs/8-basico/README.md)**, **[1° medio](docs/1-medio/README.md)**, **[2° medio](docs/2-medio/README.md)**, **[3° medio](docs/3-medio/README.md)** o **[4° medio](docs/4-medio/README.md)** y comprueba el estado de cada ficha antes de usarla. Si necesitas revisar el alcance, consulta la **[cobertura editorial](docs/COBERTURA.md)**.
 
@@ -196,9 +195,9 @@ El registro curricular fue comprobado el **2026-09-24** y conserva 595 enlaces d
 
 **4° medio completo:** las diecisiete denominaciones tienen sus 91 OA resueltos en 466 clases. Sus guías explican cada OA en lenguaje pedagógico —significado para la enseñanza, punto de entrada, conceptos, progresión, evidencia y fuente oficial—. Cada clase incluye recursos, evaluación, apoyos, profundización y continuidad desde 3° medio. Quedan **0 propuestas pendientes** en toda la trayectoria.
 
-### Lo que significa “20.811”
+### Lo que significa “21.099”
 
-Es la suma de todos los **espacios de clase e integración inventariados** del mapa curricular. Están resueltos como 16.655 clases disciplinares y 4.156 experiencias transversales integradas; estas últimas no constituyen clases independientes. El detalle auditable vive en [Estado editorial](EDITORIAL_STATUS.md), no en una cifra promocional.
+Es la suma de todos los **espacios de clase e integración inventariados** del mapa curricular. Están resueltos como 16.943 clases disciplinares y 4.156 experiencias transversales integradas; estas últimas no constituyen clases independientes. El detalle auditable vive en [Estado editorial](EDITORIAL_STATUS.md), no en una cifra promocional.
 
 ## 🧒 1° básico · desarrollo OA por OA
 
@@ -522,7 +521,7 @@ La entrada recomendada para una persona docente es la [guía de competencias, di
 | Ciclo de evidencia | Un ejemplo sintético completo | [Ciclo de evidencia](docs/EVIDENCE_CYCLE.md) | Separa observación, patrón, hipótesis, intervención, práctica y reevaluación. |
 | Marcos de evaluación | PAES, SIMCE, PISA, TIMSS, PIRLS e interno | [Qué se hizo con cada marco](docs/ASSESSMENT_FRAMEWORKS.md) | Son vistas desacopladas; nunca modifican los OA ni se presentan como currículo. |
 
-Los siete dominios son **competencia lectora** (20 habilidades), **matemática** (14), **científica** (11), **pensamiento crítico** (11), **alfabetización de datos** (10), **escritura y comunicación** (10) y **competencia digital e informacional** (10). La primera versión desarrolla seis trayectorias demostrativas: inferencia y evidencia, resolución matemática, evidencia científica, alfabetización de datos, escritura argumentativa y evaluación de fuentes digitales. Esto es una base extensible, **no un mapeo exhaustivo de los 4.425 OA**.
+Los siete dominios son **competencia lectora** (20 habilidades), **matemática** (14), **científica** (11), **pensamiento crítico** (11), **alfabetización de datos** (10), **escritura y comunicación** (10) y **competencia digital e informacional** (10). La primera versión desarrolla seis trayectorias demostrativas: inferencia y evidencia, resolución matemática, evidencia científica, alfabetización de datos, escritura argumentativa y evaluación de fuentes digitales. Esto es una base extensible, **no un mapeo exhaustivo de los 4.473 OA**.
 
 ### Cómo se conecta realmente con una clase existente
 
@@ -644,7 +643,7 @@ Consulta [Formatos](docs/FORMATOS.md) para entender la correspondencia, abre el 
 
 La cobertura se entiende en dos capas:
 
-- **Contenido desarrollado:** 691 clases de 1° básico, 721 de 2°, 757 de 3°, 811 de 4°, 920 de 5°, 952 de 6°, 760 de 7°, 771 de 8°, 753 de 1° medio, 744 de 2° medio, 495 de 3° medio y 466 de 4° medio de Formación General, y 780 de 3° medio y 780 de 4° medio de electivos HC, y 1.281 de 3° medio y 1.464 de 4° medio de especialidades técnico-profesionales, y 1.680 de EPJA: 16.655 en total.
+- **Contenido desarrollado:** 691 clases de 1° básico, 721 de 2°, 757 de 3°, 811 de 4°, 920 de 5°, 952 de 6°, 760 de 7°, 771 de 8°, 753 de 1° medio, 744 de 2° medio, 495 de 3° medio y 466 de 4° medio de Formación General, y 780 de 3° medio y 780 de 4° medio de electivos HC, y 1.281 de 3° medio y 1.464 de 4° medio de especialidades técnico-profesionales, y 3.797 de EPJA: 16.943 en total.
 - **Contenido integrado:** 343 experiencias de 1° básico, 351 de 2°, 379 de 3°, 384 de 4°, 420 de 5°, 422 de 6°, 515 de 7°, 430 de 8°, 456 de 1° medio y 456 de 2° medio: 4.156 en total; no constituyen clases independientes.
 - **Contenido pendiente:** 0 propuestas desde 1° básico hasta 4° medio.
 
@@ -686,7 +685,7 @@ Los workflows verificables están en [Calidad](.github/workflows/ci.yml), [Pages
 
 ### ✅ Sí es
 
-- un desarrollo pedagógico interno transparente desde 1° básico hasta 4° medio, con 16.655 clases disciplinares;
+- un desarrollo pedagógico interno transparente desde 1° básico hasta 4° medio, con 16.943 clases disciplinares;
 - 4.156 experiencias de integración transversal incorporadas en las secuencias; no son clases adicionales;
 - un mapa trazable de los OA chilenos desde 1° básico hasta 4° medio;
 - una caja de herramientas para docentes, especialistas, equipos de apoyo y familias;

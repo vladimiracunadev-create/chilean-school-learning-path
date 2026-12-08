@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20148) · [Clase 2](#cl-20149) · [Clase 3](#cl-20150) · [Clase 4](#cl-20151) · [Clase 5](#cl-20152) · [Clase 6](#cl-20153) · [Clase 7](#cl-20154) · [Clase 8](#cl-20155)
+**Clases de este OA:** [Clase 1](#cl-20436) · [Clase 2](#cl-20437) · [Clase 3](#cl-20438) · [Clase 4](#cl-20439) · [Clase 5](#cl-20440) · [Clase 6](#cl-20441) · [Clase 7](#cl-20442) · [Clase 8](#cl-20443)
 
-### Clase 1 de 8: Sigo las indicaciones {#cl-20148}
+### Clase 1 de 8: Sigo las indicaciones {#cl-20436}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: marcar en un plano descrito el recorrido que se escucha. Pertenece al módulo «Describir un itinerario» de la unidad «En ville et en route», donde se aprende a pedir y explicar un camino y precisar dónde está un lugar.
@@ -289,9 +289,9 @@ Respuesta: Al banco.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-7b-oam-07.md#cl-20147) · [Clase siguiente →](#cl-20149)
+[← Última clase del OA anterior](idi-fra-7b-oam-07.md#cl-20435) · [Clase siguiente →](#cl-20437)
 
-### Clase 2 de 8: Instrucciones para llegar a la fiesta {#cl-20149}
+### Clase 2 de 8: Instrucciones para llegar a la fiesta {#cl-20437}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer un correo con indicaciones y saber adónde conduce. Pertenece al módulo «Describir un itinerario» de la unidad «En ville et en route», donde se aprende a pedir y explicar un camino y precisar dónde está un lugar.
@@ -530,9 +530,9 @@ Respuesta: Passe.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20148) · [Clase siguiente →](#cl-20150)
+[← Clase anterior](#cl-20436) · [Clase siguiente →](#cl-20438)
 
-### Clase 3 de 8: Disculpe, dónde está {#cl-20150}
+### Clase 3 de 8: Disculpe, dónde está {#cl-20438}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: pedir con cortesía y dar una indicación sencilla. Pertenece al módulo «Describir un itinerario» de la unidad «En ville et en route», donde se aprende a pedir y explicar un camino y precisar dónde está un lugar.
@@ -769,9 +769,9 @@ Respuesta: Pardon, vous pouvez répéter, s’il vous plaît ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20149) · [Clase siguiente →](#cl-20151)
+[← Clase anterior](#cl-20437) · [Clase siguiente →](#cl-20439)
 
-### Clase 4 de 8: El imperativo del camino {#cl-20151}
+### Clase 4 de 8: El imperativo del camino {#cl-20439}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir órdenes de dirección en tu y en vous. Pertenece al módulo «Describir un itinerario» de la unidad «En ville et en route», donde se aprende a pedir y explicar un camino y precisar dónde está un lugar.
@@ -1014,9 +1014,9 @@ Respuesta: Ne descendez pas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20150) · [Clase siguiente →](#cl-20152)
+[← Clase anterior](#cl-20438) · [Clase siguiente →](#cl-20440)
 
-### Clase 5 de 8: Cerca, lejos, enfrente {#cl-20152}
+### Clase 5 de 8: Cerca, lejos, enfrente {#cl-20440}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: ubicar edificios según descripciones habladas. Pertenece al módulo «Describir un itinerario» de la unidad «En ville et en route», donde se aprende a pedir y explicar un camino y precisar dónde está un lugar.
@@ -1257,9 +1257,9 @@ Respuesta: Abajo a la derecha.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20151) · [Clase siguiente →](#cl-20153)
+[← Clase anterior](#cl-20439) · [Clase siguiente →](#cl-20441)
 
-### Clase 6 de 8: El plano del centro {#cl-20153}
+### Clase 6 de 8: El plano del centro {#cl-20441}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: leer un plano en forma de tabla y escribir dónde está cada edificio. Pertenece al módulo «Describir un itinerario» de la unidad «En ville et en route», donde se aprende a pedir y explicar un camino y precisar dónde está un lugar.
@@ -1498,9 +1498,9 @@ Respuesta: La place est entre l’hôtel et le supermarché.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20152) · [Clase siguiente →](#cl-20154)
+[← Clase anterior](#cl-20440) · [Clase siguiente →](#cl-20442)
 
-### Clase 7 de 8: Guía y turista {#cl-20154}
+### Clase 7 de 8: Guía y turista {#cl-20442}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: representar un diálogo completo de orientación. Pertenece al módulo «Describir un itinerario» de la unidad «En ville et en route», donde se aprende a pedir y explicar un camino y precisar dónde está un lugar.
@@ -1741,9 +1741,9 @@ Respuesta: Non, c’est à dix minutes.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20153) · [Clase siguiente →](#cl-20155)
+[← Clase anterior](#cl-20441) · [Clase siguiente →](#cl-20443)
 
-### Clase 8 de 8: Redacto un itinerario {#cl-20155}
+### Clase 8 de 8: Redacto un itinerario {#cl-20443}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir un trayecto con al menos cuatro pasos y si + presente. Pertenece al módulo «Describir un itinerario» de la unidad «En ville et en route», donde se aprende a pedir y explicar un camino y precisar dónde está un lugar.
@@ -1980,7 +1980,7 @@ Respuesta: D’abord, traverse le pont ; ensuite, tourne.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20154) · [Primera clase del OA siguiente →](idi-fra-7b-oam-09.md#cl-20156)
+[← Clase anterior](#cl-20442) · [Primera clase del OA siguiente →](idi-fra-7b-oam-09.md#cl-20444)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

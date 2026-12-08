@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20252) · [Clase 2](#cl-20253) · [Clase 3](#cl-20254) · [Clase 4](#cl-20255) · [Clase 5](#cl-20256) · [Clase 6](#cl-20257) · [Clase 7](#cl-20258) · [Clase 8](#cl-20259)
+**Clases de este OA:** [Clase 1](#cl-20540) · [Clase 2](#cl-20541) · [Clase 3](#cl-20542) · [Clase 4](#cl-20543) · [Clase 5](#cl-20544) · [Clase 6](#cl-20545) · [Clase 7](#cl-20546) · [Clase 8](#cl-20547)
 
-### Clase 1 de 8: Escucho avisos en una estación {#cl-20252}
+### Clase 1 de 8: Escucho avisos en una estación {#cl-20540}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar qué es obligatorio y qué está prohibido. Pertenece al módulo «Obligaciones, prohibiciones y señales» de la unidad «Vivre ensemble», donde se aprende a dar órdenes e indicar lo que es obligatorio, necesario o prohibido.
@@ -293,9 +293,9 @@ Respuesta: Columna «obligatoire»: garder son billet.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-8b-oam-05.md#cl-20251) · [Clase siguiente →](#cl-20253)
+[← Última clase del OA anterior](idi-fra-8b-oam-05.md#cl-20539) · [Clase siguiente →](#cl-20541)
 
-### Clase 2 de 8: Leo carteles y señales de la ciudad {#cl-20253}
+### Clase 2 de 8: Leo carteles y señales de la ciudad {#cl-20541}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: relacionar cada cartel con el lugar donde aparece. Pertenece al módulo «Obligaciones, prohibiciones y señales» de la unidad «Vivre ensemble», donde se aprende a dar órdenes e indicar lo que es obligatorio, necesario o prohibido.
@@ -530,9 +530,9 @@ Respuesta: No se permite entrar con bicicletas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20252) · [Clase siguiente →](#cl-20254)
+[← Clase anterior](#cl-20540) · [Clase siguiente →](#cl-20542)
 
-### Clase 3 de 8: Escribo el reglamento de una biblioteca {#cl-20254}
+### Clase 3 de 8: Escribo el reglamento de una biblioteca {#cl-20542}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar normas con las distintas fórmulas de obligación. Pertenece al módulo «Obligaciones, prohibiciones y señales» de la unidad «Vivre ensemble», donde se aprende a dar órdenes e indicar lo que es obligatorio, necesario o prohibido.
@@ -769,9 +769,9 @@ Respuesta: Il est interdit d’ouvrir les fenêtres.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20253) · [Clase siguiente →](#cl-20255)
+[← Clase anterior](#cl-20541) · [Clase siguiente →](#cl-20543)
 
-### Clase 4 de 8: Explico las reglas de un museo {#cl-20255}
+### Clase 4 de 8: Explico las reglas de un museo {#cl-20543}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: indicar a un visitante lo permitido y lo prohibido. Pertenece al módulo «Obligaciones, prohibiciones y señales» de la unidad «Vivre ensemble», donde se aprende a dar órdenes e indicar lo que es obligatorio, necesario o prohibido.
@@ -1010,9 +1010,9 @@ Respuesta: Oui, on peut dessiner avec un crayon.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20254) · [Clase siguiente →](#cl-20256)
+[← Clase anterior](#cl-20542) · [Clase siguiente →](#cl-20544)
 
-### Clase 5 de 8: Escucho órdenes y las ejecuto {#cl-20256}
+### Clase 5 de 8: Escucho órdenes y las ejecuto {#cl-20544}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir el imperativo afirmativo del negativo. Pertenece al módulo «Obligaciones, prohibiciones y señales» de la unidad «Vivre ensemble», donde se aprende a dar órdenes e indicar lo que es obligatorio, necesario o prohibido.
@@ -1261,9 +1261,9 @@ Respuesta: Écoute, Timéo !
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20255) · [Clase siguiente →](#cl-20257)
+[← Clase anterior](#cl-20543) · [Clase siguiente →](#cl-20545)
 
-### Clase 6 de 8: Leo el reglamento de un camping {#cl-20257}
+### Clase 6 de 8: Leo el reglamento de un camping {#cl-20545}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: buscar información precisa en normas numeradas. Pertenece al módulo «Obligaciones, prohibiciones y señales» de la unidad «Vivre ensemble», donde se aprende a dar órdenes e indicar lo que es obligatorio, necesario o prohibido.
@@ -1498,9 +1498,9 @@ Respuesta: No: junto a la carpa está prohibido.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20256) · [Clase siguiente →](#cl-20258)
+[← Clase anterior](#cl-20544) · [Clase siguiente →](#cl-20546)
 
-### Clase 7 de 8: Escribo carteles claros {#cl-20258}
+### Clase 7 de 8: Escribo carteles claros {#cl-20546}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: convertir frases con devoir en imperativos breves. Pertenece al módulo «Obligaciones, prohibiciones y señales» de la unidad «Vivre ensemble», donde se aprende a dar órdenes e indicar lo que es obligatorio, necesario o prohibido.
@@ -1735,9 +1735,9 @@ Respuesta: Ne criez pas !
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20257) · [Clase siguiente →](#cl-20259)
+[← Clase anterior](#cl-20545) · [Clase siguiente →](#cl-20547)
 
-### Clase 8 de 8: Damos instrucciones antes de una excursión {#cl-20259}
+### Clase 8 de 8: Damos instrucciones antes de una excursión {#cl-20547}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: organizar al grupo con órdenes y necesidades. Pertenece al módulo «Obligaciones, prohibiciones y señales» de la unidad «Vivre ensemble», donde se aprende a dar órdenes e indicar lo que es obligatorio, necesario o prohibido.
@@ -1976,7 +1976,7 @@ Respuesta: Non, mais vous pouvez apporter une photo de votre chien.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20258) · [Primera clase del OA siguiente →](idi-fra-8b-oam-07.md#cl-20260)
+[← Clase anterior](#cl-20546) · [Primera clase del OA siguiente →](idi-fra-8b-oam-07.md#cl-20548)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -44,9 +44,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19964) · [Clase 2](#cl-19965) · [Clase 3](#cl-19966) · [Clase 4](#cl-19967)
+**Clases de este OA:** [Clase 1](#cl-20252) · [Clase 2](#cl-20253) · [Clase 3](#cl-20254) · [Clase 4](#cl-20255)
 
-### Clase 1 de 4: Escucho cuántos años tienen {#cl-19964}
+### Clase 1 de 4: Escucho cuántos años tienen {#cl-20252}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar la edad en intervenciones cortas. Pertenece al módulo «Decir la edad» de la unidad «Salut les amis», donde se aprende a preguntar y decir la edad.
@@ -277,9 +277,9 @@ Respuesta: La pregunta es Quel âge as-tu ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-5b-oam-03.md#cl-19963) · [Clase siguiente →](#cl-19965)
+[← Última clase del OA anterior](idi-fra-5b-oam-03.md#cl-20251) · [Clase siguiente →](#cl-20253)
 
-### Clase 2 de 4: Leo una invitación de cumpleaños {#cl-19965}
+### Clase 2 de 4: Leo una invitación de cumpleaños {#cl-20253}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: encontrar nombre, edad y saludo en una tarjeta. Pertenece al módulo «Decir la edad» de la unidad «Salut les amis», donde se aprende a preguntar y decir la edad.
@@ -512,9 +512,9 @@ Respuesta: Celebra nueve años.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19964) · [Clase siguiente →](#cl-19966)
+[← Clase anterior](#cl-20252) · [Clase siguiente →](#cl-20254)
 
-### Clase 3 de 4: Pregunto la edad en parejas {#cl-19966}
+### Clase 3 de 4: Pregunto la edad en parejas {#cl-20254}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y responder la edad enlazando las palabras. Pertenece al módulo «Decir la edad» de la unidad «Salut les amis», donde se aprende a preguntar y decir la edad.
@@ -743,9 +743,9 @@ Respuesta: Non, j’ai dix ans.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19965) · [Clase siguiente →](#cl-19967)
+[← Clase anterior](#cl-20253) · [Clase siguiente →](#cl-20255)
 
-### Clase 4 de 4: Escribo mi ficha de identidad {#cl-19967}
+### Clase 4 de 4: Escribo mi ficha de identidad {#cl-20255}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar nombre y edad en una ficha. Pertenece al módulo «Decir la edad» de la unidad «Salut les amis», donde se aprende a preguntar y decir la edad.
@@ -974,7 +974,7 @@ Respuesta: Je m’appelle Tom. J’ai huit ans.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19966) · [Primera clase del OA siguiente →](idi-fra-5b-oam-05.md#cl-19968)
+[← Clase anterior](#cl-20254) · [Primera clase del OA siguiente →](idi-fra-5b-oam-05.md#cl-20256)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

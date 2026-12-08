@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20132) · [Clase 2](#cl-20133) · [Clase 3](#cl-20134) · [Clase 4](#cl-20135) · [Clase 5](#cl-20136) · [Clase 6](#cl-20137) · [Clase 7](#cl-20138) · [Clase 8](#cl-20139)
+**Clases de este OA:** [Clase 1](#cl-20420) · [Clase 2](#cl-20421) · [Clase 3](#cl-20422) · [Clase 4](#cl-20423) · [Clase 5](#cl-20424) · [Clase 6](#cl-20425) · [Clase 7](#cl-20426) · [Clase 8](#cl-20427)
 
-### Clase 1 de 8: La mañana de Samir {#cl-20132}
+### Clase 1 de 8: La mañana de Samir {#cl-20420}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: ordenar las actividades de una mañana según lo que se escucha. Pertenece al módulo «La vida de todos los días» de la unidad «En ville et en route», donde se aprende a pedir y dar información sobre las actividades cotidianas.
@@ -288,9 +288,9 @@ Respuesta: Se viste.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-7b-oam-05.md#cl-20131) · [Clase siguiente →](#cl-20133)
+[← Última clase del OA anterior](idi-fra-7b-oam-05.md#cl-20419) · [Clase siguiente →](#cl-20421)
 
-### Clase 2 de 8: El horario de una nadadora {#cl-20133}
+### Clase 2 de 8: El horario de una nadadora {#cl-20421}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer un horario y responder a qué hora hace cada cosa. Pertenece al módulo «La vida de todos los días» de la unidad «En ville et en route», donde se aprende a pedir y dar información sobre las actividades cotidianas.
@@ -538,9 +538,9 @@ Respuesta: Termina a las 8.00.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20132) · [Clase siguiente →](#cl-20134)
+[← Clase anterior](#cl-20420) · [Clase siguiente →](#cl-20422)
 
-### Clase 3 de 8: Mi rutina de personaje {#cl-20134}
+### Clase 3 de 8: Mi rutina de personaje {#cl-20422}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: contar la rutina de un personaje con d’abord y ensuite. Pertenece al módulo «La vida de todos los días» de la unidad «En ville et en route», donde se aprende a pedir y dar información sobre las actividades cotidianas.
@@ -788,9 +788,9 @@ Respuesta: Enfin.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20133) · [Clase siguiente →](#cl-20135)
+[← Clase anterior](#cl-20421) · [Clase siguiente →](#cl-20423)
 
-### Clase 4 de 8: Verbos pronominales {#cl-20135}
+### Clase 4 de 8: Verbos pronominales {#cl-20423}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: conjugar me, te, se y escribir frases de rutina. Pertenece al módulo «La vida de todos los días» de la unidad «En ville et en route», donde se aprende a pedir y dar información sobre las actividades cotidianas.
@@ -1039,9 +1039,9 @@ Respuesta: Tu ne te réveilles pas tôt.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20134) · [Clase siguiente →](#cl-20136)
+[← Clase anterior](#cl-20422) · [Clase siguiente →](#cl-20424)
 
-### Clase 5 de 8: Preguntas sobre el día {#cl-20136}
+### Clase 5 de 8: Preguntas sobre el día {#cl-20424}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: entender preguntas sobre rutinas y elegir la respuesta correcta. Pertenece al módulo «La vida de todos los días» de la unidad «En ville et en route», donde se aprende a pedir y dar información sobre las actividades cotidianas.
@@ -1295,9 +1295,9 @@ Respuesta: À huit heures.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20135) · [Clase siguiente →](#cl-20137)
+[← Clase anterior](#cl-20423) · [Clase siguiente →](#cl-20425)
 
-### Clase 6 de 8: Un blog sobre el miércoles {#cl-20137}
+### Clase 6 de 8: Un blog sobre el miércoles {#cl-20425}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer una entrada de blog y distinguir mañana, tarde y noche. Pertenece al módulo «La vida de todos los días» de la unidad «En ville et en route», donde se aprende a pedir y dar información sobre las actividades cotidianas.
@@ -1537,9 +1537,9 @@ Respuesta: Ma chambre.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20136) · [Clase siguiente →](#cl-20138)
+[← Clase anterior](#cl-20424) · [Clase siguiente →](#cl-20426)
 
-### Clase 7 de 8: Entrevista sobre horarios {#cl-20138}
+### Clase 7 de 8: Entrevista sobre horarios {#cl-20426}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y responder a qué hora se hace algo. Pertenece al módulo «La vida de todos los días» de la unidad «En ville et en route», donde se aprende a pedir y dar información sobre las actividades cotidianas.
@@ -1790,9 +1790,9 @@ Respuesta: Je dîne vers huit heures.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20137) · [Clase siguiente →](#cl-20139)
+[← Clase anterior](#cl-20425) · [Clase siguiente →](#cl-20427)
 
-### Clase 8 de 8: Un día en la vida de {#cl-20139}
+### Clase 8 de 8: Un día en la vida de {#cl-20427}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar la jornada de un personaje en orden. Pertenece al módulo «La vida de todos los días» de la unidad «En ville et en route», donde se aprende a pedir y dar información sobre las actividades cotidianas.
@@ -2045,7 +2045,7 @@ Respuesta: Dans son cahier.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20138) · [Primera clase del OA siguiente →](idi-fra-7b-oam-07.md#cl-20140)
+[← Clase anterior](#cl-20426) · [Primera clase del OA siguiente →](idi-fra-7b-oam-07.md#cl-20428)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

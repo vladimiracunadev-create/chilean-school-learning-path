@@ -44,9 +44,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20038) · [Clase 2](#cl-20039) · [Clase 3](#cl-20040) · [Clase 4](#cl-20041)
+**Clases de este OA:** [Clase 1](#cl-20326) · [Clase 2](#cl-20327) · [Clase 3](#cl-20328) · [Clase 4](#cl-20329)
 
-### Clase 1 de 4: Escucho adónde fue cada quien {#cl-20038}
+### Clase 1 de 4: Escucho adónde fue cada quien {#cl-20326}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: relacionar personajes con el lugar de sus vacaciones. Pertenece al módulo «¿Dónde estuviste en vacaciones?» de la unidad «Moi, ma famille, mes amis», donde se aprende a situarse en el espacio: preguntar y decir adónde se fue en vacaciones.
@@ -313,9 +313,9 @@ Respuesta: A una niña.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-6b-oam-04.md#cl-20037) · [Clase siguiente →](#cl-20039)
+[← Última clase del OA anterior](idi-fra-6b-oam-04.md#cl-20325) · [Clase siguiente →](#cl-20327)
 
-### Clase 2 de 4: Leo tarjetas postales {#cl-20039}
+### Clase 2 de 4: Leo tarjetas postales {#cl-20327}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: encontrar lugar, actividad y remitente en postales breves. Pertenece al módulo «¿Dónde estuviste en vacaciones?» de la unidad «Moi, ma famille, mes amis», donde se aprende a situarse en el espacio: preguntar y decir adónde se fue en vacaciones.
@@ -566,9 +566,9 @@ Respuesta: Nada todos los días.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20038) · [Clase siguiente →](#cl-20040)
+[← Clase anterior](#cl-20326) · [Clase siguiente →](#cl-20328)
 
-### Clase 3 de 4: Leo una entrevista sobre las vacaciones {#cl-20040}
+### Clase 3 de 4: Leo una entrevista sobre las vacaciones {#cl-20328}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconocer preguntas en pasado y elegir la respuesta que corresponde. Pertenece al módulo «¿Dónde estuviste en vacaciones?» de la unidad «Moi, ma famille, mes amis», donde se aprende a situarse en el espacio: preguntar y decir adónde se fue en vacaciones.
@@ -841,9 +841,9 @@ Respuesta: Je ne suis pas allé à la mer.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20039) · [Clase siguiente →](#cl-20041)
+[← Clase anterior](#cl-20327) · [Clase siguiente →](#cl-20329)
 
-### Clase 4 de 4: Repaso la unidad contando mis vacaciones inventadas {#cl-20041}
+### Clase 4 de 4: Repaso la unidad contando mis vacaciones inventadas {#cl-20329}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: integrar saludo, presentación, gustos y lugares en una conversación breve. Pertenece al módulo «¿Dónde estuviste en vacaciones?» de la unidad «Moi, ma famille, mes amis», donde se aprende a situarse en el espacio: preguntar y decir adónde se fue en vacaciones.
@@ -1114,7 +1114,7 @@ Respuesta: Comment allez-vous ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20040) · [Primera clase del OA siguiente →](idi-fra-6b-oam-06.md#cl-20042)
+[← Clase anterior](#cl-20328) · [Primera clase del OA siguiente →](idi-fra-6b-oam-06.md#cl-20330)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

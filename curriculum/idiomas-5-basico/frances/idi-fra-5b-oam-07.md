@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19977) · [Clase 2](#cl-19978) · [Clase 3](#cl-19979) · [Clase 4](#cl-19980) · [Clase 5](#cl-19981)
+**Clases de este OA:** [Clase 1](#cl-20265) · [Clase 2](#cl-20266) · [Clase 3](#cl-20267) · [Clase 4](#cl-20268) · [Clase 5](#cl-20269)
 
-### Clase 1 de 5: Escucho lo que hacen en el recreo {#cl-19977}
+### Clase 1 de 5: Escucho lo que hacen en el recreo {#cl-20265}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: relacionar acciones oídas con personajes. Pertenece al módulo «Qué hacemos» de la unidad «À l’école», donde se aprende a pedir y dar información sobre actividades.
@@ -281,9 +281,9 @@ Respuesta: Je regarde un livre.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-5b-oam-06.md#cl-19976) · [Clase siguiente →](#cl-19978)
+[← Última clase del OA anterior](idi-fra-5b-oam-06.md#cl-20264) · [Clase siguiente →](#cl-20266)
 
-### Clase 2 de 5: Leo un diario de actividades {#cl-19978}
+### Clase 2 de 5: Leo un diario de actividades {#cl-20266}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comprender quién hace qué en un texto corto. Pertenece al módulo «Qué hacemos» de la unidad «À l’école», donde se aprende a pedir y dar información sobre actividades.
@@ -521,9 +521,9 @@ Respuesta: Dos: Chloé y Léa.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19977) · [Clase siguiente →](#cl-19979)
+[← Clase anterior](#cl-20265) · [Clase siguiente →](#cl-20267)
 
-### Clase 3 de 5: Escucho si es uno o son varios {#cl-19979}
+### Clase 3 de 5: Escucho si es uno o son varios {#cl-20267}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: usar el artículo y el verbo para decidir il/ils donde se puede oír. Pertenece al módulo «Qué hacemos» de la unidad «À l’école», donde se aprende a pedir y dar información sobre actividades.
@@ -758,9 +758,9 @@ Respuesta: No se puede saber si es il joue o ils jouent.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19978) · [Clase siguiente →](#cl-19980)
+[← Clase anterior](#cl-20266) · [Clase siguiente →](#cl-20268)
 
-### Clase 4 de 5: Cuento qué hago y adivino mímicas {#cl-19980}
+### Clase 4 de 5: Cuento qué hago y adivino mímicas {#cl-20268}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y responder con verbos en -er. Pertenece al módulo «Qué hacemos» de la unidad «À l’école», donde se aprende a pedir y dar información sobre actividades.
@@ -994,9 +994,9 @@ Respuesta: Oui, j’écoute.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19979) · [Clase siguiente →](#cl-19981)
+[← Clase anterior](#cl-20267) · [Clase siguiente →](#cl-20269)
 
-### Clase 5 de 5: Escribo frases con -er {#cl-19981}
+### Clase 5 de 5: Escribo frases con -er {#cl-20269}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: ordenar y copiar frases con la terminación correcta. Pertenece al módulo «Qué hacemos» de la unidad «À l’école», donde se aprende a pedir y dar información sobre actividades.
@@ -1230,7 +1230,7 @@ Respuesta: Il regarde un livre.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-19980) · [Primera clase del OA siguiente →](idi-fra-5b-oam-08.md#cl-19982)
+[← Clase anterior](#cl-20268) · [Primera clase del OA siguiente →](idi-fra-5b-oam-08.md#cl-20270)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

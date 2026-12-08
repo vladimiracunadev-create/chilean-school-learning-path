@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20164) · [Clase 2](#cl-20165) · [Clase 3](#cl-20166) · [Clase 4](#cl-20167) · [Clase 5](#cl-20168) · [Clase 6](#cl-20169) · [Clase 7](#cl-20170) · [Clase 8](#cl-20171)
+**Clases de este OA:** [Clase 1](#cl-20452) · [Clase 2](#cl-20453) · [Clase 3](#cl-20454) · [Clase 4](#cl-20455) · [Clase 5](#cl-20456) · [Clase 6](#cl-20457) · [Clase 7](#cl-20458) · [Clase 8](#cl-20459)
 
-### Clase 1 de 8: El fin de semana de Inès {#cl-20164}
+### Clase 1 de 8: El fin de semana de Inès {#cl-20452}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar qué hizo un personaje y en qué orden. Pertenece al módulo «Contar las vacaciones y repaso de la unidad» de la unidad «En ville et en route», donde se aprende a contar un hecho pasado con el passé composé con avoir y reunir lo aprendido en la segunda unidad.
@@ -301,9 +301,9 @@ Respuesta: Primero lo preparó y luego lo comieron.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-7b-oam-09.md#cl-20163) · [Clase siguiente →](#cl-20165)
+[← Última clase del OA anterior](idi-fra-7b-oam-09.md#cl-20451) · [Clase siguiente →](#cl-20453)
 
-### Clase 2 de 8: Una postal desde la costa {#cl-20165}
+### Clase 2 de 8: Una postal desde la costa {#cl-20453}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer una postal en pasado y responder. Pertenece al módulo «Contar las vacaciones y repaso de la unidad» de la unidad «En ville et en route», donde se aprende a contar un hecho pasado con el passé composé con avoir y reunir lo aprendido en la segunda unidad.
@@ -552,9 +552,9 @@ Respuesta: No, no encontró peces.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20164) · [Clase siguiente →](#cl-20166)
+[← Clase anterior](#cl-20452) · [Clase siguiente →](#cl-20454)
 
-### Clase 3 de 8: Cuento mi sábado de personaje {#cl-20166}
+### Clase 3 de 8: Cuento mi sábado de personaje {#cl-20454}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: relatar tres acciones pasadas con conectores. Pertenece al módulo «Contar las vacaciones y repaso de la unidad» de la unidad «En ville et en route», donde se aprende a contar un hecho pasado con el passé composé con avoir y reunir lo aprendido en la segunda unidad.
@@ -801,9 +801,9 @@ Respuesta: Non, je n’ai pas promené le chien.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20165) · [Clase siguiente →](#cl-20167)
+[← Clase anterior](#cl-20453) · [Clase siguiente →](#cl-20455)
 
-### Clase 4 de 8: Passé composé con avoir {#cl-20167}
+### Clase 4 de 8: Passé composé con avoir {#cl-20455}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: formar el participio y escribir frases en pasado. Pertenece al módulo «Contar las vacaciones y repaso de la unidad» de la unidad «En ville et en route», donde se aprende a contar un hecho pasado con el passé composé con avoir y reunir lo aprendido en la segunda unidad.
@@ -1041,9 +1041,9 @@ Respuesta: Les élèves ont dessiné.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20166) · [Clase siguiente →](#cl-20168)
+[← Clase anterior](#cl-20454) · [Clase siguiente →](#cl-20456)
 
-### Clase 5 de 8: Presente o pasado {#cl-20168}
+### Clase 5 de 8: Presente o pasado {#cl-20456}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir al escuchar si la acción es de hoy o de ayer. Pertenece al módulo «Contar las vacaciones y repaso de la unidad» de la unidad «En ville et en route», donde se aprende a contar un hecho pasado con el passé composé con avoir y reunir lo aprendido en la segunda unidad.
@@ -1292,9 +1292,9 @@ Respuesta: Pasado.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20167) · [Clase siguiente →](#cl-20169)
+[← Clase anterior](#cl-20455) · [Clase siguiente →](#cl-20457)
 
-### Clase 6 de 8: Preguntas sobre tus vacaciones {#cl-20169}
+### Clase 6 de 8: Preguntas sobre tus vacaciones {#cl-20457}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y responder en pasado. Pertenece al módulo «Contar las vacaciones y repaso de la unidad» de la unidad «En ville et en route», donde se aprende a contar un hecho pasado con el passé composé con avoir y reunir lo aprendido en la segunda unidad.
@@ -1543,9 +1543,9 @@ Respuesta: Oui, j’ai aimé mes vacances.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20168) · [Clase siguiente →](#cl-20170)
+[← Clase anterior](#cl-20456) · [Clase siguiente →](#cl-20458)
 
-### Clase 7 de 8: Diario de un viaje en tren {#cl-20170}
+### Clase 7 de 8: Diario de un viaje en tren {#cl-20458}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer un diario y ordenar los hechos como repaso de la unidad. Pertenece al módulo «Contar las vacaciones y repaso de la unidad» de la unidad «En ville et en route», donde se aprende a contar un hecho pasado con el passé composé con avoir y reunir lo aprendido en la segunda unidad.
@@ -1790,9 +1790,9 @@ Respuesta: Doblar a la izquierda.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20169) · [Clase siguiente →](#cl-20171)
+[← Clase anterior](#cl-20457) · [Clase siguiente →](#cl-20459)
 
-### Clase 8 de 8: Evaluación de la unidad 2 {#cl-20171}
+### Clase 8 de 8: Evaluación de la unidad 2 {#cl-20459}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir una carta amistosa sobre vacaciones y resolver una prueba breve de la unidad. Pertenece al módulo «Contar las vacaciones y repaso de la unidad» de la unidad «En ville et en route», donde se aprende a contar un hecho pasado con el passé composé con avoir y reunir lo aprendido en la segunda unidad.
@@ -2043,7 +2043,7 @@ Respuesta: À la mer; nagé, vu, fait; Et toi ?; Grosses bises.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20170) · [Primera clase del OA siguiente →](idi-fra-7b-oam-11.md#cl-20172)
+[← Clase anterior](#cl-20458) · [Primera clase del OA siguiente →](idi-fra-7b-oam-11.md#cl-20460)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

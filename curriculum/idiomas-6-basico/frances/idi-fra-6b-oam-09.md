@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20057) · [Clase 2](#cl-20058) · [Clase 3](#cl-20059) · [Clase 4](#cl-20060) · [Clase 5](#cl-20061)
+**Clases de este OA:** [Clase 1](#cl-20345) · [Clase 2](#cl-20346) · [Clase 3](#cl-20347) · [Clase 4](#cl-20348) · [Clase 5](#cl-20349)
 
-### Clase 1 de 5: Escucho la mañana apurada de un personaje {#cl-20057}
+### Clase 1 de 5: Escucho la mañana apurada de un personaje {#cl-20345}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: ordenar acciones según la hora que oigo. Pertenece al módulo «La hora completa y los precios» de la unidad «Les loisirs, les sports», donde se aprende a pedir y dar la hora con cuartos y medias, y preguntar y decir un precio.
@@ -285,9 +285,9 @@ Respuesta: Primero se levanta y después come.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-6b-oam-08.md#cl-20056) · [Clase siguiente →](#cl-20058)
+[← Última clase del OA anterior](idi-fra-6b-oam-08.md#cl-20344) · [Clase siguiente →](#cl-20346)
 
-### Clase 2 de 5: Leo la cartelera de un cine {#cl-20058}
+### Clase 2 de 5: Leo la cartelera de un cine {#cl-20346}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: encontrar función, hora y precio. Pertenece al módulo «La hora completa y los precios» de la unidad «Les loisirs, les sports», donde se aprende a pedir y dar la hora con cuartos y medias, y preguntar y decir un precio.
@@ -525,9 +525,9 @@ Respuesta: 14 euros.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20057) · [Clase siguiente →](#cl-20059)
+[← Clase anterior](#cl-20345) · [Clase siguiente →](#cl-20347)
 
-### Clase 3 de 5: Escucho precios en una feria {#cl-20059}
+### Clase 3 de 5: Escucho precios en una feria {#cl-20347}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer números hasta sesenta en precios. Pertenece al módulo «La hora completa y los precios» de la unidad «Les loisirs, les sports», donde se aprende a pedir y dar la hora con cuartos y medias, y preguntar y decir un precio.
@@ -771,9 +771,9 @@ Respuesta: No alcanza: falta 1 euro.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20058) · [Clase siguiente →](#cl-20060)
+[← Clase anterior](#cl-20346) · [Clase siguiente →](#cl-20348)
 
-### Clase 4 de 5: Compro una entrada preguntando hora y precio {#cl-20060}
+### Clase 4 de 5: Compro una entrada preguntando hora y precio {#cl-20348}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: representar un diálogo en una boletería. Pertenece al módulo «La hora completa y los precios» de la unidad «Les loisirs, les sports», donde se aprende a pedir y dar la hora con cuartos y medias, y preguntar y decir un precio.
@@ -1013,9 +1013,9 @@ Respuesta: Voici cinq euros.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20059) · [Clase siguiente →](#cl-20061)
+[← Clase anterior](#cl-20347) · [Clase siguiente →](#cl-20349)
 
-### Clase 5 de 5: Redacto una invitación al cine {#cl-20061}
+### Clase 5 de 5: Redacto una invitación al cine {#cl-20349}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir un mensaje con día, hora y precio. Pertenece al módulo «La hora completa y los precios» de la unidad «Les loisirs, les sports», donde se aprende a pedir y dar la hora con cuartos y medias, y preguntar y decir un precio.
@@ -1256,7 +1256,7 @@ Respuesta: Rendez-vous à cinq heures moins le quart.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20060) · [Primera clase del OA siguiente →](idi-fra-6b-oam-10.md#cl-20062)
+[← Clase anterior](#cl-20348) · [Primera clase del OA siguiente →](idi-fra-6b-oam-10.md#cl-20350)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

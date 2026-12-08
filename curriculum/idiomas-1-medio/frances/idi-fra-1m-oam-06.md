@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20372) · [Clase 2](#cl-20373) · [Clase 3](#cl-20374) · [Clase 4](#cl-20375) · [Clase 5](#cl-20376) · [Clase 6](#cl-20377) · [Clase 7](#cl-20378) · [Clase 8](#cl-20379)
+**Clases de este OA:** [Clase 1](#cl-20660) · [Clase 2](#cl-20661) · [Clase 3](#cl-20662) · [Clase 4](#cl-20663) · [Clase 5](#cl-20664) · [Clase 6](#cl-20665) · [Clase 7](#cl-20666) · [Clase 8](#cl-20667)
 
-### Clase 1 de 8: Micrófono abierto sobre las series {#cl-20372}
+### Clase 1 de 8: Micrófono abierto sobre las series {#cl-20660}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: asociar a cada entrevistado con sus hábitos y su opinión. Pertenece al módulo «Opinar sobre pantallas y cine» de la unidad «À mon avis», donde se aprende a dar su opinión y defender un punto de vista sobre la televisión, el cine y otros medios.
@@ -293,9 +293,9 @@ Respuesta: Con esos dos marcadores: aprende inglés, pero no sabe parar.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-1m-oam-05.md#cl-20371) · [Clase siguiente →](#cl-20373)
+[← Última clase del OA anterior](idi-fra-1m-oam-05.md#cl-20659) · [Clase siguiente →](#cl-20661)
 
-### Clase 2 de 8: Cine de acción o cine de autor {#cl-20373}
+### Clase 2 de 8: Cine de acción o cine de autor {#cl-20661}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar la postura y los argumentos de dos críticas inventadas. Pertenece al módulo «Opinar sobre pantallas y cine» de la unidad «À mon avis», donde se aprende a dar su opinión y defender un punto de vista sobre la televisión, el cine y otros medios.
@@ -528,9 +528,9 @@ Respuesta: No hacen falta largos diálogos.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20372) · [Clase siguiente →](#cl-20374)
+[← Clase anterior](#cl-20660) · [Clase siguiente →](#cl-20662)
 
-### Clase 3 de 8: Defender mi película favorita {#cl-20374}
+### Clase 3 de 8: Defender mi película favorita {#cl-20662}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: presentar una elección y sostenerla con dos razones y un ejemplo. Pertenece al módulo «Opinar sobre pantallas y cine» de la unidad «À mon avis», donde se aprende a dar su opinión y defender un punto de vista sobre la televisión, el cine y otros medios.
@@ -776,9 +776,9 @@ Respuesta: Je comprends, mais je préfère les films avec des acteurs.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20373) · [Clase siguiente →](#cl-20375)
+[← Clase anterior](#cl-20661) · [Clase siguiente →](#cl-20663)
 
-### Clase 4 de 8: Debate sobre el tiempo de pantalla {#cl-20375}
+### Clase 4 de 8: Debate sobre el tiempo de pantalla {#cl-20663}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: responder objeciones manteniendo el propio punto de vista. Pertenece al módulo «Opinar sobre pantallas y cine» de la unidad «À mon avis», donde se aprende a dar su opinión y defender un punto de vista sobre la televisión, el cine y otros medios.
@@ -1024,9 +1024,9 @@ Respuesta: Si je comprends bien, tu dis que chacun décide.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20374) · [Clase siguiente →](#cl-20376)
+[← Clase anterior](#cl-20662) · [Clase siguiente →](#cl-20664)
 
-### Clase 5 de 8: Encuesta radial sobre el noticiero {#cl-20376}
+### Clase 5 de 8: Encuesta radial sobre el noticiero {#cl-20664}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir afirmaciones, negaciones y preguntas en un programa breve. Pertenece al módulo «Opinar sobre pantallas y cine» de la unidad «À mon avis», donde se aprende a dar su opinión y defender un punto de vista sobre la televisión, el cine y otros medios.
@@ -1275,9 +1275,9 @@ Respuesta: Nunca frente a no siempre.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20375) · [Clase siguiente →](#cl-20377)
+[← Clase anterior](#cl-20663) · [Clase siguiente →](#cl-20665)
 
-### Clase 6 de 8: Tres argumentos y sus contraargumentos {#cl-20377}
+### Clase 6 de 8: Tres argumentos y sus contraargumentos {#cl-20665}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: emparejar cada argumento sobre las redes con la réplica que le corresponde. Pertenece al módulo «Opinar sobre pantallas y cine» de la unidad «À mon avis», donde se aprende a dar su opinión y defender un punto de vista sobre la televisión, el cine y otros medios.
@@ -1516,9 +1516,9 @@ Respuesta: No es un contraargumento: cambia de tema.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20376) · [Clase siguiente →](#cl-20378)
+[← Clase anterior](#cl-20664) · [Clase siguiente →](#cl-20666)
 
-### Clase 7 de 8: Entrevista de hábitos audiovisuales {#cl-20378}
+### Clase 7 de 8: Entrevista de hábitos audiovisuales {#cl-20666}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: formular preguntas de tres maneras y repreguntar. Pertenece al módulo «Opinar sobre pantallas y cine» de la unidad «À mon avis», donde se aprende a dar su opinión y defender un punto de vista sobre la televisión, el cine y otros medios.
@@ -1772,9 +1772,9 @@ Respuesta: Ah bon ? Quelles comédies préfères-tu ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20377) · [Clase siguiente →](#cl-20379)
+[← Clase anterior](#cl-20665) · [Clase siguiente →](#cl-20667)
 
-### Clase 8 de 8: A favor y en contra de la televisión {#cl-20379}
+### Clase 8 de 8: A favor y en contra de la televisión {#cl-20667}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar tres argumentos a favor, tres en contra y una conclusión personal. Pertenece al módulo «Opinar sobre pantallas y cine» de la unidad «À mon avis», donde se aprende a dar su opinión y defender un punto de vista sobre la televisión, el cine y otros medios.
@@ -2020,7 +2020,7 @@ De l’autre, elles posent des problèmes. D’abord, on ne sait plus s’arrêt
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20378) · [Primera clase del OA siguiente →](idi-fra-1m-oam-07.md#cl-20380)
+[← Clase anterior](#cl-20666) · [Primera clase del OA siguiente →](idi-fra-1m-oam-07.md#cl-20668)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

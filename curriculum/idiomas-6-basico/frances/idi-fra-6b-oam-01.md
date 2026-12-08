@@ -44,9 +44,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20022) · [Clase 2](#cl-20023) · [Clase 3](#cl-20024) · [Clase 4](#cl-20025)
+**Clases de este OA:** [Clase 1](#cl-20310) · [Clase 2](#cl-20311) · [Clase 3](#cl-20312) · [Clase 4](#cl-20313)
 
-### Clase 1 de 4: Escucho si se tratan de tú o de usted {#cl-20022}
+### Clase 1 de 4: Escucho si se tratan de tú o de usted {#cl-20310}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir en diálogos cortos el saludo informal del saludo formal. Pertenece al módulo «Saludar y presentarse otra vez» de la unidad «Moi, ma famille, mes amis», donde se aprende a saludar con tú o con usted, preguntar cómo está alguien, presentarse y pedir que se presente.
@@ -284,9 +284,9 @@ Respuesta: Son cercanos y se tratan de tú.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[Clase siguiente →](#cl-20023)
+[Clase siguiente →](#cl-20311)
 
-### Clase 2 de 4: Escucho quién está bien y quién no tanto {#cl-20023}
+### Clase 2 de 4: Escucho quién está bien y quién no tanto {#cl-20311}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar cómo responde cada persona a la pregunta por su estado. Pertenece al módulo «Saludar y presentarse otra vez» de la unidad «Moi, ma famille, mes amis», donde se aprende a saludar con tú o con usted, preguntar cómo está alguien, presentarse y pedir que se presente.
@@ -524,9 +524,9 @@ Respuesta: No: otra persona cuenta cómo está Pauline.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20022) · [Clase siguiente →](#cl-20024)
+[← Clase anterior](#cl-20310) · [Clase siguiente →](#cl-20312)
 
-### Clase 3 de 4: Leo mensajes de la primera semana {#cl-20024}
+### Clase 3 de 4: Leo mensajes de la primera semana {#cl-20312}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer mensajes breves y decidir quién escribe, a quién y con qué trato. Pertenece al módulo «Saludar y presentarse otra vez» de la unidad «Moi, ma famille, mes amis», donde se aprende a saludar con tú o con usted, preguntar cómo está alguien, presentarse y pedir que se presente.
@@ -772,9 +772,9 @@ Respuesta: Trato de usted.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20023) · [Clase siguiente →](#cl-20025)
+[← Clase anterior](#cl-20311) · [Clase siguiente →](#cl-20313)
 
-### Clase 4 de 4: Saludo y me presento con tú y con usted {#cl-20025}
+### Clase 4 de 4: Saludo y me presento con tú y con usted {#cl-20313}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: sostener un intercambio de saludo y presentación cambiando el trato. Pertenece al módulo «Saludar y presentarse otra vez» de la unidad «Moi, ma famille, mes amis», donde se aprende a saludar con tú o con usted, preguntar cómo está alguien, presentarse y pedir que se presente.
@@ -1013,7 +1013,7 @@ Respuesta: «Ça va ?» (o «Comment vas-tu ?»).
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20024) · [Primera clase del OA siguiente →](idi-fra-6b-oam-02.md#cl-20026)
+[← Clase anterior](#cl-20312) · [Primera clase del OA siguiente →](idi-fra-6b-oam-02.md#cl-20314)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.
