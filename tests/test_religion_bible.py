@@ -128,14 +128,45 @@ class BankTests(unittest.TestCase):
                     self.assertNotRegex(text, r"[\\|]|strong=", f"{code} {chapter}:{verse}")
 
 
+class CatholicBankTests(unittest.TestCase):
+    CAT_REFS = sorted({r for credo, refs in CLASSES if credo == "CAT" for r in refs if rb.classify(r)[0] != "otra"})
+
+    def test_todas_las_referencias_catolicas_tienen_texto_incluidas_las_deuterocanonicas(self):
+        self.assertEqual(sorted(rb.catholic_bank()["referencias"]), self.CAT_REFS)
+        for reference in self.CAT_REFS:
+            self.assertTrue(rb.resolve_catholic(reference), reference)
+        self.assertEqual([v[1] for v in rb.resolve_catholic("Sabiduría 11,24-26")], [25, 26, 27])
+
+    def test_cada_versiculo_publicado_fue_cotejado_y_lleva_sus_correcciones(self):
+        review = json.loads((ROOT / "sources" / "biblia" / "torres-amat-cotejo.json").read_text(encoding="utf-8"))
+        seen = set(review["revisados"])
+        books = rb.catholic_bank()["books"]
+        published = {f"{code} {c}:{v}": t for code, chs in books.items() for c, vs in chs.items() for v, t in vs.items()}
+        self.assertEqual(set(published) - seen, set())
+        for fix in review["correcciones"]:
+            if fix["ref"] in published:
+                self.assertEqual(published[fix["ref"]], fix["despues"], fix["ref"])
+        for key, value in published.items():
+            self.assertTrue(value.strip(), key)
+            self.assertNotRegex(value, r"[\\|<>]", key)
+
+    def test_licencia_y_numeracion(self):
+        meta = rb.meta("CAT")
+        for key in ("nombre", "edicion", "fuente", "url", "licencia", "evidencia_licencia", "fecha_consulta", "sha256_json"):
+            self.assertTrue(meta.get(key), key)
+        self.assertEqual(meta["licencia"], "Dominio público")
+        self.assertIn("es el salmo 18", rb.passages_markdown("CAT", ["Salmo 19,2-5"]))
+
+
 class RenderedTests(unittest.TestCase):
     def test_bloque_html_y_markdown(self):
         html_block = rb.passages_html("EVA", ["Juan 3:16"])
         for expected in ("El pasaje de esta clase", "Juan 3:16", "Reina-Valera 1909, dominio público", "traducción antigua"):
             self.assertIn(expected, html_block)
-        markdown = rb.passages_markdown("CAT", ["Juan 3,16"])
+        markdown = rb.passages_markdown("CAT", ["Salmo 19,2-5"])
         self.assertIn("El pasaje de esta clase", markdown)
-        self.assertIn("Reina-Valera 1909, dominio público", markdown)
+        self.assertIn("Torres Amat (edición de Barcelona, 1883-1884), dominio público", markdown)
+        self.assertNotIn("Reina-Valera", markdown)
         self.assertEqual(rb.passages_html("BAH", ["Juan 3:16"]), "")
         self.assertEqual(rb.passages_html("EVA", ["Catecismo de la Iglesia Católica 253-255"]), "")
 
@@ -150,7 +181,8 @@ class RenderedTests(unittest.TestCase):
             self.skipTest("el sitio aún no está generado")
         expected = Counter()
         for credo, refs in CLASSES:
-            if any(rb.classify(r)[0] == "biblia" for r in refs):
+            kinds = {"biblia", "deuterocanonica"} if credo == "CAT" else {"biblia"}
+            if any(rb.classify(r)[0] in kinds for r in refs):
                 expected[credo] += 1
         shown, articles = Counter(), 0
         for page in SITE.glob("classes/religion-*/*/*.html"):
@@ -161,12 +193,17 @@ class RenderedTests(unittest.TestCase):
                 self.assertLessEqual(blocks, 1)
                 if blocks:
                     shown[credo] += 1
-                    self.assertIn("Reina-Valera 1909, dominio público", body)
-                    self.assertIn("traducción antigua", body)
+                    if credo == "CAT":
+                        self.assertIn("Torres Amat (edición de Barcelona, 1883-1884), dominio público", body)
+                        self.assertIn("traducción católica antigua", body)
+                        self.assertNotIn("Reina-Valera", body)
+                    else:
+                        self.assertIn("Reina-Valera 1909, dominio público", body)
+                        self.assertIn("traducción antigua", body)
         self.assertEqual(articles, 969)
         self.assertEqual(shown, expected)
         self.assertEqual(shown["BAH"], 0)
-        self.assertEqual(sum(shown.values()), 814)
+        self.assertEqual(sum(shown.values()), 815)
 
 
 if __name__ == "__main__":

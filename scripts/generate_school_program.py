@@ -244,6 +244,11 @@ def dose_label(item):
  if item['course_order']>=17:return f"{total} clases (una por hora pedagógica del programa; plan de 90 min que se puede partir o acortar)"
  return f"{total} clases de 90 min"
 
+def bible_name(item):
+ """Traducción que muestran las clases de cada tradición (sources/biblia/README.md)."""
+ if item["subject_slug"]=="religion-catolica":return "Biblia de Torres Amat (edición de 1884, traducida de la Vulgata)"
+ return "Reina-Valera 1909"
+
 def religion_markdown_sections(item):
  """Textos propios de las fichas de Religión: procedencia, fuente y carácter optativo."""
  program=religion.program_for_order(next(k for k,v in religion.PROGRAMS.items() if v["subject_slug"]==item["subject_slug"]),item["course_order"])
@@ -254,7 +259,7 @@ def religion_markdown_sections(item):
 > solo la elaboración pedagógica original. **Sin aprobación ni revisión de la autoridad
 > religiosa y sin revisión humana**: ambas se requieren antes de usarlo en el aula.
 > Consulta [LICENSING.md](../../../LICENSING.md)."""
- reading=program.get("lectura","Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.")
+ reading=program.get("lectura",f"Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la {bible_name(item)}, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.")
  source=f"""- [{program['documento']}]({item['source_url']}) — {program['sitio']}
 - {program['advertencia']}
 - Consulta: {item['verified_at']}
@@ -331,7 +336,7 @@ def plan(item,previous_item=None,next_item=None):
  reading_note="Estos recursos asociados no constituyen una lista nacional obligatoria. Este repositorio enlaza y no reproduce obras protegidas."
  if is_religion:
   rights,reading,sources_list=religion_markdown_sections(item)
-  reading_note="Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público)."
+  reading_note=f"Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la {bible_name(item)} (dominio público)."
  if languages.is_order(item["course_order"]):
   rights,reading,sources_list=language_markdown_sections(item)
   reading_note="Los textos y diálogos en francés de cada clase son originales del proyecto; no se copian los del programa."
@@ -2213,7 +2218,7 @@ def lesson_page(item, previous_item=None, next_item=None):
    "objective_eyebrow":"Objetivo según el programa (paráfrasis del proyecto)",
    "rights":f"<strong>Derechos y procedencia:</strong> la Religión es optativa (Decreto 924). Texto parafraseado por el proyecto a partir de {esc(program['documento'])}, de {esc(program['autoridad'])}; los textos del programa son de su titular y no se relicencian bajo CC BY-NC-SA 4.0. Material sin aprobación ni revisión de la autoridad religiosa y sin revisión humana, requeridas antes de usarlo en el aula.",
    "source_heading":"Programa de origen y navegación web",
-   "source_note":program["advertencia"]+" "+program.get("nota_lectura","Los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público); no se copian traducciones modernas protegidas."),
+   "source_note":program["advertencia"]+" "+program.get("nota_lectura",f"Los pasajes bíblicos se muestran en la {bible_name(item)} (dominio público); no se copian traducciones modernas protegidas."),
    "source_link":program["documento"],"source_origin":program["sitio"],
    "footer":"textos de los programas de Religión: derechos de su titular",
   }

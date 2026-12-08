@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Pasajes bíblicos de las clases de Religión: analizador de referencias, banco y bloques de texto.
 
-El banco (`sources/biblia/reina-valera-1909.json`) contiene solo los versículos que citan las clases,
-tomados de la Reina-Valera 1909 (dominio público, eBible.org). Este módulo:
+Hay dos bancos en `sources/biblia/`, con solo los versículos que citan las clases y ambos de dominio público:
+la Reina-Valera 1909 (eBible.org) para las clases evangélicas y ortodoxas, y Torres Amat (edición de 1884,
+traducida de la Vulgata, con los deuterocanónicos) para las católicas. Este módulo:
   * interpreta cada referencia («Génesis 1:26-31», «Gálatas 5,1.13», «Hechos 13:2-14:28», «Mateo 5-7»);
   * clasifica las referencias que no son bíblicas (encíclicas, catecismo, escritos bahá'ís...) como
     «no incluidas» con su razón, para que nada quede sin explicar;
@@ -19,6 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BANK_PATH = ROOT / "sources" / "biblia" / "reina-valera-1909.json"
+CATHOLIC_PATH = ROOT / "sources" / "biblia" / "torres-amat-1884.json"
 
 # Libro (clave sin tildes, en minúscula) -> código USFM. Incluye variantes habituales de escritura.
 _BOOKS = {
@@ -222,7 +224,7 @@ def covers(segments: list[Segment], chapter: int, verse: int) -> bool:
 # ---------------------------------------------------------------- presentación
 
 CREDO_NOTE = {
-    "CAT": "Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.",
+    "CAT": "Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.",
     "EVA": "Es una traducción antigua, con palabras de otra época. Para leer con tu comunidad usa la Biblia que indique tu iglesia o tu establecimiento.",
     "ORT": "Es una traducción antigua usada en el mundo protestante; la tradición ortodoxa lee la Biblia griega (Septuaginta) y su traducción litúrgica. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.",
 }
@@ -233,12 +235,54 @@ def _label(reference: str) -> str:
     return reference.replace(",", ":", 1) if re.search(r"\d,\d", reference) else reference
 
 
+@lru_cache(maxsize=1)
+def catholic_bank() -> dict:
+    with CATHOLIC_PATH.open(encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def resolve_catholic(reference: str) -> list[tuple[int, int, str]] | None:
+    """Versículos de Torres Amat (numeración de la Vulgata) para una referencia citada por una clase católica."""
+    data = catholic_bank()
+    wanted = data["referencias"].get(reference)
+    if wanted is None:
+        if classify(reference)[0] != "otra":
+            raise RefError(f"el banco católico no tiene {reference!r}")
+        return None
+    code = "WIS" if _fold(reference).startswith("sabiduria") else parse(reference)[0]  # type: ignore[index]
+    return [(chapter, number, data["books"][code][str(chapter)][str(number)]) for chapter, number in wanted]
+
+
+def _catholic_note(reference: str, verses: list[tuple[int, int, str]]) -> str:
+    """Avisa cuando los números impresos en la Vulgata no son los de la referencia."""
+    cited = re.search(r"(\d+)(?:\s*[,:]\s*(\d+))?", reference)
+    chapter, number = verses[0][0], verses[0][1]
+    if _fold(reference).startswith("salmo"):
+        if chapter != int(cited.group(1)):
+            return f"En esta Biblia, que sigue la numeración de la Vulgata, es el salmo {chapter}."
+        return ""
+    if cited.group(2) and number != int(cited.group(2)):
+        end = f"-{verses[-1][1]}" if len(verses) > 1 else ""
+        return f"En esta Biblia, que sigue la numeración de la Vulgata, estos versículos son {chapter},{number}{end}."
+    return ""
+
+
 def passages_for(credo: str, references: list[str]) -> list[dict]:
     """Pasajes de una clase: [{ref, verses:[(cap, ver, texto)]}]. Vacío si la clase no cita pasajes (o es bahá'í)."""
     if credo not in CREDO_NOTE:
         return []
     out = []
     for reference in references:
+        if credo == "CAT":
+            verses = resolve_catholic(reference)
+            if verses:
+                note = _catholic_note(reference, verses)
+                label = reference
+                if _fold(reference).startswith("salmo") and parse(reference)[1][0][1] is None:  # type: ignore[index]
+                    label = re.sub(r"^(Salmos?\s+\d+)[,:].*$", chr(92) + "1", reference)
+                    note = (note + " Se muestra el salmo completo.").strip()
+                out.append({"ref": label, "verses": verses, "note": note})
+            continue
         verses = resolve(reference)
         if verses:
             folded = _fold(reference)
@@ -254,12 +298,12 @@ def passages_for(credo: str, references: list[str]) -> list[dict]:
     return out
 
 
-def meta() -> dict:
-    return bank()["meta"]
+def meta(credo: str = "EVA") -> dict:
+    return catholic_bank()["meta"] if credo == "CAT" else bank()["meta"]
 
 
 def _license_line(credo: str) -> str:
-    m = meta()
+    m = meta(credo)
     return f"Texto: {m['nombre']}, {m['licencia_corta']}. Fuente: {m['fuente']}."
 
 
@@ -291,7 +335,7 @@ def passages_html(credo: str, references: list[str]) -> str:
         '<section class="passage-block" aria-label="El pasaje de esta clase"><p class="eyebrow">Para leer en clase</p>'
         f"<h3>El pasaje de esta clase</h3>{''.join(parts)}"
         f'<p class="passage-license"><strong>{esc(_license_line(credo))}</strong> '
-        f"<a href=\"{esc(meta()['url'])}\" rel=\"noopener\">Registro de la fuente</a></p>"
+        f"<a href=\"{esc(meta(credo)['url'])}\" rel=\"noopener\">Registro de la fuente</a></p>"
         f'<p class="passage-note">{esc(note)}</p></section>'
     )
 

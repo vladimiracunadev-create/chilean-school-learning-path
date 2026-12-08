@@ -20,6 +20,12 @@
 - Portugués de Brasil: sustantivos con artículo y plural; verbos con presente y pasado.
 - Cada archivo dice qué se encontró (07-12-2026) y cómo lo implementan los colegios (art. 31 de la Ley General de Educación; certificado Celpe-Bras).
 - Cada entrada pasó por un lector de IA distinto del autor. Límites: sin revisión humana ni audio; la pronunciación no se cotejó con un diccionario de pronunciación.
+## 2026-12-08 · Religión Católica: pasajes bíblicos en Torres Amat
+
+- Las **372 clases** de Religión Católica con pasaje bíblico muestran ahora la traducción católica de Félix Torres Amat (edición de Barcelona, 1883-1884, de la Vulgata), de dominio público, en lugar de la Reina-Valera 1909. Incluye el pasaje deuterocanónico (Sabiduría 11), que antes no se mostraba.
+- Texto: 1.009 versículos de 35 libros. Transcripción digital Emendatio (CC0) y **segunda lectura propia, versículo a versículo contra la imagen**: 6 correcciones de tilde o puntuación y una errata de imprenta. Prueba de control: 13 errores sembrados, 13 detectados.
+- Ortografía de 1884 sin modernizar; cuando la numeración de la Vulgata difiere de la referencia, la página lo avisa. Las clases evangélicas y ortodoxas siguen con la Reina-Valera 1909.
+- Límites: lectura hecha por instancias de IA; sin revisión humana ni de autoridad religiosa; no es la Biblia de uso litúrgico en Chile. Fuentes y licencia en `sources/biblia/README.md`.
 
 ## 2026-12-08 · Diccionarios de consulta: italiano
 

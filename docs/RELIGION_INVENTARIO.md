@@ -331,3 +331,13 @@ La estructura (cursos, códigos, validadores, generador, portal, sitemap, guías
 **Donde el decreto pide más que conocer.** Los objetivos hablan de «despertar el deseo de asistir», «difundir» o «motivar». Las clases solo enseñan a conocer, sin invitar a creer, asistir ni difundir.
 
 **Límites.** Escrito y leído por IA; sin revisión humana ni de autoridad ortodoxa. Los pasajes y las definiciones simples los eligió el proyecto. Códigos: `REL-ORT-<1B..8B>-OAR-01`; asignatura `religion-ortodoxa`.
+
+## Texto bíblico que muestran las clases (2026-12-08)
+
+| Tradición | Texto | Licencia |
+|---|---|---|
+| Católica | Torres Amat, edición de 1883-1884 (de la Vulgata, con los deuterocanónicos), cotejada versículo a versículo contra la imagen | dominio público |
+| Evangélica y ortodoxa | Reina-Valera 1909 | dominio público |
+
+Detalle, método y límites en `sources/biblia/README.md`. Sin revisión humana ni de autoridad religiosa.
+

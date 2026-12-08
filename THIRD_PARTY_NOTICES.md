@@ -38,6 +38,7 @@ Las compilaciones de `output/pdf/` incrustan subconjuntos de Bitstream Vera, dis
 | id | title | author_or_owner | source_url | resource_type | license | redistributed | modified | commercial_allowed | status | notes |
 |---|---|---|---|---|---|---|---|---|---|---|
 | bib-rv1909 | Santa Biblia, Reina-Valera 1909 (spaRV1909) | Cipriano de Valera y Casiodoro de Reina; edición de 1909 | https://ebible.org/spaRV1909/ | traducción bíblica | dominio público (eBible.org: «Public Domain / Dominio Público», Redistributable: True; consultado el 2026-12-01) | sí, solo los versículos citados por las clases | solo recorte por versículo y limpieza de marcas de formato | sí | verificado | `sources/biblia/reina-valera-1909.json`; ver `sources/biblia/README.md` |
+| bib-ta1884 | La Sagrada Biblia, trad. Torres Amat, edición de 1883-1884 | Félix Torres Amat (1772-1847); Montaner y Simón; transcripción Emendatio | https://emendatio.reverdin.eu/bibles/es-torres-amat-1884/ | traducción bíblica | dominio público; transcripción CC0 1.0 (consultado el 2026-12-08) | sí, solo los versículos citados por las clases católicas | correcciones cotejadas con la imagen | sí | verificado | `sources/biblia/torres-amat-1884.json`; ver `sources/biblia/README.md` |
 
 Solo se copia texto bíblico de dominio público. No se copian las traducciones modernas de uso común
 (Reina-Valera 1960, Biblia de Jerusalén, Latinoamericana, NVI, DHH, etc.), el Catecismo de la Iglesia
