@@ -136,6 +136,11 @@ Estado: cada clase tuvo validación automática y una segunda lectura crítica a
 
 ## 5.º básico
 
+### Inglés oficial (IN05)
+
+- Explicaciones de pronunciación para hispanohablantes (OA 02 y OA 10): son aproximaciones; las debe revisar un docente de inglés.
+- Sin audio ni imágenes: la escucha la lee un adulto y los apoyos visuales van descritos por escrito.
+
 Estado: cada clase tuvo validación automática y una segunda lectura crítica asistida por IA (ver [Análisis de alineación](ANALISIS_ALINEACION.md)). Eso no es revisión profesional. Los lectores usaron el texto del OA reproducido en cada ficha y no abrieron los enlaces del Currículum Nacional.
 
 - **Todas:** contrastar con el Programa de Estudio vigente. Dependen de él: el nivel de contenidos como vatios, Wh y kWh (Ciencias OA 11), el acento diacrítico completo, la definición de trapecio, «obra universal», y la regla numérica de «poco posible» (convención del cuaderno).
@@ -152,6 +157,11 @@ Estado: cada clase tuvo validación automática y una segunda lectura crítica a
 - **Tecnología:** convenciones de dibujo técnico (vistas, escala 1:2); seguridad de herramientas y materiales; cuatro señales para evaluar una fuente; pautas de contraseñas y privacidad; proporciones de mezcla de témpera; programas reales de presentación, hoja de cálculo y procesador de textos no enseñados.
 
 ## 6.º básico
+
+### Inglés oficial (IN06)
+
+- Explicaciones de pronunciación (OA 02 y OA 10): aproximaciones; las debe revisar un docente de inglés.
+- Sin audio ni imágenes: la escucha la lee un adulto y los apoyos visuales van descritos por escrito.
 
 Estado: cada clase tuvo validación automática y una segunda lectura crítica asistida por IA (ver [Análisis de alineación](ANALISIS_ALINEACION.md)). Eso no es revisión profesional. Los lectores usaron el texto del OA reproducido en cada ficha y no abrieron los enlaces del Currículum Nacional.
 

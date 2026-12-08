@@ -5,6 +5,11 @@
 - Corregido un error de conteo: el README y el estado editorial sumaban Religión y Francés dentro de EPJA («4.181 clases en 29 asignaturas»); EPJA tiene 2.352 clases en 24 asignaturas.
 - El desglose de objetivos vuelve a sumar el total (4.280 oficiales del Mineduc, 153 de Religión y 120 módulos de Francés) y la tabla de cobertura incorpora las filas de Francés.
 - Actualizados el cierre de EPJA, la Fase E y el resumen «Qué hay hoy» del README y del roadmap, con límites y pendientes.
+## 2026-12-08 · Inglés 5.º y 6.º básico: 152 cuadernos del estudiante
+
+- **152 clases** de Inglés de 5.º y 6.º básico (76 por nivel, OA 01 a 16) que estaban desarrolladas sin cuaderno del estudiante ahora lo tienen: textos en inglés originales con apoyo en español, ejemplos resueltos, ejercicios en cinco niveles y actividad abierta con rúbrica. Cada módulo pasó por un lector de IA distinto del autor.
+- Nueva prueba `tests/test_doc_counters.py`: la integración continua falla si las insignias, el resumen «Qué hay hoy», `docs/COBERTURA.md` o la cifra de clases sin cuaderno no coinciden con el catálogo y los cuadernos.
+- Límites: sin revisión humana ni de especialista; sin audio, video ni imágenes (la escucha la lee un adulto y los dibujos van descritos); la pronunciación se explica de forma aproximada.
 
 ## 2026-11-23 · Fase C (EPJA): EPJA media nivel 2
 
