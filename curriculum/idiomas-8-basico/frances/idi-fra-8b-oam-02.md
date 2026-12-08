@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20100) · [Clase 2](#cl-20101) · [Clase 3](#cl-20102) · [Clase 4](#cl-20103) · [Clase 5](#cl-20104) · [Clase 6](#cl-20105) · [Clase 7](#cl-20106) · [Clase 8](#cl-20107)
+**Clases de este OA:** [Clase 1](#cl-20220) · [Clase 2](#cl-20221) · [Clase 3](#cl-20222) · [Clase 4](#cl-20223) · [Clase 5](#cl-20224) · [Clase 6](#cl-20225) · [Clase 7](#cl-20226) · [Clase 8](#cl-20227)
 
-### Clase 1 de 8: Escucho cómo se sienten antes de una prueba {#cl-20100}
+### Clase 1 de 8: Escucho cómo se sienten antes de una prueba {#cl-20220}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: asociar cada voz con un sentimiento y su causa. Pertenece al módulo «Gustos, ganas y sentimientos» de la unidad «Moi et les autres», donde se aprende a expresar gustos, ganas, necesidades y sentimientos, y decir con cuánta intensidad.
@@ -291,9 +291,9 @@ Respuesta: La primera expresa una tristeza leve.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-8b-oam-01.md#cl-20099) · [Clase siguiente →](#cl-20101)
+[← Última clase del OA anterior](idi-fra-8b-oam-01.md#cl-20219) · [Clase siguiente →](#cl-20221)
 
-### Clase 2 de 8: Escucho de qué tienen ganas el fin de semana {#cl-20101}
+### Clase 2 de 8: Escucho de qué tienen ganas el fin de semana {#cl-20221}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir ganas, necesidades y rechazos. Pertenece al módulo «Gustos, ganas y sentimientos» de la unidad «Moi et les autres», donde se aprende a expresar gustos, ganas, necesidades y sentimientos, y decir con cuánta intensidad.
@@ -534,9 +534,9 @@ Respuesta: Necesidad.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20100) · [Clase siguiente →](#cl-20102)
+[← Clase anterior](#cl-20220) · [Clase siguiente →](#cl-20222)
 
-### Clase 3 de 8: Leo mensajes en un muro de ánimo {#cl-20102}
+### Clase 3 de 8: Leo mensajes en un muro de ánimo {#cl-20222}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar el sentimiento principal de cada mensaje. Pertenece al módulo «Gustos, ganas y sentimientos» de la unidad «Moi et les autres», donde se aprende a expresar gustos, ganas, necesidades y sentimientos, y decir con cuánta intensidad.
@@ -767,9 +767,9 @@ Respuesta: El principal es la tristeza.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20101) · [Clase siguiente →](#cl-20103)
+[← Clase anterior](#cl-20221) · [Clase siguiente →](#cl-20223)
 
-### Clase 4 de 8: Leo un test sobre lo que me gusta {#cl-20103}
+### Clase 4 de 8: Leo un test sobre lo que me gusta {#cl-20223}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comprender preguntas de opción múltiple y su resultado. Pertenece al módulo «Gustos, ganas y sentimientos» de la unidad «Moi et les autres», donde se aprende a expresar gustos, ganas, necesidades y sentimientos, y decir con cuánta intensidad.
@@ -1006,9 +1006,9 @@ Respuesta: Moverse.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20102) · [Clase siguiente →](#cl-20104)
+[← Clase anterior](#cl-20222) · [Clase siguiente →](#cl-20224)
 
-### Clase 5 de 8: Escribo lo que necesito y lo que me da miedo {#cl-20104}
+### Clase 5 de 8: Escribo lo que necesito y lo que me da miedo {#cl-20224}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar con avoir envie, besoin y peur seguidos de de. Pertenece al módulo «Gustos, ganas y sentimientos» de la unidad «Moi et les autres», donde se aprende a expresar gustos, ganas, necesidades y sentimientos, y decir con cuánta intensidad.
@@ -1245,9 +1245,9 @@ Respuesta: J’ai envie d’écrire.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20103) · [Clase siguiente →](#cl-20105)
+[← Clase anterior](#cl-20223) · [Clase siguiente →](#cl-20225)
 
-### Clase 6 de 8: Escribo un correo para contar cómo me siento {#cl-20105}
+### Clase 6 de 8: Escribo un correo para contar cómo me siento {#cl-20225}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar un mensaje breve a un amigo con sentimiento y razón. Pertenece al módulo «Gustos, ganas y sentimientos» de la unidad «Moi et les autres», donde se aprende a expresar gustos, ganas, necesidades y sentimientos, y decir con cuánta intensidad.
@@ -1488,9 +1488,9 @@ Respuesta: Elle se sent fatiguée.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20104) · [Clase siguiente →](#cl-20106)
+[← Clase anterior](#cl-20224) · [Clase siguiente →](#cl-20226)
 
-### Clase 7 de 8: Pregunto qué le pasa a un compañero {#cl-20106}
+### Clase 7 de 8: Pregunto qué le pasa a un compañero {#cl-20226}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar por el estado de ánimo y reaccionar con empatía. Pertenece al módulo «Gustos, ganas y sentimientos» de la unidad «Moi et les autres», donde se aprende a expresar gustos, ganas, necesidades y sentimientos, y decir con cuánta intensidad.
@@ -1727,9 +1727,9 @@ Respuesta: Tu as l’air fatigué. Qu’est-ce qui ne va pas ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20105) · [Clase siguiente →](#cl-20107)
+[← Clase anterior](#cl-20225) · [Clase siguiente →](#cl-20227)
 
-### Clase 8 de 8: Cuento mis gustos con distinta intensidad {#cl-20107}
+### Clase 8 de 8: Cuento mis gustos con distinta intensidad {#cl-20227}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: expresar preferencias graduándolas con adverbios. Pertenece al módulo «Gustos, ganas y sentimientos» de la unidad «Moi et les autres», donde se aprende a expresar gustos, ganas, necesidades y sentimientos, y decir con cuánta intensidad.
@@ -1966,7 +1966,7 @@ Respuesta: Je n’aime pas le fromage. Je ne mange pas de fromage.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20106) · [Primera clase del OA siguiente →](idi-fra-8b-oam-03.md#cl-20108)
+[← Clase anterior](#cl-20226) · [Primera clase del OA siguiente →](idi-fra-8b-oam-03.md#cl-20228)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

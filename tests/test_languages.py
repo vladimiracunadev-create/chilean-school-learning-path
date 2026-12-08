@@ -22,10 +22,16 @@ class LanguageTests(unittest.TestCase):
         for item in CLASSES:
             counts[(item["subject_slug"], item["course_slug"].removeprefix("idiomas-"))] += 1
         self.assertIn(("frances", "5-basico"), counts)
+        self.assertIn(("frances", "7-basico"), counts)
         self.assertIn(("frances", "6-basico"), counts)
         for (language, level), count in counts.items():
             self.assertEqual(count, SOURCE["plan"][language][level], (language, level))
         self.assertEqual(sum(SOURCE["plan"]["frances"].values()), 860)
+
+    def test_grade_seven_follows_the_program_skill_split(self):
+        units = SOURCE["cursos"]["7-basico"]["frances"]["unidades"]
+        skills = [c["habilidad"] for u in units for m in u["modulos"] for c in m["clases"]]
+        self.assertEqual([skills.count(s) for s in ("Comprensión auditiva", "Comprensión lectora", "Expresión oral", "Expresión escrita")], [30, 24, 30, 36])
 
     def test_every_class_has_a_full_notebook(self):
         import student_lessons as sl

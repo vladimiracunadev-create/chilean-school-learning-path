@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-07 · Fase E (Idiomas): Francés, 7.º básico
+
+- **120 clases** de Francés de 7.º básico (3 unidades × 5 módulos × 8 lecciones), cada una con cuaderno del estudiante y recorridas una por vez. La habilidad principal sigue el reparto del programa: 30 comprensión auditiva, 24 lectora, 30 expresión oral y 36 escrita.
+- Diccionario de francés de 7.º básico: 396 palabras y 103 verbos, sin repetir los niveles anteriores.
+- Cada módulo y el diccionario pasaron por un lector de IA distinto del autor.
+- Avance de la fase de francés: 380 de 860 clases (44,2 %). Análisis del nivel en [docs/IDIOMAS_INVENTARIO.md](docs/IDIOMAS_INVENTARIO.md).
+- Límites: programa de 2002 con vigencia no comprobada; escrito y leído por IA, sin audio y sin revisión humana.
+
 ## 2026-12-08 · Fase E (Idiomas): Francés, 8.º básico
 
 - **120 clases** de Francés de 8.º básico en 15 módulos, cada una con cuaderno del estudiante: dos unidades comunicativas y una de preparación inspirada en el DELF A1 (práctica propia, no es material oficial). Habilidad principal: lectora 24, auditiva 30, escrita 36, oral 30.

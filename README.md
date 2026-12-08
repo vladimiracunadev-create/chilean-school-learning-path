@@ -38,7 +38,7 @@
 <!-- REL:badge -->
 [![Religión optativa](https://img.shields.io/badge/religi%C3%B3n%20(optativa)-969%20clases%20%C2%B7%204%20asignaturas-7c2d12?style=for-the-badge)](docs/religion/README.md)
 <!-- /REL:badge -->
-[![Francés optativo](https://img.shields.io/badge/franc%C3%A9s%20(optativo)-260%20de%20860%20clases-1d4ed8?style=for-the-badge)](docs/idiomas/README.md)
+[![Francés optativo](https://img.shields.io/badge/franc%C3%A9s%20(optativo)-380%20de%20860%20clases-1d4ed8?style=for-the-badge)](docs/idiomas/README.md)
 [![Total desarrollado](https://img.shields.io/badge/total%20desarrollado-15.935%20clases-7c5cff?style=for-the-badge)](EDITORIAL_STATUS.md)
 
 [![Currículo](https://img.shields.io/badge/mapa%20curricular-12%20niveles-blue?style=flat-square)](docs/COBERTURA.md)
@@ -47,7 +47,7 @@
 [![Código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](LICENSE)
 [![Contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-7c5cff?style=flat-square)](LICENSE-CONTENT.md)
 
-[🌐 Abrir portal público](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) · [🧒 Abrir 1° básico](docs/1-basico/README.md) · [📐 Abrir 2° básico](docs/2-basico/README.md) · [🧭 Abrir 3° básico](docs/3-basico/README.md) · [🌎 Abrir 4° básico](docs/4-basico/README.md) · [🚀 Abrir 5° básico](docs/5-basico/README.md) · [🧪 Abrir 6° básico](docs/6-basico/README.md) · [📚 Abrir 7° básico completo](docs/7-basico/README.md) · [🎓 Abrir 8° básico completo](docs/8-basico/README.md) · [🏫 Abrir 1° medio](docs/1-medio/README.md) · [📘 Abrir 2° medio](docs/2-medio/README.md) · [🎓 Abrir 3° medio](docs/3-medio/README.md) · [🚩 Abrir 4° medio](docs/4-medio/README.md) · [🎓 Abrir electivos HC de 3° y 4° medio](docs/electivos-hc/README.md) · [📖 Diccionarios de español e inglés por nivel (y de inglés para EPJA)](docs/diccionarios/README.md) · [🇫🇷 Francés (optativo)](docs/idiomas/README.md) · [📕 Diccionario de francés de 5.º básico](docs/diccionarios/5-basico/frances.md) · [📕 Diccionario de francés de 6.º básico](docs/diccionarios/6-basico/frances.md) · [📕 Diccionario de francés de 8.º básico](docs/diccionarios/8-basico/frances.md) · [🧠 Datasets, skills y agentes para entrenar modelos](docs/DATASETS_Y_AGENTES.md) · [🗂️ Buscar un OA](CURRICULUM.md) · [📚 Centro documental](docs/README.md) · [🧭 Guía docente](TEACHING_GUIDE.md) · [📖 Glosario](docs/GLOSARIO.md) · [🤝 Contribuir](CONTRIBUTING.md)
+[🌐 Abrir portal público](https://vladimiracunadev-create.github.io/chilean-school-learning-path/) · [🧒 Abrir 1° básico](docs/1-basico/README.md) · [📐 Abrir 2° básico](docs/2-basico/README.md) · [🧭 Abrir 3° básico](docs/3-basico/README.md) · [🌎 Abrir 4° básico](docs/4-basico/README.md) · [🚀 Abrir 5° básico](docs/5-basico/README.md) · [🧪 Abrir 6° básico](docs/6-basico/README.md) · [📚 Abrir 7° básico completo](docs/7-basico/README.md) · [🎓 Abrir 8° básico completo](docs/8-basico/README.md) · [🏫 Abrir 1° medio](docs/1-medio/README.md) · [📘 Abrir 2° medio](docs/2-medio/README.md) · [🎓 Abrir 3° medio](docs/3-medio/README.md) · [🚩 Abrir 4° medio](docs/4-medio/README.md) · [🎓 Abrir electivos HC de 3° y 4° medio](docs/electivos-hc/README.md) · [📖 Diccionarios de español e inglés por nivel (y de inglés para EPJA)](docs/diccionarios/README.md) · [🇫🇷 Francés (optativo)](docs/idiomas/README.md) · [📕 Diccionario de francés de 5.º básico](docs/diccionarios/5-basico/frances.md) · [📕 Diccionario de francés de 6.º básico](docs/diccionarios/6-basico/frances.md) · [📕 Diccionario de francés de 8.º básico](docs/diccionarios/8-basico/frances.md) · [📕 Diccionario de francés de 7.º básico](docs/diccionarios/7-basico/frances.md) · [🧠 Datasets, skills y agentes para entrenar modelos](docs/DATASETS_Y_AGENTES.md) · [🗂️ Buscar un OA](CURRICULUM.md) · [📚 Centro documental](docs/README.md) · [🧭 Guía docente](TEACHING_GUIDE.md) · [📖 Glosario](docs/GLOSARIO.md) · [🤝 Contribuir](CONTRIBUTING.md)
 
 [📋 Plan maestro por nivel, asignatura e ítem](docs/PLAN_DESARROLLO.md)
 
@@ -100,9 +100,9 @@ Este repositorio ofrece hoy los siguientes recorridos, expresados sin mezclar cl
 <!-- REL:bullet -->
 - **Usar Religión (asignatura optativa):** publica 969 clases con cuaderno del estudiante en 969 de ellas, de Religión Bahá'í, Religión Católica, Religión Evangélica y Religión Ortodoxa, para 1.º básico, 2.º básico, 3.º básico, 4.º básico, 5.º básico, 6.º básico, 7.º básico, 8.º básico, 1.º medio, 2.º medio, 3.º medio, 4.º medio, en cursos propios separados de los niveles comunes. Material sin aprobación ni revisión de la autoridad religiosa y sin revisión humana. Ver el [índice de Religión](docs/religion/README.md) y el [inventario de la fase](docs/RELIGION_INVENTARIO.md).
 <!-- /REL:bullet -->
-- **Usar Francés (curso optativo, Fase E):** publica 5.º, 6.º y 8.º básico completos, 260 clases con cuaderno del estudiante (30,2 % de las 860 de la fase), recorridas una por vez, con diccionario de francés de [5.º básico](docs/diccionarios/5-basico/frances.md) (330 palabras y 51 verbos) y de [6.º básico](docs/diccionarios/6-basico/frances.md) (371 palabras y 60 verbos) y de [8.º básico](docs/diccionarios/8-basico/frances.md) (495 palabras y 97 verbos). Sigue el programa del Mineduc de 2002, cuya vigencia no se comprobó; sin audio y sin revisión humana. Ver el [índice de Idiomas](docs/idiomas/README.md) y el [inventario de la fase](docs/IDIOMAS_INVENTARIO.md).
-- **Consultar el currículo:** organiza 4.350 objetivos: 4.152 OA oficiales, 153 objetivos o unidades de Religión (optativa) y 45 módulos de Francés (optativo), desde 1° básico hasta 4° medio.
-- **Recorrer la trayectoria completa:** los 20.211 registros están desarrollados o integrados; no quedan propuestas solo secuenciadas ni borradores.
+- **Usar Francés (curso optativo, Fase E):** publica 5.º, 6.º, 7.º y 8.º básico completos, 380 clases con cuaderno del estudiante (44,2 % de las 860 de la fase), recorridas una por vez, con [diccionarios de francés por nivel](docs/diccionarios/README.md). Sigue el programa del Mineduc de 2002, cuya vigencia no se comprobó; sin audio y sin revisión humana. Ver el [índice de Idiomas](docs/idiomas/README.md) y el [inventario de la fase](docs/IDIOMAS_INVENTARIO.md).
+- **Consultar el currículo:** organiza 4.365 objetivos: 4.152 OA oficiales, 153 objetivos o unidades de Religión (optativa) y 45 módulos de Francés (optativo), desde 1° básico hasta 4° medio.
+- **Recorrer la trayectoria completa:** los 20.331 registros están desarrollados o integrados; no quedan propuestas solo secuenciadas ni borradores.
 
 Si vienes a preparar clases, abre el mapa de **[1°](docs/1-basico/README.md)**, **[2°](docs/2-basico/README.md)**, **[3°](docs/3-basico/README.md)**, **[4°](docs/4-basico/README.md)**, **[5°](docs/5-basico/README.md)**, **[6°](docs/6-basico/README.md)**, **[7°](docs/7-basico/README.md)**, **[8° básico completo](docs/8-basico/README.md)**, **[1° medio](docs/1-medio/README.md)**, **[2° medio](docs/2-medio/README.md)**, **[3° medio](docs/3-medio/README.md)** o **[4° medio](docs/4-medio/README.md)** y comprueba el estado de cada ficha antes de usarla. Si necesitas revisar el alcance, consulta la **[cobertura editorial](docs/COBERTURA.md)**.
 
@@ -194,9 +194,9 @@ El registro curricular fue comprobado el **2026-09-24** y conserva 595 enlaces d
 
 **4° medio completo:** las diecisiete denominaciones tienen sus 91 OA resueltos en 466 clases. Sus guías explican cada OA en lenguaje pedagógico —significado para la enseñanza, punto de entrada, conceptos, progresión, evidencia y fuente oficial—. Cada clase incluye recursos, evaluación, apoyos, profundización y continuidad desde 3° medio. Quedan **0 propuestas pendientes** en toda la trayectoria.
 
-### Lo que significa “20.211”
+### Lo que significa “20.331”
 
-Es la suma de todos los **espacios de clase e integración inventariados** del mapa curricular. Están resueltos como 16.055 clases disciplinares y 4.156 experiencias transversales integradas; estas últimas no constituyen clases independientes. El detalle auditable vive en [Estado editorial](EDITORIAL_STATUS.md), no en una cifra promocional.
+Es la suma de todos los **espacios de clase e integración inventariados** del mapa curricular. Están resueltos como 16.175 clases disciplinares y 4.156 experiencias transversales integradas; estas últimas no constituyen clases independientes. El detalle auditable vive en [Estado editorial](EDITORIAL_STATUS.md), no en una cifra promocional.
 
 ## 🧒 1° básico · desarrollo OA por OA
 
@@ -520,7 +520,7 @@ La entrada recomendada para una persona docente es la [guía de competencias, di
 | Ciclo de evidencia | Un ejemplo sintético completo | [Ciclo de evidencia](docs/EVIDENCE_CYCLE.md) | Separa observación, patrón, hipótesis, intervención, práctica y reevaluación. |
 | Marcos de evaluación | PAES, SIMCE, PISA, TIMSS, PIRLS e interno | [Qué se hizo con cada marco](docs/ASSESSMENT_FRAMEWORKS.md) | Son vistas desacopladas; nunca modifican los OA ni se presentan como currículo. |
 
-Los siete dominios son **competencia lectora** (20 habilidades), **matemática** (14), **científica** (11), **pensamiento crítico** (11), **alfabetización de datos** (10), **escritura y comunicación** (10) y **competencia digital e informacional** (10). La primera versión desarrolla seis trayectorias demostrativas: inferencia y evidencia, resolución matemática, evidencia científica, alfabetización de datos, escritura argumentativa y evaluación de fuentes digitales. Esto es una base extensible, **no un mapeo exhaustivo de los 4.350 OA**.
+Los siete dominios son **competencia lectora** (20 habilidades), **matemática** (14), **científica** (11), **pensamiento crítico** (11), **alfabetización de datos** (10), **escritura y comunicación** (10) y **competencia digital e informacional** (10). La primera versión desarrolla seis trayectorias demostrativas: inferencia y evidencia, resolución matemática, evidencia científica, alfabetización de datos, escritura argumentativa y evaluación de fuentes digitales. Esto es una base extensible, **no un mapeo exhaustivo de los 4.365 OA**.
 
 ### Cómo se conecta realmente con una clase existente
 
@@ -642,7 +642,7 @@ Consulta [Formatos](docs/FORMATOS.md) para entender la correspondencia, abre el 
 
 La cobertura se entiende en dos capas:
 
-- **Contenido desarrollado:** 691 clases de 1° básico, 721 de 2°, 757 de 3°, 811 de 4°, 920 de 5°, 952 de 6°, 760 de 7°, 771 de 8°, 753 de 1° medio, 744 de 2° medio, 495 de 3° medio y 466 de 4° medio de Formación General, y 780 de 3° medio y 780 de 4° medio de electivos HC, y 1.281 de 3° medio y 1.464 de 4° medio de especialidades técnico-profesionales, y 1.680 de EPJA: 16.055 en total.
+- **Contenido desarrollado:** 691 clases de 1° básico, 721 de 2°, 757 de 3°, 811 de 4°, 920 de 5°, 952 de 6°, 760 de 7°, 771 de 8°, 753 de 1° medio, 744 de 2° medio, 495 de 3° medio y 466 de 4° medio de Formación General, y 780 de 3° medio y 780 de 4° medio de electivos HC, y 1.281 de 3° medio y 1.464 de 4° medio de especialidades técnico-profesionales, y 1.680 de EPJA: 16.175 en total.
 - **Contenido integrado:** 343 experiencias de 1° básico, 351 de 2°, 379 de 3°, 384 de 4°, 420 de 5°, 422 de 6°, 515 de 7°, 430 de 8°, 456 de 1° medio y 456 de 2° medio: 4.156 en total; no constituyen clases independientes.
 - **Contenido pendiente:** 0 propuestas desde 1° básico hasta 4° medio.
 
@@ -684,7 +684,7 @@ Los workflows verificables están en [Calidad](.github/workflows/ci.yml), [Pages
 
 ### ✅ Sí es
 
-- un desarrollo pedagógico interno transparente desde 1° básico hasta 4° medio, con 16.055 clases disciplinares;
+- un desarrollo pedagógico interno transparente desde 1° básico hasta 4° medio, con 16.175 clases disciplinares;
 - 4.156 experiencias de integración transversal incorporadas en las secuencias; no son clases adicionales;
 - un mapa trazable de los OA chilenos desde 1° básico hasta 4° medio;
 - una caja de herramientas para docentes, especialistas, equipos de apoyo y familias;
