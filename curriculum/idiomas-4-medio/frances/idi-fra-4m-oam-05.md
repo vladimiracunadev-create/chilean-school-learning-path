@@ -134,6 +134,8 @@ Circuit 3, « Grand confort » : cinq jours en hôtel avec piscine, visites en c
 
 Circuit 4, « Week-end express » : deux jours à vélo, nuits en auberge, 180 euros. Étapes de six heures. (Dos días en bicicleta, noches en albergue, 180 euros. Etapas de seis horas.)
 
+Pour tous les circuits, il faut réserver au moins trois semaines avant le départ. Un guide francophone accompagne le groupe et une assurance est comprise dans chaque prix. (Para todos los circuitos hay que reservar al menos tres semanas antes de partir. Un guía francófono acompaña al grupo y cada precio incluye un seguro.)
+
 Message du groupe (Mensaje del grupo)
 
 Anouk : Moi, je veux au moins quatre jours, sinon le voyage ne vaut pas la peine. (Yo quiero al menos cuatro días; si no, el viaje no vale la pena.)
@@ -383,6 +385,8 @@ Armand : En visitant les deux écoles, qu’est-ce que tu as ressenti ? (Al visi
 
 Ysolde : À l’école d’informatique, je me suis sentie à l’aise. J’ai programmé un petit jeu et le temps a passé très vite. (En la escuela de informática me sentí cómoda. Programé un jueguito y el tiempo pasó muy rápido.)
 
+Ysolde : À la faculté de droit, la visite était intéressante, mais je suis restée assise à écouter pendant deux heures. (En la facultad de Derecho la visita fue interesante, pero estuve dos horas sentada escuchando.)
+
 Armand : Donc ? (¿Entonces?)
 
 Ysolde : Après réflexion, je me suis décidée pour l’informatique. Je pourrai toujours étudier le droit du numérique plus tard. C’est ma décision finale. (Después de pensarlo, me decidí por la informática. Siempre podré estudiar derecho digital más adelante. Es mi decisión final.)
@@ -570,7 +574,7 @@ Respuesta: Je me suis décidée.
 
 **Consigna exacta:** Escribe una carta de 90 a 110 palabras como Noé, personaje que debe elegir entre un viaje en bus (40 euros, ocho horas) y uno en auto compartido (55 euros, cinco horas). Lleva un instrumento grande y el auto no tiene espacio.
 
-**Referencia para modelar y corregir:** Cher Malo, pour aller au concert, j’avais deux possibilités : le bus ou la voiture partagée. Entre les deux, je prends le bus. D’abord, le billet coûte 40 euros au lieu de 55. Ensuite, il y a de la place pour mon violoncelle, et c’est essentiel pour moi. Certes, la voiture est plus rapide : cinq heures au lieu de huit. Mais elle est trop petite pour mon instrument. En voyageant en bus, je pourrai aussi relire mes partitions et dormir un peu. C’est pour cette raison que je pars samedi matin. Tu viens m’attendre à la station ? Amitiés, Noé
+**Referencia para modelar y corregir:** Cher Malo, pour aller au concert, j’avais deux possibilités : le bus ou la voiture partagée. Entre les deux, je prends le bus. D’abord, le billet coûte 40 euros au lieu de 55. Ensuite, il y a de la place pour mon violoncelle, et c’est essentiel pour moi. Certes, la voiture est plus rapide : cinq heures au lieu de huit. Mais elle est trop petite pour mon instrument. En voyageant en bus, je pourrai aussi relire mes partitions et dormir un peu. C’est pour cette raison que je pars samedi matin. Tu viens m’attendre à la gare routière ? Amitiés, Noé
 
 **Lista de preparación docente:**
 - [ ] Preparar el insumo concreto sin datos personales ni material sin autorización.
@@ -584,7 +588,7 @@ Respuesta: Je me suis décidée.
 |---|---|
 | Aún no observable | No produce evidencia suficiente o responde sin relacionarla con la consigna. |
 | En desarrollo | Responde parcialmente y necesita apoyo para usar el criterio o la evidencia. |
-| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: Cher Malo, pour aller au concert, j’avais deux possibilités : le bus ou la voiture partagée. Entre les deux, je prends le bus. D’abord, le billet coûte 40 euros au lieu de 55. Ensuite, il y a de la place pour mon violoncelle, et c’est essentiel pour moi. Certes, la voiture est plus rapide : cinq heures au lieu de huit. Mais elle est trop petite pour mon instrument. En voyageant en bus, je pourrai aussi relire mes partitions et dormir un peu. C’est pour cette raison que je pars samedi matin. Tu viens m’attendre à la station ? Amitiés, Noé |
+| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: Cher Malo, pour aller au concert, j’avais deux possibilités : le bus ou la voiture partagée. Entre les deux, je prends le bus. D’abord, le billet coûte 40 euros au lieu de 55. Ensuite, il y a de la place pour mon violoncelle, et c’est essentiel pour moi. Certes, la voiture est plus rapide : cinq heures au lieu de huit. Mais elle est trop petite pour mon instrument. En voyageant en bus, je pourrai aussi relire mes partitions et dormir un peu. C’est pour cette raison que je pars samedi matin. Tu viens m’attendre à la gare routière ? Amitiés, Noé |
 | Profundizado | Justifica, contrasta o transfiere la decisión a una condición nueva. |
 
 | Distribución de 45 minutos | Acción imprescindible |
@@ -718,7 +722,7 @@ Respuesta: Je finis tard, alors je prends le dernier métro.
 - **R2.** A) 75 euros. Es el precio del tren según su primera razón.
 - **R3.** Durmiendo en el trayecto se ahorra una noche de hotel.. Aparece justo después del conector «Ensuite».
 - **C1.** Que es mucho más rápido.. La concede en la frase que empieza con «Certes».
-- **C2.** B) sale cuando ella todavía tiene clases. Su vuelo parte a mediodía y termina a las cuatro.
+- **C2.** B) sale cuando ella todavía tiene clases. El vuelo sale a mediodía y sus clases terminan a las cuatro.
 - **C3.** 65 euros.. Se resta el precio del tren al del avión.
 - **A1.** que. La estructura de relieve exige ese enlace.
 - **A2.** en dormant. Se parte de «nous dormons» y se añade «-ant».
@@ -732,7 +736,7 @@ Respuesta: Je finis tard, alors je prends le dernier métro.
 - **E2.** au lieu de. Es la locución usada para comparar los precios.
 - **E3.** La t.. La palabra termina con el sonido de una vocal.
 
-**Actividad abierta · ejemplo de respuesta.** Cher Malo, pour aller au concert, j’avais deux possibilités : le bus ou la voiture partagée. Entre les deux, je prends le bus. D’abord, le billet coûte 40 euros au lieu de 55. Ensuite, il y a de la place pour mon violoncelle, et c’est essentiel pour moi. Certes, la voiture est plus rapide : cinq heures au lieu de huit. Mais elle est trop petite pour mon instrument. En voyageant en bus, je pourrai aussi relire mes partitions et dormir un peu. C’est pour cette raison que je pars samedi matin. Tu viens m’attendre à la station ? Amitiés, Noé
+**Actividad abierta · ejemplo de respuesta.** Cher Malo, pour aller au concert, j’avais deux possibilités : le bus ou la voiture partagée. Entre les deux, je prends le bus. D’abord, le billet coûte 40 euros au lieu de 55. Ensuite, il y a de la place pour mon violoncelle, et c’est essentiel pour moi. Certes, la voiture est plus rapide : cinq heures au lieu de huit. Mais elle est trop petite pour mon instrument. En voyageant en bus, je pourrai aussi relire mes partitions et dormir un peu. C’est pour cette raison que je pars samedi matin. Tu viens m’attendre à la gare routière ? Amitiés, Noé
 
 **Criterios para evaluarla:** Tiene entre 90 y 110 palabras.; Presenta decisión y dos razones con datos.; Concede una ventaja de la otra opción..
 
@@ -1104,7 +1108,7 @@ Conseil du centre : avant de choisir, comparez la durée, les conditions d’ent
 
 Témoignage de Yaël (Testimonio de Yaël)
 
-« Moi, j’hésitais entre les fiches A et B. En lisant les conditions, j’ai compris que je voulais travailler vite et dehors. Après réflexion, j’ai choisi les énergies renouvelables. » (Yo dudaba entre las fichas A y B. Al leer las condiciones, entendí que quería trabajar pronto y al aire libre. Después de pensarlo, elegí las energías renovables.)
+« Moi, j’hésitais entre les fiches A et B. En lisant les conditions, j’ai compris que je voulais travailler vite et dehors. Après réflexion, j’ai choisi les énergies renouvelables. Je commence en septembre. Pourtant, ma mère pense que je devrais continuer les langues. Je les garde pour plus tard, en cours du soir. » (Yo dudaba entre las fichas A y B. Al leer las condiciones, entendí que quería trabajar pronto y al aire libre. Después de pensarlo, elegí las energías renovables. Empiezo en septiembre. Sin embargo, mi madre piensa que debería seguir con los idiomas. Los dejo para más adelante, en clases vespertinas.)
 
 Gramática en contexto: «Il faut» más infinitivo expresa un requisito general. «Sont exigées» es voz pasiva y concuerda con «langues». «En lisant» es un gerundio de circunstancia. «Huit sur dix» expresa una proporción, que aquí se atribuye con «Selon le centre»: el dato lo afirma el centro, no la lectora.
 
@@ -1572,6 +1576,8 @@ En parlant avec un cuisinier, j’ai compris que je ne connaissais pas encore ce
 
 C’est pour cette raison que je commence lundi dans la cuisine d’une petite auberge. (Es por esa razón que el lunes empiezo en la cocina de una pequeña posada.)
 
+Le patron est gentil et il explique tout avec patience. (El dueño es amable y explica todo con paciencia.)
+
 Si le métier me plaît, je m’inscrirai à une école hôtelière. (Si el oficio me gusta, me inscribiré en una escuela de hotelería.)
 
 Je suis un peu inquiet, mais surtout très heureux. (Estoy un poco inquieto, pero sobre todo muy feliz.)
@@ -1811,7 +1817,7 @@ Maïwenn : Après réflexion, j’ai choisi de faire un service civique dans une
 
 Ruben : Mais tu perds une année ! (¡Pero pierdes un año!)
 
-Maïwenn : Je comprends ta crainte. Pourtant, pour moi, ce n’est pas du temps perdu : j’apprendrai un vrai travail. (Entiendo tu temor. Sin embargo, para mí no es tiempo perdido: aprenderé un trabajo de verdad.)
+Maïwenn : Je comprends ta crainte. Pourtant, pour moi, ce n’est pas du temps perdu : j’apprendrai beaucoup de choses utiles. (Entiendo tu temor. Sin embargo, para mí no es tiempo perdido: aprenderé muchas cosas útiles.)
 
 Salomé : Et si tu n’as plus envie d’étudier après ? (¿Y si después ya no quieres estudiar?)
 

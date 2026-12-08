@@ -134,6 +134,8 @@ Accusation : À cause de lui, trois personnes ont perdu des points. (Por su culp
 
 Accusation : De plus, il n’a prévenu personne. (Además, no avisó a nadie.)
 
+Accusation : Le professeur avait pourtant rappelé la date en classe. (Sin embargo, el profesor había recordado la fecha en clase.)
+
 Défense : Pour sa défense, je dirais qu’il s’occupait de sa petite sœur malade. (En su defensa, diría que cuidaba a su hermanita enferma.)
 
 Défense : C’est vrai qu’il n’a pas prévenu, et c’est une erreur. (Es cierto que no avisó, y eso es un error.)
@@ -143,6 +145,8 @@ Défense : Cependant, il a fait la moitié du travail tout seul. (Sin embargo, h
 Accusation : Je reconnais qu’il a beaucoup travaillé. Néanmoins, un message prend une minute. (Reconozco que trabajó mucho. No obstante, un mensaje toma un minuto.)
 
 Défense : Malgré son erreur, je le soutiens : il a proposé de parler au professeur. (A pesar de su error, lo apoyo: ofreció hablar con el profesor.)
+
+Défense : Et mercredi, il a présenté ses excuses à toute l’équipe. (Y el miércoles pidió disculpas a todo el equipo.)
 
 Juge : Merci. La classe va maintenant décider d’une réparation juste. (Gracias. El curso decidirá ahora una reparación justa.)
 
@@ -393,13 +397,15 @@ Pourtant, voter demande de comparer des programmes complexes et de résister à 
 
 De plus, les réseaux sociaux diffusent des messages très courts qui simplifient les problèmes. (Además, las redes sociales difunden mensajes muy cortos que simplifican los problemas.)
 
+Un vote ne devrait pas se décider après une vidéo de quinze secondes. (Un voto no debería decidirse tras un video de quince segundos.)
+
 Même un adulte peut se tromper, bien sûr, mais il a souvent plus d’expérience pour vérifier. (Incluso un adulto puede equivocarse, claro, pero suele tener más experiencia para verificar.)
 
 En revanche, des conseils de jeunes permettraient de s’exercer avant. Commençons par là. (En cambio, los consejos juveniles permitirían ejercitarse antes. Empecemos por ahí.)
 
 Gramática en contexto: «concerner» = afectar; «devraient» (condicional) suaviza «deben»; «qui» reemplaza a «sa famille». «En revanche» presenta la alternativa que se prefiere.
 
-Cómo suena: «certes» es «SERT». «Bénévolat» es «be-ne-vo-LA», sin t. «Pourtant» es «pur-TÃ». Dato de cultura: el Parlamento francés tiene dos cámaras, la Assemblée nationale y el Sénat.
+Cómo suena: «certes» es «SERT». «Bénévolat» es «be-ne-vo-LA», sin t. «Pourtant» es «pur-tã». Dato de cultura: el Parlamento francés tiene dos cámaras, la Assemblée nationale y el Sénat.
 
 **Palabras importantes**
 
@@ -825,7 +831,7 @@ Respuesta: Malgré le bruit, je travaille.
 
 **Consigna exacta:** En pareja (o haciendo ambos papeles), defiende a un personaje inventado acusado sin pruebas: seis réplicas con los cuatro pasos.
 
-**Referencia para modelar y corregir:** A : Noé a effacé le fichier. B : Je comprends que tu sois fâché. Pourtant, tu ne l’as pas vu. A : Il utilisait l’ordinateur. B : C’est vrai, mais d’autres aussi. Regardons les horaires. A : D’accord.
+**Referencia para modelar y corregir:** A : Noé a effacé le fichier. B : Je comprends que tu sois fâché. Pourtant, tu ne l’as pas vu. A : Il utilisait l’ordinateur. B : C’est vrai, mais d’autres aussi. Regardons les horaires. A : D’accord. B : Merci, vérifions ensemble.
 
 **Lista de preparación docente:**
 - [ ] Preparar el insumo concreto sin datos personales ni material sin autorización.
@@ -839,7 +845,7 @@ Respuesta: Malgré le bruit, je travaille.
 |---|---|
 | Aún no observable | No produce evidencia suficiente o responde sin relacionarla con la consigna. |
 | En desarrollo | Responde parcialmente y necesita apoyo para usar el criterio o la evidencia. |
-| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: A : Noé a effacé le fichier. B : Je comprends que tu sois fâché. Pourtant, tu ne l’as pas vu. A : Il utilisait l’ordinateur. B : C’est vrai, mais d’autres aussi. Regardons les horaires. A : D’accord. |
+| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: A : Noé a effacé le fichier. B : Je comprends que tu sois fâché. Pourtant, tu ne l’as pas vu. A : Il utilisait l’ordinateur. B : C’est vrai, mais d’autres aussi. Regardons les horaires. A : D’accord. B : Merci, vérifions ensemble. |
 | Profundizado | Justifica, contrasta o transfiere la decisión a una condición nueva. |
 
 | Distribución de 45 minutos | Acción imprescindible |
@@ -948,7 +954,7 @@ Respuesta: Nous pourrions d’abord vérifier les horaires.
 *Razonamiento y análisis*
 
 - **Z1.** ¿Por qué Camille responde «je ne veux accuser personne»?
-- **Z2.** ¿Qué logra conceder con «Même si c’est vrai» en la defensa de Camille?
+- **Z2.** ¿Qué logra Camille al conceder con «Même si c’est vrai»?
 
 *Desafío*
 
@@ -987,7 +993,7 @@ Respuesta: Nous pourrions d’abord vérifier les horaires.
 - **E2.** Nous n’avons aucune preuve.. La negación usa ne junto con aucune.
 - **E3.** Reconocer la preocupación.. Así la otra persona se siente escuchada.
 
-**Actividad abierta · ejemplo de respuesta.** A : Noé a effacé le fichier. B : Je comprends que tu sois fâché. Pourtant, tu ne l’as pas vu. A : Il utilisait l’ordinateur. B : C’est vrai, mais d’autres aussi. Regardons les horaires. A : D’accord.
+**Actividad abierta · ejemplo de respuesta.** A : Noé a effacé le fichier. B : Je comprends que tu sois fâché. Pourtant, tu ne l’as pas vu. A : Il utilisait l’ordinateur. B : C’est vrai, mais d’autres aussi. Regardons les horaires. A : D’accord. B : Merci, vérifions ensemble.
 
 **Criterios para evaluarla:** Sigue los cuatro pasos.; Concede al menos un hecho.; No acusa a otra persona.; Mantiene un registro coherente..
 
@@ -1624,7 +1630,7 @@ Ensuite, les jeunes auraient un lieu agréable où faire du sport et se retrouve
 
 De plus, un parc animé et bien éclairé donnerait à tout le quartier un sentiment de sécurité. (Además, un parque con vida y bien iluminado daría a todo el barrio sensación de seguridad.)
 
-Bien que je comprenne l’inquiétude des voisins à cause du bruit, je pense que des règles claires pourraient limiter ce problème, par exemple pas de musique forte après vingt heures. (Aunque entiendo la inquietud de los vecinos por el ruido, pienso que reglas claras podrían limitar el problema, por ejemplo nada de música fuerte después de las ocho.)
+Bien que je comprenne l’inquiétude des voisins au sujet du bruit, je pense que des règles claires pourraient limiter ce problème, par exemple pas de musique forte après vingt heures. (Aunque entiendo la inquietud de los vecinos por el ruido, pienso que reglas claras podrían limitar el problema, por ejemplo nada de música fuerte después de las ocho.)
 
 Je vous propose un essai d’un mois, suivi d’une réunion avec les riverains. (Le propongo una prueba de un mes, seguida de una reunión con los vecinos del sector.)
 
@@ -1819,7 +1825,7 @@ Respuesta: Même si cela coûte de l’argent, un essai de deux semaines serait 
 
 **Consigna exacta:** Debate en pareja (o haciendo ambos papeles) un tema inventado, como el uniforme en un centro de formación: cuatro turnos cada uno, concediendo antes de objetar, y un cierre.
 
-**Referencia para modelar y corregir:** A : L’uniforme évite les comparaisons. B : C’est vrai ; pourtant, il coûte cher. A : Vous avez raison, mais on pourrait le prêter. B : Certes ; néanmoins, chacun aime choisir. A : Alors, seulement à l’atelier ? B : D’accord.
+**Referencia para modelar y corregir:** A : L’uniforme évite les comparaisons. B : C’est vrai ; pourtant, il coûte cher. A : Vous avez raison, mais on pourrait le prêter. B : Certes ; néanmoins, chacun aime choisir. A : Alors, seulement à l’atelier ? B : D’accord. A : C’est entendu : à l’atelier seulement. B : Très bien, concluons ainsi.
 
 **Lista de preparación docente:**
 - [ ] Preparar el insumo concreto sin datos personales ni material sin autorización.
@@ -1833,7 +1839,7 @@ Respuesta: Même si cela coûte de l’argent, un essai de deux semaines serait 
 |---|---|
 | Aún no observable | No produce evidencia suficiente o responde sin relacionarla con la consigna. |
 | En desarrollo | Responde parcialmente y necesita apoyo para usar el criterio o la evidencia. |
-| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: A : L’uniforme évite les comparaisons. B : C’est vrai ; pourtant, il coûte cher. A : Vous avez raison, mais on pourrait le prêter. B : Certes ; néanmoins, chacun aime choisir. A : Alors, seulement à l’atelier ? B : D’accord. |
+| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: A : L’uniforme évite les comparaisons. B : C’est vrai ; pourtant, il coûte cher. A : Vous avez raison, mais on pourrait le prêter. B : Certes ; néanmoins, chacun aime choisir. A : Alors, seulement à l’atelier ? B : D’accord. A : C’est entendu : à l’atelier seulement. B : Très bien, concluons ainsi. |
 | Profundizado | Justifica, contrasta o transfiere la decisión a una condición nueva. |
 
 | Distribución de 45 minutos | Acción imprescindible |
@@ -1871,7 +1877,7 @@ Marc : Même si elle les rembourse, certains élèves travaillent déjà le soir
 
 Inès : Vous avez raison. Pourtant, leur emploi pourrait compter comme stage. (Tiene razón. Sin embargo, su empleo podría contar como práctica.)
 
-Marc : Sous cette condition, je serais d’accord. (Con esa condición, estaría de acuerdo.)
+Marc : À cette condition, je serais d’accord. (Con esa condición, estaría de acuerdo.)
 
 Modératrice : Voilà un compromis intéressant. (He aquí un acuerdo interesante.)
 
@@ -1879,7 +1885,7 @@ Fórmulas para variar: «Je vois ce que vous voulez dire, mais…», «Sur ce po
 
 Gramática en contexto: «même si elle les rembourse» usa presente indicativo; «les» reemplaza «les billets». «Tout le monde ne peut pas» significa que no todos pueden, no que nadie puede.
 
-Cómo suena: sube la voz en lo que concedes y haz una pausa antes del giro; baja en tu objeción. «Cependant» es «sö-pã-DÃ». «Compromis» es «kõ-pro-MI», sin s. En el Parlamento francés, la Assemblée nationale y el Sénat examinan los textos de ley.
+Cómo suena: sube la voz en lo que concedes y haz una pausa antes del giro; baja en tu objeción. «Cependant» es «sö-pã-dã». «Compromis» es «kõ-pro-MI», sin s. En el Parlamento francés, la Assemblée nationale y el Sénat examinan los textos de ley.
 
 **Palabras importantes**
 
@@ -1973,13 +1979,13 @@ Respuesta: J’accepterais, à condition qu’il y ait de l’aide.
 - **Z1.** Dos: «C’est un vrai problème» y «Vous avez raison».. Cada una precede a una nueva propuesta.
 - **Z2.** Porque Marc acepta solo con una condición que cambia la regla.. Ambas posturas se modificaron durante el diálogo.
 - **D1.** Tu as raison, mais je ne suis pas d’accord.. El registro familiar usa tu y mais.
-- **D2.** Inès propose que l’emploi compte comme stage. Marc serait d’accord sous cette condition.. La síntesis distingue quién propone y quién acepta.
+- **D2.** Inès propose que l’emploi compte comme stage. Marc serait d’accord à cette condition.. La síntesis distingue quién propone y quién acepta.
 - **S1.** C’est vrai que cela aide l’équipe. Cependant, une réunion par semaine suffirait.. Se reconoce el beneficio y se propone alternativa.
 - **E1.** B) dar un giro y una razón. Así tu propia postura queda expresada.
 - **E2.** Vous avez raison.. El verbo avoir se usa con raison.
 - **E3.** La voz sube.. Después baja al presentar la objeción.
 
-**Actividad abierta · ejemplo de respuesta.** A : L’uniforme évite les comparaisons. B : C’est vrai ; pourtant, il coûte cher. A : Vous avez raison, mais on pourrait le prêter. B : Certes ; néanmoins, chacun aime choisir. A : Alors, seulement à l’atelier ? B : D’accord.
+**Actividad abierta · ejemplo de respuesta.** A : L’uniforme évite les comparaisons. B : C’est vrai ; pourtant, il coûte cher. A : Vous avez raison, mais on pourrait le prêter. B : Certes ; néanmoins, chacun aime choisir. A : Alors, seulement à l’atelier ? B : D’accord. A : C’est entendu : à l’atelier seulement. B : Très bien, concluons ainsi.
 
 **Criterios para evaluarla:** Cada turno de réplica concede antes de objetar.; Usa tres fórmulas distintas.; Termina con acuerdo o desacuerdo claro..
 

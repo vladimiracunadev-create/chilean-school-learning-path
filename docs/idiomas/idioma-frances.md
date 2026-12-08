@@ -23,4 +23,4 @@ Van 620 de 860 clases planificadas (72,1 %).
 | 7.º básico | 15 | 120 | [📘 Leer guía](7-basico-frances.md) | [▶ Clase 1](../../curriculum/idiomas-7-basico/frances/idi-fra-7b-oam-01.md#cl-20092) | [📖 Diccionario](../diccionarios/7-basico/frances.md) |
 | 8.º básico | 15 | 120 | [📘 Leer guía](8-basico-frances.md) | [▶ Clase 1](../../curriculum/idiomas-8-basico/frances/idi-fra-8b-oam-01.md#cl-20212) | [📖 Diccionario](../diccionarios/8-basico/frances.md) |
 | 2.º medio | 15 | 120 | [📘 Leer guía](2-medio-frances.md) | [▶ Clase 1](../../curriculum/idiomas-2-medio/frances/idi-fra-2m-oam-01.md#cl-20332) | [📖 Diccionario](../diccionarios/2-medio/frances.md) |
-| 4.º medio | 15 | 120 | [📘 Leer guía](4-medio-frances.md) | [▶ Clase 1](../../curriculum/idiomas-4-medio/frances/idi-fra-4m-oam-01.md#cl-20452) | Pendiente |
+| 4.º medio | 15 | 120 | [📘 Leer guía](4-medio-frances.md) | [▶ Clase 1](../../curriculum/idiomas-4-medio/frances/idi-fra-4m-oam-01.md#cl-20452) | [📖 Diccionario](../diccionarios/4-medio/frances.md) |

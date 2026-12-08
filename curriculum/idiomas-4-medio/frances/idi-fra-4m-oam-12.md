@@ -160,7 +160,7 @@ Le commentaire de sa cousine : « Chacune a ses avantages, mais aucune offre n�
 
 Gramática en contexto: «chacun, chacune» toma verbo en singular; «aucune... n’est» niega todas; «plusieurs» y «quelques» van con plural. Los ordinales «premier», «deuxième», «troisième» permiten referirte a las ofertas.
 
-Cómo suena: «premier» es «pre-MYÉ», con r muda; «première» es «pre-MYER», con r sonora. «Deuxième» es «dö-ZYEM». Practica diciendo los tres ordinales con las ofertas.
+Cómo suena: «premier» es «pre-MYÉ», con la r final muda; «première» es «pre-MYER», con r sonora. «Deuxième» es «dö-ZYEM». Practica diciendo los tres ordinales con las ofertas.
 
 Cultura: en Francia el contrato de plazo fijo se llama CDD y el indefinido, CDI.
 
@@ -238,7 +238,7 @@ Respuesta: A, porque exige menos horas por lo mismo.
 
 - **E1.** «Plusieurs places disponibles» significa que hay A) varios cupos B) un solo cupo
 - **E2.** ¿Qué se hace primero según la prima de Inés?
-- **E3.** ¿Suena la r en «premier»?
+- **E3.** ¿Suena la r final de «premier»?
 
 **Actividad abierta.** Haz una tabla en francés con las tres ofertas y los criterios horaire, salaire, extra; marca la elegida con una frase.
 
@@ -835,7 +835,7 @@ Respuesta: Nous privilégions le train, car il est ponctuel.
 
 **Consigna exacta:** Escribe un argumento de 100 a 140 palabras: ¿conviene hacer voluntariado antes de elegir estudios? Usa tesis, dos razones con ejemplo, concesión y conclusión.
 
-**Referencia para modelar y corregir:** Beaucoup de jeunes se demandent si le bénévolat aide à choisir ses études. À mon avis, oui, car il permet de découvrir ses goûts. D’abord, on observe de vrais métiers. Par exemple, une jeune dans un refuge voit le travail d’un vétérinaire. Ensuite, on apprend à travailler avec les autres. Ainsi, un garçon qui organise une collecte découvre qu’il aime planifier. Certes, tout le monde n’a pas beaucoup de temps ; cependant, quelques heures par mois suffisent. En conclusion, le bénévolat n’est pas obligatoire, mais c’est une bonne façon d’essayer avant de décider. Chaque personne peut commencer selon ses possibilités.
+**Referencia para modelar y corregir:** Beaucoup de jeunes se demandent si le bénévolat aide à choisir ses études. À mon avis, oui, car il permet de découvrir ses goûts. D’abord, on observe de vrais métiers. Par exemple, une jeune dans un refuge voit le travail d’un vétérinaire. Ensuite, on apprend à travailler avec les autres. Ainsi, un garçon qui organise une collecte découvre qu’il aime planifier. Certes, tout le monde n’a pas beaucoup de temps ; cependant, quelques heures par mois suffisent. En conclusion, le bénévolat n’est évidemment pas obligatoire, mais c’est une bonne façon d’essayer avant de décider. Chaque personne peut commencer selon ses possibilités.
 
 **Lista de preparación docente:**
 - [ ] Preparar el insumo concreto sin datos personales ni material sin autorización.
@@ -849,7 +849,7 @@ Respuesta: Nous privilégions le train, car il est ponctuel.
 |---|---|
 | Aún no observable | No produce evidencia suficiente o responde sin relacionarla con la consigna. |
 | En desarrollo | Responde parcialmente y necesita apoyo para usar el criterio o la evidencia. |
-| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: Beaucoup de jeunes se demandent si le bénévolat aide à choisir ses études. À mon avis, oui, car il permet de découvrir ses goûts. D’abord, on observe de vrais métiers. Par exemple, une jeune dans un refuge voit le travail d’un vétérinaire. Ensuite, on apprend à travailler avec les autres. Ainsi, un garçon qui organise une collecte découvre qu’il aime planifier. Certes, tout le monde n’a pas beaucoup de temps ; cependant, quelques heures par mois suffisent. En conclusion, le bénévolat n’est pas obligatoire, mais c’est une bonne façon d’essayer avant de décider. Chaque personne peut commencer selon ses possibilités. |
+| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: Beaucoup de jeunes se demandent si le bénévolat aide à choisir ses études. À mon avis, oui, car il permet de découvrir ses goûts. D’abord, on observe de vrais métiers. Par exemple, une jeune dans un refuge voit le travail d’un vétérinaire. Ensuite, on apprend à travailler avec les autres. Ainsi, un garçon qui organise une collecte découvre qu’il aime planifier. Certes, tout le monde n’a pas beaucoup de temps ; cependant, quelques heures par mois suffisent. En conclusion, le bénévolat n’est évidemment pas obligatoire, mais c’est une bonne façon d’essayer avant de décider. Chaque personne peut commencer selon ses possibilités. |
 | Profundizado | Justifica, contrasta o transfiere la decisión a una condición nueva. |
 
 | Distribución de 45 minutos | Acción imprescindible |
@@ -899,7 +899,7 @@ Plan para escribir: tesis en una frase; razón 1 con ejemplo; razón 2 con ejemp
 
 Gramática en contexto: «se demandent s’il est utile» es interrogación indirecta; «car» y «en effet» explican; «certes..., cependant» concede y responde. «Quel que soit» + sujeto sirve para generalizar; apréndelo como fórmula.
 
-Cómo suena: «développement» es «de-ve-lop-MAN»; «certes» es «SERT», sin s final; «investissement» es «an-ves-tis-MAN». Lee dando un golpe suave al comienzo de cada parte.
+Cómo suena: «développement» es «de-ve-lop-MAN»; «certes» es «SERT», sin s final; «investissement» es «en-ves-tis-MAN». Lee dando un golpe suave al comienzo de cada parte.
 
 Un buen ejemplo es concreto: nombra quién hace qué. «C’est bien pour le travail» todavía no es un ejemplo.
 
@@ -1003,7 +1003,7 @@ Respuesta: Par exemple, un nouvel élève se fait des amis dans une équipe.
 - **E2.** A) conceder un punto. Sirve para admitir algo antes de responderlo.
 - **E3.** D’abord.. Marca el primer paso del desarrollo.
 
-**Actividad abierta · ejemplo de respuesta.** Beaucoup de jeunes se demandent si le bénévolat aide à choisir ses études. À mon avis, oui, car il permet de découvrir ses goûts. D’abord, on observe de vrais métiers. Par exemple, une jeune dans un refuge voit le travail d’un vétérinaire. Ensuite, on apprend à travailler avec les autres. Ainsi, un garçon qui organise une collecte découvre qu’il aime planifier. Certes, tout le monde n’a pas beaucoup de temps ; cependant, quelques heures par mois suffisent. En conclusion, le bénévolat n’est pas obligatoire, mais c’est une bonne façon d’essayer avant de décider. Chaque personne peut commencer selon ses possibilités.
+**Actividad abierta · ejemplo de respuesta.** Beaucoup de jeunes se demandent si le bénévolat aide à choisir ses études. À mon avis, oui, car il permet de découvrir ses goûts. D’abord, on observe de vrais métiers. Par exemple, une jeune dans un refuge voit le travail d’un vétérinaire. Ensuite, on apprend à travailler avec les autres. Ainsi, un garçon qui organise une collecte découvre qu’il aime planifier. Certes, tout le monde n’a pas beaucoup de temps ; cependant, quelques heures par mois suffisent. En conclusion, le bénévolat n’est évidemment pas obligatoire, mais c’est une bonne façon d’essayer avant de décider. Chaque personne peut commencer selon ses possibilités.
 
 **Criterios para evaluarla:** La tesis es clara.; Cada razón tiene un ejemplo.; La conclusión es coherente con la tesis..
 
@@ -1130,6 +1130,8 @@ Selon une enquête imaginaire de notre journal, un élève de terminale sur quat
 
 Certains le font pour aider leur famille, d’autres pour être plus autonomes. (Algunos lo hacen para ayudar a su familia, otros para ser más autónomos.)
 
+On les voit dans les boulangeries, les cafés et les magasins du quartier, ou chez des voisins pour garder des enfants. (Se los ve en las panaderías, cafés y tiendas del barrio, o en casas de vecinos cuidando niños.)
+
 Cet emploi apporte beaucoup. (Ese empleo aporta mucho.)
 
 On apprend à arriver à l’heure, à gérer un salaire et à parler avec des inconnus. (Se aprende a llegar a la hora, a administrar un sueldo y a hablar con desconocidos.)
@@ -1142,6 +1144,10 @@ Quand les heures de travail augmentent, le sommeil et les devoirs diminuent. (Cu
 
 Une camarade nous confie qu’elle s’endort parfois en cours après son service du dimanche. (Una compañera nos confía que a veces se duerme en clase después de su turno del domingo.)
 
+Un autre élève raconte qu’il a rendu un devoir en retard parce que son patron avait changé son horaire au dernier moment. (Otro alumno cuenta que entregó tarde un trabajo porque su jefe le cambió el horario a última hora.)
+
+Le problème n’est donc pas le travail lui-même, mais la place qu’il prend dans la semaine. (El problema no es entonces el trabajo en sí, sino el lugar que ocupa en la semana.)
+
 Faut-il interdire ces emplois ? Nous ne le pensons pas. (¿Hay que prohibir estos empleos? No lo creemos.)
 
 Une interdiction punirait ceux qui ont besoin de cet argent. (Una prohibición castigaría a quienes necesitan ese dinero.)
@@ -1149,6 +1155,10 @@ Une interdiction punirait ceux qui ont besoin de cet argent. (Una prohibición c
 Nous proposons plutôt trois règles simples : limiter les heures, protéger les semaines d’examens et informer un adulte de confiance. (Proponemos más bien tres reglas simples: limitar las horas, proteger las semanas de pruebas e informar a un adulto de confianza.)
 
 Le lycée pourrait aussi adapter certains délais. (El liceo podría además adaptar algunos plazos.)
+
+Par exemple, les professeurs pourraient annoncer les évaluations plus tôt, pour que chacun organise ses heures. (Por ejemplo, los profesores podrían anunciar antes las evaluaciones para que cada uno organice sus horas.)
+
+Les familles ont aussi un rôle : elles peuvent remarquer la fatigue et en parler calmement, sans juger. (Las familias también tienen un papel: pueden notar el cansancio y conversarlo con calma, sin juzgar.)
 
 Nous demandons aussi aux employeurs de respecter le calendrier scolaire. (Pedimos también a los empleadores respetar el calendario escolar.)
 
@@ -1212,7 +1222,7 @@ Respuesta: Busca convencer de adoptar una propuesta.
 
 *Aplicación*
 
-- **A1.** ¿Qué testimonio ilustra el problema?
+- **A1.** ¿Qué caso de una compañera ilustra el problema del sueño?
 - **A2.** ¿Qué opina el periódico de prohibir esos empleos? A) no da opinión B) está a favor C) está en contra
 - **A3.** ¿Por qué una prohibición sería injusta según el texto?
 
@@ -1431,7 +1441,7 @@ Cómo suena: «bourse» es «BURS»; «deuxième» es «dö-ZYEM»; «convient»
 Problema: Opciones: tren y avión. Prefieres el tren.
 
 1. Usa «préférer A à B».
-2. Contrae «à + le» en «au».
+2. Delante de vocal queda «à l’» (con consonante, «à + le» se contrae en «au»).
 
 Respuesta: Je préfère le train à l’avion.
 
@@ -1895,7 +1905,7 @@ Nathan : Moi, ça dépend. (Nathan: en mi caso, depende.)
 
 Certains n’ont pas les moyens d’étudier tout de suite. (Algunos no tienen recursos para estudiar de inmediato.)
 
-D’autres savent déjà leur métier. (Otros ya saben su oficio.)
+D’autres savent déjà quel métier ils veulent. (Otros ya saben qué oficio quieren.)
 
 Je ne crois pas qu’il existe une seule bonne réponse. (No creo que exista una sola respuesta correcta.)
 

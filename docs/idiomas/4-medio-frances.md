@@ -6,6 +6,8 @@
 
 **[▶ Empezar por la clase 1](../../curriculum/idiomas-4-medio/frances/idi-fra-4m-oam-01.md#cl-20452)**
 
+**[📖 Diccionario de francés de 4.º medio](../diccionarios/4-medio/frances.md)**
+
 > **Importante.** Curso **optativo**. Es un programa de 2002, anterior a las Bases Curriculares actuales: fue aprobado para aplicarse desde 2003 en los establecimientos que lo eligieran (marco de los Decretos 240 de 1999 y 220 de 1998). El proyecto no comprobó que siga vigente. Textos y diálogos originales; **sin audio** y **sin revisión humana**.
 
 ## Cómo estudiar cada clase

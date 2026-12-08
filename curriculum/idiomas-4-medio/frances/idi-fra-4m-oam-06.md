@@ -142,7 +142,7 @@ Une réunion publique aura lieu vendredi soir à la mairie. (Habrá una reunión
 
 Gramática en contexto: «être dû à» concuerda: «la hausse est due au froid» (femenino «due», y «à + le» se vuelve «au»). «Provoquer» va de la causa al efecto. «Tellement… que» expresa intensidad con consecuencia. «Si bien que» introduce el resultado. «Étant donné» presenta el hecho que justifica una decisión.
 
-Cómo suena: «étant» es «e-TAN» y «tellement» es «tel-MAN»: en ambas la vocal final es nasal, abre la boca y deja salir aire por la nariz sin pronunciar n ni t. «Hausse» es «os», con h muda. Dato cultural: en Francia, la energía nuclear produce la mayor parte de la electricidad. Antes de escuchar, predice dos causas posibles; después, compara.
+Cómo suena: «étant» es «e-TAN» y «tellement» es «tel-MAN»: en ambas la vocal final es nasal, abre la boca y deja salir aire por la nariz sin pronunciar n ni t. «Hausse» es «os»: la h no suena, pero es una h «aspirada», así que el artículo no se apostrofa («la hausse»). Dato cultural: en Francia, la energía nuclear produce la mayor parte de la electricidad. Antes de escuchar, predice dos causas posibles; después, compara.
 
 **Palabras importantes**
 
@@ -196,7 +196,7 @@ Respuesta: Cierro la ventana.
 
 *Aplicación*
 
-- **A1.** ¿Qué provocó esa decisión de apagar luces?
+- **A1.** Según el boletín, ¿qué reacción causó el anuncio de apagar luces?
 - **A2.** Completa con la forma correcta: «La hausse est ______ au froid.»
 - **A3.** ¿Qué temen algunos comerciantes del boletín?
 
@@ -374,6 +374,8 @@ Certains élèves demandent pourquoi ne pas installer les deux. Le directeur ré
 Madame Roussel, professeure de physique, résume : « Comparés à l’éolienne, les panneaux sont moins chers et plus rapides à installer. Pour moi, la pire des solutions serait de ne rien faire. » (La profesora de física resume: comparados con la turbina, los paneles son más baratos y rápidos de instalar. Para ella, la peor solución sería no hacer nada.)
 
 Le conseil votera en mars, après une réunion ouverte aux familles et aux voisins du champ. (El consejo votará en marzo, tras una reunión abierta a las familias y a los vecinos del campo.)
+
+Avant cette réunion, chaque classe pourra aussi donner son avis et envoyer ses idées au conseil par écrit. (Antes de esa reunión, cada curso podrá además dar su opinión y enviar sus ideas por escrito al consejo.)
 
 Gramática en contexto: «Comparés à» concuerda con «les panneaux». «Meilleur» es el comparativo de «bon»; «mieux», el de «bien»; «pire» significa peor. «Celui des panneaux» reemplaza «l’entretien». «Si bien que» enlaza el viento invernal con su resultado.
 
@@ -602,6 +604,8 @@ La mer, ce matin, est un drap bien tiré. (El mar, esta mañana, es una sábana 
 
 Pas un pli, pas un cri. (Ni un pliegue, ni un grito.)
 
+Le soleil se lève sans faire de bruit. (El sol sale sin hacer ruido.)
+
 Les barques dorment comme des chats au soleil. (Las barcas duermen como gatos al sol.)
 
 Moi, je marche doucement pour ne réveiller personne. (Yo camino despacito para no despertar a nadie.)
@@ -611,6 +615,8 @@ Poème 2 : Colère (Cólera)
 À midi, le vent arrive. (A mediodía llega el viento.)
 
 La mer est un chien qui secoue sa chaîne. (El mar es un perro que sacude su cadena.)
+
+Elle gronde et montre ses dents blanches. (Gruñe y muestra sus dientes blancos.)
 
 Les vagues mordent le quai, puis recommencent. (Las olas muerden el muelle y vuelven a empezar.)
 
@@ -624,6 +630,8 @@ Je tends la main, comme un enfant. (Tiendo la mano, como un niño.)
 
 L’or glisse entre mes doigts. (El oro se desliza entre mis dedos.)
 
+Chaque petite vague emporte une pièce avec elle. (Cada olita se lleva consigo una moneda.)
+
 La nuit referme le couvercle. (La noche cierra la tapa.)
 
 Poème 4 : Nuit (Noche)
@@ -631,6 +639,8 @@ Poème 4 : Nuit (Noche)
 La mer n’est plus qu’une grande voix. (El mar ya no es más que una gran voz.)
 
 Elle raconte des histoires aux rochers, comme une grand-mère patiente. (Les cuenta historias a las rocas, como una abuela paciente.)
+
+Sa voix monte, descend, puis chuchote tout bas. (Su voz sube, baja y luego susurra muy bajito.)
 
 Les rochers ne répondent jamais, mais ils restent là pour écouter. (Las rocas nunca responden, pero se quedan ahí escuchando.)
 
@@ -645,6 +655,8 @@ La mer la porte sans l’ouvrir. (El mar la lleva sin abrirla.)
 Sur le quai, les mains s’agitent comme de petits drapeaux. (En el muelle, las manos se agitan como banderitas.)
 
 Puis la lettre devient un point, et le point devient du bleu. (Luego la carta se vuelve un punto, y el punto se vuelve azul.)
+
+Je regarde longtemps, sans rien dire, jusqu’à la fin. (Miro largo rato, sin decir nada, hasta el final.)
 
 Cómo leer: el poema 1 usa palabras de calma (drap, dorment, doucement); el 2, de violencia (secoue, mordent); el 3, de un brillo que se escapa (or, glisse). Ese conjunto de palabras confirma tu interpretación. Observa que Aela no escribe «el mar está tranquilo»: lo hace ver.
 
@@ -1834,6 +1846,8 @@ Cela provoque de mauvaises odeurs et met les canards en danger. (Esto provoca ma
 Étant donné ces observations, nous proposons deux grandes poubelles fermées et un nettoyage après le marché. (Dadas estas observaciones, proponemos dos basureros grandes con tapa y una limpieza después de la feria.)
 
 Nous ferons un nouveau relevé en juin pour comparer. (Haremos un nuevo registro en junio para comparar.)
+
+Nous demandons aussi aux vendeurs de nous aider. (También pedimos a los vendedores que nos ayuden.)
 
 Groupe « Eau claire » (Grupo «Agua clara»)
 

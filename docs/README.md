@@ -4,7 +4,7 @@
 
 ## **1° básico a 4° medio completos internamente**
 
-**4.380 OA · 16.295 clases disciplinares · 4.156 experiencias integradas · 20.451 registros pedagógicos · 149 guías · 0 revisiones humanas registradas**
+**4.395 OA · 16.415 clases disciplinares · 4.156 experiencias integradas · 20.571 registros pedagógicos · 149 guías · 0 revisiones humanas registradas**
 
 **1°: 691 + 343 integradas · 2°: 721 + 351 · 3°: 757 + 379 · 4°: 811 + 384 · 5°: 920 + 420 · 6°: 952 + 422 · 7°: 760 + 515 · 8°: 771 + 430**
 
@@ -87,7 +87,7 @@ Aquí puedes responder:
 | Ver Religión (optativa) | [Religión](religion/README.md) | 969 clases en 1.º básico, 2.º básico, 3.º básico, 4.º básico, 5.º básico, 6.º básico, 7.º básico, 8.º básico, 1.º medio, 2.º medio, 3.º medio, 4.º medio; sin revisión de la autoridad religiosa ni humana; ver el [inventario](RELIGION_INVENTARIO.md) |
 | Ver Francés (optativo) | [Idiomas](idiomas/README.md) | 620 clases de 5.º a 8.º básico, 2.º medio y 4.º medio (de 860 de la fase) y sus diccionarios de francés; programa de 2002 con vigencia no comprobada |
 <!-- /REL:fila -->
-| Entender Markdown y HTML | [Formatos](FORMATOS.md) | correspondencia de 16.295 clases y 4.156 experiencias integradas |
+| Entender Markdown y HTML | [Formatos](FORMATOS.md) | correspondencia de 16.415 clases y 4.156 experiencias integradas |
 | Entender cómo se versiona y publica | [Flujo de contenido](CONTENT_LIFECYCLE.md) | fuente, versión, changelog, generación, CI, Pages y rollback |
 | Revisar presentación y enlaces | [Estándar Markdown, HTML y PDF](CONTENT_PRESENTATION_STANDARD.md) | jerarquía visual, enlaces por formato y PDF derivados |
 | Reutilizar contenido o código | [Licencias](LICENCIAS.md) | reglas por tipo de obra y atribución |
@@ -171,13 +171,13 @@ flowchart TD
 
 | Estado | Clases | Lectura correcta |
 |---|---:|---|
-| Inventariadas | 20.451 | tienen OA, nivel, asignatura, eje y fuente |
-| Secuenciadas | 20.451 | tienen posición y dosificación |
+| Inventariadas | 20.571 | tienen OA, nivel, asignatura, eje y fuente |
+| Secuenciadas | 20.571 | tienen posición y dosificación |
 | Borradores | 0 | no quedan propuestas pendientes ni plantillas que aparenten desarrollo |
-| Desarrolladas | 16.295 | contienen decisiones disciplinares y contrato pedagógico completo |
+| Desarrolladas | 16.415 | contienen decisiones disciplinares y contrato pedagógico completo |
 | Integradas | 4.156 | habilidades o actitudes incorporadas en clases de contenido |
 | Revisadas | 0 | todavía no existe evidencia humana registrada |
-| Publicadas | 20.451 | tienen Markdown y HTML navegable |
+| Publicadas | 20.571 | tienen Markdown y HTML navegable |
 
 1° básico reúne 691 clases desarrolladas y 343 experiencias integradas; 2°, 721 y 351; 3°, 757 y 379; 4°, 811 y 384; 5°, 920 y 420; 6°, 952 y 422; 7°, 760 y 515; 8°, 771 y 430; 1° medio, 753 y 456; 2° medio, 744 y 456; 3° medio, 495 clases desarrolladas; y 4° medio, 466. La revisión profesional humana permanece pendiente.
 

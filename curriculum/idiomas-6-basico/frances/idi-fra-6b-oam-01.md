@@ -15,7 +15,7 @@
 
 **Explicación pedagógica.** El módulo enseña a saludar con tú o con usted, preguntar cómo está alguien, presentarse y pedir que se presente en 4 clases. Gramática en contexto: tu y vous: dos maneras de decir tú y usted; je m’appelle, tu t’appelles, vous vous appelez como bloques; pregunta con entonación. Pronunciación: Entonación que sube en la pregunta; enlace de comment allez-vous («ko-man-ta-le-VU»); la s final de vous no suena sola. Cultura: Mademoiselle hoy se usa poco en los trámites de Francia: a las personas adultas se les dice Madame o Monsieur.
 
-**Antes de comenzar.** No se exige haber estudiado francés antes.
+**Antes de comenzar.** Retoma lo aprendido en el curso anterior de francés.
 
 **Vocabulario explícito:** Salut, ça va ?, Comment allez-vous ?, Je vais bien, merci, Comment vous appelez-vous ?, Mademoiselle, À bientôt, Et vous ?.
 

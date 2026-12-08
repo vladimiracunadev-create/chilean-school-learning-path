@@ -636,7 +636,7 @@ Respuesta: Sí, porque coincide con su disponibilidad.
 
 Una carta formal francesa tiene objeto, saludo, motivo, preguntas, agradecimiento y fórmula de cierre. Cada parte cumple una función; no se mezclan.
 
-Texto modelo (unas 110 palabras). Mateo es un personaje inventado y el centro también.
+Texto modelo (unas 90 palabras). Mateo es un personaje inventado y el centro también.
 
 Objet : demande d’informations (Asunto: solicitud de información)
 
@@ -662,7 +662,7 @@ Plan para escribir: 1) objeto; 2) saludo; 3) quién eres y qué te interesa; 4) 
 
 Gramática en contexto: «je souhaiterais savoir si» es indirecta y termina en punto. «Pourriez-vous» y «existe-t-il» son directas con inversión. Si firma una mujer, escribe «Je vous serais reconnaissante». Un grupo diría «Nous souhaiterions savoir».
 
-Cómo suena: «pourriez-vous» es «pu-ryé-VU»; «souhaiterais» es «sue-te-RÉ», con la s final muda. Lee tu carta en voz alta: la entonación cortés es suave y no corta las frases.
+Cómo suena: «pourriez-vous» es «pu-ryé-VU»; «souhaiterais» es «suet-RÉ», con la s final muda. Lee tu carta en voz alta: la entonación cortés es suave y no corta las frases.
 
 En la fórmula final se repite exactamente el mismo saludo del comienzo: si empezaste con «Madame,», cierras con «Madame».
 
@@ -845,7 +845,7 @@ Respuesta: Je souhaiterais savoir s’il y a un internat.
 
 **Consigna exacta:** Escribe un currículum de 80 a 120 palabras para Nicolás, personaje inventado que busca práctica en un vivero (pépinière), con cinco rúbricas.
 
-**Referencia para modelar y corregir:** NICOLÁS VERA. Objectif : trouver un stage dans une pépinière. Formation : 2024-2027, études secondaires, lycée du Lac ; matières préférées : biologie et technologie. Expériences : 2026, entretien du jardin du lycée et arrosage des plantes ; 2025, participation à une campagne de recyclage. Langues : espagnol, langue maternelle ; français, niveau élémentaire ; anglais, notions. Disponibilité : du lundi au vendredi, en janvier. Compétences : ponctuel, curieux, à l’aise avec le travail en équipe. Centres d’intérêt : nature, cuisine, vélo.
+**Referencia para modelar y corregir:** NICOLÁS VERA. Objectif : trouver un stage dans une pépinière. Formation : 2024-2027, études secondaires, lycée du Lac ; matières préférées : biologie et technologie. Expériences : 2026, entretien du jardin du lycée et arrosage des plantes ; 2025, participation à une campagne de recyclage ; 2024, aide aux semis chez une voisine. Langues : espagnol, langue maternelle ; français, niveau élémentaire ; anglais, notions. Disponibilité : du lundi au vendredi, en janvier. Compétences : ponctuel, curieux, patient avec les plantes, à l’aise avec le travail en équipe. Centres d’intérêt : nature, cuisine, vélo.
 
 **Lista de preparación docente:**
 - [ ] Preparar el insumo concreto sin datos personales ni material sin autorización.
@@ -859,7 +859,7 @@ Respuesta: Je souhaiterais savoir s’il y a un internat.
 |---|---|
 | Aún no observable | No produce evidencia suficiente o responde sin relacionarla con la consigna. |
 | En desarrollo | Responde parcialmente y necesita apoyo para usar el criterio o la evidencia. |
-| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: NICOLÁS VERA. Objectif : trouver un stage dans une pépinière. Formation : 2024-2027, études secondaires, lycée du Lac ; matières préférées : biologie et technologie. Expériences : 2026, entretien du jardin du lycée et arrosage des plantes ; 2025, participation à une campagne de recyclage. Langues : espagnol, langue maternelle ; français, niveau élémentaire ; anglais, notions. Disponibilité : du lundi au vendredi, en janvier. Compétences : ponctuel, curieux, à l’aise avec le travail en équipe. Centres d’intérêt : nature, cuisine, vélo. |
+| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: NICOLÁS VERA. Objectif : trouver un stage dans une pépinière. Formation : 2024-2027, études secondaires, lycée du Lac ; matières préférées : biologie et technologie. Expériences : 2026, entretien du jardin du lycée et arrosage des plantes ; 2025, participation à une campagne de recyclage ; 2024, aide aux semis chez une voisine. Langues : espagnol, langue maternelle ; français, niveau élémentaire ; anglais, notions. Disponibilité : du lundi au vendredi, en janvier. Compétences : ponctuel, curieux, patient avec les plantes, à l’aise avec le travail en équipe. Centres d’intérêt : nature, cuisine, vélo. |
 | Profundizado | Justifica, contrasta o transfiere la decisión a una condición nueva. |
 
 | Distribución de 45 minutos | Acción imprescindible |
@@ -1017,7 +1017,7 @@ Respuesta: Primero la venta de 2026.
 - **E2.** A) de la más reciente a la más antigua. El orden cronológico inverso destaca lo actual.
 - **E3.** Dirección y teléfono reales.. El perfil ficticio evita exponer información privada.
 
-**Actividad abierta · ejemplo de respuesta.** NICOLÁS VERA. Objectif : trouver un stage dans une pépinière. Formation : 2024-2027, études secondaires, lycée du Lac ; matières préférées : biologie et technologie. Expériences : 2026, entretien du jardin du lycée et arrosage des plantes ; 2025, participation à une campagne de recyclage. Langues : espagnol, langue maternelle ; français, niveau élémentaire ; anglais, notions. Disponibilité : du lundi au vendredi, en janvier. Compétences : ponctuel, curieux, à l’aise avec le travail en équipe. Centres d’intérêt : nature, cuisine, vélo.
+**Actividad abierta · ejemplo de respuesta.** NICOLÁS VERA. Objectif : trouver un stage dans une pépinière. Formation : 2024-2027, études secondaires, lycée du Lac ; matières préférées : biologie et technologie. Expériences : 2026, entretien du jardin du lycée et arrosage des plantes ; 2025, participation à une campagne de recyclage ; 2024, aide aux semis chez une voisine. Langues : espagnol, langue maternelle ; français, niveau élémentaire ; anglais, notions. Disponibilité : du lundi au vendredi, en janvier. Compétences : ponctuel, curieux, patient avec les plantes, à l’aise avec le travail en équipe. Centres d’intérêt : nature, cuisine, vélo.
 
 **Criterios para evaluarla:** Están las cinco rúbricas.; Las experiencias van en orden inverso.; Los adjetivos concuerdan con el personaje..
 
@@ -1148,6 +1148,8 @@ Chaque après-midi, ma grand-mère réparait des filets pendant que je faisais m
 
 Elle parlait peu, mais elle chantonnait toujours. (Hablaba poco, pero siempre tarareaba.)
 
+Le dimanche, nous allions voir les bateaux sur le quai. (Los domingos íbamos a ver los barcos al muelle.)
+
 Je m’ennuyais souvent. Les devoirs me paraissaient interminables. (Me aburría a menudo. Las tareas me parecían interminables.)
 
 Un jour de juin, tout à coup, un marin a frappé à la porte. (Un día de junio, de repente, un marinero golpeó la puerta.)
@@ -1172,7 +1174,7 @@ Aujourd’hui, je répare des appareils dans un atelier et je pense encore à ce
 
 Gramática en contexto: «réparait», «sentait», «chantonnait» describen costumbres y ambiente; «a frappé», «j’ai ouvert», «a rempli» son sucesos. «Tout à coup», «soudain» y «par hasard» anuncian el paso a la acción. En «je l’ai remis», «l’» reemplaza «le fil».
 
-Cómo suena: «souvenir» es «su-ve-NIR», con la r final sonora; «figuier» es «fi-GÜYÉ». Las terminaciones -ais, -ait y -aient suenan igual, como «é» abierta.
+Cómo suena: «souvenir» es «su-ve-NIR», con la r final sonora; «figuier» es «fi-GYÉ», sin que suene la u. Las terminaciones -ais, -ait y -aient suenan igual, como «é» abierta.
 
 **Palabras importantes**
 
@@ -1513,7 +1515,7 @@ Respuesta: Selon lui, le logement est cher.
 - **C3.** Un curso de apoyo.. La respuesta menciona «un cours de soutien».
 - **A1.** Selon. Sirve para atribuir la información a otra persona.
 - **A2.** Y a-t-il des bourses ?. La t separa las dos vocales invertidas.
-- **A3.** Elle dit qu’ils proposent un cours de soutien.. Cambian la persona y el verbo al reportar.
+- **A3.** Elle dit qu’ils proposent un cours de soutien (o: que l’école propose un cours de soutien).. Cambian la persona y el verbo al reportar.
 - **Z1.** No; dice que lo principal es disfrutar observando.. Matiza la pregunta con la palabra «surtout».
 - **Z2.** Pouvez-vous répéter, s’il vous plaît ?. Pide que repitan sin interrumpir de forma brusca.
 - **D1.** J’ai demandé si les sorties étaient payantes.. Tras un verbo en pasado va el imperfecto.
@@ -1604,7 +1606,7 @@ Respuesta: Selon lui, le logement est cher.
 
 **Consigna exacta:** Prepara y di un relato de un minuto como el personaje Elisa, a quien un recuerdo despertó el interés por la arquitectura, y responde dos preguntas de tu pareja.
 
-**Referencia para modelar y corregir:** Quand j’avais dix ans, j’habitais près d’un vieux pont. Je le regardais tous les jours. Un matin, des ouvriers sont arrivés et une architecte m’a montré ses dessins. À partir de ce jour-là, j’ai voulu comprendre les constructions.
+**Referencia para modelar y corregir:** Quand j’avais dix ans, j’habitais près d’un vieux pont. Je le regardais tous les jours. Un matin, des ouvriers sont arrivés et une architecte m’a montré ses dessins. À partir de ce jour-là, j’ai voulu comprendre les constructions. Le soir, je dessinais des ponts et des maisons dans un grand cahier. Quelques années plus tard, j’ai visité un chantier avec ma classe et j’ai posé beaucoup de questions. Aujourd’hui, je ne sais pas encore quelle école choisir, mais l’architecture m’attire toujours.
 
 **Lista de preparación docente:**
 - [ ] Preparar el insumo concreto sin datos personales ni material sin autorización.
@@ -1618,7 +1620,7 @@ Respuesta: Selon lui, le logement est cher.
 |---|---|
 | Aún no observable | No produce evidencia suficiente o responde sin relacionarla con la consigna. |
 | En desarrollo | Responde parcialmente y necesita apoyo para usar el criterio o la evidencia. |
-| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: Quand j’avais dix ans, j’habitais près d’un vieux pont. Je le regardais tous les jours. Un matin, des ouvriers sont arrivés et une architecte m’a montré ses dessins. À partir de ce jour-là, j’ai voulu comprendre les constructions. |
+| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: Quand j’avais dix ans, j’habitais près d’un vieux pont. Je le regardais tous les jours. Un matin, des ouvriers sont arrivés et une architecte m’a montré ses dessins. À partir de ce jour-là, j’ai voulu comprendre les constructions. Le soir, je dessinais des ponts et des maisons dans un grand cahier. Quelques années plus tard, j’ai visité un chantier avec ma classe et j’ai posé beaucoup de questions. Aujourd’hui, je ne sais pas encore quelle école choisir, mais l’architecture m’attire toujours. |
 | Profundizado | Justifica, contrasta o transfiere la decisión a una condición nueva. |
 
 | Distribución de 45 minutos | Acción imprescindible |
@@ -1676,7 +1678,7 @@ Variantes de inicio: «Je me souviens de mon premier professeur», «J’ai gard
 
 Gramática en contexto: «avais», «passais», «travaillait» sitúan; «est tombée», «a appelé», «j’ai tenu» cuentan hechos. «Est tombée» usa «être» y concuerda con «voisine». «Même si» concede sin cambiar de opinión.
 
-Cómo suena: «infirmier» es «an-fir-MYÉ», con a nasal; «secours» es «se-KUR» y la s no suena. Haz una pausa breve entre los cuatro pasos y grábate para medir el minuto.
+Cómo suena: «infirmier» es «en-fir-MYÉ», con una e nasal al comienzo; «secours» es «se-KUR» y la s no suena. Haz una pausa breve entre los cuatro pasos y grábate para medir el minuto.
 
 **Palabras importantes**
 
@@ -1776,7 +1778,7 @@ Respuesta: C’est ma professeure qui m’a aidé ; elle m’a prêté des livre
 - **E2.** B) J’ai gardé le souvenir de cet atelier.. Anuncia que viene un recuerdo del hablante.
 - **E3.** El passé composé.. Narra un suceso puntual del recuerdo.
 
-**Actividad abierta · ejemplo de respuesta.** Quand j’avais dix ans, j’habitais près d’un vieux pont. Je le regardais tous les jours. Un matin, des ouvriers sont arrivés et une architecte m’a montré ses dessins. À partir de ce jour-là, j’ai voulu comprendre les constructions.
+**Actividad abierta · ejemplo de respuesta.** Quand j’avais dix ans, j’habitais près d’un vieux pont. Je le regardais tous les jours. Un matin, des ouvriers sont arrivés et une architecte m’a montré ses dessins. À partir de ce jour-là, j’ai voulu comprendre les constructions. Le soir, je dessinais des ponts et des maisons dans un grand cahier. Quelques années plus tard, j’ai visité un chantier avec ma classe et j’ai posé beaucoup de questions. Aujourd’hui, je ne sais pas encore quelle école choisir, mais l’architecture m’attire toujours.
 
 **Criterios para evaluarla:** Dura cerca de un minuto.; Combina descripción y hechos.; Responde las dos preguntas con detalle..
 
@@ -1857,7 +1859,7 @@ Respuesta: C’est ma professeure qui m’a aidé ; elle m’a prêté des livre
 
 **Consigna exacta:** Que te lean otra vez el testimonio. Dibuja una línea de tiempo con cuatro etapas en francés y escribe la actitud en una frase.
 
-**Referencia para modelar y corregir:** Droit (un an) ; supermarché (six mois) ; apprentissage à l’atelier ; son propre atelier (quatre ans plus tard). Elle est positive et ne regrette rien de son parcours.
+**Referencia para modelar y corregir:** Droit (un an) ; supermarché (six mois) ; apprentissage à l’atelier ; son propre atelier (quatre ans plus tard). Elle est positive : elle ne regrette pas son année de droit.
 
 **Lista de preparación docente:**
 - [ ] Preparar el insumo concreto sin datos personales ni material sin autorización.
@@ -1871,7 +1873,7 @@ Respuesta: C’est ma professeure qui m’a aidé ; elle m’a prêté des livre
 |---|---|
 | Aún no observable | No produce evidencia suficiente o responde sin relacionarla con la consigna. |
 | En desarrollo | Responde parcialmente y necesita apoyo para usar el criterio o la evidencia. |
-| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: Droit (un an) ; supermarché (six mois) ; apprentissage à l’atelier ; son propre atelier (quatre ans plus tard). Elle est positive et ne regrette rien de son parcours. |
+| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: Droit (un an) ; supermarché (six mois) ; apprentissage à l’atelier ; son propre atelier (quatre ans plus tard). Elle est positive : elle ne regrette pas son année de droit. |
 | Profundizado | Justifica, contrasta o transfiere la decisión a una condición nueva. |
 
 | Distribución de 45 minutos | Acción imprescindible |
@@ -2025,7 +2027,7 @@ Respuesta: Orgullo, sin negar la dificultad.
 - **E2.** A) alivio o buena fortuna. Presenta como positivo el apoyo recibido.
 - **E3.** Échouer.. Aparece en el consejo final de Mireille.
 
-**Actividad abierta · ejemplo de respuesta.** Droit (un an) ; supermarché (six mois) ; apprentissage à l’atelier ; son propre atelier (quatre ans plus tard). Elle est positive et ne regrette rien de son parcours.
+**Actividad abierta · ejemplo de respuesta.** Droit (un an) ; supermarché (six mois) ; apprentissage à l’atelier ; son propre atelier (quatre ans plus tard). Elle est positive : elle ne regrette pas son année de droit.
 
 **Criterios para evaluarla:** Las etapas están en orden.; Los plazos coinciden con lo oído.; La actitud se justifica con una frase..
 

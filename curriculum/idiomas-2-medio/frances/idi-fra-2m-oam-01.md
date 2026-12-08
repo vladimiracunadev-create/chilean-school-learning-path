@@ -15,7 +15,7 @@
 
 **Explicación pedagógica.** El módulo enseña a aconsejar poniéndose en el lugar del otro y presentar a una persona con su oficio y su carácter en 8 clases. Gramática en contexto: Hipótesis con si + imperfecto + condicional; condicional presente para aconsejar (tu devrais, tu pourrais); adjetivos de carácter y su concordancia; posesivos. Pronunciación: Terminaciones del condicional (-rais, -rait y -raient suenan igual); la r antes de la terminación (je parlerais, je ferais). Cultura: En Francia, la SPA (Société protectrice des animaux) acoge animales abandonados y busca quién los adopte.
 
-**Antes de comenzar.** No se exige haber estudiado francés antes.
+**Antes de comenzar.** Retoma lo aprendido en el curso anterior de francés.
 
 **Vocabulario explícito:** Si j’étais toi, je me reposerais, À ta place, je lui parlerais, Tu pourrais demander de l’aide, Tu devrais adopter un chat, Pourquoi tu ne ferais pas du sport ?, Elle travaille à la radio, Je le trouve très sérieux, Pour ma part, je préfère attendre.
 

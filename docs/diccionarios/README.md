@@ -40,3 +40,4 @@ Diccionarios del [curso optativo de Francés](../idiomas/idioma-frances.md), con
 | 7.º básico | 396 + 103 | [Francés](7-basico/frances.md) |
 | 8.º básico | 495 + 97 | [Francés](8-basico/frances.md) |
 | 2.º medio | 528 + 96 | [Francés](2-medio/frances.md) |
+| 4.º medio | 675 + 138 | [Francés](4-medio/frances.md) |

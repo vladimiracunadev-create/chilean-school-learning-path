@@ -142,6 +142,8 @@ Justine : Ils ont publié une liste avec des erreurs, et mon nom n’y est pas !
 
 Justine : Demain matin, j’irai au bureau avec ma convocation. (Mañana en la mañana iré a la oficina con mi citación.)
 
+Justine : Je ne vais pas abandonner, ça, non ! (¡No me voy a rendir, eso sí que no!)
+
 Théo : Euh… je ne sais pas quoi dire. Ça me tourmente depuis hier. (Eh… no sé qué decir. Eso me atormenta desde ayer.)
 
 Théo : Je n’ai pas encore osé regarder les résultats. Rappelle-moi, s’il te plaît. (Todavía no me atreví a mirar los resultados. Llámame de vuelta, por favor.)
@@ -460,8 +462,8 @@ Respuesta: Probablemente tristeza; es una inferencia.
 
 **Errores frecuentes y cómo reconocerlos**
 
-- **Error:** Leer «il va me manquer» como «él me va a extrañar». **Por qué ocurre:** Se calca el orden del español de otra construcción. **Cómo corregirlo:** Es Margaux quien extrañará a su hermano.
-- **Error:** Pensar que el hermano es indiferente. **Por qué ocurre:** Se retiene que dice que no le importa. **Cómo corregirlo:** «Fait semblant» y que la siga muestran lo contrario.
+- **Error:** Leer «il va me manquer» como «él me va a extrañar». **Por qué ocurre:** Se toma «me» como quien recibe la acción de «extrañar». **Cómo corregirlo:** Es Margaux quien extrañará a su hermano.
+- **Error:** Pensar que el hermano es indiferente. **Por qué ocurre:** Se retiene la indiferencia que aparenta. **Cómo corregirlo:** «Fait semblant» y que la siga muestran lo contrario.
 
 **Ejercicios**
 
@@ -606,7 +608,7 @@ Respuesta: Probablemente tristeza; es una inferencia.
 
 **Consigna exacta:** Escribe en francés, en 80 a 100 palabras, lo que te contaron dos personajes: Sacha («J’ai perdu mes clés et je suis furieux») y Nour («Je passerai un entretien demain. Tu peux m’aider ?»).
 
-**Referencia para modelar y corregir:** Hier soir, Sacha et Nour m’ont appelé. Sacha m’a dit qu’il avait perdu ses clés et qu’il était furieux. Il a ajouté qu’il les chercherait encore. Nour m’a annoncé qu’elle passerait un entretien le lendemain. Elle m’a demandé si je pouvais l’aider. J’ai répondu que je viendrais chez elle ce soir, après les cours. J’étais désolé pour Sacha, mais très content pour Nour. J’espère que les deux problèmes seront bientôt réglés et que Nour sera moins nerveuse pendant son entretien de demain matin.
+**Referencia para modelar y corregir:** Hier soir, Sacha et Nour m’ont appelé. Sacha m’a dit qu’il avait perdu ses clés et qu’il était furieux. Il a ajouté qu’il les chercherait encore. Nour m’a annoncé qu’elle passerait un entretien le lendemain. Elle m’a demandé si je pouvais l’aider. J’ai répondu que je passerais chez elle le soir même, après les cours. J’étais désolé pour Sacha, mais très content pour Nour. J’espère que les deux problèmes seront bientôt réglés et que Nour ne sera pas trop nerveuse pendant son entretien d’aujourd’hui.
 
 **Lista de preparación docente:**
 - [ ] Preparar el insumo concreto sin datos personales ni material sin autorización.
@@ -620,7 +622,7 @@ Respuesta: Probablemente tristeza; es una inferencia.
 |---|---|
 | Aún no observable | No produce evidencia suficiente o responde sin relacionarla con la consigna. |
 | En desarrollo | Responde parcialmente y necesita apoyo para usar el criterio o la evidencia. |
-| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: Hier soir, Sacha et Nour m’ont appelé. Sacha m’a dit qu’il avait perdu ses clés et qu’il était furieux. Il a ajouté qu’il les chercherait encore. Nour m’a annoncé qu’elle passerait un entretien le lendemain. Elle m’a demandé si je pouvais l’aider. J’ai répondu que je viendrais chez elle ce soir, après les cours. J’étais désolé pour Sacha, mais très content pour Nour. J’espère que les deux problèmes seront bientôt réglés et que Nour sera moins nerveuse pendant son entretien de demain matin. |
+| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: Hier soir, Sacha et Nour m’ont appelé. Sacha m’a dit qu’il avait perdu ses clés et qu’il était furieux. Il a ajouté qu’il les chercherait encore. Nour m’a annoncé qu’elle passerait un entretien le lendemain. Elle m’a demandé si je pouvais l’aider. J’ai répondu que je passerais chez elle le soir même, après les cours. J’étais désolé pour Sacha, mais très content pour Nour. J’espère que les deux problèmes seront bientôt réglés et que Nour ne sera pas trop nerveuse pendant son entretien d’aujourd’hui. |
 | Profundizado | Justifica, contrasta o transfiere la decisión a una condición nueva. |
 
 | Distribución de 45 minutos | Acción imprescindible |
@@ -670,6 +672,8 @@ Gabin m’a dit qu’il commençait un travail le lundi suivant et qu’il étai
 
 Il m’a demandé si je pouvais l’aider à préparer ses questions. (Me preguntó si podía ayudarlo a preparar sus preguntas.)
 
+Je lui ai répondu que je passerais chez lui dimanche pour répéter avec lui. (Le respondí que pasaría por su casa el domingo para ensayar con él.)
+
 Awa m’a annoncé qu’elle avait reçu une réponse de l’école et qu’elle était folle de joie. (Awa me anunció que había recibido respuesta de la escuela y que estaba loca de alegría.)
 
 Elle a ajouté qu’elle fêterait la nouvelle le samedi. (Agregó que celebraría la noticia el sábado.)
@@ -716,7 +720,7 @@ Respuesta: Mia m’a demandé si je venais.
 **Errores frecuentes y cómo reconocerlos**
 
 - **Error:** Escribir «Il m’a demandé est-ce que j’avais peur». **Por qué ocurre:** Se conserva la forma de pregunta. **Cómo corregirlo:** En indirecto se usa «si» y orden de afirmación.
-- **Error:** Dejar «demain» al contar algo de la semana pasada. **Por qué ocurre:** Se copia la palabra original. **Cómo corregirlo:** Desde hoy corresponde «le lendemain».
+- **Error:** Dejar «demain» al contar algo de la semana pasada. **Por qué ocurre:** Se copia la palabra original. **Cómo corregirlo:** Contado hoy, ese día es «le lendemain».
 
 **Ejercicios**
 
@@ -780,7 +784,7 @@ Respuesta: Mia m’a demandé si je venais.
 - **E2.** Le lendemain.. Es la forma de «demain» en un relato pasado.
 - **E3.** Imperfecto.. El presente retrocede un paso en el relato.
 
-**Actividad abierta · ejemplo de respuesta.** Hier soir, Sacha et Nour m’ont appelé. Sacha m’a dit qu’il avait perdu ses clés et qu’il était furieux. Il a ajouté qu’il les chercherait encore. Nour m’a annoncé qu’elle passerait un entretien le lendemain. Elle m’a demandé si je pouvais l’aider. J’ai répondu que je viendrais chez elle ce soir, après les cours. J’étais désolé pour Sacha, mais très content pour Nour. J’espère que les deux problèmes seront bientôt réglés et que Nour sera moins nerveuse pendant son entretien de demain matin.
+**Actividad abierta · ejemplo de respuesta.** Hier soir, Sacha et Nour m’ont appelé. Sacha m’a dit qu’il avait perdu ses clés et qu’il était furieux. Il a ajouté qu’il les chercherait encore. Nour m’a annoncé qu’elle passerait un entretien le lendemain. Elle m’a demandé si je pouvais l’aider. J’ai répondu que je passerais chez elle le soir même, après les cours. J’étais désolé pour Sacha, mais très content pour Nour. J’espère que les deux problèmes seront bientôt réglés et que Nour ne sera pas trop nerveuse pendant son entretien d’aujourd’hui.
 
 **Criterios para evaluarla:** Usa al menos cuatro frases indirectas.; Los tiempos retroceden correctamente.; Incluye una pregunta indirecta con «si».; Tiene entre 80 y 100 palabras..
 
@@ -1672,6 +1676,8 @@ Elle m’a aussi demandé si je voulais être sur la liste d’attente. (Tambié
 
 Je suis très déçue, car je préparais ce voyage depuis des mois. (Estoy muy decepcionada, pues preparaba este viaje desde hacía meses.)
 
+J’avais même commencé à apprendre des phrases utiles. (Incluso había empezado a aprender frases útiles.)
+
 Sur le moment, j’ai même perdu tout espoir. (En el momento incluso perdí toda esperanza.)
 
 Certes, je peux recommencer l’année prochaine, mais cela me paraît loin. (Es cierto que puedo volver a intentarlo el próximo año, pero me parece lejano.)
@@ -1692,7 +1698,7 @@ Registro: «Chère Tatie» y «Je t’embrasse» son afectuosos. A una instituci
 
 Cómo suena: «déçue» es «de-SÜ»; «attente», «a-TANT»; «embrasse», «an-BRAS». Relee en voz alta para comprobar que las frases no sean demasiado largas.
 
-Cultura: en francés, como en español, un asunto breve y claro ayuda a quien recibe el correo; «Objet» es la palabra que lo encabeza.
+Cultura: «Tatie» es una manera cariñosa de decir «tante» (tía) en familia; «Objet» es la palabra que encabeza el asunto de un correo.
 
 **Palabras importantes**
 

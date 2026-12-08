@@ -15,7 +15,7 @@
 
 **Explicación pedagógica.** El módulo enseña a presentar, describir y caracterizar a una persona o un personaje, con sus gustos y lo que hace en 8 clases. Gramática en contexto: C’est un / une + nombre frente a il / elle est + adjetivo; posesivos (son, sa, ses); comparativo (plus, moins, aussi… que) y superlativo (le plus, le meilleur); avoir l’air. Pronunciación: Enlace en c’est un (la t suena); oposición [ø] / [œ] en chanteuse y chanteur; ritmo de las frases de presentación. Cultura: En Francia, cada 21 de junio se celebra la Fête de la musique, con conciertos en calles y plazas.
 
-**Antes de comenzar.** No se exige haber estudiado francés antes.
+**Antes de comenzar.** Retoma lo aprendido en el curso anterior de francés.
 
 **Vocabulario explícito:** C’est une chanteuse très connue, Voilà mon acteur préféré, Il a l’air sympathique, Elle est plus drôle que son frère, C’est le meilleur du groupe, Il fait de la danse, Son métier, c’est journaliste, Elle déteste être en retard.
 

@@ -15,7 +15,7 @@
 
 **Explicación pedagógica.** El módulo enseña a identificar el origen de un documento y comentar datos y porcentajes atribuyéndolos a su fuente en 8 clases. Gramática en contexto: Voz pasiva (a été écrit par, est publié); adjetivos y pronombres demostrativos (ce, cette, celui-ci, celle-là); puesta en relieve (ce qui… c’est, c’est… qui); fracciones y porcentajes. Pronunciación: Lectura de cifras: pour cent, un sur trois; en six y dix la consonante final suena cuando el número va solo. Cultura: En Francia, el INSEE es el instituto nacional encargado de producir y difundir las estadísticas oficiales.
 
-**Antes de comenzar.** No se exige haber estudiado francés antes.
+**Antes de comenzar.** Retoma lo aprendido en el curso anterior de francés.
 
 **Vocabulario explícito:** Ce document est extrait d’un magazine, L’article a été écrit par une journaliste, Selon cette enquête, les jeunes dorment peu, Ces chiffres montrent que la tendance change, Un élève sur trois vient à pied, Ce qui frappe, c’est la différence, La moitié des personnes interrogées répond oui, Celui-ci est plus récent que celui-là.
 
@@ -411,7 +411,7 @@ Gramática en contexto: «Elle a été réalisée» es voz pasiva y concuerda co
 
 Cómo suena: «pour cent» es «pur SAN», con vocal nasal y sin t. En «un sur dix» la x final suena como s: «dis»; en «six», sola, también: «sis». Antes de un nombre que empieza con consonante esa consonante calla: «dix nuits» es «di nüi».
 
-Cultura: en los países francófonos los porcentajes se escriben con un espacio antes del signo, como en «45 %», y los decimales llevan coma.
+Cultura: en Francia los porcentajes se escriben con un espacio antes del signo, como en «45 %», y los decimales llevan coma: «4,5 %».
 
 **Palabras importantes**
 
@@ -670,7 +670,7 @@ Gramática en contexto: «a été publié» y «a été rempli» son pasivas. En
 
 Cómo suena: «soixante-deux» es «sua-sant-DÖ»; «un tiers», «ön TIER». En «six cents» la x calla: «si san». Marca con palmas las sílabas de «actualité»: «ak-tü-a-li-TE».
 
-Cultura: en el espacio francófono existen radios públicas muy escuchadas, como France Inter en Francia o la RTS en la Suiza de habla francesa.
+Cultura: en el espacio francófono existen radios públicas muy escuchadas, como France Inter en Francia o las emisoras de la RTS en la Suiza de habla francesa.
 
 **Palabras importantes**
 
@@ -1215,7 +1215,7 @@ Respuesta: De l’enquête du conseil des élèves, en avril, auprès de trois c
 *Recuperación*
 
 - **R1.** ¿Quién realizó la encuesta de transporte del liceo Victor-Aubin?
-- **R2.** ¿Qué medio arriva en tête en el gráfico? A) le vélo B) la marche C) le bus
+- **R2.** En el gráfico del liceo Victor-Aubin, ¿qué forma de llegar «arrive en tête»? A) le vélo B) la marche C) le bus
 - **R3.** ¿Cuántos alumnos representan el 10 % que llega en auto?
 
 *Comprensión*
@@ -1233,7 +1233,7 @@ Respuesta: De l’enquête du conseil des élèves, en avril, auprès de trois c
 *Razonamiento y análisis*
 
 - **Z1.** Concede y contrasta: completa «Certes, la voiture est rare, ______ elle existe.»
-- **Z2.** Cambia a «à pied» o «en»: «Je viens ______ bus.»
+- **Z2.** Completa con la preposición, como en el gráfico del transporte: «Je viens ______ bus.»
 
 *Desafío*
 
@@ -1264,7 +1264,7 @@ Respuesta: De l’enquête du conseil des élèves, en avril, auprès de trois c
 - **A2.** Porque la encuesta solo estudió su liceo.. Una muestra de un liceo no representa a la ciudad.
 - **A3.** C) d’après. Introduce la fuente de la misma manera.
 - **Z1.** mais. La concesión pide después un conector de oposición.
-- **Z2.** en. Los vehículos en que se sube llevan esta preposición.
+- **Z2.** en. Con los vehículos en que se viaja dentro se usa esta preposición.
 - **D1.** Verdadero: 40 % + 17 % = 57 %.. La suma de ambos supera el cincuenta por ciento.
 - **D2.** D’après notre enquête, quarante pour cent des élèves interrogés utilisent le bus.. El registro formal evita opiniones y nombra la muestra.
 - **S1.** Quarante pour cent viennent en bus : nous demandons plus de bus le matin. (Vale pedir ciclovías o veredas con su cifra.). La petición debe corresponder a la cifra elegida.
@@ -1395,7 +1395,7 @@ Anaïs : Il paraît que le club ferme en août. (Dicen que el club cierra en ago
 
 Bastien : Qui t’a dit ça ? (¿Quién te dijo eso?)
 
-Anaïs : Une fille de mon cours. Elle l’a entendu dans le bus. (Una niña de mi curso. Lo oyó en el bus.)
+Anaïs : Une fille de mon cours. Elle l’a entendu dans le bus. (Una compañera de mi curso. Lo oyó en el bus.)
 
 Bastien : Moi, j’ai lu le compte rendu du conseil municipal, publié lundi sur le site de la mairie. (Yo leí el acta del concejo municipal, publicada el lunes en el sitio de la municipalidad.)
 
@@ -1413,13 +1413,15 @@ Chloé : On peut demander à la directrice du club. C’est elle qui connaît le
 
 Bastien : Bonne idée. En attendant, ne partagez pas la vidéo. (Buena idea. Mientras tanto, no compartan el video.)
 
+Anaïs : D’accord, j’attends sa réponse avant d’en parler aux autres. (De acuerdo, espero su respuesta antes de comentarlo con los demás.)
+
 Después de escuchar, clasifica cada fuente con tres preguntas: «Qui ?», «Quand ?», «Peut-on vérifier ?» (¿se puede verificar?).
 
 Gramática en contexto: «Il paraît que» presenta algo que no se asegura. «Elle a été faite par qui ?» es una pasiva en pregunta oral; «faite» concuerda con «vidéo». «C’est elle qui connaît» destaca a la persona competente. Los futuros «sera fermé» y «continuera» anuncian lo que está decidido según el acta.
 
 Cómo suena: «il paraît que» es «il pa-RE kə»; «compte rendu», «kont ran-DÜ», sin pronunciar la p de «compte»; «mairie», «me-RI».
 
-Cultura: en Francia y en Bélgica francófona el órgano que decide en una comuna se reúne en un concejo, y sus actas suelen ser consultables por los vecinos.
+Cultura: en Francia cada comuna tiene un «conseil municipal» y en la Bélgica francófona un «conseil communal»; los vecinos pueden informarse de lo que allí se decide.
 
 **Palabras importantes**
 
@@ -1666,7 +1668,7 @@ Plan: 1) fuente; 2) dato principal; 3) otros datos; 4) lo que llama la atención
 
 Gramática en contexto: «montrer que» y «conclure que» van seguidos de una oración. El condicional «serait» suaviza la propuesta. «La moitié des élèves pense» concuerda en singular con «la moitié»; el plural también se acepta en francés cuando se piensa en los alumnos.
 
-Cómo suena: «études supérieures» enlaza la s: «e-TÜD sü-pe-RIÖR»; «envisage», «an-vi-ZAZH»; «vingt pour cent», «ven pur SAN».
+Cómo suena: en «études supérieures» no hay enlace y la s de «études» calla, porque la palabra siguiente empieza con consonante: «e-TÜD sü-pe-RIÖR»; «envisage», «an-vi-ZAZH»; «vingt pour cent», «ven pur SAN».
 
 Cultura: en el mundo francófono las salidas tras la enseñanza secundaria son diversas; en Suiza, por ejemplo, el aprendizaje en empresa es una vía muy extendida.
 
@@ -1755,7 +1757,7 @@ Respuesta: No: la tabla no mide si les gusta trabajar.
 - **R3.** A) travailler tout de suite. Solo esa opción alcanza el diez por ciento.
 - **C1.** La formación profesional y «no sé todavía», con 20 %.. Dos filas de la tabla repiten la cifra.
 - **C2.** A) intenciones. La encuesta pregunta qué piensan hacer después.
-- **C3.** montrent. El sujeto plural pide la terminación -ent.
+- **C3.** montrent (también «indiquent»). El sujeto plural pide la terminación -ent.
 - **A1.** ce que. Se necesita el relativo que significa «lo que».
 - **A2.** C) Il existe plusieurs chemins.. Las respuestas se reparten en distintas opciones.
 - **A3.** Un sur cinq.. Veinte de cada cien equivale a uno de cinco.

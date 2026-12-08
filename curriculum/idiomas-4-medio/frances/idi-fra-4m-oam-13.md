@@ -593,7 +593,7 @@ Respuesta: Estará de viaje.
 **Consigna exacta:** Escribe una invitación formal de 50 a 80 palabras a una muestra de cocina y la negativa de 40 a 70 palabras del señor Roux.
 
 **Referencia para modelar y corregir:** Monsieur, les élèves de l’atelier de cuisine ont le plaisir de vous inviter à leur dégustation, le mardi 8 décembre à 13 heures, dans la salle 4. Les élèves présenteront trois plats préparés avec des légumes de saison. Ce serait un plaisir de compter sur vous. Nous vous remercions de confirmer votre présence avant vendredi. Bien cordialement, l’atelier.
-Chers élèves, je vous remercie de votre invitation. Malheureusement, je ne pourrai pas y assister, car j’ai une réunion à cette heure-là. J’aurais aimé goûter vos plats. Je vous souhaite une belle dégustation. Bien cordialement, M. Roux
+Chers élèves, je vous remercie de votre invitation. Malheureusement, je ne pourrai pas y assister, car j’ai une réunion à cette heure-là. J’aurais beaucoup aimé goûter tous vos plats. Je vous souhaite une belle dégustation. Bien cordialement, M. Roux
 
 **Lista de preparación docente:**
 - [ ] Preparar el insumo concreto sin datos personales ni material sin autorización.
@@ -608,7 +608,7 @@ Chers élèves, je vous remercie de votre invitation. Malheureusement, je ne pou
 | Aún no observable | No produce evidencia suficiente o responde sin relacionarla con la consigna. |
 | En desarrollo | Responde parcialmente y necesita apoyo para usar el criterio o la evidencia. |
 | Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: Monsieur, les élèves de l’atelier de cuisine ont le plaisir de vous inviter à leur dégustation, le mardi 8 décembre à 13 heures, dans la salle 4. Les élèves présenteront trois plats préparés avec des légumes de saison. Ce serait un plaisir de compter sur vous. Nous vous remercions de confirmer votre présence avant vendredi. Bien cordialement, l’atelier.
-Chers élèves, je vous remercie de votre invitation. Malheureusement, je ne pourrai pas y assister, car j’ai une réunion à cette heure-là. J’aurais aimé goûter vos plats. Je vous souhaite une belle dégustation. Bien cordialement, M. Roux |
+Chers élèves, je vous remercie de votre invitation. Malheureusement, je ne pourrai pas y assister, car j’ai une réunion à cette heure-là. J’aurais beaucoup aimé goûter tous vos plats. Je vous souhaite une belle dégustation. Bien cordialement, M. Roux |
 | Profundizado | Justifica, contrasta o transfiere la decisión a una condición nueva. |
 
 | Distribución de 45 minutos | Acción imprescindible |
@@ -664,7 +664,7 @@ Plan para escribir: invitación en cinco datos; negativa en cuatro movimientos. 
 
 Gramática en contexto: «y» en «y assister» reemplaza «à l’exposition». «Veuillez agréer» es una fórmula fija. «J’aurais aimé» es condicional pasado de cortesía; apréndelo como bloque. «Nous ne pouvons malheureusement pas venir» sirve para un grupo.
 
-Cómo suena: «invitation» es «an-vi-ta-SYON»; «veuillez» es «vö-YÉ»; «assister» es «a-sis-TÉ». Lee ambos textos y comprueba que el tono sea amable.
+Cómo suena: «invitation» es «en-vi-ta-SYON»; «veuillez» es «vö-YÉ»; «assister» es «a-sis-TÉ». Lee ambos textos y comprueba que el tono sea amable.
 
 En francés «assister à» significa asistir como público; no significa ayudar.
 
@@ -767,7 +767,7 @@ Respuesta: Merci, mais je ne pourrai malheureusement pas venir, car je travaille
 - **E3.** Malheureusement.. Muestra que se lamenta no asistir.
 
 **Actividad abierta · ejemplo de respuesta.** Monsieur, les élèves de l’atelier de cuisine ont le plaisir de vous inviter à leur dégustation, le mardi 8 décembre à 13 heures, dans la salle 4. Les élèves présenteront trois plats préparés avec des légumes de saison. Ce serait un plaisir de compter sur vous. Nous vous remercions de confirmer votre présence avant vendredi. Bien cordialement, l’atelier.
-Chers élèves, je vous remercie de votre invitation. Malheureusement, je ne pourrai pas y assister, car j’ai une réunion à cette heure-là. J’aurais aimé goûter vos plats. Je vous souhaite une belle dégustation. Bien cordialement, M. Roux
+Chers élèves, je vous remercie de votre invitation. Malheureusement, je ne pourrai pas y assister, car j’ai une réunion à cette heure-là. J’aurais beaucoup aimé goûter tous vos plats. Je vous souhaite une belle dégustation. Bien cordialement, M. Roux
 
 **Criterios para evaluarla:** La invitación tiene los cinco datos.; La negativa tiene cuatro movimientos.; Ambas mantienen el registro formal..
 
@@ -848,7 +848,7 @@ Chers élèves, je vous remercie de votre invitation. Malheureusement, je ne pou
 
 **Consigna exacta:** Escribe un afiche de 80 a 110 palabras contra falsas becas: título, dos señales, dos prohibiciones, dos consejos.
 
-**Referencia para modelar y corregir:** FAUSSES BOURSES : SOYEZ VIGILANTS ! Un message promet une bourse sans dossier ? Méfiez-vous. On vous demande de payer des frais en urgence ? C’est un signal d’alerte. Ne cliquez pas sur les liens inconnus. Ne donnez jamais votre mot de passe. Vérifiez l’offre sur le site officiel de l’établissement. Vous devriez aussi parler avec un professeur ou un adulte de confiance. En cas de doute, ne répondez pas et conservez le message pour le montrer à quelqu’un qui peut vous aider.
+**Referencia para modelar y corregir:** FAUSSES BOURSES : SOYEZ VIGILANTS ! Un message promet une bourse sans dossier ? Méfiez-vous. On vous demande de payer des frais en urgence ? C’est un signal d’alerte. Ne cliquez pas sur les liens inconnus du message. Ne donnez jamais votre mot de passe. Vérifiez l’offre sur le site officiel de l’établissement. Vous devriez aussi parler avec un professeur ou un adulte de confiance. En cas de doute, ne répondez pas et conservez le message pour le montrer à quelqu’un qui peut vous aider.
 
 **Lista de preparación docente:**
 - [ ] Preparar el insumo concreto sin datos personales ni material sin autorización.
@@ -862,7 +862,7 @@ Chers élèves, je vous remercie de votre invitation. Malheureusement, je ne pou
 |---|---|
 | Aún no observable | No produce evidencia suficiente o responde sin relacionarla con la consigna. |
 | En desarrollo | Responde parcialmente y necesita apoyo para usar el criterio o la evidencia. |
-| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: FAUSSES BOURSES : SOYEZ VIGILANTS ! Un message promet une bourse sans dossier ? Méfiez-vous. On vous demande de payer des frais en urgence ? C’est un signal d’alerte. Ne cliquez pas sur les liens inconnus. Ne donnez jamais votre mot de passe. Vérifiez l’offre sur le site officiel de l’établissement. Vous devriez aussi parler avec un professeur ou un adulte de confiance. En cas de doute, ne répondez pas et conservez le message pour le montrer à quelqu’un qui peut vous aider. |
+| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: FAUSSES BOURSES : SOYEZ VIGILANTS ! Un message promet une bourse sans dossier ? Méfiez-vous. On vous demande de payer des frais en urgence ? C’est un signal d’alerte. Ne cliquez pas sur les liens inconnus du message. Ne donnez jamais votre mot de passe. Vérifiez l’offre sur le site officiel de l’établissement. Vous devriez aussi parler avec un professeur ou un adulte de confiance. En cas de doute, ne répondez pas et conservez le message pour le montrer à quelqu’un qui peut vous aider. |
 | Profundizado | Justifica, contrasta o transfiere la decisión a una condición nueva. |
 
 | Distribución de 45 minutos | Acción imprescindible |
@@ -972,7 +972,7 @@ Respuesta: Tu devrais changer ton mot de passe.
 
 - **A1.** Convierte «Clique sur le lien» en una prohibición para tu amiga.
 - **A2.** Completa: «Ne ___ donne pas ton mot de passe» (a esas personas).
-- **A3.** ¿Qué haría quien escribe en lugar de la amiga?
+- **A3.** Si estuviera en el lugar de la amiga, ¿qué haría quien escribe?
 
 *Razonamiento y análisis*
 
@@ -1016,7 +1016,7 @@ Respuesta: Tu devrais changer ton mot de passe.
 - **E2.** B) antes del verbo. Así ocurre en el imperativo negativo.
 - **E3.** Fais gaffe.. Aparece en la versión para una amiga.
 
-**Actividad abierta · ejemplo de respuesta.** FAUSSES BOURSES : SOYEZ VIGILANTS ! Un message promet une bourse sans dossier ? Méfiez-vous. On vous demande de payer des frais en urgence ? C’est un signal d’alerte. Ne cliquez pas sur les liens inconnus. Ne donnez jamais votre mot de passe. Vérifiez l’offre sur le site officiel de l’établissement. Vous devriez aussi parler avec un professeur ou un adulte de confiance. En cas de doute, ne répondez pas et conservez le message pour le montrer à quelqu’un qui peut vous aider.
+**Actividad abierta · ejemplo de respuesta.** FAUSSES BOURSES : SOYEZ VIGILANTS ! Un message promet une bourse sans dossier ? Méfiez-vous. On vous demande de payer des frais en urgence ? C’est un signal d’alerte. Ne cliquez pas sur les liens inconnus du message. Ne donnez jamais votre mot de passe. Vérifiez l’offre sur le site officiel de l’établissement. Vous devriez aussi parler avec un professeur ou un adulte de confiance. En cas de doute, ne répondez pas et conservez le message pour le montrer à quelqu’un qui peut vous aider.
 
 **Criterios para evaluarla:** Nombra señales reconocibles.; Usa imperativo negativo correcto.; Incluye un consejo en condicional..
 
@@ -1412,7 +1412,7 @@ Oui, t’as pas le droit d’en écouter quand tu bosses. (Sí, no puedes escuch
 
 Gramática en contexto: «permettre de» + infinitivo autoriza; «empêcher de» + infinitivo impide; «avoir le droit de» indica permiso. En el habla familiar cae «ne»: «t’as pas le droit». «Bosser» es «trabajar», familiar.
 
-Cómo suena: «règlement» es «re-gle-MAN»; «interdit» es «an-ter-DI», sin t final; «droit» es «DRUA». Al escuchar, distingue «pouvez» de «devez»: cambia la primera consonante.
+Cómo suena: «règlement» es «re-gle-MAN»; «interdit» es «en-ter-DI», sin t final; «droit» es «DRUA». Al escuchar, distingue «pouvez» («pu-VÉ») de «devez» («dö-VÉ»): cambian la primera consonante y la primera vocal.
 
 Estrategia posterior: revisa si algún permiso tiene condición, como una autorización o un horario.
 
@@ -1754,7 +1754,7 @@ Respuesta: Tu devrais demander l’horaire.
 - **Z2.** Porque es muy familiar para un correo de contexto laboral.. El tono debe ser cercano pero cuidado.
 - **D1.** Tu peux compter sur moi.. Expresa que Rocío estará disponible para ayudarlo después.
 - **D2.** même quand tu es occupée. El adjetivo debe concordar en género femenino.
-- **S1.** Elle lui conseille de ne pas dire les numéros de chambre à voix haute et de ne pas promettre trop.. Reporta las advertencias en estilo indirecto a otra persona.
+- **S1.** Elle lui conseille de ne pas dire les numéros de chambre à voix haute et de ne pas promettre ce qu’il ne peut pas décider.. Reporta las advertencias en estilo indirecto a otra persona.
 - **E1.** Antes de la hora prevista.. Es parte del primer consejo de Rocío.
 - **E2.** B) Attention : ne donne jamais.... Señala un riesgo antes de la prohibición.
 - **E3.** Tu.. Son compañeros de formación con confianza.
@@ -1838,7 +1838,7 @@ Respuesta: Tu devrais demander l’horaire.
 
 **Recurso listo para usar:** Cuaderno y lápiz. No necesitas internet ni audio.
 
-**Consigna exacta:** Clasifica en francés los mensajes en «avertit» o «veut convaincre», con una pista citada por cada uno, y escribe tu respuesta a Lola en dos frases.
+**Consigna exacta:** Clasifica en francés los mensajes 2 a 7 en «avertit» o «veut convaincre», con una pista citada por cada uno, y escribe tu respuesta a Lola en dos frases.
 
 **Referencia para modelar y corregir:** 2 veut convaincre : « Envoie 40 euros ». 3 avertit : « je n’ai jamais eu de réponse ». 4 avertit : « Vérifiez ». 5 veut convaincre : « aujourd’hui ». 6 avertit : « je n’enverrais rien ». 7 veut convaincre : « Dernière chance ». Lola, ne paie pas. Montre le message à un adulte.
 
@@ -1960,8 +1960,8 @@ Respuesta: La invitación a verificar antes de comprometerse.
 
 *Aplicación*
 
-- **A1.** Anota los números de los mensajes que advierten.
-- **A2.** Anota los mensajes que intentan convencer de aceptar.
+- **A1.** Entre los mensajes 2 a 7, anota los números de los que advierten.
+- **A2.** Entre los mensajes 2 a 7, anota los que intentan convencer de aceptar.
 - **A3.** ¿Qué señal de presión usa el mensaje 7? A) un cierre esta misma noche B) un contrato escrito C) una dirección verificada
 
 *Razonamiento y análisis*
@@ -1984,7 +1984,7 @@ Respuesta: La invitación a verificar antes de comprometerse.
 - **E2.** Una señal de engaño en el foro es A) pedir un contrato escrito B) pedir dinero para reservar un cupo
 - **E3.** ¿Qué verbo francés significa contratar?
 
-**Actividad abierta.** Clasifica en francés los mensajes en «avertit» o «veut convaincre», con una pista citada por cada uno, y escribe tu respuesta a Lola en dos frases.
+**Actividad abierta.** Clasifica en francés los mensajes 2 a 7 en «avertit» o «veut convaincre», con una pista citada por cada uno, y escribe tu respuesta a Lola en dos frases.
 
 **Solucionario razonado**
 

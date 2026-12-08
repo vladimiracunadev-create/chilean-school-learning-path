@@ -13,7 +13,7 @@
 > y no quedan cubiertos por la licencia CC BY-NC-SA 4.0 del proyecto.
 > Es un programa de 2002, anterior a las Bases Curriculares actuales: fue aprobado para aplicarse desde 2003 en los establecimientos que lo eligieran (marco de los Decretos 240 de 1999 y 220 de 1998). El proyecto no comprobó que siga vigente. **Material sin revisión humana.** Consulta [LICENSING.md](../../../LICENSING.md).
 
-**Explicación pedagógica.** El módulo enseña a formular hipótesis en presente, futuro y pasado, y poner condiciones al proponer en 8 clases. Gramática en contexto: Si + presente + futuro; si + imperfecto + condicional; si + plus-que-parfait + condicional pasado; au cas où + condicional; pourvu que y s’attendre à ce que + subjuntivo. Pronunciación: Oposición entre je partirai [e] y je partirais [ɛ]; enlace en si j’avais eu. Cultura: Julio Verne imaginó en sus novelas viajes submarinos y a la Luna mucho antes de que fueran posibles.
+**Explicación pedagógica.** El módulo enseña a formular hipótesis en presente, futuro y pasado, y poner condiciones al proponer en 8 clases. Gramática en contexto: Si + presente + futuro; si + imperfecto + condicional; si + plus-que-parfait + condicional pasado; au cas où + condicional; pourvu que y s’attendre à ce que + subjuntivo. Pronunciación: Oposición entre je partirai [e] y je partirais [ɛ]; enlace en si j’avais eu. Cultura: Julio Verne imaginó en sus novelas un viaje a la Luna un siglo antes de que ocurriera.
 
 **Antes de comenzar.** Retoma las expresiones de los módulos anteriores (aprendizaje en espiral).
 
@@ -158,7 +158,7 @@ En résumé, ne choisissez pas un chemin seulement parce qu’une prédiction le
 
 Gramática en contexto: «il est probable que» va con indicativo (aquí, futuro: «utiliseront»); «il se peut que» y «je doute que» piden subjuntivo: «apparaissent», «deviennent». Con «si» de condición se usa presente y después futuro: «si vous apprenez, vous pourrez»; nunca futuro justo tras ese «si».
 
-Cómo suena: «probable» es «pro-BABL», con la e final muda. «Peut-être» es «pö-TETR». En «il se peut» la t no suena: «il sö PÖ». Julio Verne imaginó en sus novelas viajes submarinos y a la Luna mucho antes de que fueran posibles: eran hipótesis narradas, no promesas.
+Cómo suena: «probable» es «pro-BABL», con la e final muda. «Peut-être» es «pö-TETR». En «il se peut» la t no suena: «il sö PÖ». Julio Verne imaginó en sus novelas un viaje a la Luna un siglo antes de que ocurriera: eran hipótesis narradas, no promesas.
 
 **Palabras importantes**
 
@@ -212,7 +212,7 @@ Respuesta: Probable.
 
 *Aplicación*
 
-- **A1.** ¿Cuál de estas ideas pone en duda la autora de la columna? A) la necesidad de cuidadores B) los viajes a la Luna como empleo corriente C) la utilidad de aprender
+- **A1.** ¿Cuál de estas ideas pone en duda la columna «Cap sur demain»? A) los viajes a la Luna como empleo corriente B) la necesidad de cuidadores C) la utilidad de aprender
 - **A2.** Clasifica «Peut-être que certains cours auront lieu à distance» y señala la palabra que lo muestra.
 - **A3.** Completa según la columna: «Si vous apprenez à apprendre, vous ______ changer de voie.»
 
@@ -246,16 +246,16 @@ Respuesta: Probable.
 - **C1.** A) probable. Comienza con la fórmula «il est probable que».
 - **C2.** No desaparecerán, pero su trabajo cambiará: asesorarán más.. La frase combina «sans doute pas» con un cambio.
 - **C3.** réparateur de robots agricoles. Aparece como ejemplo después de «il se peut que».
-- **A1.** B) los viajes a la Luna como empleo corriente. Es la única introducida por «je doute que».
+- **A1.** A) los viajes a la Luna como empleo corriente. Es la única introducida por «je doute que».
 - **A2.** Dudoso o posible; «peut-être».. Ese adverbio no compromete a quien escribe.
 - **A3.** pourrez. La consecuencia de la condición va en futuro.
 - **Z1.** Porque «il se peut que» pide subjuntivo.. La fórmula de posibilidad rige ese modo verbal.
 - **Z2.** Es falso: «Les comptables ne disparaîtront sans doute pas».. La negación aparece junto a la fórmula de probabilidad.
 - **D1.** Cuidadores, asistentes digitales, viajes a la Luna.. Las fórmulas pasan de certeza a probabilidad y a duda.
-- **D2.** No: dice que un oficio aprendido en el taller, la universidad o el trabajo seguirá siendo útil si evoluciona.. La última frase admite varios caminos de formación.
+- **D2.** No: dice que un oficio aprendido en el taller, la universidad o el trabajo seguirá siendo útil si evoluciona.. La columna nombra varios lugares donde formarse.
 - **S1.** Dans une enquête imaginaire, six entreprises sur dix recruteront des techniciens de l’énergie ; ce n’est pas un chiffre réel.. Reformular exige atribuir la cifra y avisar que es inventada.
 - **E1.** B) duda. El verbo significa dudar de algo.
-- **E2.** Il est probable qu’il acceptera.. La fórmula de probabilidad admite el futuro.
+- **E2.** Il est probable qu’il acceptera. (también «qu’il accepte», presente de indicativo). La fórmula de probabilidad admite el futuro.
 - **E3.** Seguro.. El adjetivo no deja lugar a dudas.
 
 **Actividad abierta · ejemplo de respuesta.** sûr : la population vieillira. probable : les bureaux utiliseront des assistants. douteux : de nouveaux métiers apparaîtront peut-être. Moi : il est probable qu’on formera plus de réparateurs.
@@ -650,7 +650,7 @@ Si elle pouvait, elle viendrait à l’entretien. (Si pudiera, vendría a la ent
 
 Si elle avait pu, elle serait venue à l’entretien. (Si hubiera podido, habría venido a la entrevista.)
 
-Cómo construir: el imparfait sale del «nous» del presente (nous av-ons → j’avais). El conditionnel usa la raíz del futuro y las terminaciones del imparfait: je préparer-ais, elle viendr-ait. El plus-que-parfait es «avais/étais» + participio; el conditionnel passé, «aurais/serais» + participio.
+Cómo construir: el imparfait sale del «nous» del presente (nous av-ons → j’avais; excepción: être → j’étais). El conditionnel usa la raíz del futuro y las terminaciones del imparfait: je préparer-ais, elle viendr-ait. El plus-que-parfait es «avais/étais» + participio; el conditionnel passé, «aurais/serais» + participio.
 
 Con «être» el participio concuerda: «elle serait venue». Delante de «il» y «ils», «si» se apostrofa: «s’il», «s’ils»; con «elle» no: «si elle».
 
@@ -930,7 +930,7 @@ Problema: Te preguntan: «Et si vous ne trouviez pas de travail ?»
 1. Mantén el conditionnel.
 2. Ofrece una solución.
 
-Respuesta: Je chercherais à l’université ou je dépenserais moins.
+Respuesta: Je chercherais un petit travail à l’université ou je dépenserais moins.
 
 **Errores frecuentes y cómo reconocerlos**
 
@@ -1157,12 +1157,12 @@ Cómo suena: «pourvu que» es «pur-VÜ kö»; para la ü di «i» y redondea l
 
 *Ejemplo 1. Poner una exigencia*
 
-Problema: Une «Tu peux fumer dehors» y «tu fermes la porte» con «pourvu que».
+Problema: Une «Tu peux étudier dehors» y «tu fermes la porte» con «pourvu que».
 
 1. Escribe la autorización primero.
 2. El segundo verbo va en subjuntivo; en -er se ve igual.
 
-Respuesta: Tu peux fumer dehors, pourvu que tu fermes la porte.
+Respuesta: Tu peux étudier dehors, pourvu que tu fermes la porte.
 
 *Ejemplo 2. Prever un imprevisto*
 
@@ -1321,7 +1321,7 @@ Respuesta: Au cas où le chauffage tomberait en panne, nous appellerions le prop
 
 **Consigna exacta:** Escucha otra vez y completa una tabla caso → acción con cinco filas. Luego indica en español cuál condición depende del grupo.
 
-**Referencia para modelar y corregir:** train à l’heure → Lyon à dix heures ; grève → car ; pluie → musée d’abord ; quelqu’un se perd → gare ; tous à sept heures → restaurant. Depende del grupo: llegar a las siete.
+**Referencia para modelar y corregir:** train à l’heure → Lyon à dix heures ; grève → car ; pluie → musée d’abord ; quelqu’un se perd → gare ; tous à dix-neuf heures → restaurant. Depende del grupo: estar todos a las 19 h.
 
 **Lista de preparación docente:**
 - [ ] Preparar el insumo concreto sin datos personales ni material sin autorización.
@@ -1335,7 +1335,7 @@ Respuesta: Au cas où le chauffage tomberait en panne, nous appellerions le prop
 |---|---|
 | Aún no observable | No produce evidencia suficiente o responde sin relacionarla con la consigna. |
 | En desarrollo | Responde parcialmente y necesita apoyo para usar el criterio o la evidencia. |
-| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: train à l’heure → Lyon à dix heures ; grève → car ; pluie → musée d’abord ; quelqu’un se perd → gare ; tous à sept heures → restaurant. Depende del grupo: llegar a las siete. |
+| Logrado | Responde la consigna, usa el criterio central y deja una evidencia comprensible. Referencia de esta clase: train à l’heure → Lyon à dix heures ; grève → car ; pluie → musée d’abord ; quelqu’un se perd → gare ; tous à dix-neuf heures → restaurant. Depende del grupo: estar todos a las 19 h. |
 | Profundizado | Justifica, contrasta o transfiere la decisión a una condición nueva. |
 
 | Distribución de 45 minutos | Acción imprescindible |
@@ -1377,7 +1377,7 @@ Vous pourrez vous promener seuls, à condition que vous restiez par groupes de t
 
 Au cas où quelqu’un se perdrait, il m’attendrait devant la gare. (Por si alguien se perdiera, me esperaría frente a la estación.)
 
-Le dîner sera au restaurant, pourvu que tout le monde soit là à sept heures. (La cena será en el restaurante, con tal de que todos estén a las siete.)
+Le dîner sera au restaurant, pourvu que tout le monde soit là à dix-neuf heures. (La cena será en el restaurante, con tal de que todos estén a las siete de la tarde.)
 
 Sinon, nous mangerons des sandwichs dans le train. (Si no, comeremos sándwiches en el tren.)
 
@@ -1443,7 +1443,7 @@ Respuesta: Si no reservan hoy, pagarán más.
 
 *Aplicación*
 
-- **A1.** ¿Cuál es la condición para cenar en el restaurante? A) estar todos a las siete B) pagar antes de las diez C) que no llueva
+- **A1.** ¿Cuál es la condición para cenar en el restaurante? A) pagar antes de las diez B) estar todos a las 19 h C) que no llueva
 - **A2.** Anota en francés qué comerán si no se cumple esa hora.
 - **A3.** Completa lo que oíste: «Au cas où quelqu’un se ______, il m’attendrait devant la gare.»
 
@@ -1454,7 +1454,7 @@ Respuesta: Si no reservan hoy, pagarán más.
 
 *Desafío*
 
-- **D1.** Son las siete y cuarto y faltan dos alumnos. Según Hugo, ¿dónde cenará el grupo?
+- **D1.** Son las siete y cuarto de la tarde y faltan dos alumnos para cenar. Según Hugo, ¿dónde cenará el grupo?
 - **D2.** Un compañero ausente pregunta qué pasa con lluvia y con huelga. Resúmeselo en dos frases francesas.
 
 *Situaciones auténticas*
@@ -1477,7 +1477,7 @@ Respuesta: Si no reservan hoy, pagarán más.
 - **C1.** Por el museo.. La eventualidad cambia el orden de las visitas.
 - **C2.** B) trois. La cifra acompaña la condición del paseo.
 - **C3.** Frente a la estación.. Hugo prevé ese punto de encuentro.
-- **A1.** A) estar todos a las siete. La frase con «pourvu que» fija la hora.
+- **A1.** B) estar todos a las 19 h. La frase con «pourvu que» fija la hora.
 - **A2.** des sandwichs (dans le train). La palabra «Sinon» introduce el plan alternativo.
 - **A3.** perdrait. La locución de eventualidad va con condicional.
 - **Z1.** No: la huelga solo cambia el transporte (bus de las ocho).. El guía no suprime actividades por la huelga.
@@ -1489,7 +1489,7 @@ Respuesta: Si no reservan hoy, pagarán más.
 - **E2.** S’il fait beau.. La elisión ocurre delante del pronombre il.
 - **E3.** El subjuntivo («soit»).. La locución rige siempre ese modo.
 
-**Actividad abierta · ejemplo de respuesta.** train à l’heure → Lyon à dix heures ; grève → car ; pluie → musée d’abord ; quelqu’un se perd → gare ; tous à sept heures → restaurant. Depende del grupo: llegar a las siete.
+**Actividad abierta · ejemplo de respuesta.** train à l’heure → Lyon à dix heures ; grève → car ; pluie → musée d’abord ; quelqu’un se perd → gare ; tous à dix-neuf heures → restaurant. Depende del grupo: estar todos a las 19 h.
 
 **Criterios para evaluarla:** Cinco pares completos.; Cada acción corresponde a su caso.; Identifica una condición que depende del grupo..
 
@@ -1622,7 +1622,7 @@ Ses voisins se moquaient d’elle, mais son neveu Louis l’aidait. (Sus vecinos
 
 Le jeune garçon, qui avait douze ans, rangeait les outils et notait chaque essai. (El muchacho, de doce años, ordenaba las herramientas y anotaba cada ensayo.)
 
-Un jour, Élise a cru voir une forme bleue sur un miroir, mais elle n’a pas pu la montrer à personne. (Un día Élise creyó ver una forma azul en un espejo, pero no pudo mostrársela a nadie.)
+Un jour, Élise a cru voir une forme bleue sur un miroir, mais elle n’a pu la montrer à personne. (Un día Élise creyó ver una forma azul en un espejo, pero no pudo mostrársela a nadie.)
 
 Un soir d’hiver, une lampe est tombée et l’atelier a brûlé. (Una noche de invierno cayó una lámpara y el taller se quemó.)
 
@@ -1644,13 +1644,13 @@ Si ma tante avait eu plus d’argent, elle aurait travaillé dans un lieu plus s
 
 Je suppose pourtant que la machine n’aurait jamais marché. (Supongo, sin embargo, que la máquina nunca habría funcionado.)
 
-Mais sans elle, je ne serais pas devenu ingénieur. » (Pero sin ella yo no habría llegado a ser ingeniero.)
+Mais sans ma tante, je ne serais pas devenu ingénieur. » (Pero sin mi tía yo no habría llegado a ser ingeniero.)
 
 Aujourd’hui, le carnet est exposé, dit l’histoire, à la mairie de Brévanne. Sur la dernière page, Louis a ajouté : « Si tu as une idée étrange, note-la : quelqu’un la comprendra peut-être. » (Hoy, dice el relato, la libreta se exhibe en la municipalidad de Brévanne. En la última página Louis agregó: «Si tienes una idea rara, anótala: quizás alguien la entienda».)
 
-Gramática en contexto: «n’auraient plus ri» niega un conditionnel passé: «ne» y «plus» rodean el auxiliar. «Sans elle» equivale a una condición: «si je ne l’avais pas connue».
+Gramática en contexto: «n’auraient plus ri» niega un conditionnel passé: «ne» y «plus» rodean el auxiliar. «Sans ma tante» equivale a una condición: «si je n’avais pas connu ma tante».
 
-Cómo suena: «horlogère» es «or-lo-ZHER», con h muda. «Neveu» es «nö-VÖ». «Auraient» y «aurait» suenan igual, «o-RE». Julio Verne, a diferencia de este relato, imaginó viajes submarinos y a la Luna que mucho después fueron posibles.
+Cómo suena: «horlogère» es «or-lo-ZHER», con h muda. «Neveu» es «nö-VÖ». «Auraient» y «aurait» suenan igual, «o-RE». Julio Verne, a diferencia de este relato, imaginó un viaje a la Luna que un siglo después fue posible.
 
 **Palabras importantes**
 
@@ -1741,7 +1741,7 @@ Respuesta: Es una suposición de quien habla, no un hecho.
 - **A1.** C) que algunos tuvieran miedo. La idea va introducida por «Peut-être».
 - **A2.** Je suppose pourtant que la machine n’aurait jamais marché.. El verbo supposer marca que no está seguro.
 - **A3.** No tenía más dinero y no trabajó en un lugar más seguro.. La hipótesis niega ambos hechos en el pasado.
-- **Z1.** Gracias a ella llegó a ser ingeniero: «sans elle, je ne serais pas devenu ingénieur».. La condición con sans prueba su influencia.
+- **Z1.** Gracias a ella llegó a ser ingeniero: «sans ma tante, je ne serais pas devenu ingénieur».. La condición con sans prueba su influencia.
 - **Z2.** No: terminarla no garantiza que hubiera funcionado.. Son dos hipótesis distintas sobre fabricar y funcionar.
 - **D1.** seraient. El verbo venir forma el condicional con être.
 - **D2.** Élise voulait construire une machine pour enregistrer les rêves. Elle a arrêté après l’incendie de son atelier.. La síntesis reúne propósito y causa sin detalles.
@@ -1893,7 +1893,7 @@ Nora : Marché conclu, merci beaucoup ! (Trato hecho, ¡muchas gracias!)
 
 Gramática en contexto: «Et si je la rapportais ?» (si + imparfait) propone sin imponer. «La» reemplaza a la cámara; «en» en «en a besoin» evita repetirla. «Vous rapportiez» y «vous perdiez» son subjuntivos.
 
-Cómo suena: «pourriez-vous» es «pu-RIE-vu». «Marché conclu» es «mar-SHE kõ-KLÜ». Para rechazar sin sonar cortante, baja la voz en «je regrette» y sigue de inmediato con la alternativa.
+Cómo suena: «pourriez-vous» es «pu-rie-VU». «Marché conclu» es «mar-SHE kõ-KLÜ». Para rechazar sin sonar cortante, baja la voz en «je regrette» y sigue de inmediato con la alternativa.
 
 **Palabras importantes**
 

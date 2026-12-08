@@ -15,7 +15,7 @@
 
 **Explicación pedagógica.** El módulo enseña a saludar, despedirse, disculparse y agradecer según la relación con la otra persona en 8 clases. Gramática en contexto: Registro informal (tu) y formal (vous); verbo aller en la fórmula de cortesía; M., Mme y Mlle como abreviaturas. Pronunciación: Entonación de cortesía; la ü de salut frente a la u escrita ou; enlace en comment allez-vous. Cultura: Registro formal e informal en países francófonos; el saludo al entrar a una tienda.
 
-**Antes de comenzar.** No se exige haber estudiado francés antes.
+**Antes de comenzar.** Retoma lo aprendido en el curso anterior de francés.
 
 **Vocabulario explícito:** Excusez-moi, Pardon, Je vous remercie, De rien, Ce n’est pas grave, Comment allez-vous ?, À bientôt, Bonne journée.
 
