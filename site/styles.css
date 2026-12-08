@@ -198,3 +198,6 @@ main{width:min(1240px,calc(100% - 40px));margin:auto}.level-feature{display:grid
 .passage-license,.passage-note{margin:.5rem 0 0;font-size:.8rem;color:var(--muted)}
 @media print{.passage-block{border-left:3px solid #000;background:#fff}.passage-long .passage-text{max-height:none!important;overflow:visible!important;-webkit-mask-image:none;mask-image:none}.passage-more{display:none}}
 .essential-phrases ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.35rem .9rem;padding:0;margin:.3rem 0 0;list-style:none}.essential-phrases span{display:block;font-weight:700}.essential-phrases small{color:var(--muted)}
+/* Menú de portada: envuelve en varias filas en vez de desbordarse; en móvil es una fila deslizable. */
+.topbar{height:auto;min-height:76px;padding:.6rem 0}.topbar .brand{flex:0 0 auto}.nav-links{flex:1 1 0;min-width:0;flex-wrap:wrap;justify-content:flex-end;gap:.35rem 1rem}.nav-links a{white-space:nowrap}.topbar .icon-button{flex:0 0 auto}
+@media(max-width:620px){.topbar{flex-wrap:wrap;gap:.4rem .75rem}.topbar .nav-links{display:flex;order:3;flex:1 0 100%;flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;gap:1.1rem;padding:.5rem 0}}
