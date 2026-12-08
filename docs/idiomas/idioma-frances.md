@@ -13,8 +13,9 @@
 
 ## Niveles publicados
 
-Van 70 de 860 clases planificadas (8,1 %).
+Van 140 de 860 clases planificadas (16.3 %).
 
 | Nivel | Módulos | Clases | Guía | Primera clase | Diccionario |
 |---|---:|---:|---|---|---|
 | 5.º básico | 15 | 70 | [📘 Leer guía](5-basico-frances.md) | [▶ Clase 1](../../curriculum/idiomas-5-basico/frances/idi-fra-5b-oam-01.md#cl-19952) | [📖 Diccionario](../diccionarios/5-basico/frances.md) |
+| 6.º básico | 15 | 70 | [📘 Leer guía](6-basico-frances.md) | [▶ Clase 1](../../curriculum/idiomas-6-basico/frances/idi-fra-6b-oam-01.md#cl-20022) | Pendiente |

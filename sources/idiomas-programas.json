@@ -1015,6 +1015,1039 @@
      }
     ]
    }
+  },
+  "6-basico": {
+   "frances": {
+    "unidades": [
+     {
+      "numero": 1,
+      "titulo": "Moi, ma famille, mes amis",
+      "titulo_es": "Yo, mi familia y mis amistades",
+      "modulos": [
+       {
+        "titulo": "Saludar y presentarse otra vez",
+        "objetivo": "saludar con tú o con usted, preguntar cómo está alguien, presentarse y pedir que se presente",
+        "expresiones": [
+         [
+          "Salut, ça va ?",
+          "hola, ¿qué tal?"
+         ],
+         [
+          "Comment allez-vous ?",
+          "¿cómo está usted?"
+         ],
+         [
+          "Je vais bien, merci",
+          "estoy bien, gracias"
+         ],
+         [
+          "Comment vous appelez-vous ?",
+          "¿cómo se llama usted?"
+         ],
+         [
+          "Mademoiselle",
+          "señorita"
+         ],
+         [
+          "À bientôt",
+          "hasta pronto"
+         ],
+         [
+          "Et vous ?",
+          "¿y usted?"
+         ]
+        ],
+        "gramatica": "tu y vous: dos maneras de decir tú y usted; je m’appelle, tu t’appelles, vous vous appelez como bloques; pregunta con entonación.",
+        "fonetica": "Entonación que sube en la pregunta; enlace de comment allez-vous («ko-man-ta-le-VU»); la s final de vous no suena sola.",
+        "cultura": "Mademoiselle hoy se usa poco en los trámites de Francia: a las personas adultas se les dice Madame o Monsieur.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho si se tratan de tú o de usted",
+          "foco": "distinguir en diálogos cortos el saludo informal del saludo formal"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho quién está bien y quién no tanto",
+          "foco": "identificar cómo responde cada persona a la pregunta por su estado"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo mensajes de la primera semana",
+          "foco": "leer mensajes breves y decidir quién escribe, a quién y con qué trato"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Saludo y me presento con tú y con usted",
+          "foco": "sostener un intercambio de saludo y presentación cambiando el trato"
+         }
+        ],
+        "numero": 1
+       },
+       {
+        "titulo": "Presentar a alguien y decir la nacionalidad",
+        "objetivo": "presentar a un familiar o amigo y decir su nacionalidad",
+        "expresiones": [
+         [
+          "Voici mon ami",
+          "te presento a mi amigo"
+         ],
+         [
+          "Il s’appelle…",
+          "él se llama…"
+         ],
+         [
+          "Elle s’appelle…",
+          "ella se llama…"
+         ],
+         [
+          "Il est chilien",
+          "él es chileno"
+         ],
+         [
+          "Elle est chilienne",
+          "ella es chilena"
+         ],
+         [
+          "Il est français, elle est française",
+          "él es francés, ella es francesa"
+         ],
+         [
+          "ma famille",
+          "mi familia"
+         ],
+         [
+          "Moi, je suis… et toi ?",
+          "yo soy…, ¿y tú?"
+         ]
+        ],
+        "gramatica": "Pronombres il y elle; moi y toi para destacar; masculino y femenino de los adjetivos de nacionalidad (chilien/chilienne, français/française, belge/belge); mon, ma, mes.",
+        "fonetica": "La e del femenino hace sonar la consonante anterior (français/française); vocal nasal ien frente a ienne.",
+        "cultura": "El francés es lengua de personas de muchas nacionalidades: belga, suiza, canadiense, senegalesa o haitiana.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho a quién presentan",
+          "foco": "reconocer a la persona presentada y su relación con quien habla"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo un álbum de familias del mundo",
+          "foco": "relacionar cada persona de la familia con su nombre y nacionalidad"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho si habla de él o de ella",
+          "foco": "discriminar el masculino y el femenino de las nacionalidades al oído"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Escribo la presentación de un personaje",
+          "foco": "completar y redactar una presentación breve en tercera persona"
+         }
+        ],
+        "numero": 2
+       },
+       {
+        "titulo": "Gustos y comidas",
+        "objetivo": "expresar preferencias sobre la comida y pedir lo que se quiere",
+        "expresiones": [
+         [
+          "J’aime bien…",
+          "me gusta…"
+         ],
+         [
+          "Je déteste…",
+          "detesto…"
+         ],
+         [
+          "Je préfère…",
+          "prefiero…"
+         ],
+         [
+          "J’aime mieux…",
+          "me gusta más…"
+         ],
+         [
+          "Je voudrais…",
+          "quisiera…"
+         ],
+         [
+          "du pain, de la confiture",
+          "pan, mermelada"
+         ],
+         [
+          "des fruits",
+          "fruta, frutas"
+         ],
+         [
+          "Je ne mange pas de fromage",
+          "no como queso"
+         ]
+        ],
+        "gramatica": "Artículo para gustos (le, la, les) frente a cantidad (du, de la, de l’, des); en la negación de cantidad queda de.",
+        "fonetica": "du frente a doux («dü» y «du»); de y des («dë» y «de»); la entonación expresiva de gusto o rechazo.",
+        "cultura": "El desayuno francés con tartine y chocolate caliente o leche; la crêpe y la salade de fruits.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho qué toman al desayuno",
+          "foco": "identificar alimentos y preferencias en un diálogo de desayuno"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo la receta de una ensalada de frutas",
+          "foco": "seguir ingredientes y pasos de una receta con apoyo del contexto"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Armo frases con du, de la y des",
+          "foco": "completar frases de comida eligiendo el artículo de cantidad"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho un pedido en un café",
+          "foco": "comprender qué pide cada persona y qué no quiere"
+         }
+        ],
+        "numero": 3
+       },
+       {
+        "titulo": "La vuelta a clases y mi horario",
+        "objetivo": "situarse en el tiempo: contar qué día es, qué asignaturas hay hoy y cómo eran las vacaciones",
+        "expresiones": [
+         [
+          "Aujourd’hui, c’est la rentrée",
+          "hoy es la vuelta a clases"
+         ],
+         [
+          "Hier, c’était les vacances",
+          "ayer eran las vacaciones"
+         ],
+         [
+          "le matin, l’après-midi",
+          "la mañana, la tarde"
+         ],
+         [
+          "les maths, le français",
+          "matemática, francés"
+         ],
+         [
+          "l’histoire, les sciences",
+          "historia, ciencias"
+         ],
+         [
+          "le sport, la musique",
+          "deporte, música"
+         ],
+         [
+          "Je suis fort en…, forte en…",
+          "soy bueno, buena en…"
+         ],
+         [
+          "mon emploi du temps",
+          "mi horario"
+         ]
+        ],
+        "gramatica": "Presente c’est frente a imperfecto c’était como bloques; días con le para lo habitual (le lundi); fort/forte en.",
+        "fonetica": "c’est y c’était («se» y «se-TE»); la t muda de fort frente a la t que suena en forte.",
+        "cultura": "La rentrée en Francia es a comienzos de septiembre; en Chile las clases empiezan en marzo.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho el primer día de clases",
+          "foco": "distinguir lo que pasa hoy de lo que pasaba en vacaciones"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo un horario escolar",
+          "foco": "localizar día, momento y asignatura en una tabla"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Escribo las asignaturas que me gustan",
+          "foco": "completar un horario y escribir preferencias y fortalezas escolares"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho lo que cada uno prefiere en la escuela",
+          "foco": "relacionar personajes con las asignaturas que les gustan o no"
+         }
+        ],
+        "numero": 4
+       },
+       {
+        "titulo": "¿Dónde estuviste en vacaciones?",
+        "objetivo": "situarse en el espacio: preguntar y decir adónde se fue en vacaciones",
+        "expresiones": [
+         [
+          "Où es-tu allé en vacances ?",
+          "¿adónde fuiste de vacaciones?"
+         ],
+         [
+          "Où es-tu allée ?",
+          "¿adónde fuiste? (a una niña)"
+         ],
+         [
+          "Je suis allé à la mer",
+          "fui al mar"
+         ],
+         [
+          "Je suis allée à la montagne",
+          "fui a la montaña"
+         ],
+         [
+          "à la campagne",
+          "al campo"
+         ],
+         [
+          "au Pérou, en Argentine",
+          "a Perú, a Argentina"
+         ],
+         [
+          "à Paris",
+          "a París"
+         ],
+         [
+          "aux Antilles",
+          "a las Antillas"
+         ]
+        ],
+        "gramatica": "Passé composé con être (je suis allé / allée) como bloque; à, à la, à l’, au, aux y en según el lugar.",
+        "fonetica": "allé y allée suenan igual; enlace de en Argentine y de aux Antilles.",
+        "cultura": "Lugares turísticos de Francia y del mundo francófono: la playa, los Alpes, las Antillas francesas.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho adónde fue cada quien",
+          "foco": "relacionar personajes con el lugar de sus vacaciones"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo tarjetas postales",
+          "foco": "encontrar lugar, actividad y remitente en postales breves"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo una entrevista sobre las vacaciones",
+          "foco": "reconocer preguntas en pasado y elegir la respuesta que corresponde"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Repaso la unidad contando mis vacaciones inventadas",
+          "foco": "integrar saludo, presentación, gustos y lugares en una conversación breve"
+         }
+        ],
+        "numero": 5
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "titulo": "Les loisirs, les sports",
+      "titulo_es": "El tiempo libre y los deportes",
+      "modulos": [
+       {
+        "titulo": "Fotos de una carta: describir",
+        "objetivo": "pedir y dar información sobre objetos y personas",
+        "expresiones": [
+         [
+          "Tiens, voilà une lettre",
+          "mira, aquí hay una carta"
+         ],
+         [
+          "Il y a des photos",
+          "hay fotos"
+         ],
+         [
+          "C’est qui ? C’est…",
+          "¿quién es? Es…"
+         ],
+         [
+          "Il est grand, elle est grande",
+          "él es alto, ella es alta"
+         ],
+         [
+          "petit, petite",
+          "pequeño, pequeña"
+         ],
+         [
+          "les cheveux bruns",
+          "el pelo castaño"
+         ],
+         [
+          "les yeux bleus",
+          "los ojos azules"
+         ],
+         [
+          "Il porte des lunettes",
+          "él usa anteojos"
+         ]
+        ],
+        "gramatica": "il y a; un, une, des frente a le, la, l’, les; concordancia del adjetivo en género y número.",
+        "fonetica": "La consonante final aparece en femenino (grand/grande, petit/petite); les yeux se enlaza («le-ZIÖ»).",
+        "cultura": "Las cartas y postales entre amigos corresponsales en países francófonos.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho la descripción de una foto",
+          "foco": "reconocer a la persona descrita entre varias"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo la carta de un amigo con fotos",
+          "foco": "obtener información global y detalles de una carta"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho qué hay en la foto",
+          "foco": "identificar objetos y cantidades anunciados con il y a"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Pregunto y describo quién es quién",
+          "foco": "hacer y responder preguntas para adivinar un personaje"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Describo a un personaje en pocas líneas",
+          "foco": "escribir una descripción con adjetivos concordados"
+         }
+        ],
+        "numero": 1
+       },
+       {
+        "titulo": "Deportes y tiempo libre",
+        "objetivo": "pedir y decir qué se está haciendo en el tiempo libre",
+        "expresiones": [
+         [
+          "Qu’est-ce qu’on fait ?",
+          "¿qué hacemos?"
+         ],
+         [
+          "On nage",
+          "nadamos"
+         ],
+         [
+          "Nous jouons au football",
+          "jugamos fútbol"
+         ],
+         [
+          "Vous jouez au basket ?",
+          "¿juegan básquetbol?"
+         ],
+         [
+          "Je fais du vélo",
+          "ando en bicicleta"
+         ],
+         [
+          "Elle fait de la natation",
+          "ella hace natación"
+         ],
+         [
+          "On s’amuse",
+          "nos divertimos"
+         ],
+         [
+          "Qui gagne ?",
+          "¿quién gana?"
+         ]
+        ],
+        "gramatica": "on con verbo en singular frente a nous con terminación -ons; vous con -ez; jouer au y faire du / de la.",
+        "fonetica": "La terminación -ons es nasal y -ez suena como é; en on joue, la n se enlaza solo ante vocal (on aime).",
+        "cultura": "Deportes y distracciones en Francia y en otros países francófonos: ciclismo, fútbol, petanca.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho qué deporte practican",
+          "foco": "identificar la actividad y quiénes la hacen"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo el afiche de un club deportivo",
+          "foco": "localizar días, actividades y condiciones en un afiche"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho si habla de nosotros o de ustedes",
+          "foco": "discriminar al oído nous, vous y on con sus verbos"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Hago una encuesta de tiempo libre",
+          "foco": "preguntar y responder sobre actividades en grupo"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Escribo qué hacemos el sábado",
+          "foco": "redactar frases con on y nous a partir de un modelo"
+         }
+        ],
+        "numero": 2
+       },
+       {
+        "titulo": "Proponer, aceptar y decir que no",
+        "objetivo": "proponer una actividad, aceptarla o rechazarla con cortesía",
+        "expresiones": [
+         [
+          "As-tu envie d’aller à la piscine ?",
+          "¿tienes ganas de ir a la piscina?"
+         ],
+         [
+          "Oh oui, je voudrais bien",
+          "sí, me gustaría"
+         ],
+         [
+          "Voulez-vous faire de la musique ?",
+          "¿quieren hacer música?"
+         ],
+         [
+          "Non, ça ne m’intéresse pas",
+          "no, no me interesa"
+         ],
+         [
+          "Ce n’est pas intéressant",
+          "no es interesante"
+         ],
+         [
+          "Désolé, désolée, je ne peux pas",
+          "lo siento, no puedo"
+         ],
+         [
+          "Bonne idée",
+          "buena idea"
+         ],
+         [
+          "Viens avec nous",
+          "ven con nosotros"
+         ]
+        ],
+        "gramatica": "Pregunta con inversión (as-tu, voulez-vous) frente a pregunta con entonación; avoir envie de; negación ne … pas ante vocal (n’).",
+        "fonetica": "El enlace de as-tu y voulez-vous; ça ne m’intéresse pas sin comerse la entonación final.",
+        "cultura": "Los instrumentos musicales y la fiesta de la música del 21 de junio, que nació en Francia.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho si aceptan o rechazan",
+          "foco": "decidir la respuesta de cada persona ante una propuesta"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo un intercambio de mensajes sobre el fin de semana",
+          "foco": "seguir propuestas y respuestas en un chat escrito en una hoja"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho preguntas dichas de dos formas",
+          "foco": "reconocer la misma pregunta con entonación o con inversión"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo el programa de actividades de un taller",
+          "foco": "elegir una actividad según los gustos de un personaje"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Propongo un plan y respondo con cortesía",
+          "foco": "proponer, aceptar y rechazar en parejas"
+         }
+        ],
+        "numero": 3
+       },
+       {
+        "titulo": "La hora completa y los precios",
+        "objetivo": "pedir y dar la hora con cuartos y medias, y preguntar y decir un precio",
+        "expresiones": [
+         [
+          "Vous avez l’heure, s’il vous plaît ?",
+          "¿tiene hora, por favor?"
+         ],
+         [
+          "Il est sept heures et quart",
+          "son las siete y cuarto"
+         ],
+         [
+          "Il est huit heures et demie",
+          "son las ocho y media"
+         ],
+         [
+          "Il est neuf heures moins le quart",
+          "son las nueve menos cuarto"
+         ],
+         [
+          "À quelle heure ?",
+          "¿a qué hora?"
+         ],
+         [
+          "trente, quarante, cinquante, soixante",
+          "treinta, cuarenta, cincuenta, sesenta"
+         ],
+         [
+          "Combien ça coûte ?",
+          "¿cuánto cuesta?"
+         ],
+         [
+          "Ça coûte deux euros",
+          "cuesta dos euros"
+         ]
+        ],
+        "gramatica": "il est … heures con et quart, et demie, moins le quart; à para la hora de una actividad; números hasta sesenta con et un (trente et un); verbos del día je me réveille, je me lève como bloques.",
+        "fonetica": "Enlaces deux heures («dö-ZÖR») y six heures («si-ZÖR»); neuf heures suena «nö-VÖR».",
+        "cultura": "El horario de 24 horas en carteleras de cine y el euro como moneda en Francia y Bélgica (no en Suiza ni en Quebec).",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho la mañana apurada de un personaje",
+          "foco": "ordenar acciones según la hora que oigo"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo la cartelera de un cine",
+          "foco": "encontrar función, hora y precio"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho precios en una feria",
+          "foco": "reconocer números hasta sesenta en precios"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Compro una entrada preguntando hora y precio",
+          "foco": "representar un diálogo en una boletería"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Redacto una invitación al cine",
+          "foco": "escribir un mensaje con día, hora y precio"
+         }
+        ],
+        "numero": 4
+       },
+       {
+        "titulo": "¿Cómo te sientes?",
+        "objetivo": "hablar de la salud y del estado de ánimo",
+        "expresiones": [
+         [
+          "Qu’est-ce que tu as ?",
+          "¿qué te pasa?"
+         ],
+         [
+          "J’ai mal à la tête",
+          "me duele la cabeza"
+         ],
+         [
+          "J’ai mal au ventre",
+          "me duele el estómago"
+         ],
+         [
+          "J’ai mal aux dents",
+          "me duelen los dientes"
+         ],
+         [
+          "J’ai mal à l’oreille",
+          "me duele el oído"
+         ],
+         [
+          "Je suis fatigué, fatiguée",
+          "estoy cansado, cansada"
+         ],
+         [
+          "Je suis triste",
+          "estoy triste"
+         ],
+         [
+          "Je vais bien",
+          "estoy bien"
+         ]
+        ],
+        "gramatica": "avoir mal à la, au, à l’, aux; être + adjetivo de ánimo con femenino; je vais frente a je suis.",
+        "fonetica": "au y aux suenan «o»; aux oreilles se enlaza («o-zo-REY»); eu de yeux y de malheureux.",
+        "cultura": "La bande dessinée, muy leída en Francia y Bélgica, con onomatopeyas como Aïe !",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho qué le duele a cada quien",
+          "foco": "relacionar personajes con la parte del cuerpo"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo una historieta en la enfermería",
+          "foco": "comprender una historieta y el ánimo de sus personajes"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo la carta de alguien que cuenta cómo está",
+          "foco": "reconocer estado de salud y ánimo en una carta"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Represento una consulta con el médico",
+          "foco": "preguntar y explicar un malestar en una dramatización"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Repaso la unidad escribiendo una carta breve",
+          "foco": "escribir cómo estoy y qué hago en una carta con modelo"
+         }
+        ],
+        "numero": 5
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "titulo": "Les vacances, les fêtes",
+      "titulo_es": "Las vacaciones y las fiestas",
+      "modulos": [
+       {
+        "titulo": "Invitaciones a una fiesta",
+        "objetivo": "invitar a alguien y contestar una invitación",
+        "expresiones": [
+         [
+          "Tu veux venir à la fête ?",
+          "¿quieres venir a la fiesta?"
+         ],
+         [
+          "Oui, j’aimerais bien",
+          "sí, me encantaría"
+         ],
+         [
+          "Je voudrais aller au spectacle",
+          "quisiera ir al espectáculo"
+         ],
+         [
+          "Il faut apporter…",
+          "hay que llevar…"
+         ],
+         [
+          "Tu dois arriver à trois heures",
+          "debes llegar a las tres"
+         ],
+         [
+          "Vous devez…",
+          "ustedes deben… / usted debe…"
+         ],
+         [
+          "Je ne peux pas venir",
+          "no puedo ir"
+         ],
+         [
+          "Avec plaisir",
+          "con gusto"
+         ]
+        ],
+        "gramatica": "vouloir en presente (je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent); condicional de cortesía como bloque; il faut y devoir + infinitivo.",
+        "fonetica": "veux y veut suenan igual («vö»); veulent suena «völ».",
+        "cultura": "La fête de la musique y los espectáculos de calle; cumpleaños en familia.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho una invitación por teléfono",
+          "foco": "identificar fiesta, día, hora y respuesta"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo tarjetas de invitación",
+          "foco": "comparar invitaciones y localizar lo que hay que llevar"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho qué hay que hacer para la fiesta",
+          "foco": "reconocer obligaciones con il faut y devoir"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo las respuestas de los invitados",
+          "foco": "distinguir quién acepta, quién no puede y por qué"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Escribo mi carta de invitación",
+          "foco": "redactar una invitación completa a partir de un modelo"
+         }
+        ],
+        "numero": 1
+       },
+       {
+        "titulo": "Cómo llegar a la fiesta",
+        "objetivo": "pedir e indicar un itinerario con varios pasos",
+        "expresiones": [
+         [
+          "Comment on va au parc ?",
+          "¿cómo se va al parque?"
+         ],
+         [
+          "Il faut prendre la première rue",
+          "hay que tomar la primera calle"
+         ],
+         [
+          "la deuxième à gauche",
+          "la segunda a la izquierda"
+         ],
+         [
+          "Tu dois traverser la place",
+          "debes cruzar la plaza"
+         ],
+         [
+          "Vous continuez jusqu’au pont",
+          "siga hasta el puente"
+         ],
+         [
+          "en face de la gare",
+          "frente a la estación"
+         ],
+         [
+          "à côté du cinéma",
+          "al lado del cine"
+         ],
+         [
+          "C’est loin ? C’est tout près",
+          "¿está lejos? Está muy cerca"
+         ]
+        ],
+        "gramatica": "il faut / tu dois / vous devez + infinitivo para dar indicaciones; ordinales première, deuxième, troisième; de + le = du.",
+        "fonetica": "u de rue («rü») frente a ou de où; vocal nasal de pont y de loin.",
+        "cultura": "En muchas ciudades francófonas las calles se señalan con placas y los planos de barrio están en las paradas.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho un itinerario y lo sigo en un plano",
+          "foco": "trazar el camino a partir de indicaciones orales"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho dónde queda cada lugar",
+          "foco": "reconocer posiciones relativas entre lugares"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo cómo llegar a una casa",
+          "foco": "seguir instrucciones escritas y encontrar el destino"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo un plano con leyenda",
+          "foco": "relacionar leyendas, calles y lugares"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Guío a un compañero por un plano",
+          "foco": "indicar un itinerario con tú y con usted"
+         }
+        ],
+        "numero": 2
+       },
+       {
+        "titulo": "Felicitaciones y buenos deseos",
+        "objetivo": "felicitar a alguien por un acontecimiento especial",
+        "expresiones": [
+         [
+          "Joyeux anniversaire",
+          "feliz cumpleaños"
+         ],
+         [
+          "Bonne fête",
+          "feliz fiesta, feliz día"
+         ],
+         [
+          "Bonne année",
+          "feliz año nuevo"
+         ],
+         [
+          "Joyeux Noël",
+          "feliz Navidad"
+         ],
+         [
+          "Félicitations",
+          "felicitaciones"
+         ],
+         [
+          "Je te souhaite une belle journée",
+          "te deseo un lindo día"
+         ],
+         [
+          "Je vous souhaite de bonnes vacances",
+          "les deseo buenas vacaciones"
+         ],
+         [
+          "C’est pour toi",
+          "es para ti"
+         ]
+        ],
+        "gramatica": "souhaiter en presente; bon, bonne, bons, bonnes y joyeux, joyeuse; te y vous delante del verbo.",
+        "fonetica": "La n de bon se oye en bon anniversaire («bo-na»); Noël se dice en dos sílabas.",
+        "cultura": "Fiestas en Francia y en Chile: el 14 de julio y el 18 de septiembre, la galette de enero, la Navidad en invierno y en verano.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho felicitaciones y adivino la ocasión",
+          "foco": "relacionar cada saludo festivo con su celebración"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo tarjetas de cumpleaños",
+          "foco": "identificar remitente, destinatario y deseo"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho cómo se celebra en dos países",
+          "foco": "obtener información de un relato sobre fiestas"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Felicito y agradezco en voz alta",
+          "foco": "dar y recibir felicitaciones con entonación expresiva"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Escribo una tarjeta para una ocasión",
+          "foco": "redactar una tarjeta con deseo concordado"
+         }
+        ],
+        "numero": 3
+       },
+       {
+        "titulo": "El tiempo que hace",
+        "objetivo": "hablar del clima de hoy y de mañana, y decir cómo se siente uno con él",
+        "expresiones": [
+         [
+          "Quel temps fait-il ?",
+          "¿qué tiempo hace?"
+         ],
+         [
+          "Il fait beau, il fait chaud",
+          "hace buen tiempo, hace calor"
+         ],
+         [
+          "Il fait froid",
+          "hace frío"
+         ],
+         [
+          "Il pleut, il neige",
+          "llueve, nieva"
+         ],
+         [
+          "Il y a du vent, des nuages",
+          "hay viento, nubes"
+         ],
+         [
+          "Il va pleuvoir demain",
+          "mañana va a llover"
+         ],
+         [
+          "J’ai chaud, j’ai froid",
+          "tengo calor, tengo frío"
+         ],
+         [
+          "J’ai faim, j’ai soif",
+          "tengo hambre, tengo sed"
+         ]
+        ],
+        "gramatica": "Verbos impersonales con il (il fait, il pleut, il neige, il y a); quel / quelle; futuro cercano il va + infinitivo; il fait chaud frente a j’ai chaud.",
+        "fonetica": "faim, fait y froid; la ch de chaud suena como sh suave; temps no hace sonar la p ni la s.",
+        "cultura": "Las estaciones están invertidas entre Chile y Francia; en las Antillas hace calor todo el año.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho el pronóstico del tiempo",
+          "foco": "relacionar ciudades con el clima de hoy y de mañana"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo un boletín meteorológico",
+          "foco": "leer una tabla de pronóstico y sacar conclusiones"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho consejos según el clima",
+          "foco": "unir cada tiempo con la ropa u objeto recomendado"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo un poema original sobre las estaciones",
+          "foco": "reconocer estaciones, clima y sensaciones en versos propios"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Presento el tiempo como en un noticiero",
+          "foco": "anunciar el clima de hoy y de mañana y cómo me siento"
+         }
+        ],
+        "numero": 4
+       },
+       {
+        "titulo": "Planes para las vacaciones",
+        "objetivo": "preguntar y contar proyectos para las vacaciones",
+        "expresiones": [
+         [
+          "Qu’est-ce que tu vas faire pendant les vacances ?",
+          "¿qué vas a hacer en las vacaciones?"
+         ],
+         [
+          "Je vais partir à la mer",
+          "voy a irme al mar"
+         ],
+         [
+          "Nous allons camper",
+          "vamos a acampar"
+         ],
+         [
+          "Ils vont visiter un musée",
+          "van a visitar un museo"
+         ],
+         [
+          "Je pars en juillet",
+          "me voy en julio"
+         ],
+         [
+          "ma valise, mon sac à dos",
+          "mi maleta, mi mochila"
+         ],
+         [
+          "J’ai envie de…",
+          "tengo ganas de…"
+         ],
+         [
+          "Bonnes vacances",
+          "buenas vacaciones"
+         ]
+        ],
+        "gramatica": "Futuro cercano con aller en todas las personas; partir en presente (je pars, tu pars, il part, nous partons, vous partez, ils partent).",
+        "fonetica": "pars y part suenan «par»; en partent suena la t y la terminación -ent es muda; ils vont con vocal nasal.",
+        "cultura": "Las vacaciones largas son en julio y agosto en Francia y en enero y febrero en Chile.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho los proyectos de cada quien",
+          "foco": "relacionar personajes con destino y actividad"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo una historieta sobre un viaje",
+          "foco": "seguir una historieta y distinguir plan de acción actual"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho qué va en la maleta",
+          "foco": "identificar objetos y el motivo para llevarlos"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Cuento mi plan de vacaciones inventado",
+          "foco": "preguntar y explicar proyectos con aller + infinitivo"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Cierro el año escribiendo una postal",
+          "foco": "integrar lugar, clima, planes y despedida en una postal"
+         }
+        ],
+        "numero": 5
+       }
+      ]
+     }
+    ]
+   }
   }
  }
 }

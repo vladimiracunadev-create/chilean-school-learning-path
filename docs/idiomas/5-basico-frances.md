@@ -2,7 +2,7 @@
 
 [⬅️ Índice de Idiomas](README.md) · [Inventario de la fase](../IDIOMAS_INVENTARIO.md)
 
-**Francés · recorrido:** Primer nivel publicado · [Todos los niveles de Francés](idioma-frances.md) · Último nivel publicado
+**Francés · recorrido:** Primer nivel publicado · [Todos los niveles de Francés](idioma-frances.md) · [6.º básico →](6-basico-frances.md)
 
 **[▶ Empezar por la clase 1](../../curriculum/idiomas-5-basico/frances/idi-fra-5b-oam-01.md#cl-19952)**
 
