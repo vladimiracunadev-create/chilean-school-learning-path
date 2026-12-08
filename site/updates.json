@@ -1,8 +1,18 @@
 {
   "schema_version": 1,
   "source": "CHANGELOG.md",
-  "latest_date": "2026-11-23",
+  "latest_date": "2026-12-08",
   "updates": [
+    {
+      "date": "2026-12-08",
+      "title": "Diccionarios de lenguas originarias",
+      "summary": [
+        "**43 diccionarios** por nivel (1.º a 8.º básico) de mapuzugun, aymara, quechua, rapa nui, kunza, kawésqar y yagán: **5.470 entradas** copiadas de los repertorios lingüísticos de programas del Mineduc, con página.",
+        "Solo fuentes que permiten reutilizar: fichas CC BY-NC-SA (1.º a 6.º) o Dominio público (7.º y 8.º). Quedan fuera los 7 programas sin obras derivadas, Lengua Indígena aymara de 7.º, colla y diaguita; ver `docs/LENGUAS_ORIGINARIAS_FUENTES.md`.",
+        "Cotejo contra los PDF por lectores de IA. Sin revisión humana, de hablantes ni de las comunidades; sin pronunciación ni ejemplos.",
+        "Página nueva `docs/IDIOMAS_SIN_PROGRAMA.md`: qué idiomas no tienen programa vigente, qué se encontró y cómo puede enseñarlos un colegio. Sin revisión legal profesional."
+      ]
+    },
     {
       "date": "2026-11-23",
       "title": "Fase C (EPJA): EPJA basica nivel 3",
@@ -19,26 +29,6 @@
         "Fuente: programas de estudio de la Unidad de Currículum del Mineduc de marzo de 2022 (Acuerdo CNED N.º 019/2022), que antes no se habían encontrado. Pueden volver a publicarse antes de 2027.",
         "Cada módulo pasó por un lector de IA distinto del autor.",
         "Límites: sin revisión humana ni de especialista, sin audio, video, imágenes ni experimentos reales. Siguen sin programa encontrado Historia e Inglés de este nivel. Detalle en [docs/EPJA_INVENTARIO.md](docs/EPJA_INVENTARIO.md)."
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Diccionarios de lenguas originarias",
-      "summary": [
-        "**43 diccionarios** por nivel (1.º a 8.º básico) de mapuzugun, aymara, quechua, rapa nui, kunza, kawésqar y yagán: **5.470 entradas** copiadas de los repertorios lingüísticos de programas del Mineduc, con página.",
-        "Solo fuentes que permiten reutilizar: fichas CC BY-NC-SA (1.º a 6.º) o Dominio público (7.º y 8.º). Quedan fuera los 7 programas sin obras derivadas, Lengua Indígena aymara de 7.º, colla y diaguita; ver `docs/LENGUAS_ORIGINARIAS_FUENTES.md`.",
-        "Cotejo contra los PDF por lectores de IA. Sin revisión humana, de hablantes ni de las comunidades; sin pronunciación ni ejemplos.",
-        "Página nueva `docs/IDIOMAS_SIN_PROGRAMA.md`: qué idiomas no tienen programa vigente, qué se encontró y cómo puede enseñarlos un colegio. Sin revisión legal profesional."
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Diccionarios de consulta: japonés",
-      "summary": [
-        "Diccionario de consulta de japonés, sin clases, cuadernos ni objetivos: A1 527, A2 731, B1 1.031 entradas, sin repetir entre etapas.",
-        "Escritura japonesa con kana y rōmaji; equivalencia muy aproximada con JLPT N5 a N3, sin copiar sus listas; sin acento tonal.",
-        "Cada archivo dice qué se encontró (07-12-2026) y cómo lo implementan los colegios (art. 31 de la Ley General de Educación; examen JLPT).",
-        "Cada entrada pasó por un lector de IA distinto del autor. Límites: sin revisión humana ni audio; la pronunciación no se cotejó con un diccionario de pronunciación."
       ]
     }
   ]
