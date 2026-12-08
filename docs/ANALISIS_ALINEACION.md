@@ -1194,13 +1194,14 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 | historia-geografia-ciencias-sociales | 113 | 51 % | 12 |
 | ingles | 80 | 34 % | 20 |
 | ingles-propuesta | 65 | 31 % | 35 |
+| lengua-indigena | 41 | 68 % | 1 |
 | lengua-literatura | 147 | 46 % | 15 |
 | matematica | 83 | 47 % | 4 |
 | musica | 30 | 41 % | 8 |
 | orientacion | 49 | 47 % | 4 |
 | tecnologia | 26 | 47 % | 4 |
 
-**Clases marcadas para lectura prioritaria (7.º básico):** 121 de 719.
+**Clases marcadas para lectura prioritaria (7.º básico):** 122 de 760.
 
 ### Segunda lectura crítica de las 719 clases
 
@@ -1336,6 +1337,7 @@ Los títulos de clase del plan son etapas genéricas, repetidas en todos los OA 
 | CN07 OA 03 | 2 | Comparar ITS sin asociarlas a identidades | 55 % | 100 % | 17.5 | respuesta «depende» en ejercicio cerrado |
 | LE07 OA 11 | 1 | Definir propósito y anticipar dificultades | 56 % | 100 % | 23.1 | — |
 | CN07 OA 09 | 5 | Usar evidencia para evaluar el modelo | 57 % | 100 % | 27.3 | — |
+| LI07 OF G | 5 | Contrastar sin jerarquizar · Escritura sobre vivencias famil | 57 % | 67 % | 18.0 | respuesta «depende» en ejercicio cerrado |
 | LE07 OA 03 | 6 | Comparar elementos con otra narración | 58 % | 100 % | 22.1 | — |
 | LE07 OA 09 | 7 | Elaborar una evaluación fundamentada | 59 % | 100 % | 20.4 | — |
 | LE07 OA 06 | 5 | Interpretar la función cultural del relato | 60 % | 100 % | 21.7 | — |
@@ -1370,13 +1372,14 @@ Criterio de marca: cobertura del OA menor que 34 % **y** del título menor que 5
 | historia-geografia-ciencias-sociales | 117 | 58 % | 20 |
 | ingles | 80 | 30 % | 55 |
 | ingles-propuesta | 65 | 30 % | 48 |
+| lengua-indigena | 43 | 63 % | 4 |
 | lengua-literatura | 155 | 48 % | 26 |
 | matematica | 77 | 41 % | 7 |
 | musica | 30 | 39 % | 9 |
 | orientacion | 49 | 51 % | 5 |
 | tecnologia | 26 | 42 % | 8 |
 
-**Clases marcadas para lectura prioritaria (8.º básico):** 200 de 728.
+**Clases marcadas para lectura prioritaria (8.º básico):** 204 de 771.
 
 ### Segunda lectura crítica de las 728 clases
 
@@ -1449,6 +1452,7 @@ Los títulos de clase del plan son etapas genéricas, repetidas en todos los OA 
 | EN08 OA 05 | 1 | Recognize purpose and context: Reading language functions in | 22 % | 0 % | 14.1 | — |
 | IN08 OA 03 | 4 | Communicate through an information gap: Purpose, detail, seq | 22 % | 0 % | 19.9 | — |
 | IN08 OA 10 | 4 | Communicate through an information gap: Critical reading of  | 22 % | 12 % | 14.1 | — |
+| LI08 OF C | 2 | Escuchar o leer con límites declarados: Expresión oral situa | 22 % | 17 % | 15.5 | — |
 | MU08 OA 05 | 3 | Relacionar lenguaje musical y propósito: improvisación, acom | 22 % | 14 % | 18.9 | — |
 | EN08 OA 10 | 2 | Locate precise evidence: Language functions in conversation  | 22 % | 14 % | 14.4 | — |
 | EN08 OA 11 | 3 | Model a useful strategy: Short multimodal texts for real aud | 22 % | 29 % | 9.1 | — |
@@ -1577,6 +1581,7 @@ Los títulos de clase del plan son etapas genéricas, repetidas en todos los OA 
 | HI08 OA 22 | 3 | Relacionar cambio, continuidad y territorio: desarrollo regi | 52 % | 43 % | 15.4 | respuesta «depende» en ejercicio cerrado |
 | HI08 OA 18 | 2 | Contextualizar y seleccionar fuentes: derechos del hombre, c | 53 % | 75 % | 23.4 | — |
 | LE08 OA 15 | 6 | Publicar y justificar decisiones | 54 % | 100 % | 21.4 | — |
+| LI08 OF H | 6 | Comunicar con validación pertinente: Escritura sobre cultura | 54 % | 62 % | 16.3 | respuesta «depende» en ejercicio cerrado |
 | LE08 OA 08 | 5 | Vincular obra y visión de mundo | 54 % | 100 % | 23.2 | — |
 | CN08 OA 14 | 3 | Construir o contrastar un modelo: tabla periódica, patrones  | 55 % | 57 % | 25.9 | — |
 | HI08 OA 16 | 1 | Situar tiempo, espacio y problema: independencias hispanoame | 55 % | 100 % | 20.9 | — |
@@ -1599,7 +1604,9 @@ Los títulos de clase del plan son etapas genéricas, repetidas en todos los OA 
 | HI08 OA 14 | 5 | Construir un argumento con evidencia: ilustración, razón y c | 72 % | 86 % | 21.6 | — |
 | HI08 OA 02 | 5 | Construir un argumento con evidencia: de la sociedad medieva | 73 % | 100 % | 16.7 | respuesta «depende» en ejercicio cerrado |
 | LE08 OA 17 | 5 | Revisar oraciones en un texto | 75 % | 100 % | 21.2 | — |
+| LI08 OF F | 1 | Situar pueblo, territorio y fuente: Lectura del contexto soc | 75 % | 78 % | 20.1 | — |
 | HI08 OA 20 | 4 | Contrastar actores, causas y perspectivas: regiones: criteri | 77 % | 62 % | 14.0 | respuesta «depende» en ejercicio cerrado |
+| LI08 OF H | 1 | Situar pueblo, territorio y fuente: Escritura sobre cultura  | 79 % | 89 % | 20.3 | — |
 | AR08 OA 05 | 1 | Observar referentes sin copiar: evaluación y revisión de tra | 80 % | 86 % | 20.1 | — |
 | HI08 OA 20 | 1 | Situar tiempo, espacio y problema: regiones: criterios físic | 80 % | 62 % | 15.5 | respuesta «depende» en ejercicio cerrado |
 | HI08 OA 08 | 5 | Construir un argumento con evidencia: ciudad y administració | 81 % | 100 % | 21.6 | — |

@@ -4,7 +4,7 @@ Este panel cuenta únicamente clases que publican un **cuaderno del estudiante**
 
 Se informa por separado la **validación automática** (estructura, cantidad, verificación aritmética de las respuestas calculables, ejercicios repetidos y plantillas dominantes) y la **revisión profesional**. Ninguna clase de este panel tiene revisión disciplinar humana documentada: el estado de revisión es *pendiente*.
 
-**Resumen:** 17243 de 17.327 clases desarrolladas tienen cuaderno del estudiante (99,5 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
+**Resumen:** 17327 de 17.327 clases desarrolladas tienen cuaderno del estudiante (100,0 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
 
 ## Cobertura por nivel
 
@@ -18,8 +18,8 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | 4.º básico | 811 | 811 | 0 | completo | 384 | 13.787 | 1.623 | pendiente |
 | 5.º básico | 920 | 920 | 0 | completo | 420 | 15.641 | 1.840 | pendiente |
 | 6.º básico | 952 | 952 | 0 | completo | 422 | 16.231 | 1.905 | pendiente |
-| 7.º básico | 760 | 719 | 41 | en curso | 515 | 12.250 | 1.438 | pendiente |
-| 8.º básico | 771 | 728 | 43 | en curso | 430 | 12.404 | 1.456 | pendiente |
+| 7.º básico | 760 | 760 | 0 | completo | 515 | 12.947 | 1.520 | pendiente |
+| 8.º básico | 771 | 771 | 0 | completo | 430 | 13.135 | 1.542 | pendiente |
 | 1.º medio | 753 | 753 | 0 | completo | 456 | 12.857 | 1.506 | pendiente |
 | 2.º medio | 744 | 744 | 0 | completo | 456 | 12.678 | 1.488 | pendiente |
 | 3.º medio | 495 | 495 | 0 | completo | 0 | 8.415 | 990 | pendiente |
@@ -2305,6 +2305,23 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | 2.º medio | lengua-literatura | LE2M OA 22 | 6 | 6 | 102 | 12 |
 | 2.º medio | lengua-literatura | LE2M OA 23 | 6 | 6 | 102 | 12 |
 | 2.º medio | lengua-literatura | LE2M OA 24 | 6 | 6 | 102 | 12 |
+| 7.º básico | lengua-indigena | LI07 OF A | 5 | 5 | 85 | 10 |
+| 7.º básico | lengua-indigena | LI07 OF B | 5 | 5 | 85 | 10 |
+| 7.º básico | lengua-indigena | LI07 OF C | 4 | 4 | 68 | 8 |
+| 7.º básico | lengua-indigena | LI07 OF D | 6 | 6 | 102 | 12 |
+| 7.º básico | lengua-indigena | LI07 OF E | 4 | 4 | 68 | 8 |
+| 7.º básico | lengua-indigena | LI07 OF F | 5 | 5 | 85 | 10 |
+| 7.º básico | lengua-indigena | LI07 OF G | 6 | 6 | 102 | 12 |
+| 7.º básico | lengua-indigena | LI07 OF H | 6 | 6 | 102 | 12 |
+| 8.º básico | lengua-indigena | LI08 OF A | 5 | 5 | 85 | 10 |
+| 8.º básico | lengua-indigena | LI08 OF B | 4 | 4 | 68 | 8 |
+| 8.º básico | lengua-indigena | LI08 OF C | 4 | 4 | 68 | 8 |
+| 8.º básico | lengua-indigena | LI08 OF D | 4 | 4 | 68 | 8 |
+| 8.º básico | lengua-indigena | LI08 OF E | 4 | 4 | 68 | 8 |
+| 8.º básico | lengua-indigena | LI08 OF F | 5 | 5 | 85 | 10 |
+| 8.º básico | lengua-indigena | LI08 OF G | 5 | 5 | 85 | 10 |
+| 8.º básico | lengua-indigena | LI08 OF H | 6 | 6 | 102 | 12 |
+| 8.º básico | lengua-indigena | LI08 OF I | 6 | 6 | 102 | 12 |
 | 3.º medio HC | lectura-escritura-especializadas | LL-LEES-3y4-OAC-01 | 5 | 5 | 85 | 10 |
 | 4.º medio HC | lectura-escritura-especializadas | LL-LEES-3y4-OAC-01 | 5 | 5 | 85 | 10 |
 | 3.º medio HC | lectura-escritura-especializadas | LL-LEES-3y4-OAC-02 | 4 | 4 | 68 | 8 |
