@@ -28,8 +28,8 @@ El programa fija la cantidad de lecciones de 45 minutos (sección «Estructura d
 | 1.º medio | 3 | 120 | pendiente |
 | 2.º medio | 2 + certificativa | 120 | publicado |
 | 3.º medio | 2 + certificativa | 120 | pendiente |
-| 4.º medio | 2 + certificativa | 120 | pendiente |
-| **Total** | | **860** | **500 publicadas (58,1 %)** |
+| 4.º medio | 2 + certificativa | 120 | publicado |
+| **Total** | | **860** | **620 publicadas (72,1 %)** |
 
 En las unidades certificativas (preparación al examen DELF) el programa admite módulos variables: las 40 clases de cada una son la proyección del proyecto y se revisarán al abrir ese nivel.
 
@@ -125,6 +125,20 @@ El programa pide leer unas 400 palabras, escribir unas 120 y sostener unos 10 mi
 | Exposición oral | conversación guiada | 4 a 5 minutos | unos 10 minutos con interlocutor |
 
 **Límite declarado:** las lecturas de los cuadernos llegan a unas 250 palabras, menos de las que pide el programa para la certificación. El nivel se publicó antes que 1.º medio.
+
+## 3 sexies. Análisis de 4.º medio
+
+Fuente: Programa 8 (Trayectorias I y II, Cuarto Año Medio), último año de francés, con salida en el DELF 1 A4.
+
+- **Estructura oficial:** dos unidades pedagógicas y una certificativa, de al menos 30 horas, con 5 módulos de 8 lecciones. Se respeta: 3 × 5 × 8 = 120 clases.
+- **Habilidades (columna A4 del cuadro 1):** lectora 25 %, auditiva 25 %, escrita 30 %, oral 20 %. Cada unidad tiene 10, 10, 12 y 8 clases.
+- **UP1:** fuentes y estadísticas (voz pasiva, puesta en relieve); emociones y discurso indirecto; finalidad y propuestas; promesas y aliento; elección justificada. El programa agrupa los dos últimos bloques en los módulos 4 y 5; aquí se separan en uno cada uno.
+- **UP2:** causa, comparación y metáfora; hipótesis y condición; concesión y oposición; instrucciones y relato; matiz y síntesis.
+- **UC:** pedir información y relatar; elegir y argumentar; invitar y advertir; transmitir y situar; reclamar, felicitar y simulación A4.
+- **Progresión:** 2.º medio defendía una opinión; 4.º medio atribuye, concede, sintetiza y reformula para otra persona, en ámbitos académico y laboral. Lo ya visto (proponer, aconsejar, emociones) vuelve como repaso con estructuras nuevas. La progresión de 3.º medio se toma del programa oficial.
+- **Extensiones:** lecturas de hasta unas 300 palabras. El aprendizaje esperado oficial habla de unas 400 palabras en 90 minutos; no se alcanza en una clase de cuaderno y debe declararse como límite.
+- **Simulación:** el programa asigna 3 horas; aquí son cuatro clases (lectura, escritura, audición y oral) y no equivalen a la prueba oficial ni certifican nivel.
+- **Contenidos y textos:** situaciones, textos y personajes originales; no se reproducen los del programa. La cultura se limita a datos estables.
 
 ## 4. Arquitectura
 

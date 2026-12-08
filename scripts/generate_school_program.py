@@ -262,12 +262,13 @@ def religion_markdown_sections(item):
 
 def language_markdown_sections(item):
  data=languages.LANGUAGES[item["subject_slug"]]
+ documento=data.get("documento_media",data["documento"]) if item["course_slug"].endswith("-medio") else data["documento"]
  rights=f"""> **Derechos y procedencia:** curso **optativo** de {data['nombre']}. El objetivo anterior es una
-> paráfrasis propia basada en {data['documento']}; los textos del programa son de su titular
+> paráfrasis propia basada en {documento}; los textos del programa son de su titular
 > y no quedan cubiertos por la licencia CC BY-NC-SA 4.0 del proyecto.
 > {data['advertencia']} **Material sin revisión humana.** Consulta [LICENSING.md](../../../LICENSING.md)."""
  reading="Cada clase trae sus propios textos en francés con apoyo en español, dentro del cuaderno del estudiante."
- source=f"""- [{data['documento']}]({item['source_url']}) — Biblioteca Digital Mineduc
+ source=f"""- [{documento}]({item['source_url']}) — Biblioteca Digital Mineduc
 - {data['advertencia']}
 - Consulta: {item['verified_at']}
 - [Inventario de Idiomas](../../../docs/IDIOMAS_INVENTARIO.md)"""
@@ -581,6 +582,7 @@ def write_language_docs(objs):
 ## De dónde sale
 
 - Programa: [{data['documento']}]({data['url']}).
+- Enseñanza media: [{data.get('documento_media',data['documento'])}]({data.get('url_media',data['url'])}).
 - Autoridad: {data['autoridad']}.
 
 ## Niveles publicados
@@ -2191,14 +2193,15 @@ def lesson_page(item, previous_item=None, next_item=None):
  }
  if languages.is_order(item["course_order"]):
   data=languages.LANGUAGES[item["subject_slug"]]
+  documento=data.get("documento_media",data["documento"]) if item["course_slug"].endswith("-medio") else data["documento"]
   reading_items=""
   editorial_note="Curso optativo. Programa de 2002 con vigencia no comprobada. Sin revisión humana."
   texts={
    "objective_eyebrow":"Objetivo del módulo (paráfrasis del proyecto)",
-   "rights":f"<strong>Derechos y procedencia:</strong> paráfrasis propia basada en {esc(data['documento'])}; los textos del programa son de su titular y no se relicencian bajo CC BY-NC-SA 4.0. Textos y diálogos en francés originales. Sin revisión humana.",
+   "rights":f"<strong>Derechos y procedencia:</strong> paráfrasis propia basada en {esc(documento)}; los textos del programa son de su titular y no se relicencian bajo CC BY-NC-SA 4.0. Textos y diálogos en francés originales. Sin revisión humana.",
    "source_heading":"Programa de origen y navegación web",
    "source_note":data["advertencia"],
-   "source_link":data["documento"],"source_origin":"Biblioteca Digital Mineduc",
+   "source_link":documento,"source_origin":"Biblioteca Digital Mineduc",
    "footer":"textos del programa de Francés: derechos de su titular",
   }
  if is_rel(item["course_order"]):

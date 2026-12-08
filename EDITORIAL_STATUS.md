@@ -420,5 +420,6 @@ Un lote solo pasa a “desarrollado” cuando cada clase incluye contenido disci
 | 7.º básico | Francés | 15 | 120 | 120 |
 | 8.º básico | Francés | 15 | 120 | 120 |
 | 2.º medio | Francés | 15 | 120 | 120 |
+| 4.º medio | Francés | 15 | 120 | 120 |
 
 Autor y lector independiente de IA; sin audio y sin revisión humana.

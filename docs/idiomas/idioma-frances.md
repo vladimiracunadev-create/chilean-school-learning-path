@@ -9,11 +9,12 @@
 ## De dónde sale
 
 - Programa: [Programas de Estudio, Idioma Extranjero: Francés, Tomo I (5.º a 8.º básico), Mineduc, diciembre de 2002](https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/408/MONO-338.pdf?sequence=1&isAllowed=y).
+- Enseñanza media: [Programas de Estudio, Idioma Extranjero: Francés, Tomo II (1.º a 4.º medio), Mineduc, 2002](https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/409/MONO-339.pdf?sequence=1&isAllowed=y).
 - Autoridad: Ministerio de Educación de Chile.
 
 ## Niveles publicados
 
-Van 500 de 860 clases planificadas (58,1 %).
+Van 620 de 860 clases planificadas (72,1 %).
 
 | Nivel | Módulos | Clases | Guía | Primera clase | Diccionario |
 |---|---:|---:|---|---|---|
@@ -22,3 +23,4 @@ Van 500 de 860 clases planificadas (58,1 %).
 | 7.º básico | 15 | 120 | [📘 Leer guía](7-basico-frances.md) | [▶ Clase 1](../../curriculum/idiomas-7-basico/frances/idi-fra-7b-oam-01.md#cl-20092) | [📖 Diccionario](../diccionarios/7-basico/frances.md) |
 | 8.º básico | 15 | 120 | [📘 Leer guía](8-basico-frances.md) | [▶ Clase 1](../../curriculum/idiomas-8-basico/frances/idi-fra-8b-oam-01.md#cl-20212) | [📖 Diccionario](../diccionarios/8-basico/frances.md) |
 | 2.º medio | 15 | 120 | [📘 Leer guía](2-medio-frances.md) | [▶ Clase 1](../../curriculum/idiomas-2-medio/frances/idi-fra-2m-oam-01.md#cl-20332) | [📖 Diccionario](../diccionarios/2-medio/frances.md) |
+| 4.º medio | 15 | 120 | [📘 Leer guía](4-medio-frances.md) | [▶ Clase 1](../../curriculum/idiomas-4-medio/frances/idi-fra-4m-oam-01.md#cl-20452) | Pendiente |

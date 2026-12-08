@@ -53,6 +53,11 @@ def program_url(language: str, tag: str) -> str:
     return data.get("url_media", data["url"]) if tag.endswith("M") else data["url"]
 
 
+def program_document(language: str, tag: str) -> str:
+    data = LANGUAGES[language]
+    return data.get("documento_media", data["documento"]) if tag.endswith("M") else data["documento"]
+
+
 def _entries() -> dict[str, dict]:
     found: dict[str, dict] = {}
     for level, by_language in _SOURCE.get("cursos", {}).items():
@@ -194,7 +199,7 @@ def build_sequence(code: str) -> dict | None:
             f"El módulo enseña a {module['objetivo']} en {entry['count']} clases. Gramática en contexto: {module['gramatica']} "
             f"Pronunciación: {module['fonetica']} Cultura: {module['cultura']}"
         ),
-        "prerequisites": "No se exige haber estudiado francés antes." if entry["number"] == 1 else "Retoma las expresiones de los módulos anteriores (aprendizaje en espiral).",
+        "prerequisites": ("No se exige haber estudiado francés antes." if entry["tag"] == "5B" else "Retoma lo aprendido en el curso anterior de francés.") if entry["number"] == 1 else "Retoma las expresiones de los módulos anteriores (aprendizaje en espiral).",
         "vocabulary": ", ".join(fr for fr, _es in module["expresiones"]),
         "official_alignment": {
             "heading": "Alineación con el programa de Francés del Mineduc (2002)",
@@ -203,7 +208,7 @@ def build_sequence(code: str) -> dict | None:
             "indicators": [f"{clase['habilidad']}: {clase['foco']}." for clase in module["clases"]],
             "indicator_origin": "Focos definidos por el proyecto a partir de las habilidades del programa; no son sus aprendizajes esperados literales.",
             "source": program_url(entry["language"], entry["tag"]),
-            "source_label": data["documento"],
+            "source_label": program_document(entry["language"], entry["tag"]),
         },
         "lessons": [_lesson(entry, index) for index in range(entry["count"])],
     }

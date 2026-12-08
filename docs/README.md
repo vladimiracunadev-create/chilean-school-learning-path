@@ -85,7 +85,7 @@ Aquí puedes responder:
 <!-- /EPJA:fila -->
 <!-- REL:fila -->
 | Ver Religión (optativa) | [Religión](religion/README.md) | 969 clases en 1.º básico, 2.º básico, 3.º básico, 4.º básico, 5.º básico, 6.º básico, 7.º básico, 8.º básico, 1.º medio, 2.º medio, 3.º medio, 4.º medio; sin revisión de la autoridad religiosa ni humana; ver el [inventario](RELIGION_INVENTARIO.md) |
-| Ver Francés (optativo) | [Idiomas](idiomas/README.md) | 500 clases de 5.º a 8.º básico y 2.º medio (de 860 de la fase) y sus diccionarios de francés; programa de 2002 con vigencia no comprobada |
+| Ver Francés (optativo) | [Idiomas](idiomas/README.md) | 620 clases de 5.º a 8.º básico, 2.º medio y 4.º medio (de 860 de la fase) y sus diccionarios de francés; programa de 2002 con vigencia no comprobada |
 <!-- /REL:fila -->
 | Entender Markdown y HTML | [Formatos](FORMATOS.md) | correspondencia de 16.295 clases y 4.156 experiencias integradas |
 | Entender cómo se versiona y publica | [Flujo de contenido](CONTENT_LIFECYCLE.md) | fuente, versión, changelog, generación, CI, Pages y rollback |

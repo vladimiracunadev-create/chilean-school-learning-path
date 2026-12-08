@@ -9,7 +9,7 @@
 > Según el programa de Francés del Mineduc (2002), trabajado con redacción propia: aprender a sostener una posición, contradecir con respeto y dar apoyo a otra persona.
 
 > **Derechos y procedencia:** curso **optativo** de Francés. El objetivo anterior es una
-> paráfrasis propia basada en Programas de Estudio, Idioma Extranjero: Francés, Tomo I (5.º a 8.º básico), Mineduc, diciembre de 2002; los textos del programa son de su titular
+> paráfrasis propia basada en Programas de Estudio, Idioma Extranjero: Francés, Tomo II (1.º a 4.º medio), Mineduc, 2002; los textos del programa son de su titular
 > y no quedan cubiertos por la licencia CC BY-NC-SA 4.0 del proyecto.
 > Es un programa de 2002, anterior a las Bases Curriculares actuales: fue aprobado para aplicarse desde 2003 en los establecimientos que lo eligieran (marco de los Decretos 240 de 1999 y 220 de 1998). El proyecto no comprobó que siga vigente. **Material sin revisión humana.** Consulta [LICENSING.md](../../../LICENSING.md).
 
@@ -38,7 +38,7 @@
 
 > **Origen:** Focos definidos por el proyecto a partir de las habilidades del programa; no son sus aprendizajes esperados literales.
 
-- [Programas de Estudio, Idioma Extranjero: Francés, Tomo I (5.º a 8.º básico), Mineduc, diciembre de 2002](https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/409/MONO-339.pdf?sequence=1&isAllowed=y)
+- [Programas de Estudio, Idioma Extranjero: Francés, Tomo II (1.º a 4.º medio), Mineduc, 2002](https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/409/MONO-339.pdf?sequence=1&isAllowed=y)
 
 ## Lecturas y textos
 Cada clase trae sus propios textos en francés con apoyo en español, dentro del cuaderno del estudiante.
@@ -1980,7 +1980,7 @@ Respuesta: Ce n’est pas toujours vrai : certains préfèrent dessiner.
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.
 
 ## Fuente
-- [Programas de Estudio, Idioma Extranjero: Francés, Tomo I (5.º a 8.º básico), Mineduc, diciembre de 2002](https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/409/MONO-339.pdf?sequence=1&isAllowed=y) — Biblioteca Digital Mineduc
+- [Programas de Estudio, Idioma Extranjero: Francés, Tomo II (1.º a 4.º medio), Mineduc, 2002](https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/409/MONO-339.pdf?sequence=1&isAllowed=y) — Biblioteca Digital Mineduc
 - Es un programa de 2002, anterior a las Bases Curriculares actuales: fue aprobado para aplicarse desde 2003 en los establecimientos que lo eligieran (marco de los Decretos 240 de 1999 y 220 de 1998). El proyecto no comprobó que siga vigente.
 - Consulta: 2026-12-07
 - [Inventario de Idiomas](../../../docs/IDIOMAS_INVENTARIO.md)
