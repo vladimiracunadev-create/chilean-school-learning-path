@@ -28,3 +28,11 @@ Para las personas que estudian Inglés en la modalidad EPJA hay un diccionario p
 | Nivel | Inglés: palabras + verbos nuevos | Abrir |
 |---|---:|---|
 | EPJA Educación Básica Nivel 2 (5.º y 6.º básico) | 273 + 51 | [Inglés](epja-basica-n2/ingles.md) |
+
+## Francés (curso optativo)
+
+Diccionarios del [curso optativo de Francés](../idiomas/idioma-frances.md), con pronunciación AFI y aproximada. Selección propia, sin revisión humana y sin audio.
+
+| Nivel | Francés: palabras + verbos | Abrir |
+|---|---:|---|
+| 5.º básico | 330 + 51 | [Francés](5-basico/frances.md) |

@@ -1,8 +1,8 @@
 # Planificación curricular chilena
 
-## 15.795 clases · 4.156 experiencias integradas · 4.305 OA · 12 niveles
+## 15.865 clases · 4.156 experiencias integradas · 4.320 OA · 12 niveles
 
-El catálogo contiene 19.951 registros pedagógicos: 15.795 clases disciplinares y 4.156 experiencias de integración transversal. Las experiencias integradas no son clases independientes.
+El catálogo contiene 20.021 registros pedagógicos: 15.865 clases disciplinares y 4.156 experiencias de integración transversal. Las experiencias integradas no son clases independientes.
 
 > Formación común, propuestas, asignaturas según contexto y electivos se distinguen; no representan una carga simultánea.
 

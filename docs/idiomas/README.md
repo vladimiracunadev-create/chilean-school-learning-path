@@ -1,0 +1,9 @@
+# Idiomas (cursos optativos)
+
+[⬅️ Documentación](../README.md) · [Inventario de la fase](../IDIOMAS_INVENTARIO.md) · [Diccionarios](../diccionarios/README.md)
+
+Cada idioma tiene su página de entrada y se recorre **una clase por vez**. Estos cursos no cambian las cifras de los niveles comunes.
+
+| Idioma | Niveles publicados | Clases publicadas | Clases planificadas |
+|---|---|---:|---:|
+| [Francés](idioma-frances.md) | 5.º básico | 70 | 860 |

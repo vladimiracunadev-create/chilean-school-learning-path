@@ -394,9 +394,9 @@ Avance de la fase: 969 clases publicadas, todas con cuaderno (100 %). Cursos pro
 
 - 12 niveles, desde 1° básico hasta 4° medio, más 27 electivos HC, especialidades técnico-profesionales de 3° y 4° medio, asignaturas de EPJA y cursos optativos de Religión.
 - 136 asignaturas o denominaciones curriculares (35 de formación general, 27 electivos HC, 53 de formación técnico-profesional contando las menciones como denominaciones propias, y 17 de EPJA, más 4 de Religión).
-- 4.305 objetivos: 4.152 OA oficiales y 153 objetivos o unidades de Religión (optativa).
+- 4.320 objetivos: 4.152 OA oficiales y 153 objetivos o unidades de Religión (optativa).
 - 595 vínculos de lectura asociados por MINEDUC.
-- 4.305 páginas HTML de OA con anclas estables para 20.021 registros pedagógicos: 15.865 clases y 4.156 experiencias integradas.
+- 4.320 páginas HTML de OA con anclas estables para 20.021 registros pedagógicos: 15.865 clases y 4.156 experiencias integradas.
 
 ## Próximo gate editorial
 

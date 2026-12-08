@@ -263,7 +263,8 @@ def religion_markdown_sections(item):
 def language_markdown_sections(item):
  data=languages.LANGUAGES[item["subject_slug"]]
  rights=f"""> **Derechos y procedencia:** curso **optativo** de {data['nombre']}. El objetivo anterior es una
-> paráfrasis propia basada en {data['documento']}; los textos del programa son de su titular.
+> paráfrasis propia basada en {data['documento']}; los textos del programa son de su titular
+> y no quedan cubiertos por la licencia CC BY-NC-SA 4.0 del proyecto.
 > {data['advertencia']} **Material sin revisión humana.** Consulta [LICENSING.md](../../../LICENSING.md)."""
  reading="Cada clase trae sus propios textos en francés con apoyo en español, dentro del cuaderno del estudiante."
  source=f"""- [{data['documento']}]({item['source_url']}) — Biblioteca Digital Mineduc

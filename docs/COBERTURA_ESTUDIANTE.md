@@ -4,7 +4,7 @@ Este panel cuenta únicamente clases que publican un **cuaderno del estudiante**
 
 Se informa por separado la **validación automática** (estructura, cantidad, verificación aritmética de las respuestas calculables, ejercicios repetidos y plantillas dominantes) y la **revisión profesional**. Ninguna clase de este panel tiene revisión disciplinar humana documentada: el estado de revisión es *pendiente*.
 
-**Resumen:** 15559 de 15.795 clases desarrolladas tienen cuaderno del estudiante (98,5 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
+**Resumen:** 15629 de 15.865 clases desarrolladas tienen cuaderno del estudiante (98,5 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
 
 ## Cobertura por nivel
 
@@ -44,6 +44,18 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | Religión 2.º medio | 82 | 82 | 0 | completo | 0 | 1.394 | 164 | pendiente |
 | Religión 3.º medio | 98 | 98 | 0 | completo | 0 | 1.666 | 196 | pendiente |
 | Religión 4.º medio | 103 | 103 | 0 | completo | 0 | 1.751 | 206 | pendiente |
+| Idiomas 1.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Idiomas 2.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Idiomas 3.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Idiomas 4.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Idiomas 5.º básico | 70 | 70 | 0 | completo | 0 | 1.190 | 140 | pendiente |
+| Idiomas 6.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Idiomas 7.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Idiomas 8.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Idiomas 1.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Idiomas 2.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Idiomas 3.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Idiomas 4.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
 
 ## Objetivos con cuaderno
 
@@ -1502,6 +1514,21 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | 2.º medio | historia-geografia-ciencias-sociales | HI2M OA 23 | 6 | 6 | 102 | 12 |
 | 2.º medio | historia-geografia-ciencias-sociales | HI2M OA 24 | 6 | 6 | 102 | 12 |
 | 2.º medio | historia-geografia-ciencias-sociales | HI2M OA 25 | 6 | 6 | 102 | 12 |
+| Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-01 | 4 | 4 | 68 | 8 |
+| Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-02 | 4 | 4 | 68 | 8 |
+| Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-03 | 4 | 4 | 68 | 8 |
+| Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-04 | 4 | 4 | 68 | 8 |
+| Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-05 | 4 | 4 | 68 | 8 |
+| Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-06 | 5 | 5 | 85 | 10 |
+| Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-07 | 5 | 5 | 85 | 10 |
+| Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-08 | 5 | 5 | 85 | 10 |
+| Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-09 | 5 | 5 | 85 | 10 |
+| Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-10 | 5 | 5 | 85 | 10 |
+| Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-11 | 5 | 5 | 85 | 10 |
+| Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-12 | 5 | 5 | 85 | 10 |
+| Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-13 | 5 | 5 | 85 | 10 |
+| Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-14 | 5 | 5 | 85 | 10 |
+| Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-15 | 5 | 5 | 85 | 10 |
 | 7.º básico | ingles | IN07 OA 01 | 5 | 5 | 85 | 10 |
 | 7.º básico | ingles | IN07 OA 02 | 5 | 5 | 85 | 10 |
 | 7.º básico | ingles | IN07 OA 03 | 5 | 5 | 85 | 10 |

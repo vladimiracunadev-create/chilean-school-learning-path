@@ -520,7 +520,7 @@ La entrada recomendada para una persona docente es la [guía de competencias, di
 | Ciclo de evidencia | Un ejemplo sintético completo | [Ciclo de evidencia](docs/EVIDENCE_CYCLE.md) | Separa observación, patrón, hipótesis, intervención, práctica y reevaluación. |
 | Marcos de evaluación | PAES, SIMCE, PISA, TIMSS, PIRLS e interno | [Qué se hizo con cada marco](docs/ASSESSMENT_FRAMEWORKS.md) | Son vistas desacopladas; nunca modifican los OA ni se presentan como currículo. |
 
-Los siete dominios son **competencia lectora** (20 habilidades), **matemática** (14), **científica** (11), **pensamiento crítico** (11), **alfabetización de datos** (10), **escritura y comunicación** (10) y **competencia digital e informacional** (10). La primera versión desarrolla seis trayectorias demostrativas: inferencia y evidencia, resolución matemática, evidencia científica, alfabetización de datos, escritura argumentativa y evaluación de fuentes digitales. Esto es una base extensible, **no un mapeo exhaustivo de los 4.305 OA**.
+Los siete dominios son **competencia lectora** (20 habilidades), **matemática** (14), **científica** (11), **pensamiento crítico** (11), **alfabetización de datos** (10), **escritura y comunicación** (10) y **competencia digital e informacional** (10). La primera versión desarrolla seis trayectorias demostrativas: inferencia y evidencia, resolución matemática, evidencia científica, alfabetización de datos, escritura argumentativa y evaluación de fuentes digitales. Esto es una base extensible, **no un mapeo exhaustivo de los 4.320 OA**.
 
 ### Cómo se conecta realmente con una clase existente
 

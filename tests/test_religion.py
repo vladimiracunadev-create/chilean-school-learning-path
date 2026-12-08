@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import grade_religion_lessons as rel  # noqa: E402
 import student_lessons as sl  # noqa: E402
 CATALOG = json.loads((ROOT / "curriculum/catalog.json").read_text(encoding="utf-8"))
-CLASSES = [item for item in CATALOG["classes"] if item["course_order"] >= rel.MIN_ORDER]
+CLASSES = [item for item in CATALOG["classes"] if (rel.MIN_ORDER <= item["course_order"] <= rel.MAX_ORDER)]
 
 
 class ReligionSourceTests(unittest.TestCase):
@@ -97,7 +97,7 @@ class ReligionCatalogTests(unittest.TestCase):
     def test_religion_stays_out_of_common_levels(self):
         for item in CATALOG["classes"]:
             is_religion = item["oa_code"].startswith(rel.CODE_PREFIX)
-            self.assertEqual(is_religion, item["course_order"] >= rel.MIN_ORDER, item["oa_code"])
+            self.assertEqual(is_religion, (rel.MIN_ORDER <= item["course_order"] <= rel.MAX_ORDER), item["oa_code"])
             self.assertEqual(is_religion, item["coverage"] == rel.COVERAGE, item["oa_code"])
         self.assertEqual(len(CLASSES), sum(entry["count"] for entry in rel.ENTRIES.values()))
 

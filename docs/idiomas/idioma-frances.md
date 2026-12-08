@@ -1,0 +1,20 @@
+# Francés
+
+[⬅️ Índice de Idiomas](README.md) · [Inventario de la fase](../IDIOMAS_INVENTARIO.md)
+
+**[▶ Empezar por la clase 1 de 5.º básico](../../curriculum/idiomas-5-basico/frances/idi-fra-5b-oam-01.md#cl-19952)**
+
+> **Importante.** Curso **optativo**. Es un programa de 2002, anterior a las Bases Curriculares actuales: fue aprobado para aplicarse desde 2003 en los establecimientos que lo eligieran (marco de los Decretos 240 de 1999 y 220 de 1998). El proyecto no comprobó que siga vigente. Textos y diálogos originales; **sin audio** y **sin revisión humana**.
+
+## De dónde sale
+
+- Programa: [Programas de Estudio, Idioma Extranjero: Francés, Tomo I (5.º a 8.º básico), Mineduc, diciembre de 2002](https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/408/MONO-338.pdf?sequence=1&isAllowed=y).
+- Autoridad: Ministerio de Educación de Chile.
+
+## Niveles publicados
+
+Van 70 de 860 clases planificadas (8,1 %).
+
+| Nivel | Módulos | Clases | Guía | Primera clase | Diccionario |
+|---|---:|---:|---|---|---|
+| 5.º básico | 15 | 70 | [📘 Leer guía](5-basico-frances.md) | [▶ Clase 1](../../curriculum/idiomas-5-basico/frances/idi-fra-5b-oam-01.md#cl-19952) | [📖 Diccionario](../diccionarios/5-basico/frances.md) |

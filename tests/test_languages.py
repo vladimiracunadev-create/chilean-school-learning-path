@@ -1,14 +1,16 @@
 """Idiomas (Fase E): cifras del piloto, navegación clase por clase y puerta de entrada."""
 import json
 import re
+import sys
 import unittest
 from collections import defaultdict
 from pathlib import Path
 
-from tests.test_religion_entry import INDEX, SITE, target_exists
-from tests.test_religion_navigation import ARTICLE, NAV, resolve
+from test_religion_entry import INDEX, SITE, target_exists
+from test_religion_navigation import ARTICLE, NAV, resolve
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
 CATALOG = json.loads((ROOT / "curriculum/catalog.json").read_text(encoding="utf-8"))
 CLASSES = [i for i in CATALOG["classes"] if i["coverage"] == "idiomas-optativo"]
 SOURCE = json.loads((ROOT / "sources/idiomas-programas.json").read_text(encoding="utf-8"))
@@ -25,7 +27,7 @@ class LanguageTests(unittest.TestCase):
         self.assertEqual(sum(SOURCE["plan"]["frances"].values()), 860)
 
     def test_every_class_has_a_full_notebook(self):
-        from scripts import student_lessons as sl
+        import student_lessons as sl
         sl.load_all()
         for item in CLASSES:
             content = sl.REGISTRY.get((item["oa_code"], item["lesson"]))
