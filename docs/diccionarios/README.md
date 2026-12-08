@@ -43,3 +43,11 @@ Diccionarios del [curso optativo de Francés](../idiomas/idioma-frances.md), con
 | 2.º medio | 528 + 96 | [Francés](2-medio/frances.md) |
 | 3.º medio | 415 + 62 | [Francés](3-medio/frances.md) |
 | 4.º medio | 675 + 138 | [Francés](4-medio/frances.md) |
+
+## Diccionarios de consulta
+
+Idiomas para los que **no se encontró un programa vigente del Mineduc**. No son asignaturas: no tienen clases, cuadernos ni objetivos. Son una propuesta propia, escrita por IA y sin revisión humana, organizada por etapas A1, A2 y B1 sin repetir entradas. Cada archivo explica cómo los implementan los colegios.
+
+| Idioma | A1 | A2 | B1 | Total |
+|---|---:|---:|---:|---:|
+| Alemán | [529](consulta/aleman/a1.md) | [700](consulta/aleman/a2.md) | [1071](consulta/aleman/b1.md) | 2300 |

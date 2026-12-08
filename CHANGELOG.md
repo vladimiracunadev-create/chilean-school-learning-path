@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-08 · Diccionarios de consulta: alemán
+
+- Primer diccionario de consulta (idiomas sin programa vigente del Mineduc encontrado), separado de las asignaturas: sin clases, cuadernos ni objetivos.
+- Alemán por etapas, sin repetir entradas: A1 @A1, A2 @A2, B1 @B1. Sustantivos con artículo y plural; verbos con presente y Perfekt; AFI y pronunciación aproximada.
+- Cada archivo dice qué se encontró (07-12-2026) y cómo lo implementan los colegios (art. 31 de la Ley General de Educación y apoyo DSD/ZfA).
+- Cada entrada pasó por un lector de IA distinto del autor. Límites: sin revisión humana ni audio; la AFI se revisó sin cotejarla con un diccionario de pronunciación.
+
 ## 2026-12-08 · Fase E (Idiomas): Francés, 3.º medio
 
 - **120 clases** de Francés de 3.º medio (3 unidades × 5 módulos × 8 lecciones), cada una con cuaderno del estudiante y recorridas una por vez. Habilidad principal: 24 comprensión auditiva, 60 lectora, 12 expresión oral y 24 escrita.

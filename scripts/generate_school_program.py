@@ -8,6 +8,7 @@ import re
 import shutil
 from pathlib import Path
 from urllib.parse import quote
+import consultation_dictionaries as consulta
 from build_school_curriculum import ROOT,SNAPSHOT,CURRICULUM,slugify,topic_from
 from grade_one_lessons import build_grade_one_lessons
 from grade_one_math_lessons import build_math_sequence, transversal_links
@@ -2561,7 +2562,7 @@ def main():
  else:documentation_pages=[]
  (ROOT/"site"/"catalog.json").write_text(json.dumps(cat,ensure_ascii=False)+"\n",encoding="utf-8")
  (ROOT/"site"/"updates.json").write_text(json.dumps(changelog_updates(),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
- patch_religion_entry(objs);patch_language_entry(objs)
+ patch_religion_entry(objs);patch_language_entry(objs);consulta.patch_portal(consulta.build(True))
  version_public_data()
  version_public_data()
  reviews_site=ROOT/"site"/"reviews";reviews_site.mkdir(parents=True,exist_ok=True)

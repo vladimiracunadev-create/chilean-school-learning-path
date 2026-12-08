@@ -17,6 +17,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 OUT = ROOT / "docs" / "diccionarios"
 sys.path.insert(0, str(HERE))
+import consultation_dictionaries as consulta  # noqa: E402
+
 DATA = HERE  # carpeta con dict_data_*.py; se cambia con --data-dir
 
 LEVELS = {
@@ -387,18 +389,21 @@ def main(argv: list[str]) -> int:
         print(f"{len(problems)} palabras repetidas entre niveles")
         return 1
     french_summary = french(check_only)
+    consulta_summary = consulta.build(check_only)
     if not check_only:
-        write_index(summary, epja_summary, french_summary)
+        write_index(summary, epja_summary, french_summary, consulta_summary)
     for slug, name, n_es, n_en in summary:
         print(f"{name}: español {n_es[0]} palabras + {n_es[1]} verbos · inglés {n_en[0]} palabras + {n_en[1]} verbos")
     for slug, name, n_w, n_v in epja_summary:
         print(f"{name}: inglés {n_w} palabras + {n_v} verbos")
     for slug, name, n_w, n_v in french_summary:
         print(f"{name}: francés {n_w} palabras + {n_v} verbos")
+    for code, counts in consulta_summary:
+        print(f"consulta {code}: " + " · ".join(f"{stage} {n}" for stage, n in counts.items()))
     return 0
 
 
-def write_index(summary, epja_summary=(), french_summary=()) -> None:
+def write_index(summary, epja_summary=(), french_summary=(), consulta_summary=()) -> None:
     lines = [
         "# Diccionarios por nivel: español e inglés", "",
         "[Volver al README principal](../../README.md) · [Glosario del proyecto](../GLOSARIO.md)", "",
@@ -440,6 +445,7 @@ def write_index(summary, epja_summary=(), french_summary=()) -> None:
         ]
         for slug, name, n_w, n_v in french_summary:
             lines.append(f"| {name} | {n_w} + {n_v} | [Francés]({slug}/frances.md) |")
+    lines += consulta.index_lines(consulta_summary)
     lines.append("")
     (OUT / "README.md").write_text("\n".join(lines), encoding="utf-8", newline="\n")
 
