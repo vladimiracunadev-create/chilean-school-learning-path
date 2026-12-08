@@ -26,10 +26,10 @@ El programa fija la cantidad de lecciones de 45 minutos (sección «Estructura d
 | 7.º básico | 3 | 120 | pendiente |
 | 8.º básico | 2 + certificativa | 120 | publicado |
 | 1.º medio | 3 | 120 | pendiente |
-| 2.º medio | 2 + certificativa | 120 | pendiente |
+| 2.º medio | 2 + certificativa | 120 | publicado |
 | 3.º medio | 2 + certificativa | 120 | pendiente |
 | 4.º medio | 2 + certificativa | 120 | pendiente |
-| **Total** | | **860** | **260 publicadas (30,2 %)** |
+| **Total** | | **860** | **380 publicadas (44,2 %)** |
 
 En las unidades certificativas (preparación al examen DELF) el programa admite módulos variables: las 40 clases de cada una son la proyección del proyecto y se revisarán al abrir ese nivel.
 
@@ -88,6 +88,29 @@ En la unidad certificativa el programa admite módulos variables: los cinco de o
 | Carta | unas 60 palabras | unas 100, con propuesta o invitación |
 
 **Límite declarado:** los cuadernos usan como progresión textos de unas 100 a 200 palabras y escuchas de 80 a 140; las extensiones que el programa pide para la certificación (unas 300 palabras y 1 minuto y medio) solo se practican en parte, en la simulación final.
+
+## 3 quinquies. Análisis de 2.º medio
+
+Programa 6, trayectoria I (francés desde 5.º básico; lo comparte con las trayectorias II y III): dos unidades pedagógicas y una certificativa que prepara el DELF 1 A2. Habilidades según la columna A2: lectora 25 %, auditiva 25 %, escrita 20 %, oral 30 %, exactas en cada unidad (10, 10, 8, 12) y en las 120 clases (30, 30, 24, 36).
+
+| Unidad | Módulos (objetivo comunicativo) | Gramática en contexto | Clases |
+|---|---|---|---:|
+| 1 · Conseiller et raconter | aconsejar; disculparse y enojarse; relatar; prevenir; defender y apoyar | si + imperfecto + condicional, dos pasados, imperativo, pronombres | 40 |
+| 2 · Réagir et argumenter | emociones; argumentar y rechazar; sorpresa y alivio; consejos; opinar | subjuntivo, causa y finalidad, en e y, relativos, participios | 40 |
+| 3 · Hacia el DELF A2 (certificativa) | sentimientos e intenciones; problema; argumentar; matizar; simulación | pronombres tónicos, oposición, nominalización, comparativos | 40 |
+
+El programa pide leer unas 400 palabras, escribir unas 120 y sostener unos 10 minutos de intercambio oral; el cuaderno limita la lectura a unas 250 y trabaja lo oral en intervenciones breves. La simulación A2 del programa no evalúa comprensión auditiva, que se ejercita durante el año.
+
+**Progresión** (8.º según la dosificación del proyecto; 1.º medio según su programa):
+
+| Tema | En 8.º | En 1.º medio | En 2.º medio |
+|---|---|---|---|
+| Consejo e hipótesis | tu devrais como fórmula | primeros consejos e hipótesis | si + imperfecto + condicional |
+| Pasado | imperfecto y passé composé | recuerdos breves y comparación | relato cronológico situado |
+| Opinión | apreciación con una razón | opinar y defender; unas 100 palabras | matizar y replicar; unas 120 palabras |
+| Exposición oral | conversación guiada | 4 a 5 minutos | unos 10 minutos con interlocutor |
+
+**Límite declarado:** las lecturas de los cuadernos llegan a unas 250 palabras, menos de las que pide el programa para la certificación. El nivel se publicó antes que 1.º medio.
 
 ## 4. Arquitectura
 

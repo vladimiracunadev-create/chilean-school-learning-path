@@ -4,7 +4,7 @@ Este panel cuenta únicamente clases que publican un **cuaderno del estudiante**
 
 Se informa por separado la **validación automática** (estructura, cantidad, verificación aritmética de las respuestas calculables, ejercicios repetidos y plantillas dominantes) y la **revisión profesional**. Ninguna clase de este panel tiene revisión disciplinar humana documentada: el estado de revisión es *pendiente*.
 
-**Resumen:** 15819 de 16.055 clases desarrolladas tienen cuaderno del estudiante (98,5 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
+**Resumen:** 15939 de 16.175 clases desarrolladas tienen cuaderno del estudiante (98,5 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
 
 ## Cobertura por nivel
 
@@ -53,7 +53,7 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | Idiomas 7.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
 | Idiomas 8.º básico | 120 | 120 | 0 | completo | 0 | 2.040 | 240 | pendiente |
 | Idiomas 1.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
-| Idiomas 2.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Idiomas 2.º medio | 120 | 120 | 0 | completo | 0 | 2.040 | 240 | pendiente |
 | Idiomas 3.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
 | Idiomas 4.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
 
@@ -1514,6 +1514,21 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | 2.º medio | historia-geografia-ciencias-sociales | HI2M OA 23 | 6 | 6 | 102 | 12 |
 | 2.º medio | historia-geografia-ciencias-sociales | HI2M OA 24 | 6 | 6 | 102 | 12 |
 | 2.º medio | historia-geografia-ciencias-sociales | HI2M OA 25 | 6 | 6 | 102 | 12 |
+| Idiomas 2.º medio | frances | IDI-FRA-2M-OAM-01 | 8 | 8 | 136 | 16 |
+| Idiomas 2.º medio | frances | IDI-FRA-2M-OAM-02 | 8 | 8 | 136 | 16 |
+| Idiomas 2.º medio | frances | IDI-FRA-2M-OAM-03 | 8 | 8 | 136 | 16 |
+| Idiomas 2.º medio | frances | IDI-FRA-2M-OAM-04 | 8 | 8 | 136 | 16 |
+| Idiomas 2.º medio | frances | IDI-FRA-2M-OAM-05 | 8 | 8 | 136 | 16 |
+| Idiomas 2.º medio | frances | IDI-FRA-2M-OAM-06 | 8 | 8 | 136 | 16 |
+| Idiomas 2.º medio | frances | IDI-FRA-2M-OAM-07 | 8 | 8 | 136 | 16 |
+| Idiomas 2.º medio | frances | IDI-FRA-2M-OAM-08 | 8 | 8 | 136 | 16 |
+| Idiomas 2.º medio | frances | IDI-FRA-2M-OAM-09 | 8 | 8 | 136 | 16 |
+| Idiomas 2.º medio | frances | IDI-FRA-2M-OAM-10 | 8 | 8 | 136 | 16 |
+| Idiomas 2.º medio | frances | IDI-FRA-2M-OAM-11 | 8 | 8 | 136 | 16 |
+| Idiomas 2.º medio | frances | IDI-FRA-2M-OAM-12 | 8 | 8 | 136 | 16 |
+| Idiomas 2.º medio | frances | IDI-FRA-2M-OAM-13 | 8 | 8 | 136 | 16 |
+| Idiomas 2.º medio | frances | IDI-FRA-2M-OAM-14 | 8 | 8 | 136 | 16 |
+| Idiomas 2.º medio | frances | IDI-FRA-2M-OAM-15 | 8 | 8 | 136 | 16 |
 | Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-01 | 4 | 4 | 68 | 8 |
 | Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-02 | 4 | 4 | 68 | 8 |
 | Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-03 | 4 | 4 | 68 | 8 |
@@ -3376,6 +3391,6 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 - Al menos 12 ejercicios cerrados repartidos en los 5 niveles (recuperación, comprensión, aplicación, razonamiento y desafío), más una situación auténtica y 3 preguntas de autoevaluación.
 - Respuesta y explicación de cada ejercicio; las respuestas aritméticas se recalculan automáticamente.
 - Actividad abierta con ejemplo de respuesta, criterios, evidencias aceptables, errores frecuentes y retroalimentación.
-- Ninguna plantilla de enunciado puede superar el 50 % de los ejercicios de una clase. Un enunciado idéntico entre asignaturas distintas es un error; dentro de una misma asignatura se admite como repaso de un concepto que reaparece (1890 preguntas de repaso hoy).
+- Ninguna plantilla de enunciado puede superar el 50 % de los ejercicios de una clase. Un enunciado idéntico entre asignaturas distintas es un error; dentro de una misma asignatura se admite como repaso de un concepto que reaparece (1894 preguntas de repaso hoy).
 
 Los mínimos son un piso, no una meta: una clase no mejora por tener más ejercicios si éstos repiten la misma idea.
