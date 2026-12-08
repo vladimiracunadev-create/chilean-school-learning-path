@@ -3,7 +3,7 @@
 ## 2026-12-08 · Fase E (Idiomas): Francés, 4.º medio
 
 - **120 clases** de Francés de 4.º medio en 15 módulos, cada una con cuaderno del estudiante: dos unidades comunicativas y una de preparación inspirada en el DELF A4 (práctica propia, no es material oficial). Habilidad principal: lectora 30, auditiva 30, escrita 36, oral 24.
-- Diccionario de francés de 4.º medio, sin repetir los de niveles anteriores.
+- Diccionario de francés de 4.º medio: 675 palabras y 138 verbos, sin repetir los de niveles anteriores.
 - Cuadernos y diccionario releídos por lectores de IA distintos de sus autores.
 - Corrección: las fichas de enseñanza media rotulaban la fuente como «Tomo I»; es el Tomo II. Desde 6.º ya no dicen que no se exige haber estudiado francés.
 - Fuente: Programas de Estudio de Francés del Mineduc (2002), cuya vigencia no se comprobó. Lecturas de hasta unas 300 palabras, bajo las 400 del programa. Sin audio y sin revisión humana.

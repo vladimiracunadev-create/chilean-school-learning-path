@@ -36,7 +36,7 @@ mensuel|adjetivo|/mɑ̃.sɥɛl/|mã-SÜEL|mensual|Que ocurre cada mes.|Le bullet
 annuel|adjetivo|/a.nɥɛl/|a-NÜEL|anual|Que ocurre cada año.|Le rapport annuel est en ligne.|El informe anual está en línea.|fuentes y cifras
 provenance|sustantivo femenino|/pʁɔv.nɑ̃s/|prov-NÃS|procedencia|Lugar de origen.|La provenance de la photo est inconnue.|La procedencia de la foto es desconocida.|fuentes y cifras
 origine|sustantivo femenino|/ɔ.ʁi.ʒin/|o-ri-ZHIN|origen|Punto de partida.|Quelle est l’origine de ce texte ?|¿Cuál es el origen de este texto?|fuentes y cifras
-document|sustantivo masculino|/dɔ.ky.mɑ̃/|do-kü-MÃ|documento|Texto o imagen que informa.|Ce document compte deux pages.|Este documento tiene dos páginas.|fuentes y cifras
+document|sustantivo masculino|/dɔ.ky.mɑ̃/|do-kü-Mã|documento|Texto o imagen que informa.|Ce document compte deux pages.|Este documento tiene dos páginas.|fuentes y cifras
 citation|sustantivo femenino|/si.ta.sjɔ̃/|si-ta-SIÕ|cita textual|Palabras de otro reproducidas.|Mets la citation entre guillemets.|Pon la cita entre comillas.|fuentes y cifras
 guillemets|sustantivo masculino|/ɡij.mɛ/|guiy-ME|comillas|Signos que encierran una cita; en plural.|N’oublie pas les guillemets.|No olvides las comillas.|fuentes y cifras
 rapport|sustantivo masculino|/ʁa.pɔʁ/|ra-POR|informe; relación|Texto que da cuenta de algo.|Le rapport propose trois mesures.|El informe propone tres medidas.|fuentes y cifras
@@ -45,13 +45,13 @@ décryptage|sustantivo masculino|/de.kʁip.taʒ/|de-krip-TAZH|análisis explicat
 intox|sustantivo femenino|/ɛ̃.tɔks/|ẽ-TOKS|desinformación (coloquial)|Noticia falsa difundida adrede.|Cette histoire, c’est de l’intox.|Esa historia es pura desinformación.|fuentes y cifras
 lectorat|sustantivo masculino|/lɛk.tɔ.ʁa/|lek-to-RA|público lector|Conjunto de lectores.|Le lectorat de ce site est jeune.|El público de este sitio es joven.|fuentes y cifras
 source officielle|sustantivo femenino|/suʁs ɔ.fi.sjɛl/|SURS o-fi-SIEL|fuente oficial|Origen reconocido por la autoridad.|Cite une source officielle.|Cita una fuente oficial.|fuentes y cifras
-recensement|sustantivo masculino|/ʁə.sɑ̃s.mɑ̃/|rö-sãs-MÃ|censo|Conteo de la población.|Le recensement a lieu cette année.|El censo es este año.|fuentes y cifras
+recensement|sustantivo masculino|/ʁə.sɑ̃s.mɑ̃/|rö-sãs-Mã|censo|Conteo de la población.|Le recensement a lieu cette année.|El censo es este año.|fuentes y cifras
 dizaine|sustantivo femenino|/di.zɛn/|di-ZEN|decena|Grupo de unos diez.|Une dizaine d’élèves manquent.|Faltan unos diez alumnos.|fuentes y cifras
 centaine|sustantivo femenino|/sɑ̃.tɛn/|sã-TEN|centenar|Grupo de unos cien.|Une centaine de personnes répondent.|Responden un centenar de personas.|fuentes y cifras
 millier|sustantivo masculino|/mi.lje/|mi-LIE|millar|Grupo de unos mil.|Des milliers de jeunes lisent en ligne.|Miles de jóvenes leen en línea.|fuentes y cifras
 désespoir|sustantivo masculino|/de.zɛs.pwaʁ/|de-zes-PUAR|desesperación|Pérdida de la esperanza.|Il pleurait de désespoir.|Lloraba de desesperación.|emociones
-enchantement|sustantivo masculino|/ɑ̃.ʃɑ̃t.mɑ̃/|ã-shãt-MÃ|encanto|Alegría maravillada.|Le concert fut un enchantement.|El concierto fue un encanto.|emociones
-ravissement|sustantivo masculino|/ʁa.vis.mɑ̃/|ra-vis-MÃ|embeleso|Gran placer que arrebata.|Elle écoute avec ravissement.|Escucha embelesada.|emociones
+enchantement|sustantivo masculino|/ɑ̃.ʃɑ̃t.mɑ̃/|ã-shãt-Mã|encanto|Alegría maravillada.|Le concert fut un enchantement.|El concierto fue un encanto.|emociones
+ravissement|sustantivo masculino|/ʁa.vis.mɑ̃/|ra-vis-Mã|embeleso|Gran placer que arrebata.|Elle écoute avec ravissement.|Escucha embelesada.|emociones
 effroi|sustantivo masculino|/e.fʁwa/|e-FRUÁ|pavor|Miedo muy intenso.|Un cri d’effroi réveilla la maison.|Un grito de pavor despertó la casa.|emociones
 angoissé|adjetivo|/ɑ̃.ɡwa.se/|ã-gua-SE|angustiado|Que siente angustia.|Il est angoissé avant l’oral.|Está angustiado antes del oral.|emociones
 tourmenté|adjetivo|/tuʁ.mɑ̃.te/|tur-mã-TE|atormentado|Que sufre inquietud constante.|Son regard paraît tourmenté.|Su mirada parece atormentada.|emociones
@@ -63,20 +63,20 @@ exaspéré|adjetivo|/ɛɡ.zas.pe.ʁe/|eg-zas-pe-RE|exasperado|Muy irritado.|Exas
 agressivité|sustantivo femenino|/a.ɡʁɛ.si.vi.te/|a-gre-si-vi-TE|agresividad|Tendencia a atacar.|Parle sans agressivité.|Habla sin agresividad.|emociones
 amertume|sustantivo femenino|/a.mɛʁ.tym/|a-mer-TÜM|amargura|Tristeza mezclada con rencor.|Il raconte son échec sans amertume.|Cuenta su fracaso sin amargura.|emociones
 abattu|adjetivo|/a.ba.ty/|a-ba-TÜ|abatido|Sin fuerzas ni ánimo.|Après le résultat, il semblait abattu.|Después del resultado parecía abatido.|emociones
-découragement|sustantivo masculino|/de.ku.ʁaʒ.mɑ̃/|de-ku-razh-MÃ|desaliento|Pérdida del ánimo.|Le découragement ne dure pas.|El desaliento no dura.|emociones
+découragement|sustantivo masculino|/de.ku.ʁaʒ.mɑ̃/|de-ku-razh-Mã|desaliento|Pérdida del ánimo.|Le découragement ne dure pas.|El desaliento no dura.|emociones
 découragé|adjetivo|/de.ku.ʁa.ʒe/|de-ku-ra-ZHE|desanimado|Que perdió el ánimo.|Ne reste pas découragé.|No te quedes desanimado.|emociones
 réconfort|sustantivo masculino|/ʁe.kɔ̃.fɔʁ/|re-kõ-FOR|consuelo|Lo que devuelve el ánimo.|Ton message m’apporte du réconfort.|Tu mensaje me trae consuelo.|emociones
-apaisement|sustantivo masculino|/a.pɛz.mɑ̃/|a-pez-MÃ|calma recobrada|Vuelta a la tranquilidad.|La musique procure un apaisement.|La música da calma.|emociones
+apaisement|sustantivo masculino|/a.pɛz.mɑ̃/|a-pez-Mã|calma recobrada|Vuelta a la tranquilidad.|La musique procure un apaisement.|La música da calma.|emociones
 apaisé|adjetivo|/a.pe.ze/|a-pe-ZE|calmado|Que ha recobrado la paz.|Elle revient apaisée.|Vuelve calmada.|emociones
 émerveillé|adjetivo|/e.mɛʁ.ve.je/|e-mer-ve-IE|maravillado|Que admira con asombro.|L’enfant reste émerveillé.|El niño se queda maravillado.|emociones
-émerveillement|sustantivo masculino|/e.mɛʁ.vɛj.mɑ̃/|e-mer-vey-MÃ|asombro maravillado|Admiración muy viva.|Je me souviens de mon émerveillement.|Recuerdo mi asombro.|emociones
+émerveillement|sustantivo masculino|/e.mɛʁ.vɛj.mɑ̃/|e-mer-vey-Mã|asombro maravillado|Admiración muy viva.|Je me souviens de mon émerveillement.|Recuerdo mi asombro.|emociones
 enthousiaste|adjetivo|/ɑ̃.tu.zjast/|ã-tu-ZIAST|entusiasta|Lleno de entusiasmo.|Le groupe est très enthousiaste.|El grupo está muy entusiasmado.|emociones
 comblé|adjetivo|/kɔ̃.ble/|kõ-BLE|colmado de dicha|Plenamente satisfecho.|Avec ce cadeau, je suis comblé.|Con este regalo estoy feliz.|emociones
 embarras|sustantivo masculino|/ɑ̃.ba.ʁa/|ã-ba-RA|apuro|Situación incómoda.|Sa question me met dans l’embarras.|Su pregunta me pone en apuros.|emociones
 embarrassé|adjetivo|/ɑ̃.ba.ʁa.se/|ã-ba-ra-SE|incómodo|Que no sabe qué hacer o decir.|Il répond, un peu embarrassé.|Responde algo incómodo.|emociones
 perplexe|adjetivo|/pɛʁ.plɛks/|per-PLEKS|perplejo|Que no sabe qué pensar.|La consigne me laisse perplexe.|La consigna me deja perplejo.|emociones
-bouleversement|sustantivo masculino|/bul.vɛʁ.sə.mɑ̃/|bul-ver-sö-MÃ|trastorno|Cambio que sacude la vida.|Le déménagement fut un bouleversement.|La mudanza fue una sacudida.|emociones
-déménagement|sustantivo masculino|/de.me.naʒ.mɑ̃/|de-me-nazh-MÃ|mudanza|Cambio de casa.|Le déménagement aura lieu samedi.|La mudanza será el sábado.|emociones
+bouleversement|sustantivo masculino|/bul.vɛʁ.sə.mɑ̃/|bul-ver-sö-Mã|trastorno|Cambio que sacude la vida.|Le déménagement fut un bouleversement.|La mudanza fue una sacudida.|emociones
+déménagement|sustantivo masculino|/de.me.naʒ.mɑ̃/|de-me-nazh-Mã|mudanza|Cambio de casa.|Le déménagement aura lieu samedi.|La mudanza será el sábado.|emociones
 message vocal|sustantivo masculino|/mɛ.saʒ vɔ.kal/|me-SAZH vo-KAL|mensaje de voz|Mensaje grabado.|J’écoute ton message vocal.|Escucho tu mensaje de voz.|emociones
 fausse alerte|sustantivo femenino|/fos a.lɛʁt/|FOS a-LERT|falsa alarma|Aviso de un peligro que no existe.|Heureusement, c’était une fausse alerte.|Por suerte era una falsa alarma.|emociones
 rancœur|sustantivo femenino|/ʁɑ̃.kœʁ/|rã-KÖR|resentimiento|Amargura guardada.|Il parle sans rancœur.|Habla sin resentimiento.|emociones
@@ -107,11 +107,11 @@ de peur de|expresión|/də pœʁ də/|dö PÖR dö|por miedo a|Indica lo que se 
 de manière à|expresión|/də ma.njɛʁ a/|dö ma-NIER a|de modo de|Indica el resultado buscado.|Range de manière à tout voir.|Ordena de modo que se vea todo.|propuestas y voluntariado
 sans façon|expresión|/sɑ̃ fa.sɔ̃/|sã fa-SÕ|no, gracias|Rechazo familiar y cortés.|Encore du gâteau ? Sans façon.|¿Más torta? No, gracias.|propuestas y voluntariado
 pourquoi pas ?|expresión|/puʁ.kwa pa/|pur-kua PA|¿por qué no?|Aceptación con interés.|Un musée dimanche ? Pourquoi pas ?|¿Un museo el domingo? ¿Por qué no?|propuestas y voluntariado
-encouragement|sustantivo masculino|/ɑ̃.ku.ʁaʒ.mɑ̃/|ã-ku-razh-MÃ|palabra de aliento|Lo que anima a seguir.|Merci pour tes encouragements.|Gracias por tus ánimos.|ánimo y promesas
+encouragement|sustantivo masculino|/ɑ̃.ku.ʁaʒ.mɑ̃/|ã-ku-razh-Mã|palabra de aliento|Lo que anima a seguir.|Merci pour tes encouragements.|Gracias por tus ánimos.|ánimo y promesas
 persévérance|sustantivo femenino|/pɛʁ.se.ve.ʁɑ̃s/|per-se-ve-RÃS|perseverancia|Constancia pese a las dificultades.|Ta persévérance a payé.|Tu perseverancia dio fruto.|ánimo y promesas
 ténacité|sustantivo femenino|/te.na.si.te/|te-na-si-TE|tenacidad|Firmeza para no ceder.|J’admire sa ténacité.|Admiro su tenacidad.|ánimo y promesas
 détermination|sustantivo femenino|/de.tɛʁ.mi.na.sjɔ̃/|de-ter-mi-na-SIÕ|determinación|Voluntad firme.|Elle joue avec détermination.|Juega con determinación.|ánimo y promesas
-serment|sustantivo masculino|/sɛʁ.mɑ̃/|ser-MÃ|juramento|Promesa solemne.|Ils font le serment de revenir.|Juran volver.|ánimo y promesas
+serment|sustantivo masculino|/sɛʁ.mɑ̃/|ser-Mã|juramento|Promesa solemne.|Ils font le serment de revenir.|Juran volver.|ánimo y promesas
 pacte|sustantivo masculino|/pakt/|PAKT|pacto|Acuerdo entre personas.|Notre pacte d’étude commence lundi.|Nuestro pacto de estudio parte el lunes.|ánimo y promesas
 échéance|sustantivo femenino|/e.ʃe.ɑ̃s/|e-she-ÃS|fecha límite|Momento en que vence un plazo.|L’échéance approche.|Se acerca la fecha límite.|ánimo y promesas
 compétition|sustantivo femenino|/kɔ̃.pe.ti.sjɔ̃/|kõ-pe-ti-SIÕ|competencia|Prueba entre rivales.|La compétition commence à neuf heures.|La competencia empieza a las nueve.|ánimo y promesas
@@ -127,7 +127,7 @@ tiens bon !|expresión|/tjɛ̃ bɔ̃/|tiẽ BÕ|¡aguanta!|Ánimo para no rendir
 chapeau !|expresión|/ʃa.po/|sha-PO|¡me saco el sombrero!|Felicitación admirativa.|Tu as tout fini ? Chapeau !|¿Terminaste todo? ¡Te felicito!|ánimo y promesas
 escapade|sustantivo femenino|/ɛs.ka.pad/|es-ka-PAD|escapada|Salida breve.|Une escapade à la mer nous tente.|Nos tienta una escapada al mar.|decisiones y viajes
 chambre d’hôtes|sustantivo femenino|/ʃɑ̃.bʁə dot/|shã-brö DOT|habitación en casa particular|Alojamiento con desayuno en una casa.|La chambre d’hôtes est calme.|La habitación es tranquila.|decisiones y viajes
-itinérant|adjetivo|/i.ti.ne.ʁɑ̃/|i-ti-ne-RÃ|itinerante|Que cambia de lugar.|C’est un séjour itinérant.|Es una estadía itinerante.|decisiones y viajes
+itinérant|adjetivo|/i.ti.ne.ʁɑ̃/|i-ti-ne-Rã|itinerante|Que cambia de lugar.|C’est un séjour itinérant.|Es una estadía itinerante.|decisiones y viajes
 dénivelé|sustantivo masculino|/de.niv.le/|de-niv-LE|desnivel|Diferencia de altura.|Le dénivelé est de six cents mètres.|El desnivel es de seiscientos metros.|decisiones y viajes
 balisage|sustantivo masculino|/ba.li.zaʒ/|ba-li-ZAZH|señalización de senderos|Marcas que indican el camino.|Suis le balisage rouge.|Sigue las marcas rojas.|decisiones y viajes
 choix|sustantivo masculino|/ʃwa/|SHUÁ|elección|Acto de elegir.|C’est un choix difficile.|Es una elección difícil.|decisiones y viajes
@@ -152,7 +152,7 @@ pétrole|sustantivo masculino|/pe.tʁɔl/|pe-TROL|petróleo|Aceite mineral combu
 gaz|sustantivo masculino|/ɡaz/|GAZ|gas|Fluido que sirve de combustible.|La maison chauffe au gaz.|La casa se calefacciona con gas.|causas y energía
 isolation|sustantivo femenino|/i.zɔ.la.sjɔ̃/|i-zo-la-SIÕ|aislación térmica|Protección contra frío o calor.|Une bonne isolation économise.|Una buena aislación ahorra.|causas y energía
 pénurie|sustantivo femenino|/pe.ny.ʁi/|pe-nü-RI|escasez|Falta de algo necesario.|La pénurie d’eau inquiète.|La escasez de agua inquieta.|causas y energía
-rendement|sustantivo masculino|/ʁɑ̃d.mɑ̃/|rãd-MÃ|rendimiento|Producción en relación con el gasto.|Le rendement baisse par temps gris.|El rendimiento baja con cielo gris.|causas y energía
+rendement|sustantivo masculino|/ʁɑ̃d.mɑ̃/|rãd-Mã|rendimiento|Producción en relación con el gasto.|Le rendement baisse par temps gris.|El rendimiento baja con cielo gris.|causas y energía
 coût|sustantivo masculino|/ku/|KU|costo|Lo que algo cuesta.|Le coût de départ est élevé.|El costo inicial es alto.|causas y energía
 répercussion|sustantivo femenino|/ʁe.pɛʁ.ky.sjɔ̃/|re-per-kü-SIÕ|repercusión|Efecto indirecto.|La crise a des répercussions locales.|La crisis tiene repercusiones locales.|causas y energía
 si bien que|conjunción|/si bjɛ̃ kə/|si BIẼ kö|de modo que|Introduce una consecuencia.|Il pleuvait, si bien qu’on resta.|Llovía, así que nos quedamos.|causas y energía
@@ -203,17 +203,17 @@ accusation|sustantivo femenino|/a.ky.za.sjɔ̃/|a-kü-za-SIÕ|acusación|Cargo c
 défense|sustantivo femenino|/de.fɑ̃s/|de-FÃS|defensa|Argumentos a favor del acusado.|La défense prend la parole.|La defensa toma la palabra.|debate y justicia
 plaidoyer|sustantivo masculino|/plɛ.dwa.je/|ple-dua-IE|alegato|Discurso que defiende una causa.|Son plaidoyer convainc le jury.|Su alegato convence al jurado.|debate y justicia
 verdict|sustantivo masculino|/vɛʁ.dikt/|ver-DIKT|veredicto|Decisión del jurado.|Le verdict tombe à midi.|El veredicto sale a mediodía.|debate y justicia
-innocent|adjetivo|/i.nɔ.sɑ̃/|i-no-SÃ|inocente|Que no es culpable.|Il se déclare innocent.|Se declara inocente.|debate y justicia
+innocent|adjetivo|/i.nɔ.sɑ̃/|i-no-Sã|inocente|Que no es culpable.|Il se déclare innocent.|Se declara inocente.|debate y justicia
 coupable|adjetivo|/ku.pabl/|ku-PABL|culpable|Que cometió la falta.|Rien ne le prouve coupable.|Nada prueba que sea culpable.|debate y justicia
 justice|sustantivo femenino|/ʒys.tis/|zhüs-TIS|justicia|Respeto de lo que corresponde a cada uno.|La justice prend du temps.|La justicia toma tiempo.|debate y justicia
 injustice|sustantivo femenino|/ɛ̃.ʒys.tis/|ẽ-zhüs-TIS|injusticia|Acto contrario a la justicia.|Elle dénonce une injustice.|Denuncia una injusticia.|debate y justicia
 droit de vote|sustantivo masculino|/dʁwa də vɔt/|DRUA dö VOT|derecho a voto|Facultad de votar.|Le droit de vote s’exerce à dix-huit ans.|El derecho a voto se ejerce a los dieciocho.|debate y justicia
 porte-parole|sustantivo masculino|/pɔʁt.pa.ʁɔl/|port-pa-ROL|vocero|Quien habla por un grupo.|Le porte-parole refuse de céder.|El vocero se niega a ceder.|debate y justicia
-partisan|sustantivo masculino|/paʁ.ti.zɑ̃/|par-ti-ZÃ|partidario|Quien apoya una idea.|Je suis partisan de la réforme.|Soy partidario de la reforma.|debate y justicia
-opposant|sustantivo masculino|/ɔ.po.zɑ̃/|o-po-ZÃ|opositor|Quien se opone.|Les opposants demandent un débat.|Los opositores piden un debate.|debate y justicia
+partisan|sustantivo masculino|/paʁ.ti.zɑ̃/|par-ti-Zã|partidario|Quien apoya una idea.|Je suis partisan de la réforme.|Soy partidario de la reforma.|debate y justicia
+opposant|sustantivo masculino|/ɔ.po.zɑ̃/|o-po-Zã|opositor|Quien se opone.|Les opposants demandent un débat.|Los opositores piden un debate.|debate y justicia
 réforme|sustantivo femenino|/ʁe.fɔʁm/|re-FORM|reforma|Cambio para mejorar.|La réforme divise le pays.|La reforma divide al país.|debate y justicia
 concession|sustantivo femenino|/kɔ̃.sɛ.sjɔ̃/|kõ-se-SIÕ|concesión|Reconocer parte de lo que dice otro.|Faisons chacun une concession.|Hagamos cada uno una concesión.|debate y justicia
-contre-argument|sustantivo masculino|/kɔ̃.tʁaʁ.ɡy.mɑ̃/|kõ-trar-gü-MÃ|contraargumento|Razón que responde a otra.|Prépare un contre-argument.|Prepara un contraargumento.|debate y justicia
+contre-argument|sustantivo masculino|/kɔ̃.tʁaʁ.ɡy.mɑ̃/|kõ-trar-gü-Mã|contraargumento|Razón que responde a otra.|Prépare un contre-argument.|Prepara un contraargumento.|debate y justicia
 riposte|sustantivo femenino|/ʁi.pɔst/|ri-POST|réplica rápida|Respuesta inmediata a un ataque.|Sa riposte surprend tout le monde.|Su réplica sorprende a todos.|debate y justicia
 tribune|sustantivo femenino|/tʁi.byn/|tri-BÜN|columna de opinión|Texto de opinión en un medio.|Il signe une tribune dans le journal.|Firma una columna en el diario.|debate y justicia
 en dépit de|preposición|/ɑ̃ de.pi də/|ã de-PI dö|a pesar de|Introduce un obstáculo.|En dépit du froid, ils manifestent.|Pese al frío, se manifiestan.|debate y justicia
@@ -232,9 +232,9 @@ manuel|sustantivo masculino|/ma.nɥɛl/|ma-NÜEL|manual|Libro con instrucciones.
 instructions|sustantivo femenino|/ɛ̃s.tʁyk.sjɔ̃/|ẽs-trük-SIÕ|instrucciones|Indicaciones para usar algo; en plural.|Suivez les instructions à l’écran.|Sigan las instrucciones en pantalla.|instrucciones e inventos
 interrupteur|sustantivo masculino|/ɛ̃.te.ʁyp.tœʁ/|ẽ-te-rüp-TÖR|interruptor|Pieza que enciende o apaga.|L’interrupteur est à gauche.|El interruptor está a la izquierda.|instrucciones e inventos
 câble|sustantivo masculino|/kɑbl/|KABL|cable|Hilo que transmite corriente o datos.|Le câble est trop court.|El cable es muy corto.|instrucciones e inventos
-voyant|sustantivo masculino|/vwa.jɑ̃/|vua-IÃ|luz indicadora|Lucecita que avisa un estado.|Le voyant vert s’allume.|Se enciende la luz verde.|instrucciones e inventos
+voyant|sustantivo masculino|/vwa.jɑ̃/|vua-Iã|luz indicadora|Lucecita que avisa un estado.|Le voyant vert s’allume.|Se enciende la luz verde.|instrucciones e inventos
 réglage|sustantivo masculino|/ʁe.ɡlaʒ/|re-GLAZH|ajuste|Acción de regular un aparato.|Le réglage prend une minute.|El ajuste toma un minuto.|instrucciones e inventos
-branchement|sustantivo masculino|/bʁɑ̃ʃ.mɑ̃/|brãsh-MÃ|conexión eléctrica|Unión a la corriente.|Vérifiez le branchement.|Verifiquen la conexión.|instrucciones e inventos
+branchement|sustantivo masculino|/bʁɑ̃ʃ.mɑ̃/|brãsh-Mã|conexión eléctrica|Unión a la corriente.|Vérifiez le branchement.|Verifiquen la conexión.|instrucciones e inventos
 éprouvette|sustantivo femenino|/e.pʁu.vɛt/|e-pru-VET|tubo de ensayo|Tubo de vidrio de laboratorio.|Versez le liquide dans l’éprouvette.|Viertan el líquido en el tubo.|instrucciones e inventos
 bécher|sustantivo masculino|/be.ʃɛʁ/|be-SHER|vaso de precipitados|Vaso graduado de laboratorio.|Le bécher contient de l’eau.|El vaso tiene agua.|instrucciones e inventos
 microscope|sustantivo masculino|/mi.kʁɔs.kɔp/|mi-kros-KOP|microscopio|Aparato que agranda lo diminuto.|Réglez le microscope avec douceur.|Ajusten el microscopio con suavidad.|instrucciones e inventos
@@ -253,11 +253,11 @@ brusque|adjetivo|/bʁysk/|BRÜSK|brusco|Repentino o rudo.|Un geste brusque casse
 fortuit|adjetivo|/fɔʁ.tɥi/|for-TÜÍ|casual|Que ocurre por azar.|Leur rencontre fut fortuite.|Su encuentro fue casual.|instrucciones e inventos
 fonctionnel|adjetivo|/fɔ̃k.sjɔ.nɛl/|fõk-sio-NEL|funcional|Que sirve bien a su uso.|Le bureau est simple et fonctionnel.|El escritorio es simple y funcional.|instrucciones e inventos
 défectueux|adjetivo|/de.fɛk.tɥø/|de-fek-TÜÖ|defectuoso|Que tiene una falla.|Le chargeur est défectueux.|El cargador está defectuoso.|instrucciones e inventos
-préalablement|adverbio|/pʁe.a.la.blə.mɑ̃/|pre-a-la-blö-MÃ|previamente|Antes de otra cosa.|Lavez préalablement vos mains.|Lávense antes las manos.|instrucciones e inventos
-successivement|adverbio|/syk.sɛ.siv.mɑ̃/|sük-se-siv-MÃ|sucesivamente|Uno después de otro.|Appuyez successivement sur les touches.|Presionen las teclas una tras otra.|instrucciones e inventos
+préalablement|adverbio|/pʁe.a.la.blə.mɑ̃/|pre-a-la-blö-Mã|previamente|Antes de otra cosa.|Lavez préalablement vos mains.|Lávense antes las manos.|instrucciones e inventos
+successivement|adverbio|/syk.sɛ.siv.mɑ̃/|sük-se-siv-Mã|sucesivamente|Uno después de otro.|Appuyez successivement sur les touches.|Presionen las teclas una tras otra.|instrucciones e inventos
 euphémisme|sustantivo masculino|/ø.fe.mism/|ö-fe-MISM|eufemismo|Palabra suave en vez de una dura.|« Perfectible » est un euphémisme.|«Perfectible» es un eufemismo.|matices y síntesis
 tact|sustantivo masculino|/takt/|TAKT|tacto|Delicadeza al decir algo.|Il critique avec tact.|Critica con tacto.|matices y síntesis
-ménagement|sustantivo masculino|/me.naʒ.mɑ̃/|me-nazh-MÃ|miramiento|Cuidado para no herir.|Elle parle sans ménagement.|Habla sin miramientos.|matices y síntesis
+ménagement|sustantivo masculino|/me.naʒ.mɑ̃/|me-nazh-Mã|miramiento|Cuidado para no herir.|Elle parle sans ménagement.|Habla sin miramientos.|matices y síntesis
 désapprobation|sustantivo femenino|/de.za.pʁɔ.ba.sjɔ̃/|de-za-pro-ba-SIÕ|desaprobación|Juicio negativo.|Son silence marque sa désapprobation.|Su silencio muestra desaprobación.|matices y síntesis
 point faible|sustantivo masculino|/pwɛ̃ fɛbl/|PUẼ FEBL|punto débil|Aspecto menos logrado.|Le prix est son point faible.|El precio es su punto débil.|matices y síntesis
 point fort|sustantivo masculino|/pwɛ̃ fɔʁ/|PUẼ FOR|punto fuerte|Mejor aspecto.|La clarté est ton point fort.|La claridad es tu punto fuerte.|matices y síntesis
@@ -285,7 +285,7 @@ frais d’inscription|sustantivo masculino|/fʁɛ dɛ̃s.kʁip.sjɔ̃/|FRE dẽs
 cursus|sustantivo masculino|/kyʁ.sys/|kür-SÜS|trayecto de estudios|Conjunto de cursos de una carrera.|Le cursus dure trois ans.|La carrera dura tres años.|estudios y trayectoria
 semestre|sustantivo masculino|/sə.mɛstʁ/|sö-MESTR|semestre|Período de seis meses.|Le premier semestre est général.|El primer semestre es general.|estudios y trayectoria
 cours du soir|sustantivo masculino|/kuʁ dy swaʁ/|KUR dü SUAR|curso vespertino|Clase al final del día.|Il suit un cours du soir.|Toma un curso vespertino.|estudios y trayectoria
-salon de l’étudiant|sustantivo masculino|/sa.lɔ̃ də le.ty.djɑ̃/|sa-LÕ dö le-tü-DIÃ|feria de estudios|Feria con ofertas de formación.|Le salon de l’étudiant ouvre samedi.|La feria abre el sábado.|estudios y trayectoria
+salon de l’étudiant|sustantivo masculino|/sa.lɔ̃ də le.ty.djɑ̃/|sa-LÕ dö le-tü-DIã|feria de estudios|Feria con ofertas de formación.|Le salon de l’étudiant ouvre samedi.|La feria abre el sábado.|estudios y trayectoria
 journée portes ouvertes|sustantivo femenino|/ʒuʁ.ne pɔʁt u.vɛʁt/|zhur-NE port u-VERT|jornada de puertas abiertas|Día de visita libre a un centro.|La journée portes ouvertes attire des familles.|La jornada atrae familias.|estudios y trayectoria
 curriculum vitae|sustantivo masculino|/ky.ʁi.ky.lɔm vi.te/|kü-ri-kü-LOM vi-TE|currículum|Resumen de estudios y experiencia.|Mon curriculum vitae tient sur une page.|Mi currículum cabe en una página.|estudios y trayectoria
 centre d’intérêt|sustantivo masculino|/sɑ̃tʁ dɛ̃.te.ʁɛ/|SÃTR dẽ-te-RE|área de interés|Tema que atrae a alguien.|Ajoute chaque centre d’intérêt.|Agrega cada área de interés.|estudios y trayectoria
@@ -298,8 +298,8 @@ déclic|sustantivo masculino|/de.klik/|de-KLIK|chispa que decide|Momento que des
 offre d’emploi|sustantivo femenino|/ɔfʁ dɑ̃.plwa/|OFR dã-PLUÁ|oferta de trabajo|Anuncio de un puesto.|J’ai répondu à une offre d’emploi.|Respondí a una oferta de trabajo.|empleo y selección
 job d’été|sustantivo masculino|/dʒɔb de.te/|dyob de-TE|trabajo de verano|Empleo temporal en vacaciones.|Elle cherche un job d’été.|Busca un trabajo de verano.|empleo y selección
 recruteur|sustantivo masculino|/ʁə.kʁy.tœʁ/|rö-krü-TÖR|reclutador|Quien selecciona personal.|Le recruteur lit mon dossier.|El reclutador lee mi expediente.|empleo y selección
-recrutement|sustantivo masculino|/ʁə.kʁyt.mɑ̃/|rö-krüt-MÃ|selección de personal|Proceso de contratar.|Le recrutement commence en mai.|La selección parte en mayo.|empleo y selección
-poste vacant|sustantivo masculino|/pɔst va.kɑ̃/|post va-KÃ|vacante|Puesto sin ocupar.|Il reste un poste vacant.|Queda una vacante.|empleo y selección
+recrutement|sustantivo masculino|/ʁə.kʁyt.mɑ̃/|rö-krüt-Mã|selección de personal|Proceso de contratar.|Le recrutement commence en mai.|La selección parte en mayo.|empleo y selección
+poste vacant|sustantivo masculino|/pɔst va.kɑ̃/|post va-Kã|vacante|Puesto sin ocupar.|Il reste un poste vacant.|Queda una vacante.|empleo y selección
 période d’essai|sustantivo femenino|/pe.ʁjɔd de.sɛ/|pe-RIOD de-SE|período de prueba|Tiempo inicial de evaluación.|La période d’essai dure un mois.|El período de prueba dura un mes.|empleo y selección
 temps partiel|sustantivo masculino|/tɑ̃ paʁ.sjɛl/|TÃ par-SIEL|jornada parcial|Trabajo de menos horas.|Il travaille à temps partiel.|Trabaja a jornada parcial.|empleo y selección
 temps plein|sustantivo masculino|/tɑ̃ plɛ̃/|TÃ PLẼ|jornada completa|Trabajo de todas las horas.|Un temps plein est impossible en période de cours.|La jornada completa es imposible con clases.|empleo y selección
@@ -309,7 +309,7 @@ lettre de motivation|sustantivo femenino|/lɛtʁ də mɔ.ti.va.sjɔ̃/|LETR dö 
 comité de sélection|sustantivo masculino|/kɔ.mi.te də se.lɛk.sjɔ̃/|ko-mi-TE dö se-lek-SIÕ|comité de selección|Grupo que elige.|Le comité de sélection délibère.|El comité delibera.|empleo y selección
 sélection|sustantivo femenino|/se.lɛk.sjɔ̃/|se-lek-SIÕ|selección|Acto de escoger.|La sélection sera annoncée vendredi.|La selección se anuncia el viernes.|empleo y selección
 profil|sustantivo masculino|/pʁɔ.fil/|pro-FIL|perfil|Rasgos de un candidato.|Votre profil nous intéresse.|Su perfil nos interesa.|empleo y selección
-polyvalent|adjetivo|/pɔ.li.va.lɑ̃/|po-li-va-LÃ|polivalente|Que sirve para varias tareas.|Nous cherchons un vendeur polyvalent.|Buscamos un vendedor polivalente.|empleo y selección
+polyvalent|adjetivo|/pɔ.li.va.lɑ̃/|po-li-va-Lã|polivalente|Que sirve para varias tareas.|Nous cherchons un vendeur polyvalent.|Buscamos un vendedor polivalente.|empleo y selección
 rigoureux|adjetivo|/ʁi.ɡu.ʁø/|ri-gu-RÖ|riguroso|Exacto y exigente.|Elle est rigoureuse dans ses calculs.|Es rigurosa en sus cálculos.|empleo y selección
 autonome|adjetivo|/o.tɔ.nɔm/|o-to-NOM|autónomo|Que trabaja sin ayuda constante.|Il faut être autonome.|Hay que ser autónomo.|empleo y selección
 expérimenté|adjetivo|/ɛk.spe.ʁi.mɑ̃.te/|eks-pe-ri-mã-TE|experimentado|Con experiencia.|Le moniteur est expérimenté.|El monitor tiene experiencia.|empleo y selección
@@ -321,7 +321,7 @@ en dernier lieu|adverbio|/ɑ̃ dɛʁ.nje ljø/|ã der-NIE LIÖ|por último|Cierr
 somme toute|adverbio|/sɔm tut/|som TUT|a fin de cuentas|Balance final.|Somme toute, l’offre est bonne.|A fin de cuentas la oferta es buena.|empleo y selección
 remise des diplômes|sustantivo femenino|/ʁə.miz de di.plom/|rö-MIZ de di-PLOM|ceremonia de graduación|Acto de entrega de diplomas.|La remise des diplômes est en décembre.|La graduación es en diciembre.|invitaciones y advertencias
 tenue|sustantivo femenino|/tə.ny/|tö-NÜ|vestimenta; tenida|Ropa para una ocasión.|Tenue correcte exigée.|Se exige vestimenta formal.|invitaciones y advertencias
-empêchement|sustantivo masculino|/ɑ̃.pɛʃ.mɑ̃/|ã-pesh-MÃ|impedimento|Algo que impide asistir.|J’ai un empêchement de dernière minute.|Tengo un imprevisto de último minuto.|invitaciones y advertencias
+empêchement|sustantivo masculino|/ɑ̃.pɛʃ.mɑ̃/|ã-pesh-Mã|impedimento|Algo que impide asistir.|J’ai un empêchement de dernière minute.|Tengo un imprevisto de último minuto.|invitaciones y advertencias
 arnaque|sustantivo femenino|/aʁ.nak/|ar-NAK|estafa|Engaño para quitar dinero.|Attention, c’est une arnaque.|Cuidado, es una estafa.|invitaciones y advertencias
 escroc|sustantivo masculino|/ɛs.kʁo/|es-KRO|estafador|Quien estafa.|L’escroc promet un salaire énorme.|El estafador promete un sueldo enorme.|invitaciones y advertencias
 hameçonnage|sustantivo masculino|/am.sɔ.naʒ/|am-so-NAZH|suplantación para robar datos|Mensaje falso que pide claves.|Ce courriel est un hameçonnage.|Este correo es una suplantación.|invitaciones y advertencias
@@ -338,10 +338,10 @@ veuillez|expresión|/vø.je/|vö-IE|sírvase|Fórmula formal para pedir algo.|Ve
 avec joie|expresión|/a.vɛk ʒwa/|a-vek ZHUÁ|encantado|Acepta con alegría.|Je viendrai avec joie.|Iré encantado.|invitaciones y advertencias
 à regret|adverbio|/a ʁə.ɡʁɛ/|a rö-GRE|con pesar|Sin querer hacerlo.|Je décline à regret.|Declino con pesar.|invitaciones y advertencias
 actualisation|sustantivo femenino|/ak.tɥa.li.za.sjɔ̃/|ak-tüa-li-za-SIÕ|actualización|Puesta al día.|Voici une actualisation du programme.|Aquí va una actualización del programa.|noticias y lugares
-changement|sustantivo masculino|/ʃɑ̃ʒ.mɑ̃/|shãzh-MÃ|cambio|Modificación.|Un changement de salle est prévu.|Habrá cambio de sala.|noticias y lugares
+changement|sustantivo masculino|/ʃɑ̃ʒ.mɑ̃/|shãzh-Mã|cambio|Modificación.|Un changement de salle est prévu.|Habrá cambio de sala.|noticias y lugares
 report|sustantivo masculino|/ʁə.pɔʁ/|rö-POR|aplazamiento|Traslado a otra fecha.|Le report concerne tout le monde.|El aplazamiento afecta a todos.|noticias y lugares
 communiqué|sustantivo masculino|/kɔ.my.ni.ke/|ko-mü-ni-KE|comunicado|Aviso oficial.|La mairie publie un communiqué.|El municipio publica un comunicado.|noticias y lugares
-arrondissement|sustantivo masculino|/a.ʁɔ̃.dis.mɑ̃/|a-rõ-dis-MÃ|distrito de una ciudad|División de París y otras ciudades.|Il habite le cinquième arrondissement.|Vive en el quinto distrito.|noticias y lugares
+arrondissement|sustantivo masculino|/a.ʁɔ̃.dis.mɑ̃/|a-rõ-dis-Mã|distrito de una ciudad|División de París y otras ciudades.|Il habite le cinquième arrondissement.|Vive en el quinto distrito.|noticias y lugares
 rive|sustantivo femenino|/ʁiv/|RIV|ribera|Orilla de un río.|Le musée est sur la rive gauche.|El museo está en la ribera izquierda.|noticias y lugares
 jour férié|sustantivo masculino|/ʒuʁ fe.ʁje/|ZHUR fe-RIE|feriado|Día no laborable.|Le musée ferme chaque jour férié.|El museo cierra todos los feriados.|noticias y lugares
 billetterie|sustantivo femenino|/bi.jɛ.tʁi/|bi-ie-TRI|boletería|Lugar de venta de entradas.|La billetterie ferme à dix-sept heures.|La boletería cierra a las cinco.|noticias y lugares
@@ -350,14 +350,14 @@ compte rendu|sustantivo masculino|/kɔ̃t ʁɑ̃.dy/|kõt rã-DÜ|acta; reseña|
 ci-joint|adverbio|/si.ʒwɛ̃/|si-ZHUẼ|adjunto|Que acompaña el mensaje.|Vous trouverez ci-joint le plan.|Encontrará adjunto el plano.|noticias y lugares
 ci-dessous|adverbio|/si.də.su/|si-dö-SU|más abajo|En la parte inferior del texto.|Voyez les horaires ci-dessous.|Vean los horarios más abajo.|noticias y lugares
 ci-dessus|adverbio|/si.də.sy/|si-dö-SÜ|más arriba|En la parte superior del texto.|L’adresse figure ci-dessus.|La dirección figura más arriba.|noticias y lugares
-dorénavant|adverbio|/dɔ.ʁe.na.vɑ̃/|do-re-na-VÃ|de ahora en adelante|A partir de ahora.|Dorénavant, entrez par la cour.|Desde ahora entren por el patio.|noticias y lugares
+dorénavant|adverbio|/dɔ.ʁe.na.vɑ̃/|do-re-na-Vã|de ahora en adelante|A partir de ahora.|Dorénavant, entrez par la cour.|Desde ahora entren por el patio.|noticias y lugares
 au-delà de|preposición|/o.də.la də/|o-dö-LA dö|más allá de|Después de un límite.|Au-delà du pont, tournez à droite.|Pasado el puente, doblen a la derecha.|noticias y lugares
 aux alentours de|preposición|/o.za.lɑ̃.tuʁ də/|o-za-lã-TUR dö|en torno a|Cerca de un lugar u hora.|Il arrive aux alentours de midi.|Llega cerca del mediodía.|noticias y lugares
-service client|sustantivo masculino|/sɛʁ.vis kli.jɑ̃/|ser-VIS kli-Ã|servicio al cliente|Área que atiende consultas.|Le service client rappelle demain.|El servicio al cliente llama mañana.|reclamos y examen DELF
-dédommagement|sustantivo masculino|/de.dɔ.maʒ.mɑ̃/|de-do-mazh-MÃ|indemnización|Compensación por un daño.|Je demande un dédommagement.|Pido una compensación.|reclamos y examen DELF
+service client|sustantivo masculino|/sɛʁ.vis kli.jɑ̃/|ser-VIS kli-ã|servicio al cliente|Área que atiende consultas.|Le service client rappelle demain.|El servicio al cliente llama mañana.|reclamos y examen DELF
+dédommagement|sustantivo masculino|/de.dɔ.maʒ.mɑ̃/|de-do-mazh-Mã|indemnización|Compensación por un daño.|Je demande un dédommagement.|Pido una compensación.|reclamos y examen DELF
 livraison|sustantivo femenino|/li.vʁɛ.zɔ̃/|li-vre-ZÕ|entrega a domicilio|Reparto de un pedido.|La livraison a dix jours de retard.|La entrega lleva diez días de atraso.|reclamos y examen DELF
-mécontentement|sustantivo masculino|/me.kɔ̃.tɑ̃t.mɑ̃/|me-kõ-tãt-MÃ|descontento|Falta de satisfacción.|J’exprime mon mécontentement.|Expreso mi descontento.|reclamos y examen DELF
-mécontent|adjetivo|/me.kɔ̃.tɑ̃/|me-kõ-TÃ|insatisfecho|No satisfecho.|Le client est mécontent.|El cliente está insatisfecho.|reclamos y examen DELF
+mécontentement|sustantivo masculino|/me.kɔ̃.tɑ̃t.mɑ̃/|me-kõ-tãt-Mã|descontento|Falta de satisfacción.|J’exprime mon mécontentement.|Expreso mi descontento.|reclamos y examen DELF
+mécontent|adjetivo|/me.kɔ̃.tɑ̃/|me-kõ-Tã|insatisfecho|No satisfecho.|Le client est mécontent.|El cliente está insatisfecho.|reclamos y examen DELF
 protestation|sustantivo femenino|/pʁɔ.tɛs.ta.sjɔ̃/|pro-tes-ta-SIÕ|protesta|Manifestación de desacuerdo.|La protestation reste pacifique.|La protesta es pacífica.|reclamos y examen DELF
 excuses|sustantivo femenino|/ɛk.skyz/|eks-KÜZ|disculpas|Palabras para pedir perdón; en plural.|Veuillez accepter nos excuses.|Le rogamos aceptar nuestras disculpas.|reclamos y examen DELF
 formule de politesse|sustantivo femenino|/fɔʁ.myl də pɔ.li.tɛs/|for-MÜL dö po-li-TES|fórmula de cortesía|Frase ritual de una carta.|Termine par une formule de politesse.|Termina con una fórmula de cortesía.|reclamos y examen DELF
@@ -385,9 +385,9 @@ colérique|adjetivo|/kɔ.le.ʁik/|ko-le-RIK|irascible|Que se enoja fácilmente.|
 affolé|adjetivo|/a.fɔ.le/|a-fo-LE|alarmado|Que pierde la calma por miedo.|Affolée, elle appela sa voisine.|Alarmada, llamó a su vecina.|emociones
 attristé|adjetivo|/a.tʁis.te/|a-tris-TE|entristecido|Que se ha puesto triste.|Nous sommes attristés par ce départ.|Nos entristece esta partida.|emociones
 désemparé|adjetivo|/de.zɑ̃.pa.ʁe/|de-zã-pa-RE|desorientado|Que no sabe cómo reaccionar.|Il se sent désemparé.|Se siente desorientado.|emociones
-bouleversant|adjetivo|/bul.vɛʁ.sɑ̃/|bul-ver-SÃ|estremecedor|Que conmueve profundamente.|Un témoignage bouleversant.|Un testimonio estremecedor.|emociones
-réjouissant|adjetivo|/ʁe.ʒwi.sɑ̃/|re-zhui-SÃ|alentador|Que da alegría.|Voilà une nouvelle réjouissante.|Esa es una noticia alentadora.|emociones
-navrant|adjetivo|/na.vʁɑ̃/|na-VRÃ|lamentable|Que causa pesar.|Ce gaspillage est navrant.|Este derroche es lamentable.|emociones
+bouleversant|adjetivo|/bul.vɛʁ.sɑ̃/|bul-ver-Sã|estremecedor|Que conmueve profundamente.|Un témoignage bouleversant.|Un testimonio estremecedor.|emociones
+réjouissant|adjetivo|/ʁe.ʒwi.sɑ̃/|re-zhui-Sã|alentador|Que da alegría.|Voilà une nouvelle réjouissante.|Esa es una noticia alentadora.|emociones
+navrant|adjetivo|/na.vʁɑ̃/|na-VRã|lamentable|Que causa pesar.|Ce gaspillage est navrant.|Este derroche es lamentable.|emociones
 interlocutrice|sustantivo femenino|/ɛ̃.tɛʁ.lɔ.ky.tʁis/|ẽ-ter-lo-kü-TRIS|interlocutora|Mujer con quien se habla.|Mon interlocutrice écoute bien.|Mi interlocutora escucha bien.|emociones
 confidente|sustantivo femenino|/kɔ̃.fi.dɑ̃t/|kõ-fi-DÃT|confidente (mujer)|Amiga a quien se cuentan secretos.|Sa sœur est sa confidente.|Su hermana es su confidente.|emociones
 propos|sustantivo masculino|/pʁɔ.po/|pro-PO|dichos; palabras|Lo que alguien dijo.|Ses propos m’ont surpris.|Sus dichos me sorprendieron.|emociones
@@ -412,7 +412,7 @@ tremplin|sustantivo masculino|/tʁɑ̃.plɛ̃/|trã-PLẼ|trampolín|Impulso par
 revers|sustantivo masculino|/ʁə.vɛʁ/|rö-VER|revés|Fracaso pasajero.|Après un revers, il repart.|Tras un revés, vuelve a empezar.|ánimo y promesas
 voyagiste|sustantivo masculino|/vwa.ja.ʒist/|vua-ia-ZHIST|operador turístico|Empresa que arma viajes.|Le voyagiste propose trois formules.|El operador ofrece tres opciones.|decisiones y viajes
 formule|sustantivo femenino|/fɔʁ.myl/|for-MÜL|modalidad; opción|Conjunto de condiciones ofrecido.|Quelle formule choisis-tu ?|¿Qué modalidad eliges?|decisiones y viajes
-supplément|sustantivo masculino|/sy.ple.mɑ̃/|sü-ple-MÃ|recargo|Pago adicional.|La chambre seule exige un supplément.|La pieza individual tiene recargo.|decisiones y viajes
+supplément|sustantivo masculino|/sy.ple.mɑ̃/|sü-ple-Mã|recargo|Pago adicional.|La chambre seule exige un supplément.|La pieza individual tiene recargo.|decisiones y viajes
 acompte|sustantivo masculino|/a.kɔ̃t/|a-KÕT|anticipo|Pago parcial por adelantado.|Versez un acompte avant mai.|Paguen un anticipo antes de mayo.|decisiones y viajes
 annulation|sustantivo femenino|/a.ny.la.sjɔ̃/|a-nü-la-SIÕ|anulación|Cancelación de algo.|L’annulation est gratuite.|La anulación es gratis.|decisiones y viajes
 assurance|sustantivo femenino|/a.sy.ʁɑ̃s/|a-sü-RÃS|seguro; aplomo|Cobertura de riesgos o confianza.|L’assurance couvre les bagages.|El seguro cubre el equipaje.|decisiones y viajes
@@ -429,7 +429,7 @@ au détriment de|preposición|/o de.tʁi.mɑ̃ də/|o de-tri-MÃ dö|en perjuici
 consommateur|sustantivo masculino|/kɔ̃.sɔ.ma.tœʁ/|kõ-so-ma-TÖR|consumidor|Quien compra o usa.|Le consommateur peut agir.|El consumidor puede actuar.|causas y energía
 producteur|sustantivo masculino|/pʁɔ.dyk.tœʁ/|pro-dük-TÖR|productor|Quien produce.|Le producteur vend au marché.|El productor vende en la feria.|causas y energía
 production|sustantivo femenino|/pʁɔ.dyk.sjɔ̃/|pro-dük-SIÕ|producción|Fabricación de bienes o energía.|La production dépend du vent.|La producción depende del viento.|causas y energía
-approvisionnement|sustantivo masculino|/a.pʁɔ.vi.zjɔn.mɑ̃/|a-pro-vi-zion-MÃ|abastecimiento|Suministro de lo necesario.|L’approvisionnement est assuré.|El abastecimiento está asegurado.|causas y energía
+approvisionnement|sustantivo masculino|/a.pʁɔ.vi.zjɔn.mɑ̃/|a-pro-vi-zion-Mã|abastecimiento|Suministro de lo necesario.|L’approvisionnement est assuré.|El abastecimiento está asegurado.|causas y energía
 réseau électrique|sustantivo masculino|/ʁe.zo e.lɛk.tʁik/|re-ZO e-lek-TRIK|red eléctrica|Sistema que distribuye la corriente.|Le réseau électrique est saturé.|La red eléctrica está saturada.|causas y energía
 turbine|sustantivo femenino|/tyʁ.bin/|tür-BIN|turbina|Rueda que genera movimiento.|L’eau fait tourner la turbine.|El agua hace girar la turbina.|causas y energía
 réacteur|sustantivo masculino|/ʁe.ak.tœʁ/|re-ak-TÖR|reactor|Máquina donde ocurre una reacción.|Le réacteur est arrêté pour contrôle.|El reactor está detenido por revisión.|causas y energía
@@ -458,7 +458,7 @@ délit|sustantivo masculino|/de.li/|de-LI|delito|Infracción castigada por la le
 présomption d’innocence|sustantivo femenino|/pʁe.zɔ̃p.sjɔ̃ di.nɔ.sɑ̃s/|pre-zõp-SIÕ di-no-SÃS|presunción de inocencia|Nadie es culpable sin prueba.|Respectons la présomption d’innocence.|Respetemos la presunción de inocencia.|debate y justicia
 opinion publique|sustantivo femenino|/ɔ.pi.njɔ̃ py.blik/|o-pi-NIÕ pü-BLIK|opinión pública|Lo que piensa la mayoría.|L’opinion publique reste partagée.|La opinión pública está dividida.|debate y justicia
 réticence|sustantivo femenino|/ʁe.ti.sɑ̃s/|re-ti-SÃS|reticencia|Resistencia a aceptar.|Je sens une réticence.|Noto cierta reticencia.|debate y justicia
-réticent|adjetivo|/ʁe.ti.sɑ̃/|re-ti-SÃ|reticente|Poco dispuesto.|Le directeur reste réticent.|El director sigue reticente.|debate y justicia
+réticent|adjetivo|/ʁe.ti.sɑ̃/|re-ti-Sã|reticente|Poco dispuesto.|Le directeur reste réticent.|El director sigue reticente.|debate y justicia
 inflexible|adjetivo|/ɛ̃.flɛk.sibl/|ẽ-flek-SIBL|inflexible|Que no cambia de postura.|Elle se montre inflexible.|Se muestra inflexible.|debate y justicia
 ouvert d’esprit|adjetivo|/u.vɛʁ dɛs.pʁi/|u-VER des-PRI|de mente abierta|Dispuesto a oír otras ideas.|Un jury ouvert d’esprit écoute tout.|Un jurado de mente abierta lo oye todo.|debate y justicia
 procédure|sustantivo femenino|/pʁɔ.se.dyʁ/|pro-se-DÜR|procedimiento|Serie de pasos fijados.|Respectez la procédure.|Respeten el procedimiento.|instrucciones e inventos
@@ -471,7 +471,7 @@ clé anglaise|sustantivo femenino|/kle ɑ̃.ɡlɛz/|KLE ã-GLEZ|llave inglesa|He
 perceuse|sustantivo femenino|/pɛʁ.søz/|per-SÖZ|taladro|Máquina que perfora.|La perceuse fait beaucoup de bruit.|El taladro hace mucho ruido.|instrucciones e inventos
 dosage|sustantivo masculino|/do.zaʒ/|do-ZAZH|dosificación|Cantidad justa de algo.|Le dosage doit être précis.|La dosificación debe ser precisa.|instrucciones e inventos
 solution chimique|sustantivo femenino|/sɔ.ly.sjɔ̃ ʃi.mik/|so-lü-SIÕ shi-MIK|disolución química|Mezcla de sustancias en un líquido.|Agitez la solution chimique.|Agiten la disolución.|instrucciones e inventos
-savant|sustantivo masculino|/sa.vɑ̃/|sa-VÃ|sabio|Persona de gran saber.|Le savant oublia son assiette au labo.|El sabio olvidó su plato en el laboratorio.|instrucciones e inventos
+savant|sustantivo masculino|/sa.vɑ̃/|sa-Vã|sabio|Persona de gran saber.|Le savant oublia son assiette au labo.|El sabio olvidó su plato en el laboratorio.|instrucciones e inventos
 trouvaille|sustantivo femenino|/tʁu.vaj/|tru-VAY|hallazgo ingenioso|Idea o cosa descubierta.|Quelle jolie trouvaille !|¡Qué bonito hallazgo!|instrucciones e inventos
 astuce|sustantivo femenino|/as.tys/|as-TÜS|truco ingenioso|Maña para resolver algo.|Voici une astuce pour gagner du temps.|Aquí va un truco para ganar tiempo.|instrucciones e inventos
 ingénieux|adjetivo|/ɛ̃.ʒe.njø/|ẽ-zhe-NIÖ|ingenioso|Hábil para inventar.|Ce système est ingénieux.|Este sistema es ingenioso.|instrucciones e inventos
@@ -484,7 +484,7 @@ courtoisie|sustantivo femenino|/kuʁ.twa.zi/|kur-tua-ZI|cortesía|Trato amable y
 courtois|adjetivo|/kuʁ.twa/|kur-TUÁ|cortés|Amable y educado.|Un échange courtois.|Un intercambio cortés.|matices y síntesis
 analogie|sustantivo femenino|/a.na.lɔ.ʒi/|a-na-lo-ZHI|analogía|Semejanza que ayuda a explicar.|L’analogie avec le corps est claire.|La analogía con el cuerpo es clara.|matices y síntesis
 extrait choisi|sustantivo masculino|/ɛk.stʁɛ ʃwa.zi/|eks-TRE shua-ZI|fragmento escogido|Parte seleccionada de un texto.|Lisons un extrait choisi.|Leamos un fragmento escogido.|matices y síntesis
-établissement|sustantivo masculino|/e.ta.blis.mɑ̃/|e-ta-blis-MÃ|establecimiento|Centro educativo u otro.|L’établissement accueille les adultes.|El establecimiento recibe adultos.|estudios y trayectoria
+établissement|sustantivo masculino|/e.ta.blis.mɑ̃/|e-ta-blis-Mã|establecimiento|Centro educativo u otro.|L’établissement accueille les adultes.|El establecimiento recibe adultos.|estudios y trayectoria
 admission|sustantivo femenino|/ad.mi.sjɔ̃/|ad-mi-SIÕ|admisión|Ingreso aceptado.|L’admission se fait sur dossier.|La admisión es por antecedentes.|estudios y trayectoria
 candidature spontanée|sustantivo femenino|/kɑ̃.di.da.tyʁ spɔ̃.ta.ne/|kã-di-da-TÜR spõ-ta-NE|postulación espontánea|Postular sin que haya aviso.|J’envoie une candidature spontanée.|Envío una postulación espontánea.|estudios y trayectoria
 prérequis|sustantivo masculino|/pʁe.ʁə.ki/|pre-rö-KI|requisito previo|Lo que se exige antes.|L’anglais est un prérequis.|El inglés es un requisito previo.|estudios y trayectoria
@@ -518,14 +518,14 @@ dépit|sustantivo masculino|/de.pi/|de-PI|despecho|Disgusto por una frustración
 irritation|sustantivo femenino|/i.ʁi.ta.sjɔ̃/|i-ri-ta-SIÕ|irritación|Enojo leve.|Elle cache mal son irritation.|Disimula mal su irritación.|emociones
 irrité|adjetivo|/i.ʁi.te/|i-ri-TE|irritado|Algo enojado.|Le voisin semble irrité.|El vecino parece irritado.|emociones
 confus|adjetivo|/kɔ̃.fy/|kõ-FÜ|confundido; avergonzado|Que se siente turbado.|Je suis confus de mon retard.|Me avergüenza mi atraso.|emociones
-reconnaissant|adjetivo|/ʁə.kɔ.nɛ.sɑ̃/|rö-ko-ne-SÃ|agradecido|Que siente gratitud.|Je vous suis très reconnaissant.|Les estoy muy agradecido.|emociones
+reconnaissant|adjetivo|/ʁə.kɔ.nɛ.sɑ̃/|rö-ko-ne-Sã|agradecido|Que siente gratitud.|Je vous suis très reconnaissant.|Les estoy muy agradecido.|emociones
 gratitude|sustantivo femenino|/ɡʁa.ti.tyd/|gra-ti-TÜD|gratitud|Sentimiento de agradecimiento.|Il exprime sa gratitude.|Expresa su gratitud.|emociones
 compassion|sustantivo femenino|/kɔ̃.pa.sjɔ̃/|kõ-pa-SIÕ|compasión|Sentir el dolor ajeno.|Elle écoute avec compassion.|Escucha con compasión.|emociones
 empathie|sustantivo femenino|/ɑ̃.pa.ti/|ã-pa-TI|empatía|Capacidad de ponerse en el lugar del otro.|L’empathie évite des conflits.|La empatía evita conflictos.|emociones
 paroles rapportées|sustantivo femenino|/pa.ʁɔl ʁa.pɔʁ.te/|pa-ROL ra-por-TE|discurso referido|Palabras de otro contadas; en plural.|Transforme ces paroles rapportées.|Transforma este discurso referido.|emociones
 discours indirect|sustantivo masculino|/dis.kuʁ ɛ̃.di.ʁɛkt/|dis-KUR ẽ-di-REKT|estilo indirecto|Contar sin citar textualmente.|Le discours indirect change les temps.|El estilo indirecto cambia los tiempos.|emociones
-tutoiement|sustantivo masculino|/ty.twa.mɑ̃/|tü-tua-MÃ|tuteo|Trato de «tú».|Le tutoiement est courant entre jeunes.|El tuteo es común entre jóvenes.|emociones
-vouvoiement|sustantivo masculino|/vu.vwa.mɑ̃/|vu-vua-MÃ|trato de usted|Trato formal con «vous».|Le vouvoiement marque le respect.|El trato de usted marca respeto.|emociones
+tutoiement|sustantivo masculino|/ty.twa.mɑ̃/|tü-tua-Mã|tuteo|Trato de «tú».|Le tutoiement est courant entre jeunes.|El tuteo es común entre jóvenes.|emociones
+vouvoiement|sustantivo masculino|/vu.vwa.mɑ̃/|vu-vua-Mã|trato de usted|Trato formal con «vous».|Le vouvoiement marque le respect.|El trato de usted marca respeto.|emociones
 conseiller d’orientation|sustantivo masculino|/kɔ̃.se.je dɔ.ʁjɑ̃.ta.sjɔ̃/|kõ-se-IE do-riã-ta-SIÕ|orientador|Quien guía sobre estudios.|Le conseiller d’orientation reçoit le mardi.|El orientador atiende los martes.|estudios y trayectoria
 mention|sustantivo femenino|/mɑ̃.sjɔ̃/|mã-SIÕ|distinción en un título|Calificativo de un buen resultado.|Elle a obtenu une mention.|Obtuvo una distinción.|estudios y trayectoria
 relevé de notes|sustantivo masculino|/ʁə.lə.ve də nɔt/|rö-lö-VE dö NOT|certificado de notas|Documento con las calificaciones.|Ajoutez votre relevé de notes.|Agreguen su certificado de notas.|estudios y trayectoria
@@ -540,7 +540,7 @@ année sabbatique|sustantivo femenino|/a.ne sa.ba.tik/|a-NE sa-ba-TIK|año sabá
 ébéniste|sustantivo masculino|/e.be.nist/|e-be-NIST|ebanista|Artesano de muebles finos.|L’ébéniste polit le bois.|El ebanista pule la madera.|estudios y trayectoria
 électricien|sustantivo masculino|/e.lɛk.tʁi.sjɛ̃/|e-lek-tri-SIẼ|electricista|Quien instala electricidad.|L’électricien vérifie le tableau.|El electricista revisa el tablero.|estudios y trayectoria
 menuisier|sustantivo masculino|/mə.nɥi.zje/|mö-nüi-ZIE|carpintero|Quien trabaja la madera.|Le menuisier pose une porte.|El carpintero instala una puerta.|estudios y trayectoria
-comptable|sustantivo masculino|/kɔ̃tabl/|kõ-TABL|contador|Quien lleva las cuentas.|Le comptable prépare le bilan.|El contador prepara el balance.|estudios y trayectoria
+comptable|sustantivo masculino|/kɔ̃.tabl/|kõ-TABL|contador|Quien lleva las cuentas.|Le comptable prépare le bilan.|El contador prepara el balance.|estudios y trayectoria
 traducteur|sustantivo masculino|/tʁa.dyk.tœʁ/|tra-dük-TÖR|traductor|Quien traduce textos.|Le traducteur travaille chez lui.|El traductor trabaja en casa.|estudios y trayectoria
 interprète|sustantivo masculino|/ɛ̃.tɛʁ.pʁɛt/|ẽ-ter-PRET|intérprete|Quien traduce oralmente.|Un interprète accompagne la visite.|Un intérprete acompaña la visita.|estudios y trayectoria
 kinésithérapeute|sustantivo masculino|/ki.ne.zi.te.ʁa.pøt/|ki-ne-zi-te-ra-PÖT|kinesiólogo|Quien rehabilita con movimiento.|Le kinésithérapeute soigne son genou.|El kinesiólogo trata su rodilla.|estudios y trayectoria
@@ -557,13 +557,13 @@ cueillette|sustantivo femenino|/kœ.jɛt/|kö-IET|recolección de frutos|Recoger
 vendanges|sustantivo femenino|/vɑ̃.dɑ̃ʒ/|vã-DÃZH|vendimia|Cosecha de la uva; en plural.|Les vendanges durent trois semaines.|La vendimia dura tres semanas.|empleo y selección
 caissier|sustantivo masculino|/ke.sje/|ke-SIE|cajero|Quien cobra en caja.|Le caissier rend la monnaie.|El cajero da el vuelto.|empleo y selección
 moniteur|sustantivo masculino|/mɔ.ni.tœʁ/|mo-ni-TÖR|instructor|Quien enseña una actividad.|Le moniteur surveille la baignade.|El instructor vigila el baño.|empleo y selección
-garde d’enfants|sustantivo femenino|/ɡaʁd dɑ̃.fɑ̃/|GARD dã-FÃ|cuidado de niños|Trabajo de cuidar niños.|La garde d’enfants occupe mes soirées.|Cuidar niños ocupa mis tardes.|empleo y selección
+garde d’enfants|sustantivo femenino|/ɡaʁd dɑ̃.fɑ̃/|GARD dã-Fã|cuidado de niños|Trabajo de cuidar niños.|La garde d’enfants occupe mes soirées.|Cuidar niños ocupa mis tardes.|empleo y selección
 faire-valoir|sustantivo masculino|/fɛʁ.va.lwaʁ/|fer-va-LUAR|realce|Cosa o persona que destaca a otra.|Le décor sert de faire-valoir au tableau.|El decorado realza el cuadro.|invitaciones y advertencias
 vin d’honneur|sustantivo masculino|/vɛ̃ dɔ.nœʁ/|VẼ do-NÖR|cóctel de honor|Brindis ofrecido tras un acto.|Un vin d’honneur suit la cérémonie.|Un cóctel sigue a la ceremonia.|invitaciones y advertencias
 danger de mort|sustantivo masculino|/dɑ̃.ʒe də mɔʁ/|dã-ZHE dö MOR|peligro de muerte|Riesgo mortal.|Le panneau signale un danger de mort.|El letrero indica peligro de muerte.|invitaciones y advertencias
 interdiction de fumer|sustantivo femenino|/ɛ̃.tɛʁ.dik.sjɔ̃ də fy.me/|ẽ-ter-dik-SIÕ dö fü-ME|prohibición de fumar|Norma que impide fumar.|L’interdiction de fumer est affichée.|La prohibición de fumar está a la vista.|invitaciones y advertencias
 dérogation|sustantivo femenino|/de.ʁɔ.ɡa.sjɔ̃/|de-ro-ga-SIÕ|excepción autorizada|Permiso para no cumplir una regla.|Il obtient une dérogation.|Obtiene una excepción.|invitaciones y advertencias
-consentement|sustantivo masculino|/kɔ̃.sɑ̃t.mɑ̃/|kõ-sãt-MÃ|consentimiento|Aceptación libre.|Le consentement des parents est requis.|Se requiere el consentimiento de los padres.|invitaciones y advertencias
+consentement|sustantivo masculino|/kɔ̃.sɑ̃t.mɑ̃/|kõ-sãt-Mã|consentimiento|Aceptación libre.|Le consentement des parents est requis.|Se requiere el consentimiento de los padres.|invitaciones y advertencias
 usurpation d’identité|sustantivo femenino|/y.zyʁ.pa.sjɔ̃ di.dɑ̃.ti.te/|ü-zür-pa-SIÕ di-dã-ti-TE|suplantación de identidad|Hacerse pasar por otro.|L’usurpation d’identité est punie.|La suplantación se castiga.|invitaciones y advertencias
 pirate informatique|sustantivo masculino|/pi.ʁat ɛ̃.fɔʁ.ma.tik/|pi-RAT ẽ-for-ma-TIK|pirata informático|Quien entra sin permiso a sistemas.|Un pirate informatique a volé des codes.|Un pirata informático robó claves.|invitaciones y advertencias
 pare-feu|sustantivo masculino|/paʁ.fø/|par-FÖ|cortafuegos|Protección de una red.|Active le pare-feu.|Activa el cortafuegos.|invitaciones y advertencias
@@ -576,9 +576,9 @@ vestiaire|sustantivo masculino|/vɛs.tjɛʁ/|ves-TIER|guardarropía; camarín|Lu
 audioguide|sustantivo masculino|/o.djo.ɡid/|o-dio-GUID|audioguía|Aparato que explica la visita.|L’audioguide existe en espagnol.|La audioguía existe en español.|noticias y lugares
 chef-lieu|sustantivo masculino|/ʃɛf.ljø/|shef-LIÖ|capital de distrito|Ciudad principal de una división.|Le chef-lieu compte une gare.|La capital del distrito tiene estación.|noticias y lugares
 siège social|sustantivo masculino|/sjɛʒ sɔ.sjal/|SIEZH so-SIAL|casa matriz|Dirección principal de una empresa.|Le siège social est à Nantes.|La casa matriz está en Nantes.|noticias y lugares
-sur-le-champ|adverbio|/syʁ.lə.ʃɑ̃/|sür-lö-SHÃ|en el acto|Inmediatamente.|Il répondit sur-le-champ.|Respondió en el acto.|noticias y lugares
-incessamment|adverbio|/ɛ̃.sɛ.sa.mɑ̃/|ẽ-se-sa-MÃ|de un momento a otro|Muy pronto.|Le car arrive incessamment.|El bus llega de un momento a otro.|noticias y lugares
-ultérieurement|adverbio|/yl.te.ʁjœʁ.mɑ̃/|ül-te-riör-MÃ|más adelante|En un momento posterior.|La date sera fixée ultérieurement.|La fecha se fijará más adelante.|noticias y lugares
+sur-le-champ|adverbio|/syʁ.lə.ʃɑ̃/|sür-lö-SHã|en el acto|Inmediatamente.|Il répondit sur-le-champ.|Respondió en el acto.|noticias y lugares
+incessamment|adverbio|/ɛ̃.sɛ.sa.mɑ̃/|ẽ-se-sa-Mã|de un momento a otro|Muy pronto.|Le car arrive incessamment.|El bus llega de un momento a otro.|noticias y lugares
+ultérieurement|adverbio|/yl.te.ʁjœʁ.mɑ̃/|ül-te-riör-Mã|más adelante|En un momento posterior.|La date sera fixée ultérieurement.|La fecha se fijará más adelante.|noticias y lugares
 actuel|adjetivo|/ak.tɥɛl/|ak-TÜEL|actual|Del momento presente.|L’horaire actuel change lundi.|El horario actual cambia el lunes.|noticias y lugares
 provisoire|adjetivo|/pʁɔ.vi.zwaʁ/|pro-vi-ZUAR|provisorio|Que dura poco tiempo.|C’est une entrée provisoire.|Es una entrada provisoria.|noticias y lugares
 définitif|adjetivo|/de.fi.ni.tif/|de-fi-ni-TIF|definitivo|Que ya no cambia.|La liste définitive est affichée.|La lista definitiva está publicada.|noticias y lugares
@@ -590,7 +590,7 @@ délai de rétractation|sustantivo masculino|/de.lɛ də ʁe.tʁak.ta.sjɔ̃/|de
 avoir|sustantivo masculino|/a.vwaʁ/|a-VUAR|nota de crédito|Saldo a favor en una tienda.|La boutique propose un avoir.|La tienda ofrece una nota de crédito.|reclamos y examen DELF
 article défectueux|sustantivo masculino|/aʁ.tikl de.fɛk.tɥø/|ar-TIKL de-fek-TÜÖ|producto fallado|Mercancía con defecto.|Je renvoie l’article défectueux.|Devuelvo el producto fallado.|reclamos y examen DELF
 indulgence|sustantivo femenino|/ɛ̃.dyl.ʒɑ̃s/|ẽ-dül-ZHÃS|indulgencia|Disposición a perdonar.|Je compte sur votre indulgence.|Cuento con su indulgencia.|reclamos y examen DELF
-félicitation écrite|sustantivo femenino|/fe.li.si.ta.sjɔ̃ e.kʁit/|fe-li-si-ta-SIÕ e-KRIT|felicitación por escrito|Mensaje que elogia.|Elle reçoit une félicitation écrite.|Recibe una felicitación escrita.|reclamos y examen DELF
+félicitations écrites|sustantivo femenino|/fe.li.si.ta.sjɔ̃ e.kʁit/|fe-li-si-ta-SIÕ e-KRIT|felicitaciones por escrito|Mensaje que elogia; en plural.|Elle reçoit des félicitations écrites.|Recibe felicitaciones por escrito.|reclamos y examen DELF
 grille d’évaluation|sustantivo femenino|/ɡʁij de.va.lɥa.sjɔ̃/|GRIY de-va-lüa-SIÕ|rúbrica|Tabla de criterios.|La grille d’évaluation est connue.|La rúbrica es conocida.|reclamos y examen DELF
 admissible|adjetivo|/ad.mi.sibl/|ad-mi-SIBL|preseleccionado; aceptable|Que cumple lo mínimo.|Elle est déclarée admissible.|La declaran preseleccionada.|reclamos y examen DELF
 éliminatoire|adjetivo|/e.li.mi.na.twaʁ/|e-li-mi-na-TUAR|eliminatorio|Que deja fuera.|Une note éliminatoire est possible.|Es posible una nota eliminatoria.|reclamos y examen DELF
@@ -600,13 +600,13 @@ production écrite|sustantivo femenino|/pʁɔ.dyk.sjɔ̃ e.kʁit/|pro-dük-SIÕ 
 géothermie|sustantivo femenino|/ʒe.ɔ.tɛʁ.mi/|zhe-o-ter-MI|geotermia|Energía del calor de la Tierra.|La géothermie chauffe des maisons.|La geotermia calienta casas.|causas y energía
 biomasse|sustantivo femenino|/bjo.mas/|bio-MAS|biomasa|Materia orgánica usada como energía.|La biomasse vient des forêts.|La biomasa viene de los bosques.|causas y energía
 hydraulique|adjetivo|/i.dʁo.lik/|i-dro-LIK|hidráulico|Que usa la fuerza del agua.|L’énergie hydraulique est ancienne.|La energía hidráulica es antigua.|causas y energía
-polluant|adjetivo|/pɔ.lɥɑ̃/|po-LÜÃ|contaminante|Que contamina.|Ce moteur est très polluant.|Este motor es muy contaminante.|causas y energía
+polluant|adjetivo|/pɔ.lɥɑ̃/|po-LÜã|contaminante|Que contamina.|Ce moteur est très polluant.|Este motor es muy contaminante.|causas y energía
 inépuisable|adjetivo|/i.ne.pɥi.zabl/|i-ne-püi-ZABL|inagotable|Que nunca se acaba.|Le soleil paraît inépuisable.|El sol parece inagotable.|causas y energía
 coûteux|adjetivo|/ku.tø/|ku-TÖ|costoso|Que exige mucho gasto.|Le projet est coûteux au départ.|El proyecto es costoso al inicio.|causas y energía
 rentable|adjetivo|/ʁɑ̃.tabl/|rã-TABL|rentable|Que da ganancia.|À long terme, c’est rentable.|A largo plazo es rentable.|causas y energía
 à supposer que|conjunción|/a sy.po.ze kə/|a sü-po-ZE kö|suponiendo que|Plantea una hipótesis, con subjuntivo.|À supposer qu’il vienne, que dirais-tu ?|Suponiendo que venga, ¿qué dirías?|debate y justicia
 dans l’hypothèse où|expresión|/dɑ̃ li.pɔ.tɛz u/|dã li-po-TEZ u|en la hipótesis de que|Introduce un caso posible.|Dans l’hypothèse où il pleuvrait, on reste.|En caso de lluvia, nos quedamos.|debate y justicia
-en admettant que|conjunción|/ɑ̃ ad.mɛ.tɑ̃ kə/|ã ad-me-TÃ kö|admitiendo que|Concede para razonar.|En admettant que ce soit vrai, que faire ?|Admitiendo que sea cierto, ¿qué hacer?|debate y justicia
+en admettant que|conjunción|/ɑ̃.n‿ad.mɛ.tɑ̃ kə/|ã-nad-me-TÃ kö|admitiendo que|Concede para razonar.|En admettant que ce soit vrai, que faire ?|Admitiendo que sea cierto, ¿qué hacer?|debate y justicia
 quitte à|expresión|/kit a/|KIT a|aun a riesgo de|Indica un costo aceptado.|Je viendrai, quitte à dormir peu.|Iré, aunque duerma poco.|debate y justicia
 n’empêche que|expresión|/nɑ̃.pɛʃ kə/|nã-PESH kö|eso no quita que|Objeta con familiaridad.|Il est gentil ; n’empêche qu’il a tort.|Es amable; eso no quita que se equivoque.|debate y justicia
 or donc|expresión|/ɔʁ dɔ̃k/|or DÕK|así pues|Retoma un razonamiento, con tono culto.|Or donc, reprenons les faits.|Así pues, volvamos a los hechos.|debate y justicia
@@ -618,27 +618,27 @@ discret|adjetivo|/dis.kʁɛ/|dis-KRE|discreto|Que no llama la atención.|Une rem
 sommaire|adjetivo|/sɔ.mɛʁ/|so-MER|somero|Breve y sin detalles.|L’analyse est un peu sommaire.|El análisis es algo somero.|matices y síntesis
 exhaustif|adjetivo|/ɛɡ.zos.tif/|eg-zos-TIF|exhaustivo|Que no omite nada.|Un résumé n’est pas exhaustif.|Un resumen no es exhaustivo.|matices y síntesis
 concis|adjetivo|/kɔ̃.si/|kõ-SI|conciso|Breve y preciso.|Sois concis dans ta synthèse.|Sé conciso en tu síntesis.|matices y síntesis
-redondant|adjetivo|/ʁə.dɔ̃.dɑ̃/|rö-dõ-DÃ|redundante|Que repite sin necesidad.|La dernière phrase est redondante.|La última frase es redundante.|matices y síntesis
+redondant|adjetivo|/ʁə.dɔ̃.dɑ̃/|rö-dõ-Dã|redundante|Que repite sin necesidad.|La dernière phrase est redondante.|La última frase es redundante.|matices y síntesis
 gabarit|sustantivo masculino|/ɡa.ba.ʁi/|ga-ba-RI|plantilla de medida|Modelo para reproducir formas.|Le gabarit évite les erreurs.|La plantilla evita errores.|instrucciones e inventos
 schéma|sustantivo masculino|/ʃe.ma/|she-MA|esquema|Dibujo simplificado.|Suivez le schéma de montage.|Sigan el esquema de armado.|instrucciones e inventos
 montage|sustantivo masculino|/mɔ̃.taʒ/|mõ-TAZH|armado; montaje|Acción de unir piezas.|Le montage prend vingt minutes.|El armado toma veinte minutos.|instrucciones e inventos
 démontage|sustantivo masculino|/de.mɔ̃.taʒ/|de-mõ-TAZH|desarme|Acción de separar piezas.|Le démontage est plus rapide.|El desarme es más rápido.|instrucciones e inventos
 rouage|sustantivo masculino|/ʁwaʒ/|RUAZH|engranaje|Rueda de un mecanismo.|Un rouage est cassé.|Un engranaje está roto.|instrucciones e inventos
 ressort|sustantivo masculino|/ʁə.sɔʁ/|rö-SOR|resorte|Pieza elástica.|Le ressort a sauté.|El resorte saltó.|instrucciones e inventos
-aimant|sustantivo masculino|/ɛ.mɑ̃/|e-MÃ|imán|Objeto que atrae el hierro.|L’aimant retient la porte.|El imán sujeta la puerta.|instrucciones e inventos
+aimant|sustantivo masculino|/ɛ.mɑ̃/|e-Mã|imán|Objeto que atrae el hierro.|L’aimant retient la porte.|El imán sujeta la puerta.|instrucciones e inventos
 loupe|sustantivo femenino|/lup/|LUP|lupa|Lente que aumenta.|Regardez la feuille à la loupe.|Miren la hoja con lupa.|instrucciones e inventos
 mégarde|sustantivo femenino|/me.ɡaʁd/|me-GARD|descuido|Falta de atención.|Il a mêlé les flacons par mégarde.|Mezcló los frascos por descuido.|instrucciones e inventos
 flacon|sustantivo masculino|/fla.kɔ̃/|fla-KÕ|frasco|Botella pequeña.|Rebouchez le flacon.|Tapen el frasco.|instrucciones e inventos
 cagnotte|sustantivo femenino|/ka.ɲɔt/|ka-ÑOT|fondo común|Dinero que se junta entre varios.|La cagnotte atteint déjà cent euros.|El fondo ya llega a cien euros.|propuestas y voluntariado
 parrain|sustantivo masculino|/pa.ʁɛ̃/|pa-RẼ|padrino|Quien apoya o apadrina.|Notre parrain est un ancien élève.|Nuestro padrino es un exalumno.|propuestas y voluntariado
 marraine|sustantivo femenino|/ma.ʁɛn/|ma-REN|madrina|Mujer que apoya o apadrina.|La marraine du projet est médecin.|La madrina del proyecto es médica.|propuestas y voluntariado
-adhérent|sustantivo masculino|/a.de.ʁɑ̃/|a-de-RÃ|socio inscrito|Miembro de una asociación.|Chaque adhérent paie une cotisation.|Cada socio paga una cuota.|propuestas y voluntariado
+adhérent|sustantivo masculino|/a.de.ʁɑ̃/|a-de-Rã|socio inscrito|Miembro de una asociación.|Chaque adhérent paie une cotisation.|Cada socio paga una cuota.|propuestas y voluntariado
 adhésion|sustantivo femenino|/a.de.zjɔ̃/|a-de-ZIÕ|inscripción como socio; apoyo|Entrada a un grupo.|L’adhésion est annuelle.|La inscripción es anual.|propuestas y voluntariado
 cotisation|sustantivo femenino|/kɔ.ti.za.sjɔ̃/|ko-ti-za-SIÕ|cuota de socio|Pago regular a un grupo.|La cotisation reste modique.|La cuota sigue siendo baja.|propuestas y voluntariado
 permanence téléphonique|sustantivo femenino|/pɛʁ.ma.nɑ̃s te.le.fɔ.nik/|per-ma-NÃS te-le-fo-NIK|turno de atención telefónica|Horario en que se contesta.|La permanence téléphonique finit à vingt heures.|La atención telefónica termina a las ocho.|propuestas y voluntariado
 podium|sustantivo masculino|/pɔ.djɔm/|po-DIOM|podio|Estrado de los ganadores.|Elle monte sur le podium.|Sube al podio.|ánimo y promesas
 trophée|sustantivo masculino|/tʁɔ.fe/|tro-FE|trofeo|Objeto que premia una victoria.|Le trophée reste au gymnase.|El trofeo queda en el gimnasio.|ánimo y promesas
-acharnement|sustantivo masculino|/a.ʃaʁ.nə.mɑ̃/|a-shar-nö-MÃ|empeño obstinado|Esfuerzo que no cede.|Elle s’entraîne avec acharnement.|Entrena con empeño.|ánimo y promesas
+acharnement|sustantivo masculino|/a.ʃaʁ.nə.mɑ̃/|a-shar-nö-Mã|empeño obstinado|Esfuerzo que no cede.|Elle s’entraîne avec acharnement.|Entrena con empeño.|ánimo y promesas
 découragement passager|sustantivo masculino|/de.ku.ʁaʒ.mɑ̃ pa.sa.ʒe/|de-ku-razh-MÃ pa-sa-ZHE|desánimo pasajero|Falta de ánimo que se va pronto.|Un découragement passager est normal.|Un desánimo pasajero es normal.|ánimo y promesas
 itinéraire bis|sustantivo masculino|/i.ti.ne.ʁɛʁ bis/|i-ti-ne-RER BIS|ruta alternativa|Camino para evitar atascos.|Suivons l’itinéraire bis.|Sigamos la ruta alternativa.|decisiones y viajes
 haute saison|sustantivo femenino|/ot sɛ.zɔ̃/|OT se-ZÕ|temporada alta|Época de más turistas.|En haute saison, tout est plein.|En temporada alta todo está lleno.|decisiones y viajes
@@ -665,9 +665,9 @@ disponibilité|sustantivo femenino|/dis.pɔ.ni.bi.li.te/|dis-po-ni-bi-li-TE|disp
 polyvalence|sustantivo femenino|/pɔ.li.va.lɑ̃s/|po-li-va-LÃS|polivalencia|Capacidad para varias tareas.|La polyvalence est appréciée.|La polivalencia se valora.|empleo y selección
 rigueur|sustantivo femenino|/ʁi.ɡœʁ/|ri-GÖR|rigor|Exactitud exigente.|Ce poste demande de la rigueur.|Este puesto exige rigor.|empleo y selección
 politesse formelle|sustantivo femenino|/pɔ.li.tɛs fɔʁ.mɛl/|po-li-TES for-MEL|cortesía protocolar|Trato muy respetuoso.|La politesse formelle surprend parfois.|La cortesía protocolar a veces sorprende.|invitaciones y advertencias
-convive absent|sustantivo masculino|/kɔ̃.viv ap.sɑ̃/|kõ-VIV ap-SÃ|comensal ausente|Invitado que no llegó.|On pense au convive absent.|Pensamos en el invitado ausente.|invitaciones y advertencias
+convive absent|sustantivo masculino|/kɔ̃.viv ap.sɑ̃/|kõ-VIV ap-Sã|comensal ausente|Invitado que no llegó.|On pense au convive absent.|Pensamos en el invitado ausente.|invitaciones y advertencias
 mise à jour|sustantivo femenino|/miz a ʒuʁ/|MIZ a ZHUR|actualización de sistema|Versión puesta al día.|Installe la mise à jour.|Instala la actualización.|invitaciones y advertencias
-identifiant|sustantivo masculino|/i.dɑ̃.ti.fjɑ̃/|i-dã-ti-FIÃ|nombre de usuario|Dato para entrar a un servicio.|Ne partage pas ton identifiant.|No compartas tu usuario.|invitaciones y advertencias
+identifiant|sustantivo masculino|/i.dɑ̃.ti.fjɑ̃/|i-dã-ti-FIã|nombre de usuario|Dato para entrar a un servicio.|Ne partage pas ton identifiant.|No compartas tu usuario.|invitaciones y advertencias
 gain|sustantivo masculino|/ɡɛ̃/|GẼ|ganancia|Lo que se gana.|On vous promet un gain rapide.|Les prometen una ganancia rápida.|invitaciones y advertencias
 dupe|sustantivo femenino|/dyp/|DÜP|persona engañada|Quien cae en un engaño.|Je ne serai pas sa dupe.|No caeré en su engaño.|invitaciones y advertencias
 itinérance|sustantivo femenino|/i.ti.ne.ʁɑ̃s/|i-ti-ne-RÃS|recorrido por etapas|Desplazamiento de un lugar a otro.|L’exposition est en itinérance.|La exposición es itinerante.|noticias y lugares
@@ -677,15 +677,15 @@ vernissage|sustantivo masculino|/vɛʁ.ni.saʒ/|ver-ni-SAZH|inauguración de exp
 galerie|sustantivo femenino|/ɡal.ʁi/|gal-RI|galería|Sala de exposición o pasaje.|La galerie expose des photos.|La galería expone fotos.|noticias y lugares
 sculpture|sustantivo femenino|/skyl.tyʁ/|skül-TÜR|escultura|Obra en volumen.|Cette sculpture est en bronze.|Esta escultura es de bronce.|noticias y lugares
 déviation|sustantivo femenino|/de.vja.sjɔ̃/|de-via-SIÕ|desvío|Camino provisorio.|Une déviation évite le pont.|Un desvío evita el puente.|noticias y lugares
-gisement|sustantivo masculino|/ʒiz.mɑ̃/|zhiz-MÃ|yacimiento|Depósito natural de un recurso.|Le gisement est presque vide.|El yacimiento está casi agotado.|causas y energía
+gisement|sustantivo masculino|/ʒiz.mɑ̃/|zhiz-Mã|yacimiento|Depósito natural de un recurso.|Le gisement est presque vide.|El yacimiento está casi agotado.|causas y energía
 cuivre|sustantivo masculino|/kɥivʁ/|KÜIVR|cobre|Metal rojizo.|Le Chili exporte du cuivre.|Chile exporta cobre.|causas y energía
 lithium|sustantivo masculino|/li.tjɔm/|li-TIOM|litio|Metal ligero usado en baterías.|Le lithium sert aux batteries.|El litio sirve para las baterías.|causas y energía
 mine|sustantivo femenino|/min/|MIN|mina|Lugar de extracción de minerales.|La mine emploie la région.|La mina da empleo a la región.|causas y energía
 extraction|sustantivo femenino|/ɛk.stʁak.sjɔ̃/|eks-trak-SIÕ|extracción|Sacar algo de la tierra.|L’extraction consomme de l’eau.|La extracción consume agua.|causas y energía
-dessalement|sustantivo masculino|/de.sal.mɑ̃/|de-sal-MÃ|desalación|Quitar la sal al agua.|Le dessalement coûte cher.|La desalación es cara.|causas y energía
+dessalement|sustantivo masculino|/de.sal.mɑ̃/|de-sal-Mã|desalación|Quitar la sal al agua.|Le dessalement coûte cher.|La desalación es cara.|causas y energía
 nappe phréatique|sustantivo femenino|/nap fʁe.a.tik/|NAP fre-a-TIK|napa subterránea|Agua bajo el suelo.|La nappe phréatique baisse.|La napa baja.|causas y energía
-amendement|sustantivo masculino|/a.mɑ̃d.mɑ̃/|a-mãd-MÃ|enmienda|Cambio propuesto a un texto.|Elle propose un amendement.|Propone una enmienda.|debate y justicia
-plaignant|sustantivo masculino|/plɛ.ɲɑ̃/|ple-ÑÃ|demandante|Quien presenta la queja ante el juez.|Le plaignant expose les faits.|El demandante expone los hechos.|debate y justicia
+amendement|sustantivo masculino|/a.mɑ̃d.mɑ̃/|a-mãd-Mã|enmienda|Cambio propuesto a un texto.|Elle propose un amendement.|Propone una enmienda.|debate y justicia
+plaignant|sustantivo masculino|/plɛ.ɲɑ̃/|ple-Ñã|demandante|Quien presenta la queja ante el juez.|Le plaignant expose les faits.|El demandante expone los hechos.|debate y justicia
 alibi|sustantivo masculino|/a.li.bi/|a-li-BI|coartada|Prueba de haber estado en otro sitio.|Son alibi est solide.|Su coartada es sólida.|debate y justicia
 """
 
@@ -763,7 +763,7 @@ atténuer|/a.te.nɥe/|il a atténué|atenuó|atenuar|atenúa|Hacer menos fuerte.
 adoucir|/a.du.siʁ/|il a adouci|suavizó|suavizar|suaviza|Hacer más suave.|Adoucis le ton.|Suaviza el tono.
 synthétiser|/sɛ̃.te.ti.ze/|il a synthétisé|sintetizó|sintetizar|sintetiza|Reunir lo esencial.|Elle synthétise deux textes.|Sintetiza dos textos.
 condenser|/kɔ̃.dɑ̃.se/|il a condensé|condensó|condensar|condensa|Decir en menos espacio.|Condense l’article en dix lignes.|Condensa el artículo en diez líneas.
-irriguer|/i.ʁi.ɡe/|il a irrigué|regó con canales|irrigar|irriga|Llevar agua a cultivos.|On irrigue les champs la nuit.|Riegan los campos de noche.
+irriguer|/i.ʁi.ɡe/|il a irrigué|irrigó|irrigar|irriga|Llevar agua a cultivos.|On irrigue les champs la nuit.|Riegan los campos de noche.
 solliciter|/sɔ.li.si.te/|il a sollicité|solicitó|solicitar|solicita|Pedir formalmente.|Je sollicite un entretien.|Solicito una entrevista.
 postuler|/pɔs.ty.le/|il a postulé|postuló|postular|postula|Presentarse a un puesto.|Elle postule dans une librairie.|Postula a una librería.
 obtenir|/ɔp.tə.niʁ/|il a obtenu|obtuvo|obtener|obtiene|Conseguir.|Il obtient son diplôme.|Obtiene su diploma.
@@ -825,7 +825,7 @@ postposer|/pɔst.po.ze/|il a postposé|pospuso|posponer|pospone|Dejar para despu
 exercer|/ɛɡ.zɛʁ.se/|il a exercé|ejerció|ejercer|ejerce|Practicar una profesión.|Elle exerce comme infirmière.|Ejerce de enfermera.
 intégrer|/ɛ̃.te.ɡʁe/|il a intégré|ingresó; integró|integrar|integra|Entrar a formar parte.|Il intègre une école d’ingénieurs.|Ingresa a una escuela de ingeniería.
 alterner|/al.tɛʁ.ne/|il a alterné|alternó|alternar|alterna|Hacer por turnos.|Elle alterne cours et travail.|Alterna clases y trabajo.
-auditionner|/o.di.sjɔ.ne/|il a auditionné|escuchó en audiencia|entrevistar a un candidato|entrevista|Oír a un candidato.|Le comité auditionne trois élèves.|El comité escucha a tres alumnos.
+auditionner|/o.di.sjɔ.ne/|il a auditionné|entrevistó|entrevistar a un candidato|entrevista|Oír a un candidato.|Le comité auditionne trois élèves.|El comité entrevista a tres alumnos.
 disposer de|/dis.po.ze də/|il a disposé de|dispuso de|disponer de|dispone de|Tener a su alcance.|Je dispose de deux mois.|Dispongo de dos meses.
-prohiber|/pʁɔ.i.be/|il a prohibé|prohibió por norma|vetar|veta|Impedir legalmente.|La loi prohibe cette pratique.|La ley veta esa práctica.
+prohiber|/pʁɔ.i.be/|il a prohibé|vetó|vetar|veta|Impedir legalmente.|La loi prohibe cette pratique.|La ley veta esa práctica.
 """
