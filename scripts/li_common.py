@@ -22,6 +22,7 @@ AVISO = (" Aviso: este cuaderno no ha sido revisado por hablantes, por educadora
 CONSULT = (" La lengua, los relatos y las prácticas de cada pueblo los enseñan la educadora o el educador tradicional "
            "y la comunidad: consúltales antes de dar por cerrado tu trabajo.")
 FEEDBACK_ADD = " Si surge una duda cultural o lingüística, no resolverla desde la sala: consultar al educador/a tradicional o a la comunidad."
+CUIDADO = " Criterio de cuidado: la respuesta no inventa lengua y no suplanta saberes comunitarios."
 
 
 @functools.lru_cache(maxsize=None)
@@ -47,7 +48,7 @@ def cita(curso: int, lengua: str, palabra: str) -> str:
 
 
 def T(statement, example, criteria, evidence, errors, feedback):
-    return {"statement": statement + CONSULT, "example": example, "criteria": criteria, "evidence": evidence,
+    return {"statement": statement + CONSULT, "example": example + CUIDADO, "criteria": criteria, "evidence": evidence,
             "errors": errors, "feedback": feedback + FEEDBACK_ADD}
 
 
