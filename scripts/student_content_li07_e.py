@@ -220,7 +220,7 @@ L(
     ],
     R=[
         ex("¿Qué cuatro partes tiene la respuesta atribuida?", "Idea, evidencia, explicación y límite", "Así se organiza el texto."),
-        ex("¿Qué es una evidencia?", "Un dato que apoya la idea", "Sin ella queda solo opinión."),
+        ex("Al explicar por qué importa una lengua, ¿qué cumple el papel de evidencia?", "Un dato que apoya la idea", "Sin ella queda solo opinión."),
         ex(MZ + " ¿Quién publica la fuente citada?", "El Mineduc", "Aparece en el paréntesis de la cita."),
     ],
     C=[

@@ -275,7 +275,7 @@ L(
     ],
     R=[
         ex("Caso (inventado): en un club de ajedrez se saluda con la mano antes de jugar. ¿Es esto una costumbre?", "Sí, del club", "Los grupos no indígenas también tienen costumbres."),
-        ex("¿Qué es un criterio común?", "Una pregunta que se hace a ambos casos", "Permite comparar con equidad."),
+        ex("En dos casos interculturales, ¿a qué llamamos criterio común?", "Una pregunta que se hace a ambos casos", "Permite comparar con equidad."),
         ex(K2 + " Escribe un grupo no indígena presente.", "Apoderados sin pertenencia indígena", "La comisión es mixta."),
     ],
     C=[

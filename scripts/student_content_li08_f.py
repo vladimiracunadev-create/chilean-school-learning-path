@@ -114,7 +114,7 @@ L(
     context=[ex("Quieres compartir la entrevista en el curso. Un compañero pide «los audios secretos». ¿Qué respondes? A) que los buscaremos en la red para escucharlos solo en la sala B) que la asociación los reservó y no se buscan C) que Marcela seguramente los enviará si no mencionamos su nombre", "B", "Respeta la decisión de la fuente.")],
     selfcheck=[
         ex("¿Puedo señalar en el texto una respuesta literal?", "Sí", "Está escrita expresamente."),
-        ex("¿Una inferencia necesita pistas?", "Sí", "Sin pistas sería invento."),
+        ex("Al leer sobre la vida social actual, ¿una inferencia tuya necesita pistas del texto?", "Sí", "Sin pistas sería invento."),
         ex("¿Un caso distinto a mi idea previa prueba la idea contraria para todos?", "No", "Sigue siendo un solo caso."),
     ],
     task=T("Lee este texto inventado, publicado con permiso en La Chispa: «Soy Pilar Neira, panadera. En la panadería pusimos los nombres de los panes en dos lenguas porque una clienta se ofreció a escribirlos. Hay palabras que ella prefirió no poner». Escribe dos preguntas literales, una inferencial y una crítica, con sus respuestas. Alternativa: usa la entrevista de Marcela.", "Crítica: ¿qué dicen los otros clientes? El texto no lo cuenta.", ["Las preguntas corresponden a su nivel.", "Las respuestas se apoyan en el texto.", "Respeta lo que quedó fuera."], "Cuatro preguntas con respuesta.", "Rellenar lo que la fuente reservó.", "Preguntar para cada respuesta dónde está la pista."),

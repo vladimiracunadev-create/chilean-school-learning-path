@@ -275,7 +275,7 @@ L(
     R=[
         ex("Taller Sur (inventado): habla quien sostiene un lápiz grande. ¿Qué indica el turno?", "Tener el lápiz", "Es la regla descrita."),
         ex("¿Qué palabra de esta lista jerarquiza: «distinto», «superior», «diferente»?", "Superior", "Pone una cosa sobre otra."),
-        ex("¿Qué es un criterio de comparación?", "Un aspecto que se mira en ambos casos", "Permite comparar con equidad."),
+        ex("Al comparar dos prácticas de habla, ¿a qué llamamos criterio de comparación?", "Un aspecto que se mira en ambos casos", "Permite comparar con equidad."),
     ],
     C=[
         mc("¿Cuál comparación no jerarquiza?", "Un grupo usa turnos fijos y otro conversación abierta", "El grupo con turnos es más educado", "El grupo de conversación abierta todavía no aprende a ordenarse", "Solo describe diferencias observables."),
