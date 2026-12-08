@@ -131,14 +131,6 @@ Las bases definen **35 especialidades en 15 sectores, con 17 menciones**, y un p
 | *Subtotal Transversal* | 12 | 96 | 96 | 96 | 96 | 100 % |
 | **TOTAL FASE B** | 382 | 2745 | 2745 | 2745 | 2745 | **100 %** |
 
-## Fase C · EPJA
-
-Por contar (primer paso: verificar qué está publicado). Sin avance.
-
-## Fase D · Religión
-
-Por contar (primer paso: listar los credos con programa publicado). Sin avance.
-
 ## Fase E · Otros idiomas y diccionarios
 
 Por contar (primer paso: verificar si existen bases oficiales). Sin avance.

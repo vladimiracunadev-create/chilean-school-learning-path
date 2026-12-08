@@ -141,6 +141,6 @@ Un nivel solo se declara desarrollado cuando todas sus clases tienen contenido e
 <!-- REL:road -->
 ## Religión (optativa, Fase D)
 
-Publicado: 1.º básico, 2.º básico, 3.º básico, 4.º básico, 5.º básico, 6.º básico, 7.º básico, 8.º básico, 1.º medio, 2.º medio, 3.º medio, 4.º medio (969 clases, todas con cuaderno, 100 %). Cada nivel siguiente se publica completo, en orden, hasta 4.º medio. Pendiente: otros credos sin texto obtenido y revisión de la autoridad religiosa y humana. Ver [inventario](docs/RELIGION_INVENTARIO.md).
+Publicado: 1.º básico, 2.º básico, 3.º básico, 4.º básico, 5.º básico, 6.º básico, 7.º básico, 8.º básico, 1.º medio, 2.º medio, 3.º medio, 4.º medio (969 clases, todas con cuaderno, 100 %). Religiones publicadas: Católica (12 niveles), Evangélica (1.º básico a 4.º medio), Ortodoxa (1.º a 8.º básico) y Bahá'í (1.º a 4.º medio). Pendiente: Judía, Adventista y Metodista (sin programa obtenible), otros credos sin verificar, y la revisión de la autoridad religiosa y humana. Ver [inventario](docs/RELIGION_INVENTARIO.md).
 
 <!-- /REL:road -->

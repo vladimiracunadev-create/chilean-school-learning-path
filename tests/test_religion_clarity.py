@@ -81,6 +81,11 @@ class ReligionClarityTests(unittest.TestCase):
             self.assertEqual(body.count('class="nav-next'), 2, f"{page.name}#{lid}")
             self.assertIn('class="nav-guide"', body)
 
+    def test_no_navigation_box_is_empty(self):
+        for page, lid, body, _ in self.lessons:
+            for m in re.finditer(r'class="(?:nav-(?:prev|next)|route-(?:before|after))[^"]*is-edge"', body):
+                self.assertIn("<strong>", body[m.end():m.end() + 200], f"recuadro vacío en {page.name}#{lid}")
+
     def test_lesson_and_navigation_come_before_the_source_panels(self):
         seen = set()
         for page, lid, body, text in self.lessons:

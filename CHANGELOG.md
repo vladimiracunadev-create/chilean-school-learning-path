@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-02 · Religión: recuadro «Antes» y coherencia de contadores
+
+- En la primera clase de cada curso de Religión el recuadro «Antes» aparecía vacío; ahora dice «Inicio del curso · Esta es la primera clase». Una prueba nueva (`test_no_navigation_box_is_empty`) exige que ningún recuadro de navegación de las 969 clases quede vacío.
+- Documentación: el inventario de Religión pasa de «710 publicadas; 259 por publicar» a «969 publicadas»; el avance de las fases deja de mostrar «Por contar / Sin avance» en las fases C y D, que ya tienen su sección; el roadmap enumera las religiones publicadas y las pendientes (Judía, Adventista y Metodista, sin programa obtenible).
+- About de GitHub: 15.795 clases + 4.156 integraciones, 4.152 OA oficiales, EPJA y Religión optativa (969 clases: Católica, Evangélica, Ortodoxa y Bahá'í), con las cifras del catálogo.
+- Seguridad: el escaneo de secretos se autentica con el token del flujo para no fallar por el límite anónimo de la API de GitHub.
+
 ## 2026-12-01 · Religión: el texto de los pasajes bíblicos dentro de cada clase
 
 - Cada clase de Religión que cita pasajes (814 de 969: Católica 371, Evangélica 407, Ortodoxa 36; la Bahá'í no cita Biblia) muestra en «El pasaje de esta clase» el texto en la **Reina-Valera 1909**, de **dominio público** (eBible.org), con la licencia y la fuente a la vista, un aviso de que es una traducción antigua y la invitación a usar la Biblia que indique la comunidad o el establecimiento. Los pasajes largos se pliegan en pantalla y se abren siempre al imprimir.

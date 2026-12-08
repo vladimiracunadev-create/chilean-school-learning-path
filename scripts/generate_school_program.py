@@ -2001,7 +2001,7 @@ def lesson_page(item, previous_item=None, next_item=None):
     if item["subject_slug"]=="religion-catolica" and len(sessions)==len(religion.STAGES_CAT):
      _arc=route_steps_html(_n)
     _nav=" ".join([
-     f'<a class="nav-prev" href="{_before[0]}"><span>← Clase anterior</span><strong>{esc(_before[1])}</strong></a>' if _before else '<span class="nav-prev is-edge"><span>Primera clase del curso</span></span>',
+     f'<a class="nav-prev" href="{_before[0]}"><span>← Clase anterior</span><strong>{esc(_before[1])}</strong></a>' if _before else '<span class="nav-prev is-edge"><span>Inicio del curso</span><strong>Esta es la primera clase</strong></span>',
      f'<a class="nav-guide" href="{_guide}"><span>Guía del curso</span><strong>Ver todas las clases</strong></a>',
      f'<a class="nav-next" href="{_after[0]}"><span>Clase siguiente →</span><strong>{esc(_after[1])}</strong></a>' if _after else f'<a class="nav-next" href="{_guide}"><span>Terminaste el curso</span><strong>Volver a la guía →</strong></a>'])
     _route=f'<div class="lesson-route"><p class="route-where"><strong>Clase {_g} de {_rel["total"]}</strong> del curso · {esc(unit_label(item))} · objetivo {_rel["oa_n"]} de {_rel["oa_total"]} · clase {_n+1} de {len(sessions)} del objetivo</p><progress value="{_g}" max="{_rel["total"]}" aria-label="Avance en el curso">{_g} de {_rel["total"]}</progress><nav class="class-nav class-nav-rich class-nav-top" aria-label="Clase anterior y siguiente (arriba)">{_nav}</nav></div>'

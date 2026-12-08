@@ -242,21 +242,21 @@ Estado a 2026-12-01: **media (1.º a 4.º medio) incorporada** con una clase por
 
 | Nivel | Católica | Evangélica | Ortodoxa | Bahá'í | Total | Estado |
 |---|---:|---:|---:|---:|---:|---|
-| 1.º básico | 30 | 39 | 4 | — | 73 | por publicar en la tanda de religiones nuevas |
-| 2.º básico | 30 | 38 | 3 | — | 71 | por publicar en la tanda de religiones nuevas |
-| 3.º básico | 36 | 38 | 4 | — | 78 | por publicar en la tanda de religiones nuevas |
-| 4.º básico | 36 | 31 | 5 | — | 72 | por publicar en la tanda de religiones nuevas |
-| 5.º básico | 36 | 39 | 5 | — | 80 | por publicar en la tanda de religiones nuevas |
-| 6.º básico | 36 | 34 | 5 | — | 75 | por publicar en la tanda de religiones nuevas |
-| 7.º básico | 36 | 36 | 6 | — | 78 | por publicar en la tanda de religiones nuevas |
-| 8.º básico | 36 | 35 | 5 | — | 76 | por publicar en la tanda de religiones nuevas |
-| 1.º medio | 36 | 27 | — | 20 | 83 | por publicar en la tanda de religiones nuevas |
-| 2.º medio | 36 | 31 | — | 15 | 82 | por publicar en la tanda de religiones nuevas |
-| 3.º medio | 36 | 29 | — | 33 | 98 | por publicar en la tanda de religiones nuevas |
-| 4.º medio | 36 | 30 | — | 37 | 103 | por publicar en la tanda de religiones nuevas |
-| **Total** | **420** | **407** | **37** | **105** | **969** | 710 publicadas; 259 por publicar |
+| 1.º básico | 30 | 39 | 4 | — | 73 | publicada |
+| 2.º básico | 30 | 38 | 3 | — | 71 | publicada |
+| 3.º básico | 36 | 38 | 4 | — | 78 | publicada |
+| 4.º básico | 36 | 31 | 5 | — | 72 | publicada |
+| 5.º básico | 36 | 39 | 5 | — | 80 | publicada |
+| 6.º básico | 36 | 34 | 5 | — | 75 | publicada |
+| 7.º básico | 36 | 36 | 6 | — | 78 | publicada |
+| 8.º básico | 36 | 35 | 5 | — | 76 | publicada |
+| 1.º medio | 36 | 27 | — | 20 | 83 | publicada |
+| 2.º medio | 36 | 31 | — | 15 | 82 | publicada |
+| 3.º medio | 36 | 29 | — | 33 | 98 | publicada |
+| 4.º medio | 36 | 30 | — | 37 | 103 | publicada |
+| **Total** | **420** | **407** | **37** | **105** | **969** | 969 publicadas |
 
-Todas las cifras están contadas en los programas. La tanda de religiones nuevas agrega la Evangélica de Enseñanza Media (117), la Ortodoxa de básica (37) y la Bahá'í de media (105).
+Todas las cifras están contadas en los programas. Las religiones nuevas (Evangélica de Enseñanza Media 117, Ortodoxa de básica 37 y Bahá'í de media 105) se publicaron el 2 de diciembre de 2026.
 
 ## 9 ter. Religiones con programa aprobado cuyo texto no se obtuvo
 
