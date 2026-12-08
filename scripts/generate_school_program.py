@@ -47,6 +47,7 @@ from grade_tp_lessons import build_sequence as build_grade_tp_sequence
 from grade_epja_lessons import build_sequence as build_grade_epja_sequence, class_count as epja_class_count, phase_plan as epja_phase_plan
 import grade_religion_lessons as religion
 import religion_bible
+import grade_language_lessons as languages
 from grade_four_middle_lessons import build_sequence as build_grade_four_middle_sequence, SUBJECT_PROFILES as GRADE_FOUR_MIDDLE_PROFILES
 from lesson_quality_enrichment import enrich_item
 from student_lessons import render_html as student_html, render_markdown as student_markdown
@@ -87,8 +88,10 @@ def discipline(slug):
  if "orientacion" in slug:return ("bienestar, emoción, decisión, vínculo, límite, responsabilidad y red de apoyo","reflexión o decisión personal fundada en un caso seguro","forzar exposición personal; confundir consejo con decisión responsable")
  if any(x in slug for x in ("filosofia","mundo-global","ciudadana","ambiente","bienestar","seguridad-prevencion","chile-region")):return ("pregunta, concepto, argumento, evidencia, supuesto, perspectiva y consecuencia","argumento o deliberación fundamentada","afirmar sin razones; atacar a la persona en vez de examinar el argumento")
  return ("concepto, relación, criterio, evidencia, aplicación y revisión","desempeño observable alineado al OA","memorizar sin comprender; completar sin demostrar el aprendizaje")
+def is_rel(order):return religion.MIN_ORDER<=order<=religion.MAX_ORDER
 def cov(slug,order):
- if order>=religion.MIN_ORDER:return religion.COVERAGE
+ if languages.is_order(order):return languages.COVERAGE
+ if is_rel(order):return religion.COVERAGE
  if order>=17:return "formacion-epja"
  if order>=15:return "formacion-diferenciada-tp"
  if order>=13:return "formacion-diferenciada-hc"
@@ -157,7 +160,7 @@ def developed_block(lesson):
 | Desempeño individual | 25 min | {lesson['independent']} |
 | Cierre | 10 min | {lesson['ticket']} |
 
-**Materiales y preparación:** {lesson['materials']}{app_section}{passage_markdown(lesson)}
+**Materiales y preparación:** {lesson['materials']}{app_section}{passage_markdown(lesson)}{phrases_markdown(lesson)}
 
 {quality_section}{student_section}
 **Apoyo en el mismo OA:** {lesson['support']}
@@ -221,7 +224,7 @@ def official_alignment_html(item):
  return f'''<section class="sources-panel official-alignment"><div><p class="eyebrow">Alineación curricular</p><h2>Fuente y progresión utilizada</h2><p>Esta secuencia conserva la ficha oficial y explicita el origen de sus criterios de diseño.</p></div><div><h3>{unit_heading}</h3><ul>{units}</ul>{unit_note}<h3>{indicator_heading}</h3><ul>{indicators}</ul>{indicator_note}<p><a href="{source}" rel="noopener">{html.escape(data.get("source_label","Consultar fuente oficial"))}</a></p></div></section>'''
 
 def hc_markdown_nav(item,previous_item,next_item):
- slug=item["subject_slug"];links=[f"[📘 Guía de la asignatura](../../../docs/religion/{religion.guide_name(item['course_slug'],slug)}.md)"] if item["course_order"]>=religion.MIN_ORDER else [f"[📘 Guía de la asignatura](../../../docs/formacion-epja/{slug}.md)"] if item["course_order"]>=17 else [f"[📘 Guía de la especialidad](../../../docs/formacion-tp/{slug.split('-mencion-')[0]}.md)"] if item["course_order"]>=15 else [f"[📘 Guía del electivo](../../../docs/electivos-hc/{slug}.md)"]
+ slug=item["subject_slug"];links=[f"[📘 Guía de la asignatura](../../../docs/religion/{religion.guide_name(item['course_slug'],slug)}.md)"] if is_rel(item["course_order"]) else [f"[📘 Guía del curso](../../../docs/idiomas/{languages.guide_name(item['course_slug'],slug)}.md)"] if languages.is_order(item["course_order"]) else [f"[📘 Guía de la asignatura](../../../docs/formacion-epja/{slug}.md)"] if item["course_order"]>=17 else [f"[📘 Guía de la especialidad](../../../docs/formacion-tp/{slug.split('-mencion-')[0]}.md)"] if item["course_order"]>=15 else [f"[📘 Guía del electivo](../../../docs/electivos-hc/{slug}.md)"]
  if previous_item:links.append(f"[← OA anterior ({previous_item['oa_code']})]({slugify(previous_item['oa_code'])}.md)")
  if next_item:links.append(f"[OA siguiente ({next_item['oa_code']}) →]({slugify(next_item['oa_code'])}.md)")
  index=" · ".join(f"[Clase {n}](#{code.lower()})" for n,code in enumerate(item["codes"],1))
@@ -235,7 +238,8 @@ def hc_class_nav(item,i,previous_item,next_item):
  return "\n\n"+" · ".join(links)+"\n" if links else ""
 def dose_label(item):
  total=len(item['phases'])
- if item['course_order']>=religion.MIN_ORDER:return f"{total} clases (organización del proyecto; plan de 90 min que se puede partir o acortar)"
+ if is_rel(item['course_order']):return f"{total} clases (organización del proyecto; plan de 90 min que se puede partir o acortar)"
+ if languages.is_order(item['course_order']):return f"{total} clases (una por lección del programa; plan de 90 min que se acorta a los 45 de la lección)"
  if item['course_order']>=17:return f"{total} clases (una por hora pedagógica del programa; plan de 90 min que se puede partir o acortar)"
  return f"{total} clases de 90 min"
 
@@ -255,6 +259,23 @@ def religion_markdown_sections(item):
 - Consulta: {item['verified_at']}
 - [Inventario de Religión](../../../docs/RELIGION_INVENTARIO.md)"""
  return rights,reading,source
+
+def language_markdown_sections(item):
+ data=languages.LANGUAGES[item["subject_slug"]]
+ rights=f"""> **Derechos y procedencia:** curso **optativo** de {data['nombre']}. El objetivo anterior es una
+> paráfrasis propia basada en {data['documento']}; los textos del programa son de su titular.
+> {data['advertencia']} **Material sin revisión humana.** Consulta [LICENSING.md](../../../LICENSING.md)."""
+ reading="Cada clase trae sus propios textos en francés con apoyo en español, dentro del cuaderno del estudiante."
+ source=f"""- [{data['documento']}]({item['source_url']}) — Biblioteca Digital Mineduc
+- {data['advertencia']}
+- Consulta: {item['verified_at']}
+- [Inventario de Idiomas](../../../docs/IDIOMAS_INVENTARIO.md)"""
+ return rights,reading,source
+
+def phrases_markdown(lesson):
+ if not lesson.get("key_phrases"):return ""
+ rows="\n".join(f"| {fr} | {es} |" for fr,es in lesson["key_phrases"])
+ return f"\n\n**Expresiones clave del módulo**\n\n| En francés | En español |\n|---|---|\n{rows}"
 
 def plan(item,previous_item=None,next_item=None):
  vocab,product,errors=discipline(item["subject_slug"]);parts=[]
@@ -293,7 +314,7 @@ def plan(item,previous_item=None,next_item=None):
  hc_top="";hc_index=""
  if hc:
   _top,_idx=hc_markdown_nav(item,previous_item,next_item);hc_top="\n"+_top+"\n";hc_index="\n**Clases de este OA:** "+_idx+"\n"
- is_religion=item["course_order"]>=religion.MIN_ORDER
+ is_religion=is_rel(item["course_order"])
  reads=item["readings"]
  reading="\n".join(f"- [{r['title']}]({r['url']}) — lectura vinculada por MINEDUC." for r in reads) if reads else "La ficha oficial no registra una lectura específica. Selecciona un texto pertinente del plan lector del establecimiento o de recursos oficiales."
  rights="""> **Derechos y procedencia:** el código y la redacción del OA anterior proceden de
@@ -308,6 +329,9 @@ def plan(item,previous_item=None,next_item=None):
  if is_religion:
   rights,reading,sources_list=religion_markdown_sections(item)
   reading_note="Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público)."
+ if languages.is_order(item["course_order"]):
+  rights,reading,sources_list=language_markdown_sections(item)
+  reading_note="Los textos y diálogos en francés de cada clase son originales del proyecto; no se copian los del programa."
  return f"""# {item['oa_code']} — {item['topic']}
 | Nivel | Asignatura | Tema/eje | Cobertura | Dosificación |
 |---|---|---|---|---|
@@ -342,16 +366,16 @@ def hc_neighbor(objs,index,step):
  if 0<=j<len(objs) and objs[j]["course_slug"]==objs[index]["course_slug"] and objs[j]["subject_slug"]==objs[index]["subject_slug"]:return objs[j]
  return None
 
-RELFLOW={}
+FLOW={}
 def _unit_number(item):
  m=re.match(r"Unidades? (\d+)",item["axis"]);return int(m.group(1)) if m else 99
 def unit_label(item):
  m=re.match(r"(Unidades? \d+(?: y \d+)*)",item["axis"]);return m.group(1) if m else item["axis"]
-def religion_flow(objs):
- """Ruta de cada curso de Religión: el orden de las unidades del programa. Un OA que reaparece en varias unidades se trabaja la primera vez."""
+def course_flow(objs):
+ """Ruta de cada curso optativo (Religión e Idiomas): el orden de las unidades del programa. Un OA que reaparece en varias unidades se trabaja la primera vez."""
  groups={}
  for it in objs:
-  if it["course_order"]>=religion.MIN_ORDER:groups.setdefault((it["course_slug"],it["subject_slug"]),[]).append(it)
+  if is_rel(it["course_order"]) or languages.is_order(it["course_order"]):groups.setdefault((it["course_slug"],it["subject_slug"]),[]).append(it)
  flow={}
  for items in groups.values():
   ordered=sorted(items,key=lambda it:(_unit_number(it),int(re.search(r"(\d+)$",it["oa_code"]).group(1))))
@@ -368,7 +392,7 @@ def write_religion_docs(objs):
  programs={v["subject_slug"]:v for v in religion.PROGRAMS.values()}
  creeds={}
  for it in objs:
-  if it["course_order"]>=religion.MIN_ORDER:creeds.setdefault(it["subject_slug"],{}).setdefault(it["course_slug"],[]).append(it)
+  if is_rel(it["course_order"]):creeds.setdefault(it["subject_slug"],{}).setdefault(it["course_slug"],[]).append(it)
  def stats(items):
   classes=sum(len(i["codes"]) for i in items)
   written=sum(sum(1 for l in (i.get("developed") or {}).get("lessons",[]) if l.get("student")) for i in items)
@@ -381,11 +405,11 @@ def write_religion_docs(objs):
   for items in courses:
    o,c,w=stats(items);total=[total[0]+o,total[1]+c,total[2]+w]
    guide=religion.guide_name(items[0]["course_slug"],subject_slug)
-   _f=RELFLOW[items[0]["oa_code"]]["ordered"][0]
+   _f=FLOW[items[0]["oa_code"]]["ordered"][0]
    rows.append(f"| {_level_name(items[0])} | {o} | {c} | {w} | [📘 Leer guía]({guide}.md) | [▶ Clase 1](../../{_f['path']}#{_f['codes'][0].lower()}) |")
   grand=[grand[0]+total[0],grand[1]+total[1],grand[2]+total[2]]
   first_level=courses[0][0]
-  first=RELFLOW[first_level["oa_code"]]["ordered"][0]
+  first=FLOW[first_level["oa_code"]]["ordered"][0]
   table="| Nivel | Objetivos | Clases | Cuaderno escrito | Guía | Primera clase |\n|---|---:|---:|---:|---|---|\n"+"\n".join(rows)+f"\n| **Total {name}** | **{total[0]}** | **{total[1]}** | **{total[2]}** | | |"
   levels=f"{_level_name(courses[0][0])} a {_level_name(courses[-1][0])}"
   sections.append((name,hub,table,levels,total))
@@ -425,7 +449,7 @@ Esta página reúne solo **{name}**: tiene sus propios niveles, su propio recorr
    line=f"**{name} · recorrido:** {prev_l} · [Todos los niveles de {name}]({hub}) · {next_l}"
    lines=guide.read_text(encoding="utf-8").split("\n")
    lines=[l for l in lines if not l.startswith("**[▶ Empezar")]
-   _f=RELFLOW[items[0]["oa_code"]]["ordered"][0]
+   _f=FLOW[items[0]["oa_code"]]["ordered"][0]
    cta=f"**[▶ Empezar por la clase 1](../../{_f['path']}#{_f['codes'][0].lower()})**"
    marker="**"+name+" · recorrido:**"
    while any(l.startswith(marker) for l in lines):
@@ -448,12 +472,12 @@ def religion_entries(objs):
  programs={v["subject_slug"]:v for v in religion.PROGRAMS.values()}
  creeds={}
  for it in objs:
-  if it["course_order"]>=religion.MIN_ORDER:creeds.setdefault(it["subject_slug"],{}).setdefault(it["course_slug"],[]).append(it)
+  if is_rel(it["course_order"]):creeds.setdefault(it["subject_slug"],{}).setdefault(it["course_slug"],[]).append(it)
  out=[]
  for slug in sorted(creeds,key=lambda k:min(i["course_order"] for c in creeds[k].values() for i in c)):
   levels=[]
   for items in sorted(creeds[slug].values(),key=lambda x:x[0]["course_order"]):
-   first=RELFLOW[items[0]["oa_code"]]["ordered"][0]
+   first=FLOW[items[0]["oa_code"]]["ordered"][0]
    levels.append({"name":_level_name(items[0]),"course":items[0]["course"],"guide":religion.guide_name(items[0]["course_slug"],slug),"start":f"classes/{first['course_slug']}/{first['subject_slug']}/{slugify(first['oa_code'])}.html#{first['codes'][0].lower()}","classes":sum(len(i["codes"]) for i in items)})
   out.append({"name":programs[slug]["nombre"],"subject":items[0]["subject"],"slug":slug.removeprefix("religion-"),"levels":levels,"classes":sum(l["classes"] for l in levels),"start":levels[0]["start"]})
  return out
@@ -465,7 +489,7 @@ def patch_religion_entry(objs):
  text=text.replace('        <a href="#explorar">Explorar</a>','        <a class="nav-religion" href="docs/religion/index.html">Religión</a>\n        <a href="#explorar">Explorar</a>',1)
  cards="".join(f'<article class="religion-card"><h3>{html.escape(e["name"])}</h3><p>{html.escape(e["levels"][0]["name"])} a {html.escape(e["levels"][-1]["name"])} · <strong>{format(e["classes"],",").replace(",",".")} clases</strong> en {len(e["levels"])} niveles</p><div class="religion-card-actions"><a class="button primary" href="{html.escape(e["start"])}">Empezar<span class="sr-only"> {html.escape(e["name"])} por la clase 1</span></a><a href="docs/religion/credo-{e["slug"]}.html">Página de {html.escape(e["name"])}</a></div></article>' for e in entries)
  section=f'<!-- REL:entry --><section class="religion-entry" id="religion" aria-labelledby="religion-title"><div><p class="eyebrow">Asignatura optativa</p><h2 id="religion-title">Religión (optativa)</h2><p>Elige una religión y pulsa «Empezar»: se abre su primera clase y desde ahí se avanza de una clase a la siguiente. <a href="docs/religion/index.html">Ver todas las religiones y niveles</a>. Material basado en programas de las autoridades religiosas, sin su revisión y sin revisión humana.</p></div><div class="religion-cards">{cards}</div></section><!-- /REL:entry -->\n    '
- text=re.sub(r'<a class="button primary hero-religion"[^>]*>.*?</a>\s*','',text)
+ text=re.sub(r'<a class="button primary hero-(?:religion|idiomas)"[^>]*>.*?</a>\s*','',text)
  _hero_old='<div class="hero-actions">'+chr(10)+'          <a class="button primary" href="evaluaciones/">'
  _hero_new='<div class="hero-actions">'+chr(10)+'          <a class="button primary hero-religion" href="#religion">Religión (optativa): elegir una religión y empezar <span aria-hidden="true">↓</span></a>'+chr(10)+'          <a class="button primary" href="evaluaciones/">'
  text=text.replace(_hero_old,_hero_new,1)
@@ -482,6 +506,128 @@ def patch_religion_entry(objs):
   t=page.read_text(encoding="utf-8");old='<a class="back-link" href="../index.html">← Volver al explorador</a>'
   if old in t and "nav-religion" not in t:page.write_text(t.replace(old,link,1),encoding="utf-8")
 
+def guide_href(item):
+ mod,folder=(languages,"idiomas") if languages.is_order(item["course_order"]) else (religion,"religion")
+ return f"docs/{folder}/{mod.guide_name(item['course_slug'],item['subject_slug'])}.html"
+def hub_href(item):
+ return f"docs/idiomas/idioma-{item['subject_slug']}.html" if languages.is_order(item["course_order"]) else f"docs/religion/credo-{credo_slug(item)}.html"
+def area_of(item):
+ return ("docs/idiomas/index.html",languages.AREA) if languages.is_order(item["course_order"]) else ("docs/religion/index.html","Religión (optativa)")
+def dictionary_href(item):
+ level=item["course_slug"].removeprefix("idiomas-")
+ name={"frances":"frances"}.get(item["subject_slug"])
+ return f"docs/diccionarios/{level}/{name}.html" if name and (ROOT/"docs"/"diccionarios"/level/f"{name}.md").exists() else ""
+def _lang_courses(objs):
+ found={}
+ for it in objs:
+  if languages.is_order(it["course_order"]):found.setdefault(it["subject_slug"],{}).setdefault(it["course_slug"],[]).append(it)
+ return {slug:[courses[c] for c in sorted(courses,key=lambda c:courses[c][0]["course_order"])] for slug,courses in found.items()}
+def _lang_level(item):return item["course"].replace(languages.AREA+" · ","")
+def _thousands(n):return f"{n:,}".replace(",",".")
+def write_language_docs(objs):
+ """Índice de idiomas, página de entrada por idioma y guía por curso: todo generado desde los datos."""
+ docs=ROOT/"docs"/"idiomas";docs.mkdir(parents=True,exist_ok=True)
+ summary=[]
+ for slug,courses in _lang_courses(objs).items():
+  data=languages.LANGUAGES[slug];name=data["nombre"];planned=sum(languages.PLAN.get(slug,{}).values())
+  rows=[];published=0
+  warning=f"> **Importante.** Curso **optativo**. {data['advertencia']} Textos y diálogos originales; **sin audio** y **sin revisión humana**."
+  for n,items in enumerate(courses):
+   first=FLOW[items[0]["oa_code"]]["ordered"][0];total=FLOW[first["oa_code"]]["total"];published+=total
+   guide=languages.guide_name(items[0]["course_slug"],slug);level=_lang_level(items[0]);level_slug=items[0]["course_slug"].removeprefix("idiomas-")
+   start=f"../../{first['path']}#{first['codes'][0].lower()}"
+   has_dict=bool(dictionary_href(items[0]))
+   dictionary=f"[📖 Diccionario](../diccionarios/{level_slug}/{slug}.md)" if has_dict else "Pendiente"
+   rows.append(f"| {level} | {len(items)} | {total} | [📘 Leer guía]({guide}.md) | [▶ Clase 1]({start}) | {dictionary} |")
+   blocks=[];k=0
+   for it in FLOW[first["oa_code"]]["ordered"]:
+    lines=[]
+    for i,code in enumerate(it["codes"]):
+     k+=1;lesson=it["developed"]["lessons"][i]
+     lines.append(f"| {k} | [{lesson['title']}](../../{it['path']}#{code.lower()}) | {it['phases'][i][0]} | {'escrito' if lesson.get('student') else 'pendiente'} |")
+    blocks.append(f"## {unit_label(it)} · {it['topic']}\n\n{it['oa_text']}\n\n| Clase | Título | Habilidad | Cuaderno |\n|---:|---|---|---|\n"+"\n".join(lines))
+   prev_l=f"[← {_lang_level(courses[n-1][0])}]({languages.guide_name(courses[n-1][0]['course_slug'],slug)}.md)" if n else "Primer nivel publicado"
+   next_l=f"[{_lang_level(courses[n+1][0])} →]({languages.guide_name(courses[n+1][0]['course_slug'],slug)}.md)" if n+1<len(courses) else "Último nivel publicado"
+   extra=f"\n\n**[📖 Diccionario de {name.lower()} de {level}](../diccionarios/{level_slug}/{slug}.md)**" if has_dict else ""
+   (docs/f"{guide}.md").write_text(f"""# {name} · {level}
+
+[⬅️ Índice de Idiomas](README.md) · [Inventario de la fase](../IDIOMAS_INVENTARIO.md)
+
+**{name} · recorrido:** {prev_l} · [Todos los niveles de {name}](idioma-{slug}.md) · {next_l}
+
+**[▶ Empezar por la clase 1]({start})**{extra}
+
+{warning}
+
+## Cómo estudiar cada clase
+
+1. Lee «Lo esencial de esta clase» y las expresiones clave.
+2. Abre el cuaderno: explicación, ejemplos resueltos y ejercicios; el solucionario está al final.
+3. Para pronunciar sin audio: lee la guía «cómo suena», tapa la boca de una vocal frente a un espejo, repite en voz alta y grábate para compararte.
+4. Pasa a la clase siguiente con el botón de arriba o de abajo.
+
+"""+"\n\n".join(blocks)+"\n",encoding="utf-8")
+  table="| Nivel | Módulos | Clases | Guía | Primera clase | Diccionario |\n|---|---:|---:|---|---|---|\n"+"\n".join(rows)
+  first=FLOW[courses[0][0]["oa_code"]]["ordered"][0]
+  (docs/f"idioma-{slug}.md").write_text(f"""# {name}
+
+[⬅️ Índice de Idiomas](README.md) · [Inventario de la fase](../IDIOMAS_INVENTARIO.md)
+
+**[▶ Empezar por la clase 1 de {_lang_level(courses[0][0])}](../../{first['path']}#{first['codes'][0].lower()})**
+
+{warning}
+
+## De dónde sale
+
+- Programa: [{data['documento']}]({data['url']}).
+- Autoridad: {data['autoridad']}.
+
+## Niveles publicados
+
+Van {_thousands(published)} de {_thousands(planned)} clases planificadas ({published*100/planned:.1f} %).
+
+{table}
+""".replace(".1 %",",1 %"),encoding="utf-8")
+  summary.append(f"| [{name}](idioma-{slug}.md) | {', '.join(_lang_level(c[0]) for c in courses)} | {_thousands(published)} | {_thousands(planned)} |")
+ (docs/"README.md").write_text("""# Idiomas (cursos optativos)
+
+[⬅️ Documentación](../README.md) · [Inventario de la fase](../IDIOMAS_INVENTARIO.md) · [Diccionarios](../diccionarios/README.md)
+
+Cada idioma tiene su página de entrada y se recorre **una clase por vez**. Estos cursos no cambian las cifras de los niveles comunes.
+
+| Idioma | Niveles publicados | Clases publicadas | Clases planificadas |
+|---|---|---:|---:|
+"""+"\n".join(summary)+"\n",encoding="utf-8")
+def language_entries(objs):
+ out=[]
+ for slug,courses in _lang_courses(objs).items():
+  levels=[]
+  for items in courses:
+   first=FLOW[items[0]["oa_code"]]["ordered"][0]
+   levels.append({"name":_lang_level(items[0]),"course":items[0]["course"],"guide":guide_href(items[0]),"start":f"{page_path(first)}#{first['codes'][0].lower()}","classes":FLOW[first["oa_code"]]["total"],"dictionary":dictionary_href(items[0])})
+  out.append({"slug":slug,"name":languages.LANGUAGES[slug]["nombre"],"levels":levels,"classes":sum(l["classes"] for l in levels),"start":levels[0]["start"]})
+ return out
+def patch_language_entry(objs):
+ """Puerta de entrada a Idiomas: menú, botón de portada, tarjeta por idioma con «Empezar» y enlace en las páginas de nivel."""
+ entries=language_entries(objs)
+ if not entries:return
+ path=ROOT/"site"/"index.html";text=path.read_text(encoding="utf-8")
+ text=re.sub(r'<a class="nav-idiomas"[^>]*>Idiomas</a>\s*','',text)
+ text=text.replace('<a href="#explorar">Explorar</a>','<a class="nav-idiomas" href="docs/idiomas/index.html">Idiomas</a>\n        <a href="#explorar">Explorar</a>',1)
+ def span(e):
+  first,last=e["levels"][0]["name"],e["levels"][-1]["name"]
+  return first if first==last else f"{first} a {last}"
+ cards="".join(f'<article class="religion-card language-card"><h3>{html.escape(e["name"])}</h3><p>{html.escape(span(e))} · <strong>{_thousands(e["classes"])} clases</strong></p><div class="religion-card-actions"><a class="button primary" href="{html.escape(e["start"])}">Empezar<span class="sr-only"> {html.escape(e["name"])} por la clase 1</span></a><a href="docs/idiomas/idioma-{e["slug"]}.html">Página de {html.escape(e["name"])}</a>'+(f'<a href="{e["levels"][0]["dictionary"]}">Diccionario</a>' if e["levels"][0]["dictionary"] else "")+'</div></article>' for e in entries)
+ section=f'<!-- LANG:entry --><section class="religion-entry language-entry" id="idiomas" aria-labelledby="idiomas-title"><div><p class="eyebrow">Cursos optativos</p><h2 id="idiomas-title">Idiomas</h2><p>Elige un idioma y pulsa «Empezar»: se abre su primera clase y desde ahí se avanza de una clase a la siguiente. <a href="docs/idiomas/index.html">Ver idiomas y niveles</a>. Francés sigue un programa de 2002 cuya vigencia no se comprobó; material sin revisión humana.</p></div><div class="religion-cards">{cards}</div></section><!-- /LANG:entry -->\n    '
+ text=re.sub(r'<!-- LANG:entry -->.*?<!-- /LANG:entry -->\s*','',text,flags=re.S)
+ text=text.replace('<section class="evaluation-gateway"',section+'<section class="evaluation-gateway"',1)
+ text=re.sub(r'<a class="button primary hero-idiomas"[^>]*>.*?</a>\s*','',text)
+ text=text.replace('<a class="button primary" href="evaluaciones/">','<a class="button primary hero-idiomas" href="#idiomas">Idiomas: Francés <span aria-hidden="true">↓</span></a>\n          <a class="button primary" href="evaluaciones/">',1)
+ path.write_text(text,encoding="utf-8")
+ for page in sorted((ROOT/"site"/"levels").glob("*.html")):
+  t=page.read_text(encoding="utf-8");old='<span class="topbar-links">'
+  if old in t and "nav-idiomas" not in t:page.write_text(t.replace(old,old+'<a class="back-link nav-idiomas" href="../docs/idiomas/index.html">Idiomas</a>',1),encoding="utf-8")
+
 def lesson_title(item,i):
  content=item.get("developed") or item.get("integration") or item.get("draft")
  return content["lessons"][i]["title"] if content else item["phases"][i][0]
@@ -492,7 +638,7 @@ def route_steps_html(current):
   items.append(f'<li{attr}><span>{k+1}</span> {html.escape(stage[0])}</li>')
  return '<ol class="route-steps" aria-label="Las seis etapas de cada objetivo">'+"".join(items)+'</ol>'
 def route_neighbors(item):
- info=RELFLOW.get(item["oa_code"])
+ info=FLOW.get(item["oa_code"])
  return (info["prev"],info["next"]) if info else (None,None)
 
 def page_path(item):
@@ -1882,6 +2028,11 @@ def documentation_page(objs,classes):
 <section class="level-contract"><div><p class="eyebrow">Lectura honesta</p><h2>Profundidad documental sin inflar el estado.</h2></div><ol><li><strong>Desarrollada</strong><span>La clase contiene decisiones pedagógicas y disciplinares específicas.</span></li><li><strong>Publicada</strong><span>Está disponible y navegable en Markdown y HTML.</span></li><li><strong>Revisada</strong><span>Solo cuando una persona competente registra evidencia de revisión.</span></li><li><strong>Adaptable</strong><span>El docente conserva el OA y ajusta la vía de acceso según su curso.</span></li></ol></section></main>
 <footer class="site-footer"><div><strong>Trayectoria Escolar Chile</strong><span>Documentación abierta y trazable · MIT + CC BY-NC-SA 4.0</span></div><div><a class="star-link" href="https://github.com/vladimiracunadev-create/chilean-school-learning-path/stargazers">⭐ Dar una estrella</a><a href="index.html">Portal</a><a href="docs/licencias.html">Licencias</a></div></footer></body></html>'''
 
+def phrases_html(lesson):
+ if not lesson.get("key_phrases"):return ""
+ rows="".join(f'<li><span lang="fr">{html.escape(fr)}</span> <small>{html.escape(es)}</small></li>' for fr,es in lesson["key_phrases"])
+ return f'<div class="essential-phrases"><h4>Expresiones clave</h4><ul>{rows}</ul></div>'
+
 def guided_lesson_html(item,index,code,lesson,status,v):
  """Misma informacion de la clase de Religion, ordenada por que hacer y en que orden (solo cambia la presentacion)."""
  esc=v["esc"];cid=code.lower()
@@ -1897,6 +2048,7 @@ def guided_lesson_html(item,index,code,lesson,status,v):
   f'<div class="essential-grid"><div class="essential-goal"><h4>Meta para estudiantes</h4><p>{esc(lesson["goal"])}</p></div>'
   f'<div class="essential-steps"><h4>Pasos de la clase, en orden</h4><ol>'+"".join(f'<li><a href="#{cid}-paso-{n}">{name}</a> <span class="step-min">{mins} min</span></li>' for n,(slug,name,mins,key) in enumerate(steps,1))+f'<li><a href="#{cid}-evaluacion">Ticket de salida</a> <span class="step-min">10 min</span></li></ol></div>'
   f'<div class="essential-exit"><h4>Qué se lleva el estudiante</h4><p><strong>Ticket de salida:</strong> {esc(lesson["ticket"])}</p></div></div>'
+  +phrases_html(lesson)+
   f'<p class="essential-map">Más abajo: <a href="#{cid}-docente">preparación del docente</a> · <a href="#{cid}-clase">paso a paso</a> · <a href="#{cid}-cuaderno">cuaderno del estudiante</a> · <a href="#{cid}-evaluacion">evaluación</a> · <a href="#{cid}-apoyo">apoyo y profundización</a>.</p></section>')
  teacher=(f'<p class="lesson-focus"><strong>Propósito docente:</strong> {esc(lesson["purpose"])}</p><div class="material-callout"><h4>Materiales y preparación</h4><p>{esc(lesson["materials"])}</p></div>{v["app_panel"]}{v["quality_pack"]}')
  inclass='<ol class="lesson-steps">'+"".join(f'<li class="lesson-step" id="{cid}-paso-{n}"><h4><span class="step-n">Paso {n}</span> {name} · {mins} min</h4><p>{esc(lesson[key])}</p></li>' for n,(slug,name,mins,key) in enumerate(steps,1))+'</ol>'
@@ -1961,7 +2113,7 @@ def lesson_page(item, previous_item=None, next_item=None):
  def esc(value): return html.escape(str(value), quote=True)
  def nav_link(other, label):
   if not other:return ""
-  if other["oa_code"] in RELFLOW:return f'<a class="sequence-link" href="../../../{page_path(other)}"><span>{label} · {esc(unit_label(other))}</span><strong>{esc(other["topic"])}</strong></a>'
+  if other["oa_code"] in FLOW:return f'<a class="sequence-link" href="../../../{page_path(other)}"><span>{label} · {esc(unit_label(other))}</span><strong>{esc(other["topic"])}</strong></a>'
   return f'<a class="sequence-link" href="../../../{page_path(other)}"><span>{label}</span><strong>{esc(other["oa_code"])}</strong></a>'
  reading_items="".join(
   f'<li><a href="{esc(r["url"])}" rel="noopener">{esc(r["title"])}</a><span>Lectura vinculada por MINEDUC</span></li>'
@@ -1973,7 +2125,7 @@ def lesson_page(item, previous_item=None, next_item=None):
  sessions=[]
  for index,(code,(title,focus)) in enumerate(zip(item["codes"],item["phases"]),1):
   if content:
-   sessions.append(developed_lesson_html(item,index,code,content["lessons"][index-1],content_status,item["course_order"]>=religion.MIN_ORDER))
+   sessions.append(developed_lesson_html(item,index,code,content["lessons"][index-1],content_status,item["oa_code"] in FLOW))
    continue
   sessions.append(f'''<article class="lesson" id="{esc(code.lower())}">
 <header><span class="lesson-number">{index:02d}</span><div><p>Clase {index} de {len(item['phases'])}</p><h2>{esc(title)}</h2></div><span class="status-badge">Secuenciada</span></header>
@@ -1986,8 +2138,8 @@ def lesson_page(item, previous_item=None, next_item=None):
   _same=lambda other:other and other["course_slug"]==item["course_slug"] and other["subject_slug"]==item["subject_slug"]
   _prev=previous_item if _same(previous_item) else None;_next=next_item if _same(next_item) else None
   _codes=item["codes"];_name=lambda other:slugify(other["oa_code"])
-  _rel=RELFLOW.get(item["oa_code"])
-  _guide=f'../../../docs/religion/{esc(religion.guide_name(item["course_slug"],item["subject_slug"]))}.html' if _rel else ""
+  _rel=FLOW.get(item["oa_code"])
+  _guide=f'../../../{guide_href(item)}' if _rel else ""
   def _cl(other,j):
    own=other is item or other["oa_code"]==item["oa_code"]
    return (f'#{esc(other["codes"][j].lower())}' if own else f'{_name(other)}.html#{esc(other["codes"][j].lower())}'),lesson_title(other,j)
@@ -2013,8 +2165,9 @@ def lesson_page(item, previous_item=None, next_item=None):
    elif _next:_links.append(f'<a href="{_name(_next)}.html#{esc(_next["codes"][0].lower())}">Primera clase del OA siguiente →</a>')
    if _links:sessions[_n]=sessions[_n].replace("</article>",f'<nav class="class-nav" aria-label="Navegación entre clases">{" ".join(_links)}</nav></article>')
   _index="".join(f'<a href="#{esc(c.lower())}" title="{esc(lesson_title(item,n-1))}">Clase {n}</a>' for n,c in enumerate(_codes,1))
-  _top=[f'<a href="../../../docs/religion/{esc(religion.guide_name(item["course_slug"],item["subject_slug"]))}.html">📘 Guía de la asignatura</a>'] if item["course_order"]>=religion.MIN_ORDER else [f'<a href="../../../docs/formacion-epja/{esc(item["subject_slug"])}.html">📘 Guía de la asignatura</a>'] if item["course_order"]>=17 else [f'<a href="../../../docs/formacion-tp/{esc(item["subject_slug"].split("-mencion-")[0])}.html">📘 Guía de la especialidad</a>'] if item["course_order"]>=15 else [f'<a href="../../../docs/electivos-hc/{esc(item["subject_slug"])}.html">📘 Guía del electivo</a>']
-  if _rel:_top.append(f'<a href="../../../docs/religion/credo-{credo_slug(item)}.html">🚪 Entrada de {esc(item["subject"])}</a>')
+  _top=[f'<a href="../../../{guide_href(item)}">📘 Guía de la asignatura</a>'] if item["oa_code"] in FLOW else [f'<a href="../../../docs/formacion-epja/{esc(item["subject_slug"])}.html">📘 Guía de la asignatura</a>'] if item["course_order"]>=17 else [f'<a href="../../../docs/formacion-tp/{esc(item["subject_slug"].split("-mencion-")[0])}.html">📘 Guía de la especialidad</a>'] if item["course_order"]>=15 else [f'<a href="../../../docs/electivos-hc/{esc(item["subject_slug"])}.html">📘 Guía del electivo</a>']
+  if _rel:_top.append(f'<a href="../../../{hub_href(item)}">🚪 Entrada de {esc(item["subject"])}</a>')
+  if _rel and languages.is_order(item["course_order"]) and dictionary_href(item):_top.append(f'<a href="../../../{dictionary_href(item)}">📖 Diccionario del nivel</a>')
   if _prev:_top.append(f'<a href="{_name(_prev)}.html">← OA anterior ({esc(_prev["topic"] if _rel else _prev["oa_code"])})</a>')
   if _next:_top.append(f'<a href="{_name(_next)}.html">OA siguiente ({esc(_next["topic"] if _rel else _next["oa_code"])}) →</a>')
   if _rel:
@@ -2035,7 +2188,19 @@ def lesson_page(item, previous_item=None, next_item=None):
   "source_link":"Ficha oficial del OA","source_origin":"Currículum Nacional",
   "footer":"texto oficial MINEDUC: derechos de su titular",
  }
- if item["course_order"]>=religion.MIN_ORDER:
+ if languages.is_order(item["course_order"]):
+  data=languages.LANGUAGES[item["subject_slug"]]
+  reading_items=""
+  editorial_note="Curso optativo. Programa de 2002 con vigencia no comprobada. Sin revisión humana."
+  texts={
+   "objective_eyebrow":"Objetivo del módulo (paráfrasis del proyecto)",
+   "rights":f"<strong>Derechos y procedencia:</strong> paráfrasis propia basada en {esc(data['documento'])}; los textos del programa son de su titular y no se relicencian bajo CC BY-NC-SA 4.0. Textos y diálogos en francés originales. Sin revisión humana.",
+   "source_heading":"Programa de origen y navegación web",
+   "source_note":data["advertencia"],
+   "source_link":data["documento"],"source_origin":"Biblioteca Digital Mineduc",
+   "footer":"textos del programa de Francés: derechos de su titular",
+  }
+ if is_rel(item["course_order"]):
   program=religion.program_for_order(next(k for k,v in religion.PROGRAMS.items() if v["subject_slug"]==item["subject_slug"]),item["course_order"])
   reading_items=""
   editorial_note="Asignatura optativa. Sin aprobación ni revisión de la autoridad religiosa y sin revisión humana."
@@ -2047,12 +2212,12 @@ def lesson_page(item, previous_item=None, next_item=None):
    "source_link":program["documento"],"source_origin":program["sitio"],
    "footer":"textos de los programas de Religión: derechos de su titular",
   }
- jump='<p class="jump-lesson"><a href="#lesson-start">Ir directo a la clase ↓</a></p>' if item["oa_code"] in RELFLOW else ''
+ jump='<p class="jump-lesson"><a href="#lesson-start">Ir directo a la clase ↓</a></p>' if item["oa_code"] in FLOW else ''
  crumbs=f'<a href="../../../index.html">Inicio</a><span>›</span><span>{esc(item["course"])}</span><span>›</span><span>{esc(item["subject"])}</span>'
  topbar_links='<a class="back-link" href="../../../index.html">← Volver al explorador</a>'
- if item["oa_code"] in RELFLOW:
-  _gd=f'../../../docs/religion/{esc(religion.guide_name(item["course_slug"],item["subject_slug"]))}.html'
-  crumbs=f'<a href="../../../index.html">Inicio</a><span>›</span><a href="../../../docs/religion/index.html">Religión (optativa)</a><span>›</span><a href="../../../docs/religion/credo-{credo_slug(item)}.html">{esc(item["subject"])}</a><span>›</span><a href="{_gd}">{esc(item["course"].replace("Religión (optativa) · ",""))}</a><span>›</span><span>{esc(unit_label(item))}</span><span>›</span><span>{esc(item["topic"])}</span>'
+ if item["oa_code"] in FLOW:
+  _gd=f'../../../{guide_href(item)}';_area_url,_area=area_of(item)
+  crumbs=f'<a href="../../../index.html">Inicio</a><span>›</span><a href="../../../{_area_url}">{_area}</a><span>›</span><a href="../../../{hub_href(item)}">{esc(item["subject"])}</a><span>›</span><a href="{_gd}">{esc(item["course"].replace(_area+" · ",""))}</a><span>›</span><span>{esc(unit_label(item))}</span><span>›</span><span>{esc(item["topic"])}</span>'
   topbar_links=f'<span class="topbar-links"><a class="back-link" href="{_gd}">Guía del curso</a><a class="back-link" href="../../../index.html">← Explorador</a></span>'
  page_main=(f'''<nav class="breadcrumbs" aria-label="Migas de pan">{crumbs}</nav>{jump}
 <header class="lesson-hero"><div><p class="eyebrow">{esc(item['course'])} · {esc(item['subject'])}</p><h1>{esc(item['topic'])}</h1><p class="oa-code">{esc(item['oa_code'])} · {esc(item['axis'])}</p></div><div class="hero-status"><span>Estado editorial</span><strong>{editorial}</strong><small>{editorial_note}</small></div></header>
@@ -2060,7 +2225,7 @@ def lesson_page(item, previous_item=None, next_item=None):
 {alignment_html}<section class="content-section"><div class="section-heading"><div><p class="eyebrow">Secuencia propuesta</p><h2>De la activación a la evidencia</h2></div><p>La dosificación responde a la amplitud y demanda cognitiva del OA. El docente ajusta el ritmo según la evidencia.</p></div>{''.join(sessions)}</section>
 <section class="sources-panel"><div><p class="eyebrow">Trazabilidad HTML</p><h2>{texts["source_heading"]}</h2><p>{esc(texts["source_note"])}</p></div><ul><li><a href="../../../docs/formatos.html">Cómo se publican los formatos</a><span>Separación entre navegación HTML y navegación Markdown</span></li>{reading_items}<li><a href="{esc(item['source_url'])}" rel="noopener">{esc(texts["source_link"])}</a><span>{esc(texts["source_origin"])} · consulta {esc(item['verified_at'])}</span></li></ul></section>
 ''')
- if item["oa_code"] in RELFLOW:
+ if item["oa_code"] in FLOW:
   page_main=(f'''<nav class="breadcrumbs" aria-label="Migas de pan">{crumbs}</nav>
 <header class="lesson-hero lesson-hero-compact"><div><p class="eyebrow">{esc(item['course'])} · {esc(item['subject'])}</p><h1>{esc(item['topic'])}</h1><p class="oa-code">{esc(item['oa_code'])} · {esc(item['axis'])}</p></div><div class="hero-status"><span>Estado editorial</span> <strong>{editorial}</strong> <small>{editorial_note}</small></div></header>
 <section class="content-section">{''.join(sessions)}</section>
@@ -2096,10 +2261,10 @@ def changelog_updates(limit=3):
 def main():
  defer_generic_docs=os.environ.get("DEFER_GENERIC_DOCS")=="1" or (ROOT/".defer-generic-docs").is_file()
  snap=json.loads(SNAPSHOT.read_text(encoding="utf-8"));developed=json.loads(DEVELOPED.read_text(encoding="utf-8"))["objectives"];objs=[];classes=[];num=1
- for r in sorted(snap["records"]+religion.records(),key=lambda x:(x["course_order"],x["subject"],x["subject_slug"])):
+ for r in sorted(snap["records"]+religion.records()+languages.records(),key=lambda x:(x["course_order"],x["subject"],x["subject_slug"])):
   for oa in r["objectives"]:
-   reads=oa.get("readings",[]);phases=religion.phase_plan(oa["code"]) or epja_phase_plan(oa["code"],PH) or dose(oa["description"],r["subject_slug"],reads);codes=[f"CL-{num+i:05d}" for i in range(len(phases))];path=f"curriculum/{r['course_slug']}/{r['subject_slug']}/{slugify(oa['code'])}.md"
-   developed_content=religion.build_sequence(oa["code"]) or build_grade_hc_sequence(oa["code"]) or build_grade_tp_sequence(oa["code"]) or build_grade_epja_sequence(oa["code"]) or build_remaining_sequence(oa["code"]) or build_sha_sequence(oa["code"]) or build_grade_two_math_sequence(oa["code"]) or build_grade_two_lsh_sequence(oa["code"]) or build_grade_two_amp_sequence(oa["code"]) or build_grade_two_remaining_sequence(oa["code"]) or build_grade_three_ml_sequence(oa["code"]) or build_grade_three_sh_sequence(oa["code"]) or build_grade_three_apei_sequence(oa["code"]) or build_grade_three_mot_sequence(oa["code"]) or build_grade_four_math_sequence(oa["code"]) or build_grade_four_remaining_sequence(oa["code"]) or build_grade_five_core_sequence(oa["code"]) or build_grade_five_remaining_sequence(oa["code"]) or build_grade_six_math_sequence(oa["code"]) or build_grade_six_remaining_sequence(oa["code"]) or build_grade_seven_core_sequence(oa["code"]) or build_grade_seven_next_five_sequence(oa["code"]) or build_grade_seven_remaining_sequence(oa["code"]) or build_grade_eight_core_sequence(oa["code"]) or build_grade_eight_next_four_sequence(oa["code"]) or build_grade_eight_remaining_sequence(oa["code"]) or build_grade_one_middle_core_sequence(oa["code"]) or build_grade_one_middle_next_four_sequence(oa["code"]) or build_grade_one_middle_remaining_sequence(oa["code"]) or build_grade_two_middle_core_sequence(oa["code"]) or build_grade_two_middle_next_four_sequence(oa["code"]) or build_grade_two_middle_remaining_sequence(oa["code"]) or build_grade_three_middle_core_sequence(oa["code"]) or (build_grade_three_middle_remaining_sequence(oa["code"]) if r["course_order"]==11 else None) or (build_grade_four_middle_sequence(oa["code"]) if r["course_order"]==12 else None) or developed.get(oa["code"]) or build_math_sequence(oa["code"]) or build_language_sequence(oa["code"])
+   reads=oa.get("readings",[]);phases=languages.phase_plan(oa["code"]) or religion.phase_plan(oa["code"]) or epja_phase_plan(oa["code"],PH) or dose(oa["description"],r["subject_slug"],reads);codes=[f"CL-{num+i:05d}" for i in range(len(phases))];path=f"curriculum/{r['course_slug']}/{r['subject_slug']}/{slugify(oa['code'])}.md"
+   developed_content=languages.build_sequence(oa["code"]) or religion.build_sequence(oa["code"]) or build_grade_hc_sequence(oa["code"]) or build_grade_tp_sequence(oa["code"]) or build_grade_epja_sequence(oa["code"]) or build_remaining_sequence(oa["code"]) or build_sha_sequence(oa["code"]) or build_grade_two_math_sequence(oa["code"]) or build_grade_two_lsh_sequence(oa["code"]) or build_grade_two_amp_sequence(oa["code"]) or build_grade_two_remaining_sequence(oa["code"]) or build_grade_three_ml_sequence(oa["code"]) or build_grade_three_sh_sequence(oa["code"]) or build_grade_three_apei_sequence(oa["code"]) or build_grade_three_mot_sequence(oa["code"]) or build_grade_four_math_sequence(oa["code"]) or build_grade_four_remaining_sequence(oa["code"]) or build_grade_five_core_sequence(oa["code"]) or build_grade_five_remaining_sequence(oa["code"]) or build_grade_six_math_sequence(oa["code"]) or build_grade_six_remaining_sequence(oa["code"]) or build_grade_seven_core_sequence(oa["code"]) or build_grade_seven_next_five_sequence(oa["code"]) or build_grade_seven_remaining_sequence(oa["code"]) or build_grade_eight_core_sequence(oa["code"]) or build_grade_eight_next_four_sequence(oa["code"]) or build_grade_eight_remaining_sequence(oa["code"]) or build_grade_one_middle_core_sequence(oa["code"]) or build_grade_one_middle_next_four_sequence(oa["code"]) or build_grade_one_middle_remaining_sequence(oa["code"]) or build_grade_two_middle_core_sequence(oa["code"]) or build_grade_two_middle_next_four_sequence(oa["code"]) or build_grade_two_middle_remaining_sequence(oa["code"]) or build_grade_three_middle_core_sequence(oa["code"]) or (build_grade_three_middle_remaining_sequence(oa["code"]) if r["course_order"]==11 else None) or (build_grade_four_middle_sequence(oa["code"]) if r["course_order"]==12 else None) or developed.get(oa["code"]) or build_math_sequence(oa["code"]) or build_language_sequence(oa["code"])
    if oa["code"]=="MA03 OA 11":developed_content=complete_pilot_sequence(developed_content)
    if oa["code"]=="HI03 OA 05":developed_content=complete_history_pilot(developed_content)
    item={"topic":(developed_content or {}).get("topic",topic_from(oa["description"])),"course":r["course"],"course_slug":r["course_slug"],"course_order":r["course_order"],"subject":r["subject"],"subject_slug":r["subject_slug"],"axis":oa["axis"],"oa_code":oa["code"],"oa_text":oa["description"],"coverage":cov(r["subject_slug"],r["course_order"]),"source_url":oa["url"],"subject_url":r["subject_url"],"verified_at":r.get("verified_at",snap["verified_at"]),"readings":reads,"path":path,"codes":codes,"phases":phases,"developed":developed_content}
@@ -2222,14 +2387,14 @@ def main():
    developed_count=sum(x["editorial_status"]=="desarrollada" for x in classes)
  draft_count=sum(x["editorial_status"]=="borrador" for x in classes)
  integrated_count=sum(x["editorial_status"]=="integrada" for x in classes)
- cat={"schema_version":8,"verified_at":snap["verified_at"],"source_url":snap["source_url"],"rights_notice":snap["rights_notice"]+(" "+religion.RIGHTS_NOTICE if religion.ENTRIES else ""),"class_count":len(classes),"objective_count":len(objs),"course_count":12,"subject_count":len({x["subject"] for x in classes}),"reading_link_count":sum(len(x["readings"]) for x in objs),"editorial_counts":{"inventariada":len(classes),"secuenciada":len(classes),"borrador":draft_count,"desarrollada":developed_count,"integrada":integrated_count,"revisada":0,"publicada":len(classes)},"classes":classes}
+ cat={"schema_version":8,"verified_at":snap["verified_at"],"source_url":snap["source_url"],"rights_notice":snap["rights_notice"]+(" "+religion.RIGHTS_NOTICE if religion.ENTRIES else "")+(" "+languages.RIGHTS_NOTICE if languages.ENTRIES else ""),"class_count":len(classes),"objective_count":len(objs),"course_count":12,"subject_count":len({x["subject"] for x in classes}),"reading_link_count":sum(len(x["readings"]) for x in objs),"editorial_counts":{"inventariada":len(classes),"secuenciada":len(classes),"borrador":draft_count,"desarrollada":developed_count,"integrada":integrated_count,"revisada":0,"publicada":len(classes)},"classes":classes}
  (CURRICULUM/"catalog.json").write_text(json.dumps(cat,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  pages_root=ROOT/"site"/"classes"
  if pages_root.exists():
   shutil.rmtree(pages_root)
- RELFLOW.clear();RELFLOW.update(religion_flow(objs));write_religion_docs(objs)
+ FLOW.clear();FLOW.update(course_flow(objs));write_religion_docs(objs);write_language_docs(objs)
  for index,item in enumerate(objs):
-  if item["oa_code"] in RELFLOW:before,after=route_neighbors(item);md_before,md_after=before,after
+  if item["oa_code"] in FLOW:before,after=route_neighbors(item);md_before,md_after=before,after
   else:before=objs[index-1] if index else None;after=objs[index+1] if index+1<len(objs) else None;md_before,md_after=hc_neighbor(objs,index,-1),hc_neighbor(objs,index,1)
   target=ROOT/item["path"];target.parent.mkdir(parents=True,exist_ok=True);target.write_text(plan(item,md_before,md_after),encoding="utf-8")
   web_target=ROOT/"site"/page_path(item);web_target.parent.mkdir(parents=True,exist_ok=True)
@@ -2392,7 +2557,7 @@ def main():
  else:documentation_pages=[]
  (ROOT/"site"/"catalog.json").write_text(json.dumps(cat,ensure_ascii=False)+"\n",encoding="utf-8")
  (ROOT/"site"/"updates.json").write_text(json.dumps(changelog_updates(),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
- patch_religion_entry(objs)
+ patch_religion_entry(objs);patch_language_entry(objs)
  version_public_data()
  version_public_data()
  reviews_site=ROOT/"site"/"reviews";reviews_site.mkdir(parents=True,exist_ok=True)

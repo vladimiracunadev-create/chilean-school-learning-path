@@ -1,0 +1,64 @@
+# Idiomas · inventario y lógica de la Fase E
+
+[⬅️ Documentación](README.md) · [Índice de Idiomas](idiomas/README.md) · [Diccionarios](diccionarios/README.md)
+
+Fecha de lectura de las fuentes: 2026-12-07. Primer idioma: **Francés**.
+
+## 1. Fuente y vigencia
+
+| Documento | Cursos | Enlace |
+|---|---|---|
+| Programas de Estudio, Idioma Extranjero: Francés, Tomo I (Mineduc, diciembre de 2002) | 5.º a 8.º básico | [PDF](https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/408/MONO-338.pdf?sequence=1&isAllowed=y) |
+| Tomo II (Mineduc, 2002) | 1.º a 4.º medio | [PDF](https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/409/MONO-339.pdf?sequence=1&isAllowed=y) |
+
+**Lo que se comprobó en el texto:** los programas fueron aprobados por el Consejo Superior de Educación para aplicarse desde el año escolar 2003 en los establecimientos que los eligieran, sobre el marco de los Decretos 240 de 1999 (básica) y 220 de 1998 (media).
+
+**Lo que no se comprobó:** el número del acto que los aprueba ni que sigan vigentes. Son anteriores a las Bases Curriculares actuales; por eso este proyecto **no los presenta como vigentes**.
+
+## 2. Dosificación de toda la fase (Francés)
+
+El programa fija la cantidad de lecciones de 45 minutos (sección «Estructura de los programas», p. 29): en 5.º y 6.º, una primera unidad de 5 módulos × 4 lecciones y dos de 5 × 5; desde 7.º, tres unidades de 5 módulos × 8 lecciones. Se publica **una clase por lección**.
+
+| Nivel | Unidades | Clases | Estado |
+|---|---|---:|---|
+| 5.º básico | 3 | 70 | publicado |
+| 6.º básico | 3 | 70 | pendiente |
+| 7.º básico | 3 | 120 | pendiente |
+| 8.º básico | 2 + certificativa | 120 | pendiente |
+| 1.º medio | 3 | 120 | pendiente |
+| 2.º medio | 2 + certificativa | 120 | pendiente |
+| 3.º medio | 2 + certificativa | 120 | pendiente |
+| 4.º medio | 2 + certificativa | 120 | pendiente |
+| **Total** | | **860** | **70 publicadas (8,1 %)** |
+
+En las unidades certificativas (preparación al examen DELF) el programa admite módulos variables: las 40 clases de cada una son la proyección del proyecto y se revisarán al abrir ese nivel.
+
+## 3. Análisis de 5.º básico
+
+El programa pone la comprensión primero: 40 % comprensión auditiva, 30 % lectora, 20 % expresión oral y 10 % escrita. En las 70 clases la habilidad principal queda así: auditiva 27 (39 %), lectora 18 (26 %), oral 15 (21 %), escrita 10 (14 %). Cada cuaderno combina además las otras habilidades.
+
+| Unidad | Módulos (objetivo comunicativo) | Gramática en contexto | Pronunciación | Clases |
+|---|---|---|---|---:|
+| 1 · Salut les amis | saludar; presentarse; alfabeto y números; edad; gustos | je/tu, avoir para la edad, negación ne … pas, artículos | letras mudas, entonación, enlaces | 20 |
+| 2 · À l’école | objetos y personas; actividades; instrucciones; la hora; días | un/une/le/la, verbos en -er, imperativo, il est … heures | un/une, grupos cr y gr, enlaces de la hora | 25 |
+| 3 · Là où je vis | domicilio; ubicación y colores; camino; fecha; hoy y ayer | preposiciones, plural y femenino, vous, passé composé como bloque | u/ou, é/e muda, vocales nasales | 25 |
+
+La dosificación completa, clase a clase, está en [`sources/idiomas-programas.json`](../sources/idiomas-programas.json).
+
+## 4. Arquitectura
+
+| Decisión | Detalle |
+|---|---|
+| Cursos | `idiomas-5-basico` … `idiomas-4-medio` (orden 41 a 52), fuera de los niveles comunes |
+| Cobertura | `idiomas-optativo` |
+| Asignatura | una por idioma (`frances`); sumar otro es agregar datos |
+| Códigos | `IDI-FRA-<5B…4M>-OAM-nn` (nn = módulo del curso) |
+| Navegación | una clase por vez, «Clase N de M del curso», anterior y siguiente arriba y abajo |
+| Guías | `docs/idiomas/` (índice, entrada por idioma, guía por curso), generadas |
+| Diccionario | `scripts/dict_data_fr_NN.py` → `docs/diccionarios/<nivel>/frances.md` |
+
+## 5. Límites
+
+- Textos, diálogos, cuadernos y diccionario fueron escritos y revisados por IA: **sin revisión humana** ni de especialistas en enseñanza del francés.
+- No hay audio: la persona docente lee los textos y la pronunciación escrita es aproximada.
+- No incluye los PDF por nivel del currículo común.

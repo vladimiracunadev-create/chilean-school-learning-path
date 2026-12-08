@@ -185,7 +185,7 @@ def validate_generated_outputs(root: Path, errors: list[str]) -> None:
             errors.append(f"Salida Markdown sin aviso de derechos oficiales: {relative(path, root)}")
     for path in html_pages:
         text = path.read_text(encoding="utf-8").casefold()
-        origin = "textos de los programas de religión: derechos de su titular" if path.parent.parent.name.startswith("religion-") else "texto oficial mineduc: derechos de su titular"
+        origin = "textos del programa de francés: derechos de su titular" if path.parent.parent.name.startswith("idiomas-") else "textos de los programas de religión: derechos de su titular" if path.parent.parent.name.startswith("religion-") else "texto oficial mineduc: derechos de su titular"
         if "se relicencian bajo cc by-nc-sa 4.0" not in text or origin not in text:
             errors.append(f"Salida HTML con aviso de derechos incompleto: {relative(path, root)}")
     for name in ("curriculum/catalog.json", "site/catalog.json"):

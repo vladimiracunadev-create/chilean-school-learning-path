@@ -1,0 +1,1020 @@
+{
+ "verified_at": "2026-12-07",
+ "rights_notice": "Los cursos de idiomas usan paráfrasis propias basadas en los Programas de Estudio de Francés del Mineduc (2002); los textos de esos programas son de su titular.",
+ "idiomas": {
+  "frances": {
+   "nombre": "Francés",
+   "codigo": "FRA",
+   "gentilicio": "francés",
+   "programa": "el programa de Francés del Mineduc (2002)",
+   "documento": "Programas de Estudio, Idioma Extranjero: Francés, Tomo I (5.º a 8.º básico), Mineduc, diciembre de 2002",
+   "autoridad": "Ministerio de Educación de Chile",
+   "url": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/408/MONO-338.pdf?sequence=1&isAllowed=y",
+   "url_media": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/409/MONO-339.pdf?sequence=1&isAllowed=y",
+   "advertencia": "Es un programa de 2002, anterior a las Bases Curriculares actuales: fue aprobado para aplicarse desde 2003 en los establecimientos que lo eligieran (marco de los Decretos 240 de 1999 y 220 de 1998). El proyecto no comprobó que siga vigente."
+  }
+ },
+ "plan": {
+  "frances": {
+   "5-basico": 70,
+   "6-basico": 70,
+   "7-basico": 120,
+   "8-basico": 120,
+   "1-medio": 120,
+   "2-medio": 120,
+   "3-medio": 120,
+   "4-medio": 120
+  }
+ },
+ "cursos": {
+  "5-basico": {
+   "frances": {
+    "unidades": [
+     {
+      "numero": 1,
+      "titulo": "Salut les amis",
+      "titulo_es": "Hola, amigos",
+      "modulos": [
+       {
+        "titulo": "Saludar y despedirse",
+        "objetivo": "saludar y despedirse según la persona y el momento del día",
+        "expresiones": [
+         [
+          "Bonjour",
+          "buenos días"
+         ],
+         [
+          "Salut",
+          "hola o chao (entre amigos)"
+         ],
+         [
+          "Bonsoir",
+          "buenas tardes o noches"
+         ],
+         [
+          "Au revoir",
+          "adiós"
+         ],
+         [
+          "À demain",
+          "hasta mañana"
+         ],
+         [
+          "Madame",
+          "señora"
+         ],
+         [
+          "Monsieur",
+          "señor"
+         ]
+        ],
+        "gramatica": "Salut entre amigos; Bonjour + Madame o Monsieur con una persona adulta; la frase empieza con mayúscula.",
+        "fonetica": "Letras finales que no suenan (salut, bonjour suena con r final); la ou de bonjour suena como u española; vocal nasal on.",
+        "cultura": "Saludos en Francia y en otros países francófonos; en la escuela se saluda a la maestra o al maestro con Bonjour y su título.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho saludos y reconozco el francés",
+          "foco": "distinguir el francés de otras lenguas e identificar saludos y despedidas en diálogos breves"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo viñetas de saludos",
+          "foco": "leer una historieta corta y decidir quién saluda y quién se despide"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Saludo a mis compañeros y a un adulto",
+          "foco": "producir saludos y despedidas con la entonación adecuada"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Canto y copio los saludos",
+          "foco": "escuchar una rima original de saludo, reconocer sus palabras y copiarlas"
+         }
+        ],
+        "numero": 1
+       },
+       {
+        "titulo": "Presentarse",
+        "objetivo": "preguntar el nombre y presentarse",
+        "expresiones": [
+         [
+          "Comment tu t’appelles ?",
+          "¿cómo te llamas?"
+         ],
+         [
+          "Je m’appelle…",
+          "me llamo…"
+         ],
+         [
+          "Et toi ?",
+          "¿y tú?"
+         ],
+         [
+          "C’est…",
+          "es… / él o ella es…"
+         ],
+         [
+          "Enchanté, Enchantée",
+          "encantado, encantada"
+         ]
+        ],
+        "gramatica": "Pronombres je y tu; verbo s’appeler en las formas je m’appelle y tu t’appelles como bloques; pregunta con entonación.",
+        "fonetica": "Entonación que sube en la pregunta y baja en la respuesta; la e final muda de appelle; el apóstrofo une sin pausa.",
+        "cultura": "Nombres de niñas y niños frecuentes en países francófonos (Léa, Hugo, Chloé, Louis, Amina, Yanis).",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho cómo se presentan",
+          "foco": "reconocer nombres y las preguntas de presentación en un diálogo"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo fichas de nuevos amigos",
+          "foco": "encontrar el nombre y relacionar texto con dibujo descrito"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Me presento en cadena",
+          "foco": "preguntar y decir el nombre en parejas"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Armo mi tarjeta de presentación",
+          "foco": "reconstituir y copiar las frases de presentación"
+         }
+        ],
+        "numero": 2
+       },
+       {
+        "titulo": "El alfabeto y los números",
+        "objetivo": "deletrear palabras y decir números hasta 30",
+        "expresiones": [
+         [
+          "Comment ça s’écrit ?",
+          "¿cómo se escribe?"
+         ],
+         [
+          "zéro, un, deux, trois",
+          "cero, uno, dos, tres"
+         ],
+         [
+          "onze, douze",
+          "once, doce"
+         ],
+         [
+          "vingt",
+          "veinte"
+         ],
+         [
+          "trente",
+          "treinta"
+         ]
+        ],
+        "gramatica": "El alfabeto francés tiene las mismas 26 letras con otros nombres; números 0 a 30 con la regla de vingt et un y guion en vingt-deux.",
+        "fonetica": "Nombres de las letras que confunden al hispanohablante (e, é, i, g, j, v, w, y); u distinta de ou; consonantes finales de cinq, six, huit.",
+        "cultura": "En Francia se cuenta con los dedos empezando por el pulgar; rimas infantiles para contar (texto original propio).",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho letras y deletreo",
+          "foco": "reconocer letras dichas en francés y reconstruir una palabra"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo números y jugamos lotería",
+          "foco": "asociar la palabra escrita del número con la cifra hasta 30"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho y distingo números parecidos",
+          "foco": "discriminar deux/douze, trois/treize, cinq/quinze"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Deletreo mi nombre y cuento",
+          "foco": "deletrear en voz alta y contar de 0 a 30"
+         }
+        ],
+        "numero": 3
+       },
+       {
+        "titulo": "Decir la edad",
+        "objetivo": "preguntar y decir la edad",
+        "expresiones": [
+         [
+          "Quel âge as-tu ?",
+          "¿cuántos años tienes?"
+         ],
+         [
+          "J’ai dix ans",
+          "tengo diez años"
+         ],
+         [
+          "Tu as onze ans ?",
+          "¿tienes once años?"
+         ],
+         [
+          "Bon anniversaire !",
+          "¡feliz cumpleaños!"
+         ]
+        ],
+        "gramatica": "Verbo avoir en j’ai y tu as para la edad; ans siempre acompaña al número; no se dice «je suis dix ans».",
+        "fonetica": "Enlace (liaison) en dix ans, onze ans, tu as; la s final de ans no suena.",
+        "cultura": "El cumpleaños en un curso francés de 5.º básico (CM2), a los 10 u 11 años.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho cuántos años tienen",
+          "foco": "identificar la edad en intervenciones cortas"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo una invitación de cumpleaños",
+          "foco": "encontrar nombre, edad y saludo en una tarjeta"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Pregunto la edad en parejas",
+          "foco": "preguntar y responder la edad enlazando las palabras"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Escribo mi ficha de identidad",
+          "foco": "completar nombre y edad en una ficha"
+         }
+        ],
+        "numero": 4
+       },
+       {
+        "titulo": "Mis gustos",
+        "objetivo": "preguntar lo que le gusta a alguien y expresar gustos",
+        "expresiones": [
+         [
+          "Tu aimes le pain ?",
+          "¿te gusta el pan?"
+         ],
+         [
+          "Oui, j’aime le chocolat",
+          "sí, me gusta el chocolate"
+         ],
+         [
+          "Non, je n’aime pas les tomates",
+          "no, no me gustan los tomates"
+         ],
+         [
+          "Super !",
+          "¡genial!"
+         ],
+         [
+          "Génial !",
+          "¡excelente!"
+         ]
+        ],
+        "gramatica": "Verbo aimer (j’aime, tu aimes); negación ne … pas (n’ delante de vocal); artículos le, la, l’, les con los gustos.",
+        "fonetica": "La s de aimes no suena; enlace en les‿oranges; entonación de la negación.",
+        "cultura": "Alimentos cotidianos de un desayuno francés: la baguette, la tartine, le chocolat chaud.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho qué les gusta comer",
+          "foco": "distinguir afirmación y negación sobre alimentos"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo un cuadro de gustos",
+          "foco": "leer una tabla y un texto corto sobre preferencias"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Pregunto y digo mis gustos",
+          "foco": "preguntar y responder con j’aime y je n’aime pas"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Repaso la unidad con una historieta",
+          "foco": "integrar saludo, nombre, edad, números y gustos en una lectura"
+         }
+        ],
+        "numero": 5
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "titulo": "À l’école",
+      "titulo_es": "En la escuela",
+      "modulos": [
+       {
+        "titulo": "Objetos y personas de la escuela",
+        "objetivo": "pedir y dar información sobre un objeto o una persona",
+        "expresiones": [
+         [
+          "Qu’est-ce que c’est ?",
+          "¿qué es esto?"
+         ],
+         [
+          "C’est un livre",
+          "es un libro"
+         ],
+         [
+          "Voilà une gomme",
+          "aquí hay una goma"
+         ],
+         [
+          "Qui est-ce ?",
+          "¿quién es?"
+         ],
+         [
+          "C’est la maîtresse",
+          "es la maestra"
+         ],
+         [
+          "un cahier",
+          "un cuaderno"
+         ],
+         [
+          "un crayon",
+          "un lápiz"
+         ],
+         [
+          "une règle",
+          "una regla"
+         ]
+        ],
+        "gramatica": "Artículos un, une, le, la, l’; el género se aprende junto con la palabra; C’est para presentar.",
+        "fonetica": "Un frente a une; grupos cr y gr (crayon, gomme); Qu’est-ce que c’est se dice como un solo bloque.",
+        "cultura": "La escuela en Francia: le maître, la maîtresse, la cour de récréation, le cartable.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho qué hay en la mochila",
+          "foco": "reconocer útiles nombrados en un diálogo"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo etiquetas de la sala",
+          "foco": "asociar palabra y objeto y notar un/une"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho quién es quién",
+          "foco": "identificar personas de la escuela presentadas con C’est"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Pregunto qué es y quién es",
+          "foco": "preguntar y responder señalando objetos y personas"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Rotulo mi estuche",
+          "foco": "escribir palabras con su artículo"
+         }
+        ],
+        "numero": 1
+       },
+       {
+        "titulo": "Qué hacemos",
+        "objetivo": "pedir y dar información sobre actividades",
+        "expresiones": [
+         [
+          "Qu’est-ce que tu fais ?",
+          "¿qué haces?"
+         ],
+         [
+          "Je regarde un livre",
+          "miro un libro"
+         ],
+         [
+          "Il joue",
+          "él juega"
+         ],
+         [
+          "Elle dessine",
+          "ella dibuja"
+         ],
+         [
+          "Ils sautent",
+          "ellos saltan"
+         ],
+         [
+          "écouter",
+          "escuchar"
+         ],
+         [
+          "chanter",
+          "cantar"
+         ]
+        ],
+        "gramatica": "Verbos en -er en presente (je, tu, il, elle, ils, elles); pronombres il/elle y ils/elles; la terminación -ent no suena.",
+        "fonetica": "Il joue e ils jouent suenan igual; elisión j’écoute; la r final de los infinitivos en -er no suena.",
+        "cultura": "Juegos de patio en Francia: la marelle, la corde à sauter, cache-cache.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho lo que hacen en el recreo",
+          "foco": "relacionar acciones oídas con personajes"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo un diario de actividades",
+          "foco": "comprender quién hace qué en un texto corto"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho si es uno o son varios",
+          "foco": "usar el artículo y el verbo para decidir il/ils donde se puede oír"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Cuento qué hago y adivino mímicas",
+          "foco": "preguntar y responder con verbos en -er"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Escribo frases con -er",
+          "foco": "ordenar y copiar frases con la terminación correcta"
+         }
+        ],
+        "numero": 2
+       },
+       {
+        "titulo": "Instrucciones: pedir, aceptar, negar",
+        "objetivo": "pedir a alguien hacer algo, aceptar o rechazar con cortesía",
+        "expresiones": [
+         [
+          "Prends un crayon",
+          "toma un lápiz"
+         ],
+         [
+          "Colle le rond",
+          "pega el círculo"
+         ],
+         [
+          "Écoute",
+          "escucha"
+         ],
+         [
+          "Ouvre ton cahier",
+          "abre tu cuaderno"
+         ],
+         [
+          "Viens jouer avec moi",
+          "ven a jugar conmigo"
+         ],
+         [
+          "Oui, d’accord",
+          "sí, de acuerdo"
+         ],
+         [
+          "Non, merci",
+          "no, gracias"
+         ],
+         [
+          "s’il te plaît",
+          "por favor"
+         ]
+        ],
+        "gramatica": "Imperativo en segunda persona singular (sin pronombre y, en los verbos en -er, sin s); s’il te plaît y s’il vous plaît.",
+        "fonetica": "La s muda de prends y viens; vocal nasal de viens; entonación de orden amable frente a pregunta.",
+        "cultura": "El lenguaje de la sala de clases francesa y las normas de cortesía.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Sigo instrucciones de la sala",
+          "foco": "comprender y ejecutar órdenes simples en orden"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo las instrucciones de una manualidad",
+          "foco": "ordenar los pasos escritos de una actividad"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho si aceptan o no",
+          "foco": "reconocer aceptación y rechazo"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Doy instrucciones en parejas",
+          "foco": "pedir algo con imperativo y por favor, y responder"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Escribo mi lista de instrucciones",
+          "foco": "completar órdenes con el verbo correcto"
+         }
+        ],
+        "numero": 3
+       },
+       {
+        "titulo": "La hora justa",
+        "objetivo": "pedir y dar la hora justa",
+        "expresiones": [
+         [
+          "Quelle heure est-il ?",
+          "¿qué hora es?"
+         ],
+         [
+          "Il est huit heures",
+          "son las ocho"
+         ],
+         [
+          "Il est une heure",
+          "es la una"
+         ],
+         [
+          "Il est midi",
+          "es mediodía"
+         ],
+         [
+          "Il est minuit",
+          "es medianoche"
+         ]
+        ],
+        "gramatica": "Il est + número + heure(s); singular solo con une heure; midi y minuit sin heures.",
+        "fonetica": "Enlaces que cambian el sonido: deux heures, six heures (s suena z), neuf heures (f suena v); la h no suena.",
+        "cultura": "El horario de una escuela primaria francesa y la pausa larga de la cantina.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho la hora",
+          "foco": "identificar horas en punto en mensajes cortos"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo un horario escolar",
+          "foco": "encontrar actividad y hora en una tabla"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho enlaces de la hora",
+          "foco": "discriminar deux/douze heures y midi/minuit"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Pregunto y digo la hora",
+          "foco": "preguntar y responder la hora enlazando"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Escribo mi jornada con horas",
+          "foco": "completar frases con la hora y la actividad"
+         }
+        ],
+        "numero": 4
+       },
+       {
+        "titulo": "Ayer, hoy y mañana",
+        "objetivo": "situarse en el tiempo con los días de la semana",
+        "expresiones": [
+         [
+          "Hier",
+          "ayer"
+         ],
+         [
+          "Aujourd’hui",
+          "hoy"
+         ],
+         [
+          "Demain",
+          "mañana"
+         ],
+         [
+          "lundi, mardi, mercredi",
+          "lunes, martes, miércoles"
+         ],
+         [
+          "jeudi, vendredi",
+          "jueves, viernes"
+         ],
+         [
+          "samedi, dimanche",
+          "sábado, domingo"
+         ],
+         [
+          "C’est quel jour ?",
+          "¿qué día es?"
+         ]
+        ],
+        "gramatica": "Adverbios hier, aujourd’hui, demain (solo reconocer); días en minúscula y sin artículo para un día concreto.",
+        "fonetica": "Terminación di de los días; vocales eu de jeudi y e muda de samedi; aujourd’hui como un solo bloque.",
+        "cultura": "En muchas escuelas primarias francesas el miércoles tiene un horario distinto.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho la semana de Chloé",
+          "foco": "ordenar los días y actividades oídos"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo una agenda",
+          "foco": "decidir qué pasa hoy, ayer o mañana"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho y repito una rima de la semana",
+          "foco": "memorizar los días con una rima original"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Cuento mi semana",
+          "foco": "decir el día y una actividad habitual"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Repaso la unidad con el periódico del curso",
+          "foco": "integrar objetos, acciones, órdenes, hora y días"
+         }
+        ],
+        "numero": 5
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "titulo": "Là où je vis",
+      "titulo_es": "Donde vivo",
+      "modulos": [
+       {
+        "titulo": "Dónde vivo",
+        "objetivo": "pedir y dar información sobre el domicilio",
+        "expresiones": [
+         [
+          "Tu habites où ?",
+          "¿dónde vives?"
+         ],
+         [
+          "J’habite à Valparaíso",
+          "vivo en Valparaíso"
+         ],
+         [
+          "une maison",
+          "una casa"
+         ],
+         [
+          "un appartement",
+          "un departamento"
+         ],
+         [
+          "la cuisine",
+          "la cocina"
+         ],
+         [
+          "la chambre",
+          "el dormitorio"
+         ],
+         [
+          "le salon",
+          "la sala de estar"
+         ],
+         [
+          "la salle de bains",
+          "el baño"
+         ],
+         [
+          "le jardin",
+          "el jardín"
+         ],
+         [
+          "le garage",
+          "el garaje"
+         ]
+        ],
+        "gramatica": "Verbo habiter; preposiciones à (ciudad) y chez (casa de alguien); où al final de la pregunta hablada.",
+        "fonetica": "La h muda de habiter; j’habite; ch suena como la sh inglesa (chez, chambre).",
+        "cultura": "La casa en Francia y en Chile; París como ciudad francesa de departamentos. Para la privacidad se usan personajes inventados, nunca la dirección real.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho dónde vive cada personaje",
+          "foco": "identificar ciudad y tipo de vivienda"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo la descripción de una casa",
+          "foco": "reconocer las habitaciones y sus muebles"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho un recorrido por la casa",
+          "foco": "seguir el orden de las habitaciones"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Presento una casa imaginaria",
+          "foco": "decir dónde vive un personaje y qué hay"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Rotulo el plano de una casa",
+          "foco": "escribir habitaciones con su artículo"
+         }
+        ],
+        "numero": 1
+       },
+       {
+        "titulo": "Dónde están las cosas y de qué color",
+        "objetivo": "pedir y dar información sobre la ubicación y las características",
+        "expresiones": [
+         [
+          "Où est le chat ?",
+          "¿dónde está el gato?"
+         ],
+         [
+          "Il est sous la table",
+          "está debajo de la mesa"
+         ],
+         [
+          "Où sont les chaises ?",
+          "¿dónde están las sillas?"
+         ],
+         [
+          "Elles sont dans le salon",
+          "están en la sala"
+         ],
+         [
+          "sur",
+          "sobre"
+         ],
+         [
+          "à côté de",
+          "al lado de"
+         ],
+         [
+          "Quelle est la couleur de… ?",
+          "¿de qué color es…?"
+         ],
+         [
+          "rouge, bleu, vert",
+          "rojo, azul, verde"
+         ],
+         [
+          "blanc, noir, jaune",
+          "blanco, negro, amarillo"
+         ]
+        ],
+        "gramatica": "Preposiciones sur, sous, dans, à côté de (du con masculino); plural les y des; est/sont; femenino de los adjetivos (vert/verte, blanc/blanche).",
+        "fonetica": "u de sur frente a ou de sous; consonante final que suena en femenino (vert, verte).",
+        "cultura": "Los colores de la bandera de Francia y de otros países francófonos (Bélgica, Senegal, Canadá).",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho dónde quedó cada cosa",
+          "foco": "ubicar objetos según las preposiciones oídas"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo una búsqueda del tesoro",
+          "foco": "seguir pistas escritas de lugar"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Distingo sur y sous, vert y verte",
+          "foco": "discriminar sonidos que cambian el sentido"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Describo el lugar y el color",
+          "foco": "preguntar y responder où est, où sont y la couleur"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Describo una habitación",
+          "foco": "escribir frases con preposición y color concordado"
+         }
+        ],
+        "numero": 2
+       },
+       {
+        "titulo": "Pedir e indicar el camino",
+        "objetivo": "pedir que indiquen un camino e indicar un itinerario",
+        "expresiones": [
+         [
+          "Pardon, Madame, pour aller à l’école ?",
+          "perdón, señora, ¿cómo se va a la escuela?"
+         ],
+         [
+          "Vous tournez à gauche",
+          "usted dobla a la izquierda"
+         ],
+         [
+          "Vous tournez à droite",
+          "dobla a la derecha"
+         ],
+         [
+          "Vous allez tout droit",
+          "siga derecho"
+         ],
+         [
+          "à droite de",
+          "a la derecha de"
+         ],
+         [
+          "la boulangerie",
+          "la panadería"
+         ],
+         [
+          "la place",
+          "la plaza"
+         ],
+         [
+          "le métro",
+          "el metro"
+         ],
+         [
+          "le bus",
+          "el bus"
+         ],
+         [
+          "à pied",
+          "a pie"
+         ],
+         [
+          "à vélo",
+          "en bicicleta"
+         ]
+        ],
+        "gramatica": "Pronombre vous de cortesía; verbos tourner y aller (vous allez, je vais); au, à la, à l’ con lugares.",
+        "fonetica": "Enlace vous‿allez (z); oi de droite y droit; la t final de tout droit se enlaza.",
+        "cultura": "París: el metro, el Sena, la torre Eiffel; medios de transporte para ir a la escuela.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho un itinerario",
+          "foco": "seguir indicaciones en un plano descrito"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo el plano del barrio",
+          "foco": "relacionar lugares y transportes en un folleto"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho a quién se dirigen",
+          "foco": "distinguir tu y vous según la situación"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Pregunto el camino con cortesía",
+          "foco": "pedir e indicar un itinerario en parejas"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo un paseo por París",
+          "foco": "comprender un recorrido sencillo por la ciudad"
+         }
+        ],
+        "numero": 3
+       },
+       {
+        "titulo": "La fecha, los meses y las fiestas",
+        "objetivo": "pedir e indicar la fecha",
+        "expresiones": [
+         [
+          "Quel jour sommes-nous ?",
+          "¿qué día es hoy?"
+         ],
+         [
+          "Nous sommes le trois avril",
+          "hoy es tres de abril"
+         ],
+         [
+          "le premier mai",
+          "el primero de mayo"
+         ],
+         [
+          "janvier, février, mars",
+          "enero, febrero, marzo"
+         ],
+         [
+          "avril, mai, juin",
+          "abril, mayo, junio"
+         ],
+         [
+          "juillet, août, septembre",
+          "julio, agosto, septiembre"
+         ],
+         [
+          "octobre, novembre, décembre",
+          "octubre, noviembre, diciembre"
+         ],
+         [
+          "Joyeux Noël",
+          "feliz Navidad"
+         ]
+        ],
+        "gramatica": "Nous sommes + le + número + mes; premier solo para el día 1; meses en minúscula; verbo être con nous.",
+        "fonetica": "juin y juillet; août suena como u; vocales nasales de janvier, septembre, décembre.",
+        "cultura": "Las estaciones van al revés en Francia y en Chile; Navidad, Carnaval y el 14 de julio.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho fechas",
+          "foco": "identificar día y mes en anuncios cortos"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo un calendario de fiestas",
+          "foco": "encontrar fechas y celebraciones"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho una rima de los meses",
+          "foco": "memorizar los meses con una rima original"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Digo la fecha y mi mes favorito",
+          "foco": "preguntar e indicar fechas"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Escribo una tarjeta de fiesta",
+          "foco": "completar una invitación con fecha y lugar"
+         }
+        ],
+        "numero": 4
+       },
+       {
+        "titulo": "Hoy y ayer: la comida",
+        "objetivo": "expresar acontecimientos presentes y pasados, y comprender una receta",
+        "expresiones": [
+         [
+          "Aujourd’hui, je mange à la cantine",
+          "hoy como en el casino"
+         ],
+         [
+          "Hier, j’ai mangé à la maison",
+          "ayer comí en la casa"
+         ],
+         [
+          "la farine",
+          "la harina"
+         ],
+         [
+          "un œuf",
+          "un huevo"
+         ],
+         [
+          "le lait",
+          "la leche"
+         ],
+         [
+          "le sucre",
+          "el azúcar"
+         ],
+         [
+          "une crêpe",
+          "un panqueque"
+         ],
+         [
+          "Mélange",
+          "mezcla"
+         ],
+         [
+          "Ajoute",
+          "agrega"
+         ]
+        ],
+        "gramatica": "Primer contacto con el passé composé como bloque (j’ai mangé, j’ai joué), contrastado con el presente; imperativo en recetas.",
+        "fonetica": "é de mangé frente a e muda de je mange; enlace un‿œuf, des œufs (la f no suena en plural).",
+        "cultura": "Les crêpes de la Chandeleur (2 de febrero) y el menú de la cantina escolar francesa. Cocinar solo con una persona adulta.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho qué comió ayer y qué come hoy",
+          "foco": "distinguir presente y pasado por la forma y el adverbio"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Leo una receta de crêpes",
+          "foco": "ordenar ingredientes y pasos"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Escucho un menú",
+          "foco": "reconocer platos y preferencias"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Cuento qué hago hoy y qué hice ayer",
+          "foco": "usar je mange / j’ai mangé como bloques"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Escribo una receta ilustrada",
+          "foco": "completar y copiar pasos de una receta"
+         }
+        ],
+        "numero": 5
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

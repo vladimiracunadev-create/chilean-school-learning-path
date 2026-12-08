@@ -30,6 +30,8 @@ LEVEL_NAMES = {
     "epja-media-n1": "EPJA media N1", "epja-media-n2": "EPJA media N2",
     **{f"religion-{n}-basico": f"Religión {n}.º básico" for n in range(1, 9)},
     **{f"religion-{n}-medio": f"Religión {n}.º medio" for n in range(1, 5)},
+    **{f"idiomas-{n}-basico": f"Idiomas {n}.º básico" for n in range(1, 9)},
+    **{f"idiomas-{n}-medio": f"Idiomas {n}.º medio" for n in range(1, 5)},
 }
 
 

@@ -83,8 +83,10 @@ except ImportError:
 
 try:
     import grade_religion_lessons as religion
+    import grade_language_lessons as languages
 except ImportError:  # importado como paquete (tests)
     from scripts import grade_religion_lessons as religion
+    from scripts import grade_language_lessons as languages
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "curriculum/catalog.json"
@@ -111,7 +113,7 @@ def validate(root: Path = ROOT) -> list[str]:
         return [f"No se pudo cargar la fuente de verdad: {exc}"]
 
     classes = catalog.get("classes", [])
-    snapshot = {**snapshot, "records": [*snapshot.get("records", []), *religion.records()]}
+    snapshot = {**snapshot, "records": [*snapshot.get("records", []), *religion.records(), *languages.records()]}
     official_urls = {objective["code"]: objective["url"] for record in snapshot.get("records", []) for objective in record.get("objectives", [])}
     objective_count = sum(len(record.get("objectives", [])) for record in snapshot.get("records", []))
     expected = {"schema_version": 8, "class_count": len(classes), "objective_count": objective_count, "course_count": 12}
@@ -163,6 +165,7 @@ def validate(root: Path = ROOT) -> list[str]:
     all_developed.update({code: build_grade_tp_sequence(code) for code in GRADE_TP_RECORDS})
     all_developed.update({code: build_grade_epja_sequence(code) for code in GRADE_EPJA_RECORDS})
     all_developed.update({code: religion.build_sequence(code) for code in religion.ENTRIES})
+    all_developed.update({code: languages.build_sequence(code) for code in languages.ENTRIES})
     for index, lesson in enumerate(all_developed["MA01 OA 01"]["lessons"]):
         lesson["transversal"] = transversal_links(1, index, lesson["goal"].removeprefix("Hoy ").rstrip("."))
     for index, lesson in enumerate(all_developed["LE01 OA 03"]["lessons"]):
@@ -587,7 +590,7 @@ def validate(root: Path = ROOT) -> list[str]:
         if missing:
             errors.append(f"Clase {item.get('id', '?')} sin campos: {', '.join(sorted(missing))}")
             continue
-        low, high = (religion.MIN_CLASSES, religion.MAX_CLASSES) if item["course_order"] >= religion.MIN_ORDER else (2, 9) if item["course_order"] >= 17 else (4, 7)
+        low, high = (languages.MIN_CLASSES, languages.MAX_CLASSES) if languages.is_order(item["course_order"]) else (religion.MIN_CLASSES, religion.MAX_CLASSES) if item["course_order"] >= religion.MIN_ORDER else (2, 9) if item["course_order"] >= 17 else (4, 7)
         if not low <= item["lesson_count"] <= high or not 1 <= item["lesson"] <= item["lesson_count"]:
             errors.append(f"Dosificación inválida en {item['class_code']}")
         markdown_path, markdown_anchor = item["path"].split("#", 1)

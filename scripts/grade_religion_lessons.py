@@ -20,6 +20,7 @@ SOURCE_PATH = ROOT / "sources/religion-programas.json"
 COVERAGE = "religion-optativa"
 CODE_PREFIX = "REL-"
 MIN_ORDER = 21
+MAX_ORDER = 32
 #: límites de clases por objetivo (las unidades evangélicas más largas superan las 7 clases del currículo regular)
 MIN_CLASSES, MAX_CLASSES = 2, 16
 

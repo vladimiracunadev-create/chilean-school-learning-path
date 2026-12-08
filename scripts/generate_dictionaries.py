@@ -29,6 +29,8 @@ LEVELS = {
 EPJA_LEVELS = {
     "epja-nb2": ("epja-basica-n2", "EPJA Educación Básica Nivel 2 (5.º y 6.º básico)"),
 }
+# Cursos optativos de idiomas: scripts/dict_data_fr_NN.py (mismos 9 campos que inglés).
+FRENCH_LEVELS = {code: LEVELS[code] for code in ("05", "06", "07", "08", "09", "10", "11", "12")}
 ES_WORD_FIELDS = 8
 ES_VERB_FIELDS = 10
 EN_WORD_FIELDS = 9
@@ -241,6 +243,75 @@ def _english_body(lines, words, verbs) -> str:
     return "\n".join(lines)
 
 
+def render_french(words, verbs, nivel_slug: str) -> str:
+    nivel = next(name for slug, name in LEVELS.values() if slug == nivel_slug)
+    lines = [
+        f"# Diccionario de francés · {nivel}", "",
+        f"[Volver a los diccionarios](../README.md) · [Curso de Francés de {nivel}](../../idiomas/{nivel_slug}-frances.md)", "",
+        f"Este diccionario reúne **{len(words)} palabras** y **{len(verbs)} verbos** en francés para {nivel}. "
+        "Cada entrada trae la categoría (con el género en los sustantivos), la pronunciación, la traducción, el significado explicado "
+        "en español y una oración de ejemplo con su traducción.", "",
+        "> **Sobre la pronunciación:** la columna «Cómo suena» es una aproximación para quien habla español, con la sílaba fuerte "
+        "en MAYÚSCULAS. Para la **u** francesa (escrita «ü») di «i» y redondea los labios; «j» francesa se escribe «zh», como una «y» "
+        "arrastrada; la «r» se hace en la garganta; «ã», «õ» y «ẽ» son vocales por la nariz, sin pronunciar una n completa. "
+        "La columna AFI usa el alfabeto fonético internacional. No reemplaza escuchar a una persona que hable francés: no hay audio.", "",
+        "> **Importante:** selección propia de este proyecto, escrita por IA y sin revisión humana de especialistas. "
+        "No es un listado oficial del Ministerio de Educación ni reemplaza a un diccionario publicado.", "",
+        "## Cómo usarlo", "",
+        "1. Busca la palabra por su letra inicial.",
+        "2. Aprende el sustantivo junto con su género (un o une).",
+        "3. Lee cómo suena y repítela en voz alta tres veces.",
+        "4. Lee la oración de ejemplo e inventa una parecida.", "",
+        "## Palabras por orden alfabético", "",
+    ]
+    by_letter: dict[str, list] = {}
+    for row in words:
+        by_letter.setdefault(letter_of(row[0]), []).append(row)
+    for letter in sorted(by_letter):
+        lines += [f"### {letter}", "", "| Français | Clase | AFI | Cómo suena | En español | Significado | Ejemplo | Traducción |", "|---|---|---|---|---|---|---|---|"]
+        for w, cls, ipa, fig, es, mean, ex_fr, ex_es, _tema in by_letter[letter]:
+            lines.append(f"| **{esc(w)}** | {esc(cls)} | {esc(ipa)} | {esc(fig)} | {esc(es)} | {esc(mean)} | {esc(ex_fr)} | {esc(ex_es)} |")
+        lines.append("")
+    lines += [
+        "## Verbos", "",
+        "Cada verbo se muestra en infinitivo y en pasado compuesto (con **il**, él). Los verbos que usan **être** concuerdan con la persona.", "",
+        "| Verbe | AFI | Pasado compuesto | Pasado en español | En español | Él o ella hoy | Significado | Ejemplo | Traducción |",
+        "|---|---|---|---|---|---|---|---|---|",
+    ]
+    for base, ipa, past, past_es, es, el, mean, ex_fr, ex_es in verbs:
+        lines.append(f"| **{esc(base)}** | {esc(ipa)} | {esc(past)} | {esc(past_es)} | {esc(es)} | {esc(el)} | {esc(mean)} | {esc(ex_fr)} | {esc(ex_es)} |")
+    lines += ["", "## Palabras por tema", ""]
+    by_theme: dict[str, list[str]] = {}
+    for row in words:
+        by_theme.setdefault(row[8], []).append(row[0])
+    for theme in sorted(by_theme, key=fold):
+        names = sorted(dict.fromkeys(by_theme[theme]), key=fold)
+        lines.append(f"- **{theme.capitalize()}** ({len(names)}): " + ", ".join(names) + ".")
+    lines.append("")
+    return chr(10).join(lines)
+
+
+def french(check_only: bool) -> list[tuple[str, str, int, int]]:
+    summary, seen = [], {}
+    for code, (slug, name) in FRENCH_LEVELS.items():
+        module_name = f"dict_data_fr_{code}"
+        if not (DATA / f"{module_name}.py").exists():
+            continue
+        module = importlib.import_module(module_name)
+        words = sorted(rows(module.PALABRAS, EN_WORD_FIELDS, module_name + " palabras"), key=lambda r: (fold(r[0]), r[1]))
+        verbs = sorted(rows(module.VERBOS, EN_VERB_FIELDS, module_name + " verbos"), key=lambda r: fold(r[0]))
+        for key in [(r[0].lower(), r[1]) for r in words] + [(r[0].lower(), "verbe") for r in verbs]:
+            if key in seen:
+                raise SystemExit(f"francés {name}: «{key[0]}» ({key[1]}) repetida (ya en {seen[key]})")
+            seen[key] = name
+        summary.append((slug, name, len(words), len(verbs)))
+        if not check_only:
+            folder = OUT / slug
+            folder.mkdir(parents=True, exist_ok=True)
+            (folder / "frances.md").write_text(render_french(words, verbs, slug), encoding="utf-8", newline=chr(10))
+    return summary
+
+
 def main(argv: list[str]) -> int:
     global DATA
     check_only = "--check" in argv
@@ -315,16 +386,19 @@ def main(argv: list[str]) -> int:
         print(chr(10).join(problems))
         print(f"{len(problems)} palabras repetidas entre niveles")
         return 1
+    french_summary = french(check_only)
     if not check_only:
-        write_index(summary, epja_summary)
+        write_index(summary, epja_summary, french_summary)
     for slug, name, n_es, n_en in summary:
         print(f"{name}: español {n_es[0]} palabras + {n_es[1]} verbos · inglés {n_en[0]} palabras + {n_en[1]} verbos")
     for slug, name, n_w, n_v in epja_summary:
         print(f"{name}: inglés {n_w} palabras + {n_v} verbos")
+    for slug, name, n_w, n_v in french_summary:
+        print(f"{name}: francés {n_w} palabras + {n_v} verbos")
     return 0
 
 
-def write_index(summary, epja_summary=()) -> None:
+def write_index(summary, epja_summary=(), french_summary=()) -> None:
     lines = [
         "# Diccionarios por nivel: español e inglés", "",
         "[Volver al README principal](../../README.md) · [Glosario del proyecto](../GLOSARIO.md)", "",
@@ -357,6 +431,15 @@ def write_index(summary, epja_summary=()) -> None:
         ]
         for slug, name, n_w, n_v in epja_summary:
             lines.append(f"| {name} | {n_w} + {n_v} | [Inglés]({slug}/ingles.md) |")
+    if french_summary:
+        lines += [
+            "", "## Francés (curso optativo)", "",
+            "Diccionarios del [curso optativo de Francés](../idiomas/idioma-frances.md), con pronunciación AFI y aproximada. "
+            "Selección propia, sin revisión humana y sin audio.", "",
+            "| Nivel | Francés: palabras + verbos | Abrir |", "|---|---:|---|",
+        ]
+        for slug, name, n_w, n_v in french_summary:
+            lines.append(f"| {name} | {n_w} + {n_v} | [Francés]({slug}/frances.md) |")
     lines.append("")
     (OUT / "README.md").write_text("\n".join(lines), encoding="utf-8", newline="\n")
 
