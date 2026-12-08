@@ -22,14 +22,14 @@ El programa fija la cantidad de lecciones de 45 minutos (sección «Estructura d
 | Nivel | Unidades | Clases | Estado |
 |---|---|---:|---|
 | 5.º básico | 3 | 70 | publicado |
-| 6.º básico | 3 | 70 | pendiente |
+| 6.º básico | 3 | 70 | publicado |
 | 7.º básico | 3 | 120 | pendiente |
 | 8.º básico | 2 + certificativa | 120 | pendiente |
 | 1.º medio | 3 | 120 | pendiente |
 | 2.º medio | 2 + certificativa | 120 | pendiente |
 | 3.º medio | 2 + certificativa | 120 | pendiente |
 | 4.º medio | 2 + certificativa | 120 | pendiente |
-| **Total** | | **860** | **70 publicadas (8,1 %)** |
+| **Total** | | **860** | **140 publicadas (16,3 %)** |
 
 En las unidades certificativas (preparación al examen DELF) el programa admite módulos variables: las 40 clases de cada una son la proyección del proyecto y se revisarán al abrir ese nivel.
 
@@ -44,6 +44,26 @@ El programa pone la comprensión primero: 40 % comprensión auditiva, 30 % lecto
 | 3 · Là où je vis | domicilio; ubicación y colores; camino; fecha; hoy y ayer | preposiciones, plural y femenino, vous, passé composé como bloque | u/ou, é/e muda, vocales nasales | 25 |
 
 La dosificación completa, clase a clase, está en [`sources/idiomas-programas.json`](../sources/idiomas-programas.json).
+
+## 3 bis. Análisis de 6.º básico
+
+El programa de 6.º mantiene 70 lecciones y sube la expresión escrita: 40 % comprensión auditiva, 30 % lectora, 15 % oral y 15 % escrita. La habilidad principal queda así: auditiva 28 (40 %), lectora 21 (30 %), oral 11 (16 %), escrita 10 (14 %). Los textos del programa pasan a durar unos 45 segundos al oído y unas 150 palabras al leer.
+
+| Unidad | Módulos (objetivo comunicativo) | Gramática en contexto | Clases |
+|---|---|---|---:|
+| 1 · Moi, ma famille, mes amis | tú y usted; presentar a otra persona y nacionalidad; gustos y comida; horario; vacaciones pasadas | il/elle, femenino de nacionalidades, du/de la/des, c’était, je suis allé(e), à/au/en/aux | 20 |
+| 2 · Les loisirs, les sports | describir; deportes; proponer y rechazar; hora y precios; salud y ánimo | il y a, concordancia, on/nous/vous, inversión, et quart/et demie, avoir mal à | 25 |
+| 3 · Les vacances, les fêtes | invitar; itinerario; felicitar; clima; proyectos | vouloir, il faut, devoir, souhaiter, il fait, futuro cercano, partir | 25 |
+
+**Progresión respecto de 5.º** (lo que se retoma y lo que se agrega):
+
+| Tema | En 5.º | En 6.º |
+|---|---|---|
+| Saludos y presentación | tú; me llamo | usted; presentar a una tercera persona y su nacionalidad |
+| Gustos | j’aime / je n’aime pas | preferir, comparar gustos y pedir cantidades |
+| Hora | hora justa | cuartos, medias, precios y números hasta 60 |
+| Camino | una indicación con vous | itinerario de varios pasos con obligación |
+| Tiempo | hoy y ayer como bloques | c’était, pasado con être y futuro cercano |
 
 ## 4. Arquitectura
 

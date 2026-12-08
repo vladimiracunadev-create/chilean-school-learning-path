@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-07 · Fase E (Idiomas): Francés, 6.º básico
+
+- **70 clases** de Francés de 6.º básico en 15 módulos, cada una con cuaderno del estudiante, con progresión respecto de 5.º (usted, tercera persona, cantidades, pasado con *être*, cuartos y precios, obligación y futuro cercano). Habilidad principal: auditiva 28, lectora 21, oral 11, escrita 10. Catálogo: 20.091 registros (15.935 clases y 4.156 integradas) y 4.335 objetivos; las cifras de los niveles comunes no cambian.
+- Diccionario de francés de 6.º básico: 371 palabras y 60 verbos, sin repetir los de 5.º.
+- Cuadernos y diccionario releídos por lectores de IA distintos de sus autores, que corrigieron ejercicios con respuesta múltiple, un itinerario erróneo y detalles de francés, pronunciación y cultura.
+- Portada: el menú superior ya no se desborda en ventanas medianas; en móvil es una fila deslizable.
+- Fuente: Programas de Estudio de Francés del Mineduc (2002), cuya vigencia no se comprobó. Sin audio y sin revisión humana.
+- Avance de la fase de francés: 140 de 860 clases (16,3 %).
+
 ## 2026-12-07 · Fase E (Idiomas): Francés, 5.º básico
 
 - Primer curso de idiomas, optativo y separado de los niveles comunes (`idiomas-<nivel>`, cobertura `idiomas-optativo`): **70 clases** de Francés de 5.º básico en 15 módulos, cada una con cuaderno del estudiante (textos y diálogos originales con apoyo en español, vocabulario, gramática en contexto, pronunciación para hispanohablantes y cultura francófona). Catálogo: 20.021 registros (15.865 clases y 4.156 integradas) y 4.320 objetivos; las cifras de los niveles comunes no cambian.

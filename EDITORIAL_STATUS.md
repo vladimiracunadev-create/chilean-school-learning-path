@@ -4,13 +4,13 @@ Fecha de corte: **2026-10-02**. Los conteos provienen de `curriculum/catalog.jso
 
 | Estado | Clases | Significado |
 |---|---:|---|
-| Inventariada | 20.021 | OA, nivel, asignatura, eje y fuente oficial identificados |
-| Secuenciada | 20.021 | posición, fase y duración propuestas dentro del OA |
+| Inventariada | 20.091 | OA, nivel, asignatura, eje y fuente oficial identificados |
+| Secuenciada | 20.091 | posición, fase y duración propuestas dentro del OA |
 | Borrador | 0 | no quedan borradores |
-| Desarrollada | 15.865 | contenido disciplinar específico validado contra el contrato estructural |
+| Desarrollada | 15.935 | contenido disciplinar específico validado contra el contrato estructural |
 | Integrada | 4.156 | habilidades o actitudes incorporadas dentro de las clases de contenido |
 | Revisada | 0 | control pedagógico, disciplinar, documental y técnico humano |
-| Publicada | 20.021 | Markdown y HTML accesibles, enlazados y verificados automáticamente |
+| Publicada | 20.091 | Markdown y HTML accesibles, enlazados y verificados automáticamente |
 
 “Publicada” describe disponibilidad técnica; no sustituye “desarrollada” ni “revisada”. **Desde 1° básico hasta 4° medio, los doce niveles tienen desarrollo interno completo**. La revisión humana permanece separada y pendiente.
 
@@ -394,9 +394,9 @@ Avance de la fase: 969 clases publicadas, todas con cuaderno (100 %). Cursos pro
 
 - 12 niveles, desde 1° básico hasta 4° medio, más 27 electivos HC, especialidades técnico-profesionales de 3° y 4° medio, asignaturas de EPJA y cursos optativos de Religión.
 - 136 asignaturas o denominaciones curriculares (35 de formación general, 27 electivos HC, 53 de formación técnico-profesional contando las menciones como denominaciones propias, y 17 de EPJA, más 4 de Religión).
-- 4.320 objetivos: 4.152 OA oficiales y 153 objetivos o unidades de Religión (optativa).
+- 4.335 objetivos: 4.152 OA oficiales y 153 objetivos o unidades de Religión (optativa).
 - 595 vínculos de lectura asociados por MINEDUC.
-- 4.320 páginas HTML de OA con anclas estables para 20.021 registros pedagógicos: 15.865 clases y 4.156 experiencias integradas.
+- 4.335 páginas HTML de OA con anclas estables para 20.091 registros pedagógicos: 15.935 clases y 4.156 experiencias integradas.
 
 ## Próximo gate editorial
 
@@ -416,5 +416,6 @@ Un lote solo pasa a “desarrollado” cuando cada clase incluye contenido disci
 | Nivel | Idioma | Módulos | Clases | Con cuaderno |
 |---|---|---:|---:|---:|
 | 5.º básico | Francés | 15 | 70 | 70 |
+| 6.º básico | Francés | 15 | 70 | 70 |
 
 Autor y lector independiente de IA; sin audio y sin revisión humana.

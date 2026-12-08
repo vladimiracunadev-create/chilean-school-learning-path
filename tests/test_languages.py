@@ -1,4 +1,4 @@
-"""Idiomas (Fase E): cifras del piloto, navegación clase por clase y puerta de entrada."""
+"""Idiomas (Fase E): cifras por nivel, navegación clase por clase y puerta de entrada."""
 import json
 import re
 import sys
@@ -22,6 +22,7 @@ class LanguageTests(unittest.TestCase):
         for item in CLASSES:
             counts[(item["subject_slug"], item["course_slug"].removeprefix("idiomas-"))] += 1
         self.assertIn(("frances", "5-basico"), counts)
+        self.assertIn(("frances", "6-basico"), counts)
         for (language, level), count in counts.items():
             self.assertEqual(count, SOURCE["plan"][language][level], (language, level))
         self.assertEqual(sum(SOURCE["plan"]["frances"].values()), 860)
@@ -71,14 +72,17 @@ class LanguageTests(unittest.TestCase):
         section = INDEX[INDEX.index('<section class="religion-entry language-entry"'):INDEX.index("<!-- /LANG:entry -->")]
         start = re.search(r'<a class="button primary" href="([^"]+)">Empezar', section).group(1)
         self.assertTrue(target_exists("index.html", start), start)
-        for name in ("idioma-frances", "5-basico-frances"):
+        levels = sorted({i["course_slug"].removeprefix("idiomas-") for i in CLASSES if i["subject_slug"] == "frances"})
+        for name in ("idioma-frances", *(f"{level}-frances" for level in levels)):
             page = SITE / "docs/idiomas" / f"{name}.html"
             text = page.read_text(encoding="utf-8")
             button = re.search(r'class="button primary doc-cta-link" href="([^"]+)">▶ Empezar', text)
             self.assertIsNotNone(button, name)
             self.assertTrue(target_exists(page.relative_to(SITE).as_posix(), button.group(1)), name)
-        self.assertTrue((SITE / "docs/diccionarios/5-basico/frances.html").is_file())
-        self.assertIn("diccionarios/5-basico/frances.md", (ROOT / "README.md").read_text(encoding="utf-8"))
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        for level in levels:
+            self.assertTrue((SITE / f"docs/diccionarios/{level}/frances.html").is_file(), level)
+            self.assertIn(f"diccionarios/{level}/frances.md", readme)
 
 
 if __name__ == "__main__":

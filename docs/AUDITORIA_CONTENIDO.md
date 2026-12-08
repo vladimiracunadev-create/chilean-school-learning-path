@@ -27,7 +27,7 @@ Las columnas de plantillas consideran sólo las clases **sin** cuaderno; una pla
 | 3.º medio | 495 | 495 | 0 | 0 |
 | 4.º medio | 466 | 466 | 0 | 0 |
 
-**Total:** 15865 clases con consigna exacta; 15629 con cuaderno del estudiante.
+**Total:** 15935 clases con consigna exacta; 15699 con cuaderno del estudiante.
 
 ## Qué se corrige y en qué orden
 

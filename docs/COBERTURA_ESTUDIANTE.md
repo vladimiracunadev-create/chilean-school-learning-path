@@ -4,7 +4,7 @@ Este panel cuenta únicamente clases que publican un **cuaderno del estudiante**
 
 Se informa por separado la **validación automática** (estructura, cantidad, verificación aritmética de las respuestas calculables, ejercicios repetidos y plantillas dominantes) y la **revisión profesional**. Ninguna clase de este panel tiene revisión disciplinar humana documentada: el estado de revisión es *pendiente*.
 
-**Resumen:** 15629 de 15.865 clases desarrolladas tienen cuaderno del estudiante (98,5 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
+**Resumen:** 15699 de 15.935 clases desarrolladas tienen cuaderno del estudiante (98,5 %). Las experiencias de habilidades y actitudes integradas dentro de las clases no son clases propias y no llevan cuaderno por separado.
 
 ## Cobertura por nivel
 
@@ -49,7 +49,7 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | Idiomas 3.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
 | Idiomas 4.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
 | Idiomas 5.º básico | 70 | 70 | 0 | completo | 0 | 1.190 | 140 | pendiente |
-| Idiomas 6.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
+| Idiomas 6.º básico | 70 | 70 | 0 | completo | 0 | 1.190 | 140 | pendiente |
 | Idiomas 7.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
 | Idiomas 8.º básico | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
 | Idiomas 1.º medio | 0 | 0 | 0 | sin iniciar | 0 | 0 | 0 | pendiente |
@@ -1529,6 +1529,21 @@ Un nivel está **completo** cuando la columna «Pendientes» marca 0. Las «expe
 | Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-13 | 5 | 5 | 85 | 10 |
 | Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-14 | 5 | 5 | 85 | 10 |
 | Idiomas 5.º básico | frances | IDI-FRA-5B-OAM-15 | 5 | 5 | 85 | 10 |
+| Idiomas 6.º básico | frances | IDI-FRA-6B-OAM-01 | 4 | 4 | 68 | 8 |
+| Idiomas 6.º básico | frances | IDI-FRA-6B-OAM-02 | 4 | 4 | 68 | 8 |
+| Idiomas 6.º básico | frances | IDI-FRA-6B-OAM-03 | 4 | 4 | 68 | 8 |
+| Idiomas 6.º básico | frances | IDI-FRA-6B-OAM-04 | 4 | 4 | 68 | 8 |
+| Idiomas 6.º básico | frances | IDI-FRA-6B-OAM-05 | 4 | 4 | 68 | 8 |
+| Idiomas 6.º básico | frances | IDI-FRA-6B-OAM-06 | 5 | 5 | 85 | 10 |
+| Idiomas 6.º básico | frances | IDI-FRA-6B-OAM-07 | 5 | 5 | 85 | 10 |
+| Idiomas 6.º básico | frances | IDI-FRA-6B-OAM-08 | 5 | 5 | 85 | 10 |
+| Idiomas 6.º básico | frances | IDI-FRA-6B-OAM-09 | 5 | 5 | 85 | 10 |
+| Idiomas 6.º básico | frances | IDI-FRA-6B-OAM-10 | 5 | 5 | 85 | 10 |
+| Idiomas 6.º básico | frances | IDI-FRA-6B-OAM-11 | 5 | 5 | 85 | 10 |
+| Idiomas 6.º básico | frances | IDI-FRA-6B-OAM-12 | 5 | 5 | 85 | 10 |
+| Idiomas 6.º básico | frances | IDI-FRA-6B-OAM-13 | 5 | 5 | 85 | 10 |
+| Idiomas 6.º básico | frances | IDI-FRA-6B-OAM-14 | 5 | 5 | 85 | 10 |
+| Idiomas 6.º básico | frances | IDI-FRA-6B-OAM-15 | 5 | 5 | 85 | 10 |
 | 7.º básico | ingles | IN07 OA 01 | 5 | 5 | 85 | 10 |
 | 7.º básico | ingles | IN07 OA 02 | 5 | 5 | 85 | 10 |
 | 7.º básico | ingles | IN07 OA 03 | 5 | 5 | 85 | 10 |
