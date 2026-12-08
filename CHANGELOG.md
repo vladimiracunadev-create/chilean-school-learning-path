@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-08 · Fase E (Idiomas): Francés, 3.º medio
+
+- **120 clases** de Francés de 3.º medio (3 unidades × 5 módulos × 8 lecciones), cada una con cuaderno del estudiante y recorridas una por vez. Habilidad principal: 24 comprensión auditiva, 60 lectora, 12 expresión oral y 24 escrita.
+- Diccionario de francés de 3.º medio: 415 palabras y 62 verbos, sin repetir otros niveles.
+- Cada módulo y el diccionario pasaron por un lector de IA distinto del autor.
+- Avance de la fase de francés: 860 de 860 clases (100,0 %). Análisis del nivel en [docs/IDIOMAS_INVENTARIO.md](docs/IDIOMAS_INVENTARIO.md).
+- Límites: programa de 2002 con vigencia no comprobada; escrito y leído por IA, sin audio y sin revisión humana.
+
+## 2026-12-08 · Fase E (Idiomas): Francés, 1.º medio
+
+- **120 clases** de Francés de 1.º medio (3 unidades × 5 módulos × 8 lecciones), cada una con cuaderno del estudiante y recorridas una por vez. Habilidad principal: 30 comprensión auditiva, 30 lectora, 36 expresión oral y 24 escrita.
+- Diccionario de francés de 1.º medio: 409 palabras y 122 verbos, sin repetir otros niveles.
+- Cada módulo y el diccionario pasaron por un lector de IA distinto del autor.
+- Avance de la fase de francés: 740 de 860 clases (86,0 %). Análisis del nivel en [docs/IDIOMAS_INVENTARIO.md](docs/IDIOMAS_INVENTARIO.md).
+- Límites: programa de 2002 con vigencia no comprobada; escrito y leído por IA, sin audio y sin revisión humana.
+
 ## 2026-12-08 · Fase E (Idiomas): Francés, 4.º medio
 
 - **120 clases** de Francés de 4.º medio en 15 módulos, cada una con cuaderno del estudiante: dos unidades comunicativas y una de preparación inspirada en el DELF A4 (práctica propia, no es material oficial). Habilidad principal: lectora 30, auditiva 30, escrita 36, oral 24.

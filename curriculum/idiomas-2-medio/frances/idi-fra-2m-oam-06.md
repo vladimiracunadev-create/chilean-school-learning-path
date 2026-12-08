@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20372) · [Clase 2](#cl-20373) · [Clase 3](#cl-20374) · [Clase 4](#cl-20375) · [Clase 5](#cl-20376) · [Clase 6](#cl-20377) · [Clase 7](#cl-20378) · [Clase 8](#cl-20379)
+**Clases de este OA:** [Clase 1](#cl-20492) · [Clase 2](#cl-20493) · [Clase 3](#cl-20494) · [Clase 4](#cl-20495) · [Clase 5](#cl-20496) · [Clase 6](#cl-20497) · [Clase 7](#cl-20498) · [Clase 8](#cl-20499)
 
-### Clase 1 de 8: Escucho miedos antes de una presentación {#cl-20372}
+### Clase 1 de 8: Escucho miedos antes de una presentación {#cl-20492}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: asociar cada voz con su emoción y su causa. Pertenece al módulo «Miedo, vergüenza y confianza» de la unidad «Réagir et argumenter», donde se aprende a expresar miedo, vergüenza, valentía y confianza en uno mismo, y responder a quien los cuenta.
@@ -289,9 +289,9 @@ Respuesta: No: no se avergüenza de nada.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-2m-oam-05.md#cl-20371) · [Clase siguiente →](#cl-20373)
+[← Última clase del OA anterior](idi-fra-2m-oam-05.md#cl-20491) · [Clase siguiente →](#cl-20493)
 
-### Clase 2 de 8: Leo una carta al correo sentimental {#cl-20373}
+### Clase 2 de 8: Leo una carta al correo sentimental {#cl-20493}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar el tipo de texto, el problema y las preguntas que plantea. Pertenece al módulo «Miedo, vergüenza y confianza» de la unidad «Réagir et argumenter», donde se aprende a expresar miedo, vergüenza, valentía y confianza en uno mismo, y responder a quien los cuenta.
@@ -544,9 +544,9 @@ Respuesta: Problema: no le gusta el club. Pregunta: si debe irse.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20372) · [Clase siguiente →](#cl-20374)
+[← Clase anterior](#cl-20492) · [Clase siguiente →](#cl-20494)
 
-### Clase 3 de 8: Leo testimonios sobre vencer la timidez {#cl-20374}
+### Clase 3 de 8: Leo testimonios sobre vencer la timidez {#cl-20494}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: separar el miedo inicial de la solución en cada testimonio. Pertenece al módulo «Miedo, vergüenza y confianza» de la unidad «Réagir et argumenter», donde se aprende a expresar miedo, vergüenza, valentía y confianza en uno mismo, y responder a quien los cuenta.
@@ -791,9 +791,9 @@ Respuesta: Canta aunque todavía tiene algo de miedo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20373) · [Clase siguiente →](#cl-20375)
+[← Clase anterior](#cl-20493) · [Clase siguiente →](#cl-20495)
 
-### Clase 4 de 8: Escribo lo que temo con el subjuntivo {#cl-20375}
+### Clase 4 de 8: Escribo lo que temo con el subjuntivo {#cl-20495}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar frases con je crains que y j’ai peur que. Pertenece al módulo «Miedo, vergüenza y confianza» de la unidad «Réagir et argumenter», donde se aprende a expresar miedo, vergüenza, valentía y confianza en uno mismo, y responder a quien los cuenta.
@@ -1036,9 +1036,9 @@ Respuesta: J’ai peur de me tromper.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20374) · [Clase siguiente →](#cl-20376)
+[← Clase anterior](#cl-20494) · [Clase siguiente →](#cl-20496)
 
-### Clase 5 de 8: Cuento algo que me daba vergüenza {#cl-20376}
+### Clase 5 de 8: Cuento algo que me daba vergüenza {#cl-20496}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: expresar la emoción y explicar cómo se superó. Pertenece al módulo «Miedo, vergüenza y confianza» de la unidad «Réagir et argumenter», donde se aprende a expresar miedo, vergüenza, valentía y confianza en uno mismo, y responder a quien los cuenta.
@@ -1285,9 +1285,9 @@ Respuesta: Un jour, j’ai demandé de l’aide.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20375) · [Clase siguiente →](#cl-20377)
+[← Clase anterior](#cl-20495) · [Clase siguiente →](#cl-20497)
 
-### Clase 6 de 8: Escribo la continuación de una historia tímida {#cl-20377}
+### Clase 6 de 8: Escribo la continuación de una historia tímida {#cl-20497}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: imaginar un desenlace de unas 120 palabras. Pertenece al módulo «Miedo, vergüenza y confianza» de la unidad «Réagir et argumenter», donde se aprende a expresar miedo, vergüenza, valentía y confianza en uno mismo, y responder a quien los cuenta.
@@ -1522,9 +1522,9 @@ Respuesta: Soudain, la lumière s’est éteinte.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20376) · [Clase siguiente →](#cl-20378)
+[← Clase anterior](#cl-20496) · [Clase siguiente →](#cl-20498)
 
-### Clase 7 de 8: Escucho un problema y doy confianza {#cl-20378}
+### Clase 7 de 8: Escucho un problema y doy confianza {#cl-20498}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: dialogar en parejas entre quien confía un temor y quien ayuda. Pertenece al módulo «Miedo, vergüenza y confianza» de la unidad «Réagir et argumenter», donde se aprende a expresar miedo, vergüenza, valentía y confianza en uno mismo, y responder a quien los cuenta.
@@ -1765,9 +1765,9 @@ Respuesta: Respire.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20377) · [Clase siguiente →](#cl-20379)
+[← Clase anterior](#cl-20497) · [Clase siguiente →](#cl-20499)
 
-### Clase 8 de 8: Escucho la respuesta de una consejera {#cl-20379}
+### Clase 8 de 8: Escucho la respuesta de una consejera {#cl-20499}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: decidir si cada consejo es verdadero, falso o no se dice. Pertenece al módulo «Miedo, vergüenza y confianza» de la unidad «Réagir et argumenter», donde se aprende a expresar miedo, vergüenza, valentía y confianza en uno mismo, y responder a quien los cuenta.
@@ -2010,7 +2010,7 @@ Respuesta: No se dice.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20378) · [Primera clase del OA siguiente →](idi-fra-2m-oam-07.md#cl-20380)
+[← Clase anterior](#cl-20498) · [Primera clase del OA siguiente →](idi-fra-2m-oam-07.md#cl-20500)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

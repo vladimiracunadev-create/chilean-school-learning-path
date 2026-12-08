@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20484) · [Clase 2](#cl-20485) · [Clase 3](#cl-20486) · [Clase 4](#cl-20487) · [Clase 5](#cl-20488) · [Clase 6](#cl-20489) · [Clase 7](#cl-20490) · [Clase 8](#cl-20491)
+**Clases de este OA:** [Clase 1](#cl-20724) · [Clase 2](#cl-20725) · [Clase 3](#cl-20726) · [Clase 4](#cl-20727) · [Clase 5](#cl-20728) · [Clase 6](#cl-20729) · [Clase 7](#cl-20730) · [Clase 8](#cl-20731)
 
-### Clase 1 de 8: Leo cuatro circuitos de viaje para un grupo exigente {#cl-20484}
+### Clase 1 de 8: Leo cuatro circuitos de viaje para un grupo exigente {#cl-20724}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: cruzar las condiciones de cada viajero y elegir el itinerario. Pertenece al módulo «Elegir, decidir y justificar» de la unidad «S’informer et décider», donde se aprende a elegir entre opciones de estudio o de viaje, tomar una decisión y justificarla.
@@ -293,9 +293,9 @@ Respuesta: en lisant
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-4m-oam-04.md#cl-20483) · [Clase siguiente →](#cl-20485)
+[← Última clase del OA anterior](idi-fra-4m-oam-04.md#cl-20723) · [Clase siguiente →](#cl-20725)
 
-### Clase 2 de 8: Escucho a quien duda entre dos carreras {#cl-20485}
+### Clase 2 de 8: Escucho a quien duda entre dos carreras {#cl-20725}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: anotar ventajas de cada una y la decisión final. Pertenece al módulo «Elegir, decidir y justificar» de la unidad «S’informer et décider», donde se aprende a elegir entre opciones de estudio o de viaje, tomar una decisión y justificarla.
@@ -536,9 +536,9 @@ Respuesta: Je me suis décidée.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20484) · [Clase siguiente →](#cl-20486)
+[← Clase anterior](#cl-20724) · [Clase siguiente →](#cl-20726)
 
-### Clase 3 de 8: Escribo por qué elegí un itinerario {#cl-20486}
+### Clase 3 de 8: Escribo por qué elegí un itinerario {#cl-20726}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: justificar la elección en unas 100 palabras. Pertenece al módulo «Elegir, decidir y justificar» de la unidad «S’informer et décider», donde se aprende a elegir entre opciones de estudio o de viaje, tomar una decisión y justificarla.
@@ -779,9 +779,9 @@ Respuesta: Je finis tard, alors je prends le dernier métro.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20485) · [Clase siguiente →](#cl-20487)
+[← Clase anterior](#cl-20725) · [Clase siguiente →](#cl-20727)
 
-### Clase 4 de 8: Asesoro a un viajero en una agencia {#cl-20487}
+### Clase 4 de 8: Asesoro a un viajero en una agencia {#cl-20727}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar condiciones, ofrecer opciones y recomendar. Pertenece al módulo «Elegir, decidir y justificar» de la unidad «S’informer et décider», donde se aprende a elegir entre opciones de estudio o de viaje, tomar una decisión y justificarla.
@@ -1020,9 +1020,9 @@ Respuesta: À votre place, j’opterais pour le train parce qu’on voit le pays
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20486) · [Clase siguiente →](#cl-20488)
+[← Clase anterior](#cl-20726) · [Clase siguiente →](#cl-20728)
 
-### Clase 5 de 8: Leo descripciones de carreras y oficios {#cl-20488}
+### Clase 5 de 8: Leo descripciones de carreras y oficios {#cl-20728}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comparar requisitos y salidas en unas 280 palabras. Pertenece al módulo «Elegir, decidir y justificar» de la unidad «S’informer et décider», donde se aprende a elegir entre opciones de estudio o de viaje, tomar una decisión y justificarla.
@@ -1255,9 +1255,9 @@ Respuesta: Selon l’école, neuf élèves sur dix sont contents.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20487) · [Clase siguiente →](#cl-20489)
+[← Clase anterior](#cl-20727) · [Clase siguiente →](#cl-20729)
 
-### Clase 6 de 8: Escucho precios y alojamientos para una caminata {#cl-20489}
+### Clase 6 de 8: Escucho precios y alojamientos para una caminata {#cl-20729}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: completar una tabla con cifras y condiciones. Pertenece al módulo «Elegir, decidir y justificar» de la unidad «S’informer et décider», donde se aprende a elegir entre opciones de estudio o de viaje, tomar una decisión y justificarla.
@@ -1490,9 +1490,9 @@ Respuesta: 45 euros.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20488) · [Clase siguiente →](#cl-20490)
+[← Clase anterior](#cl-20728) · [Clase siguiente →](#cl-20730)
 
-### Clase 7 de 8: Escribo una postal sobre la decisión que tomé {#cl-20490}
+### Clase 7 de 8: Escribo una postal sobre la decisión que tomé {#cl-20730}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: contar elección, motivo y emoción en unas 120 palabras. Pertenece al módulo «Elegir, decidir y justificar» de la unidad «S’informer et décider», donde se aprende a elegir entre opciones de estudio o de viaje, tomar una decisión y justificarla.
@@ -1737,9 +1737,9 @@ Respuesta: à partir; pour la cuisine.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20489) · [Clase siguiente →](#cl-20491)
+[← Clase anterior](#cl-20729) · [Clase siguiente →](#cl-20731)
 
-### Clase 8 de 8: Defiendo mi elección ante el curso {#cl-20491}
+### Clase 8 de 8: Defiendo mi elección ante el curso {#cl-20731}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: exponer la decisión y responder objeciones. Pertenece al módulo «Elegir, decidir y justificar» de la unidad «S’informer et décider», donde se aprende a elegir entre opciones de estudio o de viaje, tomar una decisión y justificarla.
@@ -1974,7 +1974,7 @@ Respuesta: Pour eux, c’est difficile.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20490) · [Primera clase del OA siguiente →](idi-fra-4m-oam-06.md#cl-20492)
+[← Clase anterior](#cl-20730) · [Primera clase del OA siguiente →](idi-fra-4m-oam-06.md#cl-20732)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

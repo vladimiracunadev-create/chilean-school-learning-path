@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20508) · [Clase 2](#cl-20509) · [Clase 3](#cl-20510) · [Clase 4](#cl-20511) · [Clase 5](#cl-20512) · [Clase 6](#cl-20513) · [Clase 7](#cl-20514) · [Clase 8](#cl-20515)
+**Clases de este OA:** [Clase 1](#cl-20748) · [Clase 2](#cl-20749) · [Clase 3](#cl-20750) · [Clase 4](#cl-20751) · [Clase 5](#cl-20752) · [Clase 6](#cl-20753) · [Clase 7](#cl-20754) · [Clase 8](#cl-20755)
 
-### Clase 1 de 8: Escucho el juicio simulado a un personaje {#cl-20508}
+### Clase 1 de 8: Escucho el juicio simulado a un personaje {#cl-20748}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: atribuir argumentos a la defensa y a la acusación. Pertenece al módulo «Convencer, oponerse y conceder» de la unidad «Raisonner et synthétiser», donde se aprende a argumentar a favor o en contra de alguien, reconocer lo válido del otro y oponerse con matices.
@@ -295,9 +295,9 @@ Respuesta: Habla la acusación; «gentil» es solo una concesión.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-4m-oam-07.md#cl-20507) · [Clase siguiente →](#cl-20509)
+[← Última clase del OA anterior](idi-fra-4m-oam-07.md#cl-20747) · [Clase siguiente →](#cl-20749)
 
-### Clase 2 de 8: Leo dos columnas opuestas sobre el voto a los dieciséis {#cl-20509}
+### Clase 2 de 8: Leo dos columnas opuestas sobre el voto a los dieciséis {#cl-20749}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar tesis, argumentos y concesiones. Pertenece al módulo «Convencer, oponerse y conceder» de la unidad «Raisonner et synthétiser», donde se aprende a argumentar a favor o en contra de alguien, reconocer lo válido del otro y oponerse con matices.
@@ -548,9 +548,9 @@ Respuesta: Concede el costo y defiende la utilidad.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20508) · [Clase siguiente →](#cl-20510)
+[← Clase anterior](#cl-20748) · [Clase siguiente →](#cl-20750)
 
-### Clase 3 de 8: Escribo concesiones sin contradecirme {#cl-20510}
+### Clase 3 de 8: Escribo concesiones sin contradecirme {#cl-20750}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: reescribir con malgré, même si y bien que. Pertenece al módulo «Convencer, oponerse y conceder» de la unidad «Raisonner et synthétiser», donde se aprende a argumentar a favor o en contra de alguien, reconocer lo válido del otro y oponerse con matices.
@@ -793,9 +793,9 @@ Respuesta: Malgré le bruit, je travaille.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20509) · [Clase siguiente →](#cl-20511)
+[← Clase anterior](#cl-20749) · [Clase siguiente →](#cl-20751)
 
-### Clase 4 de 8: Defiendo a un compañero acusado sin pruebas {#cl-20511}
+### Clase 4 de 8: Defiendo a un compañero acusado sin pruebas {#cl-20751}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: argumentar en su favor y rebatir con respeto. Pertenece al módulo «Convencer, oponerse y conceder» de la unidad «Raisonner et synthétiser», donde se aprende a argumentar a favor o en contra de alguien, reconocer lo válido del otro y oponerse con matices.
@@ -1036,9 +1036,9 @@ Respuesta: Nous pourrions d’abord vérifier les horaires.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20510) · [Clase siguiente →](#cl-20512)
+[← Clase anterior](#cl-20750) · [Clase siguiente →](#cl-20752)
 
-### Clase 5 de 8: Leo retratos unidos por pronombres relativos {#cl-20512}
+### Clase 5 de 8: Leo retratos unidos por pronombres relativos {#cl-20752}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconocer de quién habla cada cláusula con dont y chez qui. Pertenece al módulo «Convencer, oponerse y conceder» de la unidad «Raisonner et synthétiser», donde se aprende a argumentar a favor o en contra de alguien, reconocer lo válido del otro y oponerse con matices.
@@ -1295,9 +1295,9 @@ Respuesta: La señora en cuya casa ceno.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20511) · [Clase siguiente →](#cl-20513)
+[← Clase anterior](#cl-20751) · [Clase siguiente →](#cl-20753)
 
-### Clase 6 de 8: Escucho a una vocera que no cede del todo {#cl-20513}
+### Clase 6 de 8: Escucho a una vocera que no cede del todo {#cl-20753}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: separar lo que concede de lo que rechaza. Pertenece al módulo «Convencer, oponerse y conceder» de la unidad «Raisonner et synthétiser», donde se aprende a argumentar a favor o en contra de alguien, reconocer lo válido del otro y oponerse con matices.
@@ -1542,9 +1542,9 @@ Respuesta: ? pendiente.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20512) · [Clase siguiente →](#cl-20514)
+[← Clase anterior](#cl-20752) · [Clase siguiente →](#cl-20754)
 
-### Clase 7 de 8: Escribo una carta para convencer al municipio {#cl-20514}
+### Clase 7 de 8: Escribo una carta para convencer al municipio {#cl-20754}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: argumentar en unas 130 palabras con una concesión y dos razones. Pertenece al módulo «Convencer, oponerse y conceder» de la unidad «Raisonner et synthétiser», donde se aprende a argumentar a favor o en contra de alguien, reconocer lo válido del otro y oponerse con matices.
@@ -1787,9 +1787,9 @@ Respuesta: Même si cela coûte de l’argent, un essai de deux semaines serait 
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20513) · [Clase siguiente →](#cl-20515)
+[← Clase anterior](#cl-20753) · [Clase siguiente →](#cl-20755)
 
-### Clase 8 de 8: Debatimos concediendo antes de objetar {#cl-20515}
+### Clase 8 de 8: Debatimos concediendo antes de objetar {#cl-20755}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: reconocer una idea ajena y oponer la propia. Pertenece al módulo «Convencer, oponerse y conceder» de la unidad «Raisonner et synthétiser», donde se aprende a argumentar a favor o en contra de alguien, reconocer lo válido del otro y oponerse con matices.
@@ -2028,7 +2028,7 @@ Respuesta: J’accepterais, à condition qu’il y ait de l’aide.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20514) · [Primera clase del OA siguiente →](idi-fra-4m-oam-09.md#cl-20516)
+[← Clase anterior](#cl-20754) · [Primera clase del OA siguiente →](idi-fra-4m-oam-09.md#cl-20756)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

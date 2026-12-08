@@ -1,6 +1,6 @@
 # Cobertura completa y navegable
 
-El catálogo cubre 12 niveles, 4.395 Objetivos de Aprendizaje (OA) y 20.571 registros pedagógicos: 16.415 clases disciplinares y 4.156 experiencias de integración transversal. Estas experiencias no son clases independientes. El [índice curricular Markdown](../CURRICULUM.md) permite abrir cada OA sin mezclar la navegación del sitio HTML.
+El catálogo cubre 12 niveles, 4.425 Objetivos de Aprendizaje (OA) y 20.811 registros pedagógicos: 16.655 clases disciplinares y 4.156 experiencias de integración transversal. Estas experiencias no son clases independientes. El [índice curricular Markdown](../CURRICULUM.md) permite abrir cada OA sin mezclar la navegación del sitio HTML.
 
 | Nivel | OA | Propuestas | Desarrolladas | Integradas | Borradores |
 |---|---:|---:|---:|---:|---:|
@@ -42,12 +42,12 @@ El catálogo cubre 12 niveles, 4.395 Objetivos de Aprendizaje (OA) y 20.571 regi
 | Religión (optativa) · 3.º medio | 14 | 98 | 98 | 0 | 0 |
 | Religión (optativa) · 4.º medio | 16 | 103 | 103 | 0 | 0 |
 <!-- /REL:cob -->
-| **Total** | **4.395** | **20.571** | **16.415** | **4.156** | **0** |
+| **Total** | **4.425** | **20.811** | **16.655** | **4.156** | **0** |
 
 “Secuenciada” significa que la clase tiene posición y dosificación. “Desarrollada” exige contenido pedagógico completo. “Revisada” exige evidencia humana registrada; actualmente hay 0 clases revisadas. Estas categorías no son equivalentes.
 
 <!-- REL:nota -->
-Del total de 4.395 objetivos, 4.152 son OA oficiales y 153 son objetivos o unidades de Religión (optativa), que se publican en cursos propios fuera de los doce niveles.
+Del total de 4.425 objetivos, 4.152 son OA oficiales y 153 son objetivos o unidades de Religión (optativa), que se publican en cursos propios fuera de los doce niveles.
 
 <!-- /REL:nota -->
 En 7° básico, las doce denominaciones curriculares reúnen 760 clases desarrolladas y 515 experiencias integradas. No quedan propuestas secuenciadas ni borradores en el nivel.

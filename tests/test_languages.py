@@ -22,6 +22,8 @@ class LanguageTests(unittest.TestCase):
         for item in CLASSES:
             counts[(item["subject_slug"], item["course_slug"].removeprefix("idiomas-"))] += 1
         self.assertIn(("frances", "5-basico"), counts)
+        self.assertIn(("frances", "3-medio"), counts)
+        self.assertIn(("frances", "1-medio"), counts)
         self.assertIn(("frances", "7-basico"), counts)
         self.assertIn(("frances", "6-basico"), counts)
         for (language, level), count in counts.items():
@@ -32,6 +34,16 @@ class LanguageTests(unittest.TestCase):
         units = SOURCE["cursos"]["7-basico"]["frances"]["unidades"]
         skills = [c["habilidad"] for u in units for m in u["modulos"] for c in m["clases"]]
         self.assertEqual([skills.count(s) for s in ("Comprensión auditiva", "Comprensión lectora", "Expresión oral", "Expresión escrita")], [30, 24, 30, 36])
+
+    def test_1_medio_follows_the_program_skill_split(self):
+        units = SOURCE["cursos"]["1-medio"]["frances"]["unidades"]
+        skills = [c["habilidad"] for u in units for m in u["modulos"] for c in m["clases"]]
+        self.assertEqual([skills.count(s) for s in ("Comprensión auditiva", "Comprensión lectora", "Expresión oral", "Expresión escrita")], [30, 30, 36, 24])
+
+    def test_3_medio_follows_the_program_skill_split(self):
+        units = SOURCE["cursos"]["3-medio"]["frances"]["unidades"]
+        skills = [c["habilidad"] for u in units for m in u["modulos"] for c in m["clases"]]
+        self.assertEqual([skills.count(s) for s in ("Comprensión auditiva", "Comprensión lectora", "Expresión oral", "Expresión escrita")], [24, 60, 12, 24])
 
     def test_every_class_has_a_full_notebook(self):
         import student_lessons as sl

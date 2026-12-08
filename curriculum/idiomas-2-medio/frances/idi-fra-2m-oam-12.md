@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20420) · [Clase 2](#cl-20421) · [Clase 3](#cl-20422) · [Clase 4](#cl-20423) · [Clase 5](#cl-20424) · [Clase 6](#cl-20425) · [Clase 7](#cl-20426) · [Clase 8](#cl-20427)
+**Clases de este OA:** [Clase 1](#cl-20540) · [Clase 2](#cl-20541) · [Clase 3](#cl-20542) · [Clase 4](#cl-20543) · [Clase 5](#cl-20544) · [Clase 6](#cl-20545) · [Clase 7](#cl-20546) · [Clase 8](#cl-20547)
 
-### Clase 1 de 8: Escucho quejas de vecinos sobre el barrio {#cl-20420}
+### Clase 1 de 8: Escucho quejas de vecinos sobre el barrio {#cl-20540}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar el problema principal y los secundarios. Pertenece al módulo «Exponer un problema y delimitar el debate» de la unidad «Vers le DELF A2», donde se aprende a plantear un problema, precisar de qué se va a discutir y separar lo central de lo secundario.
@@ -285,9 +285,9 @@ Respuesta: La queja es la calle sucia.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-2m-oam-11.md#cl-20419) · [Clase siguiente →](#cl-20421)
+[← Última clase del OA anterior](idi-fra-2m-oam-11.md#cl-20539) · [Clase siguiente →](#cl-20541)
 
-### Clase 2 de 8: Leo un artículo sobre el transporte al liceo {#cl-20421}
+### Clase 2 de 8: Leo un artículo sobre el transporte al liceo {#cl-20541}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconocer tema y problemática en unas 250 palabras. Pertenece al módulo «Exponer un problema y delimitar el debate» de la unidad «Vers le DELF A2», donde se aprende a plantear un problema, precisar de qué se va a discutir y separar lo central de lo secundario.
@@ -538,9 +538,9 @@ Respuesta: Hay solo un computador.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20420) · [Clase siguiente →](#cl-20422)
+[← Clase anterior](#cl-20540) · [Clase siguiente →](#cl-20542)
 
-### Clase 3 de 8: Escribo el planteamiento de un problema {#cl-20422}
+### Clase 3 de 8: Escribo el planteamiento de un problema {#cl-20542}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: delimitar el tema y formular la pregunta del debate. Pertenece al módulo «Exponer un problema y delimitar el debate» de la unidad «Vers le DELF A2», donde se aprende a plantear un problema, precisar de qué se va a discutir y separar lo central de lo secundario.
@@ -777,9 +777,9 @@ Respuesta: Comment garder les toilettes propres toute la journée ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20421) · [Clase siguiente →](#cl-20423)
+[← Clase anterior](#cl-20541) · [Clase siguiente →](#cl-20543)
 
-### Clase 4 de 8: Abro una discusión de curso {#cl-20423}
+### Clase 4 de 8: Abro una discusión de curso {#cl-20543}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: anunciar de qué se hablará y centrar las intervenciones. Pertenece al módulo «Exponer un problema y delimitar el debate» de la unidad «Vers le DELF A2», donde se aprende a plantear un problema, precisar de qué se va a discutir y separar lo central de lo secundario.
@@ -1018,9 +1018,9 @@ Respuesta: Merci. L’uniforme, c’est un autre sujet. Revenons à la cour.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20422) · [Clase siguiente →](#cl-20424)
+[← Clase anterior](#cl-20542) · [Clase siguiente →](#cl-20544)
 
-### Clase 5 de 8: Leo cartas de reclamo a un municipio {#cl-20424}
+### Clase 5 de 8: Leo cartas de reclamo a un municipio {#cl-20544}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comparar el problema y la petición de cada carta. Pertenece al módulo «Exponer un problema y delimitar el debate» de la unidad «Vers le DELF A2», donde se aprende a plantear un problema, precisar de qué se va a discutir y separar lo central de lo secundario.
@@ -1269,9 +1269,9 @@ Respuesta: Ana demande de l’ombre, tandis que Bruno demande des bancs.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20423) · [Clase siguiente →](#cl-20425)
+[← Clase anterior](#cl-20543) · [Clase siguiente →](#cl-20545)
 
-### Clase 6 de 8: Escucho a un moderador que reencauza {#cl-20425}
+### Clase 6 de 8: Escucho a un moderador que reencauza {#cl-20545}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer cuándo se cambia de tema y cuándo se vuelve a él. Pertenece al módulo «Exponer un problema y delimitar el debate» de la unidad «Vers le DELF A2», donde se aprende a plantear un problema, precisar de qué se va a discutir y separar lo central de lo secundario.
@@ -1514,9 +1514,9 @@ Respuesta: Se vuelve al tema central.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20424) · [Clase siguiente →](#cl-20426)
+[← Clase anterior](#cl-20544) · [Clase siguiente →](#cl-20546)
 
-### Clase 7 de 8: Escribo oposiciones sobre la vida en la ciudad {#cl-20426}
+### Clase 7 de 8: Escribo oposiciones sobre la vida en la ciudad {#cl-20546}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: contrastar lo bueno y lo malo con conectores. Pertenece al módulo «Exponer un problema y delimitar el debate» de la unidad «Vers le DELF A2», donde se aprende a plantear un problema, precisar de qué se va a discutir y separar lo central de lo secundario.
@@ -1755,9 +1755,9 @@ Respuesta: Au lieu d’attendre le bus, je marche.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20425) · [Clase siguiente →](#cl-20427)
+[← Clase anterior](#cl-20545) · [Clase siguiente →](#cl-20547)
 
-### Clase 8 de 8: Expongo un problema del liceo {#cl-20427}
+### Clase 8 de 8: Expongo un problema del liceo {#cl-20547}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: presentar la situación en un minuto y responder dos preguntas. Pertenece al módulo «Exponer un problema y delimitar el debate» de la unidad «Vers le DELF A2», donde se aprende a plantear un problema, precisar de qué se va a discutir y separar lo central de lo secundario.
@@ -1998,7 +1998,7 @@ Respuesta: Je propose de peindre et de nettoyer.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20426) · [Primera clase del OA siguiente →](idi-fra-2m-oam-13.md#cl-20428)
+[← Clase anterior](#cl-20546) · [Primera clase del OA siguiente →](idi-fra-2m-oam-13.md#cl-20548)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

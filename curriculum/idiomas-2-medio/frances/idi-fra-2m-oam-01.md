@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20332) · [Clase 2](#cl-20333) · [Clase 3](#cl-20334) · [Clase 4](#cl-20335) · [Clase 5](#cl-20336) · [Clase 6](#cl-20337) · [Clase 7](#cl-20338) · [Clase 8](#cl-20339)
+**Clases de este OA:** [Clase 1](#cl-20452) · [Clase 2](#cl-20453) · [Clase 3](#cl-20454) · [Clase 4](#cl-20455) · [Clase 5](#cl-20456) · [Clase 6](#cl-20457) · [Clase 7](#cl-20458) · [Clase 8](#cl-20459)
 
-### Clase 1 de 8: Escucho consejos para cuidar a un perro {#cl-20332}
+### Clase 1 de 8: Escucho consejos para cuidar a un perro {#cl-20452}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir en tres escuchas lo que se aconseja de lo que se desaconseja. Pertenece al módulo «Aconsejar y hablar de alguien» de la unidad «Conseiller et raconter», donde se aprende a aconsejar poniéndose en el lugar del otro y presentar a una persona con su oficio y su carácter.
@@ -297,9 +297,9 @@ Respuesta: No: se desaconseja correr con él al mediodía.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[Clase siguiente →](#cl-20333)
+[Clase siguiente →](#cl-20453)
 
-### Clase 2 de 8: Leo el perfil de una presentadora de televisión inventada {#cl-20333}
+### Clase 2 de 8: Leo el perfil de una presentadora de televisión inventada {#cl-20453}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: completar una ficha con oficio, carácter y gustos a partir de unas 180 palabras. Pertenece al módulo «Aconsejar y hablar de alguien» de la unidad «Conseiller et raconter», donde se aprende a aconsejar poniéndose en el lugar del otro y presentar a una persona con su oficio y su carácter.
@@ -552,9 +552,9 @@ Respuesta: No: fue antes de la televisión.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20332) · [Clase siguiente →](#cl-20334)
+[← Clase anterior](#cl-20452) · [Clase siguiente →](#cl-20454)
 
-### Clase 3 de 8: Leo avisos de adopción en un refugio {#cl-20334}
+### Clase 3 de 8: Leo avisos de adopción en un refugio {#cl-20454}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comparar tres animales y elegir el que conviene a cada familia. Pertenece al módulo «Aconsejar y hablar de alguien» de la unidad «Conseiller et raconter», donde se aprende a aconsejar poniéndose en el lugar del otro y presentar a una persona con su oficio y su carácter.
@@ -819,9 +819,9 @@ Respuesta: Tu devrais adopter Noisette.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20333) · [Clase siguiente →](#cl-20335)
+[← Clase anterior](#cl-20453) · [Clase siguiente →](#cl-20455)
 
-### Clase 4 de 8: Escribo hipótesis para aconsejar a un amigo {#cl-20335}
+### Clase 4 de 8: Escribo hipótesis para aconsejar a un amigo {#cl-20455}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar frases con si + imperfecto y condicional. Pertenece al módulo «Aconsejar y hablar de alguien» de la unidad «Conseiller et raconter», donde se aprende a aconsejar poniéndose en el lugar del otro y presentar a una persona con su oficio y su carácter.
@@ -1062,9 +1062,9 @@ Respuesta: Elle réussirait si elle étudiait.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20334) · [Clase siguiente →](#cl-20336)
+[← Clase anterior](#cl-20454) · [Clase siguiente →](#cl-20456)
 
-### Clase 5 de 8: Doy consejos a quien quiere una mascota {#cl-20336}
+### Clase 5 de 8: Doy consejos a quien quiere una mascota {#cl-20456}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: simular una llamada a un refugio preguntando y aconsejando. Pertenece al módulo «Aconsejar y hablar de alguien» de la unidad «Conseiller et raconter», donde se aprende a aconsejar poniéndose en el lugar del otro y presentar a una persona con su oficio y su carácter.
@@ -1311,9 +1311,9 @@ Respuesta: Vous pourriez adopter deux chats.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20335) · [Clase siguiente →](#cl-20337)
+[← Clase anterior](#cl-20455) · [Clase siguiente →](#cl-20457)
 
-### Clase 6 de 8: Escucho el retrato de un reportero ficticio {#cl-20337}
+### Clase 6 de 8: Escucho el retrato de un reportero ficticio {#cl-20457}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: anotar datos de su trayectoria y responder opción múltiple. Pertenece al módulo «Aconsejar y hablar de alguien» de la unidad «Conseiller et raconter», donde se aprende a aconsejar poniéndose en el lugar del otro y presentar a una persona con su oficio y su carácter.
@@ -1562,9 +1562,9 @@ Respuesta: Sí, sigue viviendo en Lille.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20336) · [Clase siguiente →](#cl-20338)
+[← Clase anterior](#cl-20456) · [Clase siguiente →](#cl-20458)
 
-### Clase 7 de 8: Presento a un compañero a un visitante {#cl-20338}
+### Clase 7 de 8: Presento a un compañero a un visitante {#cl-20458}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: describir a una persona y decir cómo se la percibe. Pertenece al módulo «Aconsejar y hablar de alguien» de la unidad «Conseiller et raconter», donde se aprende a aconsejar poniéndose en el lugar del otro y presentar a una persona con su oficio y su carácter.
@@ -1813,9 +1813,9 @@ Respuesta: Pour ma part, je trouve qu’il a l’air timide.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20337) · [Clase siguiente →](#cl-20339)
+[← Clase anterior](#cl-20457) · [Clase siguiente →](#cl-20459)
 
-### Clase 8 de 8: Jugamos al consultorio de consejos {#cl-20339}
+### Clase 8 de 8: Jugamos al consultorio de consejos {#cl-20459}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: responder a problemas cotidianos con à ta place y si j’étais toi. Pertenece al módulo «Aconsejar y hablar de alguien» de la unidad «Conseiller et raconter», donde se aprende a aconsejar poniéndose en el lugar del otro y presentar a una persona con su oficio y su carácter.
@@ -2062,7 +2062,7 @@ Respuesta: Alors, tu pourrais dessiner.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20338) · [Primera clase del OA siguiente →](idi-fra-2m-oam-02.md#cl-20340)
+[← Clase anterior](#cl-20458) · [Primera clase del OA siguiente →](idi-fra-2m-oam-02.md#cl-20460)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

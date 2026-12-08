@@ -4,10 +4,10 @@ Fecha: 2026-10-02
 
 ## Alcance verificable
 
-- 20.571 registros pedagógicos con código único y ancla web estable: 16.415 clases disciplinares y 4.156 experiencias de integración transversal.
-- 4.395 OA con página HTML y Markdown: 4.152 con trazabilidad a Currículum Nacional y 153 de Religión con trazabilidad a los programas de las autoridades religiosas.
+- 20.811 registros pedagógicos con código único y ancla web estable: 16.655 clases disciplinares y 4.156 experiencias de integración transversal.
+- 4.425 OA con página HTML y Markdown: 4.152 con trazabilidad a Currículum Nacional y 153 de Religión con trazabilidad a los programas de las autoridades religiosas.
 - 12 niveles, 35 asignaturas y 595 vínculos de lectura.
-- 691 clases de 1° básico, 721 de 2°, 757 de 3°, 811 de 4°, 920 de 5°, 952 de 6°, 760 de 7°, 771 de 8°, 753 de 1° medio, 744 de 2° medio, 495 de 3° medio y 466 de 4° medio: 16.415 desarrolladas en total; 4.156 experiencias transversales integradas y 0 revisiones humanas registradas.
+- 691 clases de 1° básico, 721 de 2°, 757 de 3°, 811 de 4°, 920 de 5°, 952 de 6°, 760 de 7°, 771 de 8°, 753 de 1° medio, 744 de 2° medio, 495 de 3° medio y 466 de 4° medio: 16.655 desarrolladas en total; 4.156 experiencias transversales integradas y 0 revisiones humanas registradas.
 - Desde 1° básico hasta 4° medio completos internamente, con 0 propuestas pendientes dentro de los doce niveles.
 - 3° medio completo internamente: 98 OA y 495 clases en dieciocho denominaciones, con fuentes oficiales y criterios pedagógicos internos rotulados.
 - 4° medio completo internamente: 91 OA y 466 clases en diecisiete denominaciones, con fuentes oficiales y criterios pedagógicos internos rotulados.
@@ -49,7 +49,7 @@ La CI ejecuta los mismos gates antes de publicar Pages. Los artefactos textuales
 ## Religión (optativa)
 
 - 969 clases en cursos propios (1.º básico, 2.º básico, 3.º básico, 4.º básico, 5.º básico, 6.º básico, 7.º básico, 8.º básico, 1.º medio, 2.º medio, 3.º medio, 4.º medio), 969 con cuaderno del estudiante, validadas con el mismo contrato estructural.
-- De los 4.395 objetivos del catálogo, 4.152 son OA oficiales; los 153 de Religión usan códigos del proyecto y paráfrasis de los programas religiosos, no Currículum Nacional.
+- De los 4.425 objetivos del catálogo, 4.152 son OA oficiales; los 153 de Religión usan códigos del proyecto y paráfrasis de los programas religiosos, no Currículum Nacional.
 - La validación automática no comprueba fidelidad doctrinal: no hay revisión de autoridad religiosa ni humana.
 
 <!-- /REL:val -->

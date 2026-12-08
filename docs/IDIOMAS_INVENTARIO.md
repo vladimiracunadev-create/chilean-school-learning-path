@@ -25,11 +25,11 @@ El programa fija la cantidad de lecciones de 45 minutos (sección «Estructura d
 | 6.º básico | 3 | 70 | publicado |
 | 7.º básico | 3 | 120 | publicado |
 | 8.º básico | 2 + certificativa | 120 | publicado |
-| 1.º medio | 3 | 120 | pendiente |
+| 1.º medio | 3 | 120 | publicado |
 | 2.º medio | 2 + certificativa | 120 | publicado |
-| 3.º medio | 2 + certificativa | 120 | pendiente |
+| 3.º medio | 2 + certificativa | 120 | publicado |
 | 4.º medio | 2 + certificativa | 120 | publicado |
-| **Total** | | **860** | **620 publicadas (72,1 %)** |
+| **Total** | | **860** | **860 publicadas (100,0 %)** |
 
 En las unidades certificativas (preparación al examen DELF) el programa admite módulos variables: las 40 clases de cada una son la proyección del proyecto y se revisarán al abrir ese nivel.
 
@@ -139,6 +139,34 @@ Fuente: Programa 8 (Trayectorias I y II, Cuarto Año Medio), último año de fra
 - **Extensiones:** lecturas de hasta unas 300 palabras. El aprendizaje esperado oficial habla de unas 400 palabras en 90 minutos; no se alcanza en una clase de cuaderno y debe declararse como límite.
 - **Simulación:** el programa asigna 3 horas; aquí son cuatro clases (lectura, escritura, audición y oral) y no equivalen a la prueba oficial ni certifican nivel.
 - **Contenidos y textos:** situaciones, textos y personajes originales; no se reproducen los del programa. La cultura se limita a datos estables.
+
+## 3 septies. Análisis de 1.º medio
+
+Fuente: Programa 5 del Tomo II (Trayectorias I a III en 1.º medio). El horizonte pasa a DELF A2 y el reparto de habilidades cambia respecto de 7.º y 8.º: 25 % de comprensión auditiva, 25 % lectora, 30 % expresión oral y 20 % escrita; las 120 clases lo cumplen en la habilidad principal (30, 30, 36 y 24).
+
+Frente a la básica, el foco pasa de informar y contar a **opinar y argumentar**: acuerdo y desacuerdo, duda y certeza, discurso indirecto, reclamo, obligación y prohibición, hipótesis y consejo.
+
+| Unidad | Módulos (8 clases cada uno) | Gramática en contexto | Clases |
+|---|---|---|---:|
+| 1 · Hier et aujourd’hui | caracterizar y clima; acuerdo; recuerdos; dudas y emociones; evaluación | impersonales, partitivos, passé composé, imparfait, completivas, pronombres directos | 40 |
+| 2 · À mon avis | pantallas y cine; discurso ajeno; reclamos; información y normas; evaluación | discurso indirecto, condicional, causa, exclamación, imperativo, subjuntivo con il faut que | 40 |
+| 3 · Choisir, conseiller, accueillir | preferencias; admirar y advertir; hipótesis y consejos; recibir y felicitar; evaluación | comparación, si + presente + futuro, finalidad, pronombres indirectos | 40 |
+
+Los títulos de unidad son del proyecto. El reparto de objetivos por módulo se reconstruyó desde un cuadro que el texto extraído muestra desordenado. El módulo 5 de cada unidad es una evaluación formativa, no un examen oficial.
+
+## 3 octies. Análisis de 3.º medio
+
+Fuente: Programa 7 del Tomo II (Trayectorias I y II en 3.º medio). El programa fija un reparto muy distinto al de 1.º medio: 50 % de comprensión lectora, 20 % auditiva, 20 % expresión escrita y 10 % oral; las 120 clases lo cumplen en la habilidad principal (60, 24, 24 y 12). Con 12 clases orales en 15 módulos, tres módulos no tienen ninguna como habilidad principal.
+
+El horizonte que declara es «DELF 1 A3», una unidad del antiguo DELF por unidades. Ese formato ya no existe y no es un nivel del Marco Europeo; la práctica final es formativa, no oficial y sin puntaje.
+
+| Unidad | Módulos (8 clases cada uno) | Foco | Clases |
+|---|---|---|---:|
+| 1 · Écrire et réagir | documentos auténticos; carta de informes; código epistolar; protesta; matizar y evaluar | carta formal y reacción | 40 |
+| 2 · Analyser et raisonner | función, tema y tono; ideas y puntos de vista; síntesis; causas y consecuencias; textos y culturas | analizar y reformular | 40 |
+| 3 · Vers le DELF 1 A3 | describir un documento; presentarse y comentar; reaccionar y elegir; convencer y reclamar; proyecto y simulacro | preparación certificativa | 40 |
+
+En las unidades 1 y 2 la evaluación va en las clases finales del módulo 5. El reparto de algunos objetivos entre módulos es del proyecto, porque el programa los agrupa.
 
 ## 4. Arquitectura
 

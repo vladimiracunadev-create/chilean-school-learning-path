@@ -4624,6 +4624,1293 @@
     ]
    }
   },
+  "1-medio": {
+   "frances": {
+    "unidades": [
+     {
+      "numero": 1,
+      "titulo": "Hier et aujourd’hui",
+      "titulo_es": "Ayer y hoy",
+      "modulos": [
+       {
+        "titulo": "Caracterizar cosas, lugares y el clima",
+        "objetivo": "presentar y caracterizar objetos y lugares, entender un informe del tiempo y situarse en el espacio",
+        "expresiones": [
+         [
+          "Ça sert à…",
+          "sirve para…"
+         ],
+         [
+          "Ça permet de…",
+          "permite…"
+         ],
+         [
+          "Ça s’utilise pour…",
+          "se usa para…"
+         ],
+         [
+          "C’est comme…",
+          "es como…"
+         ],
+         [
+          "Il fait doux",
+          "el clima está templado"
+         ],
+         [
+          "Il y a du vent",
+          "hay viento"
+         ],
+         [
+          "Ça se trouve à l’est",
+          "se encuentra al este"
+         ],
+         [
+          "Dans le centre du pays",
+          "en el centro del país"
+         ]
+        ],
+        "gramatica": "Verbos impersonales (il pleut, il neige, il fait); partitivos; preposiciones de localización con puntos cardinales; verbos de movimiento partir, arriver, sortir, entrer (repaso ampliado).",
+        "fonetica": "La eu de pleut y la ei de neige; enlace en à l’est y à l’ouest; la s sonora entre vocales (saison).",
+        "cultura": "El mapa del tiempo de Francia, el mistral en el valle del Ródano y los viajes en tren de alta velocidad (TGV).",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "El boletín del tiempo por regiones",
+          "foco": "completar un mapa descrito con el tiempo de la mañana y de la tarde en cada zona"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Anuncio de un invento escolar",
+          "foco": "leer la presentación de un objeto original y extraer para qué sirve, dónde se usa y cómo es"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Adivinanza por la función",
+          "foco": "hacer preguntas sobre uso y ubicación hasta descubrir un objeto"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Definir sin nombrar",
+          "foco": "redactar definiciones de objetos y lugares con ça sert à y ça permet de"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Avisos de salida en un andén",
+          "foco": "identificar destino, andén, hora y paradas en anuncios ferroviarios inventados"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Mapa meteorológico y planes posibles",
+          "foco": "relacionar el pronóstico de cada región con la actividad que conviene hacer"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Presentador del tiempo",
+          "foco": "exponer un pronóstico con puntos cardinales y expresiones impersonales"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Preguntas para respuestas sobre el clima",
+          "foco": "escribir la pregunta que corresponde a cada respuesta, con negaciones incluidas"
+         }
+        ],
+        "numero": 1
+       },
+       {
+        "titulo": "Estar o no de acuerdo",
+        "objetivo": "expresar acuerdo y desacuerdo, aprobar y desaprobar una idea dando una razón",
+        "expresiones": [
+         [
+          "Je suis tout à fait d’accord",
+          "estoy totalmente de acuerdo"
+         ],
+         [
+          "Je ne suis pas d’accord",
+          "no estoy de acuerdo"
+         ],
+         [
+          "J’approuve cette idée",
+          "apruebo esta idea"
+         ],
+         [
+          "Je n’approuve pas…",
+          "no apruebo…"
+         ],
+         [
+          "Tu as raison",
+          "tienes razón"
+         ],
+         [
+          "Pas du tout",
+          "para nada"
+         ],
+         [
+          "Ça dépend",
+          "depende"
+         ],
+         [
+          "Jamais de la vie !",
+          "¡jamás!"
+         ]
+        ],
+        "gramatica": "Negación ne … pas, ne … jamais y ne … plus; d’accord avec + pronombre tónico; mais y parce que para matizar.",
+        "fonetica": "Entonación de la aprobación frente a la del rechazo; caída de ne en la lengua hablada (reconocimiento).",
+        "cultura": "Reglas escolares sobre el teléfono móvil: en Francia una ley de 2018 limita su uso en escuelas y collèges.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Consejo de curso en desacuerdo",
+          "foco": "identificar quién aprueba y quién rechaza cada propuesta de una reunión"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Opiniones sobre el móvil en clases",
+          "foco": "leer mensajes de un foro inventado y clasificarlos a favor, en contra o con matices"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Reaccionar a afirmaciones",
+          "foco": "responder de inmediato a frases polémicas con acuerdo o desacuerdo y una razón"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Matizar sin ofender",
+          "foco": "suavizar un desacuerdo con ça dépend y mais en un diálogo de a dos"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Tonos que dicen sí o no",
+          "foco": "reconocer por la entonación y la negación la actitud de cada hablante"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Propuestas para el recreo",
+          "foco": "leer propuestas del centro de alumnos y localizar el argumento que sostiene cada una"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Votación argumentada",
+          "foco": "defender en grupo el voto a una propuesta aprobando o desaprobando las otras"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Mi voto por escrito",
+          "foco": "redactar un mensaje que apruebe una idea, rechace otra y explique por qué"
+         }
+        ],
+        "numero": 2
+       },
+       {
+        "titulo": "Recuerdos: antes y ahora",
+        "objetivo": "relatar historias cortas y recuerdos y comparar hechos pasados con presentes",
+        "expresiones": [
+         [
+          "C’était en été",
+          "era verano"
+         ],
+         [
+          "Il y avait…",
+          "había…"
+         ],
+         [
+          "Quand j’étais petit, petite…",
+          "cuando yo era pequeño, pequeña…"
+         ],
+         [
+          "Un jour, j’ai perdu…",
+          "un día perdí…"
+         ],
+         [
+          "Aujourd’hui, je…",
+          "hoy yo…"
+         ],
+         [
+          "Avant…, maintenant…",
+          "antes…, ahora…"
+         ],
+         [
+          "Je me souviens de…",
+          "me acuerdo de…"
+         ],
+         [
+          "Tout à coup",
+          "de repente"
+         ]
+        ],
+        "gramatica": "Imperfecto para describir y repetir; passé composé para el hecho puntual; verbos irregulares; preguntas où, quand, comment.",
+        "fonetica": "Contraste entre j’ai joué y je jouais; terminaciones -ais, -ait, -aient con el mismo sonido.",
+        "cultura": "Marie Curie y Jules Verne como figuras para contar vidas en pasado.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "La abuela cuenta su barrio",
+          "foco": "separar lo que había antes de lo que hay ahora en un testimonio"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "La maleta olvidada",
+          "foco": "leer una anécdota original y ordenar el fondo de la historia y los sucesos"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Cuando yo tenía seis años",
+          "foco": "contar un recuerdo breve de un personaje con imperfecto"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Imperfecto y passé composé en un relato",
+          "foco": "elegir el tiempo adecuado y reescribir una historia corta"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Un susto en el campamento",
+          "foco": "responder dónde, cuándo y cómo ocurrió cada hecho del relato"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Dos fotos de una misma plaza",
+          "foco": "leer descripciones de dos épocas y completar un cuadro comparativo"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Historia encadenada en pasado",
+          "foco": "construir entre varios un relato usando un jour y tout à coup"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Mi colegio de antes y de hoy",
+          "foco": "escribir un texto que compare costumbres pasadas y presentes de un personaje"
+         }
+        ],
+        "numero": 3
+       },
+       {
+        "titulo": "Dudas, certezas, emociones y juicios",
+        "objetivo": "expresar duda, certeza y suposición, nombrar emociones y dar una opinión positiva o negativa",
+        "expresiones": [
+         [
+          "Je suis sûr, sûre que…",
+          "estoy seguro, segura de que…"
+         ],
+         [
+          "Je ne crois pas que ce soit vrai",
+          "no creo que sea verdad"
+         ],
+         [
+          "Je suppose que…",
+          "supongo que…"
+         ],
+         [
+          "J’imagine que…",
+          "me imagino que…"
+         ],
+         [
+          "Je me sens inquiet, inquiète",
+          "me siento preocupado, preocupada"
+         ],
+         [
+          "Je n’ai pas le moral",
+          "ando bajoneado"
+         ],
+         [
+          "J’espère qu’il viendra",
+          "espero que venga"
+         ],
+         [
+          "Je l’adore",
+          "me encanta"
+         ]
+        ],
+        "gramatica": "Completiva con croire que, supposer que, être sûr que; pronombres directos le, la, l’, les; verbo + infinitivo. El subjuntivo de ce soit se reconoce como bloque.",
+        "fonetica": "La ü de sûr frente a ou; la vocal nasal in de certain y su femenino certaine.",
+        "cultura": "Canción francófona y poesía como vehículos de las emociones; gestos habituales para expresar duda.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Quién será el autor de la nota",
+          "foco": "distinguir en una conversación lo seguro, lo dudoso y lo supuesto"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Diario de una semana difícil",
+          "foco": "identificar las emociones de un personaje y los hechos que las provocan"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Hipótesis sobre un objeto misterioso",
+          "foco": "proponer explicaciones con je suppose y j’imagine y señalar el grado de certeza"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Cómo te sientes y por qué",
+          "foco": "conversar sobre estados de ánimo de personajes y reaccionar con tacto"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Mensajes de voz con emoción",
+          "foco": "reconocer tristeza, afecto o esperanza y la causa en cada mensaje"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Reseñas encontradas de una canción inventada",
+          "foco": "separar opiniones positivas y negativas y los pronombres que remiten a la canción"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Lo adoro, no lo soporto",
+          "foco": "dar un juicio sobre actividades usando pronombres directos"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Carta de apoyo a un amigo",
+          "foco": "escribir una carta que exprese preocupación, esperanza y una opinión"
+         }
+        ],
+        "numero": 4
+       },
+       {
+        "titulo": "Evaluación de la unidad 1",
+        "objetivo": "demostrar en las cuatro habilidades lo aprendido sobre caracterizar, opinar, recordar y expresar certezas y emociones",
+        "expresiones": [
+         [
+          "D’après le document…",
+          "según el documento…"
+         ],
+         [
+          "À mon avis",
+          "a mi parecer"
+         ],
+         [
+          "Je pense que oui, je pense que non",
+          "creo que sí, creo que no"
+         ],
+         [
+          "Quand j’étais plus jeune",
+          "cuando era más joven"
+         ],
+         [
+          "Je ne suis pas certain, certaine",
+          "no estoy seguro, segura"
+         ],
+         [
+          "Pouvez-vous répéter ?",
+          "¿puede repetir?"
+         ],
+         [
+          "Je relis mon texte",
+          "releo mi texto"
+         ],
+         [
+          "Par exemple",
+          "por ejemplo"
+         ]
+        ],
+        "gramatica": "Repaso integrado de impersonales, negación, imperfecto, passé composé, completivas y pronombres directos.",
+        "fonetica": "Lectura en voz alta con enlaces y entonación de afirmación, pregunta y negación.",
+        "cultura": "Qué es el DELF: diploma oficial de francés; el nivel A2 evalúa las cuatro habilidades.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Control auditivo: tiempo, lugar y recuerdos",
+          "foco": "resolver preguntas de selección sobre tres documentos breves escuchados"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Control de lectura: un testimonio de infancia",
+          "foco": "responder un cuestionario sobre hechos, emociones y comparación entre épocas"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Control oral: recuerdo y opinión",
+          "foco": "contar un recuerdo y reaccionar a una afirmación del interlocutor"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Control escrito: antes yo pensaba",
+          "foco": "redactar unas 60 palabras que comparen una idea pasada con la actual"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Revisión de errores de escucha",
+          "foco": "volver a oír los pasajes difíciles y justificar cada respuesta"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Autocorrección con pistas del texto",
+          "foco": "localizar en el texto la prueba de cada respuesta y corregir las erradas"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Coevaluación de intervenciones",
+          "foco": "comentar la exposición de un par con criterios claros y amables"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Reescritura con lista de cotejo",
+          "foco": "mejorar el texto del control revisando tiempos y negaciones"
+         }
+        ],
+        "numero": 5
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "titulo": "À mon avis",
+      "titulo_es": "A mi parecer",
+      "modulos": [
+       {
+        "titulo": "Opinar sobre pantallas y cine",
+        "objetivo": "dar su opinión y defender un punto de vista sobre la televisión, el cine y otros medios",
+        "expresiones": [
+         [
+          "Je pense que…",
+          "pienso que…"
+         ],
+         [
+          "J’aime bien, mais je préfère…",
+          "me gusta, pero prefiero…"
+         ],
+         [
+          "Moi, je trouve que…",
+          "yo encuentro que…"
+         ],
+         [
+          "Je ne pense pas comme toi",
+          "no pienso como tú"
+         ],
+         [
+          "Je ne suis pas d’accord avec toi",
+          "no estoy de acuerdo contigo"
+         ],
+         [
+          "J’insiste",
+          "insisto"
+         ],
+         [
+          "D’un côté…, de l’autre…",
+          "por un lado…, por otro…"
+         ],
+         [
+          "C’est pour cela que…",
+          "es por eso que…"
+         ]
+        ],
+        "gramatica": "Completiva con que; forma interrogativa (entonación, est-ce que, inversión); quel y qu’est-ce que.",
+        "fonetica": "Acento de insistencia en moi, je; entonación ascendente de la pregunta total.",
+        "cultura": "Los hermanos Lumière y la primera función pública de cine en París (1895); el Festival de Cannes.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Micrófono abierto sobre las series",
+          "foco": "asociar a cada entrevistado con sus hábitos y su opinión"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Cine de acción o cine de autor",
+          "foco": "identificar la postura y los argumentos de dos críticas inventadas"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Defender mi película favorita",
+          "foco": "presentar una elección y sostenerla con dos razones y un ejemplo"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Debate sobre el tiempo de pantalla",
+          "foco": "responder objeciones manteniendo el propio punto de vista"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Encuesta radial sobre el noticiero",
+          "foco": "distinguir afirmaciones, negaciones y preguntas en un programa breve"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Tres argumentos y sus contraargumentos",
+          "foco": "emparejar cada argumento sobre las redes con la réplica que le corresponde"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Entrevista de hábitos audiovisuales",
+          "foco": "formular preguntas de tres maneras y repreguntar"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "A favor y en contra de la televisión",
+          "foco": "redactar tres argumentos a favor, tres en contra y una conclusión personal"
+         }
+        ],
+        "numero": 1
+       },
+       {
+        "titulo": "Contar lo que otros dicen",
+        "objetivo": "reportar opiniones y conversaciones de otras personas y explicar sus razones",
+        "expresiones": [
+         [
+          "Il dit que…",
+          "él dice que…"
+         ],
+         [
+          "Elle pense que…",
+          "ella piensa que…"
+         ],
+         [
+          "Il veut savoir pourquoi…",
+          "quiere saber por qué…"
+         ],
+         [
+          "Elle demande si…",
+          "ella pregunta si…"
+         ],
+         [
+          "Il me demande ce que je fais",
+          "me pregunta qué hago"
+         ],
+         [
+          "Il paraît que…",
+          "parece que…"
+         ],
+         [
+          "à cause de la pluie",
+          "por culpa de la lluvia"
+         ],
+         [
+          "comme il était tard",
+          "como era tarde"
+         ]
+        ],
+        "gramatica": "Discurso indirecto en presente (dire que, demander si, demander ce que); cambios de pronombres y posesivos; causa con parce que, comme, à cause de.",
+        "fonetica": "La si que introduce la pregunta indirecta con entonación descendente; enlace en il dit qu’il.",
+        "cultura": "El periodismo y las radios en lengua francesa, como Radio France Internationale.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "El recado que dejó el entrenador",
+          "foco": "anotar qué dice, qué pide y qué pregunta una persona en un mensaje"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Resumen de una reunión de vecinos",
+          "foco": "leer un acta sencilla y atribuir cada opinión a quien la dijo"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Teléfono con intérprete",
+          "foco": "transmitir a un tercero las frases de un compañero con il dit que"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Quiere saber si vienes",
+          "foco": "reportar preguntas ajenas y entregar la respuesta de vuelta"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Rumor en el patio",
+          "foco": "comparar la versión original con la repetida y detectar cambios"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Citas de una entrevista a una actriz inventada",
+          "foco": "distinguir palabras textuales de palabras referidas"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Informar una discusión familiar",
+          "foco": "relatar posturas de dos personas y sus causas sin tomar partido"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Del diálogo al informe",
+          "foco": "transformar una conversación en un texto en discurso indirecto"
+         }
+        ],
+        "numero": 2
+       },
+       {
+        "titulo": "Quejarse, reclamar y criticar",
+        "objetivo": "reprochar, quejarse, reclamar y criticar de manera firme y respetuosa",
+        "expresiones": [
+         [
+          "Tu ne devrais pas…",
+          "no deberías…"
+         ],
+         [
+          "Il faudrait…",
+          "habría que…"
+         ],
+         [
+          "Je ne suis pas content, contente",
+          "no estoy conforme"
+         ],
+         [
+          "J’exige un remboursement",
+          "exijo un reembolso"
+         ],
+         [
+          "J’en ai assez",
+          "ya tuve suficiente"
+         ],
+         [
+          "Je ne supporte plus ce bruit",
+          "ya no soporto este ruido"
+         ],
+         [
+          "Ça ne devrait pas arriver",
+          "esto no debería pasar"
+         ],
+         [
+          "Je vous écris au sujet de…",
+          "le escribo a propósito de…"
+         ]
+        ],
+        "gramatica": "Condicional de devoir, falloir y pouvoir para reprochar y pedir; en en j’en ai assez; fórmulas de carta formal.",
+        "fonetica": "La e que cae en devrais; contraste entre -rai y -rais (reconocimiento).",
+        "cultura": "La carta de reclamo en francés: Madame, Monsieur al inicio y una despedida formal.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Reclamos en la recepción de un hotel",
+          "foco": "identificar el problema, el tono y la solución ofrecida a cada cliente"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Correo por un pedido equivocado",
+          "foco": "leer un reclamo y ubicar hechos, queja y exigencia"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Reproches entre compañeros de equipo",
+          "foco": "reprochar con tu devrais sin insultar y responder"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Del enojo a la cortesía",
+          "foco": "reescribir quejas bruscas en versiones formales con condicional"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Vecinos que no se aguantan",
+          "foco": "reconocer motivos de queja y grado de molestia por las expresiones usadas"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Críticas a un comedor escolar",
+          "foco": "clasificar comentarios en críticas útiles y simples descargas"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Mostrador de reclamos",
+          "foco": "representar un reclamo con explicación, exigencia y acuerdo final"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Carta de reclamo completa",
+          "foco": "redactar unas 100 palabras con saludo formal, problema, petición y despedida"
+         }
+        ],
+        "numero": 3
+       },
+       {
+        "titulo": "Informarse y fijar normas",
+        "objetivo": "dar y buscar información, expresar satisfacción e interés y señalar obligaciones y prohibiciones",
+        "expresiones": [
+         [
+          "Pourriez-vous nous dire si… ?",
+          "¿podría decirnos si…?"
+         ],
+         [
+          "Nous voudrions savoir si…",
+          "quisiéramos saber si…"
+         ],
+         [
+          "Quelle chance !",
+          "¡qué suerte!"
+         ],
+         [
+          "Quelle déception !",
+          "¡qué decepción!"
+         ],
+         [
+          "Ça m’intéresse",
+          "me interesa"
+         ],
+         [
+          "Ça ne vaut pas la peine",
+          "no vale la pena"
+         ],
+         [
+          "Il faut que tu viennes",
+          "es necesario que vengas"
+         ],
+         [
+          "Ne pas toucher",
+          "no tocar"
+         ]
+        ],
+        "gramatica": "Exclamativas con quel y quelle; adverbios beaucoup, peu, souvent, jamais; imperativo afirmativo y negativo; ne pas + infinitivo; il faut que + subjuntivo en verbos frecuentes.",
+        "fonetica": "Entonación exclamativa de alegría y de decepción; vocal nasal in en intéresse.",
+        "cultura": "Señalética de museos y parques en países francófonos; el museo del Louvre como lugar de visita.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Consultas en la mediateca",
+          "foco": "anotar horarios, condiciones y prohibiciones que informa la encargada"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Normas de un parque natural",
+          "foco": "distinguir obligaciones, prohibiciones y consejos en un reglamento"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Pedir informes de un taller",
+          "foco": "hacer preguntas formales y mostrar interés o desinterés"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Es necesario que vengas",
+          "foco": "escribir normas de convivencia con il faut que y ne pas"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Qué decepción, qué suerte",
+          "foco": "identificar si cada hablante queda satisfecho y por qué"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Folleto de actividades de invierno",
+          "foco": "buscar datos precisos y decidir cuál actividad vale la pena"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Guía que advierte a los visitantes",
+          "foco": "explicar normas de una visita y reaccionar a preguntas"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Solicitud de información por correo",
+          "foco": "redactar un correo que pida datos y exprese interés"
+         }
+        ],
+        "numero": 4
+       },
+       {
+        "titulo": "Evaluación de la unidad 2",
+        "objetivo": "demostrar en las cuatro habilidades que se opina, se reporta, se reclama y se informa",
+        "expresiones": [
+         [
+          "Il s’agit de…",
+          "se trata de…"
+         ],
+         [
+          "Selon l’auteur",
+          "según el autor"
+         ],
+         [
+          "Le document dit que…",
+          "el documento dice que…"
+         ],
+         [
+          "Je suis pour, je suis contre",
+          "estoy a favor, estoy en contra"
+         ],
+         [
+          "Premier argument",
+          "primer argumento"
+         ],
+         [
+          "En conclusion",
+          "en conclusión"
+         ],
+         [
+          "Je voudrais ajouter que…",
+          "quisiera agregar que…"
+         ],
+         [
+          "Vous voulez dire que… ?",
+          "¿quiere decir que…?"
+         ]
+        ],
+        "gramatica": "Repaso integrado de completivas, interrogación, discurso indirecto, condicional de cortesía, causa y obligación.",
+        "fonetica": "Ritmo y pausas de una exposición breve; pronunciación clara de los conectores.",
+        "cultura": "El formato de la carta de lector en la prensa en francés.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Control auditivo: mesa redonda juvenil",
+          "foco": "responder quién opina qué, quién reclama y qué se prohíbe"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Control de lectura: columna sobre los videojuegos",
+          "foco": "identificar tema, problema y opiniones de un texto polémico original"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Control oral: sostener una postura",
+          "foco": "preparar notas y defender una opinión frente a preguntas"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Control escrito: carta de lector",
+          "foco": "redactar unas 80 palabras tomando posición sobre una norma"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Segunda escucha con foco en argumentos",
+          "foco": "anotar argumentos a favor y en contra que se pasaron por alto"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Corrección comentada del cuestionario",
+          "foco": "justificar con una línea del texto cada respuesta"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Ensayo mejorado de la defensa",
+          "foco": "repetir la intervención incorporando conectores y ejemplos"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Segunda versión de la carta",
+          "foco": "corregir la carta con un código de errores acordado"
+         }
+        ],
+        "numero": 5
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "titulo": "Choisir, conseiller, accueillir",
+      "titulo_es": "Elegir, aconsejar, acoger",
+      "modulos": [
+       {
+        "titulo": "Preferencias e intenciones ajenas",
+        "objetivo": "hablar con detalle de gustos y preferencias e identificar opiniones y sentimientos de otras personas",
+        "expresiones": [
+         [
+          "J’aime mieux…",
+          "me gusta más…"
+         ],
+         [
+          "Je trouve ce voyage passionnant",
+          "encuentro apasionante este viaje"
+         ],
+         [
+          "C’est tentant",
+          "es tentador"
+         ],
+         [
+          "C’est ridicule",
+          "es ridículo"
+         ],
+         [
+          "C’est agréable de voyager",
+          "es agradable viajar"
+         ],
+         [
+          "J’en ai envie",
+          "tengo ganas de eso"
+         ],
+         [
+          "Ça me fait peur",
+          "me da miedo"
+         ],
+         [
+          "J’ai hâte de partir",
+          "estoy impaciente por partir"
+         ]
+        ],
+        "gramatica": "C’est + adjetivo + de + infinitivo; pronombre en; trouver + objeto + adjetivo; contracciones du y des en contexto de viajes.",
+        "fonetica": "La vocal nasal en de j’en ai con enlace; la h muda y la h aspirada (la hâte).",
+        "cultura": "Las classes de neige y classes vertes como salidas escolares en Francia.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Vacaciones en familia o con amigos",
+          "foco": "descubrir qué prefiere cada joven y cómo se siente con su plan"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Testimonios sobre los juegos de azar",
+          "foco": "determinar quién está a favor, quién en contra y quién duda"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Qué plan me tienta",
+          "foco": "comparar ofertas de viaje diciendo cuál se prefiere y qué da miedo"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Es genial hacerlo",
+          "foco": "escribir juicios con c’est + adjetivo + de + infinitivo y con en"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Ironía o entusiasmo",
+          "foco": "interpretar el sentimiento real de un hablante por tono y palabras"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Correo desde una clase en la nieve",
+          "foco": "inferir el estado de ánimo del autor a partir de indicios"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Sondeo sobre viajar solo",
+          "foco": "preguntar preferencias, repreguntar y resumir las respuestas del grupo"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Carta sobre el viaje que prefiero",
+          "foco": "redactar una carta que explique una preferencia y los sentimientos que despierta"
+         }
+        ],
+        "numero": 1
+       },
+       {
+        "titulo": "Admirar, advertir y no entender",
+        "objetivo": "expresar entusiasmo, admiración, advertencia fuerte e incomprensión, y pedir aclaraciones",
+        "expresiones": [
+         [
+          "C’est merveilleux !",
+          "¡es maravilloso!"
+         ],
+         [
+          "C’est incroyable !",
+          "¡es increíble!"
+         ],
+         [
+          "Ça ne se passera pas comme ça !",
+          "¡esto no va a quedar así!"
+         ],
+         [
+          "Tu devrais faire attention à ce que tu dis !",
+          "¡deberías tener cuidado con lo que dices!"
+         ],
+         [
+          "Je ne vois pas du tout",
+          "no tengo idea a qué te refieres"
+         ],
+         [
+          "Je ne comprends pas",
+          "no entiendo"
+         ],
+         [
+          "Vous pouvez m’expliquer ?",
+          "¿puede explicarme?"
+         ],
+         [
+          "Qu’est-ce que tu veux dire ?",
+          "¿qué quieres decir?"
+         ]
+        ],
+        "gramatica": "Exclamación con c’est y quel; futuro simple en advertencias; ce que como complemento; comparativo y superlativo.",
+        "fonetica": "Intensidad y alargamiento en la admiración; diferencia entre el tono de advertencia y el de consejo.",
+        "cultura": "La Fête de la musique, que se celebra cada 21 de junio; gestos de admiración e incomprensión.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Al salir del concierto",
+          "foco": "reconocer entusiasmo, decepción o incomprensión en comentarios del público"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Historieta de un malentendido",
+          "foco": "interpretar globos con admiración, amenaza y confusión y ordenar la escena"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Reaccionar ante una hazaña",
+          "foco": "mostrar admiración creciente ante noticias inventadas"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "No te sigo, explícame",
+          "foco": "pedir aclaraciones y reformular hasta resolver un malentendido"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Advertencia o broma",
+          "foco": "decidir por la entonación si una frase amenaza, aconseja o juega"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Comentarios sobre una exposición de arquitectura",
+          "foco": "distinguir admiración de crítica y precisar qué se elogia"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Escena de conflicto que se calma",
+          "foco": "improvisar una discusión con advertencia, aclaración y disculpa"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Mensaje entusiasta desde un festival",
+          "foco": "escribir un mensaje con exclamaciones y comparaciones"
+         }
+        ],
+        "numero": 2
+       },
+       {
+        "titulo": "Hipótesis, argumentos y consejos",
+        "objetivo": "formular hipótesis, argumentar, reconocer argumentos y dar consejos",
+        "expresiones": [
+         [
+          "Si tu viens, je t’attendrai",
+          "si vienes, te esperaré"
+         ],
+         [
+          "À ta place, je parlerais avec elle",
+          "en tu lugar, hablaría con ella"
+         ],
+         [
+          "Je te conseille de…",
+          "te aconsejo que…"
+         ],
+         [
+          "Tu pourrais essayer",
+          "podrías intentar"
+         ],
+         [
+          "pour réussir",
+          "para tener éxito"
+         ],
+         [
+          "d’abord, de plus",
+          "en primer lugar, además"
+         ],
+         [
+          "pourtant, cependant",
+          "sin embargo, no obstante"
+         ],
+         [
+          "donc",
+          "por lo tanto"
+         ]
+        ],
+        "gramatica": "Hipótesis si + presente + futuro; condicional para aconsejar; causa y finalidad (parce que, comme, pour); conectores de argumentación.",
+        "fonetica": "Contraste je parlerai y je parlerais (reconocimiento); r francesa tras consonante.",
+        "cultura": "La vocación y la orientación en el lycée francés, que se cursa en tres años.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Programa de consejos para estudiantes",
+          "foco": "relacionar cada problema con el consejo y la razón que se entrega"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Tribuna sobre trabajar en vacaciones",
+          "foco": "señalar la tesis, los argumentos y los conectores de un texto"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Si pasa esto, haremos aquello",
+          "foco": "encadenar hipótesis sobre un paseo que puede fallar"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Respuesta a la consejera",
+          "foco": "escribir consejos con condicional a quien duda de su vocación"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Argumento fuerte o débil",
+          "foco": "escuchar razones y decidir cuáles respaldan de verdad una idea"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Cuento de las decisiones posibles",
+          "foco": "seguir las ramas de un relato según cada hipótesis"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Convencer a un indeciso",
+          "foco": "persuadir con argumentos ordenados y consejos corteses"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Texto argumentativo sobre el voluntariado",
+          "foco": "redactar unas 100 palabras con posición, dos argumentos y ejemplo"
+         }
+        ],
+        "numero": 3
+       },
+       {
+        "titulo": "Recibir, felicitar y valorar",
+        "objetivo": "dar la bienvenida, presentarse y despedirse en un registro más rico, felicitar y matizar una opinión",
+        "expresiones": [
+         [
+          "Soyez les bienvenus",
+          "sean bienvenidos"
+         ],
+         [
+          "Faites comme chez vous",
+          "siéntanse como en casa"
+         ],
+         [
+          "Mettez-vous à l’aise",
+          "pónganse cómodos"
+         ],
+         [
+          "Ravi, ravie de vous rencontrer",
+          "un gusto conocerle"
+         ],
+         [
+          "Je te félicite !",
+          "¡te felicito!"
+         ],
+         [
+          "Je suis fier, fière de toi",
+          "estoy orgulloso, orgullosa de ti"
+         ],
+         [
+          "Chapeau !",
+          "¡bravo, me saco el sombrero!"
+         ],
+         [
+          "Dans l’ensemble, c’est réussi",
+          "en general salió bien"
+         ]
+        ],
+        "gramatica": "Pronombres indirectos lui y leur y me, te, nous, vous; comparativos meilleur y mieux; imperativo pronominal.",
+        "fonetica": "Enlace obligatorio en les bienvenus y vous êtes; la f y la v de fier y vous.",
+        "cultura": "La Journée internationale de la Francophonie, el 20 de marzo, y la acogida de estudiantes de intercambio.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Llegada de un alumno de intercambio",
+          "foco": "captar presentaciones, ofrecimientos y respuestas en una bienvenida"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Palabras de una ceremonia de premiación",
+          "foco": "identificar a quién se felicita, por qué logro y con qué fórmula"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Anfitriones por un día",
+          "foco": "recibir a una visita, ofrecer comodidad y presentar a los demás"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Felicitar y agradecer un logro",
+          "foco": "entregar felicitaciones ajustadas a la confianza y responder"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Despedida de fin de intercambio",
+          "foco": "reconocer balances positivos y negativos de quien se va"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Libro de visitas de un albergue",
+          "foco": "comparar valoraciones matizadas y decidir cuál es la más favorable"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Balance de una experiencia",
+          "foco": "dar una opinión con puntos buenos y mejorables usando mieux y meilleur"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Discurso breve de bienvenida",
+          "foco": "redactar un saludo para recibir a un grupo y desearle una buena estadía"
+         }
+        ],
+        "numero": 4
+       },
+       {
+        "titulo": "Evaluación de la unidad 3",
+        "objetivo": "demostrar en las cuatro habilidades lo aprendido en la unidad y en el año con tareas orientadas al DELF A2",
+        "expresiones": [
+         [
+          "Je vais vous parler de…",
+          "les voy a hablar de…"
+         ],
+         [
+          "Tout d’abord",
+          "ante todo"
+         ],
+         [
+          "Prenons un exemple",
+          "tomemos un ejemplo"
+         ],
+         [
+          "Pour terminer",
+          "para terminar"
+         ],
+         [
+          "Qu’en pensez-vous ?",
+          "¿qué opina usted?"
+         ],
+         [
+          "Laissez-moi réfléchir",
+          "déjeme pensar"
+         ],
+         [
+          "J’ai fait des progrès",
+          "he progresado"
+         ],
+         [
+          "L’année prochaine, je…",
+          "el próximo año yo…"
+         ]
+        ],
+        "gramatica": "Repaso del año: tiempos del pasado, futuro, condicional, hipótesis, discurso indirecto y pronombres.",
+        "fonetica": "Fluidez en una exposición de varios minutos con pausas y autocorrección.",
+        "cultura": "Las pruebas del DELF A2 como referencia de metas personales.",
+        "clases": [
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Simulacro A2: anuncios y mensajes",
+          "foco": "responder preguntas sobre interlocutores, lugar, tema y detalles con tres escuchas"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Simulacro A2: documentos de la vida diaria",
+          "foco": "resolver tareas sobre un correo, un aviso y un artículo breve"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Exposición de un tema polémico",
+          "foco": "presentar y argumentar un punto de vista durante varios minutos con ejemplos"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Simulacro A2: relato y respuesta",
+          "foco": "narrar una experiencia pasada y responder una invitación dando razones"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Estrategias para lo que no se entendió",
+          "foco": "analizar los errores de escucha y practicar la búsqueda de palabras clave"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Texto de 300 palabras sobre estudiar en otra ciudad",
+          "foco": "identificar problema y puntos de vista en un documento largo"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Diálogo final con el examinador",
+          "foco": "responder preguntas personales y resolver una situación en pareja"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Balance del año y metas",
+          "foco": "escribir unas 100 palabras que evalúen lo aprendido y fijen un plan"
+         }
+        ],
+        "numero": 5
+       }
+      ]
+     }
+    ]
+   }
+  },
   "2-medio": {
    "frances": {
     "unidades": [
@@ -5902,6 +7189,1293 @@
           "habilidad": "Expresión oral",
           "titulo": "Rindo la simulación oral A2",
           "foco": "exponer y defender si hoy es indispensable hablar varias lenguas"
+         }
+        ],
+        "numero": 5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "3-medio": {
+   "frances": {
+    "unidades": [
+     {
+      "numero": 1,
+      "titulo": "Écrire et réagir",
+      "titulo_es": "Escribir y reaccionar",
+      "modulos": [
+       {
+        "titulo": "Reconocer documentos auténticos",
+        "objetivo": "reconocer el tipo, el origen, el destinatario y la función de artículos, boletines, avisos y cartas, y adaptar un texto",
+        "expresiones": [
+         [
+          "Ce texte est extrait de…",
+          "este texto está tomado de…"
+         ],
+         [
+          "Il est destiné à…",
+          "está dirigido a…"
+         ],
+         [
+          "Sa fonction est de…",
+          "su función es…"
+         ],
+         [
+          "Il est publié par…",
+          "lo publica…"
+         ],
+         [
+          "On y apprend que…",
+          "ahí nos enteramos de que…"
+         ],
+         [
+          "Les inscriptions sont ouvertes",
+          "las inscripciones están abiertas"
+         ],
+         [
+          "en feuilletant le catalogue",
+          "hojeando el catálogo"
+         ],
+         [
+          "une brochure destinée aux jeunes",
+          "un folleto dirigido a jóvenes"
+         ]
+        ],
+        "gramatica": "Voz pasiva en presente y passé composé; gérondif; participio presente (reconocimiento); coherencia textual con palabras que retoman una idea.",
+        "fonetica": "Enlaces en les inscriptions sont ouvertes; la terminación nasal -ant del gérondif.",
+        "cultura": "La agencia de noticias AFP y el diario Le Monde como fuentes de prensa en francés.",
+        "clases": [
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Cuatro papeles en un tablón",
+          "foco": "identificar tipo, emisor y destinatario de un aviso, un folleto, un boletín y una carta"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Catálogo de talleres de una mediateca",
+          "foco": "buscar condiciones y fechas con apoyo de títulos y rúbricas"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Anuncio radial de una feria de oficios",
+          "foco": "predecir el medio y el público y anotar datos esenciales"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Boletín municipal en voz pasiva",
+          "foco": "ubicar quién hace cada acción en noticias de una comuna inventada"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Del artículo al aviso breve",
+          "foco": "transformar una noticia en un aviso conservando lo esencial"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Manual de uso de una sala de impresión",
+          "foco": "seguir instrucciones y relacionar cada paso con su finalidad"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Mensajes telefónicos de una institución",
+          "foco": "reconocer quién llama, por qué y qué se debe hacer"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Ficha de identificación de un documento",
+          "foco": "completar tipo, origen, función y tema y resumirlos en cuatro oraciones"
+         }
+        ],
+        "numero": 1
+       },
+       {
+        "titulo": "Pedir y dar informes por carta formal",
+        "objetivo": "redactar una carta formal para pedir o entregar informaciones precisas",
+        "expresiones": [
+         [
+          "Je voudrais savoir si…",
+          "quisiera saber si…"
+         ],
+         [
+          "Je souhaiterais obtenir…",
+          "desearía obtener…"
+         ],
+         [
+          "J’aimerais connaître…",
+          "me gustaría conocer…"
+         ],
+         [
+          "Je vous serais reconnaissant, reconnaissante de…",
+          "le agradecería que…"
+         ],
+         [
+          "Veuillez trouver ci-joint…",
+          "adjunto encontrará…"
+         ],
+         [
+          "En réponse à votre courriel…",
+          "en respuesta a su correo…"
+         ],
+         [
+          "Pourriez-vous me préciser… ?",
+          "¿podría precisarme…?"
+         ],
+         [
+          "Je me demande si…",
+          "me pregunto si…"
+         ]
+        ],
+        "gramatica": "Condicional de cortesía; interrogación indirecta con si, quand, combien, quel; saurais gré y reconnaissant seguidos de de + infinitivo.",
+        "fonetica": "Sonido final de voudrais y souhaiterais; pausas en la lectura de una fórmula larga.",
+        "cultura": "El correo postal francés, La Poste, y las convenciones de fecha, asunto (objet) y firma.",
+        "clases": [
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Anuncio de un intercambio lingüístico",
+          "foco": "extraer lo que se ofrece y detectar los datos que faltan"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Solicitud de informes a un albergue juvenil",
+          "foco": "reconocer la disposición y el orden de las partes de una carta"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Consulta en la ventanilla de una escuela de cocina",
+          "foco": "anotar requisitos, plazos y costos que se informan"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Preguntas corteses sobre una práctica",
+          "foco": "convertir preguntas directas en peticiones con condicional e interrogación indirecta"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Respuesta de una secretaría universitaria",
+          "foco": "comprobar qué preguntas se contestan y cuáles quedan pendientes"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Llamada para precisar un dato",
+          "foco": "pedir por teléfono una aclaración y confirmar lo entendido"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Correo informal frente a correo formal",
+          "foco": "distinguir registros y clasificar saludos, pedidos y despedidas"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Carta de petición de informes sobre un curso",
+          "foco": "redactar unas 100 palabras con preguntas precisas y variadas"
+         }
+        ],
+        "numero": 2
+       },
+       {
+        "titulo": "Dominar el código epistolar",
+        "objetivo": "identificar y emplear las fórmulas de la carta formal y reportar en pasado lo que se dijo o escribió",
+        "expresiones": [
+         [
+          "J’ai le plaisir de…",
+          "tengo el agrado de…"
+         ],
+         [
+          "J’ai l’honneur de…",
+          "tengo el honor de…"
+         ],
+         [
+          "Je m’adresse à vous pour…",
+          "me dirijo a usted para…"
+         ],
+         [
+          "Suite à notre entretien",
+          "a raíz de nuestra conversación"
+         ],
+         [
+          "Dans l’attente de votre réponse",
+          "a la espera de su respuesta"
+         ],
+         [
+          "Je vous prie d’agréer, Madame, mes salutations distinguées",
+          "reciba usted un cordial saludo"
+         ],
+         [
+          "Il m’a écrit qu’il viendrait",
+          "me escribió que vendría"
+         ],
+         [
+          "Elle a demandé si c’était possible",
+          "preguntó si era posible"
+         ]
+        ],
+        "gramatica": "Discurso indirecto en pasado y correspondencia de tiempos; condicional como futuro en el pasado; participio presente en fórmulas (En souhaitant…).",
+        "fonetica": "La u de salutations y la eu de honneur; ritmo de la despedida formal.",
+        "cultura": "La Académie française y su diccionario como referencia de la norma escrita.",
+        "clases": [
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Anatomía de una carta comercial",
+          "foco": "ubicar membrete, referencia, objeto, saludo y despedida en una carta inventada"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Hilo de correspondencia sobre una reserva",
+          "foco": "ordenar cartas y respuestas según la cronología de los hechos"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Recado de un jefe a su practicante",
+          "foco": "captar lo que se debe escribir y en qué tono"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Dijo que enviaría el formulario",
+          "foco": "pasar un mensaje oral a un informe en discurso indirecto en pasado"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Fórmulas de entrada y de cierre según el destinatario",
+          "foco": "elegir la fórmula adecuada a una institución, una empresa o un particular"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Borrador con tropiezos",
+          "foco": "detectar en una carta mal escrita las faltas de registro, orden y coherencia y elegir la corrección"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Informar lo que respondió la oficina",
+          "foco": "relatar oralmente el contenido de una respuesta escrita"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Carta para entregar datos de una actividad",
+          "foco": "redactar una respuesta formal con informaciones precisas y fórmulas completas"
+         }
+        ],
+        "numero": 3
+       },
+       {
+        "titulo": "Protestar, objetar y oponerse",
+        "objetivo": "reclamar, protestar y cuestionar con finalidad y oposición en situaciones variadas",
+        "expresiones": [
+         [
+          "Je m’oppose à ce projet",
+          "me opongo a este proyecto"
+         ],
+         [
+          "Je désapprouve…",
+          "desapruebo…"
+         ],
+         [
+          "Je m’élève contre…",
+          "me alzo contra…"
+         ],
+         [
+          "Pourquoi dites-vous cela ?",
+          "¿por qué dice eso?"
+         ],
+         [
+          "Je ne permettrai pas que…",
+          "no permitiré que…"
+         ],
+         [
+          "pour que le quartier soit protégé",
+          "para que el barrio sea protegido"
+         ],
+         [
+          "Bien que l’idée soit généreuse…",
+          "aunque la idea sea generosa…"
+         ],
+         [
+          "J’ai beau expliquer, rien ne change",
+          "por más que explico, nada cambia"
+         ]
+        ],
+        "gramatica": "Finalidad con pour, afin de, pour que, afin que; oposición y concesión con pourtant, bien que, quoique, avoir beau; subjuntivo presente tras esas conjunciones.",
+        "fonetica": "El subjuntivo soit y puisse; acento de énfasis en la protesta.",
+        "cultura": "El comandante Jacques-Yves Cousteau y la defensa de los océanos.",
+        "clases": [
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Petición para salvar un humedal inventado",
+          "foco": "identificar quién protesta, ante quién y con qué finalidad"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Audiencia vecinal sobre una antena",
+          "foco": "distinguir objeciones, finalidades y concesiones en las intervenciones"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Carta abierta contra el cierre de una piscina",
+          "foco": "subrayar los marcadores de oposición y lo que enfrentan"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Para que nos escuchen",
+          "foco": "escribir demandas con pour que y afin que y su subjuntivo"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Réplica de una autoridad a los reclamos",
+          "foco": "separar lo que se acepta, lo que se rechaza y lo que se evita contestar"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Firmo o no firmo esta petición",
+          "foco": "tomar posición en grupo y justificarla frente a objeciones"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Reclamo cortés y reclamo agresivo",
+          "foco": "reconocer el registro y la eficacia de dos intervenciones"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Afiches de una campaña por el agua",
+          "foco": "inferir el mensaje y la finalidad a partir de imagen descrita y lema"
+         }
+        ],
+        "numero": 4
+       },
+       {
+        "titulo": "Matizar opiniones y cerrar la unidad 1",
+        "objetivo": "expresar puntos de vista con variedad de tonos y registros y demostrar lo aprendido en la unidad",
+        "expresiones": [
+         [
+          "D’après moi…",
+          "según yo…"
+         ],
+         [
+          "Quant à moi…",
+          "en cuanto a mí…"
+         ],
+         [
+          "J’estime que…",
+          "estimo que…"
+         ],
+         [
+          "Il me semble que…",
+          "me parece que…"
+         ],
+         [
+          "Je suis persuadé, persuadée que…",
+          "estoy convencido, convencida de que…"
+         ],
+         [
+          "Cela me paraît discutable",
+          "eso me parece discutible"
+         ],
+         [
+          "Ils se sont réconciliés",
+          "se reconciliaron"
+         ],
+         [
+          "la chanson dont je parle",
+          "la canción de la que hablo"
+         ]
+        ],
+        "gramatica": "Verbos pronominales reflexivos y recíprocos; pronombres relativos qui, que, où, dont; grados de certeza con indicativo y subjuntivo.",
+        "fonetica": "Las vocales nasales an, on, in y un en palabras de opinión y de canciones.",
+        "cultura": "La canción francófona y los premios musicales franceses Victoires de la musique.",
+        "clases": [
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Crónica sobre una cantautora imaginaria",
+          "foco": "distinguir hechos de opiniones en un retrato de prensa"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Foro de opiniones sobre las lenguas en las canciones",
+          "foco": "ordenar las posturas según su tono y grado de certeza"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Dos hermanas que ya no se hablan",
+          "foco": "distinguir en un relato las acciones reflexivas de las recíprocas"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "La misma opinión en dos registros",
+          "foco": "decir un juicio a un amigo y luego ante un jurado"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Prueba de escucha: programa cultural de radio",
+          "foco": "responder preguntas cerradas sobre tema, tono y opiniones"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Prueba de lectura: una navegante de ficción",
+          "foco": "identificar el documento y clasificar sus datos principales"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Prueba escrita: reclamo con petición de informes",
+          "foco": "redactar unas 100 palabras con las convenciones de la carta formal"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Dictado comparado para corregir el oído",
+          "foco": "detectar diferencias entre lo escrito y lo escuchado y revisar los errores de la prueba"
+         }
+        ],
+        "numero": 5
+       }
+      ]
+     },
+     {
+      "numero": 2,
+      "titulo": "Analyser et raisonner",
+      "titulo_es": "Analizar y razonar",
+      "modulos": [
+       {
+        "titulo": "Analizar función, tema, tono y registro",
+        "objetivo": "analizar un documento auténtico según su función, tema, tono y registro de lengua",
+        "expresiones": [
+         [
+          "Ce document a pour sujet…",
+          "este documento trata de…"
+         ],
+         [
+          "Il a pour fonction de…",
+          "tiene la función de…"
+         ],
+         [
+          "Le ton est ironique, neutre ou alarmant",
+          "el tono es irónico, neutro o alarmante"
+         ],
+         [
+          "Le registre est familier",
+          "el registro es familiar"
+         ],
+         [
+          "Le registre est soutenu",
+          "el registro es culto"
+         ],
+         [
+          "Il s’agit ici de…",
+          "aquí se trata de…"
+         ],
+         [
+          "la protection de la nature",
+          "la protección de la naturaleza"
+         ],
+         [
+          "L’auteur laisse entendre que…",
+          "el autor deja entender que…"
+         ]
+        ],
+        "gramatica": "Nominalización y verbalización (protéger y la protection); adjetivos de tono; registro familiar, estándar y formal.",
+        "fonetica": "Terminación -tion; entonación irónica frente a entonación neutra.",
+        "cultura": "Los periódicos satíricos y las viñetas de prensa como tradición francesa de opinión.",
+        "clases": [
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Tres textos sobre la misma plaga de mosquitos",
+          "foco": "comparar función y tono de una noticia, una columna y una publicidad"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Titulares con sustantivos",
+          "foco": "reconstruir con verbos la información que condensan los titulares"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Voces en serio y en broma",
+          "foco": "identificar tono y registro en grabaciones breves"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Presentar la ficha de un texto de prensa",
+          "foco": "exponer sujeto, función, tono y registro con apoyo de notas"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Columna irónica sobre las filas del casino",
+          "foco": "hallar los indicios de ironía y la intención real"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Publicidad de un aparato inútil",
+          "foco": "separar promesas, datos y exageraciones"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Nominalizar para titular",
+          "foco": "redactar titulares y entradas a partir de oraciones con verbo"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Del habla familiar al texto formal",
+          "foco": "emparejar expresiones de distinto registro con el mismo sentido"
+         }
+        ],
+        "numero": 1
+       },
+       {
+        "titulo": "Identificar y clasificar ideas y puntos de vista",
+        "objetivo": "identificar y clasificar informaciones, ideas y puntos de vista de varios documentos",
+        "expresiones": [
+         [
+          "Je constate que…",
+          "constato que…"
+         ],
+         [
+          "Je remarque que…",
+          "noto que…"
+         ],
+         [
+          "Il serait préférable que…",
+          "sería preferible que…"
+         ],
+         [
+          "Il se pourrait que…",
+          "podría ser que…"
+         ],
+         [
+          "On aimerait bien que…",
+          "nos gustaría que…"
+         ],
+         [
+          "les mesures que la mairie a prises",
+          "las medidas que la municipalidad tomó"
+         ],
+         [
+          "Ces points vont dans le même sens",
+          "estos puntos van en el mismo sentido"
+         ],
+         [
+          "En revanche…",
+          "en cambio…"
+         ]
+        ],
+        "gramatica": "Concordancia del participio pasado con el complemento directo antepuesto; condicional presente; subjuntivo tras fórmulas de deseo y posibilidad.",
+        "fonetica": "Cuándo se oye la concordancia (prise, mise); la e final muda, que hace sonar la consonante anterior.",
+        "cultura": "Las médiathèques francesas como espacios de lectura, estudio y actividades.",
+        "clases": [
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Cuaderno de sugerencias de una biblioteca inventada",
+          "foco": "clasificar observaciones en positivas, negativas y neutras"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Respuestas de la encargada",
+          "foco": "asociar cada respuesta con la observación que la provocó"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Reunión de usuarios de un polideportivo",
+          "foco": "ordenar quejas, propuestas y preguntas por tema"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Sería preferible que abrieran antes",
+          "foco": "redactar observaciones personales con condicional y subjuntivo"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Encuesta sobre el transporte nocturno",
+          "foco": "trasladar cifras y opiniones de una ciudad inventada a un cuadro"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Dos testimonios sobre estudiar de noche",
+          "foco": "anotar coincidencias y diferencias de punto de vista"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Informe sobre las decisiones que se tomaron",
+          "foco": "identificar acciones realizadas y su concordancia"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Tabla comentada de ideas a favor y en contra",
+          "foco": "organizar ideas y comentarlas en un párrafo de cuatro oraciones"
+         }
+        ],
+        "numero": 2
+       },
+       {
+        "titulo": "Sintetizar y reformular",
+        "objetivo": "sintetizar y reformular con palabras propias el contenido de documentos variados",
+        "expresiones": [
+         [
+          "En résumé",
+          "en resumen"
+         ],
+         [
+          "Autrement dit",
+          "dicho de otro modo"
+         ],
+         [
+          "L’auteur explique que…",
+          "el autor explica que…"
+         ],
+         [
+          "J’en déduis que…",
+          "deduzco que…"
+         ],
+         [
+          "Je fais le bilan",
+          "hago el balance"
+         ],
+         [
+          "Pour l’essentiel",
+          "en lo esencial"
+         ],
+         [
+          "D’une part…, d’autre part…",
+          "por una parte…, por otra…"
+         ],
+         [
+          "Quand nous aurons fini…",
+          "cuando hayamos terminado…"
+         ]
+        ],
+        "gramatica": "Futur antérieur; nominalización para condensar; conectores de orden y síntesis; pronombres para no repetir.",
+        "fonetica": "Contraste entre j’aurai y je serai en el futur antérieur.",
+        "cultura": "La literatura de divulgación y la ciencia ficción de Julio Verne como anticipación técnica.",
+        "clases": [
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Artículo sobre jardines en los techos",
+          "foco": "marcar la idea principal de cada párrafo y descartar ejemplos"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Charla sobre baterías recicladas",
+          "foco": "tomar notas con abreviaturas y esquema"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Decirlo con otras palabras",
+          "foco": "reformular frases sin copiar usando sinónimos y nominalización"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Texto de innovación tecnológica en la pesca artesanal",
+          "foco": "completar un esquema de problema, solución y efecto"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Calendario de obras de una cooperativa solar",
+          "foco": "ubicar qué estará terminado antes de cada etapa gracias al futur antérieur"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Dos resúmenes del mismo informe",
+          "foco": "decidir cuál es fiel y señalar las deformaciones del otro"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Contar un hallazgo en un minuto",
+          "foco": "reformular de viva voz una noticia científica leída, sin repetir sus frases"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Síntesis de dos fuentes sobre la energía",
+          "foco": "redactar unas 100 palabras que reúnan ambas sin opinar"
+         }
+        ],
+        "numero": 3
+       },
+       {
+        "titulo": "Argumentar con causas y consecuencias",
+        "objetivo": "construir un discurso lógico que explique causas, saque consecuencias y plantee hipótesis",
+        "expresiones": [
+         [
+          "Étant donné que…",
+          "dado que…"
+         ],
+         [
+          "En effet",
+          "en efecto"
+         ],
+         [
+          "C’est pourquoi…",
+          "es por eso que…"
+         ],
+         [
+          "Par conséquent",
+          "por consiguiente"
+         ],
+         [
+          "si bien que…",
+          "de modo que…"
+         ],
+         [
+          "Voilà pourquoi…",
+          "he aquí por qué…"
+         ],
+         [
+          "Si on agit maintenant, on évitera…",
+          "si actuamos ahora, evitaremos…"
+         ],
+         [
+          "Si j’avais le choix, je…",
+          "si pudiera elegir, yo…"
+         ]
+        ],
+        "gramatica": "Causa y consecuencia; plus-que-parfait; hipótesis real (si + presente + futuro) e irreal (si + imperfecto + condicional).",
+        "fonetica": "Enlace en c’est un; étant donné se dice sin enlace; diferencia entre j’ai y j’avais.",
+        "cultura": "Louis Pasteur y la vacuna contra la rabia (1885) como cadena de observación y consecuencia.",
+        "clases": [
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Por qué desaparecieron las abejas del huerto",
+          "foco": "reconstruir la cadena de causas y efectos de un caso inventado"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Investigación de un corte de agua",
+          "foco": "distinguir lo que había ocurrido antes de lo que pasó después"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Tribuna sobre la semana de cuatro días",
+          "foco": "identificar tesis, razones, consecuencias y conclusión"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Si el liceo tuviera un huerto",
+          "foco": "escribir hipótesis irreales y sus consecuencias"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Error y descubrimiento en un laboratorio escolar",
+          "foco": "inferir condiciones y resultados en un relato con plus-que-parfait"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Un razonamiento en tres eslabones",
+          "foco": "exponer una causa, un ejemplo y una consecuencia ante el curso"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Entrevista escrita sobre las pantallas y el sueño",
+          "foco": "separar causas comprobadas de suposiciones del entrevistado"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Párrafo argumentado con conectores lógicos",
+          "foco": "redactar una posición con causa, consecuencia e hipótesis"
+         }
+        ],
+        "numero": 4
+       },
+       {
+        "titulo": "Relacionar textos y culturas, y cerrar la unidad 2",
+        "objetivo": "relacionar el contenido de documentos con prácticas culturales y demostrar lo aprendido en la unidad",
+        "expresiones": [
+         [
+          "Ce point évoque…",
+          "este punto evoca…"
+         ],
+         [
+          "Cela fait référence à…",
+          "eso hace referencia a…"
+         ],
+         [
+          "Il faut le comprendre à la lumière de…",
+          "hay que entenderlo a la luz de…"
+         ],
+         [
+          "Chez nous, au Chili…",
+          "en Chile…"
+         ],
+         [
+          "Je comparerais cette fête à…",
+          "yo compararía esta fiesta con…"
+         ],
+         [
+          "J’associerais ce détail à…",
+          "yo asociaría este detalle con…"
+         ],
+         [
+          "à la différence de…",
+          "a diferencia de…"
+         ],
+         [
+          "tout comme…",
+          "igual que…"
+         ]
+        ],
+        "gramatica": "Comparación; condicional para proponer una lectura; repaso de nominalización, subjuntivo, causa e hipótesis.",
+        "fonetica": "Ritmo de una comparación en dos tiempos; acentuación de grupos de palabras.",
+        "cultura": "Las Journées européennes du patrimoine, que abren monumentos al público en septiembre.",
+        "clases": [
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Una fiesta de barrio contada desde Bélgica ficticia",
+          "foco": "relacionar costumbres descritas con su contexto"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Septiembre de patrimonio en dos países",
+          "foco": "comparar prácticas de visita en documentos paralelos"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Mi tradición explicada a un francófono",
+          "foco": "presentar una práctica chilena relacionándola con un texto leído"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Dos comidas de domingo frente a frente",
+          "foco": "reconocer semejanzas, diferencias y estereotipos en dos testimonios escritos"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Control de escucha: entrevista a una artesana",
+          "foco": "contestar preguntas cerradas sobre naturaleza, tema y contenido"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Control de comprensión: informe sobre un museo itinerante",
+          "foco": "analizar función, tono y puntos de vista con selección múltiple"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Control de síntesis escrita",
+          "foco": "resumir un documento y comentarlo en un párrafo razonado"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Balance de la unidad a partir de las respuestas oídas",
+          "foco": "volver a escuchar los pasajes difíciles y fijar estrategias de predicción"
+         }
+        ],
+        "numero": 5
+       }
+      ]
+     },
+     {
+      "numero": 3,
+      "titulo": "Vers le DELF 1 A3",
+      "titulo_es": "Hacia el DELF 1 A3",
+      "modulos": [
+       {
+        "titulo": "Identificar y describir un documento",
+        "objetivo": "presentar, describir e identificar documentos y dar o pedir información general y detallada",
+        "expresiones": [
+         [
+          "C’est un article qui…",
+          "es un artículo que…"
+         ],
+         [
+          "C’est cette phrase qui le montre",
+          "es esta frase la que lo muestra"
+         ],
+         [
+          "Ce document spécifie que…",
+          "este documento especifica que…"
+         ],
+         [
+          "Il rappelle que…",
+          "recuerda que…"
+         ],
+         [
+          "Je peux le dire parce que…",
+          "puedo decirlo porque…"
+         ],
+         [
+          "Savez-vous que… ?",
+          "¿sabe usted que…?"
+         ],
+         [
+          "Pouvez-vous m’indiquer… ?",
+          "¿puede indicarme…?"
+         ],
+         [
+          "Ce n’est ni une publicité ni une lettre",
+          "no es ni publicidad ni una carta"
+         ]
+        ],
+        "gramatica": "Puesta en relieve (c’est … qui, c’est … que); pronombres personales combinados; negación ne … ni … ni, ne … aucun; preguntas.",
+        "fonetica": "Acento sobre el elemento destacado en c’est … qui.",
+        "cultura": "La prensa por suscripción y las cartas a los lectores en francés.",
+        "clases": [
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Carta a los suscriptores de una revista inventada",
+          "foco": "identificar emisor, destinatario, objeto y condiciones"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Presentación grabada de un periódico escolar",
+          "foco": "marcar afirmaciones como verdaderas, falsas o no dichas"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Prospecto de una residencia estudiantil",
+          "foco": "buscar datos generales y detallados y justificar con una cita"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Este documento trata de",
+          "foco": "presentar naturaleza, origen y tema reformulando sin leer"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Preguntas sin respuesta en un folleto turístico",
+          "foco": "determinar qué precisa el texto y qué calla"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Lo que me interesa saber es",
+          "foco": "escribir pedidos de información con puesta en relieve"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Informaciones cruzadas en una oficina de turismo",
+          "foco": "completar fichas según lo que pide cada visitante"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Examen de un artículo sobre bicicletas compartidas",
+          "foco": "responder selección múltiple sobre tipo, función y puntos esenciales"
+         }
+        ],
+        "numero": 1
+       },
+       {
+        "titulo": "Presentarse, destacarse y comentar",
+        "objetivo": "presentarse destacando cualidades ante una convocatoria y comentar o criticar lo leído",
+        "expresiones": [
+         [
+          "Je pense avoir le profil pour…",
+          "creo tener el perfil para…"
+         ],
+         [
+          "C’est moi qui ai organisé…",
+          "fui yo quien organizó…"
+         ],
+         [
+          "Je suis quelqu’un qui…",
+          "soy alguien que…"
+         ],
+         [
+          "Mon expérience me permet de…",
+          "mi experiencia me permite…"
+         ],
+         [
+          "Je suis convaincu, convaincue que…",
+          "estoy convencido, convencida de que…"
+         ],
+         [
+          "Je n’ai pas apprécié que…",
+          "no me gustó que…"
+         ],
+         [
+          "Pour moi, ce n’est pas…",
+          "para mí no es…"
+         ],
+         [
+          "Ce poste m’attire car…",
+          "este puesto me atrae porque…"
+         ]
+        ],
+        "gramatica": "Completivas con indicativo o subjuntivo; concordancia en c’est moi qui ai; infinitivo pasado (après avoir travaillé).",
+        "fonetica": "Enlaces en mon expérience y je suis allé; seguridad en la entonación afirmativa.",
+        "cultura": "El Service civique, voluntariado abierto a jóvenes en Francia.",
+        "clases": [
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Convocatoria para monitores de verano",
+          "foco": "extraer el perfil buscado y las condiciones"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Dos cartas de motivación de candidatos inventados",
+          "foco": "comparar cómo cada uno se destaca y cuál convence"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Entrevista para un voluntariado",
+          "foco": "anotar cualidades, ejemplos y dudas del entrevistador"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Mi perfil en cinco logros",
+          "foco": "redactar méritos de un personaje con puesta en relieve y completivas"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Crítica de un taller de verano",
+          "foco": "separar comentarios de reproches y hallar su fundamento"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Tres minutos para destacarme",
+          "foco": "presentarse ante un jurado y responder una repregunta"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Consejos de una reclutadora para escribir",
+          "foco": "reconocer recomendaciones y errores que se deben evitar"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Carta de motivación para un museo de barrio",
+          "foco": "redactar unas 120 palabras que expresen interés y adecuación"
+         }
+        ],
+        "numero": 2
+       },
+       {
+        "titulo": "Reaccionar, elegir y mostrar interés",
+        "objetivo": "reaccionar con una actitud personal, seleccionar e interpretar información y expresar interés",
+        "expresiones": [
+         [
+          "Je ne pense pas que ce soit utile",
+          "no creo que sea útil"
+         ],
+         [
+          "J’ai choisi… parce que…",
+          "elegí… porque…"
+         ],
+         [
+          "Ce sujet me passionne",
+          "este tema me apasiona"
+         ],
+         [
+          "Je m’intéresse beaucoup à…",
+          "me interesa mucho…"
+         ],
+         [
+          "C’est le projet le plus original",
+          "es el proyecto más original"
+         ],
+         [
+          "C’est la solution dont nous avons besoin",
+          "es la solución que necesitamos"
+         ],
+         [
+          "N’hésitez pas !",
+          "¡no duden!"
+         ],
+         [
+          "Comment est-ce possible ?",
+          "¿cómo es posible?"
+         ]
+        ],
+        "gramatica": "Subjuntivo tras opinión negada; superlativo; relativos lequel, auquel, ce qui, ce que; preposiciones regidas por verbo y adjetivo.",
+        "fonetica": "La u de plus según signifique más o ya no (reconocimiento).",
+        "cultura": "El Festival de teatro de Aviñón, que se realiza en julio.",
+        "clases": [
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Cartelera de verano con cinco espectáculos",
+          "foco": "seleccionar el que conviene a tres perfiles distintos"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Avisos publicitarios de cursos intensivos",
+          "foco": "elegir según horario, precio e interés y justificar descartes"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Reseñas del montaje de una compañía ficticia",
+          "foco": "interpretar la actitud de cada crítico"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "El que más me atrae y el que menos",
+          "foco": "escribir una selección razonada con superlativos y relativos"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Correo de un amigo que duda entre dos carreras",
+          "foco": "inferir lo que prefiere aunque no lo diga"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Reacciones del público al final de una obra",
+          "foco": "clasificar entusiasmo, reserva y rechazo"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Programa de un encuentro de jóvenes cineastas",
+          "foco": "armar un itinerario respetando horarios y condiciones"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Mensaje para inscribirme en un taller de escena",
+          "foco": "expresar interés y preferencia en un correo breve y formal"
+         }
+        ],
+        "numero": 3
+       },
+       {
+        "titulo": "Convencer, persuadir y reclamar",
+        "objetivo": "persuadir con recomendaciones y reclamar o protestar con firmeza ante situaciones inadmisibles",
+        "expresiones": [
+         [
+          "Vous devriez essayer",
+          "debería probarlo"
+         ],
+         [
+          "Aucun doute !",
+          "¡sin duda alguna!"
+         ],
+         [
+          "C’est inadmissible !",
+          "¡es inadmisible!"
+         ],
+         [
+          "C’est lamentable",
+          "es lamentable"
+         ],
+         [
+          "Je ne peux pas croire que…",
+          "no puedo creer que…"
+         ],
+         [
+          "Comment pouvez-vous permettre que… ?",
+          "¿cómo puede permitir que…?"
+         ],
+         [
+          "Je vous demande de bien vouloir…",
+          "le solicito que tenga a bien…"
+         ],
+         [
+          "Faute de réponse, je saisirai…",
+          "a falta de respuesta, recurriré a…"
+         ]
+        ],
+        "gramatica": "Subjuntivo tras juicios y emociones; preposiciones y locuciones (à cause de, en raison de, faute de, malgré); imperativo y condicional de consejo.",
+        "fonetica": "Exclamación indignada frente a petición firme y serena.",
+        "cultura": "El Défenseur des droits, institución francesa que atiende reclamos de las personas.",
+        "clases": [
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Publicidad de un abono de transporte",
+          "foco": "identificar los recursos con que busca convencer"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Vendedor insistente y cliente firme",
+          "foco": "reconocer técnicas de persuasión y respuestas de rechazo"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Carta de reclamo por un viaje suspendido",
+          "foco": "ubicar hechos, perjuicio, exigencia y plazo"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Convencer al jurado de financiar la radio escolar",
+          "foco": "persuadir con dos argumentos y responder una objeción"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Respuesta de la empresa de buses imaginaria",
+          "foco": "evaluar si la respuesta satisface cada punto del reclamo"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Reclamo por una matrícula mal cobrada",
+          "foco": "redactar unas 120 palabras con descripción, protesta y petición"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Reglamento de reembolsos con excepciones",
+          "foco": "localizar condición, resultado y excepción para decidir un caso"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Folleto que persuade sin engañar",
+          "foco": "escribir un texto breve de promoción con consejos y datos comprobables"
+         }
+        ],
+        "numero": 4
+       },
+       {
+        "titulo": "Presentar un proyecto y simular el DELF 1 A3",
+        "objetivo": "argumentar y justificar un proyecto y rendir una simulación con tareas originales de lectura, carta formal y presentación oral",
+        "expresiones": [
+         [
+          "Nous envisageons de…",
+          "contemplamos…"
+         ],
+         [
+          "Nous avons l’intention de…",
+          "tenemos la intención de…"
+         ],
+         [
+          "Nous sollicitons votre soutien",
+          "solicitamos su apoyo"
+         ],
+         [
+          "grâce à…",
+          "gracias a…"
+         ],
+         [
+          "du fait que…",
+          "por el hecho de que…"
+         ],
+         [
+          "Nous aimerions que vous puissiez…",
+          "nos gustaría que pudiera…"
+         ],
+         [
+          "Ce document est tiré de…",
+          "este documento está sacado de…"
+         ],
+         [
+          "Si vous le permettez, je reformule",
+          "si me permite, lo reformulo"
+         ]
+        ],
+        "gramatica": "Causa (parce que, comme, grâce à, à cause de, étant donné que); condicional; repaso de pasiva, relativos, subjuntivo y carta formal.",
+        "fonetica": "Fluidez y prosodia en una presentación de diez minutos con pausas y autocorrección.",
+        "cultura": "El DELF es un diploma oficial de francés; el programa de 2002 usa su antigua unidad A3 del DELF 1, hoy reemplazada por niveles A1 a B2.",
+        "clases": [
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Bases de un fondo para proyectos juveniles",
+          "foco": "identificar requisitos y criterios que debe cumplir la postulación"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Dossier de un proyecto de cine en la plaza",
+          "foco": "reconocer en una postulación inventada causas, objetivos, intenciones y apoyos pedidos"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Defensa grabada de un proyecto comunitario",
+          "foco": "anotar justificaciones y preguntas del jurado como práctica complementaria"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Simulación A3: análisis de un artículo de unas 400 palabras",
+          "foco": "responder en 45 minutos preguntas cerradas sobre función, origen, tema y desarrollo"
+         },
+         {
+          "habilidad": "Comprensión lectora",
+          "titulo": "Corrección razonada de la prueba de lectura",
+          "foco": "justificar cada respuesta con el texto y revisar la gestión del tiempo"
+         },
+         {
+          "habilidad": "Expresión escrita",
+          "titulo": "Simulación A3: carta formal en 45 minutos",
+          "foco": "redactar a partir de un anuncio una carta de unas 100 a 150 palabras que presente y justifique un proyecto"
+         },
+         {
+          "habilidad": "Expresión oral",
+          "titulo": "Simulación A3: presentar y comentar ante un interlocutor",
+          "foco": "preparar en 15 minutos un documento breve, reformularlo y dialogar sobre él en diez minutos"
+         },
+         {
+          "habilidad": "Comprensión auditiva",
+          "titulo": "Retroalimentación oral del profesor ficticio",
+          "foco": "comprender observaciones sobre el desempeño y fijar metas para 4.º medio"
          }
         ],
         "numero": 5

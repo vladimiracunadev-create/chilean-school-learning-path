@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20452) · [Clase 2](#cl-20453) · [Clase 3](#cl-20454) · [Clase 4](#cl-20455) · [Clase 5](#cl-20456) · [Clase 6](#cl-20457) · [Clase 7](#cl-20458) · [Clase 8](#cl-20459)
+**Clases de este OA:** [Clase 1](#cl-20692) · [Clase 2](#cl-20693) · [Clase 3](#cl-20694) · [Clase 4](#cl-20695) · [Clase 5](#cl-20696) · [Clase 6](#cl-20697) · [Clase 7](#cl-20698) · [Clase 8](#cl-20699)
 
-### Clase 1 de 8: Leo la procedencia de cuatro documentos {#cl-20452}
+### Clase 1 de 8: Leo la procedencia de cuatro documentos {#cl-20692}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconocer autor, medio, fecha y tipo de texto por sus indicios. Pertenece al módulo «Citar fuentes y comentar cifras» de la unidad «S’informer et décider», donde se aprende a identificar el origen de un documento y comentar datos y porcentajes atribuyéndolos a su fuente.
@@ -303,9 +303,9 @@ Respuesta: Inès Caron; el señor Roux es el tema.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[Clase siguiente →](#cl-20453)
+[Clase siguiente →](#cl-20693)
 
-### Clase 2 de 8: Escucho los resultados de una encuesta escolar {#cl-20453}
+### Clase 2 de 8: Escucho los resultados de una encuesta escolar {#cl-20693}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: anotar porcentajes y asociarlos a cada respuesta. Pertenece al módulo «Citar fuentes y comentar cifras» de la unidad «S’informer et décider», donde se aprende a identificar el origen de un documento y comentar datos y porcentajes atribuyéndolos a su fuente.
@@ -554,9 +554,9 @@ Respuesta: 20 %.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20452) · [Clase siguiente →](#cl-20454)
+[← Clase anterior](#cl-20692) · [Clase siguiente →](#cl-20694)
 
-### Clase 3 de 8: Leo un informe sobre cómo se informan los jóvenes {#cl-20454}
+### Clase 3 de 8: Leo un informe sobre cómo se informan los jóvenes {#cl-20694}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: extraer los datos principales de unas 250 palabras y su fuente. Pertenece al módulo «Citar fuentes y comentar cifras» de la unidad «S’informer et décider», donde se aprende a identificar el origen de un documento y comentar datos y porcentajes atribuyéndolos a su fuente.
@@ -813,9 +813,9 @@ Respuesta: Selon l’Observatoire jeunesse de Beauval, un tiers des jeunes inter
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20453) · [Clase siguiente →](#cl-20455)
+[← Clase anterior](#cl-20693) · [Clase siguiente →](#cl-20695)
 
-### Clase 4 de 8: Escribo la ficha de referencia de un artículo {#cl-20455}
+### Clase 4 de 8: Escribo la ficha de referencia de un artículo {#cl-20695}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: indicar origen y tema usando la voz pasiva. Pertenece al módulo «Citar fuentes y comentar cifras» de la unidad «S’informer et décider», donde se aprende a identificar el origen de un documento y comentar datos y porcentajes atribuyéndolos a su fuente.
@@ -1064,9 +1064,9 @@ Respuesta: Les photos ont été prises en mai.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20454) · [Clase siguiente →](#cl-20456)
+[← Clase anterior](#cl-20694) · [Clase siguiente →](#cl-20696)
 
-### Clase 5 de 8: Comento un gráfico sobre el transporte {#cl-20456}
+### Clase 5 de 8: Comento un gráfico sobre el transporte {#cl-20696}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: presentar tres cifras atribuyéndolas a su fuente y destacar una. Pertenece al módulo «Citar fuentes y comentar cifras» de la unidad «S’informer et décider», donde se aprende a identificar el origen de un documento y comentar datos y porcentajes atribuyéndolos a su fuente.
@@ -1315,9 +1315,9 @@ Respuesta: De l’enquête du conseil des élèves, en avril, auprès de trois c
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20455) · [Clase siguiente →](#cl-20457)
+[← Clase anterior](#cl-20695) · [Clase siguiente →](#cl-20697)
 
-### Clase 6 de 8: Escucho de dónde sacó cada uno la noticia {#cl-20457}
+### Clase 6 de 8: Escucho de dónde sacó cada uno la noticia {#cl-20697}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir fuentes fiables de rumores. Pertenece al módulo «Citar fuentes y comentar cifras» de la unidad «S’informer et décider», donde se aprende a identificar el origen de un documento y comentar datos y porcentajes atribuyéndolos a su fuente.
@@ -1564,9 +1564,9 @@ Respuesta: No se puede rastrear la fuente.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20456) · [Clase siguiente →](#cl-20458)
+[← Clase anterior](#cl-20696) · [Clase siguiente →](#cl-20698)
 
-### Clase 7 de 8: Escribo un comentario a partir de una tabla {#cl-20458}
+### Clase 7 de 8: Escribo un comentario a partir de una tabla {#cl-20698}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar unas 90 palabras que digan qué indican y qué permiten concluir los datos. Pertenece al módulo «Citar fuentes y comentar cifras» de la unidad «S’informer et décider», donde se aprende a identificar el origen de un documento y comentar datos y porcentajes atribuyéndolos a su fuente.
@@ -1813,9 +1813,9 @@ Respuesta: No: la tabla no mide si les gusta trabajar.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20457) · [Clase siguiente →](#cl-20459)
+[← Clase anterior](#cl-20697) · [Clase siguiente →](#cl-20699)
 
-### Clase 8 de 8: Informo a mi grupo lo que dice una encuesta {#cl-20459}
+### Clase 8 de 8: Informo a mi grupo lo que dice una encuesta {#cl-20699}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: resumir resultados y responder de dónde provienen. Pertenece al módulo «Citar fuentes y comentar cifras» de la unidad «S’informer et décider», donde se aprende a identificar el origen de un documento y comentar datos y porcentajes atribuyéndolos a su fuente.
@@ -2064,7 +2064,7 @@ Respuesta: L’enquête ne le dit pas : elle montre où les jeunes cherchent.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20458) · [Primera clase del OA siguiente →](idi-fra-4m-oam-02.md#cl-20460)
+[← Clase anterior](#cl-20698) · [Primera clase del OA siguiente →](idi-fra-4m-oam-02.md#cl-20700)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

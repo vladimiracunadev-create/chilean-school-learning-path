@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20460) · [Clase 2](#cl-20461) · [Clase 3](#cl-20462) · [Clase 4](#cl-20463) · [Clase 5](#cl-20464) · [Clase 6](#cl-20465) · [Clase 7](#cl-20466) · [Clase 8](#cl-20467)
+**Clases de este OA:** [Clase 1](#cl-20700) · [Clase 2](#cl-20701) · [Clase 3](#cl-20702) · [Clase 4](#cl-20703) · [Clase 5](#cl-20704) · [Clase 6](#cl-20705) · [Clase 7](#cl-20706) · [Clase 8](#cl-20707)
 
-### Clase 1 de 8: Escucho mensajes de voz tras un examen {#cl-20460}
+### Clase 1 de 8: Escucho mensajes de voz tras un examen {#cl-20700}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer la emoción de cada persona por el tono y las palabras. Pertenece al módulo «Emociones y palabras de otros» de la unidad «S’informer et décider», donde se aprende a identificar y expresar emociones, y contar lo que otra persona dijo que sentía.
@@ -297,9 +297,9 @@ Respuesta: Desánimo o pérdida de esperanza.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-4m-oam-01.md#cl-20459) · [Clase siguiente →](#cl-20461)
+[← Última clase del OA anterior](idi-fra-4m-oam-01.md#cl-20699) · [Clase siguiente →](#cl-20701)
 
-### Clase 2 de 8: Leo el diario de una joven antes de mudarse {#cl-20461}
+### Clase 2 de 8: Leo el diario de una joven antes de mudarse {#cl-20701}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: seguir los cambios de ánimo en unas 250 palabras. Pertenece al módulo «Emociones y palabras de otros» de la unidad «S’informer et décider», donde se aprende a identificar y expresar emociones, y contar lo que otra persona dijo que sentía.
@@ -570,9 +570,9 @@ Respuesta: Probablemente tristeza; es una inferencia.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20460) · [Clase siguiente →](#cl-20462)
+[← Clase anterior](#cl-20700) · [Clase siguiente →](#cl-20702)
 
-### Clase 3 de 8: Escribo lo que me contaron mis amigos {#cl-20462}
+### Clase 3 de 8: Escribo lo que me contaron mis amigos {#cl-20702}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: transformar frases directas en discurso indirecto en pasado. Pertenece al módulo «Emociones y palabras de otros» de la unidad «S’informer et décider», donde se aprende a identificar y expresar emociones, y contar lo que otra persona dijo que sentía.
@@ -827,9 +827,9 @@ Respuesta: Mia m’a demandé si je venais.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20461) · [Clase siguiente →](#cl-20463)
+[← Clase anterior](#cl-20701) · [Clase siguiente →](#cl-20703)
 
-### Clase 4 de 8: Transmito un recado lleno de emoción {#cl-20463}
+### Clase 4 de 8: Transmito un recado lleno de emoción {#cl-20703}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: contar a un tercero qué dijo alguien y cómo se sentía. Pertenece al módulo «Emociones y palabras de otros» de la unidad «S’informer et décider», donde se aprende a identificar y expresar emociones, y contar lo que otra persona dijo que sentía.
@@ -1072,9 +1072,9 @@ Respuesta: Il avait l’air d’avoir peur.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20462) · [Clase siguiente →](#cl-20464)
+[← Clase anterior](#cl-20702) · [Clase siguiente →](#cl-20704)
 
-### Clase 5 de 8: Escucho a alguien que repite una conversación {#cl-20464}
+### Clase 5 de 8: Escucho a alguien que repite una conversación {#cl-20704}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: separar lo que se preguntó de lo que se respondió. Pertenece al módulo «Emociones y palabras de otros» de la unidad «S’informer et décider», donde se aprende a identificar y expresar emociones, y contar lo que otra persona dijo que sentía.
@@ -1323,9 +1323,9 @@ Respuesta: Respuesta.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20463) · [Clase siguiente →](#cl-20465)
+[← Clase anterior](#cl-20703) · [Clase siguiente →](#cl-20705)
 
-### Clase 6 de 8: Leo un cuento breve sobre una falsa alarma {#cl-20465}
+### Clase 6 de 8: Leo un cuento breve sobre una falsa alarma {#cl-20705}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar miedo, duda y alivio justificando con el texto. Pertenece al módulo «Emociones y palabras de otros» de la unidad «S’informer et décider», donde se aprende a identificar y expresar emociones, y contar lo que otra persona dijo que sentía.
@@ -1584,9 +1584,9 @@ Respuesta: Duda.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20464) · [Clase siguiente →](#cl-20466)
+[← Clase anterior](#cl-20704) · [Clase siguiente →](#cl-20706)
 
-### Clase 7 de 8: Escribo un correo para contar una decepción {#cl-20466}
+### Clase 7 de 8: Escribo un correo para contar una decepción {#cl-20706}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar unas 110 palabras con hechos, emoción y palabras ajenas. Pertenece al módulo «Emociones y palabras de otros» de la unidad «S’informer et décider», donde se aprende a identificar y expresar emociones, y contar lo que otra persona dijo que sentía.
@@ -1841,9 +1841,9 @@ Respuesta: Elle m’a dit que je pouvais postuler en mars.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20465) · [Clase siguiente →](#cl-20467)
+[← Clase anterior](#cl-20705) · [Clase siguiente →](#cl-20707)
 
-### Clase 8 de 8: Reacciono a lo que siente mi compañera {#cl-20467}
+### Clase 8 de 8: Reacciono a lo que siente mi compañera {#cl-20707}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar, mostrar interés y responder a preocupación o alegría. Pertenece al módulo «Emociones y palabras de otros» de la unidad «S’informer et décider», donde se aprende a identificar y expresar emociones, y contar lo que otra persona dijo que sentía.
@@ -2088,7 +2088,7 @@ Respuesta: Qu’est-ce qui te préoccupe ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20466) · [Primera clase del OA siguiente →](idi-fra-4m-oam-03.md#cl-20468)
+[← Clase anterior](#cl-20706) · [Primera clase del OA siguiente →](idi-fra-4m-oam-03.md#cl-20708)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

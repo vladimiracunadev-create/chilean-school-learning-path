@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20380) · [Clase 2](#cl-20381) · [Clase 3](#cl-20382) · [Clase 4](#cl-20383) · [Clase 5](#cl-20384) · [Clase 6](#cl-20385) · [Clase 7](#cl-20386) · [Clase 8](#cl-20387)
+**Clases de este OA:** [Clase 1](#cl-20500) · [Clase 2](#cl-20501) · [Clase 3](#cl-20502) · [Clase 4](#cl-20503) · [Clase 5](#cl-20504) · [Clase 6](#cl-20505) · [Clase 7](#cl-20506) · [Clase 8](#cl-20507)
 
-### Clase 1 de 8: Escucho opiniones sobre revisar la mochila de un hijo {#cl-20380}
+### Clase 1 de 8: Escucho opiniones sobre revisar la mochila de un hijo {#cl-20500}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: clasificar cada afirmación a favor del adolescente o de los padres. Pertenece al módulo «Argumentar, aceptar y rechazar» de la unidad «Réagir et argumenter», donde se aprende a reconocer y dar argumentos con causa, finalidad y consecuencia, y aceptar o rechazar.
@@ -297,9 +297,9 @@ Respuesta: No: acepta una excepción, no la regla.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-2m-oam-06.md#cl-20379) · [Clase siguiente →](#cl-20381)
+[← Última clase del OA anterior](idi-fra-2m-oam-06.md#cl-20499) · [Clase siguiente →](#cl-20501)
 
-### Clase 2 de 8: Leo el testimonio de un adolescente sobre su pieza {#cl-20381}
+### Clase 2 de 8: Leo el testimonio de un adolescente sobre su pieza {#cl-20501}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: localizar sus opiniones y las razones que las justifican. Pertenece al módulo «Argumentar, aceptar y rechazar» de la unidad «Réagir et argumenter», donde se aprende a reconocer y dar argumentos con causa, finalidad y consecuencia, y aceptar o rechazar.
@@ -540,9 +540,9 @@ Respuesta: No: es la opinión del padre.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20380) · [Clase siguiente →](#cl-20382)
+[← Clase anterior](#cl-20500) · [Clase siguiente →](#cl-20502)
 
-### Clase 3 de 8: Escribo razones con su conector {#cl-20382}
+### Clase 3 de 8: Escribo razones con su conector {#cl-20502}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: elegir el conector adecuado y reescribir oraciones. Pertenece al módulo «Argumentar, aceptar y rechazar» de la unidad «Réagir et argumenter», donde se aprende a reconocer y dar argumentos con causa, finalidad y consecuencia, y aceptar o rechazar.
@@ -781,9 +781,9 @@ Respuesta: Je suis fatigué, donc je dors.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20381) · [Clase siguiente →](#cl-20383)
+[← Clase anterior](#cl-20501) · [Clase siguiente →](#cl-20503)
 
-### Clase 4 de 8: Ordeno argumentos del más débil al más fuerte {#cl-20383}
+### Clase 4 de 8: Ordeno argumentos del más débil al más fuerte {#cl-20503}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: presentar una postura siguiendo una lista de argumentos. Pertenece al módulo «Argumentar, aceptar y rechazar» de la unidad «Réagir et argumenter», donde se aprende a reconocer y dar argumentos con causa, finalidad y consecuencia, y aceptar o rechazar.
@@ -1016,9 +1016,9 @@ Respuesta: C’est pourquoi je demande d’ouvrir la bibliothèque.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20382) · [Clase siguiente →](#cl-20384)
+[← Clase anterior](#cl-20502) · [Clase siguiente →](#cl-20504)
 
-### Clase 5 de 8: Leo invitaciones y respuestas con excusas {#cl-20384}
+### Clase 5 de 8: Leo invitaciones y respuestas con excusas {#cl-20504}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconocer quién acepta, quién rechaza y con qué motivo. Pertenece al módulo «Argumentar, aceptar y rechazar» de la unidad «Réagir et argumenter», donde se aprende a reconocer y dar argumentos con causa, finalidad y consecuencia, y aceptar o rechazar.
@@ -1253,9 +1253,9 @@ Respuesta: Aún no: depende del permiso.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20383) · [Clase siguiente →](#cl-20385)
+[← Clase anterior](#cl-20503) · [Clase siguiente →](#cl-20505)
 
-### Clase 6 de 8: Escucho por qué rechazan un plan {#cl-20385}
+### Clase 6 de 8: Escucho por qué rechazan un plan {#cl-20505}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar el motivo y el conector que lo introduce. Pertenece al módulo «Argumentar, aceptar y rechazar» de la unidad «Réagir et argumenter», donde se aprende a reconocer y dar argumentos con causa, finalidad y consecuencia, y aceptar o rechazar.
@@ -1496,9 +1496,9 @@ Respuesta: No tiene dinero.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20384) · [Clase siguiente →](#cl-20386)
+[← Clase anterior](#cl-20504) · [Clase siguiente →](#cl-20506)
 
-### Clase 7 de 8: Rechazo una propuesta sin ofender {#cl-20386}
+### Clase 7 de 8: Rechazo una propuesta sin ofender {#cl-20506}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: negarse con cortesía, justificar y ofrecer otra opción. Pertenece al módulo «Argumentar, aceptar y rechazar» de la unidad «Réagir et argumenter», donde se aprende a reconocer y dar argumentos con causa, finalidad y consecuencia, y aceptar o rechazar.
@@ -1734,9 +1734,9 @@ Respuesta: C’est gentil de m’inviter, mais je ne peux pas vous aider.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20385) · [Clase siguiente →](#cl-20387)
+[← Clase anterior](#cl-20505) · [Clase siguiente →](#cl-20507)
 
-### Clase 8 de 8: Negociamos los horarios en casa {#cl-20387}
+### Clase 8 de 8: Negociamos los horarios en casa {#cl-20507}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: aceptar y rechazar condiciones en un juego de roles. Pertenece al módulo «Argumentar, aceptar y rechazar» de la unidad «Réagir et argumenter», donde se aprende a reconocer y dar argumentos con causa, finalidad y consecuencia, y aceptar o rechazar.
@@ -1971,7 +1971,7 @@ Respuesta: Et si je rentrais à dix heures, parce que le film finit tard ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20386) · [Primera clase del OA siguiente →](idi-fra-2m-oam-08.md#cl-20388)
+[← Clase anterior](#cl-20506) · [Primera clase del OA siguiente →](idi-fra-2m-oam-08.md#cl-20508)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

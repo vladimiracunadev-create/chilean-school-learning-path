@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20548) · [Clase 2](#cl-20549) · [Clase 3](#cl-20550) · [Clase 4](#cl-20551) · [Clase 5](#cl-20552) · [Clase 6](#cl-20553) · [Clase 7](#cl-20554) · [Clase 8](#cl-20555)
+**Clases de este OA:** [Clase 1](#cl-20788) · [Clase 2](#cl-20789) · [Clase 3](#cl-20790) · [Clase 4](#cl-20791) · [Clase 5](#cl-20792) · [Clase 6](#cl-20793) · [Clase 7](#cl-20794) · [Clase 8](#cl-20795)
 
-### Clase 1 de 8: Escucho invitaciones formales y familiares {#cl-20548}
+### Clase 1 de 8: Escucho invitaciones formales y familiares {#cl-20788}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer el registro, el motivo y la respuesta. Pertenece al módulo «Invitar, comprometerse y advertir» de la unidad «Vers le DELF A4», donde se aprende a invitar y responder en registro formal y familiar, ofrecer y prometer, y advertir, autorizar o prohibir.
@@ -299,9 +299,9 @@ Respuesta: Je ne sais pas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-4m-oam-12.md#cl-20547) · [Clase siguiente →](#cl-20549)
+[← Última clase del OA anterior](idi-fra-4m-oam-12.md#cl-20787) · [Clase siguiente →](#cl-20789)
 
-### Clase 2 de 8: Leo una invitación a una graduación y sus respuestas {#cl-20549}
+### Clase 2 de 8: Leo una invitación a una graduación y sus respuestas {#cl-20789}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: localizar condiciones, plazos y excusas. Pertenece al módulo «Invitar, comprometerse y advertir» de la unidad «Vers le DELF A4», donde se aprende a invitar y responder en registro formal y familiar, ofrecer y prometer, y advertir, autorizar o prohibir.
@@ -554,9 +554,9 @@ Respuesta: Estará de viaje.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20548) · [Clase siguiente →](#cl-20550)
+[← Clase anterior](#cl-20788) · [Clase siguiente →](#cl-20790)
 
-### Clase 3 de 8: Escribo una invitación y la respondo {#cl-20550}
+### Clase 3 de 8: Escribo una invitación y la respondo {#cl-20790}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar invitación formal y una negativa cortés. Pertenece al módulo «Invitar, comprometerse y advertir» de la unidad «Vers le DELF A4», donde se aprende a invitar y responder en registro formal y familiar, ofrecer y prometer, y advertir, autorizar o prohibir.
@@ -810,9 +810,9 @@ Chers élèves, je vous remercie de votre invitation. Malheureusement, je ne pou
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20549) · [Clase siguiente →](#cl-20551)
+[← Clase anterior](#cl-20789) · [Clase siguiente →](#cl-20791)
 
-### Clase 4 de 8: Escribo advertencias contra engaños en internet {#cl-20551}
+### Clase 4 de 8: Escribo advertencias contra engaños en internet {#cl-20791}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: aconsejar y prevenir con imperativo y condicional. Pertenece al módulo «Invitar, comprometerse y advertir» de la unidad «Vers le DELF A4», donde se aprende a invitar y responder en registro formal y familiar, ofrecer y prometer, y advertir, autorizar o prohibir.
@@ -1059,9 +1059,9 @@ Respuesta: Tu devrais changer ton mot de passe.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20550) · [Clase siguiente →](#cl-20552)
+[← Clase anterior](#cl-20790) · [Clase siguiente →](#cl-20792)
 
-### Clase 5 de 8: Invito y ofrezco ayuda por teléfono {#cl-20552}
+### Clase 5 de 8: Invito y ofrezco ayuda por teléfono {#cl-20792}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: proponer, prometer y acordar detalles. Pertenece al módulo «Invitar, comprometerse y advertir» de la unidad «Vers le DELF A4», donde se aprende a invitar y responder en registro formal y familiar, ofrecer y prometer, y advertir, autorizar o prohibir.
@@ -1306,9 +1306,9 @@ Respuesta: J’apporterai les boissons, promis.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20551) · [Clase siguiente →](#cl-20553)
+[← Clase anterior](#cl-20791) · [Clase siguiente →](#cl-20793)
 
-### Clase 6 de 8: Escucho el reglamento de un lugar de práctica {#cl-20553}
+### Clase 6 de 8: Escucho el reglamento de un lugar de práctica {#cl-20793}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: separar lo autorizado de lo impedido. Pertenece al módulo «Invitar, comprometerse y advertir» de la unidad «Vers le DELF A4», donde se aprende a invitar y responder en registro formal y familiar, ofrecer y prometer, y advertir, autorizar o prohibir.
@@ -1557,9 +1557,9 @@ Respuesta: No: solo con autorización.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20552) · [Clase siguiente →](#cl-20554)
+[← Clase anterior](#cl-20792) · [Clase siguiente →](#cl-20794)
 
-### Clase 7 de 8: Escribo un correo para dar consejos a un practicante {#cl-20554}
+### Clase 7 de 8: Escribo un correo para dar consejos a un practicante {#cl-20794}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: aconsejar y advertir en unas 120 palabras con tono adecuado. Pertenece al módulo «Invitar, comprometerse y advertir» de la unidad «Vers le DELF A4», donde se aprende a invitar y responder en registro formal y familiar, ofrecer y prometer, y advertir, autorizar o prohibir.
@@ -1802,9 +1802,9 @@ Respuesta: Tu devrais demander l’horaire.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20553) · [Clase siguiente →](#cl-20555)
+[← Clase anterior](#cl-20793) · [Clase siguiente →](#cl-20795)
 
-### Clase 8 de 8: Leo un foro sobre ofertas demasiado buenas {#cl-20555}
+### Clase 8 de 8: Leo un foro sobre ofertas demasiado buenas {#cl-20795}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: inferir qué mensajes advierten y cuáles intentan convencer. Pertenece al módulo «Invitar, comprometerse y advertir» de la unidad «Vers le DELF A4», donde se aprende a invitar y responder en registro formal y familiar, ofrecer y prometer, y advertir, autorizar o prohibir.
@@ -2049,7 +2049,7 @@ Respuesta: La invitación a verificar antes de comprometerse.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20554) · [Primera clase del OA siguiente →](idi-fra-4m-oam-14.md#cl-20556)
+[← Clase anterior](#cl-20794) · [Primera clase del OA siguiente →](idi-fra-4m-oam-14.md#cl-20796)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.
