@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,20 +66,20 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**1 Samuel 3:1-10**
+**1 Samuel 3,1-10**
 
-> <sup>1</sup> Y EL joven Samuel ministraba á Jehová delante de Eli: y la palabra de Jehová era de estima en aquellos días; no había visión manifiesta.  
-> <sup>2</sup> Y aconteció un día, que estando Eli acostado en su aposento, cuando sus ojos comenzaban á oscurecerse, que no podía ver,  
-> <sup>3</sup> Samuel estaba durmiendo en el templo de Jehová, donde el arca de Dios estaba: y antes que la lámpara de Dios fuese apagada,  
-> <sup>4</sup> Jehová llamó á Samuel; y él respondió: Heme aquí.  
-> <sup>5</sup> Y corriendo luego á Eli, dijo: Heme aquí; ¿para qué me llamaste? Y Eli le dijo: Yo no he llamado; vuélvete á acostar. Y él se volvió, y acostóse.  
-> <sup>6</sup> Y Jehová volvió á llamar otra vez á Samuel. Y levantándose Samuel vino á Eli, y dijo: Heme aquí; ¿para qué me has llamado? Y él dijo: Hijo mío, yo no he llamado; vuelve, y acuéstate.  
-> <sup>7</sup> Y Samuel no había conocido aún á Jehová, ni la palabra de Jehová le había sido revelada.  
-> <sup>8</sup> Jehová pues llamó la tercera vez á Samuel. Y él levantándose vino á Eli, y dijo: Heme aquí; ¿para qué me has llamado? Entonces entendió Eli que Jehová llamaba al joven.  
-> <sup>9</sup> Y dijo Eli á Samuel: Ve, y acuéstate: y si te llamare, dirás: Habla, Jehová, que tu siervo oye. Así se fué Samuel, y acostóse en su lugar.  
-> <sup>10</sup> Y vino Jehová, y paróse, y llamó como las otras veces: ¡Samuel, Samuel! Entonces Samuel dijo: Habla, que tu siervo oye.  
+> <sup>1</sup> Entre tanto el jóven Samuel proseguia sirviendo al Señor bajo la direccion de Helí; y la palabra del Señor ó revelacion era rara, y por consiguiente de mucha estima: no era comun en aquellos dias la profecía.  
+> <sup>2</sup> Sucedió pues un dia que estando Helí, cuyos ojos habian perdido ya la facultad de ver, acostado en su aposento,  
+> <sup>3</sup> Y Samuel durmiendo junto á él en el templo del Señor donde estaba el Arca de Dios; hé aquí que el Señor, antes que fuese apagada la lámpara de Dios, ó candelero de oro,  
+> <sup>4</sup> Llamó á Samuel; y respondiendo éste: Aquí estoy;  
+> <sup>5</sup> Corrió al punto á Helí, y díjole: Héme aquí, pues que me has llamado. Helí le dijo: No te he llamado, vuélvete á dormir. Fuése Samuel, y acostóse de nuevo.  
+> <sup>6</sup> Volvió el Señor por segunda vez á llamar á Samuel, y levantándose éste fué á Helí, y le dijo: Héme aquí, ya que me has llamado. Helí le respondió: Hijo mio, yo no te he llamado: vuélvete á dormir.  
+> <sup>7</sup> Y es que Samuel no conocia todavía la voz del Señor; pues hasta entonces no le habia sido revelada la palabra del Señor.  
+> <sup>8</sup> Repitió el Señor y llamó por tercera vez á Samuel; el cual levantándose volvió á Helí,  
+> <sup>9</sup> Diciendo: Héme aquí, pues que me has llamado. Con esto reconoció Helí que era el Señor quien llamaba al jóven; y dijo á Samuel: Vete á dormir; y si te llamare otra vez, responderás: Hablad, oh Señor, que vuestro siervo os escucha. Volvióse pues Samuel á su aposento, y se puso otra vez á dormir.  
+> <sup>10</sup> Vino entonces el Señor, y llegándose á Samuel, le llamó como las otras veces: Samuel, Samuel. A lo que respondió Samuel: Hablad, Señor, que vuestro siervo os escucha.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -288,29 +288,29 @@ Respuesta: No: Elí ayuda a reconocer la llamada, pero la respuesta es de Samuel
 
 **El pasaje de esta clase**
 
-**Éxodo 3:10-12**
+**Éxodo 3,10-12**
 
-> <sup>10</sup> Ven por tanto ahora, y enviarte he á Faraón, para que saques á mi pueblo, los hijos de Israel, de Egipto.  
-> <sup>11</sup> Entonces Moisés respondió á Dios: ¿Quién soy yo, para que vaya á Faraón, y saque de Egipto á los hijos de Israel?  
-> <sup>12</sup> Y él le respondió: Ve, porque yo seré contigo; y esto te será por señal de que yo te he enviado: luego que hubieres sacado este pueblo de Egipto, serviréis á Dios sobre este monte.  
+> <sup>10</sup> Pero ven tú, que te quiero enviar á Pharaon, para que saques de Egypto al pueblo mio, los hijos de Israél.  
+> <sup>11</sup> ¿Quién soy yo, respondió Moysés á Dios, para ir á Pharaon, y sacar de Egypto á los hijos de Israél?  
+> <sup>12</sup> Díjole Dios: Yo estaré contigo; y la señal que tendrás de haberte yo enviado, será esta: Cuando habrás sacado á mi pueblo de Egiypto, ofrecerás un sacrificio á Dios sobre este monte.  
 
-**Jeremías 1:4-8**
+**Jeremías 1,4-8**
 
-> <sup>4</sup> Fué pues palabra de Jehová á mí, diciendo:  
-> <sup>5</sup> Antes que te formase en el vientre te conocí, y antes que salieses de la matriz te santifiqué, te dí por profeta á las gentes.  
-> <sup>6</sup> Y yo dije: ¡Ah! ¡ah! ¡Señor Jehová! He aquí, no sé hablar, porque soy niño.  
-> <sup>7</sup> Y díjome Jehová: No digas, soy niño; porque á todo lo que te enviaré irás tú, y dirás todo lo que te mandaré.  
-> <sup>8</sup> No temas delante de ellos, porque contigo soy para librarte, dice Jehová.  
+> <sup>4</sup> Y el Señor me habló, diciendo:  
+> <sup>5</sup> Antes que yo te formara en el seno materno te conocí; y antes que tú nacieras te santifiqué ó segregué, y te destiné para Profeta entre las naciones.  
+> <sup>6</sup> A lo que dije yo: ¡Ah! ¡ah! ¡Señor Dios! ¡Ah! bien veis vos que yo casi no sé hablar, porque soy todavía un jovencito.  
+> <sup>7</sup> Y me replicó el Señor: No digas, soy un jovencito: porque con mi auxilio tú ejecutarás todas las cosas para las cuales te comisione, y todo cuanto yo te encomiende que digas, lo dirás.  
+> <sup>8</sup> No temas la presencia de aquellos á quienes te enviaré: porque contigo estoy yo para sacarte de cualquier embarazo, dice el Señor.  
 
-**Marcos 1:16-20**
+**Marcos 1,16-20**
 
-> <sup>16</sup> Y pasando junto á la mar de Galilea, vió á Simón, y á Andrés su hermano, que echaban la red en la mar; porque eran pescadores.  
-> <sup>17</sup> Y les dijo Jesús: Venid en pos de mí, y haré que seáis pescadores de hombres.  
-> <sup>18</sup> Y luego, dejadas sus redes, le siguieron.  
-> <sup>19</sup> Y pasando de allí un poco más adelante, vió á Jacobo, hijo de Zebedeo, y á Juan su hermano, también ellos en el navío, que aderezaban las redes.  
-> <sup>20</sup> Y luego los llamó: y dejando á su padre Zebedeo en el barco con los jornaleros, fueron en pos de él.  
+> <sup>16</sup> En esto, pasando por la ribera del mar de Galiléa, vió á Simon y á su hermano Andrés, echando las redes al mar, (pues eran pescadores)  
+> <sup>17</sup> Y díjoles Jesus: Seguidme, y yo haré que vengais á ser pescadores de hombres.  
+> <sup>18</sup> Y ellos prontamente abandonadas las redes, le siguieron.  
+> <sup>19</sup> Habiendo pasado un poco mas adelante, vió á Santiago hijo de Zebedéo, y á Juan su hermano, ambos asimismo en la barca componiendo las redes.  
+> <sup>20</sup> Llamólos luego; y ellos dejando á su padre Zebedéo en la barca con los jornaleros, se fueron en pos de él.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -725,14 +725,14 @@ Respuesta: Columnas paralelas que muestren diferencias reales sin declarar mejor
 
 **El pasaje de esta clase**
 
-**Mateo 5:13-16**
+**Mateo 5,13-16**
 
-> <sup>13</sup> Vosotros sois la sal de la tierra: y si la sal se desvaneciere ¿con qué será salada? no vale más para nada, sino para ser echada fuera y hollada de los hombres.  
-> <sup>14</sup> Vosotros sois la luz del mundo: una ciudad asentada sobre un monte no se puede esconder.  
-> <sup>15</sup> Ni se enciende una lámpara y se pone debajo de un almud, mas sobre el candelero, y alumbra á todos los que están en casa.  
-> <sup>16</sup> Así alumbre vuestra luz delante de los hombres, para que vean vuestras obras buenas, y glorifiquen á vuestro Padre que está en los cielos.  
+> <sup>13</sup> Vosotros sois la sal de la tierra. Y si la sal se hace insípida, ¿con qué se le volverá el sabor? para nada sirve ya, sino para ser arrojada y pisada de las gentes.  
+> <sup>14</sup> Vosotros sois la luz del mundo. No se puede encubrir una ciudad edificada sobre un monte:  
+> <sup>15</sup> Ni se enciende la luz para ponerla debajo de un celemin, sino sobre un candelero, á fin de que alumbre á todos los de la casa.  
+> <sup>16</sup> Brille así vuestra luz ante los hombres, de manera que vean vuestras buenas obras, y glorifiquen á vuestro Padre que está en los cielos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -942,15 +942,15 @@ Respuesta: No: favorece un interés particular y deja fuera a quienes también u
 
 **El pasaje de esta clase**
 
-**Romanos 12:4-8**
+**Romanos 12,4-8**
 
-> <sup>4</sup> Porque de la manera que en un cuerpo tenemos muchos miembros, empero todos los miembros no tienen la misma operación;  
-> <sup>5</sup> Así muchos somos un cuerpo en Cristo, mas todos miembros los unos de los otros.  
-> <sup>6</sup> De manera que, teniendo diferentes dones según la gracia que nos es dada, si el de profecía, úsese conforme á la medida de la fe;  
-> <sup>7</sup> O si ministerio, en servir; ó el que enseña, en doctrina;  
-> <sup>8</sup> El que exhorta, en exhortar; el que reparte, hágalo en simplicidad; el que preside, con solicitud; el que hace misericordia, con alegría.  
+> <sup>4</sup> Porque así como en un solo cuerpo tenemos muchos miembros, mas no todos los miembros tienen un mismo oficio:  
+> <sup>5</sup> Así nosotros aunque seamos muchos, formamos en Christo un solo cuerpo, siendo todos recíprocamente miembros los unos de los otros.  
+> <sup>6</sup> Tenemos por tanto dones diferentes, segun la gracia que nos es concedida; por lo cual el que ha recibido el don de profecía, úsele siempre segun la regla de la fe,  
+> <sup>7</sup> El que ha sido llamado al ministerio de la Iglesia, dedíquese á su ministerio, el que ha recibido el don de enseñar, aplíquese á enseñar,  
+> <sup>8</sup> El que ha recibido el don de exhortar, exhorte, el que reparte limosna, déla con sencillez, el que preside ó gobierna, sea con vigilancia, el que hace obras de misericordia, hágalas con apacibilidad y alegría.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1160,11 +1160,11 @@ Respuesta: Muestra que tareas diferentes pueden complementarse sin que una sola 
 
 **El pasaje de esta clase**
 
-**1 Samuel 3:10**
+**1 Samuel 3,10**
 
-> <sup>10</sup> Y vino Jehová, y paróse, y llamó como las otras veces: ¡Samuel, Samuel! Entonces Samuel dijo: Habla, que tu siervo oye.  
+> <sup>10</sup> Vino entonces el Señor, y llegándose á Samuel, le llamó como las otras veces: Samuel, Samuel. A lo que respondió Samuel: Hablad, Señor, que vuestro siervo os escucha.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

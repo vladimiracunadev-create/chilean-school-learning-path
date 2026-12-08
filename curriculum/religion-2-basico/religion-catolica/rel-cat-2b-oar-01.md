@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,20 +68,20 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **Salmo 24**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 23. Se muestra el salmo completo.*
 
-> <sup>1</sup> Salmo de David. DE Jehová es la tierra y su plenitud; el mundo, y los que en él habitan.  
-> <sup>2</sup> Porque él la fundó sobre los mares, y afirmóla sobre los ríos.  
-> <sup>3</sup> ¿Quién subirá al monte de Jehová? ¿y quién estará en el lugar de su santidad?  
-> <sup>4</sup> El limpio de manos, y puro de corazón: el que no ha elevado su alma á la vanidad, ni jurado con engaño.  
-> <sup>5</sup> El recibirá bendición de Jehová, y justicia del Dios de salud.  
-> <sup>6</sup> Tal es la generación de los que le buscan, de los que buscan tu rostro, oh Dios de Jacob. (Selah.)  
-> <sup>7</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
-> <sup>8</sup> ¿Quién es este Rey de gloria? Jehová el fuerte y valiente, Jehová el poderoso en batalla.  
-> <sup>9</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
-> <sup>10</sup> ¿Quién es este Rey de gloria? Jehová de los ejércitos, él es el Rey de la gloria. (Selah.)  
+> <sup>1</sup> Para el primer dia de la semana: Salmo de David. Del Señor es la tierra, y cuanto ella contiene: el mundo, y todos sus habitadores:  
+> <sup>2</sup> Porque él la estableció superior á los mares, y la colocó mas alta que los rios.  
+> <sup>3</sup> ¿Quién subirá al monte del Señor? ¿Ó quién podrá estar en su Santuario?  
+> <sup>4</sup> El que tiene puras las manos y limpio el corazon; el que no ha recibido en vano su alma, ni hecho juramentos engañosos á su prójimo.  
+> <sup>5</sup> Este es el que obtendrá la bendicion del Señor, y la misericordia de Dios su Salvador.  
+> <sup>6</sup> Tal es el linaje de los que le buscan, de los que anhelan por ver el rostro del Dios de Jacob.  
+> <sup>7</sup> Levantad, oh príncipes, vuestras puertas, y elevaos vosotras, oh puertas de la eternidad; y entrará el Rey de la gloria.  
+> <sup>8</sup> ¿Quién es ese Rey de la gloria? Es el Señor fuerte y poderoso: el Señor poderoso en las batallas.  
+> <sup>9</sup> Levantad, oh príncipes, vuestras puertas, y elevaos vosotras, oh puertas de la eternidad; y entrará el Rey de la gloria.  
+> <sup>10</sup> ¿Quién es ese Rey de la gloria? El Señor de los ejércitos, ese es el Rey de la gloria.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -288,17 +288,17 @@ Respuesta: Porque la basura afecta a los animales
 
 **El pasaje de esta clase**
 
-**Levítico 25:1-7**
+**Levítico 25,1-7**
 
-> <sup>1</sup> Y JEHOVÁ habló á Moisés en el monte de Sinaí, diciendo:  
-> <sup>2</sup> Habla á los hijos de Israel, y diles: Cuando hubiereis entrado en la tierra que yo os doy, la tierra hará sábado á Jehová.  
-> <sup>3</sup> Seis años sembrarás tu tierra, y seis años podarás tu viña, y cogerás sus frutos;  
-> <sup>4</sup> Y el séptimo año la tierra tendrá sábado de holganza, sábado á Jehová: no sembrarás tu tierra, ni podarás tu viña.  
-> <sup>5</sup> Lo que de suyo se naciere en tu tierra segada, no lo segarás; y las uvas de tu viñedo no vendimiarás: año de holganza será á la tierra.  
-> <sup>6</sup> Mas el sábado de la tierra os será para comer á ti, y á tu siervo, y á tu sierva, y á tu criado, y á tu extranjero que morare contigo:  
-> <sup>7</sup> Y á tu animal, y á la bestia que hubiere en tu tierra, será todo el fruto de ella para comer.  
+> <sup>1</sup> Y habló el Señor á Moysés en el monte Sinaí, diciendo:  
+> <sup>2</sup> Habla á los hijos de Israél, y díles: Entrado que hayais en la tierra que yo os daré, dejadla descansar un año de siete en siete, á honra del Señor.  
+> <sup>3</sup> Seis años sembrarás tu campo, y seis años podarás tu viña, y cogerás sus frutos.  
+> <sup>4</sup> Pero el año séptimo será para la tierra sábado en honor del descanso del Señor; ni sembrarás el campo, ni podarás la viña.  
+> <sup>5</sup> No has de segar aquello que de suyo produjere la tierra: ni has de recoger de los sarmientos las uvas de que ofrecias tus primicias, como quien vendimia: porque es año de huelga para la tierra:  
+> <sup>6</sup> Sino que las comereis tú y tu esclavo, tu esclava y tu jornalero, y los extranjeros que moran contigo:  
+> <sup>7</sup> Y todo lo que produzca la tierra, servirá tambien para pasto de tus bestias y ganados.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -507,20 +507,20 @@ Respuesta: Cualquiera de los años 1 al 6
 
 **Salmo 24**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 23. Se muestra el salmo completo.*
 
-> <sup>1</sup> Salmo de David. DE Jehová es la tierra y su plenitud; el mundo, y los que en él habitan.  
-> <sup>2</sup> Porque él la fundó sobre los mares, y afirmóla sobre los ríos.  
-> <sup>3</sup> ¿Quién subirá al monte de Jehová? ¿y quién estará en el lugar de su santidad?  
-> <sup>4</sup> El limpio de manos, y puro de corazón: el que no ha elevado su alma á la vanidad, ni jurado con engaño.  
-> <sup>5</sup> El recibirá bendición de Jehová, y justicia del Dios de salud.  
-> <sup>6</sup> Tal es la generación de los que le buscan, de los que buscan tu rostro, oh Dios de Jacob. (Selah.)  
-> <sup>7</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
-> <sup>8</sup> ¿Quién es este Rey de gloria? Jehová el fuerte y valiente, Jehová el poderoso en batalla.  
-> <sup>9</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
-> <sup>10</sup> ¿Quién es este Rey de gloria? Jehová de los ejércitos, él es el Rey de la gloria. (Selah.)  
+> <sup>1</sup> Para el primer dia de la semana: Salmo de David. Del Señor es la tierra, y cuanto ella contiene: el mundo, y todos sus habitadores:  
+> <sup>2</sup> Porque él la estableció superior á los mares, y la colocó mas alta que los rios.  
+> <sup>3</sup> ¿Quién subirá al monte del Señor? ¿Ó quién podrá estar en su Santuario?  
+> <sup>4</sup> El que tiene puras las manos y limpio el corazon; el que no ha recibido en vano su alma, ni hecho juramentos engañosos á su prójimo.  
+> <sup>5</sup> Este es el que obtendrá la bendicion del Señor, y la misericordia de Dios su Salvador.  
+> <sup>6</sup> Tal es el linaje de los que le buscan, de los que anhelan por ver el rostro del Dios de Jacob.  
+> <sup>7</sup> Levantad, oh príncipes, vuestras puertas, y elevaos vosotras, oh puertas de la eternidad; y entrará el Rey de la gloria.  
+> <sup>8</sup> ¿Quién es ese Rey de la gloria? Es el Señor fuerte y poderoso: el Señor poderoso en las batallas.  
+> <sup>9</sup> Levantad, oh príncipes, vuestras puertas, y elevaos vosotras, oh puertas de la eternidad; y entrará el Rey de la gloria.  
+> <sup>10</sup> ¿Quién es ese Rey de la gloria? El Señor de los ejércitos, ese es el Rey de la gloria.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -727,23 +727,23 @@ Respuesta: Seca el agua y riega con más cuidado
 
 **El pasaje de esta clase**
 
-**Juan 6:1-13**
+**Juan 6,1-13**
 
-> <sup>1</sup> PASADAS estas cosas, fuése Jesús de la otra parte de la mar de Galilea, que es de Tiberias.  
-> <sup>2</sup> Y seguíale grande multitud, porque veían sus señales que hacía en los enfermos.  
-> <sup>3</sup> Y subió Jesús á un monte, y se sentó allí con sus discípulos.  
-> <sup>4</sup> Y estaba cerca la Pascua, la fiesta de los Judíos.  
-> <sup>5</sup> Y como alzó Jesús los ojos, y vió que había venido á él grande multitud, dice á Felipe: ¿De dónde compraremos pan para que coman éstos?  
-> <sup>6</sup> Mas esto decía para probarle; porque él sabía lo que había de hacer.  
-> <sup>7</sup> Respondióle Felipe: Doscientos denarios de pan no les bastarán, para que cada uno de ellos tome un poco.  
-> <sup>8</sup> Dícele uno de sus discípulos, Andrés, hermano de Simón Pedro:  
-> <sup>9</sup> Un muchacho está aquí que tiene cinco panes de cebada y dos pececillos; ¿mas qué es esto entre tantos?  
-> <sup>10</sup> Entonces Jesús dijo: Haced recostar la gente. Y había mucha hierba en aquel lugar: y recostáronse como número de cinco mil varones.  
-> <sup>11</sup> Y tomó Jesús aquellos panes, y habiendo dado gracias, repartió á los discípulos, y los discípulos á los que estaban recostados: asimismo de los peces, cuanto querían.  
-> <sup>12</sup> Y como fueron saciados, dijo á sus discípulos: Recoged los pedazos que han quedado, porque no se pierda nada.  
-> <sup>13</sup> Cogieron pues, é hinchieron doce cestas de pedazos de los cinco panes de cebada, que sobraron á los que habían comido.  
+> <sup>1</sup> Despues de esto pasó Jesus al otro lado del mar de Galiléa, que es el lago de Tiberiades:  
+> <sup>2</sup> Y como le siguiese una gran muchedumbre de gentes, porque veian los milagros que hacia con los enfermos;  
+> <sup>3</sup> Subióse á un monte: y sentóse allí con sus discípulos.  
+> <sup>4</sup> Acercábase ya la Pascua, que es la gran fiesta de los Judíos.  
+> <sup>5</sup> Habiendo pues Jesus levantado los ojos, y viendo venir hácia sí un grandísimo gentío, dijo á Phelipe: ¿Dónde compraremos panes para dar de comer á toda esa gente?  
+> <sup>6</sup> Mas esto lo decia para probarle: pues bien sabia él mismo lo que habia de hacer.  
+> <sup>7</sup> Respondióle Phelipe: Doscientos denarios de pan no bastan para que cada uno de ellos tome un bocado.  
+> <sup>8</sup> Dícele uno de sus discípulos, Andrés hermano de Simon Pedro:  
+> <sup>9</sup> Aquí está un muchacho, que tiene cinco panes de cebada, y dos peces: mas ¿qué es esto para tanta gente?  
+> <sup>10</sup> Pero Jesus dijo: Haced sentar á esas gentes. El sitio estaba cubierto de yerba. Sentáronse pues al pié de cinco mil hombres.  
+> <sup>11</sup> Jesus entonces tomó los panes: y despues de haber dado gracias á su eterno Padre, repartiólos por medio de sus discípulos entre los que estaban sentados: y lo mismo hizo con los peces, dando á todos cuanto querian.  
+> <sup>12</sup> Despues que quedaron saciados, dijo á sus discípulos: Recoged los pedazos que han sobrado, para que no se pierdan.  
+> <sup>13</sup> Hiciéronlo así, y llenaron doce cestos de los pedazos que habian sobrado de los cinco panes de cebada, despues que todos hubieron comido.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -953,24 +953,24 @@ Respuesta: Recoger lo sobrante para aprovecharlo
 
 **Salmo 148**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*Se muestra el salmo completo.*
 
-> <sup>1</sup> Aleluya. ALABAD á Jehová desde los cielos: alabadle en las alturas.  
-> <sup>2</sup> Alabadle, vosotros todos sus ángeles: alabadle, vosotros todos sus ejércitos.  
-> <sup>3</sup> Alabadle, sol y luna: alabadle, vosotras todas, lucientes estrellas.  
-> <sup>4</sup> Alabadle, cielos de los cielos, y las aguas que están sobre los cielos.  
-> <sup>5</sup> Alaben el nombre de Jehová; porque él mandó, y fueron criadas.  
-> <sup>6</sup> Y las hizo ser para siempre por los siglos; púso les ley que no será quebrantada.  
-> <sup>7</sup> Alabad á Jehová, de la tierra los dragones y todos los abismos;  
-> <sup>8</sup> El fuego y el granizo, la nieve y el vapor, el viento de tempestad que ejecuta su palabra;  
-> <sup>9</sup> Los montes y todos los collados; el árbol de fruto, y todos los cedros;  
-> <sup>10</sup> La bestia y todo animal; reptiles y volátiles;  
-> <sup>11</sup> Los reyes de la tierra y todos los pueblos; los príncipes y todos los jueces de la tierra;  
-> <sup>12</sup> Los mancebos y también las doncellas; los viejos y los niños,  
-> <sup>13</sup> Alaben el nombre de Jehová, porque sólo su nombre es elevado; su gloria es sobre tierra y cielos.  
-> <sup>14</sup> El ensalzó el cuerno de su pueblo; aláben le todos sus santos, los hijos de Israel, el pueblo á él cercano. Aleluya.  
+> <sup>1</sup> Aleluya. Alabad al Señor vosotros que estais en los cielos; alabadle los que estais en las alturas.  
+> <sup>2</sup> Alabadle todos vosotros, ángeles suyos; alabadle vosotras todas, milicias suyas.  
+> <sup>3</sup> Alabadle, oh sol y luna: alabadle todas vosotras, lucientes estrellas.  
+> <sup>4</sup> Alábale tú, oh cielo empíreo, y alaben el Nombre del Señor todas las aguas que están sobre el firmamento.  
+> <sup>5</sup> Porque el Señor habló, y con solo quererlo, quedaron hechas las cosas: él mandó que existiesen, y quedaron criadas.  
+> <sup>6</sup> Estableciólas para que subsistiesen eternamente y por todos los siglos: fijóles un órden que observarán siempre.  
+> <sup>7</sup> Alabad al Señor vosotras criaturas de la tierra; mónstruos del mar, y vosotros todos, oh abismos.  
+> <sup>8</sup> Fuego, granizo, nieve, hielo, vientos procelosos, vosotros que ejecutais sus órdenes:  
+> <sup>9</sup> Montes y collados todos, plantas fructíferas, y todos vosotros, oh cedros:  
+> <sup>10</sup> Bestias todas silvestres y domésticas, reptiles y volátiles;  
+> <sup>11</sup> Reyes de la tierra y pueblos todos; príncipes y jueces todos de la tierra:  
+> <sup>12</sup> Los jóvenes y las vírgenes, los ancianos y los niños, todas las criaturas canten alabanzas al Nombre del Señor;  
+> <sup>13</sup> Porque solo el Nombre del Señor, y no otro, es digno de ser ensalzado.  
+> <sup>14</sup> Su gloria resplandece sobre cielos y tierra; y él es el que ha exaltado el poder de su pueblo.—Himnos le canten todos sus santos, los hijos de Israél, el pueblo peculiar suyo. Aleluya.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1177,31 +1177,31 @@ Respuesta: La tarea de reciclar
 
 **El pasaje de esta clase**
 
-**Levítico 25:3-4**
+**Levítico 25,3-4**
 
-> <sup>3</sup> Seis años sembrarás tu tierra, y seis años podarás tu viña, y cogerás sus frutos;  
-> <sup>4</sup> Y el séptimo año la tierra tendrá sábado de holganza, sábado á Jehová: no sembrarás tu tierra, ni podarás tu viña.  
+> <sup>3</sup> Seis años sembrarás tu campo, y seis años podarás tu viña, y cogerás sus frutos.  
+> <sup>4</sup> Pero el año séptimo será para la tierra sábado en honor del descanso del Señor; ni sembrarás el campo, ni podarás la viña.  
 
-**Juan 6:12**
+**Juan 6,12**
 
-> <sup>12</sup> Y como fueron saciados, dijo á sus discípulos: Recoged los pedazos que han quedado, porque no se pierda nada.  
+> <sup>12</sup> Despues que quedaron saciados, dijo á sus discípulos: Recoged los pedazos que han sobrado, para que no se pierdan.  
 
 **Salmo 24**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 23. Se muestra el salmo completo.*
 
-> <sup>1</sup> Salmo de David. DE Jehová es la tierra y su plenitud; el mundo, y los que en él habitan.  
-> <sup>2</sup> Porque él la fundó sobre los mares, y afirmóla sobre los ríos.  
-> <sup>3</sup> ¿Quién subirá al monte de Jehová? ¿y quién estará en el lugar de su santidad?  
-> <sup>4</sup> El limpio de manos, y puro de corazón: el que no ha elevado su alma á la vanidad, ni jurado con engaño.  
-> <sup>5</sup> El recibirá bendición de Jehová, y justicia del Dios de salud.  
-> <sup>6</sup> Tal es la generación de los que le buscan, de los que buscan tu rostro, oh Dios de Jacob. (Selah.)  
-> <sup>7</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
-> <sup>8</sup> ¿Quién es este Rey de gloria? Jehová el fuerte y valiente, Jehová el poderoso en batalla.  
-> <sup>9</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
-> <sup>10</sup> ¿Quién es este Rey de gloria? Jehová de los ejércitos, él es el Rey de la gloria. (Selah.)  
+> <sup>1</sup> Para el primer dia de la semana: Salmo de David. Del Señor es la tierra, y cuanto ella contiene: el mundo, y todos sus habitadores:  
+> <sup>2</sup> Porque él la estableció superior á los mares, y la colocó mas alta que los rios.  
+> <sup>3</sup> ¿Quién subirá al monte del Señor? ¿Ó quién podrá estar en su Santuario?  
+> <sup>4</sup> El que tiene puras las manos y limpio el corazon; el que no ha recibido en vano su alma, ni hecho juramentos engañosos á su prójimo.  
+> <sup>5</sup> Este es el que obtendrá la bendicion del Señor, y la misericordia de Dios su Salvador.  
+> <sup>6</sup> Tal es el linaje de los que le buscan, de los que anhelan por ver el rostro del Dios de Jacob.  
+> <sup>7</sup> Levantad, oh príncipes, vuestras puertas, y elevaos vosotras, oh puertas de la eternidad; y entrará el Rey de la gloria.  
+> <sup>8</sup> ¿Quién es ese Rey de la gloria? Es el Señor fuerte y poderoso: el Señor poderoso en las batallas.  
+> <sup>9</sup> Levantad, oh príncipes, vuestras puertas, y elevaos vosotras, oh puertas de la eternidad; y entrará el Rey de la gloria.  
+> <sup>10</sup> ¿Quién es ese Rey de la gloria? El Señor de los ejércitos, ese es el Rey de la gloria.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

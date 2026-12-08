@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,11 +66,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Génesis 1:27**
+**Génesis 1,27**
 
-> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>27</sup> Crió pues Dios al hombre á imágen suya: á imágen de Dios le crió: criólos varon y hembra.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,16 +278,16 @@ Respuesta: Respetar es la acción; la imagen de Dios es el fundamento que propon
 
 **El pasaje de esta clase**
 
-**Mateo 25:35-40**
+**Mateo 25,35-40**
 
-> <sup>35</sup> Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;  
-> <sup>36</sup> Desnudo, y me cubristeis; enfermo, y me visitasteis; estuve en la cárcel, y vinisteis á mí.  
-> <sup>37</sup> Entonces los justos le responderán, diciendo: Señor, ¿cuándo te vimos hambriento, y te sustentamos? ¿ó sediento, y te dimos de beber?  
-> <sup>38</sup> ¿Y cuándo te vimos huésped, y te recogimos? ¿ó desnudo, y te cubrimos?  
-> <sup>39</sup> ¿O cuándo te vimos enfermo, ó en la cárcel, y vinimos á ti?  
-> <sup>40</sup> Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.  
+> <sup>35</sup> Porque yo tuve hambre, y me disteis de comer: tuve sed, y me disteis de beber: era peregrino, y me hospedasteis:  
+> <sup>36</sup> Estando desnudo, me cubristeis: enfermo, y me visitasteis: encarcelado, y vinisteis á verme y consolarme.  
+> <sup>37</sup> Á lo cual los justos le responderán, diciendo: Señor, ¿cuándo te vimos nosotros hambriento, y te dimos de comer: sediento, y te dimos de beber?  
+> <sup>38</sup> ¿Cuándo te hallamos de peregrino, y te hospedamos: desnudo, y te vestimos?  
+> <sup>39</sup> Ó ¿cuándo te vimos enfermo, ó en la cárcel, y fuimos á visitarte?  
+> <sup>40</sup> Y el Rey en respuesta les dirá: En verdad os digo, siempre que lo hicisteis con alguno de estos mis mas pequeños hermanos, conmigo lo hicisteis.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -699,18 +699,18 @@ Respuesta: Principalmente bien común; la dignidad explica por qué importa el a
 
 **El pasaje de esta clase**
 
-**Lucas 10:30-37**
+**Lucas 10,30-37**
 
-> <sup>30</sup> Y respondiendo Jesús, dijo: Un hombre descendía de Jerusalem á Jericó, y cayó en manos de ladrones, los cuales le despojaron; é hiriéndole, se fueron, dejándole medio muerto.  
-> <sup>31</sup> Y aconteció, que descendió un sacerdote por aquel camino, y viéndole, se pasó de un lado.  
-> <sup>32</sup> Y asimismo un Levita, llegando cerca de aquel lugar, y viéndole, se pasó de un lado.  
-> <sup>33</sup> Mas un Samaritano que transitaba, viniendo cerca de él, y viéndole, fué movido á misericordia;  
-> <sup>34</sup> Y llegándose, vendó sus heridas, echándo les aceite y vino; y poniéndole sobre su cabalgadura, llevóle al mesón, y cuidó de él.  
-> <sup>35</sup> Y otro día al partir, sacó dos denarios, y diólos al huésped, y le dijo: Cuídamele; y todo lo que de más gastares, yo cuando vuelva te lo pagaré.  
-> <sup>36</sup> ¿Quién, pues, de estos tres te parece que fué el prójimo de aquél que cayó en manos de los ladrones?  
-> <sup>37</sup> Y él dijo: El que usó con él de misericordia. Entonces Jesús le dijo: Ve, y haz tú lo mismo.  
+> <sup>30</sup> Entonces Jesus tomando la palabra, dijo: Bajaba un hombre de Jerusalem á Jerichó, y cayó en manos de ladrones, que le despojaron de todo, le cubrieron de heridas, y se fueron, dejándole medio muerto.  
+> <sup>31</sup> Bajaba casualmente por el mismo camino un sacerdote: y aunque le vió, pasóse de largo.  
+> <sup>32</sup> Igualmente un Levita, á pesar de que se halló vecino al sitio, y le miró, tiró adelante.  
+> <sup>33</sup> Pero un pasajero de nacion Samaritano, llegóse á donde estaba: y viéndole movióse á compasion.  
+> <sup>34</sup> Y arrimándose, vendó sus heridas, bañándolas con aceite, y vino: y subiéndole en su cabalgadura, le condujo al meson, y cuidó de él en un todo.  
+> <sup>35</sup> Al dia siguiente sacó dos denarios de plata, y dióselos al mesonero, diciéndole: Cúidame este hombre: y todo lo que gastares de mas, yo te lo abonaré á mi vuelta.  
+> <sup>36</sup> ¿Quién de estos tres te parece haber sido prójimo del que cayó en manos de los ladrones?  
+> <sup>37</sup> Aquel, respondió el doctor, que usó con él de misericordia. Pues anda, díjole Jesus, y haz tú otro tanto.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1123,20 +1123,20 @@ Respuesta: Mujeres y hombres pueden postular con las mismas condiciones a la coo
 
 **El pasaje de esta clase**
 
-**Génesis 1:27**
+**Génesis 1,27**
 
-> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>27</sup> Crió pues Dios al hombre á imágen suya: á imágen de Dios le crió: criólos varon y hembra.  
 
-**Mateo 25:35-40**
+**Mateo 25,35-40**
 
-> <sup>35</sup> Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;  
-> <sup>36</sup> Desnudo, y me cubristeis; enfermo, y me visitasteis; estuve en la cárcel, y vinisteis á mí.  
-> <sup>37</sup> Entonces los justos le responderán, diciendo: Señor, ¿cuándo te vimos hambriento, y te sustentamos? ¿ó sediento, y te dimos de beber?  
-> <sup>38</sup> ¿Y cuándo te vimos huésped, y te recogimos? ¿ó desnudo, y te cubrimos?  
-> <sup>39</sup> ¿O cuándo te vimos enfermo, ó en la cárcel, y vinimos á ti?  
-> <sup>40</sup> Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.  
+> <sup>35</sup> Porque yo tuve hambre, y me disteis de comer: tuve sed, y me disteis de beber: era peregrino, y me hospedasteis:  
+> <sup>36</sup> Estando desnudo, me cubristeis: enfermo, y me visitasteis: encarcelado, y vinisteis á verme y consolarme.  
+> <sup>37</sup> Á lo cual los justos le responderán, diciendo: Señor, ¿cuándo te vimos nosotros hambriento, y te dimos de comer: sediento, y te dimos de beber?  
+> <sup>38</sup> ¿Cuándo te hallamos de peregrino, y te hospedamos: desnudo, y te vestimos?  
+> <sup>39</sup> Ó ¿cuándo te vimos enfermo, ó en la cárcel, y fuimos á visitarte?  
+> <sup>40</sup> Y el Rey en respuesta les dirá: En verdad os digo, siempre que lo hicisteis con alguno de estos mis mas pequeños hermanos, conmigo lo hicisteis.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,11 +67,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Romanos 12:18**
+**Romanos 12,18**
 
-> <sup>18</sup> Si se puede hacer, cuanto está en vosotros, tened paz con todos los hombres.  
+> <sup>18</sup> Vivid en paz, si ser puede, y cuanto esté de vuestra parte, con todos los hombres:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -280,25 +280,25 @@ Respuesta: Depende de él hablar con respeto, aunque no controle lo que haga su 
 
 **El pasaje de esta clase**
 
-**Juan 13:1-15**
+**Juan 13,1-15**
 
-> <sup>1</sup> ANTES de la fiesta de la Pascua, sabiendo Jesús que su hora había venido para que pasase de este mundo al Padre, como había amado á los suyos que estaban en el mundo, amólos hasta el fin.  
-> <sup>2</sup> Y la cena acabada, como el diablo ya había metido en el corazón de Judas, hijo de Simón Iscariote, que le entregase,  
-> <sup>3</sup> Sabiendo Jesús que el Padre le había dado todas las cosas en las manos, y que había salido de Dios, y á Dios iba,  
-> <sup>4</sup> Levántase de la cena, y quítase su ropa, y tomando una toalla, ciñóse.  
-> <sup>5</sup> Luego puso agua en un lebrillo, y comenzó á lavar los pies de los discípulos, y á limpiarlos con la toalla con que estaba ceñido.  
-> <sup>6</sup> Entonces vino á Simón Pedro; y Pedro le dice: ¿Señor, tú me lavas los pies?  
-> <sup>7</sup> Respondió Jesús, y díjole: Lo que yo hago, tú no entiendes ahora; mas lo entenderás después.  
-> <sup>8</sup> Dícele Pedro: No me lavarás los pies jamás. Respondióle Jesús: Si no te lavare, no tendrás parte conmigo.  
-> <sup>9</sup> Dícele Simón Pedro: Señor, no sólo mis pies, mas aun las manos y la cabeza.  
-> <sup>10</sup> Dícele Jesús: El que está lavado, no necesita sino que lave los pies, mas está todo limpio: y vosotros limpios estáis, aunque no todos.  
-> <sup>11</sup> Porque sabía quién le había de entregar; por eso dijo: No estáis limpios todos.  
-> <sup>12</sup> Así que, después que les hubo lavado los pies, y tomado su ropa, volviéndose á sentar á la mesa, díjoles: ¿Sabéis lo que os he hecho?  
-> <sup>13</sup> Vosotros me llamáis, Maestro, y, Señor: y decís bien; porque lo soy.  
-> <sup>14</sup> Pues si yo, el Señor y el Maestro, he lavado vuestros pies, vosotros también debéis lavar los pies los unos á los otros.  
-> <sup>15</sup> Porque ejemplo os he dado, para que como yo os he hecho, vosotros también hagáis.  
+> <sup>1</sup> Víspera del dia solemne de la Pascua, sabiendo Jesus que era llegada la hora de su tránsito de este mundo al Padre: como hubiese amado á los suyos, que vivian en el mundo, los amó hasta el fin.  
+> <sup>2</sup> Y así acabada la cena, cuando ya el diablo habia sugerido en el corazon de Judas hijo de Simon Iscariote el designio de entregarle:  
+> <sup>3</sup> Jesus, que sabia que el Padre le habia puesto todas las cosas en sus manos, y que como era venido de Dios, á Dios volvia:  
+> <sup>4</sup> Levántase de la mesa, y quítase sus vestidos: y habiendo tomado una toalla, se la ciñe.  
+> <sup>5</sup> Echa despues agua en un lebrillo, y pónese á lavar los piés de los discípulos, y á limpiarlos con la toalla que se habia ceñido.  
+> <sup>6</sup> Viene á Simon Pedro, y Pedro le dice: ¡Señor! ¿tú lavarme á mí los piés?  
+> <sup>7</sup> Respondióle Jesus, y le dijo: Lo que yo hago, tú no lo entiendes ahora, lo entenderás despues.  
+> <sup>8</sup> Dícele Pedro: Jamás por jamás no me lavarás tú á mí los piés. Respondióle Jesus: Si yo no te lavare, no tendrás parte conmigo.  
+> <sup>9</sup> Dícele Simon Pedro: Señor, no solamente mis piés, sino las manos tambien, y la cabeza.  
+> <sup>10</sup> Jesus le dice: El que acaba de lavarse, no necesita lavarse mas que los piés, estando como está limpio todo lo demás. Y en cuanto á vosotros, limpios estais, bien que no todos.  
+> <sup>11</sup> Que como sabia quién era el que le habia de hacer traicion, por eso dijo: No todos estais limpios.  
+> <sup>12</sup> Despues en fin que les hubo lavado los piés, y tomó otra vez su vestido, puesto de nuevo á la mesa, díjoles: ¿Comprendeis lo que acabo de hacer con vosotros?  
+> <sup>13</sup> Vosotros me llamais Maestro, y Señor: y decís bien; porque lo soy.  
+> <sup>14</sup> Pues si yo, que soy el Maestro, y el Señor, os he lavado los piés: debeis tambien vosotros lavaros los piés uno al otro.  
+> <sup>15</sup> Porque ejemplo os he dado, para que pensando lo que yo he hecho con vosotros, así lo hagais vosotros tambien.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -507,13 +507,13 @@ Respuesta: Quien dirige puede dar ejemplo ayudando a ordenar con los demás
 
 **El pasaje de esta clase**
 
-**Colosenses 3:12-14**
+**Colosenses 3,12-14**
 
-> <sup>12</sup> Vestíos pues, como escogidos de Dios, santos y amados, de entrañas de misericordia, de benignidad, de humildad, de mansedumbre, de tolerancia;  
-> <sup>13</sup> Sufriéndoos los unos á los otros, y perdonándoos los unos á los otros si alguno tuviere queja del otro: de la manera que Cristo os perdonó, así también hacedlo vosotros.  
-> <sup>14</sup> Y sobre todas estas cosas vestíos de caridad, la cual es el vínculo de la perfección.  
+> <sup>12</sup> Revestíos pues como escogidos que sois de Dios, santos, y amados, revestíos de entrañas de compasion, de benignidad, de humildad, de modestia, de paciencia:  
+> <sup>13</sup> Sufriéndoos los unos á los otros, y perdonándoos mútuamente, si alguno tiene queja contra otro: así como el Señor os ha perdonado, así lo habeis de hacer tambien vosotros.  
+> <sup>14</sup> Pero sobre todo mantened la caridad, la cual es el vínculo de la perfeccion:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -721,11 +721,11 @@ Respuesta: Que la bondad debe practicarse cada día y notarse en la conducta
 
 **El pasaje de esta clase**
 
-**Lucas 6:31**
+**Lucas 6,31**
 
-> <sup>31</sup> Y como queréis que os hagan los hombres, así hacedles también vosotros:  
+> <sup>31</sup> Tratad á los hombres de la misma manera que quisierais que ellos os tratasen á vosotros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -933,12 +933,12 @@ Respuesta: No lo dice; es una aplicación actual de la enseñanza sobre el trato
 
 **El pasaje de esta clase**
 
-**Mateo 18:15-16**
+**Mateo 18,15-16**
 
-> <sup>15</sup> Por tanto, si tu hermano pecare contra ti, ve, y redargúyele entre ti y él solo: si te oyere, has ganado á tu hermano.  
-> <sup>16</sup> Mas si no te oyere, toma aún contigo uno ó dos, para que en boca de dos ó de tres testigos conste toda palabra.  
+> <sup>15</sup> Que si tu hermano pecare contra tí ó cayere en alguna culpa, vé y corrígele estando á solas con él: si te escucha, habrás ganado á tu hermano:  
+> <sup>16</sup> Si no hiciere caso de tí, todavía válete de una, ó dos personas, á fin de que todo sea confirmado con la autoridad de dos ó tres testigos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1146,35 +1146,35 @@ Respuesta: Volver a conversar acompañado de una o dos personas
 
 **El pasaje de esta clase**
 
-**Juan 13:1-15**
+**Juan 13,1-15**
 
-> <sup>1</sup> ANTES de la fiesta de la Pascua, sabiendo Jesús que su hora había venido para que pasase de este mundo al Padre, como había amado á los suyos que estaban en el mundo, amólos hasta el fin.  
-> <sup>2</sup> Y la cena acabada, como el diablo ya había metido en el corazón de Judas, hijo de Simón Iscariote, que le entregase,  
-> <sup>3</sup> Sabiendo Jesús que el Padre le había dado todas las cosas en las manos, y que había salido de Dios, y á Dios iba,  
-> <sup>4</sup> Levántase de la cena, y quítase su ropa, y tomando una toalla, ciñóse.  
-> <sup>5</sup> Luego puso agua en un lebrillo, y comenzó á lavar los pies de los discípulos, y á limpiarlos con la toalla con que estaba ceñido.  
-> <sup>6</sup> Entonces vino á Simón Pedro; y Pedro le dice: ¿Señor, tú me lavas los pies?  
-> <sup>7</sup> Respondió Jesús, y díjole: Lo que yo hago, tú no entiendes ahora; mas lo entenderás después.  
-> <sup>8</sup> Dícele Pedro: No me lavarás los pies jamás. Respondióle Jesús: Si no te lavare, no tendrás parte conmigo.  
-> <sup>9</sup> Dícele Simón Pedro: Señor, no sólo mis pies, mas aun las manos y la cabeza.  
-> <sup>10</sup> Dícele Jesús: El que está lavado, no necesita sino que lave los pies, mas está todo limpio: y vosotros limpios estáis, aunque no todos.  
-> <sup>11</sup> Porque sabía quién le había de entregar; por eso dijo: No estáis limpios todos.  
-> <sup>12</sup> Así que, después que les hubo lavado los pies, y tomado su ropa, volviéndose á sentar á la mesa, díjoles: ¿Sabéis lo que os he hecho?  
-> <sup>13</sup> Vosotros me llamáis, Maestro, y, Señor: y decís bien; porque lo soy.  
-> <sup>14</sup> Pues si yo, el Señor y el Maestro, he lavado vuestros pies, vosotros también debéis lavar los pies los unos á los otros.  
-> <sup>15</sup> Porque ejemplo os he dado, para que como yo os he hecho, vosotros también hagáis.  
+> <sup>1</sup> Víspera del dia solemne de la Pascua, sabiendo Jesus que era llegada la hora de su tránsito de este mundo al Padre: como hubiese amado á los suyos, que vivian en el mundo, los amó hasta el fin.  
+> <sup>2</sup> Y así acabada la cena, cuando ya el diablo habia sugerido en el corazon de Judas hijo de Simon Iscariote el designio de entregarle:  
+> <sup>3</sup> Jesus, que sabia que el Padre le habia puesto todas las cosas en sus manos, y que como era venido de Dios, á Dios volvia:  
+> <sup>4</sup> Levántase de la mesa, y quítase sus vestidos: y habiendo tomado una toalla, se la ciñe.  
+> <sup>5</sup> Echa despues agua en un lebrillo, y pónese á lavar los piés de los discípulos, y á limpiarlos con la toalla que se habia ceñido.  
+> <sup>6</sup> Viene á Simon Pedro, y Pedro le dice: ¡Señor! ¿tú lavarme á mí los piés?  
+> <sup>7</sup> Respondióle Jesus, y le dijo: Lo que yo hago, tú no lo entiendes ahora, lo entenderás despues.  
+> <sup>8</sup> Dícele Pedro: Jamás por jamás no me lavarás tú á mí los piés. Respondióle Jesus: Si yo no te lavare, no tendrás parte conmigo.  
+> <sup>9</sup> Dícele Simon Pedro: Señor, no solamente mis piés, sino las manos tambien, y la cabeza.  
+> <sup>10</sup> Jesus le dice: El que acaba de lavarse, no necesita lavarse mas que los piés, estando como está limpio todo lo demás. Y en cuanto á vosotros, limpios estais, bien que no todos.  
+> <sup>11</sup> Que como sabia quién era el que le habia de hacer traicion, por eso dijo: No todos estais limpios.  
+> <sup>12</sup> Despues en fin que les hubo lavado los piés, y tomó otra vez su vestido, puesto de nuevo á la mesa, díjoles: ¿Comprendeis lo que acabo de hacer con vosotros?  
+> <sup>13</sup> Vosotros me llamais Maestro, y Señor: y decís bien; porque lo soy.  
+> <sup>14</sup> Pues si yo, que soy el Maestro, y el Señor, os he lavado los piés: debeis tambien vosotros lavaros los piés uno al otro.  
+> <sup>15</sup> Porque ejemplo os he dado, para que pensando lo que yo he hecho con vosotros, así lo hagais vosotros tambien.  
 
-**Colosenses 3:12-14**
+**Colosenses 3,12-14**
 
-> <sup>12</sup> Vestíos pues, como escogidos de Dios, santos y amados, de entrañas de misericordia, de benignidad, de humildad, de mansedumbre, de tolerancia;  
-> <sup>13</sup> Sufriéndoos los unos á los otros, y perdonándoos los unos á los otros si alguno tuviere queja del otro: de la manera que Cristo os perdonó, así también hacedlo vosotros.  
-> <sup>14</sup> Y sobre todas estas cosas vestíos de caridad, la cual es el vínculo de la perfección.  
+> <sup>12</sup> Revestíos pues como escogidos que sois de Dios, santos, y amados, revestíos de entrañas de compasion, de benignidad, de humildad, de modestia, de paciencia:  
+> <sup>13</sup> Sufriéndoos los unos á los otros, y perdonándoos mútuamente, si alguno tiene queja contra otro: así como el Señor os ha perdonado, así lo habeis de hacer tambien vosotros.  
+> <sup>14</sup> Pero sobre todo mantened la caridad, la cual es el vínculo de la perfeccion:  
 
-**Lucas 6:31**
+**Lucas 6,31**
 
-> <sup>31</sup> Y como queréis que os hagan los hombres, así hacedles también vosotros:  
+> <sup>31</sup> Tratad á los hombres de la misma manera que quisierais que ellos os tratasen á vosotros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

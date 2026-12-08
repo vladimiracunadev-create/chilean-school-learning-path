@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,23 +66,23 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**1 Corintios 12:14-26**
+**1 Corintios 12,14-26**
 
-> <sup>14</sup> Pues ni tampoco el cuerpo es un miembro, sino muchos.  
-> <sup>15</sup> Si dijere el pie: Porque no soy mano, no soy del cuerpo: ¿por eso no será del cuerpo?  
-> <sup>16</sup> Y si dijere la oreja: Porque no soy ojo, no soy del cuerpo: ¿por eso no será del cuerpo?  
-> <sup>17</sup> Si todo el cuerpo fuese ojo, ¿dónde estaría el oído? Si todo fuese oído, ¿dónde estaría el olfato?  
-> <sup>18</sup> Mas ahora Dios ha colocado los miembros cada uno de ellos en el cuerpo, como quiso.  
-> <sup>19</sup> Que si todos fueran un miembro, ¿dónde estuviera el cuerpo?  
-> <sup>20</sup> Mas ahora muchos miembros son á la verdad, empero un cuerpo.  
-> <sup>21</sup> Ni el ojo puede decir á la mano: No te he menester: ni asimismo la cabeza á los pies: No tengo necesidad de vosotros.  
-> <sup>22</sup> Antes, mucho más los miembros del cuerpo que parecen más flacos, son necesarios;  
-> <sup>23</sup> Y á aquellos del cuerpo que estimamos ser más viles, á éstos vestimos más honrosamente; y los que en nosotros son menos honestos, tienen más compostura.  
-> <sup>24</sup> Porque los que en nosotros son más honestos, no tienen necesidad: mas Dios ordenó el cuerpo, dando más abundante honor al que le faltaba;  
-> <sup>25</sup> Para que no haya desavenencia en el cuerpo, sino que los miembros todos se interesen los unos por los otros.  
-> <sup>26</sup> Por manera que si un miembro padece, todos los miembros á una se duelen; y si un miembro es honrado, todos los miembros á una se gozan.  
+> <sup>14</sup> Que ni tampoco el cuerpo es un solo miembro, sino el conjunto de muchos.  
+> <sup>15</sup> Si dijere el pié: Pues que no soy mano, no soy del cuerpo: ¿dejará por eso de ser del cuerpo?  
+> <sup>16</sup> Y si dijere la oreja: Pues que no soy ojo, no soy del cuerpo: ¿dejará por eso de ser del cuerpo?  
+> <sup>17</sup> Si todo el cuerpo fuese ojo: ¿dónde estaria el oido? Si fuese todo oido: ¿dónde estaria el olfato?  
+> <sup>18</sup> Mas ahora ha puesto Dios en el cuerpo muchos miembros, y los ha colocado en él como le plugo.  
+> <sup>19</sup> Que si todos fuesen un solo miembro: ¿dónde estaria el cuerpo?  
+> <sup>20</sup> Por eso ahora, aunque los miembros sean muchos, el cuerpo es uno.  
+> <sup>21</sup> Ni puede decir el ojo á la mano: No he menester tu ayuda: ni la cabeza á los piés: No me sois necesarios.  
+> <sup>22</sup> Antes bien aquellos miembros que parecen los mas débiles del cuerpo, son los mas necesarios:  
+> <sup>23</sup> Y á los miembros del cuerpo que juzgamos mas viles, á estos ceñimos de mayor adorno; y cubrimos con mas cuidado y honestidad aquellos que son menos honestos.  
+> <sup>24</sup> Al contrario nuestras partes ó miembros honestos, como la cara, manos, ojos, etc., no han menester nada de eso: pero Dios ha puesto tal órden en todo el cuerpo, que se honra mas lo que de suyo es menos digno de honor,  
+> <sup>25</sup> Á fin de que no haya cisma ó division en el cuerpo, antes tengan los miembros la misma solicitud unos de otros.  
+> <sup>26</sup> Por donde si un miembro padece, todos los miembros se compadecen: y si un miembro es honrado, todos los miembros se gozan con él.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -290,27 +290,27 @@ Respuesta: Que las funciones diferentes se necesitan mutuamente
 
 **El pasaje de esta clase**
 
-**Juan 13:1-17**
+**Juan 13,1-17**
 
-> <sup>1</sup> ANTES de la fiesta de la Pascua, sabiendo Jesús que su hora había venido para que pasase de este mundo al Padre, como había amado á los suyos que estaban en el mundo, amólos hasta el fin.  
-> <sup>2</sup> Y la cena acabada, como el diablo ya había metido en el corazón de Judas, hijo de Simón Iscariote, que le entregase,  
-> <sup>3</sup> Sabiendo Jesús que el Padre le había dado todas las cosas en las manos, y que había salido de Dios, y á Dios iba,  
-> <sup>4</sup> Levántase de la cena, y quítase su ropa, y tomando una toalla, ciñóse.  
-> <sup>5</sup> Luego puso agua en un lebrillo, y comenzó á lavar los pies de los discípulos, y á limpiarlos con la toalla con que estaba ceñido.  
-> <sup>6</sup> Entonces vino á Simón Pedro; y Pedro le dice: ¿Señor, tú me lavas los pies?  
-> <sup>7</sup> Respondió Jesús, y díjole: Lo que yo hago, tú no entiendes ahora; mas lo entenderás después.  
-> <sup>8</sup> Dícele Pedro: No me lavarás los pies jamás. Respondióle Jesús: Si no te lavare, no tendrás parte conmigo.  
-> <sup>9</sup> Dícele Simón Pedro: Señor, no sólo mis pies, mas aun las manos y la cabeza.  
-> <sup>10</sup> Dícele Jesús: El que está lavado, no necesita sino que lave los pies, mas está todo limpio: y vosotros limpios estáis, aunque no todos.  
-> <sup>11</sup> Porque sabía quién le había de entregar; por eso dijo: No estáis limpios todos.  
-> <sup>12</sup> Así que, después que les hubo lavado los pies, y tomado su ropa, volviéndose á sentar á la mesa, díjoles: ¿Sabéis lo que os he hecho?  
-> <sup>13</sup> Vosotros me llamáis, Maestro, y, Señor: y decís bien; porque lo soy.  
-> <sup>14</sup> Pues si yo, el Señor y el Maestro, he lavado vuestros pies, vosotros también debéis lavar los pies los unos á los otros.  
-> <sup>15</sup> Porque ejemplo os he dado, para que como yo os he hecho, vosotros también hagáis.  
-> <sup>16</sup> De cierto, de cierto os digo: El siervo no es mayor que su señor, ni el apóstol es mayor que el que le envió.  
-> <sup>17</sup> Si sabéis estas cosas, bienaventurados seréis, si las hiciereis.  
+> <sup>1</sup> Víspera del dia solemne de la Pascua, sabiendo Jesus que era llegada la hora de su tránsito de este mundo al Padre: como hubiese amado á los suyos, que vivian en el mundo, los amó hasta el fin.  
+> <sup>2</sup> Y así acabada la cena, cuando ya el diablo habia sugerido en el corazon de Judas hijo de Simon Iscariote el designio de entregarle:  
+> <sup>3</sup> Jesus, que sabia que el Padre le habia puesto todas las cosas en sus manos, y que como era venido de Dios, á Dios volvia:  
+> <sup>4</sup> Levántase de la mesa, y quítase sus vestidos: y habiendo tomado una toalla, se la ciñe.  
+> <sup>5</sup> Echa despues agua en un lebrillo, y pónese á lavar los piés de los discípulos, y á limpiarlos con la toalla que se habia ceñido.  
+> <sup>6</sup> Viene á Simon Pedro, y Pedro le dice: ¡Señor! ¿tú lavarme á mí los piés?  
+> <sup>7</sup> Respondióle Jesus, y le dijo: Lo que yo hago, tú no lo entiendes ahora, lo entenderás despues.  
+> <sup>8</sup> Dícele Pedro: Jamás por jamás no me lavarás tú á mí los piés. Respondióle Jesus: Si yo no te lavare, no tendrás parte conmigo.  
+> <sup>9</sup> Dícele Simon Pedro: Señor, no solamente mis piés, sino las manos tambien, y la cabeza.  
+> <sup>10</sup> Jesus le dice: El que acaba de lavarse, no necesita lavarse mas que los piés, estando como está limpio todo lo demás. Y en cuanto á vosotros, limpios estais, bien que no todos.  
+> <sup>11</sup> Que como sabia quién era el que le habia de hacer traicion, por eso dijo: No todos estais limpios.  
+> <sup>12</sup> Despues en fin que les hubo lavado los piés, y tomó otra vez su vestido, puesto de nuevo á la mesa, díjoles: ¿Comprendeis lo que acabo de hacer con vosotros?  
+> <sup>13</sup> Vosotros me llamais Maestro, y Señor: y decís bien; porque lo soy.  
+> <sup>14</sup> Pues si yo, que soy el Maestro, y el Señor, os he lavado los piés: debeis tambien vosotros lavaros los piés uno al otro.  
+> <sup>15</sup> Porque ejemplo os he dado, para que pensando lo que yo he hecho con vosotros, así lo hagais vosotros tambien.  
+> <sup>16</sup> En verdad, en verdad os digo: Que no es el siervo mas que su amo: ni tampoco el enviado ó embajador mayor que aquel que le envió.  
+> <sup>17</sup> Y añadió: Si comprendeis estas cosas, sereis bienaventurados, como las practiqueis.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -518,18 +518,18 @@ Respuesta: Ponerse al servicio unos de otros
 
 **El pasaje de esta clase**
 
-**Oseas 2:21-22**
+**Oseas 2,21-22**
 
-*En la Reina-Valera estos versículos llevan otro número: 2:19-20.*
+*En esta Biblia, que sigue la numeración de la Vulgata, estos versículos son 2,19-20.*
 
-> <sup>19</sup> Y te desposaré conmigo para siempre; desposarte he conmigo en justicia, y juicio, y misericordia, y miseraciones.  
-> <sup>20</sup> Y te desposaré conmigo en fe, y conocerás á Jehová.  
+> <sup>19</sup> Y te desposaré conmigo para siempre; y te desposaré conmigo mediante la justicia ó santidad y el juicio, y mediante la misericordia y la clemencia.  
+> <sup>20</sup> Y te desposaré conmigo mediante la fe: y conocerás que yo soy el Señor.  
 
-**Deuteronomio 7:9**
+**Deuteronomio 7,9**
 
-> <sup>9</sup> Conoce, pues, que Jehová tu Dios es Dios, Dios fiel, que guarda el pacto y la misericordia á los que le aman y guardan sus mandamientos, hasta las mil generaciones;  
+> <sup>9</sup> Por donde conocerás que el Señor Dios tuyo, él mismo es el Dios fuerte y fiel que guarda el pacto y conserva su misericordia por mil generaciones para con aquellos que le aman, y observan sus mandamientos;  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -737,21 +737,21 @@ Respuesta: Para expresar un vínculo cercano y fiel entre Dios y su pueblo
 
 **El pasaje de esta clase**
 
-**Marcos 6:34-44**
+**Marcos 6,34-44**
 
-> <sup>34</sup> Y saliendo Jesús vió grande multitud, y tuvo compasión de ellos, porque eran como ovejas que no tenían pastor; y les comenzó á enseñar muchas cosas.  
-> <sup>35</sup> Y como ya fuese el día muy entrado, sus discípulos llegaron á él, diciendo: El lugar es desierto, y el día ya muy entrado;  
-> <sup>36</sup> Envíalos para que vayan á los cortijos y aldeas de alrededor, y compren para sí pan; porque no tienen qué comer.  
-> <sup>37</sup> Y respondiendo él, les dijo: Dadles de comer vosotros. Y le dijeron: ¿ Que vayamos y compremos pan por doscientos denarios, y les demos de comer?  
-> <sup>38</sup> Y él les dice: ¿Cuántos panes tenéis? Id, y vedlo. Y sabiéndolo, dijeron: Cinco, y dos peces.  
-> <sup>39</sup> Y les mandó que hiciesen recostar á todos por partidas sobre la hierba verde.  
-> <sup>40</sup> Y se recostaron por partidas, de ciento en ciento, y de cincuenta en cincuenta.  
-> <sup>41</sup> Y tomados los cinco panes y los dos peces, mirando al cielo, bendijo, y partió los panes, y dió á sus discípulos para que los pusiesen delante: y repartió á todos los dos peces.  
-> <sup>42</sup> Y comieron todos, y se hartaron.  
-> <sup>43</sup> Y alzaron de los pedazos doce cofines llenos, y de los peces.  
-> <sup>44</sup> Y los que comieron eran cinco mil hombres.  
+> <sup>34</sup> En desembarcando vió Jesus la mucha gente que le aguardaba: y enterneciéronsele con tal vista las entrañas, porque andaban como ovejas sin pastor, y así se puso á instruirlos en muchas cosas.  
+> <sup>35</sup> Pero haciéndose ya muy tarde, se llegaron á él sus discípulos, y le dijeron: Este es un lugar desierto, y ya es tarde:  
+> <sup>36</sup> Despáchalos, á fin de que vayan á las alquerías y aldeas cercanas á comprar que comer:  
+> <sup>37</sup> Mas él les respondió: Dadles vosotros de comer. Y ellos le replicaron: Vamos pues, y bien es menester que gastemos doscientos denarios para comprar panes, si es que les habemos de dar algo de comer.  
+> <sup>38</sup> Díjoles Jesus: ¿Cuántos panes teneis? Id, y miradlo. Habiéndolo visto, le dicen: Cinco, y dos peces.  
+> <sup>39</sup> Entonces les mandó que hiciesen sentar á todos sobre la yerba verde divididos en cuadrillas.  
+> <sup>40</sup> Así se sentaron repartidos en cuadrillas de ciento en ciento, y de cincuenta en cincuenta.  
+> <sup>41</sup> Despues, tomados los cinco panes, y los dos peces, levantando los ojos al cielo, los bendijo, y partió los panes, y diólos á sus discípulos, para que se los distribuyesen: igualmente repartió los dos peces entre todos.  
+> <sup>42</sup> Y todos comieron, y se saciaron.  
+> <sup>43</sup> Y de lo que sobró recogieron los discípulos doce canastos llenos de pedazos de pan, y de los peces.  
+> <sup>44</sup> Y eso que los que comieron fueron cinco mil hombres.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -959,21 +959,21 @@ Respuesta: Porque ordena la entrega y facilita atender a cada persona
 
 **El pasaje de esta clase**
 
-**Marcos 10:35-45**
+**Marcos 10,35-45**
 
-> <sup>35</sup> Entonces Jacobo y Juan, hijos de Zebedeo, se llegaron á él, diciendo: Maestro, querríamos que nos hagas lo que pidiéremos.  
-> <sup>36</sup> Y él les dijo: ¿Qué queréis que os haga?  
-> <sup>37</sup> Y ellos le dijeron: Danos que en tu gloria nos sentemos el uno á tu diestra, y el otro á tu siniestra.  
-> <sup>38</sup> Entonces Jesús les dijo: No sabéis lo que pedís. ¿Podéis beber del vaso que yo bebo, ó ser bautizados del bautismo de que yo soy bautizado?  
-> <sup>39</sup> Y ellos dijeron: Podemos. Y Jesús les dijo: A la verdad, del vaso que yo bebo, beberéis; y del bautismo de que yo soy bautizado, seréis bautizados.  
-> <sup>40</sup> Mas que os sentéis á mi diestra y á mi siniestra, no es mío darlo, sino á quienes está aparejado.  
-> <sup>41</sup> Y como lo oyeron los diez, comenzaron á enojarse de Jacobo y de Juan.  
-> <sup>42</sup> Mas Jesús, llamándolos, les dice: Sabéis que los que se ven ser príncipes entre las gentes, se enseñorean de ellas, y los que entre ellas son grandes, tienen sobre ellas potestad.  
-> <sup>43</sup> Mas no será así entre vosotros: antes cualquiera que quisiere hacerse grande entre vosotros, será vuestro servidor;  
-> <sup>44</sup> Y cualquiera de vosotros que quisiere hacerse el primero, será siervo de todos.  
-> <sup>45</sup> Porque el Hijo del hombre tampoco vino para ser servido, mas para servir, y dar su vida en rescate por muchos.  
+> <sup>35</sup> Entonces oyéndole hablar de la resurreccion se arriman á él Santiago y Juan hijos de Zebedéo, y por medio de su madre le hacen esta peticion: Maestro, quisiéramos que nos concedieses todo cuanto te pidamos.  
+> <sup>36</sup> Díjoles él: ¿Qué cosa deseais que os conceda?  
+> <sup>37</sup> Concédenos, respondieron, que en tu gloria ó glorioso reinado nos sentemos el uno á tu diestra, y el otro á tu siniestra.  
+> <sup>38</sup> Mas Jesus les replicó: No sabeis lo que pedís: ¿podeis beber el cáliz de la pasion que yo voy á beber; ó ser bautizados con el bautismo de sangre con que yo voy á ser bautizado?  
+> <sup>39</sup> Respondiéronle: Sí que podemos. Pues tened por cierto, les dijo Jesus, que bebereis el cáliz que yo bebo: y sereis bautizados con el bautismo con que yo soy bautizado:  
+> <sup>40</sup> Pero eso de sentarse á mi diestra, ó á mi siniestra, no está en mi arbitrio como hombre el darlo á vosotros, sino á quienes se ha destinado por mi Padre celestial.  
+> <sup>41</sup> Entendiendo los otros diez dicha demanda, dieron muestras de indignacion contra Santiago, y Juan.  
+> <sup>42</sup> Mas Jesus llamándolos todos á sí, les dijo: Bien sabeis que los que tienen la autoridad de mandar á las naciones, las tratan con imperio: y que sus príncipes ejercen sobre ellas un poder absoluto.  
+> <sup>43</sup> No debe ser lo mismo entre vosotros, sino que quien quisiere hacerse mayor, ha de ser vuestro criado:  
+> <sup>44</sup> Y quien quisiere ser entre vosotros el primero, debe hacerse siervo de todos.  
+> <sup>45</sup> Porque aun el Hijo del hombre no vino á que le sirviesen, sino á servir, y á dar su vida por la redencion de muchos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1181,18 +1181,18 @@ Respuesta: Úrsula, porque orienta su cargo a servir
 
 **El pasaje de esta clase**
 
-**Juan 13:34-35**
+**Juan 13,34-35**
 
-> <sup>34</sup> Un mandamiento nuevo os doy: Que os améis unos á otros: como os he amado, que también os améis los unos á los otros.  
-> <sup>35</sup> En esto conocerán todos que sois mis discípulos, si tuviereis amor los unos con los otros.  
+> <sup>34</sup> Entre tanto un nuevo mandamiento os doy, y es: Que os ameis unos á otros: y que del modo que yo os he amado á vosotros, así tambien os ameis recíprocamente.  
+> <sup>35</sup> Por aquí conocerán todos que sois mis discípulos, si os teneis un tal amor unos á otros.  
 
-**Marcos 10:43-45**
+**Marcos 10,43-45**
 
-> <sup>43</sup> Mas no será así entre vosotros: antes cualquiera que quisiere hacerse grande entre vosotros, será vuestro servidor;  
-> <sup>44</sup> Y cualquiera de vosotros que quisiere hacerse el primero, será siervo de todos.  
-> <sup>45</sup> Porque el Hijo del hombre tampoco vino para ser servido, mas para servir, y dar su vida en rescate por muchos.  
+> <sup>43</sup> No debe ser lo mismo entre vosotros, sino que quien quisiere hacerse mayor, ha de ser vuestro criado:  
+> <sup>44</sup> Y quien quisiere ser entre vosotros el primero, debe hacerse siervo de todos.  
+> <sup>45</sup> Porque aun el Hijo del hombre no vino á que le sirviesen, sino á servir, y á dar su vida por la redencion de muchos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

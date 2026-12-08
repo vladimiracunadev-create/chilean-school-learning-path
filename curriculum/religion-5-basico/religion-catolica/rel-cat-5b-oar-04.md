@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,11 +66,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Mateo 6:21**
+**Mateo 6,21**
 
-> <sup>21</sup> Porque donde estuviere vuestro tesoro, allí estará vuestro corazón.  
+> <sup>21</sup> Porque donde está tu tesoro, allí está tambien tu corazon.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,11 +278,11 @@ Respuesta: Cumple la promesa, porque la confianza pesa más que terminar ahora e
 
 **El pasaje de esta clase**
 
-**Miqueas 6:8**
+**Miqueas 6,8**
 
-> <sup>8</sup> Oh hombre, él te ha declarado qué sea lo bueno, y qué pida de ti Jehová: solamente hacer juicio, y amar misericordia, y humillarte para andar con tu Dios.  
+> <sup>8</sup> Oh hombre, responde el Profeta, yo te mostraré lo que conviene hacer, y lo que el Señor pide de tí: que es el que obres con justicia, y que ames la misericordia, y que andes solícito en el servicio de tu Dios.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -489,19 +489,19 @@ Respuesta: Practicar la paciencia, por ejemplo esperando su turno una y otra vez
 
 **El pasaje de esta clase**
 
-**1 Pedro 2:17**
+**1 Pedro 2,17**
 
-> <sup>17</sup> Honrad á todos. Amad la fraternidad. Temed á Dios. Honrad al rey.  
+> <sup>17</sup> Honrad á todos: amad á los hermanos: temed á Dios: respetad al rey.  
 
-**Efesios 4:2**
+**Efesios 4,2**
 
-> <sup>2</sup> Con toda humildad y mansedumbre, con paciencia soportando los unos á los otros en amor;  
+> <sup>2</sup> Con toda humildad, y mansedumbre, con paciencia, soportándoos unos á otros con caridad,  
 
-**Lucas 16:10**
+**Lucas 16,10**
 
-> <sup>10</sup> El que es fiel en lo muy poco, también en lo más es fiel: y el que en lo muy poco es injusto, también en lo más es injusto.  
+> <sup>10</sup> Quien es fiel en lo poco, tambien lo es en lo mucho: y quien es injusto en lo poco, tambien lo es en lo mucho.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -709,18 +709,18 @@ Respuesta: Con la responsabilidad, según la relación que hace el programa
 
 **El pasaje de esta clase**
 
-**Lucas 10:30-37**
+**Lucas 10,30-37**
 
-> <sup>30</sup> Y respondiendo Jesús, dijo: Un hombre descendía de Jerusalem á Jericó, y cayó en manos de ladrones, los cuales le despojaron; é hiriéndole, se fueron, dejándole medio muerto.  
-> <sup>31</sup> Y aconteció, que descendió un sacerdote por aquel camino, y viéndole, se pasó de un lado.  
-> <sup>32</sup> Y asimismo un Levita, llegando cerca de aquel lugar, y viéndole, se pasó de un lado.  
-> <sup>33</sup> Mas un Samaritano que transitaba, viniendo cerca de él, y viéndole, fué movido á misericordia;  
-> <sup>34</sup> Y llegándose, vendó sus heridas, echándo les aceite y vino; y poniéndole sobre su cabalgadura, llevóle al mesón, y cuidó de él.  
-> <sup>35</sup> Y otro día al partir, sacó dos denarios, y diólos al huésped, y le dijo: Cuídamele; y todo lo que de más gastares, yo cuando vuelva te lo pagaré.  
-> <sup>36</sup> ¿Quién, pues, de estos tres te parece que fué el prójimo de aquél que cayó en manos de los ladrones?  
-> <sup>37</sup> Y él dijo: El que usó con él de misericordia. Entonces Jesús le dijo: Ve, y haz tú lo mismo.  
+> <sup>30</sup> Entonces Jesus tomando la palabra, dijo: Bajaba un hombre de Jerusalem á Jerichó, y cayó en manos de ladrones, que le despojaron de todo, le cubrieron de heridas, y se fueron, dejándole medio muerto.  
+> <sup>31</sup> Bajaba casualmente por el mismo camino un sacerdote: y aunque le vió, pasóse de largo.  
+> <sup>32</sup> Igualmente un Levita, á pesar de que se halló vecino al sitio, y le miró, tiró adelante.  
+> <sup>33</sup> Pero un pasajero de nacion Samaritano, llegóse á donde estaba: y viéndole movióse á compasion.  
+> <sup>34</sup> Y arrimándose, vendó sus heridas, bañándolas con aceite, y vino: y subiéndole en su cabalgadura, le condujo al meson, y cuidó de él en un todo.  
+> <sup>35</sup> Al dia siguiente sacó dos denarios de plata, y dióselos al mesonero, diciéndole: Cúidame este hombre: y todo lo que gastares de mas, yo te lo abonaré á mi vuelta.  
+> <sup>36</sup> ¿Quién de estos tres te parece haber sido prójimo del que cayó en manos de los ladrones?  
+> <sup>37</sup> Aquel, respondió el doctor, que usó con él de misericordia. Pues anda, díjole Jesus, y haz tú otro tanto.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -928,14 +928,14 @@ Respuesta: Muestra empatía y responsabilidad, porque atiende a Nico de forma se
 
 **El pasaje de esta clase**
 
-**Santiago 2:1-4**
+**Santiago 2,1-4**
 
-> <sup>1</sup> HERMANOS míos, no tengáis la fe de nuestro Señor Jesucristo glorioso en acepción de personas.  
-> <sup>2</sup> Porque si en vuestra congregación entra un hombre con anillo de oro, y de preciosa ropa, y también entra un pobre con vestidura vil,  
-> <sup>3</sup> Y tuviereis respeto al que trae la vestidura preciosa, y le dijereis: Siéntate tú aquí en buen lugar: y dijereis al pobre: Estáte tú allí en pie; ó siéntate aquí debajo de mi estrado:  
-> <sup>4</sup> ¿No juzgáis en vosotros mismos, y venís á ser jueces de pensamientos malos?  
+> <sup>1</sup> Hermanos mios, no intenteis conciliar la fe de nuestro glorioso Señor Jesu-Christo con la acepcion de personas.  
+> <sup>2</sup> Porque si entrando en vuestra congregacion un hombre con sortija de oro y ropa preciosa, y entrando al mismo tiempo un pobre con un mal vestido,  
+> <sup>3</sup> Poneis los ojos en el que viene con vestido brillante, y le decís: Siéntate tú aquí en este buen lugar: diciendo por el contrario al pobre: Tú estáte allí en pié; ó siéntate acá á mis piés:  
+> <sup>4</sup> ¿No es claro que formais un tribunal injusto dentro de vosotros mismos, y os haceis jueces de sentencias injustas?  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1143,22 +1143,22 @@ Respuesta: «Entiendo que quieren elegir, pero dejar fuera por la ropa trata peo
 
 **El pasaje de esta clase**
 
-**Miqueas 6:8**
+**Miqueas 6,8**
 
-> <sup>8</sup> Oh hombre, él te ha declarado qué sea lo bueno, y qué pida de ti Jehová: solamente hacer juicio, y amar misericordia, y humillarte para andar con tu Dios.  
+> <sup>8</sup> Oh hombre, responde el Profeta, yo te mostraré lo que conviene hacer, y lo que el Señor pide de tí: que es el que obres con justicia, y que ames la misericordia, y que andes solícito en el servicio de tu Dios.  
 
-**Lucas 10:30-37**
+**Lucas 10,30-37**
 
-> <sup>30</sup> Y respondiendo Jesús, dijo: Un hombre descendía de Jerusalem á Jericó, y cayó en manos de ladrones, los cuales le despojaron; é hiriéndole, se fueron, dejándole medio muerto.  
-> <sup>31</sup> Y aconteció, que descendió un sacerdote por aquel camino, y viéndole, se pasó de un lado.  
-> <sup>32</sup> Y asimismo un Levita, llegando cerca de aquel lugar, y viéndole, se pasó de un lado.  
-> <sup>33</sup> Mas un Samaritano que transitaba, viniendo cerca de él, y viéndole, fué movido á misericordia;  
-> <sup>34</sup> Y llegándose, vendó sus heridas, echándo les aceite y vino; y poniéndole sobre su cabalgadura, llevóle al mesón, y cuidó de él.  
-> <sup>35</sup> Y otro día al partir, sacó dos denarios, y diólos al huésped, y le dijo: Cuídamele; y todo lo que de más gastares, yo cuando vuelva te lo pagaré.  
-> <sup>36</sup> ¿Quién, pues, de estos tres te parece que fué el prójimo de aquél que cayó en manos de los ladrones?  
-> <sup>37</sup> Y él dijo: El que usó con él de misericordia. Entonces Jesús le dijo: Ve, y haz tú lo mismo.  
+> <sup>30</sup> Entonces Jesus tomando la palabra, dijo: Bajaba un hombre de Jerusalem á Jerichó, y cayó en manos de ladrones, que le despojaron de todo, le cubrieron de heridas, y se fueron, dejándole medio muerto.  
+> <sup>31</sup> Bajaba casualmente por el mismo camino un sacerdote: y aunque le vió, pasóse de largo.  
+> <sup>32</sup> Igualmente un Levita, á pesar de que se halló vecino al sitio, y le miró, tiró adelante.  
+> <sup>33</sup> Pero un pasajero de nacion Samaritano, llegóse á donde estaba: y viéndole movióse á compasion.  
+> <sup>34</sup> Y arrimándose, vendó sus heridas, bañándolas con aceite, y vino: y subiéndole en su cabalgadura, le condujo al meson, y cuidó de él en un todo.  
+> <sup>35</sup> Al dia siguiente sacó dos denarios de plata, y dióselos al mesonero, diciéndole: Cúidame este hombre: y todo lo que gastares de mas, yo te lo abonaré á mi vuelta.  
+> <sup>36</sup> ¿Quién de estos tres te parece haber sido prójimo del que cayó en manos de los ladrones?  
+> <sup>37</sup> Aquel, respondió el doctor, que usó con él de misericordia. Pues anda, díjole Jesus, y haz tú otro tanto.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

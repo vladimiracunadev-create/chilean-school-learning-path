@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,16 +67,16 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**1 Corintios 12:21-26**
+**1 Corintios 12,21-26**
 
-> <sup>21</sup> Ni el ojo puede decir á la mano: No te he menester: ni asimismo la cabeza á los pies: No tengo necesidad de vosotros.  
-> <sup>22</sup> Antes, mucho más los miembros del cuerpo que parecen más flacos, son necesarios;  
-> <sup>23</sup> Y á aquellos del cuerpo que estimamos ser más viles, á éstos vestimos más honrosamente; y los que en nosotros son menos honestos, tienen más compostura.  
-> <sup>24</sup> Porque los que en nosotros son más honestos, no tienen necesidad: mas Dios ordenó el cuerpo, dando más abundante honor al que le faltaba;  
-> <sup>25</sup> Para que no haya desavenencia en el cuerpo, sino que los miembros todos se interesen los unos por los otros.  
-> <sup>26</sup> Por manera que si un miembro padece, todos los miembros á una se duelen; y si un miembro es honrado, todos los miembros á una se gozan.  
+> <sup>21</sup> Ni puede decir el ojo á la mano: No he menester tu ayuda: ni la cabeza á los piés: No me sois necesarios.  
+> <sup>22</sup> Antes bien aquellos miembros que parecen los mas débiles del cuerpo, son los mas necesarios:  
+> <sup>23</sup> Y á los miembros del cuerpo que juzgamos mas viles, á estos ceñimos de mayor adorno; y cubrimos con mas cuidado y honestidad aquellos que son menos honestos.  
+> <sup>24</sup> Al contrario nuestras partes ó miembros honestos, como la cara, manos, ojos, etc., no han menester nada de eso: pero Dios ha puesto tal órden en todo el cuerpo, que se honra mas lo que de suyo es menos digno de honor,  
+> <sup>25</sup> Á fin de que no haya cisma ó division en el cuerpo, antes tengan los miembros la misma solicitud unos de otros.  
+> <sup>26</sup> Por donde si un miembro padece, todos los miembros se compadecen: y si un miembro es honrado, todos los miembros se gozan con él.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -696,19 +696,19 @@ Respuesta: Hay solidaridad por el compromiso sostenido y justicia por el reparto
 
 **El pasaje de esta clase**
 
-**Isaías 58:6-7**
+**Isaías 58,6-7**
 
-> <sup>6</sup> ¿No es antes el ayuno que yo escogí, desatar las ligaduras de impiedad, deshacer los haces de opresión, y dejar ir libres á los quebrantados, y que rompáis todo yugo?  
-> <sup>7</sup> ¿No es que partas tu pan con el hambriento, y á los pobres errantes metas en casa; que cuando vieres al desnudo, lo cubras, y no te escondas de tu carne?  
+> <sup>6</sup> ¿Acaso el ayuno que yo estimo no es mas bien el que tú deshagas los injustos contratos, que canceles las obligaciones usurarias que oprimen, que dejes en libertad á los que han quebrado, y quites todo gravámen?  
+> <sup>7</sup> ¿Que partas tu pan con el hambriento, y que á los pobres, y á los que no tienen hogar, los acojas en tu casa, y vistas al que veas desnudo, y no desprecies tu propia carne ó á tu prójimo?  
 
-**Hechos 4:32-35**
+**Hechos 4,32-35**
 
-> <sup>32</sup> Y la multitud de los que habían creído era de un corazón y un alma: y ninguno decía ser suyo algo de lo que poseía; mas todas las cosas les eran comunes.  
-> <sup>33</sup> Y los apóstoles daban testimonio de la resurrección del Señor Jesús con gran esfuerzo; y gran gracia era en todos ellos.  
-> <sup>34</sup> Que ningún necesitado había entre ellos: porque todos los que poseían heredades ó casas, vendiéndolas, traían el precio de lo vendido,  
-> <sup>35</sup> Y lo ponían á los pies de los apóstoles; y era repartido á cada uno según que había menester.  
+> <sup>32</sup> Toda la multitud de los fieles tenia un mismo corazon, y una misma alma: ni habia entre ellos quien considerase como suyo lo que poseia, sino que tenian todas las cosas en comun.  
+> <sup>33</sup> Los Apóstoles con gran valor daban testimonio de la resurreccion de Jesu-Christo Señor nuestro: y en todos los fieles resplandecia la gracia con abundancia.  
+> <sup>34</sup> Así es que no habia entre ellos persona necesitada; pues todos los que tenian posesiones ó casas, vendiéndolas, traian el precio de ellas,  
+> <sup>35</sup> Y le ponian á los piés de los Apóstoles, el cual despues se distribuia segun la necesidad de cada uno.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

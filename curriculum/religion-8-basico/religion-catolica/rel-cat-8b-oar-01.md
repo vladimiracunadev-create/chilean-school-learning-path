@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,20 +68,20 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **Salmo 24**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 23. Se muestra el salmo completo.*
 
-> <sup>1</sup> Salmo de David. DE Jehová es la tierra y su plenitud; el mundo, y los que en él habitan.  
-> <sup>2</sup> Porque él la fundó sobre los mares, y afirmóla sobre los ríos.  
-> <sup>3</sup> ¿Quién subirá al monte de Jehová? ¿y quién estará en el lugar de su santidad?  
-> <sup>4</sup> El limpio de manos, y puro de corazón: el que no ha elevado su alma á la vanidad, ni jurado con engaño.  
-> <sup>5</sup> El recibirá bendición de Jehová, y justicia del Dios de salud.  
-> <sup>6</sup> Tal es la generación de los que le buscan, de los que buscan tu rostro, oh Dios de Jacob. (Selah.)  
-> <sup>7</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
-> <sup>8</sup> ¿Quién es este Rey de gloria? Jehová el fuerte y valiente, Jehová el poderoso en batalla.  
-> <sup>9</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
-> <sup>10</sup> ¿Quién es este Rey de gloria? Jehová de los ejércitos, él es el Rey de la gloria. (Selah.)  
+> <sup>1</sup> Para el primer dia de la semana: Salmo de David. Del Señor es la tierra, y cuanto ella contiene: el mundo, y todos sus habitadores:  
+> <sup>2</sup> Porque él la estableció superior á los mares, y la colocó mas alta que los rios.  
+> <sup>3</sup> ¿Quién subirá al monte del Señor? ¿Ó quién podrá estar en su Santuario?  
+> <sup>4</sup> El que tiene puras las manos y limpio el corazon; el que no ha recibido en vano su alma, ni hecho juramentos engañosos á su prójimo.  
+> <sup>5</sup> Este es el que obtendrá la bendicion del Señor, y la misericordia de Dios su Salvador.  
+> <sup>6</sup> Tal es el linaje de los que le buscan, de los que anhelan por ver el rostro del Dios de Jacob.  
+> <sup>7</sup> Levantad, oh príncipes, vuestras puertas, y elevaos vosotras, oh puertas de la eternidad; y entrará el Rey de la gloria.  
+> <sup>8</sup> ¿Quién es ese Rey de la gloria? Es el Señor fuerte y poderoso: el Señor poderoso en las batallas.  
+> <sup>9</sup> Levantad, oh príncipes, vuestras puertas, y elevaos vosotras, oh puertas de la eternidad; y entrará el Rey de la gloria.  
+> <sup>10</sup> ¿Quién es ese Rey de la gloria? El Señor de los ejércitos, ese es el Rey de la gloria.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -291,11 +291,11 @@ Respuesta: Respeto y gratitud hacia la tierra que sostiene la vida
 
 **El pasaje de esta clase**
 
-**Génesis 2:15**
+**Génesis 2,15**
 
-> <sup>15</sup> Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.  
+> <sup>15</sup> Tomó pues el Señor Dios al hombre, y púsole en el paraíso de delicias, para que le cultivase y guardase:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -505,11 +505,11 @@ Respuesta: Ambas incluyen relación con lo divino, pero una es una ceremonia map
 
 **El pasaje de esta clase**
 
-**Hechos 20:35**
+**Hechos 20,35**
 
-> <sup>35</sup> En todo os he enseñado que, trabajando así, es necesario sobrellevar á los enfermos, y tener presente las palabras del Señor Jesús, el cual dijo: Más bienaventurada cosa es dar que recibir.  
+> <sup>35</sup> Yo os he hecho ver en toda mi conducta, que trabajando de esta suerte, es como se debe sobrellevar á los flacos, y tener presente las palabras del Señor Jesus, cuando dijo: Mucho mayor dicha es el dar, que el recibir.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -719,13 +719,15 @@ Respuesta: No es lo mismo, porque la fruta se da sin esperar retorno y el ayni e
 
 **El pasaje de esta clase**
 
-**Hechos 14:15-17**
+**Hechos 14,15-17**
 
-> <sup>15</sup> Y diciendo: Varones, ¿por qué hacéis esto? Nosotros también somos hombres semejantes á vosotros, que os anunciamos que de estas vanidades os convirtáis al Dios vivo, que hizo el cielo y la tierra, y la mar, y todo lo que está en ellos:  
-> <sup>16</sup> El cual en las edades pasadas ha dejado á todas las gentes andar en sus caminos;  
-> <sup>17</sup> Si bien no se dejó á sí mismo sin testimonio, haciendo bien, dándonos lluvias del cielo y tiempos fructíferos, hinchiendo de mantenimiento y de alegría nuestros corazones.  
+*En esta Biblia, que sigue la numeración de la Vulgata, estos versículos son 14,14-16.*
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+> <sup>14</sup> Y diciendo: Hombres, ¿qué es lo que haceis? tambien somos nosotros, de la misma manera que vosotros, hombres mortales que venimos á predicaros que, dejadas esas vanas deidades, os convirtais al Dios vivo, que ha criado el cielo, la tierra, el mar, y todo cuanto en ellos se contiene:  
+> <sup>15</sup> Que si bien en los tiempos pasados permitió que las naciones echasen cada cual por su camino,  
+> <sup>16</sup> No dejó con todo de dar testimonio de quién era, ó de su Divinidad, haciendo beneficios desde el cielo, enviando lluvias, y los buenos temporales para los frutos, dándonos abundancia de manjares, y llenando de alegría nuestros corazones.  
+
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -935,12 +937,12 @@ Respuesta: Lluvias y cosechas, leídas desde la fe cristiana como testimonio de 
 
 **El pasaje de esta clase**
 
-**Hechos 10:34-35**
+**Hechos 10,34-35**
 
-> <sup>34</sup> Entonces Pedro, abriendo su boca, dijo: Por verdad hallo que Dios no hace acepción de personas;  
-> <sup>35</sup> Sino que de cualquiera nación que le teme y obra justicia, se agrada.  
+> <sup>34</sup> Entonces Pedro, dando principio á su discurso, habló de esta manera: Verdaderamente acabé de conocer que Dios no hace acepcion de personas:  
+> <sup>35</sup> Sino que en cualquiera nacion, el que le teme, y obra bien, merece su agrado.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1150,31 +1152,33 @@ Respuesta: Según este texto, Dios no hace diferencias entre naciones
 
 **El pasaje de esta clase**
 
-**Génesis 1:26-27**
+**Génesis 1,26-27**
 
-> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
-> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>26</sup> Y por fin dijo: Hagamos al hombre á imágen y semejanza nuestra; y domine á los peces del mar, y á las aves del cielo, y á las bestias, y á toda la tierra, y á todo reptil que se mueve sobre la tierra.  
+> <sup>27</sup> Crió pues Dios al hombre á imágen suya: á imágen de Dios le crió: criólos varon y hembra.  
 
 **Salmo 24**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 23. Se muestra el salmo completo.*
 
-> <sup>1</sup> Salmo de David. DE Jehová es la tierra y su plenitud; el mundo, y los que en él habitan.  
-> <sup>2</sup> Porque él la fundó sobre los mares, y afirmóla sobre los ríos.  
-> <sup>3</sup> ¿Quién subirá al monte de Jehová? ¿y quién estará en el lugar de su santidad?  
-> <sup>4</sup> El limpio de manos, y puro de corazón: el que no ha elevado su alma á la vanidad, ni jurado con engaño.  
-> <sup>5</sup> El recibirá bendición de Jehová, y justicia del Dios de salud.  
-> <sup>6</sup> Tal es la generación de los que le buscan, de los que buscan tu rostro, oh Dios de Jacob. (Selah.)  
-> <sup>7</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
-> <sup>8</sup> ¿Quién es este Rey de gloria? Jehová el fuerte y valiente, Jehová el poderoso en batalla.  
-> <sup>9</sup> Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria.  
-> <sup>10</sup> ¿Quién es este Rey de gloria? Jehová de los ejércitos, él es el Rey de la gloria. (Selah.)  
+> <sup>1</sup> Para el primer dia de la semana: Salmo de David. Del Señor es la tierra, y cuanto ella contiene: el mundo, y todos sus habitadores:  
+> <sup>2</sup> Porque él la estableció superior á los mares, y la colocó mas alta que los rios.  
+> <sup>3</sup> ¿Quién subirá al monte del Señor? ¿Ó quién podrá estar en su Santuario?  
+> <sup>4</sup> El que tiene puras las manos y limpio el corazon; el que no ha recibido en vano su alma, ni hecho juramentos engañosos á su prójimo.  
+> <sup>5</sup> Este es el que obtendrá la bendicion del Señor, y la misericordia de Dios su Salvador.  
+> <sup>6</sup> Tal es el linaje de los que le buscan, de los que anhelan por ver el rostro del Dios de Jacob.  
+> <sup>7</sup> Levantad, oh príncipes, vuestras puertas, y elevaos vosotras, oh puertas de la eternidad; y entrará el Rey de la gloria.  
+> <sup>8</sup> ¿Quién es ese Rey de la gloria? Es el Señor fuerte y poderoso: el Señor poderoso en las batallas.  
+> <sup>9</sup> Levantad, oh príncipes, vuestras puertas, y elevaos vosotras, oh puertas de la eternidad; y entrará el Rey de la gloria.  
+> <sup>10</sup> ¿Quién es ese Rey de la gloria? El Señor de los ejércitos, ese es el Rey de la gloria.  
 
-**Hechos 14:17**
+**Hechos 14,17**
 
-> <sup>17</sup> Si bien no se dejó á sí mismo sin testimonio, haciendo bien, dándonos lluvias del cielo y tiempos fructíferos, hinchiendo de mantenimiento y de alegría nuestros corazones.  
+*En esta Biblia, que sigue la numeración de la Vulgata, estos versículos son 14,16.*
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+> <sup>16</sup> No dejó con todo de dar testimonio de quién era, ó de su Divinidad, haciendo beneficios desde el cielo, enviando lluvias, y los buenos temporales para los frutos, dándonos abundancia de manjares, y llenando de alegría nuestros corazones.  
+
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

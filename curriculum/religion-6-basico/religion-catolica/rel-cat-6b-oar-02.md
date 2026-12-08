@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,16 +66,16 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Hechos 2:42-47**
+**Hechos 2,42-47**
 
-> <sup>42</sup> Y perseveraban en la doctrina de los apóstoles, y en la comunión, y en el partimiento del pan, y en las oraciones.  
-> <sup>43</sup> Y toda persona tenía temor: y muchas maravillas y señales eran hechas por los apóstoles.  
-> <sup>44</sup> Y todos los que creían estaban juntos; y tenían todas las cosas comunes;  
-> <sup>45</sup> Y vendían las posesiones, y las haciendas, y repartíanlas á todos, como cada uno había menester.  
-> <sup>46</sup> Y perseverando unánimes cada día en el templo, y partiendo el pan en las casas, comían juntos con alegría y con sencillez de corazón,  
-> <sup>47</sup> Alabando á Dios, y teniendo gracia con todo el pueblo. Y el Señor añadía cada día á la iglesia los que habían de ser salvos.  
+> <sup>42</sup> Y perseveraban todos en oir las instrucciones de los Apóstoles, y en la comunicacion de la fraccion del pan ó Eucaristía, y en la oracion.  
+> <sup>43</sup> Y toda la gente estaba sobrecogida de un respetuoso temor: porque eran muchos los prodigios, y milagros que hacian los Apóstoles en Jerusalem, de suerte que todos universalmente estaban llenos de espanto.  
+> <sup>44</sup> Los creyentes por su parte vivian unidos entre sí, y nada tenian que no fuese comun para todos ellos.  
+> <sup>45</sup> Vendian sus posesiones y demás bienes, y los repartian entre todos, segun la necesidad de cada uno.  
+> <sup>46</sup> Asistiendo asimismo cada dia largos ratos al templo, unidos con un mismo espíritu, y partiendo el pan por las casas de los fieles, tomaban el alimento con alegría, y sencillez de corazon.  
+> <sup>47</sup> Alabando á Dios, y haciéndose amar de todo el pueblo. Y el Señor aumentaba cada dia el número de los que abrazaban el mismo género de vida para salvarse.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -283,14 +283,14 @@ Respuesta: No; es un dato del club, que sirve para compararlo con la constancia 
 
 **El pasaje de esta clase**
 
-**Hechos 4:32-35**
+**Hechos 4,32-35**
 
-> <sup>32</sup> Y la multitud de los que habían creído era de un corazón y un alma: y ninguno decía ser suyo algo de lo que poseía; mas todas las cosas les eran comunes.  
-> <sup>33</sup> Y los apóstoles daban testimonio de la resurrección del Señor Jesús con gran esfuerzo; y gran gracia era en todos ellos.  
-> <sup>34</sup> Que ningún necesitado había entre ellos: porque todos los que poseían heredades ó casas, vendiéndolas, traían el precio de lo vendido,  
-> <sup>35</sup> Y lo ponían á los pies de los apóstoles; y era repartido á cada uno según que había menester.  
+> <sup>32</sup> Toda la multitud de los fieles tenia un mismo corazon, y una misma alma: ni habia entre ellos quien considerase como suyo lo que poseia, sino que tenian todas las cosas en comun.  
+> <sup>33</sup> Los Apóstoles con gran valor daban testimonio de la resurreccion de Jesu-Christo Señor nuestro: y en todos los fieles resplandecia la gracia con abundancia.  
+> <sup>34</sup> Así es que no habia entre ellos persona necesitada; pues todos los que tenian posesiones ó casas, vendiéndolas, traian el precio de ellas,  
+> <sup>35</sup> Y le ponian á los piés de los Apóstoles, el cual despues se distribuia segun la necesidad de cada uno.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -498,21 +498,21 @@ Respuesta: Venden el campo, llevan el dinero y se reparte
 
 **El pasaje de esta clase**
 
-**Hechos 2:1-11**
+**Hechos 2,1-11**
 
-> <sup>1</sup> Y COMO se cumplieron los días de Pentecostés, estaban todos unánimes juntos;  
-> <sup>2</sup> Y de repente vino un estruendo del cielo como de un viento recio que corría, el cual hinchió toda la casa donde estaban sentados;  
-> <sup>3</sup> Y se les aparecieron lenguas repartidas, como de fuego, que se asentó sobre cada uno de ellos.  
-> <sup>4</sup> Y fueron todos llenos del Espíritu Santo, y comenzaron á hablar en otras lenguas, como el Espíritu les daba que hablasen.  
-> <sup>5</sup> Moraban entonces en Jerusalem Judíos, varones religiosos, de todas las naciones debajo del cielo.  
-> <sup>6</sup> Y hecho este estruendo, juntóse la multitud; y estaban confusos, porque cada uno les oía hablar su propia lengua.  
-> <sup>7</sup> Y estaban atónitos y maravillados, diciendo: He aquí ¿no son Galileos todos estos que hablan?  
-> <sup>8</sup> ¿Cómo, pues, les oímos nosotros hablar cada uno en nuestra lengua en que somos nacidos?  
-> <sup>9</sup> Partos y Medos, y Elamitas, y los que habitamos en Mesopotamia, en Judea y en Capadocia, en el Ponto y en Asia,  
-> <sup>10</sup> En Phrygia y Pamphylia, en Egipto y en las partes de Africa que está de la otra parte de Cirene, y Romanos extranjeros, tanto Judíos como convertidos,  
-> <sup>11</sup> Cretenses y Arabes, les oímos hablar en nuestras lenguas las maravillas de Dios.  
+> <sup>1</sup> Al cumplirse pues los dias de Pentecostés, estaban todos juntos en un mismo lugar:  
+> <sup>2</sup> Cuando de repente sobrevino del cielo un ruido, como de viento impetuoso que soplaba, y llenó toda la casa donde estaban.  
+> <sup>3</sup> Al mismo tiempo vieron aparecer unas como lenguas de fuego, que se repartieron y se asentaron sobre cada uno de ellos:  
+> <sup>4</sup> Entonces fueron llenados todos del Espíritu Santo, y comenzaron á hablar en diversas lenguas las palabras que el Espíritu Santo ponia en su boca.  
+> <sup>5</sup> Habia á la sazon en Jerusalem Judíos piadosos y temerosos de Dios, de todas las naciones del mundo.  
+> <sup>6</sup> Divulgado pues este suceso, acudió una gran multitud de ellos, y quedaron atónitos, al ver que cada uno oia hablar á los Apóstoles en su propia lengua.  
+> <sup>7</sup> Así pasmados todos, y maravillados, se decian unos á otros: ¿Por ventura estos que hablan, no son todos Galiléos rudos é ignorantes?  
+> <sup>8</sup> Pues ¿cómo es que los oimos cada uno de nosotros hablar nuestra lengua nativa?  
+> <sup>9</sup> Parthos, Medos, y Elamitas, los moradores de Mesopotamia, de Judéa, y de Cappadocia, del Ponto y del Ásia,  
+> <sup>10</sup> Los de Phrygia, de Pamphylia, y del Egypto, los de la Lybia, confinante con Cyrene, y los que han venido de Roma,  
+> <sup>11</sup> Tanto Judíos, como Prosélitos, los Cretenses y los Árabes: los oimos hablar en nuestras propias lenguas las maravillas de Dios.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -720,17 +720,17 @@ Respuesta: Cultura
 
 **El pasaje de esta clase**
 
-**Hechos 6:1-7**
+**Hechos 6,1-7**
 
-> <sup>1</sup> EN aquellos días, creciendo el número de los discípulos, hubo murmuración de los Griegos contra los Hebreos, de que sus viudas eran menospreciadas en el ministerio cotidiano.  
-> <sup>2</sup> Así que, los doce convocaron la multitud de los discípulos, y dijeron: No es justo que nosotros dejemos la palabra de Dios, y sirvamos á las mesas.  
-> <sup>3</sup> Buscad pues, hermanos, siete varones de vosotros de buen testimonio, llenos de Espíritu Santo y de sabiduría, los cuales pongamos en esta obra.  
-> <sup>4</sup> Y nosotros persistiremos en la oración, y en el ministerio de la palabra.  
-> <sup>5</sup> Y plugo el parecer á toda la multitud; y eligieron á Esteban, varón lleno de fe y de Espíritu Santo, y á Felipe, y á Prócoro, y á Nicanor, y á Timón, y á Parmenas, y á Nicolás, prosélito de Antioquía:  
-> <sup>6</sup> A estos presentaron delante de los apóstoles, los cuales orando les pusieron las manos encima.  
-> <sup>7</sup> Y crecía la palabra del Señor, y el número de los discípulos se multiplicaba mucho en Jerusalem: también una gran multitud de los sacerdotes obedecía á la fe.  
+> <sup>1</sup> Por aquellos dias, creciendo el número de los discípulos, se suscitó una queja de los Judíos Griegos contra los Judíos Hebreos ó nacidos en el país, porque no se hacia caso de sus viudas en el servicio ó distribucion del sustento diario.  
+> <sup>2</sup> En atencion á esto, los doce Apóstoles convocando á todos los discípulos, les dijeron: No es justo que nosotros descuidemos la predicacion de la palabra de Dios, por tener cuidado de las mesas.  
+> <sup>3</sup> Por tanto, hermanos, nombrad de entre vosotros siete sugetos de buena fama, llenos del Espíritu Santo, y de inteligencia, á los cuales encarguemos este ministerio.  
+> <sup>4</sup> Y con esto podremos nosotros emplearnos enteramente en la oracion, y en la predicacion de la palabra divina.  
+> <sup>5</sup> Pareció bien esta propuesta á toda la asamblea; y así nombraron á Esteban, varon lleno de fe, y del Espíritu Santo, y á Phelipe y á Prochoro, á Nicanor y á Timon, á Parmenas y á Nicolás prosélito Antiocheno.  
+> <sup>6</sup> Presentáronlos á los Apóstoles, los cuales, haciendo oracion, les impusieron las manos ó consagraron.  
+> <sup>7</sup> Entre tanto la palabra de Dios iba fructificando, y multiplicándose sobremanera el número de los discípulos en Jerusalem: y sujetábanse tambien á la fe muchos de los sacerdotes.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -938,16 +938,16 @@ Respuesta: Para atender el servicio sin descuidar el anuncio de la palabra de Di
 
 **El pasaje de esta clase**
 
-**Romanos 14:1-6**
+**Romanos 14,1-6**
 
-> <sup>1</sup> RECIBID al flaco en la fe, pero no para contiendas de disputas.  
-> <sup>2</sup> Porque uno cree que se ha de comer de todas cosas: otro que es débil, come legumbres.  
-> <sup>3</sup> El que come, no menosprecie al que no come: y el que no come, no juzgue al que come; porque Dios le ha levantado.  
-> <sup>4</sup> ¿Tú quién eres que juzgas al siervo ajeno? para su señor está en pie, ó cae: mas se afirmará; que poderoso es el Señor para afirmarle.  
-> <sup>5</sup> Uno hace diferencia entre día y día; otro juzga iguales todos los días. Cada uno esté asegurado en su ánimo.  
-> <sup>6</sup> El que hace caso del día, háce lo para el Señor: y el que no hace caso del día, no lo hace para el Señor. El que come, come para el Señor, porque da gracias á Dios; y el que no come, no come para el Señor, y da gracias á Dios.  
+> <sup>1</sup> Tratad con caridad al que todavía es flaco en la fe ó poco instruido en ella, sin andar con él en disputas de opiniones.  
+> <sup>2</sup> Porque tal hay que tiene por lícito el comer de todo: mientras el flaco no comerá sino legumbres ó verduras.  
+> <sup>3</sup> El que de todo come, no desprecie ni condene al que no se atreve á comer de todo: y el que no come de todo, no se meta en juzgar al que come: pues que Dios le ha recibido por suyo ó en su Iglesia.  
+> <sup>4</sup> ¿Quién eres tú, para juzgar al que es siervo de otro? Si cae, ó si se mantiene firme, esto pertenece á su amo: pero firme se mantendrá: pues poderoso es Dios para sostenerle.  
+> <sup>5</sup> Del mismo modo tambien uno hace diferencia entre dia y dia: al paso que otro tiene todos los dias por iguales: cada uno obre segun le dicte su recta conciencia.  
+> <sup>6</sup> El que hace distincion de dias, la hace para agradar á el Señor. Y el que come de todo, para agradar á el Señor come: pues da gracias á Dios. Y el que se abstiene de ciertas viandas, por respeto al Señor lo hace: y así es que da gracias á Dios.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1155,33 +1155,33 @@ Respuesta: Retirar el insulto, explicar su razón y escuchar la de Julieta
 
 **El pasaje de esta clase**
 
-**Hechos 2:42-47**
+**Hechos 2,42-47**
 
-> <sup>42</sup> Y perseveraban en la doctrina de los apóstoles, y en la comunión, y en el partimiento del pan, y en las oraciones.  
-> <sup>43</sup> Y toda persona tenía temor: y muchas maravillas y señales eran hechas por los apóstoles.  
-> <sup>44</sup> Y todos los que creían estaban juntos; y tenían todas las cosas comunes;  
-> <sup>45</sup> Y vendían las posesiones, y las haciendas, y repartíanlas á todos, como cada uno había menester.  
-> <sup>46</sup> Y perseverando unánimes cada día en el templo, y partiendo el pan en las casas, comían juntos con alegría y con sencillez de corazón,  
-> <sup>47</sup> Alabando á Dios, y teniendo gracia con todo el pueblo. Y el Señor añadía cada día á la iglesia los que habían de ser salvos.  
+> <sup>42</sup> Y perseveraban todos en oir las instrucciones de los Apóstoles, y en la comunicacion de la fraccion del pan ó Eucaristía, y en la oracion.  
+> <sup>43</sup> Y toda la gente estaba sobrecogida de un respetuoso temor: porque eran muchos los prodigios, y milagros que hacian los Apóstoles en Jerusalem, de suerte que todos universalmente estaban llenos de espanto.  
+> <sup>44</sup> Los creyentes por su parte vivian unidos entre sí, y nada tenian que no fuese comun para todos ellos.  
+> <sup>45</sup> Vendian sus posesiones y demás bienes, y los repartian entre todos, segun la necesidad de cada uno.  
+> <sup>46</sup> Asistiendo asimismo cada dia largos ratos al templo, unidos con un mismo espíritu, y partiendo el pan por las casas de los fieles, tomaban el alimento con alegría, y sencillez de corazon.  
+> <sup>47</sup> Alabando á Dios, y haciéndose amar de todo el pueblo. Y el Señor aumentaba cada dia el número de los que abrazaban el mismo género de vida para salvarse.  
 
-**Hechos 4:32-35**
+**Hechos 4,32-35**
 
-> <sup>32</sup> Y la multitud de los que habían creído era de un corazón y un alma: y ninguno decía ser suyo algo de lo que poseía; mas todas las cosas les eran comunes.  
-> <sup>33</sup> Y los apóstoles daban testimonio de la resurrección del Señor Jesús con gran esfuerzo; y gran gracia era en todos ellos.  
-> <sup>34</sup> Que ningún necesitado había entre ellos: porque todos los que poseían heredades ó casas, vendiéndolas, traían el precio de lo vendido,  
-> <sup>35</sup> Y lo ponían á los pies de los apóstoles; y era repartido á cada uno según que había menester.  
+> <sup>32</sup> Toda la multitud de los fieles tenia un mismo corazon, y una misma alma: ni habia entre ellos quien considerase como suyo lo que poseia, sino que tenian todas las cosas en comun.  
+> <sup>33</sup> Los Apóstoles con gran valor daban testimonio de la resurreccion de Jesu-Christo Señor nuestro: y en todos los fieles resplandecia la gracia con abundancia.  
+> <sup>34</sup> Así es que no habia entre ellos persona necesitada; pues todos los que tenian posesiones ó casas, vendiéndolas, traian el precio de ellas,  
+> <sup>35</sup> Y le ponian á los piés de los Apóstoles, el cual despues se distribuia segun la necesidad de cada uno.  
 
-**Hechos 6:1-7**
+**Hechos 6,1-7**
 
-> <sup>1</sup> EN aquellos días, creciendo el número de los discípulos, hubo murmuración de los Griegos contra los Hebreos, de que sus viudas eran menospreciadas en el ministerio cotidiano.  
-> <sup>2</sup> Así que, los doce convocaron la multitud de los discípulos, y dijeron: No es justo que nosotros dejemos la palabra de Dios, y sirvamos á las mesas.  
-> <sup>3</sup> Buscad pues, hermanos, siete varones de vosotros de buen testimonio, llenos de Espíritu Santo y de sabiduría, los cuales pongamos en esta obra.  
-> <sup>4</sup> Y nosotros persistiremos en la oración, y en el ministerio de la palabra.  
-> <sup>5</sup> Y plugo el parecer á toda la multitud; y eligieron á Esteban, varón lleno de fe y de Espíritu Santo, y á Felipe, y á Prócoro, y á Nicanor, y á Timón, y á Parmenas, y á Nicolás, prosélito de Antioquía:  
-> <sup>6</sup> A estos presentaron delante de los apóstoles, los cuales orando les pusieron las manos encima.  
-> <sup>7</sup> Y crecía la palabra del Señor, y el número de los discípulos se multiplicaba mucho en Jerusalem: también una gran multitud de los sacerdotes obedecía á la fe.  
+> <sup>1</sup> Por aquellos dias, creciendo el número de los discípulos, se suscitó una queja de los Judíos Griegos contra los Judíos Hebreos ó nacidos en el país, porque no se hacia caso de sus viudas en el servicio ó distribucion del sustento diario.  
+> <sup>2</sup> En atencion á esto, los doce Apóstoles convocando á todos los discípulos, les dijeron: No es justo que nosotros descuidemos la predicacion de la palabra de Dios, por tener cuidado de las mesas.  
+> <sup>3</sup> Por tanto, hermanos, nombrad de entre vosotros siete sugetos de buena fama, llenos del Espíritu Santo, y de inteligencia, á los cuales encarguemos este ministerio.  
+> <sup>4</sup> Y con esto podremos nosotros emplearnos enteramente en la oracion, y en la predicacion de la palabra divina.  
+> <sup>5</sup> Pareció bien esta propuesta á toda la asamblea; y así nombraron á Esteban, varon lleno de fe, y del Espíritu Santo, y á Phelipe y á Prochoro, á Nicanor y á Timon, á Parmenas y á Nicolás prosélito Antiocheno.  
+> <sup>6</sup> Presentáronlos á los Apóstoles, los cuales, haciendo oracion, les impusieron las manos ó consagraron.  
+> <sup>7</sup> Entre tanto la palabra de Dios iba fructificando, y multiplicándose sobremanera el número de los discípulos en Jerusalem: y sujetábanse tambien á la fe muchos de los sacerdotes.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

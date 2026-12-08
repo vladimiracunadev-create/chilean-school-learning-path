@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,11 +66,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Juan 10:10**
+**Juan 10,10**
 
-> <sup>10</sup> El ladrón no viene sino para hurtar, y matar, y destruir: yo he venido para que tengan vida, y para que la tengan en abundancia.  
+> <sup>10</sup> El ladron no viene sino para robar, y matar, y hacer estrago. Mas yo he venido para que las ovejas tengan vida, y la tengan en mas abundancia.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,22 +278,22 @@ Respuesta: No resiste el criterio, porque cualquier derrota dejaría la vida sin
 
 **El pasaje de esta clase**
 
-**Mateo 22:34-40**
+**Mateo 22,34-40**
 
-> <sup>34</sup> Entonces los Fariseos, oyendo que había cerrado la boca á los Saduceos, se juntaron á una.  
-> <sup>35</sup> Y preguntó uno de ellos, intérprete de la ley, tentándole y diciendo:  
-> <sup>36</sup> Maestro, ¿cuál es el mandamiento grande en la ley?  
-> <sup>37</sup> Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.  
-> <sup>38</sup> Este es el primero y el grande mandamiento.  
-> <sup>39</sup> Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.  
-> <sup>40</sup> De estos dos mandamientos depende toda la ley y los profetas.  
+> <sup>34</sup> Pero los Phariséos, informados de que habia tapado la boca á los Sadducéos, se mancomunaron:  
+> <sup>35</sup> Y uno de ellos, doctor de la Ley, le preguntó para tentarle:  
+> <sup>36</sup> Maestro, ¿cuál es el mandamiento principal de la Ley?  
+> <sup>37</sup> Respondióle Jesus: Amarás al Señor Dios tuyo de todo tu corazon, y con toda tu alma, y con toda tu mente.  
+> <sup>38</sup> Este es el máximo y primer mandamiento.  
+> <sup>39</sup> El segundo es semejante á este, y es: Amarás á tu prójimo como á tí mismo.  
+> <sup>40</sup> En estos dos mandamientos está cifrada toda la Ley y los profetas.  
 
-**Juan 13:34-35**
+**Juan 13,34-35**
 
-> <sup>34</sup> Un mandamiento nuevo os doy: Que os améis unos á otros: como os he amado, que también os améis los unos á los otros.  
-> <sup>35</sup> En esto conocerán todos que sois mis discípulos, si tuviereis amor los unos con los otros.  
+> <sup>34</sup> Entre tanto un nuevo mandamiento os doy, y es: Que os ameis unos á otros: y que del modo que yo os he amado á vosotros, así tambien os ameis recíprocamente.  
+> <sup>35</sup> Por aquí conocerán todos que sois mis discípulos, si os teneis un tal amor unos á otros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -705,12 +705,12 @@ Respuesta: El acto humaniza porque incluye a alguien y mejora el trato del grupo
 
 **El pasaje de esta clase**
 
-**1 Juan 3:17-18**
+**1 Juan 3,17-18**
 
-> <sup>17</sup> Mas el que tuviere bienes de este mundo, y viere á su hermano tener necesidad, y le cerrare sus entrañas, ¿cómo está el amor de Dios en él?  
-> <sup>18</sup> Hijitos míos, no amemos de palabra ni de lengua, sino de obra y en verdad.  
+> <sup>17</sup> Quien tiene bienes de este mundo, y viendo á su hermano en necesidad, cierra las entrañas para no compadecerse de él: ¿cómo es posible que resida en él la caridad de Dios?  
+> <sup>18</sup> Hijitos mios, no amemos solamente de palabra, y con la lengua, sino con obras y de veras ó sinceramente:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -918,12 +918,12 @@ Respuesta: Escribir cartas pedidas por el centro, organizadas y supervisadas por
 
 **El pasaje de esta clase**
 
-**1 Pedro 3:15-16**
+**1 Pedro 3,15-16**
 
-> <sup>15</sup> Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:  
-> <sup>16</sup> Teniendo buena conciencia, para que en lo que murmuran de vosotros como de malhechores, sean confundidos los que blasfeman vuestra buena conversación en Cristo.  
+> <sup>15</sup> Sino bendecid en vuestros corazones al Señor Jesu-Christo prontos siempre á dar satisfaccion á cualquiera que os pida razon de la esperanza ó religion en que vivís:  
+> <sup>16</sup> Bien que debeis hacerlo con modestia, y circunspeccion, como quien tiene buena conciencia: por manera que, cuando murmuran de vosotros los que calumnian vuestro buen proceder en Christo, queden confundidos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1131,22 +1131,22 @@ Respuesta: «Con gusto te explico por qué esto me da esperanza», dicho sin bur
 
 **El pasaje de esta clase**
 
-**Juan 10:10**
+**Juan 10,10**
 
-> <sup>10</sup> El ladrón no viene sino para hurtar, y matar, y destruir: yo he venido para que tengan vida, y para que la tengan en abundancia.  
+> <sup>10</sup> El ladron no viene sino para robar, y matar, y hacer estrago. Mas yo he venido para que las ovejas tengan vida, y la tengan en mas abundancia.  
 
-**Mateo 22:37-39**
+**Mateo 22,37-39**
 
-> <sup>37</sup> Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.  
-> <sup>38</sup> Este es el primero y el grande mandamiento.  
-> <sup>39</sup> Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.  
+> <sup>37</sup> Respondióle Jesus: Amarás al Señor Dios tuyo de todo tu corazon, y con toda tu alma, y con toda tu mente.  
+> <sup>38</sup> Este es el máximo y primer mandamiento.  
+> <sup>39</sup> El segundo es semejante á este, y es: Amarás á tu prójimo como á tí mismo.  
 
-**1 Juan 3:17-18**
+**1 Juan 3,17-18**
 
-> <sup>17</sup> Mas el que tuviere bienes de este mundo, y viere á su hermano tener necesidad, y le cerrare sus entrañas, ¿cómo está el amor de Dios en él?  
-> <sup>18</sup> Hijitos míos, no amemos de palabra ni de lengua, sino de obra y en verdad.  
+> <sup>17</sup> Quien tiene bienes de este mundo, y viendo á su hermano en necesidad, cierra las entrañas para no compadecerse de él: ¿cómo es posible que resida en él la caridad de Dios?  
+> <sup>18</sup> Hijitos mios, no amemos solamente de palabra, y con la lengua, sino con obras y de veras ó sinceramente:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

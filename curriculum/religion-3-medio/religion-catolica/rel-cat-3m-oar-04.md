@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -272,18 +272,18 @@ Respuesta: No se sostiene: los relatos muestran aprendizajes en hogares distinto
 
 **El pasaje de esta clase**
 
-**Mateo 28:19**
+**Mateo 28,19**
 
-> <sup>19</sup> Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
+> <sup>19</sup> Id pues, é instruid á todas las naciones en el camino de la salud, bautizándolas en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
 
-**Juan 17:20-23**
+**Juan 17,20-23**
 
-> <sup>20</sup> Mas no ruego solamente por éstos, sino también por los que han de creer en mí por la palabra de ellos.  
-> <sup>21</sup> Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.  
-> <sup>22</sup> Y yo, la gloria que me diste les he dado; para que sean una cosa, como también nosotros somos una cosa.  
-> <sup>23</sup> Yo en ellos, y tú en mí, para que sean consumadamente una cosa; que el mundo conozca que tú me enviaste, y que los has amado, como también á mí me has amado.  
+> <sup>20</sup> Pero no ruego solamente por estos, sino tambien por aquellos que han de creer en mí por medio de su predicacion:  
+> <sup>21</sup> Ruego que todos sean una misma cosa: y que como tú ¡oh Padre! estás en mí, y yo en tí por identidad de naturaleza, así sean ellos una misma cosa en nosotros por union de amor: para que crea el mundo que tú me has enviado.  
+> <sup>22</sup> Yo les he dado ya parte de la gloria que tú me diste alimentándolos con mi misma substancia: para que en cierta manera sean una misma cosa, como lo somos nosotros.  
+> <sup>23</sup> Yo estoy en ellos, y tú estás siempre en mí: á fin de que sean consumados en la unidad: y conozca el mundo que tú me has enviado, y amádolos á ellos, como á mí me amaste.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -493,14 +493,14 @@ Respuesta: La imagen del coro ilumina la colaboración, pero no explica por comp
 
 **El pasaje de esta clase**
 
-**Juan 15:12-15**
+**Juan 15,12-15**
 
-> <sup>12</sup> Este es mi mandamiento: Que os améis los unos á los otros, como yo os he amado.  
-> <sup>13</sup> Nadie tiene mayor amor que este, que ponga alguno su vida por sus amigos.  
-> <sup>14</sup> Vosotros sois mis amigos, si hiciereis las cosas que yo os mando.  
-> <sup>15</sup> Ya no os llamaré siervos, porque el siervo no sabe lo que hace su señor: mas os he llamado amigos, porque todas las cosas que oí de mi Padre, os he hecho notorias.  
+> <sup>12</sup> El precepto mio es, que os ameis unos á otros, como yo os he amado á vosotros.  
+> <sup>13</sup> Que nadie tiene amor mas grande, que el que da su vida por sus amigos.  
+> <sup>14</sup> Vosotros sois mis amigos, si haceis lo que yo os mando.  
+> <sup>15</sup> Ya no os llamaré siervos: pues el siervo no es sabedor de lo que hace su amo. Mas á vosotros os he llamado amigos: porque os he hecho y haré saber cuantas cosas oí de mi Padre.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -710,27 +710,29 @@ Respuesta: No humaniza en este punto: las palabras amables no compensan pedir un
 
 **El pasaje de esta clase**
 
-**Marcos 6:30-31**
+**Marcos 6,30-31**
 
-> <sup>30</sup> Y los apóstoles se juntaron con Jesús, y le contaron todo lo que habían hecho, y lo que habían enseñado.  
-> <sup>31</sup> Y él les dijo: Venid vosotros aparte al lugar desierto, y reposad un poco. Porque eran muchos los que iban y venían, que ni aun tenían lugar de comer.  
+> <sup>30</sup> Los Apóstoles, pues, de vuelta á su mision reuniéndose con Jesus, le dieron cuenta de todo lo que habian hecho, y enseñado.  
+> <sup>31</sup> Y él les dijo: Venid á retiraros conmigo en un lugar solitario, y reposareis un poquito. Porque eran tantos los yentes y vinientes, que ni aun tiempo de comer les dejaban.  
 
-**Marcos 9:33-37**
+**Marcos 9,33-37**
 
-> <sup>33</sup> Y llegó á Capernaum; y así que estuvo en casa, les preguntó: ¿Qué disputabais entre vosotros en el camino?  
-> <sup>34</sup> Mas ellos callaron; porque los unos con los otros habían disputado en el camino quién había de ser el mayor.  
-> <sup>35</sup> Entonces sentándose, llamó á los doce, y les dice: Si alguno quiere ser el primero, será el postrero de todos, y el servidor de todos.  
-> <sup>36</sup> Y tomando un niño, púsolo en medio de ellos; y tomándole en sus brazos, les dice:  
-> <sup>37</sup> El que recibiere en mi nombre uno de los tales niños, á mí recibe; y el que á mí recibe, no recibe á mí, mas al que me envió.  
+*En esta Biblia, que sigue la numeración de la Vulgata, estos versículos son 9,32-36.*
 
-**Juan 13:12-15**
+> <sup>32</sup> En esto llegaron á Capharnaum. Y estando ya en casa, les preguntó: ¿De qué ibais tratando en el camino?  
+> <sup>33</sup> Mas ellos callaban, y es que habian tenido en el camino una disputa entre sí, sobre quién de ellos era el mayor de todos.  
+> <sup>34</sup> Entonces Jesus sentándose, llamó á los doce, y les dijo: Si alguno pretende ser el primero, hágase el último de todos, y el siervo de todos.  
+> <sup>35</sup> Y cogiendo á un niño le puso en medio de ellos: y despues de abrazarle, díjoles:  
+> <sup>36</sup> Cualquiera que acogiere á uno de estos niños por amor mio, á mí me acoge: y cualquiera que me acoge, no tanto me acoge á mí, como al que á mí me ha enviado.  
 
-> <sup>12</sup> Así que, después que les hubo lavado los pies, y tomado su ropa, volviéndose á sentar á la mesa, díjoles: ¿Sabéis lo que os he hecho?  
-> <sup>13</sup> Vosotros me llamáis, Maestro, y, Señor: y decís bien; porque lo soy.  
-> <sup>14</sup> Pues si yo, el Señor y el Maestro, he lavado vuestros pies, vosotros también debéis lavar los pies los unos á los otros.  
-> <sup>15</sup> Porque ejemplo os he dado, para que como yo os he hecho, vosotros también hagáis.  
+**Juan 13,12-15**
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+> <sup>12</sup> Despues en fin que les hubo lavado los piés, y tomó otra vez su vestido, puesto de nuevo á la mesa, díjoles: ¿Comprendeis lo que acabo de hacer con vosotros?  
+> <sup>13</sup> Vosotros me llamais Maestro, y Señor: y decís bien; porque lo soy.  
+> <sup>14</sup> Pues si yo, que soy el Maestro, y el Señor, os he lavado los piés: debeis tambien vosotros lavaros los piés uno al otro.  
+> <sup>15</sup> Porque ejemplo os he dado, para que pensando lo que yo he hecho con vosotros, así lo hagais vosotros tambien.  
+
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1146,14 +1148,14 @@ Respuesta: Primero devuelve la idea con fidelidad y después formula una objeci�
 
 **El pasaje de esta clase**
 
-**Juan 15:12-15**
+**Juan 15,12-15**
 
-> <sup>12</sup> Este es mi mandamiento: Que os améis los unos á los otros, como yo os he amado.  
-> <sup>13</sup> Nadie tiene mayor amor que este, que ponga alguno su vida por sus amigos.  
-> <sup>14</sup> Vosotros sois mis amigos, si hiciereis las cosas que yo os mando.  
-> <sup>15</sup> Ya no os llamaré siervos, porque el siervo no sabe lo que hace su señor: mas os he llamado amigos, porque todas las cosas que oí de mi Padre, os he hecho notorias.  
+> <sup>12</sup> El precepto mio es, que os ameis unos á otros, como yo os he amado á vosotros.  
+> <sup>13</sup> Que nadie tiene amor mas grande, que el que da su vida por sus amigos.  
+> <sup>14</sup> Vosotros sois mis amigos, si haceis lo que yo os mando.  
+> <sup>15</sup> Ya no os llamaré siervos: pues el siervo no es sabedor de lo que hace su amo. Mas á vosotros os he llamado amigos: porque os he hecho y haré saber cuantas cosas oí de mi Padre.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

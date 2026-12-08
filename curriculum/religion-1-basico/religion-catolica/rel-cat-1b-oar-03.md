@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -69,34 +69,34 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **Salmo 139**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 138. Se muestra el salmo completo.*
 
-> <sup>1</sup> Al Músico principal: Salmo de David. OH Jehová, tú me has examinado y conocido.  
-> <sup>2</sup> Tú has conocido mi sentarme y mi levantarme, has entendido desde lejos mis pensamientos.  
-> <sup>3</sup> Mi senda y mi acostarme has rodeado, y estás impuesto en todos mis caminos.  
-> <sup>4</sup> Pues aun no está la palabra en mi lengua, y he aquí, oh Jehová, tú la sabes toda.  
-> <sup>5</sup> Detrás y delante me guarneciste, y sobre mí pusiste tu mano.  
-> <sup>6</sup> Más maravillosa es la ciencia que mi capacidad; alta es, no puedo comprenderla.  
-> <sup>7</sup> ¿Adónde me iré de tu espíritu? ¿y adónde huiré de tu presencia?  
-> <sup>8</sup> Si subiere á los cielos, allí estás tú: y si en abismo hiciere mi estrado, he aquí allí tú estás.  
-> <sup>9</sup> Si tomare las alas del alba, y habitare en el extremo de la mar,  
-> <sup>10</sup> Aun allí me guiará tu mano, y me asirá tu diestra.  
-> <sup>11</sup> Si dijere: Ciertamente las tinieblas me encubrirán; aun la noche resplandecerá tocante á mí.  
-> <sup>12</sup> Aun las tinieblas no encubren de ti, y la noche resplandece como el día: lo mismo te son las tinieblas que la luz.  
-> <sup>13</sup> Porque tú poseiste mis riñones; cubrísteme en el vientre de mi madre.  
-> <sup>14</sup> Te alabaré; porque formidables, maravillosas son tus obras: estoy maravillado, y mi alma lo conoce mucho.  
-> <sup>15</sup> No fué encubierto de ti mi cuerpo, bien que en oculto fuí formado, y compaginado en lo más bajo de la tierra.  
-> <sup>16</sup> Mi embrión vieron tus ojos, y en tu libro estaban escritas todas aquellas cosas que fueron luego formadas, sin faltar una de ellas.  
-> <sup>17</sup> Así que ¡cuán preciosos me son, oh Dios, tus pensamientos! ¡cuán multiplicadas son sus cuentas!  
-> <sup>18</sup> Si los cuento, multiplícanse más que la arena: despierto, y aun estoy contigo.  
-> <sup>19</sup> De cierto, oh Dios, matarás al impío; apartaos pues de mí, hombres sanguinarios.  
-> <sup>20</sup> Porque blasfemias dicen ellos contra ti: tus enemigos toman en vano tu nombre.  
-> <sup>21</sup> ¿No tengo en odio, oh Jehová, á los que te aborrecen, y me conmuevo contra tus enemigos?  
-> <sup>22</sup> Aborrézcolos con perfecto odio; téngolos por enemigos.  
-> <sup>23</sup> Examíname, oh Dios, y conoce mi corazón: pruébame y reconoce mis pensamientos:  
-> <sup>24</sup> Y ve si hay en mí camino de perversidad, y guíame en el camino eterno.  
+> <sup>1</sup> Para el fin: Salmo de David. Oh Señor, tú has hecho prueba de mí, y me tienes bien conocido.  
+> <sup>2</sup> Tú sabes cuánto hago, ora esté quieto, ora andando.  
+> <sup>3</sup> De lejos penetras mis pensamientos: averiguaste mis pasos y mis medidas,  
+> <sup>4</sup> Tú previste todas las acciones de mi vida; todo lo sabes, aunque mi lengua no pronuncie palabra.  
+> <sup>5</sup> Todo lo conoces, Señor, lo pasado y lo venidero: tú me formaste, y pusiste sobre mí tu mano bienhechora.  
+> <sup>6</sup> Admirable se ha mostrado tu sabiduría en mi creacion: se ha remontado tanto, que es superior á mi alcance.  
+> <sup>7</sup> ¿Á donde iré yo que me aleje de tu espíritu? ¿Y á dónde huiré que me aparte de tu presencia?  
+> <sup>8</sup> Si subo al cielo, allí estás tú; si bajo al abismo, allí te encuentro.  
+> <sup>9</sup> Si al rayar el alba me pusiere alas, y fuere á posar en el último extremo del mar;  
+> <sup>10</sup> Allá igualmente me conducirá tu mano, y me hallaré bajo del poder de tu diestra.  
+> <sup>11</sup> Tal vez, dije yo, las tinieblas me podrán ocultar: mas la noche se convertirá en claridad para descubrirme en medio de mis placeres.  
+> <sup>12</sup> Porque las tinieblas no son oscuras para tí, y la noche es clara como el dia: oscuridad y claridad son para tí una misma cosa  
+> <sup>13</sup> Tú eres dueño de mis afectos: desde el vientre de mi madre me has tomado por tu cuenta.  
+> <sup>14</sup> Alabarte he, Señor, á vista de tu estupenda grandeza: maravillosas son todas tus obras, de cuyo conocimiento está penetrada toda mi alma.  
+> <sup>15</sup> No te son desconocidos mis huesos formados ocultamente, ni la sustancia mia formada en las entrañas de la tierra.  
+> <sup>16</sup> Todavía era yo un embrion informe, y ya me distinguian tus ojos: todos los mortales están escritos en tu libro: irán y vendrán dias; y ninguno dejará de ser escrito.  
+> <sup>17</sup> Mas yo veo, Dios mio, que tú has honrado sobremanera á tus amigos: su imperio ha llegado á ser sumamente poderoso.  
+> <sup>18</sup> Póngome á contarlos, y veo que son mas que las arenas del mar: me levanto, y me hallo todavía contigo.  
+> <sup>19</sup> ¿No acabarás, oh Dios, con los pecadores? Oh hombres sanguinarios, retiraos de mí:  
+> <sup>20</sup> Vosotros que andais diciendo en vuestro corazon: En vano se hará dueño Israél de tus ciudades.  
+> <sup>21</sup> ¿No es así, Señor, que yo he aborrecido á los que te aborrecian? ¿Y no me consumia interiormente, por causa de tus enemigos?  
+> <sup>22</sup> Odiábalos con ódio extremado, y los miré como á enemigos mios.  
+> <sup>23</sup> Pruébame, oh Dios mio, y sondea mi corazon: examíname y reconoce mis pasos;  
+> <sup>24</sup> Mira si hay en mí algun proceder vicioso, y condúceme por el camino de la eternidad.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -303,16 +303,16 @@ Respuesta: Puede leer el cartel y mostrarle dónde está
 
 **El pasaje de esta clase**
 
-**Génesis 1:26-31**
+**Génesis 1,26-31**
 
-> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
-> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
-> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
-> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
-> <sup>30</sup> Y á toda bestia de la tierra, y á todas las aves de los cielos, y á todo lo que se mueve sobre la tierra, en que hay vida, toda hierba verde les será para comer: y fué así.  
-> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+> <sup>26</sup> Y por fin dijo: Hagamos al hombre á imágen y semejanza nuestra; y domine á los peces del mar, y á las aves del cielo, y á las bestias, y á toda la tierra, y á todo reptil que se mueve sobre la tierra.  
+> <sup>27</sup> Crió pues Dios al hombre á imágen suya: á imágen de Dios le crió: criólos varon y hembra.  
+> <sup>28</sup> Y echóles Dios su bendicion, y dijo: Creced y multiplicaos, y henchid la tierra, y enseñoreaos de ella, y dominad á los peces del mar, y á las aves del cielo, y á todos los animales que se mueven sobre la tierra.  
+> <sup>29</sup> Y añadió Dios: Ved que os he dado todas las yerbas las cuales producen simiente sobre la tierra, y todos los árboles los cuales tienen en sí mismos simiente de su especie, para que os sirvan de alimento á vosotros;  
+> <sup>30</sup> Y á todos los animales de la tierra, y á todas las aves del cielo, y á todos cuantos animales vivientes se mueven sobre la tierra, á fin de que tengan que comer. Y así se hizo.  
+> <sup>31</sup> Y vió Dios todas las cosas que habia hecho: y eran en gran manera buenas. Con lo que de la tarde y de la mañana, se formó el dia sexto.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -519,14 +519,14 @@ Respuesta: El relato cuenta que Dios les dio plantas y frutas para comer
 
 **El pasaje de esta clase**
 
-**1 Corintios 12:4-7**
+**1 Corintios 12,4-7**
 
-> <sup>4</sup> Empero hay repartimiento de dones; mas el mismo Espíritu es.  
-> <sup>5</sup> Y hay repartimiento de ministerios; mas el mismo Señor es.  
-> <sup>6</sup> Y hay repartimiento de operaciones; mas el mismo Dios es el que obra todas las cosas en todos.  
-> <sup>7</sup> Empero á cada uno le es dada manifestación del Espíritu para provecho.  
+> <sup>4</sup> Hay, sí, diversidad de dones espirituales, mas el Espíritu es uno mismo:  
+> <sup>5</sup> Hay tambien diversidad de ministerios, mas el Señor es uno mismo:  
+> <sup>6</sup> Hay asimismo diversidad de operaciones sobrenaturales, mas el mismo Dios es el que obra todas las cosas en todos.  
+> <sup>7</sup> Pero los dones visibles del Espíritu Santo se dan á cada uno para la utilidad.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -733,11 +733,11 @@ Respuesta: Enseñando los pasos a un compañero
 
 **El pasaje de esta clase**
 
-**Marcos 12:31**
+**Marcos 12,31**
 
-> <sup>31</sup> Y el segundo es semejante á él: Amarás á tu prójimo como á ti mismo. No hay otro mandamiento mayor que éstos.  
+> <sup>31</sup> El segundo semejante al primero es: Amarás á tu prójimo como á tí mismo. No hay otro mandamiento que sea mayor que estos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -944,27 +944,27 @@ Respuesta: Pide perdón y ayuda a rearmarla
 
 **El pasaje de esta clase**
 
-**Génesis 1:27**
+**Génesis 1,27**
 
-> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>27</sup> Crió pues Dios al hombre á imágen suya: á imágen de Dios le crió: criólos varon y hembra.  
 
-**1 Corintios 12:14-26**
+**1 Corintios 12,14-26**
 
-> <sup>14</sup> Pues ni tampoco el cuerpo es un miembro, sino muchos.  
-> <sup>15</sup> Si dijere el pie: Porque no soy mano, no soy del cuerpo: ¿por eso no será del cuerpo?  
-> <sup>16</sup> Y si dijere la oreja: Porque no soy ojo, no soy del cuerpo: ¿por eso no será del cuerpo?  
-> <sup>17</sup> Si todo el cuerpo fuese ojo, ¿dónde estaría el oído? Si todo fuese oído, ¿dónde estaría el olfato?  
-> <sup>18</sup> Mas ahora Dios ha colocado los miembros cada uno de ellos en el cuerpo, como quiso.  
-> <sup>19</sup> Que si todos fueran un miembro, ¿dónde estuviera el cuerpo?  
-> <sup>20</sup> Mas ahora muchos miembros son á la verdad, empero un cuerpo.  
-> <sup>21</sup> Ni el ojo puede decir á la mano: No te he menester: ni asimismo la cabeza á los pies: No tengo necesidad de vosotros.  
-> <sup>22</sup> Antes, mucho más los miembros del cuerpo que parecen más flacos, son necesarios;  
-> <sup>23</sup> Y á aquellos del cuerpo que estimamos ser más viles, á éstos vestimos más honrosamente; y los que en nosotros son menos honestos, tienen más compostura.  
-> <sup>24</sup> Porque los que en nosotros son más honestos, no tienen necesidad: mas Dios ordenó el cuerpo, dando más abundante honor al que le faltaba;  
-> <sup>25</sup> Para que no haya desavenencia en el cuerpo, sino que los miembros todos se interesen los unos por los otros.  
-> <sup>26</sup> Por manera que si un miembro padece, todos los miembros á una se duelen; y si un miembro es honrado, todos los miembros á una se gozan.  
+> <sup>14</sup> Que ni tampoco el cuerpo es un solo miembro, sino el conjunto de muchos.  
+> <sup>15</sup> Si dijere el pié: Pues que no soy mano, no soy del cuerpo: ¿dejará por eso de ser del cuerpo?  
+> <sup>16</sup> Y si dijere la oreja: Pues que no soy ojo, no soy del cuerpo: ¿dejará por eso de ser del cuerpo?  
+> <sup>17</sup> Si todo el cuerpo fuese ojo: ¿dónde estaria el oido? Si fuese todo oido: ¿dónde estaria el olfato?  
+> <sup>18</sup> Mas ahora ha puesto Dios en el cuerpo muchos miembros, y los ha colocado en él como le plugo.  
+> <sup>19</sup> Que si todos fuesen un solo miembro: ¿dónde estaria el cuerpo?  
+> <sup>20</sup> Por eso ahora, aunque los miembros sean muchos, el cuerpo es uno.  
+> <sup>21</sup> Ni puede decir el ojo á la mano: No he menester tu ayuda: ni la cabeza á los piés: No me sois necesarios.  
+> <sup>22</sup> Antes bien aquellos miembros que parecen los mas débiles del cuerpo, son los mas necesarios:  
+> <sup>23</sup> Y á los miembros del cuerpo que juzgamos mas viles, á estos ceñimos de mayor adorno; y cubrimos con mas cuidado y honestidad aquellos que son menos honestos.  
+> <sup>24</sup> Al contrario nuestras partes ó miembros honestos, como la cara, manos, ojos, etc., no han menester nada de eso: pero Dios ha puesto tal órden en todo el cuerpo, que se honra mas lo que de suyo es menos digno de honor,  
+> <sup>25</sup> Á fin de que no haya cisma ó division en el cuerpo, antes tengan los miembros la misma solicitud unos de otros.  
+> <sup>26</sup> Por donde si un miembro padece, todos los miembros se compadecen: y si un miembro es honrado, todos los miembros se gozan con él.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1171,45 +1171,45 @@ Respuesta: Se escuchan y acuerdan sin burlarse
 
 **El pasaje de esta clase**
 
-**Génesis 1:26-31**
+**Génesis 1,26-31**
 
-> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
-> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
-> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
-> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
-> <sup>30</sup> Y á toda bestia de la tierra, y á todas las aves de los cielos, y á todo lo que se mueve sobre la tierra, en que hay vida, toda hierba verde les será para comer: y fué así.  
-> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+> <sup>26</sup> Y por fin dijo: Hagamos al hombre á imágen y semejanza nuestra; y domine á los peces del mar, y á las aves del cielo, y á las bestias, y á toda la tierra, y á todo reptil que se mueve sobre la tierra.  
+> <sup>27</sup> Crió pues Dios al hombre á imágen suya: á imágen de Dios le crió: criólos varon y hembra.  
+> <sup>28</sup> Y echóles Dios su bendicion, y dijo: Creced y multiplicaos, y henchid la tierra, y enseñoreaos de ella, y dominad á los peces del mar, y á las aves del cielo, y á todos los animales que se mueven sobre la tierra.  
+> <sup>29</sup> Y añadió Dios: Ved que os he dado todas las yerbas las cuales producen simiente sobre la tierra, y todos los árboles los cuales tienen en sí mismos simiente de su especie, para que os sirvan de alimento á vosotros;  
+> <sup>30</sup> Y á todos los animales de la tierra, y á todas las aves del cielo, y á todos cuantos animales vivientes se mueven sobre la tierra, á fin de que tengan que comer. Y así se hizo.  
+> <sup>31</sup> Y vió Dios todas las cosas que habia hecho: y eran en gran manera buenas. Con lo que de la tarde y de la mañana, se formó el dia sexto.  
 
 **Salmo 139**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 138. Se muestra el salmo completo.*
 
-> <sup>1</sup> Al Músico principal: Salmo de David. OH Jehová, tú me has examinado y conocido.  
-> <sup>2</sup> Tú has conocido mi sentarme y mi levantarme, has entendido desde lejos mis pensamientos.  
-> <sup>3</sup> Mi senda y mi acostarme has rodeado, y estás impuesto en todos mis caminos.  
-> <sup>4</sup> Pues aun no está la palabra en mi lengua, y he aquí, oh Jehová, tú la sabes toda.  
-> <sup>5</sup> Detrás y delante me guarneciste, y sobre mí pusiste tu mano.  
-> <sup>6</sup> Más maravillosa es la ciencia que mi capacidad; alta es, no puedo comprenderla.  
-> <sup>7</sup> ¿Adónde me iré de tu espíritu? ¿y adónde huiré de tu presencia?  
-> <sup>8</sup> Si subiere á los cielos, allí estás tú: y si en abismo hiciere mi estrado, he aquí allí tú estás.  
-> <sup>9</sup> Si tomare las alas del alba, y habitare en el extremo de la mar,  
-> <sup>10</sup> Aun allí me guiará tu mano, y me asirá tu diestra.  
-> <sup>11</sup> Si dijere: Ciertamente las tinieblas me encubrirán; aun la noche resplandecerá tocante á mí.  
-> <sup>12</sup> Aun las tinieblas no encubren de ti, y la noche resplandece como el día: lo mismo te son las tinieblas que la luz.  
-> <sup>13</sup> Porque tú poseiste mis riñones; cubrísteme en el vientre de mi madre.  
-> <sup>14</sup> Te alabaré; porque formidables, maravillosas son tus obras: estoy maravillado, y mi alma lo conoce mucho.  
-> <sup>15</sup> No fué encubierto de ti mi cuerpo, bien que en oculto fuí formado, y compaginado en lo más bajo de la tierra.  
-> <sup>16</sup> Mi embrión vieron tus ojos, y en tu libro estaban escritas todas aquellas cosas que fueron luego formadas, sin faltar una de ellas.  
-> <sup>17</sup> Así que ¡cuán preciosos me son, oh Dios, tus pensamientos! ¡cuán multiplicadas son sus cuentas!  
-> <sup>18</sup> Si los cuento, multiplícanse más que la arena: despierto, y aun estoy contigo.  
-> <sup>19</sup> De cierto, oh Dios, matarás al impío; apartaos pues de mí, hombres sanguinarios.  
-> <sup>20</sup> Porque blasfemias dicen ellos contra ti: tus enemigos toman en vano tu nombre.  
-> <sup>21</sup> ¿No tengo en odio, oh Jehová, á los que te aborrecen, y me conmuevo contra tus enemigos?  
-> <sup>22</sup> Aborrézcolos con perfecto odio; téngolos por enemigos.  
-> <sup>23</sup> Examíname, oh Dios, y conoce mi corazón: pruébame y reconoce mis pensamientos:  
-> <sup>24</sup> Y ve si hay en mí camino de perversidad, y guíame en el camino eterno.  
+> <sup>1</sup> Para el fin: Salmo de David. Oh Señor, tú has hecho prueba de mí, y me tienes bien conocido.  
+> <sup>2</sup> Tú sabes cuánto hago, ora esté quieto, ora andando.  
+> <sup>3</sup> De lejos penetras mis pensamientos: averiguaste mis pasos y mis medidas,  
+> <sup>4</sup> Tú previste todas las acciones de mi vida; todo lo sabes, aunque mi lengua no pronuncie palabra.  
+> <sup>5</sup> Todo lo conoces, Señor, lo pasado y lo venidero: tú me formaste, y pusiste sobre mí tu mano bienhechora.  
+> <sup>6</sup> Admirable se ha mostrado tu sabiduría en mi creacion: se ha remontado tanto, que es superior á mi alcance.  
+> <sup>7</sup> ¿Á donde iré yo que me aleje de tu espíritu? ¿Y á dónde huiré que me aparte de tu presencia?  
+> <sup>8</sup> Si subo al cielo, allí estás tú; si bajo al abismo, allí te encuentro.  
+> <sup>9</sup> Si al rayar el alba me pusiere alas, y fuere á posar en el último extremo del mar;  
+> <sup>10</sup> Allá igualmente me conducirá tu mano, y me hallaré bajo del poder de tu diestra.  
+> <sup>11</sup> Tal vez, dije yo, las tinieblas me podrán ocultar: mas la noche se convertirá en claridad para descubrirme en medio de mis placeres.  
+> <sup>12</sup> Porque las tinieblas no son oscuras para tí, y la noche es clara como el dia: oscuridad y claridad son para tí una misma cosa  
+> <sup>13</sup> Tú eres dueño de mis afectos: desde el vientre de mi madre me has tomado por tu cuenta.  
+> <sup>14</sup> Alabarte he, Señor, á vista de tu estupenda grandeza: maravillosas son todas tus obras, de cuyo conocimiento está penetrada toda mi alma.  
+> <sup>15</sup> No te son desconocidos mis huesos formados ocultamente, ni la sustancia mia formada en las entrañas de la tierra.  
+> <sup>16</sup> Todavía era yo un embrion informe, y ya me distinguian tus ojos: todos los mortales están escritos en tu libro: irán y vendrán dias; y ninguno dejará de ser escrito.  
+> <sup>17</sup> Mas yo veo, Dios mio, que tú has honrado sobremanera á tus amigos: su imperio ha llegado á ser sumamente poderoso.  
+> <sup>18</sup> Póngome á contarlos, y veo que son mas que las arenas del mar: me levanto, y me hallo todavía contigo.  
+> <sup>19</sup> ¿No acabarás, oh Dios, con los pecadores? Oh hombres sanguinarios, retiraos de mí:  
+> <sup>20</sup> Vosotros que andais diciendo en vuestro corazon: En vano se hará dueño Israél de tus ciudades.  
+> <sup>21</sup> ¿No es así, Señor, que yo he aborrecido á los que te aborrecian? ¿Y no me consumia interiormente, por causa de tus enemigos?  
+> <sup>22</sup> Odiábalos con ódio extremado, y los miré como á enemigos mios.  
+> <sup>23</sup> Pruébame, oh Dios mio, y sondea mi corazon: examíname y reconoce mis pasos;  
+> <sup>24</sup> Mira si hay en mí algun proceder vicioso, y condúceme por el camino de la eternidad.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,15 +66,15 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Romanos 12:4-8**
+**Romanos 12,4-8**
 
-> <sup>4</sup> Porque de la manera que en un cuerpo tenemos muchos miembros, empero todos los miembros no tienen la misma operación;  
-> <sup>5</sup> Así muchos somos un cuerpo en Cristo, mas todos miembros los unos de los otros.  
-> <sup>6</sup> De manera que, teniendo diferentes dones según la gracia que nos es dada, si el de profecía, úsese conforme á la medida de la fe;  
-> <sup>7</sup> O si ministerio, en servir; ó el que enseña, en doctrina;  
-> <sup>8</sup> El que exhorta, en exhortar; el que reparte, hágalo en simplicidad; el que preside, con solicitud; el que hace misericordia, con alegría.  
+> <sup>4</sup> Porque así como en un solo cuerpo tenemos muchos miembros, mas no todos los miembros tienen un mismo oficio:  
+> <sup>5</sup> Así nosotros aunque seamos muchos, formamos en Christo un solo cuerpo, siendo todos recíprocamente miembros los unos de los otros.  
+> <sup>6</sup> Tenemos por tanto dones diferentes, segun la gracia que nos es concedida; por lo cual el que ha recibido el don de profecía, úsele siempre segun la regla de la fe,  
+> <sup>7</sup> El que ha sido llamado al ministerio de la Iglesia, dedíquese á su ministerio, el que ha recibido el don de enseñar, aplíquese á enseñar,  
+> <sup>8</sup> El que ha recibido el don de exhortar, exhorte, el que reparte limosna, déla con sencillez, el que preside ó gobierna, sea con vigilancia, el que hace obras de misericordia, hágalas con apacibilidad y alegría.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -282,25 +282,25 @@ Respuesta: La acogida a las visitas
 
 **El pasaje de esta clase**
 
-**1 Corintios 12:12-26**
+**1 Corintios 12,12-26**
 
-> <sup>12</sup> Porque de la manera que el cuerpo es uno, y tiene muchos miembros, empero todos los miembros del cuerpo, siendo muchos, son un cuerpo, así también Cristo.  
-> <sup>13</sup> Porque por un Espíritu somos todos bautizados en un cuerpo, ora Judíos ó Griegos, ora siervos ó libres; y todos hemos bebido de un mismo Espíritu.  
-> <sup>14</sup> Pues ni tampoco el cuerpo es un miembro, sino muchos.  
-> <sup>15</sup> Si dijere el pie: Porque no soy mano, no soy del cuerpo: ¿por eso no será del cuerpo?  
-> <sup>16</sup> Y si dijere la oreja: Porque no soy ojo, no soy del cuerpo: ¿por eso no será del cuerpo?  
-> <sup>17</sup> Si todo el cuerpo fuese ojo, ¿dónde estaría el oído? Si todo fuese oído, ¿dónde estaría el olfato?  
-> <sup>18</sup> Mas ahora Dios ha colocado los miembros cada uno de ellos en el cuerpo, como quiso.  
-> <sup>19</sup> Que si todos fueran un miembro, ¿dónde estuviera el cuerpo?  
-> <sup>20</sup> Mas ahora muchos miembros son á la verdad, empero un cuerpo.  
-> <sup>21</sup> Ni el ojo puede decir á la mano: No te he menester: ni asimismo la cabeza á los pies: No tengo necesidad de vosotros.  
-> <sup>22</sup> Antes, mucho más los miembros del cuerpo que parecen más flacos, son necesarios;  
-> <sup>23</sup> Y á aquellos del cuerpo que estimamos ser más viles, á éstos vestimos más honrosamente; y los que en nosotros son menos honestos, tienen más compostura.  
-> <sup>24</sup> Porque los que en nosotros son más honestos, no tienen necesidad: mas Dios ordenó el cuerpo, dando más abundante honor al que le faltaba;  
-> <sup>25</sup> Para que no haya desavenencia en el cuerpo, sino que los miembros todos se interesen los unos por los otros.  
-> <sup>26</sup> Por manera que si un miembro padece, todos los miembros á una se duelen; y si un miembro es honrado, todos los miembros á una se gozan.  
+> <sup>12</sup> Porque así como el cuerpo humano es uno, y tiene muchos miembros, y todos los miembros con ser muchos, son un solo cuerpo: así tambien el cuerpo místico de Christo.  
+> <sup>13</sup> Á cuyo fin todos nosotros somos bautizados en un mismo Espíritu para componer un solo cuerpo, ya seamos Judíos, ya Gentiles, ya esclavos, ya libres: y todos hemos bebido un mismo Espíritu.  
+> <sup>14</sup> Que ni tampoco el cuerpo es un solo miembro, sino el conjunto de muchos.  
+> <sup>15</sup> Si dijere el pié: Pues que no soy mano, no soy del cuerpo: ¿dejará por eso de ser del cuerpo?  
+> <sup>16</sup> Y si dijere la oreja: Pues que no soy ojo, no soy del cuerpo: ¿dejará por eso de ser del cuerpo?  
+> <sup>17</sup> Si todo el cuerpo fuese ojo: ¿dónde estaria el oido? Si fuese todo oido: ¿dónde estaria el olfato?  
+> <sup>18</sup> Mas ahora ha puesto Dios en el cuerpo muchos miembros, y los ha colocado en él como le plugo.  
+> <sup>19</sup> Que si todos fuesen un solo miembro: ¿dónde estaria el cuerpo?  
+> <sup>20</sup> Por eso ahora, aunque los miembros sean muchos, el cuerpo es uno.  
+> <sup>21</sup> Ni puede decir el ojo á la mano: No he menester tu ayuda: ni la cabeza á los piés: No me sois necesarios.  
+> <sup>22</sup> Antes bien aquellos miembros que parecen los mas débiles del cuerpo, son los mas necesarios:  
+> <sup>23</sup> Y á los miembros del cuerpo que juzgamos mas viles, á estos ceñimos de mayor adorno; y cubrimos con mas cuidado y honestidad aquellos que son menos honestos.  
+> <sup>24</sup> Al contrario nuestras partes ó miembros honestos, como la cara, manos, ojos, etc., no han menester nada de eso: pero Dios ha puesto tal órden en todo el cuerpo, que se honra mas lo que de suyo es menos digno de honor,  
+> <sup>25</sup> Á fin de que no haya cisma ó division en el cuerpo, antes tengan los miembros la misma solicitud unos de otros.  
+> <sup>26</sup> Por donde si un miembro padece, todos los miembros se compadecen: y si un miembro es honrado, todos los miembros se gozan con él.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -508,16 +508,16 @@ Respuesta: Acompañarlo y animarlo como parte del grupo
 
 **El pasaje de esta clase**
 
-**1 Pedro 2:9-10**
+**1 Pedro 2,9-10**
 
-> <sup>9</sup> Mas vosotros sois linaje escogido, real sacerdocio, gente santa, pueblo adquirido, para que anunciéis las virtudes de aquel que os ha llamado de las tinieblas á su luz admirable:  
-> <sup>10</sup> Vosotros, que en el tiempo pasado no erais pueblo, mas ahora sois pueblo de Dios; que en el tiempo pasado no habíais alcanzado misericordia, mas ahora habéis alcanzado misericordia.  
+> <sup>9</sup> Vosotros al contrario sois el linaje escogido, una clase de sacerdotes reyes, gente santa, pueblo de conquista: para publicar las grandezas de aquel que os sacó de las tinieblas á su luz admirable.  
+> <sup>10</sup> Vosotros al contrario no erais tan siquiera pueblo, y ahora sois el pueblo de Dios: que no habiais alcanzado misericordia, y ahora la alcanzasteis.  
 
-**Gálatas 3:28**
+**Gálatas 3,28**
 
-> <sup>28</sup> No hay Judío, ni Griego; no hay siervo, ni libre; no hay varón, ni hembra: porque todos vosotros sois uno en Cristo Jesús.  
+> <sup>28</sup> Ya no hay distincion de Judío, ni Griego: ni de siervo, ni libre: ni tampoco de hombre, ni mujer. Porque todos vosotros sois una cosa en Jesu-Christo.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -725,21 +725,21 @@ Respuesta: No; conviene no suponer y respetar lo que ella decida contar
 
 **El pasaje de esta clase**
 
-**Hechos 10:25-35**
+**Hechos 10,25-35**
 
-> <sup>25</sup> Y como Pedro entró, salió Cornelio á recibirle; y derribándose á sus pies, adoró.  
-> <sup>26</sup> Mas Pedro le levantó, diciendo: Levántate; yo mismo también soy hombre.  
-> <sup>27</sup> Y hablando con él, entró, y halló á muchos que se habían juntado.  
-> <sup>28</sup> Y les dijo: Vosotros sabéis que es abominable á un varón Judío juntarse ó llegarse á extranjero; mas me ha mostrado Dios que á ningún hombre llame común ó inmundo;  
-> <sup>29</sup> Por lo cual, llamado, he venido sin dudar. Así que pregunto: ¿por qué causa me habéis hecho venir?  
-> <sup>30</sup> Entonces Cornelio dijo: Cuatro días ha que á esta hora yo estaba ayuno; y á la hora de nona estando orando en mi casa, he aquí, un varón se puso delante de mí en vestido resplandeciente.  
-> <sup>31</sup> Y dijo: Cornelio, tu oración es oída, y tus limosnas han venido en memoria en la presencia de Dios.  
-> <sup>32</sup> Envía pues á Joppe, y haz venir á un Simón, que tiene por sobrenombre Pedro; éste posa en casa de Simón, curtidor, junto á la mar; el cual venido, te hablará.  
-> <sup>33</sup> Así que, luego envié á ti; y tú has hecho bien en venir. Ahora pues, todos nosotros estamos aquí en la presencia de Dios, para oir todo lo que Dios te ha mandado.  
-> <sup>34</sup> Entonces Pedro, abriendo su boca, dijo: Por verdad hallo que Dios no hace acepción de personas;  
-> <sup>35</sup> Sino que de cualquiera nación que le teme y obra justicia, se agrada.  
+> <sup>25</sup> Estando Pedro para entrar, le salió Cornelio á recibir, y postrándose á sus piés, le adoró.  
+> <sup>26</sup> Mas Pedro le levantó, diciendo: Álzate, que yo no soy mas que un hombre como tú.  
+> <sup>27</sup> Y conversando con él, entró en casa, donde halló reunidas muchas personas,  
+> <sup>28</sup> Y les dijo: No ignorais qué cosa tan abominable sea para un Judío el trabar amistad ó familiarizarse con un extranjero: pero Dios me ha enseñado á no tener á ningun hombre por impuro ó manchado.  
+> <sup>29</sup> Por lo cual, luego que he sido llamado, he venido sin dificultad. Ahora os pregunto: ¿por qué motivo me habeis llamado?  
+> <sup>30</sup> A lo que respondió Cornelio: Cuatro dias hace hoy, que yo estaba orando en mi casa á la hora de nona, cuando hé aquí que se me puso delante un personaje vestido de blanco, y me dijo:  
+> <sup>31</sup> Cornelio, tu oracion ha sido oida benignamente, y se ha hecho mencion de tus limosnas en la presencia de Dios.  
+> <sup>32</sup> Envia pues á Joppe, y haz venir á Simon, por sobrenombre Pedro: el cual está hospedado en casa de Simon el curtidor cerca del mar.  
+> <sup>33</sup> Al punto pues envié por tí; y tú me has hecho la gracia de venir. Ahora pues todos nosotros estamos aquí en tu presencia, para escuchar cuanto el Señor te haya mandado decirnos.  
+> <sup>34</sup> Entonces Pedro, dando principio á su discurso, habló de esta manera: Verdaderamente acabé de conocer que Dios no hace acepcion de personas:  
+> <sup>35</sup> Sino que en cualquiera nacion, el que le teme, y obra bien, merece su agrado.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -947,20 +947,20 @@ Respuesta: Saludarlo, preguntar con respeto e incluirlo en las actividades
 
 **El pasaje de esta clase**
 
-**Juan 4:5-10**
+**Juan 4,5-10**
 
-> <sup>5</sup> Vino, pues, á una ciudad de Samaria que se llamaba Sichâr, junto á la heredad que Jacob dió á José su hijo.  
-> <sup>6</sup> Y estaba allí la fuente de Jacob. Pues Jesús, cansado del camino, así se sentó á la fuente. Era como la hora de sexta.  
-> <sup>7</sup> Vino una mujer de Samaria á sacar agua: y Jesús le dice: Dame de beber.  
-> <sup>8</sup> (Porque sus discípulos habían ido á la ciudad á comprar de comer.)  
-> <sup>9</sup> Y la mujer Samaritana le dice: ¿Cómo tú, siendo Judío, me pides á mí de beber, que soy mujer Samaritana? porque los Judíos no se tratan con los Samaritanos.  
-> <sup>10</sup> Respondió Jesús y díjole: Si conocieses el don de Dios, y quién es el que te dice: Dame de beber: tú pedirías de él, y él te daría agua viva.  
+> <sup>5</sup> Llegó pues á la ciudad de Samaria, llamada Sichar ó Sichem, vecina á la heredad, que Jacob dió á su hijo Joseph.  
+> <sup>6</sup> Aquí estaba el pozo llamado la fuente de Jacob. Jesus pues cansado del camino, sentóse á descansar así sobre el brocal de este pozo. Era ya cerca la hora de sexta.  
+> <sup>7</sup> Vino entonces una mujer Samaritana á sacar agua. Díjole Jesus: Dame de beber.  
+> <sup>8</sup> (Es de advertir que sus discípulos habian ido á la ciudad á comprar de comer.)  
+> <sup>9</sup> Pero la mujer Samaritana le respondió: ¿Cómo tú siendo Judío, me pides de beber á mí, que soy Samaritana? Porque los Judíos no se avienen ó comunican con los Samaritanos.  
+> <sup>10</sup> Díjole Jesus en respuesta: Si tú conocieras el don de Dios, y quién es el que te dice: Dame de beber: puede ser que tú le hubieras pedido á él, y él te hubiera dado agua viva.  
 
-**Juan 4:27**
+**Juan 4,27**
 
-> <sup>27</sup> Y en esto vinieron sus discípulos, y maravilláronse de que hablaba con mujer; mas ninguno dijo: ¿Qué preguntas? ó, ¿Qué hablas con ella?  
+> <sup>27</sup> En esto llegaron sus discípulos: y extrañaban que hablase con aquella mujer. No obstante nadie le dijo: ¿Qué le preguntas, ó por qué hablas con ella?  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1168,48 +1168,48 @@ Respuesta: Pedir ayuda concreta, como «¿nos prestan ideas para el puesto?»
 
 **El pasaje de esta clase**
 
-**1 Corintios 12:12-26**
+**1 Corintios 12,12-26**
 
-> <sup>12</sup> Porque de la manera que el cuerpo es uno, y tiene muchos miembros, empero todos los miembros del cuerpo, siendo muchos, son un cuerpo, así también Cristo.  
-> <sup>13</sup> Porque por un Espíritu somos todos bautizados en un cuerpo, ora Judíos ó Griegos, ora siervos ó libres; y todos hemos bebido de un mismo Espíritu.  
-> <sup>14</sup> Pues ni tampoco el cuerpo es un miembro, sino muchos.  
-> <sup>15</sup> Si dijere el pie: Porque no soy mano, no soy del cuerpo: ¿por eso no será del cuerpo?  
-> <sup>16</sup> Y si dijere la oreja: Porque no soy ojo, no soy del cuerpo: ¿por eso no será del cuerpo?  
-> <sup>17</sup> Si todo el cuerpo fuese ojo, ¿dónde estaría el oído? Si todo fuese oído, ¿dónde estaría el olfato?  
-> <sup>18</sup> Mas ahora Dios ha colocado los miembros cada uno de ellos en el cuerpo, como quiso.  
-> <sup>19</sup> Que si todos fueran un miembro, ¿dónde estuviera el cuerpo?  
-> <sup>20</sup> Mas ahora muchos miembros son á la verdad, empero un cuerpo.  
-> <sup>21</sup> Ni el ojo puede decir á la mano: No te he menester: ni asimismo la cabeza á los pies: No tengo necesidad de vosotros.  
-> <sup>22</sup> Antes, mucho más los miembros del cuerpo que parecen más flacos, son necesarios;  
-> <sup>23</sup> Y á aquellos del cuerpo que estimamos ser más viles, á éstos vestimos más honrosamente; y los que en nosotros son menos honestos, tienen más compostura.  
-> <sup>24</sup> Porque los que en nosotros son más honestos, no tienen necesidad: mas Dios ordenó el cuerpo, dando más abundante honor al que le faltaba;  
-> <sup>25</sup> Para que no haya desavenencia en el cuerpo, sino que los miembros todos se interesen los unos por los otros.  
-> <sup>26</sup> Por manera que si un miembro padece, todos los miembros á una se duelen; y si un miembro es honrado, todos los miembros á una se gozan.  
+> <sup>12</sup> Porque así como el cuerpo humano es uno, y tiene muchos miembros, y todos los miembros con ser muchos, son un solo cuerpo: así tambien el cuerpo místico de Christo.  
+> <sup>13</sup> Á cuyo fin todos nosotros somos bautizados en un mismo Espíritu para componer un solo cuerpo, ya seamos Judíos, ya Gentiles, ya esclavos, ya libres: y todos hemos bebido un mismo Espíritu.  
+> <sup>14</sup> Que ni tampoco el cuerpo es un solo miembro, sino el conjunto de muchos.  
+> <sup>15</sup> Si dijere el pié: Pues que no soy mano, no soy del cuerpo: ¿dejará por eso de ser del cuerpo?  
+> <sup>16</sup> Y si dijere la oreja: Pues que no soy ojo, no soy del cuerpo: ¿dejará por eso de ser del cuerpo?  
+> <sup>17</sup> Si todo el cuerpo fuese ojo: ¿dónde estaria el oido? Si fuese todo oido: ¿dónde estaria el olfato?  
+> <sup>18</sup> Mas ahora ha puesto Dios en el cuerpo muchos miembros, y los ha colocado en él como le plugo.  
+> <sup>19</sup> Que si todos fuesen un solo miembro: ¿dónde estaria el cuerpo?  
+> <sup>20</sup> Por eso ahora, aunque los miembros sean muchos, el cuerpo es uno.  
+> <sup>21</sup> Ni puede decir el ojo á la mano: No he menester tu ayuda: ni la cabeza á los piés: No me sois necesarios.  
+> <sup>22</sup> Antes bien aquellos miembros que parecen los mas débiles del cuerpo, son los mas necesarios:  
+> <sup>23</sup> Y á los miembros del cuerpo que juzgamos mas viles, á estos ceñimos de mayor adorno; y cubrimos con mas cuidado y honestidad aquellos que son menos honestos.  
+> <sup>24</sup> Al contrario nuestras partes ó miembros honestos, como la cara, manos, ojos, etc., no han menester nada de eso: pero Dios ha puesto tal órden en todo el cuerpo, que se honra mas lo que de suyo es menos digno de honor,  
+> <sup>25</sup> Á fin de que no haya cisma ó division en el cuerpo, antes tengan los miembros la misma solicitud unos de otros.  
+> <sup>26</sup> Por donde si un miembro padece, todos los miembros se compadecen: y si un miembro es honrado, todos los miembros se gozan con él.  
 
-**Hechos 10:25-35**
+**Hechos 10,25-35**
 
-> <sup>25</sup> Y como Pedro entró, salió Cornelio á recibirle; y derribándose á sus pies, adoró.  
-> <sup>26</sup> Mas Pedro le levantó, diciendo: Levántate; yo mismo también soy hombre.  
-> <sup>27</sup> Y hablando con él, entró, y halló á muchos que se habían juntado.  
-> <sup>28</sup> Y les dijo: Vosotros sabéis que es abominable á un varón Judío juntarse ó llegarse á extranjero; mas me ha mostrado Dios que á ningún hombre llame común ó inmundo;  
-> <sup>29</sup> Por lo cual, llamado, he venido sin dudar. Así que pregunto: ¿por qué causa me habéis hecho venir?  
-> <sup>30</sup> Entonces Cornelio dijo: Cuatro días ha que á esta hora yo estaba ayuno; y á la hora de nona estando orando en mi casa, he aquí, un varón se puso delante de mí en vestido resplandeciente.  
-> <sup>31</sup> Y dijo: Cornelio, tu oración es oída, y tus limosnas han venido en memoria en la presencia de Dios.  
-> <sup>32</sup> Envía pues á Joppe, y haz venir á un Simón, que tiene por sobrenombre Pedro; éste posa en casa de Simón, curtidor, junto á la mar; el cual venido, te hablará.  
-> <sup>33</sup> Así que, luego envié á ti; y tú has hecho bien en venir. Ahora pues, todos nosotros estamos aquí en la presencia de Dios, para oir todo lo que Dios te ha mandado.  
-> <sup>34</sup> Entonces Pedro, abriendo su boca, dijo: Por verdad hallo que Dios no hace acepción de personas;  
-> <sup>35</sup> Sino que de cualquiera nación que le teme y obra justicia, se agrada.  
+> <sup>25</sup> Estando Pedro para entrar, le salió Cornelio á recibir, y postrándose á sus piés, le adoró.  
+> <sup>26</sup> Mas Pedro le levantó, diciendo: Álzate, que yo no soy mas que un hombre como tú.  
+> <sup>27</sup> Y conversando con él, entró en casa, donde halló reunidas muchas personas,  
+> <sup>28</sup> Y les dijo: No ignorais qué cosa tan abominable sea para un Judío el trabar amistad ó familiarizarse con un extranjero: pero Dios me ha enseñado á no tener á ningun hombre por impuro ó manchado.  
+> <sup>29</sup> Por lo cual, luego que he sido llamado, he venido sin dificultad. Ahora os pregunto: ¿por qué motivo me habeis llamado?  
+> <sup>30</sup> A lo que respondió Cornelio: Cuatro dias hace hoy, que yo estaba orando en mi casa á la hora de nona, cuando hé aquí que se me puso delante un personaje vestido de blanco, y me dijo:  
+> <sup>31</sup> Cornelio, tu oracion ha sido oida benignamente, y se ha hecho mencion de tus limosnas en la presencia de Dios.  
+> <sup>32</sup> Envia pues á Joppe, y haz venir á Simon, por sobrenombre Pedro: el cual está hospedado en casa de Simon el curtidor cerca del mar.  
+> <sup>33</sup> Al punto pues envié por tí; y tú me has hecho la gracia de venir. Ahora pues todos nosotros estamos aquí en tu presencia, para escuchar cuanto el Señor te haya mandado decirnos.  
+> <sup>34</sup> Entonces Pedro, dando principio á su discurso, habló de esta manera: Verdaderamente acabé de conocer que Dios no hace acepcion de personas:  
+> <sup>35</sup> Sino que en cualquiera nacion, el que le teme, y obra bien, merece su agrado.  
 
-**Juan 4:5-10**
+**Juan 4,5-10**
 
-> <sup>5</sup> Vino, pues, á una ciudad de Samaria que se llamaba Sichâr, junto á la heredad que Jacob dió á José su hijo.  
-> <sup>6</sup> Y estaba allí la fuente de Jacob. Pues Jesús, cansado del camino, así se sentó á la fuente. Era como la hora de sexta.  
-> <sup>7</sup> Vino una mujer de Samaria á sacar agua: y Jesús le dice: Dame de beber.  
-> <sup>8</sup> (Porque sus discípulos habían ido á la ciudad á comprar de comer.)  
-> <sup>9</sup> Y la mujer Samaritana le dice: ¿Cómo tú, siendo Judío, me pides á mí de beber, que soy mujer Samaritana? porque los Judíos no se tratan con los Samaritanos.  
-> <sup>10</sup> Respondió Jesús y díjole: Si conocieses el don de Dios, y quién es el que te dice: Dame de beber: tú pedirías de él, y él te daría agua viva.  
+> <sup>5</sup> Llegó pues á la ciudad de Samaria, llamada Sichar ó Sichem, vecina á la heredad, que Jacob dió á su hijo Joseph.  
+> <sup>6</sup> Aquí estaba el pozo llamado la fuente de Jacob. Jesus pues cansado del camino, sentóse á descansar así sobre el brocal de este pozo. Era ya cerca la hora de sexta.  
+> <sup>7</sup> Vino entonces una mujer Samaritana á sacar agua. Díjole Jesus: Dame de beber.  
+> <sup>8</sup> (Es de advertir que sus discípulos habian ido á la ciudad á comprar de comer.)  
+> <sup>9</sup> Pero la mujer Samaritana le respondió: ¿Cómo tú siendo Judío, me pides de beber á mí, que soy Samaritana? Porque los Judíos no se avienen ó comunican con los Samaritanos.  
+> <sup>10</sup> Díjole Jesus en respuesta: Si tú conocieras el don de Dios, y quién es el que te dice: Dame de beber: puede ser que tú le hubieras pedido á él, y él te hubiera dado agua viva.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

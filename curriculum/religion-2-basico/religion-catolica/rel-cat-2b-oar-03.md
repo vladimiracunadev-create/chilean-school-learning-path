@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,11 +67,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Eclesiastés 4:12**
+**Eclesiastés 4,12**
 
-> <sup>12</sup> Y si alguno prevaleciere contra el uno, dos estarán contra él; y cordón de tres dobleces no presto se rompe.  
+> <sup>12</sup> Y si alguien acometiere contra el uno de los dos, ambos le resisten y rechazan. Una cuerda de tres dobleces difícilmente se rompe.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,20 +278,20 @@ Respuesta: Juntos resisten más que uno solo
 
 **El pasaje de esta clase**
 
-**Lucas 19:1-10**
+**Lucas 19,1-10**
 
-> <sup>1</sup> Y HABIENDO entrado Jesús, iba pasando por Jericó;  
-> <sup>2</sup> Y he aquí un varón llamado Zaqueo, el cual era el principal de los publicanos, y era rico;  
-> <sup>3</sup> Y procuraba ver á Jesús quién fuese; mas no podía á causa de la multitud, porque era pequeño de estatura.  
-> <sup>4</sup> Y corriendo delante, subióse á un árbol sicómoro para verle; porque había de pasar por allí.  
-> <sup>5</sup> Y como vino á aquel lugar Jesús, mirando, le vió, y díjole: Zaqueo, date priesa, desciende, porque hoy es necesario que pose en tu casa.  
-> <sup>6</sup> Entonces él descendió apriesa, y le recibió gozoso.  
-> <sup>7</sup> Y viendo esto, todos murmuraban, diciendo que había entrado á posar con un hombre pecador.  
-> <sup>8</sup> Entonces Zaqueo, puesto en pie, dijo al Señor: He aquí, Señor, la mitad de mis bienes doy á los pobres; y si en algo he defraudado á alguno, lo vuelvo con el cuatro tanto.  
-> <sup>9</sup> Y Jesús le dijo: Hoy ha venido la salvación á esta casa; por cuanto él también es hijo de Abraham.  
-> <sup>10</sup> Porque el Hijo del hombre vino á buscar y á salvar lo que se había perdido.  
+> <sup>1</sup> Habiendo Jesus entrado en Jerichó, atravesaba por la ciudad.  
+> <sup>2</sup> Y hé aquí que un hombre muy rico, llamado Zacheo, principal ó jefe entre los publicanos,  
+> <sup>3</sup> Hacia diligencias para conocer á Jesus de vista: y no pudiendo á causa del gentío, por ser de muy pequeña estatura,  
+> <sup>4</sup> Se adelantó corriendo, y subióse sobre un cabrahigo ó higuera silvestre para verle; porque habia de pasar por allí.  
+> <sup>5</sup> Llegado que hubo Jesus á aquel lugar, alzando los ojos le vió, y díjole: Zacheo, baja luego: porque conviene que yo me hospede hoy en tu casa.  
+> <sup>6</sup> Él bajó á toda priesa, y le recibió gozoso:  
+> <sup>7</sup> Todo el mundo al ver esto, murmuraba diciendo que se habia ido á hospedar en casa de un hombre de mala vida.  
+> <sup>8</sup> Mas Zacheo, puesto en presencia del Señor, le dijo: Señor, desde ahora doy yo la mitad de mis bienes á los pobres: y si he defraudado en algo á alguno, le voy á restituir cuatro tantos mas.  
+> <sup>9</sup> Jesus le respondió: Ciertamente que el dia de hoy ha sido dia de salvacion para esta casa: pues que tambien éste es hijo de la fe de Abraham.  
+> <sup>10</sup> Porque el Hijo del hombre ha venido á buscar, y á salvar lo que habia perecido.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -498,12 +498,12 @@ Respuesta: Para poder ver a Jesús
 
 **El pasaje de esta clase**
 
-**Génesis 2:19-20**
+**Génesis 2,19-20**
 
-> <sup>19</sup> Formó, pues, Jehová Dios de la tierra toda bestia del campo, y toda ave de los cielos, y trájolas á Adam, para que viese cómo les había de llamar; y todo lo que Adam llamó á los animales vivientes, ese es su nombre.  
-> <sup>20</sup> Y puso Adam nombres á toda bestia y ave de los cielos y á todo animal del campo: mas para Adam no halló ayuda que estuviese idónea para él.  
+> <sup>19</sup> Formado pues que hubo de la tierra el Señor Dios todos los animales terrestres, y todas las aves del cielo, los trajo á Adam, para que viese cómo los habia de llamar: y en efecto todos los nombres puestos por Adam á los animales vivientes, esos son sus nombres propios.  
+> <sup>20</sup> Llamó pues Adam por sus propios nombres á todos los animales, á todas las aves del cielo, y á todas las bestias de la tierra: mas no se hallaba para Adam ayuda ó compañero á él semejante.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -710,14 +710,14 @@ Respuesta: Pensaron y crearon un nombre para reconocerla
 
 **El pasaje de esta clase**
 
-**Efesios 4:29-32**
+**Efesios 4,29-32**
 
-> <sup>29</sup> Ninguna palabra torpe salga de vuestra boca, sino la que sea buena para edificación, para que dé gracia á los oyentes.  
-> <sup>30</sup> Y no contristéis al Espíritu Santo de Dios, con el cual estáis sellados para el día de la redención.  
-> <sup>31</sup> Toda amargura, y enojo, é ira, y voces, y maledicencia sea quitada de vosotros, y toda malicia:  
-> <sup>32</sup> Antes sed los unos con los otros benignos, misericordiosos, perdonándoos los unos á los otros, como también Dios os perdonó en Cristo.  
+> <sup>29</sup> De vuestra boca no salga ningun discurso malo: sino los que sean buenos para edificacion de la fe que den gracia ó inspiren piedad á los oyentes.  
+> <sup>30</sup> Y no querais contristar con vuestros pecados al Espíritu Santo de Dios: con el cual fuisteis sellados para el dia de la redencion.  
+> <sup>31</sup> Toda amargura, ira, y enojo, y gritería, y maledicencia, con todo género de malicia, destiérrese de vosotros.  
+> <sup>32</sup> Al contrario sed mútuamente afables, compasivos, perdonándoos los unos á los otros, así como tambien Dios os ha perdonado á vosotros por Jesu-Christo.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -924,20 +924,20 @@ Respuesta: «Se está despegando, ¿lo arreglamos juntos?»
 
 **El pasaje de esta clase**
 
-**1 Samuel 3:1-10**
+**1 Samuel 3,1-10**
 
-> <sup>1</sup> Y EL joven Samuel ministraba á Jehová delante de Eli: y la palabra de Jehová era de estima en aquellos días; no había visión manifiesta.  
-> <sup>2</sup> Y aconteció un día, que estando Eli acostado en su aposento, cuando sus ojos comenzaban á oscurecerse, que no podía ver,  
-> <sup>3</sup> Samuel estaba durmiendo en el templo de Jehová, donde el arca de Dios estaba: y antes que la lámpara de Dios fuese apagada,  
-> <sup>4</sup> Jehová llamó á Samuel; y él respondió: Heme aquí.  
-> <sup>5</sup> Y corriendo luego á Eli, dijo: Heme aquí; ¿para qué me llamaste? Y Eli le dijo: Yo no he llamado; vuélvete á acostar. Y él se volvió, y acostóse.  
-> <sup>6</sup> Y Jehová volvió á llamar otra vez á Samuel. Y levantándose Samuel vino á Eli, y dijo: Heme aquí; ¿para qué me has llamado? Y él dijo: Hijo mío, yo no he llamado; vuelve, y acuéstate.  
-> <sup>7</sup> Y Samuel no había conocido aún á Jehová, ni la palabra de Jehová le había sido revelada.  
-> <sup>8</sup> Jehová pues llamó la tercera vez á Samuel. Y él levantándose vino á Eli, y dijo: Heme aquí; ¿para qué me has llamado? Entonces entendió Eli que Jehová llamaba al joven.  
-> <sup>9</sup> Y dijo Eli á Samuel: Ve, y acuéstate: y si te llamare, dirás: Habla, Jehová, que tu siervo oye. Así se fué Samuel, y acostóse en su lugar.  
-> <sup>10</sup> Y vino Jehová, y paróse, y llamó como las otras veces: ¡Samuel, Samuel! Entonces Samuel dijo: Habla, que tu siervo oye.  
+> <sup>1</sup> Entre tanto el jóven Samuel proseguia sirviendo al Señor bajo la direccion de Helí; y la palabra del Señor ó revelacion era rara, y por consiguiente de mucha estima: no era comun en aquellos dias la profecía.  
+> <sup>2</sup> Sucedió pues un dia que estando Helí, cuyos ojos habian perdido ya la facultad de ver, acostado en su aposento,  
+> <sup>3</sup> Y Samuel durmiendo junto á él en el templo del Señor donde estaba el Arca de Dios; hé aquí que el Señor, antes que fuese apagada la lámpara de Dios, ó candelero de oro,  
+> <sup>4</sup> Llamó á Samuel; y respondiendo éste: Aquí estoy;  
+> <sup>5</sup> Corrió al punto á Helí, y díjole: Héme aquí, pues que me has llamado. Helí le dijo: No te he llamado, vuélvete á dormir. Fuése Samuel, y acostóse de nuevo.  
+> <sup>6</sup> Volvió el Señor por segunda vez á llamar á Samuel, y levantándose éste fué á Helí, y le dijo: Héme aquí, ya que me has llamado. Helí le respondió: Hijo mio, yo no te he llamado: vuélvete á dormir.  
+> <sup>7</sup> Y es que Samuel no conocia todavía la voz del Señor; pues hasta entonces no le habia sido revelada la palabra del Señor.  
+> <sup>8</sup> Repitió el Señor y llamó por tercera vez á Samuel; el cual levantándose volvió á Helí,  
+> <sup>9</sup> Diciendo: Héme aquí, pues que me has llamado. Con esto reconoció Helí que era el Señor quien llamaba al jóven; y dijo á Samuel: Vete á dormir; y si te llamare otra vez, responderás: Hablad, oh Señor, que vuestro siervo os escucha. Volvióse pues Samuel á su aposento, y se puso otra vez á dormir.  
+> <sup>10</sup> Vino entonces el Señor, y llegándose á Samuel, le llamó como las otras veces: Samuel, Samuel. A lo que respondió Samuel: Hablad, Señor, que vuestro siervo os escucha.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1144,24 +1144,24 @@ Respuesta: Tres veces
 
 **El pasaje de esta clase**
 
-**Lucas 19:1-10**
+**Lucas 19,1-10**
 
-> <sup>1</sup> Y HABIENDO entrado Jesús, iba pasando por Jericó;  
-> <sup>2</sup> Y he aquí un varón llamado Zaqueo, el cual era el principal de los publicanos, y era rico;  
-> <sup>3</sup> Y procuraba ver á Jesús quién fuese; mas no podía á causa de la multitud, porque era pequeño de estatura.  
-> <sup>4</sup> Y corriendo delante, subióse á un árbol sicómoro para verle; porque había de pasar por allí.  
-> <sup>5</sup> Y como vino á aquel lugar Jesús, mirando, le vió, y díjole: Zaqueo, date priesa, desciende, porque hoy es necesario que pose en tu casa.  
-> <sup>6</sup> Entonces él descendió apriesa, y le recibió gozoso.  
-> <sup>7</sup> Y viendo esto, todos murmuraban, diciendo que había entrado á posar con un hombre pecador.  
-> <sup>8</sup> Entonces Zaqueo, puesto en pie, dijo al Señor: He aquí, Señor, la mitad de mis bienes doy á los pobres; y si en algo he defraudado á alguno, lo vuelvo con el cuatro tanto.  
-> <sup>9</sup> Y Jesús le dijo: Hoy ha venido la salvación á esta casa; por cuanto él también es hijo de Abraham.  
-> <sup>10</sup> Porque el Hijo del hombre vino á buscar y á salvar lo que se había perdido.  
+> <sup>1</sup> Habiendo Jesus entrado en Jerichó, atravesaba por la ciudad.  
+> <sup>2</sup> Y hé aquí que un hombre muy rico, llamado Zacheo, principal ó jefe entre los publicanos,  
+> <sup>3</sup> Hacia diligencias para conocer á Jesus de vista: y no pudiendo á causa del gentío, por ser de muy pequeña estatura,  
+> <sup>4</sup> Se adelantó corriendo, y subióse sobre un cabrahigo ó higuera silvestre para verle; porque habia de pasar por allí.  
+> <sup>5</sup> Llegado que hubo Jesus á aquel lugar, alzando los ojos le vió, y díjole: Zacheo, baja luego: porque conviene que yo me hospede hoy en tu casa.  
+> <sup>6</sup> Él bajó á toda priesa, y le recibió gozoso:  
+> <sup>7</sup> Todo el mundo al ver esto, murmuraba diciendo que se habia ido á hospedar en casa de un hombre de mala vida.  
+> <sup>8</sup> Mas Zacheo, puesto en presencia del Señor, le dijo: Señor, desde ahora doy yo la mitad de mis bienes á los pobres: y si he defraudado en algo á alguno, le voy á restituir cuatro tantos mas.  
+> <sup>9</sup> Jesus le respondió: Ciertamente que el dia de hoy ha sido dia de salvacion para esta casa: pues que tambien éste es hijo de la fe de Abraham.  
+> <sup>10</sup> Porque el Hijo del hombre ha venido á buscar, y á salvar lo que habia perecido.  
 
-**Efesios 4:32**
+**Efesios 4,32**
 
-> <sup>32</sup> Antes sed los unos con los otros benignos, misericordiosos, perdonándoos los unos á los otros, como también Dios os perdonó en Cristo.  
+> <sup>32</sup> Al contrario sed mútuamente afables, compasivos, perdonándoos los unos á los otros, así como tambien Dios os ha perdonado á vosotros por Jesu-Christo.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,14 +67,14 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Santiago 2:14-17**
+**Santiago 2,14-17**
 
-> <sup>14</sup> Hermanos míos, ¿qué aprovechará si alguno dice que tiene fe, y no tiene obras? ¿Podrá la fe salvarle?  
-> <sup>15</sup> Y si el hermano ó la hermana están desnudos, y tienen necesidad del mantenimiento de cada día,  
-> <sup>16</sup> Y alguno de vosotros les dice: Id en paz, calentaos y hartaos; pero no les diereis las cosas que son necesarias para el cuerpo: ¿qué aprovechará?  
-> <sup>17</sup> Así también la fe, si no tuviere obras, es muerta en sí misma.  
+> <sup>14</sup> ¿De qué servirá, hermanos mios, el que uno diga tener fe, si no tiene obras? ¿Por ventura á este tal la fe podrá salvarle?  
+> <sup>15</sup> Caso que un hermano, ó una hermana estén desnudos, y necesitados del alimento diario,  
+> <sup>16</sup> ¿De qué les servirá que alguno de vosotros les diga: Id en paz, defendeos del frio, y comed á satisfaccion: si no les dais lo necesario para reparo del cuerpo?  
+> <sup>17</sup> Así la fe, si no es acompañada de obras, está muerta en sí misma.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -282,22 +282,22 @@ Respuesta: Entregarle los apuntes y acordar un momento para revisar lo pendiente
 
 **El pasaje de esta clase**
 
-**Mateo 5:1-12**
+**Mateo 5,1-12**
 
-> <sup>1</sup> Y VIENDO las gentes, subió al monte; y sentándose, se llegaron á él sus discípulos.  
-> <sup>2</sup> Y abriendo su boca, les enseñaba, diciendo:  
-> <sup>3</sup> Bienaventurados los pobres en espíritu: porque de ellos es el reino de los cielos.  
-> <sup>4</sup> Bienaventurados los que lloran: porque ellos recibirán consolación.  
-> <sup>5</sup> Bienaventurados los mansos: porque ellos recibirán la tierra por heredad.  
-> <sup>6</sup> Bienaventurados los que tienen hambre y sed de justicia: porque ellos serán hartos.  
+> <sup>1</sup> Mas viendo Jesus á todo este gentío, se subió á un monte, donde habiéndose sentado, se le acercaron sus discípulos,  
+> <sup>2</sup> Y abriendo su boca divina, los adoctrinaba diciendo:  
+> <sup>3</sup> Bienaventurados los pobres de espíritu: porque de ellos es el reino de los cielos.  
+> <sup>4</sup> Bienaventurados los mansos y humildes: porque ellos poseerán la tierra.  
+> <sup>5</sup> Bienaventurados los que lloran: porque ellos serán consolados.  
+> <sup>6</sup> Bienaventurados los que tienen hambre y sed de la justicia: porque ellos serán saciados.  
 > <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
-> <sup>8</sup> Bienaventurados los de limpio corazón: porque ellos verán á Dios.  
-> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
-> <sup>10</sup> Bienaventurados los que padecen persecución por causa de la justicia: porque de ellos es el reino de los cielos.  
-> <sup>11</sup> Bienaventurados sois cuando os vituperaren y os persiguieren, y dijeren de vosotros todo mal por mi causa, mintiendo.  
-> <sup>12</sup> Gozaos y alegraos; porque vuestra merced es grande en los cielos: que así persiguieron á los profetas que fueron antes de vosotros.  
+> <sup>8</sup> Bienaventurados los que tienen puro su corazon: porque ellos verán á Dios.  
+> <sup>9</sup> Bienaventurados los pacíficos: porque ellos serán llamados hijos de Dios.  
+> <sup>10</sup> Bienaventurados los que padecen persecucion por la justicia: porque de ellos es el reino de los cielos.  
+> <sup>11</sup> Dichosos sereis cuando los hombres por mi causa os maldijeren, y os persiguieren, y dijeren con mentira toda suerte de mal contra vosotros.  
+> <sup>12</sup> Alegraos entonces y regocijaos, porque es muy grande la recompensa que os aguarda en los cielos: del mismo modo persiguieron á los profetas que ha habido antes de vosotros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -505,17 +505,17 @@ Respuesta: No es fiel: el relato promete algo a los perseguidos, pero la clase n
 
 **El pasaje de esta clase**
 
-**Mateo 5:3-9**
+**Mateo 5,3-9**
 
-> <sup>3</sup> Bienaventurados los pobres en espíritu: porque de ellos es el reino de los cielos.  
-> <sup>4</sup> Bienaventurados los que lloran: porque ellos recibirán consolación.  
-> <sup>5</sup> Bienaventurados los mansos: porque ellos recibirán la tierra por heredad.  
-> <sup>6</sup> Bienaventurados los que tienen hambre y sed de justicia: porque ellos serán hartos.  
+> <sup>3</sup> Bienaventurados los pobres de espíritu: porque de ellos es el reino de los cielos.  
+> <sup>4</sup> Bienaventurados los mansos y humildes: porque ellos poseerán la tierra.  
+> <sup>5</sup> Bienaventurados los que lloran: porque ellos serán consolados.  
+> <sup>6</sup> Bienaventurados los que tienen hambre y sed de la justicia: porque ellos serán saciados.  
 > <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
-> <sup>8</sup> Bienaventurados los de limpio corazón: porque ellos verán á Dios.  
-> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
+> <sup>8</sup> Bienaventurados los que tienen puro su corazon: porque ellos verán á Dios.  
+> <sup>9</sup> Bienaventurados los pacíficos: porque ellos serán llamados hijos de Dios.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -723,15 +723,15 @@ Respuesta: Un rasgo de pobreza de espíritu: reconoce límites y se abre a otras
 
 **El pasaje de esta clase**
 
-**Mateo 5:6**
+**Mateo 5,6**
 
-> <sup>6</sup> Bienaventurados los que tienen hambre y sed de justicia: porque ellos serán hartos.  
+> <sup>6</sup> Bienaventurados los que tienen hambre y sed de la justicia: porque ellos serán saciados.  
 
-**Mateo 5:9**
+**Mateo 5,9**
 
-> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
+> <sup>9</sup> Bienaventurados los pacíficos: porque ellos serán llamados hijos de Dios.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -939,11 +939,11 @@ Respuesta: Una carta respetuosa, revisada por la profesora, que pida soluciones 
 
 **El pasaje de esta clase**
 
-**Mateo 5:7**
+**Mateo 5,7**
 
 > <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1151,29 +1151,29 @@ Respuesta: Se puede afirmar que ayudó a ese vecino, no que sea la más generosa
 
 **El pasaje de esta clase**
 
-**Mateo 5:1-12**
+**Mateo 5,1-12**
 
-> <sup>1</sup> Y VIENDO las gentes, subió al monte; y sentándose, se llegaron á él sus discípulos.  
-> <sup>2</sup> Y abriendo su boca, les enseñaba, diciendo:  
-> <sup>3</sup> Bienaventurados los pobres en espíritu: porque de ellos es el reino de los cielos.  
-> <sup>4</sup> Bienaventurados los que lloran: porque ellos recibirán consolación.  
-> <sup>5</sup> Bienaventurados los mansos: porque ellos recibirán la tierra por heredad.  
-> <sup>6</sup> Bienaventurados los que tienen hambre y sed de justicia: porque ellos serán hartos.  
+> <sup>1</sup> Mas viendo Jesus á todo este gentío, se subió á un monte, donde habiéndose sentado, se le acercaron sus discípulos,  
+> <sup>2</sup> Y abriendo su boca divina, los adoctrinaba diciendo:  
+> <sup>3</sup> Bienaventurados los pobres de espíritu: porque de ellos es el reino de los cielos.  
+> <sup>4</sup> Bienaventurados los mansos y humildes: porque ellos poseerán la tierra.  
+> <sup>5</sup> Bienaventurados los que lloran: porque ellos serán consolados.  
+> <sup>6</sup> Bienaventurados los que tienen hambre y sed de la justicia: porque ellos serán saciados.  
 > <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
-> <sup>8</sup> Bienaventurados los de limpio corazón: porque ellos verán á Dios.  
-> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
-> <sup>10</sup> Bienaventurados los que padecen persecución por causa de la justicia: porque de ellos es el reino de los cielos.  
-> <sup>11</sup> Bienaventurados sois cuando os vituperaren y os persiguieren, y dijeren de vosotros todo mal por mi causa, mintiendo.  
-> <sup>12</sup> Gozaos y alegraos; porque vuestra merced es grande en los cielos: que así persiguieron á los profetas que fueron antes de vosotros.  
+> <sup>8</sup> Bienaventurados los que tienen puro su corazon: porque ellos verán á Dios.  
+> <sup>9</sup> Bienaventurados los pacíficos: porque ellos serán llamados hijos de Dios.  
+> <sup>10</sup> Bienaventurados los que padecen persecucion por la justicia: porque de ellos es el reino de los cielos.  
+> <sup>11</sup> Dichosos sereis cuando los hombres por mi causa os maldijeren, y os persiguieren, y dijeren con mentira toda suerte de mal contra vosotros.  
+> <sup>12</sup> Alegraos entonces y regocijaos, porque es muy grande la recompensa que os aguarda en los cielos: del mismo modo persiguieron á los profetas que ha habido antes de vosotros.  
 
-**Santiago 2:14-17**
+**Santiago 2,14-17**
 
-> <sup>14</sup> Hermanos míos, ¿qué aprovechará si alguno dice que tiene fe, y no tiene obras? ¿Podrá la fe salvarle?  
-> <sup>15</sup> Y si el hermano ó la hermana están desnudos, y tienen necesidad del mantenimiento de cada día,  
-> <sup>16</sup> Y alguno de vosotros les dice: Id en paz, calentaos y hartaos; pero no les diereis las cosas que son necesarias para el cuerpo: ¿qué aprovechará?  
-> <sup>17</sup> Así también la fe, si no tuviere obras, es muerta en sí misma.  
+> <sup>14</sup> ¿De qué servirá, hermanos mios, el que uno diga tener fe, si no tiene obras? ¿Por ventura á este tal la fe podrá salvarle?  
+> <sup>15</sup> Caso que un hermano, ó una hermana estén desnudos, y necesitados del alimento diario,  
+> <sup>16</sup> ¿De qué les servirá que alguno de vosotros les diga: Id en paz, defendeos del frio, y comed á satisfaccion: si no les dais lo necesario para reparo del cuerpo?  
+> <sup>17</sup> Así la fe, si no es acompañada de obras, está muerta en sí misma.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,12 +67,12 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Romanos 12:9-10**
+**Romanos 12,9-10**
 
-> <sup>9</sup> El amor sea sin fingimiento: aborreciendo lo malo, llegándoos á lo bueno;  
-> <sup>10</sup> Amándoos los unos á los otros con caridad fraternal; previniéndoos con honra los unos á los otros;  
+> <sup>9</sup> El amor sea sin fingimiento. Tened horror al mal, y aplicaos perennemente al bien:  
+> <sup>10</sup> Amándoos recíprocamente con ternura y caridad fraternal: Procurando anticiparos unos á otros en las señales de honor y de deferencia:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -279,20 +279,20 @@ Respuesta: Devolver la mochila y pedir disculpas
 
 **El pasaje de esta clase**
 
-**1 Samuel 18:1-4**
+**1 Samuel 18,1-4**
 
-> <sup>1</sup> Y ASÍ que él hubo acabado de hablar con Saúl, el alma de Jonathán fué ligada con la de David, y amólo Jonathán como á su alma.  
-> <sup>2</sup> Y Saúl le tomó aquel día, y no le dejó volver á casa de su padre.  
-> <sup>3</sup> E hicieron alianza Jonathán y David, porque él le amaba como á su alma.  
-> <sup>4</sup> Y Jonathán se desnudó la ropa que tenía sobre sí, y dióla á David, y otras ropas suyas, hasta su espada, y su arco, y su talabarte.  
+> <sup>1</sup> Al punto que David acabó de hablar con Saul, el alma de Jonathás se unió estrechamente con el alma de David; y amóle Jonathás como á su propia vida.  
+> <sup>2</sup> Desde aquel dia quiso Saul tenerle siempre consigo, y no le permitió volverse á casa de su padre.  
+> <sup>3</sup> Y contrajeron entonces David y Jonathás una grande amistad; pues que amaba éste á David como á sí mismo.  
+> <sup>4</sup> De aquí es que se quitó Jonathás la túnica que vestia, y diósela á David con otras ropas suyas, hasta su espada y arco y aun el tahalí.  
 
-**1 Samuel 23:16-18**
+**1 Samuel 23,16-18**
 
-> <sup>16</sup> Entonces se levantó Jonathán hijo de Saúl, y vino á David en el bosque, y confortó su mano en Dios.  
-> <sup>17</sup> Y díjole: No temas, que no te hallará la mano de Saúl mi padre, y tú reinarás sobre Israel, y yo seré segundo después de ti; y aun Saúl mi padre así lo sabe.  
-> <sup>18</sup> Y entrambos hicieron alianza delante de Jehová: y David se quedó en el bosque, y Jonathán se volvió á su casa.  
+> <sup>16</sup> En este tiempo Jonathás, hijo de Saul, se puso en camino, y fué allí á encontrarle; y le confortó acordándole las promesas de Dios, y diciéndole:  
+> <sup>17</sup> No temas; porque Saul mi padre, por mas que haga, no podrá cogerte. Tú serás rey de Israél, y yo seré el segundo en tu reino; y aun mi mismo padre está persuadido de esto.  
+> <sup>18</sup> Renovaron entonces los dos su alianza en presencia del Señor: y David quedóse en el bosque, pero Jonathás se volvió á su casa.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -499,16 +499,16 @@ Respuesta: Muestra que lo acompañaba cuando más lo necesitaba
 
 **El pasaje de esta clase**
 
-**1 Juan 4:7-12**
+**1 Juan 4,7-12**
 
-> <sup>7</sup> Carísimos, amémonos unos á otros; porque el amor es de Dios. Cualquiera que ama, es nacido de Dios, y conoce á Dios.  
-> <sup>8</sup> El que no ama, no conoce á Dios; porque Dios es amor.  
-> <sup>9</sup> En esto se mostró el amor de Dios para con nosotros, en que Dios envió á su Hijo unigénito al mundo, para que vivamos por él.  
-> <sup>10</sup> En esto consiste el amor: no que nosotros hayamos amado á Dios, sino que él nos amó á nosotros, y ha enviado á su Hijo en propiciación por nuestros pecados.  
-> <sup>11</sup> Amados, si Dios así nos ha amado, debemos también nosotros amarnos unos á otros.  
-> <sup>12</sup> Ninguno vió jamás á Dios. Si nos amamos unos á otros, Dios está en nosotros, y su amor es perfecto en nosotros:  
+> <sup>7</sup> Carísimos, amémonos los unos á los otros: porque la caridad procede de Dios. Y todo aquel que así ama, es hijo de Dios, y conoce á Dios.  
+> <sup>8</sup> Quien no tiene este amor, no conoce á Dios: puesto que Dios es todo caridad ó amor.  
+> <sup>9</sup> En esto se demostró la caridad de Dios hácia nosotros, en que Dios envió á su Hijo unigénito al mundo, para que por él tengamos la vida.  
+> <sup>10</sup> Y en esto consiste su caridad: que no es porque nosotros hayamos amado á Dios, sino que él nos amó primero á nosotros, y envió á su Hijo á ser víctima de propiciacion por nuestros pecados.  
+> <sup>11</sup> Queridos mios, si así nos amó Dios, tambien nosotros debemos amarnos unos á otros.  
+> <sup>12</sup> Nadie vió jamás á Dios. Pero si nos amamos unos á otros por amor suyo, Dios habita en nosotros, y su caridad es consumada en nosotros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -715,12 +715,12 @@ Respuesta: Muestra hermandad
 
 **El pasaje de esta clase**
 
-**1 Tesalonicenses 5:21-22**
+**1 Tesalonicenses 5,21-22**
 
-> <sup>21</sup> Examinadlo todo; retened lo bueno.  
-> <sup>22</sup> Apartaos de toda especie de mal.  
+> <sup>21</sup> Examinad, sí, todas las cosas: y ateneos á lo bueno y conforme al Evangelio.  
+> <sup>22</sup> Apartaos aun de toda apariencia de mal.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -927,16 +927,16 @@ Respuesta: Entregarla a un adulto para que vuelva a su dueño
 
 **El pasaje de esta clase**
 
-**Mateo 5:43-48**
+**Mateo 5,43-48**
 
-> <sup>43</sup> Oísteis que fué dicho: Amarás á tu prójimo, y aborrecerás á tu enemigo.  
-> <sup>44</sup> Mas yo os digo: Amad á vuestros enemigos, bendecid á los que os maldicen, haced bien á los que os aborrecen, y orad por los que os ultrajan y os persiguen;  
-> <sup>45</sup> Para que seáis hijos de vuestro Padre que está en los cielos: que hace que su sol salga sobre malos y buenos, y llueve sobre justos é injustos.  
-> <sup>46</sup> Porque si amareis á los que os aman, ¿qué recompensa tendréis? ¿no hacen también lo mismo los publicanos?  
-> <sup>47</sup> Y si abrazareis á vuestros hermanos solamente, ¿qué hacéis de más? ¿no hacen también así los Gentiles?  
-> <sup>48</sup> Sed, pues, vosotros perfectos, como vuestro Padre que está en los cielos es perfecto.  
+> <sup>43</sup> Habeis oido que fué dicho: Amarás á tu prójimo, y (han añadido malamente) tendrás ódio á tu enemigo.  
+> <sup>44</sup> Yo os digo mas: Amad á vuestros enemigos: haced bien á los que os aborrecen, y orad por los que os persiguen y calumnian:  
+> <sup>45</sup> Para que seais hijos imitadores de vuestro Padre celestial: el cual hace nacer su sol sobre buenos y malos: y llover sobre justos y pecadores.  
+> <sup>46</sup> Que si no amais sino á los que os aman, ¿qué premio habeis de tener? ¿no lo hacen así aun los publicanos?  
+> <sup>47</sup> Y si no saludais á otros que á vuestros hermanos, ¿qué tiene eso de particular? ¿por ventura no hacen tambien esto los Paganos?  
+> <sup>48</sup> Sed pues vosotros perfectos, así como vuestro Padre celestial es perfecto, imitándole en cuanto podais.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1143,32 +1143,32 @@ Respuesta: Saludándola, explicando las reglas e invitándola sin presionar
 
 **El pasaje de esta clase**
 
-**Romanos 12:9-10**
+**Romanos 12,9-10**
 
-> <sup>9</sup> El amor sea sin fingimiento: aborreciendo lo malo, llegándoos á lo bueno;  
-> <sup>10</sup> Amándoos los unos á los otros con caridad fraternal; previniéndoos con honra los unos á los otros;  
+> <sup>9</sup> El amor sea sin fingimiento. Tened horror al mal, y aplicaos perennemente al bien:  
+> <sup>10</sup> Amándoos recíprocamente con ternura y caridad fraternal: Procurando anticiparos unos á otros en las señales de honor y de deferencia:  
 
-**1 Samuel 18:1-4**
+**1 Samuel 18,1-4**
 
-> <sup>1</sup> Y ASÍ que él hubo acabado de hablar con Saúl, el alma de Jonathán fué ligada con la de David, y amólo Jonathán como á su alma.  
-> <sup>2</sup> Y Saúl le tomó aquel día, y no le dejó volver á casa de su padre.  
-> <sup>3</sup> E hicieron alianza Jonathán y David, porque él le amaba como á su alma.  
-> <sup>4</sup> Y Jonathán se desnudó la ropa que tenía sobre sí, y dióla á David, y otras ropas suyas, hasta su espada, y su arco, y su talabarte.  
+> <sup>1</sup> Al punto que David acabó de hablar con Saul, el alma de Jonathás se unió estrechamente con el alma de David; y amóle Jonathás como á su propia vida.  
+> <sup>2</sup> Desde aquel dia quiso Saul tenerle siempre consigo, y no le permitió volverse á casa de su padre.  
+> <sup>3</sup> Y contrajeron entonces David y Jonathás una grande amistad; pues que amaba éste á David como á sí mismo.  
+> <sup>4</sup> De aquí es que se quitó Jonathás la túnica que vestia, y diósela á David con otras ropas suyas, hasta su espada y arco y aun el tahalí.  
 
-**1 Juan 4:7**
+**1 Juan 4,7**
 
-> <sup>7</sup> Carísimos, amémonos unos á otros; porque el amor es de Dios. Cualquiera que ama, es nacido de Dios, y conoce á Dios.  
+> <sup>7</sup> Carísimos, amémonos los unos á los otros: porque la caridad procede de Dios. Y todo aquel que así ama, es hijo de Dios, y conoce á Dios.  
 
-**1 Tesalonicenses 5:21-22**
+**1 Tesalonicenses 5,21-22**
 
-> <sup>21</sup> Examinadlo todo; retened lo bueno.  
-> <sup>22</sup> Apartaos de toda especie de mal.  
+> <sup>21</sup> Examinad, sí, todas las cosas: y ateneos á lo bueno y conforme al Evangelio.  
+> <sup>22</sup> Apartaos aun de toda apariencia de mal.  
 
-**Mateo 5:45**
+**Mateo 5,45**
 
-> <sup>45</sup> Para que seáis hijos de vuestro Padre que está en los cielos: que hace que su sol salga sobre malos y buenos, y llueve sobre justos é injustos.  
+> <sup>45</sup> Para que seais hijos imitadores de vuestro Padre celestial: el cual hace nacer su sol sobre buenos y malos: y llover sobre justos y pecadores.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

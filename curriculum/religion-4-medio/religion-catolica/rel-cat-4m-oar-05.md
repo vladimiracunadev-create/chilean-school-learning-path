@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,15 +66,15 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Génesis 2:15**
+**Génesis 2,15**
 
-> <sup>15</sup> Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.  
+> <sup>15</sup> Tomó pues el Señor Dios al hombre, y púsole en el paraíso de delicias, para que le cultivase y guardase:  
 
-**Marcos 6:3**
+**Marcos 6,3**
 
-> <sup>3</sup> ¿No es éste el carpintero, hijo de María, hermano de Jacobo, y de José, y de Judas, y de Simón? ¿No están también aquí con nosotros, sus hermanas? Y se escandalizaban en él.  
+> <sup>3</sup> ¿No es éste aquel artesano, hijo de María, primo hermano de Santiago, y de Joseph, y de Judas, y de Simon? ¿y sus primas hermanas no moran aquí entre nosotros? Y estaban escandalizados de él por la humildad de su nacimiento.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -283,50 +283,50 @@ Respuesta: Debe decir que el texto muestra ese oficio y que deducir el valor de 
 
 **El pasaje de esta clase**
 
-**Juan 13:1-17**
+**Juan 13,1-17**
 
-> <sup>1</sup> ANTES de la fiesta de la Pascua, sabiendo Jesús que su hora había venido para que pasase de este mundo al Padre, como había amado á los suyos que estaban en el mundo, amólos hasta el fin.  
-> <sup>2</sup> Y la cena acabada, como el diablo ya había metido en el corazón de Judas, hijo de Simón Iscariote, que le entregase,  
-> <sup>3</sup> Sabiendo Jesús que el Padre le había dado todas las cosas en las manos, y que había salido de Dios, y á Dios iba,  
-> <sup>4</sup> Levántase de la cena, y quítase su ropa, y tomando una toalla, ciñóse.  
-> <sup>5</sup> Luego puso agua en un lebrillo, y comenzó á lavar los pies de los discípulos, y á limpiarlos con la toalla con que estaba ceñido.  
-> <sup>6</sup> Entonces vino á Simón Pedro; y Pedro le dice: ¿Señor, tú me lavas los pies?  
-> <sup>7</sup> Respondió Jesús, y díjole: Lo que yo hago, tú no entiendes ahora; mas lo entenderás después.  
-> <sup>8</sup> Dícele Pedro: No me lavarás los pies jamás. Respondióle Jesús: Si no te lavare, no tendrás parte conmigo.  
-> <sup>9</sup> Dícele Simón Pedro: Señor, no sólo mis pies, mas aun las manos y la cabeza.  
-> <sup>10</sup> Dícele Jesús: El que está lavado, no necesita sino que lave los pies, mas está todo limpio: y vosotros limpios estáis, aunque no todos.  
-> <sup>11</sup> Porque sabía quién le había de entregar; por eso dijo: No estáis limpios todos.  
-> <sup>12</sup> Así que, después que les hubo lavado los pies, y tomado su ropa, volviéndose á sentar á la mesa, díjoles: ¿Sabéis lo que os he hecho?  
-> <sup>13</sup> Vosotros me llamáis, Maestro, y, Señor: y decís bien; porque lo soy.  
-> <sup>14</sup> Pues si yo, el Señor y el Maestro, he lavado vuestros pies, vosotros también debéis lavar los pies los unos á los otros.  
-> <sup>15</sup> Porque ejemplo os he dado, para que como yo os he hecho, vosotros también hagáis.  
-> <sup>16</sup> De cierto, de cierto os digo: El siervo no es mayor que su señor, ni el apóstol es mayor que el que le envió.  
-> <sup>17</sup> Si sabéis estas cosas, bienaventurados seréis, si las hiciereis.  
+> <sup>1</sup> Víspera del dia solemne de la Pascua, sabiendo Jesus que era llegada la hora de su tránsito de este mundo al Padre: como hubiese amado á los suyos, que vivian en el mundo, los amó hasta el fin.  
+> <sup>2</sup> Y así acabada la cena, cuando ya el diablo habia sugerido en el corazon de Judas hijo de Simon Iscariote el designio de entregarle:  
+> <sup>3</sup> Jesus, que sabia que el Padre le habia puesto todas las cosas en sus manos, y que como era venido de Dios, á Dios volvia:  
+> <sup>4</sup> Levántase de la mesa, y quítase sus vestidos: y habiendo tomado una toalla, se la ciñe.  
+> <sup>5</sup> Echa despues agua en un lebrillo, y pónese á lavar los piés de los discípulos, y á limpiarlos con la toalla que se habia ceñido.  
+> <sup>6</sup> Viene á Simon Pedro, y Pedro le dice: ¡Señor! ¿tú lavarme á mí los piés?  
+> <sup>7</sup> Respondióle Jesus, y le dijo: Lo que yo hago, tú no lo entiendes ahora, lo entenderás despues.  
+> <sup>8</sup> Dícele Pedro: Jamás por jamás no me lavarás tú á mí los piés. Respondióle Jesus: Si yo no te lavare, no tendrás parte conmigo.  
+> <sup>9</sup> Dícele Simon Pedro: Señor, no solamente mis piés, sino las manos tambien, y la cabeza.  
+> <sup>10</sup> Jesus le dice: El que acaba de lavarse, no necesita lavarse mas que los piés, estando como está limpio todo lo demás. Y en cuanto á vosotros, limpios estais, bien que no todos.  
+> <sup>11</sup> Que como sabia quién era el que le habia de hacer traicion, por eso dijo: No todos estais limpios.  
+> <sup>12</sup> Despues en fin que les hubo lavado los piés, y tomó otra vez su vestido, puesto de nuevo á la mesa, díjoles: ¿Comprendeis lo que acabo de hacer con vosotros?  
+> <sup>13</sup> Vosotros me llamais Maestro, y Señor: y decís bien; porque lo soy.  
+> <sup>14</sup> Pues si yo, que soy el Maestro, y el Señor, os he lavado los piés: debeis tambien vosotros lavaros los piés uno al otro.  
+> <sup>15</sup> Porque ejemplo os he dado, para que pensando lo que yo he hecho con vosotros, así lo hagais vosotros tambien.  
+> <sup>16</sup> En verdad, en verdad os digo: Que no es el siervo mas que su amo: ni tampoco el enviado ó embajador mayor que aquel que le envió.  
+> <sup>17</sup> Y añadió: Si comprendeis estas cosas, sereis bienaventurados, como las practiqueis.  
 
-**Marcos 10:42-45**
+**Marcos 10,42-45**
 
-> <sup>42</sup> Mas Jesús, llamándolos, les dice: Sabéis que los que se ven ser príncipes entre las gentes, se enseñorean de ellas, y los que entre ellas son grandes, tienen sobre ellas potestad.  
-> <sup>43</sup> Mas no será así entre vosotros: antes cualquiera que quisiere hacerse grande entre vosotros, será vuestro servidor;  
-> <sup>44</sup> Y cualquiera de vosotros que quisiere hacerse el primero, será siervo de todos.  
-> <sup>45</sup> Porque el Hijo del hombre tampoco vino para ser servido, mas para servir, y dar su vida en rescate por muchos.  
+> <sup>42</sup> Mas Jesus llamándolos todos á sí, les dijo: Bien sabeis que los que tienen la autoridad de mandar á las naciones, las tratan con imperio: y que sus príncipes ejercen sobre ellas un poder absoluto.  
+> <sup>43</sup> No debe ser lo mismo entre vosotros, sino que quien quisiere hacerse mayor, ha de ser vuestro criado:  
+> <sup>44</sup> Y quien quisiere ser entre vosotros el primero, debe hacerse siervo de todos.  
+> <sup>45</sup> Porque aun el Hijo del hombre no vino á que le sirviesen, sino á servir, y á dar su vida por la redencion de muchos.  
 
-**Lucas 10:25-37**
+**Lucas 10,25-37**
 
-> <sup>25</sup> Y he aquí, un doctor de la ley se levantó, tentándole y diciendo: Maestro, ¿haciendo qué cosa poseeré la vida eterna?  
-> <sup>26</sup> Y él le dijo: ¿Qué está escrito en la ley? ¿cómo lees?  
-> <sup>27</sup> Y él respondiendo, dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de todas tus fuerzas, y de todo tu entendimiento; y á tu prójimo como á ti mismo.  
-> <sup>28</sup> Y díjole: Bien has respondido: haz esto, y vivirás.  
-> <sup>29</sup> Mas él, queriéndose justificar á sí mismo, dijo á Jesús: ¿Y quién es mi prójimo?  
-> <sup>30</sup> Y respondiendo Jesús, dijo: Un hombre descendía de Jerusalem á Jericó, y cayó en manos de ladrones, los cuales le despojaron; é hiriéndole, se fueron, dejándole medio muerto.  
-> <sup>31</sup> Y aconteció, que descendió un sacerdote por aquel camino, y viéndole, se pasó de un lado.  
-> <sup>32</sup> Y asimismo un Levita, llegando cerca de aquel lugar, y viéndole, se pasó de un lado.  
-> <sup>33</sup> Mas un Samaritano que transitaba, viniendo cerca de él, y viéndole, fué movido á misericordia;  
-> <sup>34</sup> Y llegándose, vendó sus heridas, echándo les aceite y vino; y poniéndole sobre su cabalgadura, llevóle al mesón, y cuidó de él.  
-> <sup>35</sup> Y otro día al partir, sacó dos denarios, y diólos al huésped, y le dijo: Cuídamele; y todo lo que de más gastares, yo cuando vuelva te lo pagaré.  
-> <sup>36</sup> ¿Quién, pues, de estos tres te parece que fué el prójimo de aquél que cayó en manos de los ladrones?  
-> <sup>37</sup> Y él dijo: El que usó con él de misericordia. Entonces Jesús le dijo: Ve, y haz tú lo mismo.  
+> <sup>25</sup> Levantóse entonces un doctor de la Ley, y díjole con el fin de tentarle: Maestro, ¿qué debo yo hacer para conseguir la vida eterna?  
+> <sup>26</sup> Díjole Jesus: ¿Qué es lo que se halla escrito en la Ley? ¿qué es lo que en ella lees?  
+> <sup>27</sup> Respondió él: Amarás al Señor Dios tuyo de todo tu corazon, y con toda tu alma, y con todas tus fuerzas, y con toda tu mente: y al prójimo como á tí mismo.  
+> <sup>28</sup> Replicóle Jesus: Bien has respondido: haz eso y vivirás.  
+> <sup>29</sup> Mas él, queriendo dar á entender que era justo, preguntó á Jesus: ¿Y quién es mi prójimo?  
+> <sup>30</sup> Entonces Jesus tomando la palabra, dijo: Bajaba un hombre de Jerusalem á Jerichó, y cayó en manos de ladrones, que le despojaron de todo, le cubrieron de heridas, y se fueron, dejándole medio muerto.  
+> <sup>31</sup> Bajaba casualmente por el mismo camino un sacerdote: y aunque le vió, pasóse de largo.  
+> <sup>32</sup> Igualmente un Levita, á pesar de que se halló vecino al sitio, y le miró, tiró adelante.  
+> <sup>33</sup> Pero un pasajero de nacion Samaritano, llegóse á donde estaba: y viéndole movióse á compasion.  
+> <sup>34</sup> Y arrimándose, vendó sus heridas, bañándolas con aceite, y vino: y subiéndole en su cabalgadura, le condujo al meson, y cuidó de él en un todo.  
+> <sup>35</sup> Al dia siguiente sacó dos denarios de plata, y dióselos al mesonero, diciéndole: Cúidame este hombre: y todo lo que gastares de mas, yo te lo abonaré á mi vuelta.  
+> <sup>36</sup> ¿Quién de estos tres te parece haber sido prójimo del que cayó en manos de los ladrones?  
+> <sup>37</sup> Aquel, respondió el doctor, que usó con él de misericordia. Pues anda, díjole Jesus, y haz tú otro tanto.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -742,13 +742,13 @@ Respuesta: Ambas labores aportan a condiciones sociales que benefician a muchas 
 
 **El pasaje de esta clase**
 
-**Lucas 10:33-35**
+**Lucas 10,33-35**
 
-> <sup>33</sup> Mas un Samaritano que transitaba, viniendo cerca de él, y viéndole, fué movido á misericordia;  
-> <sup>34</sup> Y llegándose, vendó sus heridas, echándo les aceite y vino; y poniéndole sobre su cabalgadura, llevóle al mesón, y cuidó de él.  
-> <sup>35</sup> Y otro día al partir, sacó dos denarios, y diólos al huésped, y le dijo: Cuídamele; y todo lo que de más gastares, yo cuando vuelva te lo pagaré.  
+> <sup>33</sup> Pero un pasajero de nacion Samaritano, llegóse á donde estaba: y viéndole movióse á compasion.  
+> <sup>34</sup> Y arrimándose, vendó sus heridas, bañándolas con aceite, y vino: y subiéndole en su cabalgadura, le condujo al meson, y cuidó de él en un todo.  
+> <sup>35</sup> Al dia siguiente sacó dos denarios de plata, y dióselos al mesonero, diciéndole: Cúidame este hombre: y todo lo que gastares de mas, yo te lo abonaré á mi vuelta.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -958,15 +958,15 @@ Respuesta: La respuesta ataca la causa, tiene responsables adultos y un resultad
 
 **El pasaje de esta clase**
 
-**Santiago 5:4**
+**Santiago 5,4**
 
-> <sup>4</sup> He aquí, el jornal de los obreros que han segado vuestras tierras, el cual por engaño no les ha sido pagado de vosotros, clama; y los clamores de los que habían segado, han entrado en los oídos del Señor de los ejércitos.  
+> <sup>4</sup> Sabed que el jornal que no pagasteis á los trabajadores, que segaron vuestras mieses, está clamando contra vosotros: y el clamor de ellos ha penetrado los oidos del Señor de los ejércitos.  
 
-**Marcos 10:45**
+**Marcos 10,45**
 
-> <sup>45</sup> Porque el Hijo del hombre tampoco vino para ser servido, mas para servir, y dar su vida en rescate por muchos.  
+> <sup>45</sup> Porque aun el Hijo del hombre no vino á que le sirviesen, sino á servir, y á dar su vida por la redencion de muchos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1176,23 +1176,23 @@ Respuesta: Tiene los rasgos de voluntariado, aunque aun así requiere condicione
 
 **El pasaje de esta clase**
 
-**1 Corintios 12:4-7**
+**1 Corintios 12,4-7**
 
-> <sup>4</sup> Empero hay repartimiento de dones; mas el mismo Espíritu es.  
-> <sup>5</sup> Y hay repartimiento de ministerios; mas el mismo Señor es.  
-> <sup>6</sup> Y hay repartimiento de operaciones; mas el mismo Dios es el que obra todas las cosas en todos.  
-> <sup>7</sup> Empero á cada uno le es dada manifestación del Espíritu para provecho.  
+> <sup>4</sup> Hay, sí, diversidad de dones espirituales, mas el Espíritu es uno mismo:  
+> <sup>5</sup> Hay tambien diversidad de ministerios, mas el Señor es uno mismo:  
+> <sup>6</sup> Hay asimismo diversidad de operaciones sobrenaturales, mas el mismo Dios es el que obra todas las cosas en todos.  
+> <sup>7</sup> Pero los dones visibles del Espíritu Santo se dan á cada uno para la utilidad.  
 
-**Mateo 25:35-40**
+**Mateo 25,35-40**
 
-> <sup>35</sup> Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;  
-> <sup>36</sup> Desnudo, y me cubristeis; enfermo, y me visitasteis; estuve en la cárcel, y vinisteis á mí.  
-> <sup>37</sup> Entonces los justos le responderán, diciendo: Señor, ¿cuándo te vimos hambriento, y te sustentamos? ¿ó sediento, y te dimos de beber?  
-> <sup>38</sup> ¿Y cuándo te vimos huésped, y te recogimos? ¿ó desnudo, y te cubrimos?  
-> <sup>39</sup> ¿O cuándo te vimos enfermo, ó en la cárcel, y vinimos á ti?  
-> <sup>40</sup> Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.  
+> <sup>35</sup> Porque yo tuve hambre, y me disteis de comer: tuve sed, y me disteis de beber: era peregrino, y me hospedasteis:  
+> <sup>36</sup> Estando desnudo, me cubristeis: enfermo, y me visitasteis: encarcelado, y vinisteis á verme y consolarme.  
+> <sup>37</sup> Á lo cual los justos le responderán, diciendo: Señor, ¿cuándo te vimos nosotros hambriento, y te dimos de comer: sediento, y te dimos de beber?  
+> <sup>38</sup> ¿Cuándo te hallamos de peregrino, y te hospedamos: desnudo, y te vestimos?  
+> <sup>39</sup> Ó ¿cuándo te vimos enfermo, ó en la cárcel, y fuimos á visitarte?  
+> <sup>40</sup> Y el Rey en respuesta les dirá: En verdad os digo, siempre que lo hicisteis con alguno de estos mis mas pequeños hermanos, conmigo lo hicisteis.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

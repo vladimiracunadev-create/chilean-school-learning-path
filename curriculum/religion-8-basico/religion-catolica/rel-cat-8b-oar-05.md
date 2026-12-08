@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,14 +67,14 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**2 Samuel 6:12-15**
+**2 Samuel 6,12-15**
 
-> <sup>12</sup> Y fué dado aviso al rey David, diciendo: Jehová ha bendecido la casa de Obed-edom, y todo lo que tiene, á causa del arca de Dios. Entonces David fué, y trajo el arca de Dios de casa de Obed-edom á la ciudad de David con alegría.  
-> <sup>13</sup> Y como los que llevaban el arca de Dios habían andado seis pasos, sacrificaban un buey y un carnero grueso.  
-> <sup>14</sup> Y David saltaba con toda su fuerza delante de Jehová; y tenía vestido David un ephod de lino.  
-> <sup>15</sup> Así David y toda la casa de Israel llevaban el arca de Jehová con júbilo y sonido de trompeta.  
+> <sup>12</sup> Dieron luego aviso al rey David de que el Señor habia echado la bendicion sobre Obededom y sobre todas sus cosas, por causa del Arca de Dios. Fué pues David y trasladó el Arca de Dios de la casa de Obededom á la ciudad de David con grandes regocijos; é iban junto á David siete coros de músicos, y un becerro para el sacrificio:  
+> <sup>13</sup> Y cada seis pasos que andaban los que llevaban el Arca del Señor, inmolaba un buey y un carnero.  
+> <sup>14</sup> Y ceñido David de un Ephod de lino, danzaba con todas sus fuerzas delante del Arca del Señor;  
+> <sup>15</sup> Y de este modo acompañado de toda la casa de Israél, conducia el Arca del Testamento del Señor con júbilo y al son de las trompetas ó clarines.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -284,26 +284,26 @@ Respuesta: El baile, que en ambos casos expresa alegría religiosa en medio del 
 
 **El pasaje de esta clase**
 
-**Lucas 2:41-42**
+**Lucas 2,41-42**
 
-> <sup>41</sup> E iban sus padres todos los años á Jerusalem en la fiesta de la Pascua.  
-> <sup>42</sup> Y cuando fué de doce años, subieron ellos á Jerusalem conforme á la costumbre del día de la fiesta.  
+> <sup>41</sup> Iban sus padres todos los años á Jerusalem por la fiesta solemne de la Pascua.  
+> <sup>42</sup> Y siendo el niño ya de doce años cumplidos, habiendo subido á Jerusalem segun solian en aquella solemnidad,  
 
 **Salmo 122**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 121. Se muestra el salmo completo.*
 
-> <sup>1</sup> Cántico gradual: de David. YO me alegré con los que me decían: A la casa de Jehová iremos.  
-> <sup>2</sup> Nuestros pies estuvieron en tus puertas, oh Jerusalem;  
-> <sup>3</sup> Jerusalem, que se ha edificado como una ciudad que está bien unida entre sí.  
-> <sup>4</sup> Y allá subieron las tribus, las tribus de JAH, conforme al testimonio dado á Israel, para alabar el nombre de Jehová.  
-> <sup>5</sup> Porque allá están las sillas del juicio, las sillas de la casa de David.  
-> <sup>6</sup> Pedid la paz de Jerusalem: sean prosperados los que te aman.  
-> <sup>7</sup> Haya paz en tu antemuro, y descanso en tus palacios.  
-> <sup>8</sup> Por amor de mis hermanos y mis compañeros hablaré ahora paz de ti.  
-> <sup>9</sup> A causa de la casa de Jehová nuestro Dios, buscaré bien para ti.  
+> <sup>1</sup> Cántico gradual. Gran contento tuve cuando se me dijo: Iremos á la Casa del Señor.  
+> <sup>2</sup> En tus atrios descansarán nuestros piés, oh Jerusalem.  
+> <sup>3</sup> Jerusalem, la cual se va edificando como una ciudad, cuyas partes ó habitantes están en perfecta y mútua union.  
+> <sup>4</sup> Allá subirán las tribus, todas las tribus del Señor, segun la ordenanza dada á Israél, para tributar alabanzas al Nombre del Señor.  
+> <sup>5</sup> Allí se establecerán los tribunales para ejercerse la justicia, el trono para la casa de David.  
+> <sup>6</sup> Pedid á Dios los bienes de la paz para Jerusalem, y decid: Vivan en la abundancia los que te aman, oh ciudad santa.  
+> <sup>7</sup> Reine la paz dentro de tus muros, y la abundancia en tus torres ó palacios.  
+> <sup>8</sup> Por amor de mis hermanos y de mis prójimos, he pedido yo la paz y prosperidad para tí.  
+> <sup>9</sup> Por respeto á la Casa del Señor Dios nuestro te procuré tantos bienes.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -515,16 +515,16 @@ Respuesta: Iban a Jerusalén cada año por la Pascua, y en este viaje Jesús ten
 
 **Salmo 150**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*Se muestra el salmo completo.*
 
-> <sup>1</sup> Aleluya. ALABAD á Dios en su santuario: alabadle en la extensión de su fortaleza.  
-> <sup>2</sup> Alabadle por sus proezas: alabadle conforme á la muchedumbre de su grandeza.  
-> <sup>3</sup> Alabadle á son de bocina: alabadle con salterio y arpa.  
-> <sup>4</sup> Alabadle con adufe y flauta: alabadle con cuerdas y órgano.  
-> <sup>5</sup> Alabadle con címbalos resonantes: alabadle con címbalos de júbilo.  
-> <sup>6</sup> Todo lo que respira alabe á JAH. Aleluya.  
+> <sup>1</sup> Aleluya. Alabad al Señor que reside en su celestial Santuario: alabadle sentado en el firmamento ó trono de su poder.  
+> <sup>2</sup> Alabadle por sus prodigios á favor vuestro: alabadle por su inmensa grandeza.  
+> <sup>3</sup> Alabadle al son de clarines: alabadle con el salterio y la cítara.  
+> <sup>4</sup> Alabadle con panderos y armoniosos conciertos: alabadle con instrumentos músicos de cuerdas y de viento.  
+> <sup>5</sup> Alabadle con sonoros címbalos; alabadle con címbalos de júbilo.  
+> <sup>6</sup> Empléese todo espíritu en alabar á Dios. Aleluya.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -732,12 +732,12 @@ Respuesta: Cuasimodo: domingo siguiente a Resurrección; jinetes y ciclistas aco
 
 **El pasaje de esta clase**
 
-**Mateo 21:8-9**
+**Mateo 21,8-9**
 
-> <sup>8</sup> Y la compañía, que era muy numerosa, tendía sus mantos en el camino: y otros cortaban ramos de los árboles, y los tendían por el camino.  
-> <sup>9</sup> Y las gentes que iban delante, y las que iban detrás, aclamaban diciendo: ¡Hosanna al Hijo de David! ¡Bendito el que viene en el nombre del Señor! ¡Hosanna en las alturas!  
+> <sup>8</sup> Y una gran muchedumbre de gentes tendian por el camino sus vestidos: otros cortaban ramos ú hojas de los árboles, y los ponian por donde habia de pasar:  
+> <sup>9</sup> Y tanto las gentes que iban delante, como las que venian detrás, clamaban, diciendo: Hosanna salud y gloria al hijo de David: bendito sea el que viene en nombre del Señor: hosanna en lo mas alto de los cielos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -947,17 +947,17 @@ Respuesta: La solidaridad, apoyada en el hecho de compartir la comida
 
 **El pasaje de esta clase**
 
-**Mateo 6:1**
+**Mateo 6,1**
 
-> <sup>1</sup> MIRAD que no hagáis vuestra justicia delante de los hombres, para ser vistos de ellos: de otra manera no tendréis merced de vuestro Padre que está en los cielos.  
+> <sup>1</sup> Guardaos bien de hacer vuestras obras buenas en presencia de los hombres, con el fin de que os vean: de otra manera no recibireis su galardon de vuestro Padre, que está en los cielos.  
 
-**Santiago 2:15-17**
+**Santiago 2,15-17**
 
-> <sup>15</sup> Y si el hermano ó la hermana están desnudos, y tienen necesidad del mantenimiento de cada día,  
-> <sup>16</sup> Y alguno de vosotros les dice: Id en paz, calentaos y hartaos; pero no les diereis las cosas que son necesarias para el cuerpo: ¿qué aprovechará?  
-> <sup>17</sup> Así también la fe, si no tuviere obras, es muerta en sí misma.  
+> <sup>15</sup> Caso que un hermano, ó una hermana estén desnudos, y necesitados del alimento diario,  
+> <sup>16</sup> ¿De qué les servirá que alguno de vosotros les diga: Id en paz, defendeos del frio, y comed á satisfaccion: si no les dais lo necesario para reparo del cuerpo?  
+> <sup>17</sup> Así la fe, si no es acompañada de obras, está muerta en sí misma.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1167,17 +1167,17 @@ Respuesta: Se puede afirmar que entregó alimentos, pero no que lo hizo para luc
 
 **El pasaje de esta clase**
 
-**Hechos 2:46-47**
+**Hechos 2,46-47**
 
-> <sup>46</sup> Y perseverando unánimes cada día en el templo, y partiendo el pan en las casas, comían juntos con alegría y con sencillez de corazón,  
-> <sup>47</sup> Alabando á Dios, y teniendo gracia con todo el pueblo. Y el Señor añadía cada día á la iglesia los que habían de ser salvos.  
+> <sup>46</sup> Asistiendo asimismo cada dia largos ratos al templo, unidos con un mismo espíritu, y partiendo el pan por las casas de los fieles, tomaban el alimento con alegría, y sencillez de corazon.  
+> <sup>47</sup> Alabando á Dios, y haciéndose amar de todo el pueblo. Y el Señor aumentaba cada dia el número de los que abrazaban el mismo género de vida para salvarse.  
 
-**2 Samuel 6:14-15**
+**2 Samuel 6,14-15**
 
-> <sup>14</sup> Y David saltaba con toda su fuerza delante de Jehová; y tenía vestido David un ephod de lino.  
-> <sup>15</sup> Así David y toda la casa de Israel llevaban el arca de Jehová con júbilo y sonido de trompeta.  
+> <sup>14</sup> Y ceñido David de un Ephod de lino, danzaba con todas sus fuerzas delante del Arca del Señor;  
+> <sup>15</sup> Y de este modo acompañado de toda la casa de Israél, conducia el Arca del Testamento del Señor con júbilo y al son de las trompetas ó clarines.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

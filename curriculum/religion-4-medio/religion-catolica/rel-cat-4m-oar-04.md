@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,11 +66,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Gálatas 5:13**
+**Gálatas 5,13**
 
-> <sup>13</sup> Porque vosotros, hermanos, á libertad habéis sido llamados; solamente que no uséis la libertad como ocasión á la carne, sino servíos por amor los unos á los otros.  
+> <sup>13</sup> Porque vosotros, hermanos mios, sois llamados á un estado de libertad: cuidad solamente que esta libertad no os sirva de ocasion para vivir segun la carne, pero sed siervos unos de otros por un amor espiritual.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -279,28 +279,28 @@ Respuesta: El primero es un consejo; el segundo presiona porque castiga a quien 
 
 **El pasaje de esta clase**
 
-**Éxodo 3:7-10**
+**Éxodo 3,7-10**
 
-> <sup>7</sup> Y dijo Jehová: Bien he visto la aflicción de mi pueblo que está en Egipto, y he oído su clamor á causa de sus exactores; pues tengo conocidas sus angustias:  
-> <sup>8</sup> Y he descendido para librarlos de mano de los Egipcios, y sacarlos de aquella tierra á una tierra buena y ancha, á tierra que fluye leche y miel, á los lugares del Cananeo, del Hetheo, del Amorrheo, del Pherezeo, del Heveo, y del Jebuseo.  
-> <sup>9</sup> El clamor, pues, de los hijos de Israel ha venido delante de mí, y también he visto la opresión con que los Egipcios los oprimen.  
-> <sup>10</sup> Ven por tanto ahora, y enviarte he á Faraón, para que saques á mi pueblo, los hijos de Israel, de Egipto.  
+> <sup>7</sup> Díjole el Señor: He visto la tribulacion de mi pueblo en Egypto, y oido sus clamores, á causa de la dureza de los sobrestantes de las obras.  
+> <sup>8</sup> Y conociendo cuanto padece, he bajado á librarle de las manos de los Egypcios; y hacerle pasar por aquella tierra á una tierra buena, y espaciosa, á una tierra que mana leche y miel, al país del Chananéo, y del Hethéo, y del Amorrhéo, y del Pherezéo, y del Hevéo, y del Jebuséo.  
+> <sup>9</sup> En suma, el clamor de los hijos de Israél ha llegado á mis oidos; y he visto su afliccion, y cómo son oprimidos de los Egypcios.  
+> <sup>10</sup> Pero ven tú, que te quiero enviar á Pharaon, para que saques de Egypto al pueblo mio, los hijos de Israél.  
 
-**Juan 8:31-36**
+**Juan 8,31-36**
 
-> <sup>31</sup> Y decía Jesús á los Judíos que le habían creído: Si vosotros permaneciereis en mi palabra, seréis verdaderamente mis discípulos;  
-> <sup>32</sup> Y conoceréis la verdad, y la verdad os libertará.  
-> <sup>33</sup> Y respondiéronle: Simiente de Abraham somos, y jamás servimos á nadie: ¿cómo dices tú: Seréis libres?  
-> <sup>34</sup> Jesús les respondió: De cierto, de cierto os digo, que todo aquel que hace pecado, es siervo de pecado.  
-> <sup>35</sup> Y el siervo no queda en casa para siempre: el hijo queda para siempre.  
-> <sup>36</sup> Así que, si el Hijo os libertare, seréis verdaderamente libres.  
+> <sup>31</sup> Decia pues á los Judíos que creian en él: Si perseveráreis en mi doctrina, sereis verdaderamente discípulos mios:  
+> <sup>32</sup> Y conocereis la verdad, y la verdad os hará libres:  
+> <sup>33</sup> Respondiéronle ellos: Nosotros somos descendientes de Abraham, y jamás hemos sido esclavos de nadie: ¿cómo pues dices tú que vendremos á ser libres?  
+> <sup>34</sup> Replicóles Jesus: En verdad, en verdad os digo: que todo aquel que comete pecado, es esclavo del pecado.  
+> <sup>35</sup> Es así que el esclavo no mora para siempre en la casa: el hijo sí que permanece siempre en ella:  
+> <sup>36</sup> Luego si el hijo os da libertad, sereis verdaderamente libres.  
 
-**Gálatas 5:1.13**
+**Gálatas 5,1.13**
 
-> <sup>1</sup> ESTAD, pues, firmes en la libertad con que Cristo nos hizo libres, y no volváis otra vez á ser presos en el yugo de servidumbre.  
-> <sup>13</sup> Porque vosotros, hermanos, á libertad habéis sido llamados; solamente que no uséis la libertad como ocasión á la carne, sino servíos por amor los unos á los otros.  
+> <sup>1</sup> Manteneos firmes, y no dejeis que os opriman de nuevo con el yugo de la servidumbre de la Ley antigua.  
+> <sup>13</sup> Porque vosotros, hermanos mios, sois llamados á un estado de libertad: cuidad solamente que esta libertad no os sirva de ocasion para vivir segun la carne, pero sed siervos unos de otros por un amor espiritual.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -714,20 +714,20 @@ Respuesta: La segunda es más responsable; a la primera todavía le corresponde 
 
 **El pasaje de esta clase**
 
-**Santiago 5:4**
+**Santiago 5,4**
 
-> <sup>4</sup> He aquí, el jornal de los obreros que han segado vuestras tierras, el cual por engaño no les ha sido pagado de vosotros, clama; y los clamores de los que habían segado, han entrado en los oídos del Señor de los ejércitos.  
+> <sup>4</sup> Sabed que el jornal que no pagasteis á los trabajadores, que segaron vuestras mieses, está clamando contra vosotros: y el clamor de ellos ha penetrado los oidos del Señor de los ejércitos.  
 
-**Lucas 4:16-21**
+**Lucas 4,16-21**
 
-> <sup>16</sup> Y vino á Nazaret, donde había sido criado; y entró, conforme á su costumbre, el día del sábado en la sinagoga, y se levantó á leer.  
-> <sup>17</sup> Y fuéle dado el libro del profeta Isaías; y como abrió el libro, halló el lugar donde estaba escrito:  
-> <sup>18</sup> El Espíritu del Señor es sobre mí, por cuanto me ha ungido para dar buenas nuevas á los pobres: me ha enviado para sanar á los quebrantados de corazón; para pregonar á los cautivos libertad, y á los ciegos vista; para poner en libertad á los quebrantados:  
-> <sup>19</sup> Para predicar el año agradable del Señor.  
-> <sup>20</sup> Y rollando el libro, lo dió al ministro, y sentóse: y los ojos de todos en la sinagoga estaban fijos en él.  
-> <sup>21</sup> Y comenzó á decirles: Hoy se ha cumplido esta Escritura en vuestros oídos.  
+> <sup>16</sup> Habiendo ido á Nazareth, donde se habia criado, entró, segun su costumbre, el dia de sábado en la synagoga, y se levantó para encargarse de la leyenda é interpretacion.  
+> <sup>17</sup> Fuéle dado el libro del Profeta Isaías. Y en abriéndole, halló el lugar donde estaba escrito:  
+> <sup>18</sup> El Espíritu del Señor reposó sobre mí: por lo cual me ha consagrado con su uncion divina, y me ha enviado á evangelizar ó dar buenas nuevas á los pobres, á curar á los que tienen el corazon contrito,  
+> <sup>19</sup> Á anunciar libertad á los cautivos, y á los ciegos vista, á soltar á los que están oprimidos, á promulgar el año de las misericordias del Señor ó del jubileo, y el dia de la retribucion.  
+> <sup>20</sup> Y arrollado ó cerrado el libro, entregósele al ministro, y sentóse. Todos en la synagoga tenian fijos en él los ojos.  
+> <sup>21</sup> Su discurso le comenzó diciendo: La Escritura que acabais de oir, hoy se ha cumplido.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1141,11 +1141,11 @@ Respuesta: También restringe sin razón suficiente la libertad: quienes desean 
 
 **El pasaje de esta clase**
 
-**Gálatas 5:13**
+**Gálatas 5,13**
 
-> <sup>13</sup> Porque vosotros, hermanos, á libertad habéis sido llamados; solamente que no uséis la libertad como ocasión á la carne, sino servíos por amor los unos á los otros.  
+> <sup>13</sup> Porque vosotros, hermanos mios, sois llamados á un estado de libertad: cuidad solamente que esta libertad no os sirva de ocasion para vivir segun la carne, pero sed siervos unos de otros por un amor espiritual.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

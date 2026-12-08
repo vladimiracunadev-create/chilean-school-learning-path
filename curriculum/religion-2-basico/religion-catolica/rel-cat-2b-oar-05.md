@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,31 +68,31 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **Salmo 145**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 144. Se muestra el salmo completo.*
 
-> <sup>1</sup> Salmo de alabanza: de David. ENSALZARTE he, mi Dios, mi Rey; y bendeciré tu nombre por siglo y para siempre.  
-> <sup>2</sup> Cada día te bendeciré, y alabaré tu nombre por siglo y para siempre.  
-> <sup>3</sup> Grande es Jehová y digno de suprema alabanza: y su grandeza es inescrutable.  
-> <sup>4</sup> Generación á generación narrará tus obras, y anunciarán tus valentías.  
-> <sup>5</sup> La hermosura de la gloria de tu magnificencia, y tus hechos maravillosos, hablaré.  
-> <sup>6</sup> Y la terribilidad de tus valentías dirán los hombres; y yo recontaré tu grandeza.  
-> <sup>7</sup> Reproducirán la memoria de la muchedumbre de tu bondad, y cantarán tu justicia.  
-> <sup>8</sup> Clemente y misericordioso es Jehová, lento para la ira, y grande en misericordia.  
-> <sup>9</sup> Bueno es Jehová para con todos; y sus misericordias sobre todas sus obras.  
-> <sup>10</sup> Alábente, oh Jehová, todas tus obras; y tus santos te bendigan.  
-> <sup>11</sup> La gloria de tu reino digan, y hablen de tu fortaleza;  
-> <sup>12</sup> Para notificar á los hijos de los hombres sus valentías, y la gloria de la magnificencia de su reino.  
-> <sup>13</sup> Tu reino es reino de todos los siglos, y tu señorío en toda generación y generación.  
-> <sup>14</sup> Sostiene Jehová á todos los que caen, y levanta á todos los oprimidos.  
-> <sup>15</sup> Los ojos de todos esperan en ti, y tú les das su comida en su tiempo.  
-> <sup>16</sup> Abres tu mano, y colmas de bendición á todo viviente.  
-> <sup>17</sup> Justo es Jehová en todos sus caminos, y misericordioso en todas sus obras.  
-> <sup>18</sup> Cercano está Jehová á todos los que le invocan, á todos los que le invocan de veras.  
-> <sup>19</sup> Cumplirá el deseo de los que le temen; oirá asimismo el clamor de ellos, y los salvará.  
-> <sup>20</sup> Jehová guarda á todos los que le aman; empero destruirá á todos los impíos.  
-> <sup>21</sup> La alabanza de Jehová hablará mi boca; y bendiga toda carne su santo nombre por siglo y para siempre.  
+> <sup>1</sup> Alabanza inspirada al mismo David. Ensalzarte he, oh Dios, y Rey mio, y bendeciré tu santo Nombre desde ahora y por los siglos de los siglos.  
+> <sup>2</sup> Todos los dias te bendeciré, y cantaré alabanzas á tu Nombre desde ahora en este siglo, y despues eternamente.  
+> <sup>3</sup> Grande es el Señor, y digno de ser infinitamente loado: su grandeza no tiene límites.  
+> <sup>4</sup> Las generaciones todas, oh Señor, celebrarán tus obras, y pregonarán tu poder infinito.  
+> <sup>5</sup> Publicarán la magnificencia de tu santa gloria, y predicarán tus maravillas.  
+> <sup>6</sup> Hablarán de cuán terrible es tu poder, y pregonarán tu grandeza.  
+> <sup>7</sup> Á boca llena hablarán de continuo de la abundancia de tu suavidad inefable, y saltarán de alegría por tu justicia.  
+> <sup>8</sup> Benigno es el Señor, exclamarán, y misericordioso, sufrido y de muchísima clemencia.  
+> <sup>9</sup> Para con todos es benéfico el Señor, y sus misericordias se extienden sobre todas sus obras.  
+> <sup>10</sup> Alábente, oh Señor, todas ellas, y bendígante todos tus santos.  
+> <sup>11</sup> Ellos publicarán la gloria de tu reino, y anunciarán tu poder infinito;  
+> <sup>12</sup> A fin de hacer conocer á los hijos de los hombres tu poder, y la gloriosa magnificencia de tu reino.  
+> <sup>13</sup> El reino tuyo, reino es que se extiende á todos los siglos; y tu imperio á todas las generaciones.—Fiel es el Señor en todas sus promesas, y santo en todas sus obras.  
+> <sup>14</sup> Y así el Señor alarga la mano á todos los que van á caer, y endereza á todos los agobiados.  
+> <sup>15</sup> Por eso fijan en tí sus ojos, oh Señor, las criaturas todas; y tú les das á su tiempo el alimento necesario.  
+> <sup>16</sup> Abres tu liberal mano, y colmas de bendiciones á todos los vivientes.  
+> <sup>17</sup> Justo es el Señor en todas sus disposiciones, y santo en todas sus obras.  
+> <sup>18</sup> Pronto está el Señor para todos los que le invocan, para cuantos le invocan de veras.  
+> <sup>19</sup> Condescenderá con la voluntad de los que le temen: oirá benigno sus peticiones, y los salvará.  
+> <sup>20</sup> El Señor defiende á todos los que le aman; y exterminará á todos los pecadores.  
+> <sup>21</sup> Cantará mi boca las alabanzas del Señor: bendigan todos los mortales su santo Nombre en este siglo presente y por toda la eternidad.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -299,15 +299,15 @@ Respuesta: El Salmo 145 describe a Dios como bueno con todos
 
 **El pasaje de esta clase**
 
-**Mateo 3:13-17**
+**Mateo 3,13-17**
 
-> <sup>13</sup> Entonces Jesús vino de Galilea á Juan al Jordán, para ser bautizado de él.  
-> <sup>14</sup> Mas Juan lo resistía mucho, diciendo: Yo he menester ser bautizado de ti, ¿y tú vienes á mí?  
-> <sup>15</sup> Empero respondiendo Jesús le dijo: Deja ahora; porque así nos conviene cumplir toda justicia. Entonces le dejó.  
-> <sup>16</sup> Y Jesús, después que fué bautizado, subió luego del agua; y he aquí los cielos le fueron abiertos, y vió al Espíritu de Dios que descendía como paloma, y venía sobre él.  
-> <sup>17</sup> Y he aquí una voz de los cielos que decía: Este es mi Hijo amado, en el cual tengo contentamiento.  
+> <sup>13</sup> Por este tiempo vino Jesus de Galiléa al Jordan en busca de Juan, para ser de él bautizado.  
+> <sup>14</sup> Juan empero se resistia á ello, diciendo: ¿Yo debo ser bautizado de tí, y tú vienes á mí?  
+> <sup>15</sup> Á lo cual respondió Jesus, diciendo: Déjame hacer ahora; que así es como conviene que nosotros cumplamos toda justicia. Juan entonces condescendió con él.  
+> <sup>16</sup> Bautizado pues Jesus, al instante que salió del agua, se le abrieron los cielos, y vió bajar al Espíritu de Dios á manera de paloma, y posar sobre él.  
+> <sup>17</sup> Y oyóse una voz del cielo que decia: Éste es mi querido Hijo, en quien tengo puesta toda mi complacencia.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -516,59 +516,59 @@ Respuesta: Que se alegra en su Hijo
 
 **Salmo 103**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 102. Se muestra el salmo completo.*
 
-> <sup>1</sup> Salmo de David. BENDICE, alma mía, á Jehová; y bendigan todas mis entrañas su santo nombre.  
-> <sup>2</sup> Bendice, alma mía á Jehová, y no olvides ninguno de sus beneficios.  
-> <sup>3</sup> El es quien perdona todas tus iniquidades, el que sana todas tus dolencias;  
-> <sup>4</sup> El que rescata del hoyo tu vida, el que te corona de favores y misericordias;  
-> <sup>5</sup> El que sacia de bien tu boca de modo que te rejuvenezcas como el águila.  
-> <sup>6</sup> Jehová el que hace justicia y derecho á todos los que padecen violencia.  
-> <sup>7</sup> Sus caminos notificó á Moisés, y á los hijos de Israel sus obras.  
-> <sup>8</sup> Misericordioso y clemente es Jehová; lento para la ira, y grande en misericordia.  
-> <sup>9</sup> No contenderá para siempre, ni para siempre guardará el enojo.  
-> <sup>10</sup> No ha hecho con nosotros conforme á nuestras iniquidades; ni nos ha pagado conforme á nuestros pecados.  
-> <sup>11</sup> Porque como la altura de los cielos sobre la tierra, engrandeció su misericordia sobre los que le temen.  
-> <sup>12</sup> Cuanto está lejos el oriente del occidente, hizo alejar de nosotros nuestras rebeliones.  
-> <sup>13</sup> Como el padre se compadece de los hijos, se compadece Jehová de los que le temen.  
-> <sup>14</sup> Porque él conoce nuestra condición; acuérdase que somos polvo.  
-> <sup>15</sup> El hombre, como la hierba son sus días: florece como la flor del campo.  
-> <sup>16</sup> Que pasó el viento por ella, y pereció: y su lugar no la conoce más.  
-> <sup>17</sup> Mas la misericordia de Jehová desde el siglo y hasta el siglo sobre los que le temen, y su justicia sobre los hijos de los hijos;  
-> <sup>18</sup> Sobre los que guardan su pacto, y los que se acuerdan de sus mandamientos para ponerlos por obra.  
-> <sup>19</sup> Jehová afirmó en los cielos su trono; y su reino domina sobre todos.  
-> <sup>20</sup> Bendecid á Jehová, vosotros sus ángeles, poderosos en fortaleza, que ejecutáis su palabra, obedeciendo á la voz de su precepto.  
-> <sup>21</sup> Bendecid á Jehová, vosotros todos sus ejércitos, ministros suyos, que hacéis su voluntad.  
-> <sup>22</sup> Bendecid á Jehová, vosotras todas sus obras, en todos los lugares de su señorío. Bendice, alma mía, á Jehová.  
+> <sup>1</sup> Del mismo David. Bendice, oh alma mia, al Señor, y bendigan todas mis entrañas su santo Nombre.  
+> <sup>2</sup> Bendice al Señor, alma mia, y guárdate de olvidar ninguno de sus beneficios.  
+> <sup>3</sup> Él es quien perdona todas tus maldades: quien sana todas tus dolencias:  
+> <sup>4</sup> Quien rescata de la muerte tu vida: el que te corona de misericordias y gracias:  
+> <sup>5</sup> Él que sacia con sus bienes tus deseos; para que se renueve tu juventud como la del águila.  
+> <sup>6</sup> El Señor hace mercedes, y hace justicia á todos los que sufren agravios.  
+> <sup>7</sup> Hizo conocer á Moysés sus caminos, y á los hijos de Israél su voluntad.  
+> <sup>8</sup> Compasivo es el Señor y benigno, tardo en airarse, y de gran clemencia.  
+> <sup>9</sup> No durará para siempre su enojo, ni estará amenazando perpétuamente.  
+> <sup>10</sup> No nos ha tratado segun merecian nuestros pecados, ni dado el castigo debido á nuestras iniquidades.  
+> <sup>11</sup> Antes bien cuanta es la elevacion del cielo sobre la tierra, tanto ha engrandecido él su misericordia para con aquellos que le temen.  
+> <sup>12</sup> Cuanto dista el Oriente del Occidente, tan lejos ha echado de nosotros nuestras maldades.  
+> <sup>13</sup> Como un padre se compadece de sus hijos, así se ha compadecido el Señor de los que le temen:  
+> <sup>14</sup> Porque conoce bien él la fragilidad de nuestro sér.—Tiene muy presente que somos polvo:  
+> <sup>15</sup> Y que los dias del hombre son como el heno: cual flor del campo, así florece, y se seca.  
+> <sup>16</sup> Porque el espíritu estará en él como de paso; y así el hombre dejará pronto de existir, y le desconocerá el lugar mismo que ocupaba.  
+> <sup>17</sup> Pero la misericordia del Señor permanece ab eterno, y para siempre sobre aquellos que le temen.—Su justicia no abandonará jamás á los hijos y nietos  
+> <sup>18</sup> De aquellos que observan su alianza,—y conservan la memoria de sus mandamientos, para ponerlos en práctica.  
+> <sup>19</sup> El Señor asentó en el cielo su trono; y su reino dominará sobre todos.  
+> <sup>20</sup> Bendecid al Señor todos vosotros, oh ángeles suyos, vosotros de gran poder y virtud, ejecutores de sus órdenes, prontos á obedecer la voz de sus mandatos.  
+> <sup>21</sup> Bendecid al Señor todos vosotros que componeis su celestial milicia, ministros suyos que haceis su voluntad.  
+> <sup>22</sup> Criaturas todas de Dios, en cualquier lugar de su universal imperio, bendecid al Señor: bendice tú, oh alma mia, al Señor.  
 
 **Salmo 103**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 102. Se muestra el salmo completo.*
 
-> <sup>1</sup> Salmo de David. BENDICE, alma mía, á Jehová; y bendigan todas mis entrañas su santo nombre.  
-> <sup>2</sup> Bendice, alma mía á Jehová, y no olvides ninguno de sus beneficios.  
-> <sup>3</sup> El es quien perdona todas tus iniquidades, el que sana todas tus dolencias;  
-> <sup>4</sup> El que rescata del hoyo tu vida, el que te corona de favores y misericordias;  
-> <sup>5</sup> El que sacia de bien tu boca de modo que te rejuvenezcas como el águila.  
-> <sup>6</sup> Jehová el que hace justicia y derecho á todos los que padecen violencia.  
-> <sup>7</sup> Sus caminos notificó á Moisés, y á los hijos de Israel sus obras.  
-> <sup>8</sup> Misericordioso y clemente es Jehová; lento para la ira, y grande en misericordia.  
-> <sup>9</sup> No contenderá para siempre, ni para siempre guardará el enojo.  
-> <sup>10</sup> No ha hecho con nosotros conforme á nuestras iniquidades; ni nos ha pagado conforme á nuestros pecados.  
-> <sup>11</sup> Porque como la altura de los cielos sobre la tierra, engrandeció su misericordia sobre los que le temen.  
-> <sup>12</sup> Cuanto está lejos el oriente del occidente, hizo alejar de nosotros nuestras rebeliones.  
-> <sup>13</sup> Como el padre se compadece de los hijos, se compadece Jehová de los que le temen.  
-> <sup>14</sup> Porque él conoce nuestra condición; acuérdase que somos polvo.  
-> <sup>15</sup> El hombre, como la hierba son sus días: florece como la flor del campo.  
-> <sup>16</sup> Que pasó el viento por ella, y pereció: y su lugar no la conoce más.  
-> <sup>17</sup> Mas la misericordia de Jehová desde el siglo y hasta el siglo sobre los que le temen, y su justicia sobre los hijos de los hijos;  
-> <sup>18</sup> Sobre los que guardan su pacto, y los que se acuerdan de sus mandamientos para ponerlos por obra.  
-> <sup>19</sup> Jehová afirmó en los cielos su trono; y su reino domina sobre todos.  
-> <sup>20</sup> Bendecid á Jehová, vosotros sus ángeles, poderosos en fortaleza, que ejecutáis su palabra, obedeciendo á la voz de su precepto.  
-> <sup>21</sup> Bendecid á Jehová, vosotros todos sus ejércitos, ministros suyos, que hacéis su voluntad.  
-> <sup>22</sup> Bendecid á Jehová, vosotras todas sus obras, en todos los lugares de su señorío. Bendice, alma mía, á Jehová.  
+> <sup>1</sup> Del mismo David. Bendice, oh alma mia, al Señor, y bendigan todas mis entrañas su santo Nombre.  
+> <sup>2</sup> Bendice al Señor, alma mia, y guárdate de olvidar ninguno de sus beneficios.  
+> <sup>3</sup> Él es quien perdona todas tus maldades: quien sana todas tus dolencias:  
+> <sup>4</sup> Quien rescata de la muerte tu vida: el que te corona de misericordias y gracias:  
+> <sup>5</sup> Él que sacia con sus bienes tus deseos; para que se renueve tu juventud como la del águila.  
+> <sup>6</sup> El Señor hace mercedes, y hace justicia á todos los que sufren agravios.  
+> <sup>7</sup> Hizo conocer á Moysés sus caminos, y á los hijos de Israél su voluntad.  
+> <sup>8</sup> Compasivo es el Señor y benigno, tardo en airarse, y de gran clemencia.  
+> <sup>9</sup> No durará para siempre su enojo, ni estará amenazando perpétuamente.  
+> <sup>10</sup> No nos ha tratado segun merecian nuestros pecados, ni dado el castigo debido á nuestras iniquidades.  
+> <sup>11</sup> Antes bien cuanta es la elevacion del cielo sobre la tierra, tanto ha engrandecido él su misericordia para con aquellos que le temen.  
+> <sup>12</sup> Cuanto dista el Oriente del Occidente, tan lejos ha echado de nosotros nuestras maldades.  
+> <sup>13</sup> Como un padre se compadece de sus hijos, así se ha compadecido el Señor de los que le temen:  
+> <sup>14</sup> Porque conoce bien él la fragilidad de nuestro sér.—Tiene muy presente que somos polvo:  
+> <sup>15</sup> Y que los dias del hombre son como el heno: cual flor del campo, así florece, y se seca.  
+> <sup>16</sup> Porque el espíritu estará en él como de paso; y así el hombre dejará pronto de existir, y le desconocerá el lugar mismo que ocupaba.  
+> <sup>17</sup> Pero la misericordia del Señor permanece ab eterno, y para siempre sobre aquellos que le temen.—Su justicia no abandonará jamás á los hijos y nietos  
+> <sup>18</sup> De aquellos que observan su alianza,—y conservan la memoria de sus mandamientos, para ponerlos en práctica.  
+> <sup>19</sup> El Señor asentó en el cielo su trono; y su reino dominará sobre todos.  
+> <sup>20</sup> Bendecid al Señor todos vosotros, oh ángeles suyos, vosotros de gran poder y virtud, ejecutores de sus órdenes, prontos á obedecer la voz de sus mandatos.  
+> <sup>21</sup> Bendecid al Señor todos vosotros que componeis su celestial milicia, ministros suyos que haceis su voluntad.  
+> <sup>22</sup> Criaturas todas de Dios, en cualquier lugar de su universal imperio, bendecid al Señor: bendice tú, oh alma mia, al Señor.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -775,11 +775,11 @@ Respuesta: El Salmo 103 describe al Señor como lento para enojarse
 
 **El pasaje de esta clase**
 
-**Marcos 1:35**
+**Marcos 1,35**
 
-> <sup>35</sup> Y levantándose muy de mañana, aun muy de noche, salió y se fué á un lugar desierto, y allí oraba.  
+> <sup>35</sup> Por la mañana muy de madrugada salió fuera á un lugar solitario, y hacia allí oracion.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -986,16 +986,16 @@ Respuesta: Respirar tranquilo y respetar a los demás
 
 **El pasaje de esta clase**
 
-**Lucas 10:21**
+**Lucas 10,21**
 
-> <sup>21</sup> En aquella misma hora Jesús se alegró en espíritu, y dijo: Yo te alabo, oh Padre, Señor del cielo y de la tierra, que escondiste estas cosas á los sabios y entendidos, y las has revelado á los pequeños: así, Padre, porque así te agradó.  
+> <sup>21</sup> En aquel mismo punto Jesus manifestó un extraordinario gozo, al impulso del Espíritu Santo, y dijo: Yo te alabo, Padre mio, Señor del cielo y de la tierra, porque has encubierto estas cosas grandes á los sábios, y prudentes del siglo, y descubiértolas á los humildes y pequeñuelos. Así es ¡oh Padre! porque así fué tu soberano beneplácito.  
 
-**Juan 11:41-42**
+**Juan 11,41-42**
 
-> <sup>41</sup> Entonces quitaron la piedra de donde el muerto había sido puesto. Y Jesús, alzando los ojos arriba, dijo: Padre, gracias te doy que me has oído.  
-> <sup>42</sup> Que yo sabía que siempre me oyes; mas por causa de la compañía que está alrededor, lo dije, para que crean que tú me has enviado.  
+> <sup>41</sup> Quitaron pues la piedra: y Jesus levantando los ojos al cielo, dijo: ¡Oh Padre! gracias te doy porque me has oido:  
+> <sup>42</sup> Bien es verdad que yo ya sabia que siempre me oyes, mas lo he dicho por razon de este pueblo que está al rededor de mí: con el fin de que crean que tú eres el que me has enviado.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1202,72 +1202,72 @@ Respuesta: «Que mañana salga el sol»
 
 **El pasaje de esta clase**
 
-**Mateo 3:17**
+**Mateo 3,17**
 
-> <sup>17</sup> Y he aquí una voz de los cielos que decía: Este es mi Hijo amado, en el cual tengo contentamiento.  
+> <sup>17</sup> Y oyóse una voz del cielo que decia: Éste es mi querido Hijo, en quien tengo puesta toda mi complacencia.  
 
 **Salmo 103**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 102. Se muestra el salmo completo.*
 
-> <sup>1</sup> Salmo de David. BENDICE, alma mía, á Jehová; y bendigan todas mis entrañas su santo nombre.  
-> <sup>2</sup> Bendice, alma mía á Jehová, y no olvides ninguno de sus beneficios.  
-> <sup>3</sup> El es quien perdona todas tus iniquidades, el que sana todas tus dolencias;  
-> <sup>4</sup> El que rescata del hoyo tu vida, el que te corona de favores y misericordias;  
-> <sup>5</sup> El que sacia de bien tu boca de modo que te rejuvenezcas como el águila.  
-> <sup>6</sup> Jehová el que hace justicia y derecho á todos los que padecen violencia.  
-> <sup>7</sup> Sus caminos notificó á Moisés, y á los hijos de Israel sus obras.  
-> <sup>8</sup> Misericordioso y clemente es Jehová; lento para la ira, y grande en misericordia.  
-> <sup>9</sup> No contenderá para siempre, ni para siempre guardará el enojo.  
-> <sup>10</sup> No ha hecho con nosotros conforme á nuestras iniquidades; ni nos ha pagado conforme á nuestros pecados.  
-> <sup>11</sup> Porque como la altura de los cielos sobre la tierra, engrandeció su misericordia sobre los que le temen.  
-> <sup>12</sup> Cuanto está lejos el oriente del occidente, hizo alejar de nosotros nuestras rebeliones.  
-> <sup>13</sup> Como el padre se compadece de los hijos, se compadece Jehová de los que le temen.  
-> <sup>14</sup> Porque él conoce nuestra condición; acuérdase que somos polvo.  
-> <sup>15</sup> El hombre, como la hierba son sus días: florece como la flor del campo.  
-> <sup>16</sup> Que pasó el viento por ella, y pereció: y su lugar no la conoce más.  
-> <sup>17</sup> Mas la misericordia de Jehová desde el siglo y hasta el siglo sobre los que le temen, y su justicia sobre los hijos de los hijos;  
-> <sup>18</sup> Sobre los que guardan su pacto, y los que se acuerdan de sus mandamientos para ponerlos por obra.  
-> <sup>19</sup> Jehová afirmó en los cielos su trono; y su reino domina sobre todos.  
-> <sup>20</sup> Bendecid á Jehová, vosotros sus ángeles, poderosos en fortaleza, que ejecutáis su palabra, obedeciendo á la voz de su precepto.  
-> <sup>21</sup> Bendecid á Jehová, vosotros todos sus ejércitos, ministros suyos, que hacéis su voluntad.  
-> <sup>22</sup> Bendecid á Jehová, vosotras todas sus obras, en todos los lugares de su señorío. Bendice, alma mía, á Jehová.  
+> <sup>1</sup> Del mismo David. Bendice, oh alma mia, al Señor, y bendigan todas mis entrañas su santo Nombre.  
+> <sup>2</sup> Bendice al Señor, alma mia, y guárdate de olvidar ninguno de sus beneficios.  
+> <sup>3</sup> Él es quien perdona todas tus maldades: quien sana todas tus dolencias:  
+> <sup>4</sup> Quien rescata de la muerte tu vida: el que te corona de misericordias y gracias:  
+> <sup>5</sup> Él que sacia con sus bienes tus deseos; para que se renueve tu juventud como la del águila.  
+> <sup>6</sup> El Señor hace mercedes, y hace justicia á todos los que sufren agravios.  
+> <sup>7</sup> Hizo conocer á Moysés sus caminos, y á los hijos de Israél su voluntad.  
+> <sup>8</sup> Compasivo es el Señor y benigno, tardo en airarse, y de gran clemencia.  
+> <sup>9</sup> No durará para siempre su enojo, ni estará amenazando perpétuamente.  
+> <sup>10</sup> No nos ha tratado segun merecian nuestros pecados, ni dado el castigo debido á nuestras iniquidades.  
+> <sup>11</sup> Antes bien cuanta es la elevacion del cielo sobre la tierra, tanto ha engrandecido él su misericordia para con aquellos que le temen.  
+> <sup>12</sup> Cuanto dista el Oriente del Occidente, tan lejos ha echado de nosotros nuestras maldades.  
+> <sup>13</sup> Como un padre se compadece de sus hijos, así se ha compadecido el Señor de los que le temen:  
+> <sup>14</sup> Porque conoce bien él la fragilidad de nuestro sér.—Tiene muy presente que somos polvo:  
+> <sup>15</sup> Y que los dias del hombre son como el heno: cual flor del campo, así florece, y se seca.  
+> <sup>16</sup> Porque el espíritu estará en él como de paso; y así el hombre dejará pronto de existir, y le desconocerá el lugar mismo que ocupaba.  
+> <sup>17</sup> Pero la misericordia del Señor permanece ab eterno, y para siempre sobre aquellos que le temen.—Su justicia no abandonará jamás á los hijos y nietos  
+> <sup>18</sup> De aquellos que observan su alianza,—y conservan la memoria de sus mandamientos, para ponerlos en práctica.  
+> <sup>19</sup> El Señor asentó en el cielo su trono; y su reino dominará sobre todos.  
+> <sup>20</sup> Bendecid al Señor todos vosotros, oh ángeles suyos, vosotros de gran poder y virtud, ejecutores de sus órdenes, prontos á obedecer la voz de sus mandatos.  
+> <sup>21</sup> Bendecid al Señor todos vosotros que componeis su celestial milicia, ministros suyos que haceis su voluntad.  
+> <sup>22</sup> Criaturas todas de Dios, en cualquier lugar de su universal imperio, bendecid al Señor: bendice tú, oh alma mia, al Señor.  
 
 **Salmo 145**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 144. Se muestra el salmo completo.*
 
-> <sup>1</sup> Salmo de alabanza: de David. ENSALZARTE he, mi Dios, mi Rey; y bendeciré tu nombre por siglo y para siempre.  
-> <sup>2</sup> Cada día te bendeciré, y alabaré tu nombre por siglo y para siempre.  
-> <sup>3</sup> Grande es Jehová y digno de suprema alabanza: y su grandeza es inescrutable.  
-> <sup>4</sup> Generación á generación narrará tus obras, y anunciarán tus valentías.  
-> <sup>5</sup> La hermosura de la gloria de tu magnificencia, y tus hechos maravillosos, hablaré.  
-> <sup>6</sup> Y la terribilidad de tus valentías dirán los hombres; y yo recontaré tu grandeza.  
-> <sup>7</sup> Reproducirán la memoria de la muchedumbre de tu bondad, y cantarán tu justicia.  
-> <sup>8</sup> Clemente y misericordioso es Jehová, lento para la ira, y grande en misericordia.  
-> <sup>9</sup> Bueno es Jehová para con todos; y sus misericordias sobre todas sus obras.  
-> <sup>10</sup> Alábente, oh Jehová, todas tus obras; y tus santos te bendigan.  
-> <sup>11</sup> La gloria de tu reino digan, y hablen de tu fortaleza;  
-> <sup>12</sup> Para notificar á los hijos de los hombres sus valentías, y la gloria de la magnificencia de su reino.  
-> <sup>13</sup> Tu reino es reino de todos los siglos, y tu señorío en toda generación y generación.  
-> <sup>14</sup> Sostiene Jehová á todos los que caen, y levanta á todos los oprimidos.  
-> <sup>15</sup> Los ojos de todos esperan en ti, y tú les das su comida en su tiempo.  
-> <sup>16</sup> Abres tu mano, y colmas de bendición á todo viviente.  
-> <sup>17</sup> Justo es Jehová en todos sus caminos, y misericordioso en todas sus obras.  
-> <sup>18</sup> Cercano está Jehová á todos los que le invocan, á todos los que le invocan de veras.  
-> <sup>19</sup> Cumplirá el deseo de los que le temen; oirá asimismo el clamor de ellos, y los salvará.  
-> <sup>20</sup> Jehová guarda á todos los que le aman; empero destruirá á todos los impíos.  
-> <sup>21</sup> La alabanza de Jehová hablará mi boca; y bendiga toda carne su santo nombre por siglo y para siempre.  
+> <sup>1</sup> Alabanza inspirada al mismo David. Ensalzarte he, oh Dios, y Rey mio, y bendeciré tu santo Nombre desde ahora y por los siglos de los siglos.  
+> <sup>2</sup> Todos los dias te bendeciré, y cantaré alabanzas á tu Nombre desde ahora en este siglo, y despues eternamente.  
+> <sup>3</sup> Grande es el Señor, y digno de ser infinitamente loado: su grandeza no tiene límites.  
+> <sup>4</sup> Las generaciones todas, oh Señor, celebrarán tus obras, y pregonarán tu poder infinito.  
+> <sup>5</sup> Publicarán la magnificencia de tu santa gloria, y predicarán tus maravillas.  
+> <sup>6</sup> Hablarán de cuán terrible es tu poder, y pregonarán tu grandeza.  
+> <sup>7</sup> Á boca llena hablarán de continuo de la abundancia de tu suavidad inefable, y saltarán de alegría por tu justicia.  
+> <sup>8</sup> Benigno es el Señor, exclamarán, y misericordioso, sufrido y de muchísima clemencia.  
+> <sup>9</sup> Para con todos es benéfico el Señor, y sus misericordias se extienden sobre todas sus obras.  
+> <sup>10</sup> Alábente, oh Señor, todas ellas, y bendígante todos tus santos.  
+> <sup>11</sup> Ellos publicarán la gloria de tu reino, y anunciarán tu poder infinito;  
+> <sup>12</sup> A fin de hacer conocer á los hijos de los hombres tu poder, y la gloriosa magnificencia de tu reino.  
+> <sup>13</sup> El reino tuyo, reino es que se extiende á todos los siglos; y tu imperio á todas las generaciones.—Fiel es el Señor en todas sus promesas, y santo en todas sus obras.  
+> <sup>14</sup> Y así el Señor alarga la mano á todos los que van á caer, y endereza á todos los agobiados.  
+> <sup>15</sup> Por eso fijan en tí sus ojos, oh Señor, las criaturas todas; y tú les das á su tiempo el alimento necesario.  
+> <sup>16</sup> Abres tu liberal mano, y colmas de bendiciones á todos los vivientes.  
+> <sup>17</sup> Justo es el Señor en todas sus disposiciones, y santo en todas sus obras.  
+> <sup>18</sup> Pronto está el Señor para todos los que le invocan, para cuantos le invocan de veras.  
+> <sup>19</sup> Condescenderá con la voluntad de los que le temen: oirá benigno sus peticiones, y los salvará.  
+> <sup>20</sup> El Señor defiende á todos los que le aman; y exterminará á todos los pecadores.  
+> <sup>21</sup> Cantará mi boca las alabanzas del Señor: bendigan todos los mortales su santo Nombre en este siglo presente y por toda la eternidad.  
 
-**Marcos 1:35**
+**Marcos 1,35**
 
-> <sup>35</sup> Y levantándose muy de mañana, aun muy de noche, salió y se fué á un lugar desierto, y allí oraba.  
+> <sup>35</sup> Por la mañana muy de madrugada salió fuera á un lugar solitario, y hacia allí oracion.  
 
-**Lucas 10:21**
+**Lucas 10,21**
 
-> <sup>21</sup> En aquella misma hora Jesús se alegró en espíritu, y dijo: Yo te alabo, oh Padre, Señor del cielo y de la tierra, que escondiste estas cosas á los sabios y entendidos, y las has revelado á los pequeños: así, Padre, porque así te agradó.  
+> <sup>21</sup> En aquel mismo punto Jesus manifestó un extraordinario gozo, al impulso del Espíritu Santo, y dijo: Yo te alabo, Padre mio, Señor del cielo y de la tierra, porque has encubierto estas cosas grandes á los sábios, y prudentes del siglo, y descubiértolas á los humildes y pequeñuelos. Así es ¡oh Padre! porque así fué tu soberano beneplácito.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,12 +66,12 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Hechos 17:22-23**
+**Hechos 17,22-23**
 
-> <sup>22</sup> Estando pues Pablo en medio del Areópago, dijo: Varones Atenienses, en todo os veo como más supersticiosos;  
-> <sup>23</sup> Porque pasando y mirando vuestros santuarios, hallé también un altar en el cual estaba esta inscripción: AL DIOS NO CONOCIDO. Aquél pues, que vosotros honráis sin conocerle, á éste os anuncio yo.  
+> <sup>22</sup> Puesto pues Pablo en medio del Areopago, dijo: Ciudadanos Athenienses, echo de ver que vosotros sois casi nimios en todas las cosas de religion.  
+> <sup>23</sup> Porque al pasar, mirando yo las estátuas de vuestros dioses, he encontrado tambien un altar, con esta inscripcion: AL DIOS NO CONOCIDO. Pues ese Dios que vosotros adorais sin conocerle, es el que yo vengo á anunciaros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -281,16 +281,16 @@ Respuesta: El altar dedicado a un dios desconocido
 
 **El pasaje de esta clase**
 
-**Marcos 1:35**
+**Marcos 1,35**
 
-> <sup>35</sup> Y levantándose muy de mañana, aun muy de noche, salió y se fué á un lugar desierto, y allí oraba.  
+> <sup>35</sup> Por la mañana muy de madrugada salió fuera á un lugar solitario, y hacia allí oracion.  
 
-**Lucas 11:1-2**
+**Lucas 11,1-2**
 
-> <sup>1</sup> Y ACONTECIÓ que estando él orando en un lugar, como acabó, uno de sus discípulos le dijo: Señor, enséñanos á orar, como también Juan enseñó á sus discípulos.  
-> <sup>2</sup> Y les dijo: Cuando orareis, decid: Padre nuestro que estás en los cielos; sea tu nombre santificado. Venga tu reino. Sea hecha tu voluntad, como en el cielo, así también en la tierra.  
+> <sup>1</sup> Un dia estando Jesus orando en cierto lugar, acabada la oracion, díjole uno de sus discípulos: Señor, enséñanos á orar, como enseñó tambien Juan á sus discípulos.  
+> <sup>2</sup> Y Jesus les respondió: Cuando os pongais á orar, habeis de decir: Padre, sea santificado el tu nombre. Venga á nos el tu reino.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -502,12 +502,12 @@ Respuesta: Una cercanía confiada que otros desean aprender
 
 **El pasaje de esta clase**
 
-**Hechos 17:26-27**
+**Hechos 17,26-27**
 
-> <sup>26</sup> Y de una sangre ha hecho todo el linaje de los hombres, para que habitasen sobre toda la faz de la tierra; y les ha prefijado el orden de los tiempos, y los términos de la habitación de ellos;  
-> <sup>27</sup> Para que buscasen á Dios, si en alguna manera, palpando, le hallen; aunque cierto no está lejos de cada uno de nosotros:  
+> <sup>26</sup> Él es el que de uno solo ha hecho nacer todo el linaje de los hombres, para que habitase la vasta extension de la tierra, fijando el órden de los tiempos ó estaciones, y los límites de la habitacion de cada pueblo,  
+> <sup>27</sup> Queriendo con esto que buscasen á Dios, por si rastreando, y como palpando, pudiesen por fortuna hallarle, como quiera que no está lejos de cada uno de nosotros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -717,18 +717,18 @@ Respuesta: Para que lo buscaran, y Pablo agrega que no está lejos de cada perso
 
 **El pasaje de esta clase**
 
-**Deuteronomio 6:4-5**
+**Deuteronomio 6,4-5**
 
-> <sup>4</sup> Oye, Israel: Jehová nuestro Dios, Jehová uno es:  
-> <sup>5</sup> Y amarás á Jehová tu Dios de todo tu corazón, y de toda tu alma, y con todo tu poder.  
+> <sup>4</sup> Escucha, oh Israél: El Señor Dios nuestro es el solo y único Dios y Señor.  
+> <sup>5</sup> Amarás pues al Señor Dios tuyo con todo tu corazon, y con toda tu alma, y con todas tus fuerzas.  
 
-**Mateo 22:37-39**
+**Mateo 22,37-39**
 
-> <sup>37</sup> Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.  
-> <sup>38</sup> Este es el primero y el grande mandamiento.  
-> <sup>39</sup> Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.  
+> <sup>37</sup> Respondióle Jesus: Amarás al Señor Dios tuyo de todo tu corazon, y con toda tu alma, y con toda tu mente.  
+> <sup>38</sup> Este es el máximo y primer mandamiento.  
+> <sup>39</sup> El segundo es semejante á este, y es: Amarás á tu prójimo como á tí mismo.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -938,17 +938,19 @@ Respuesta: Jesús retoma el mandato de amar a Dios que ya aparece en Deuteronomi
 
 **El pasaje de esta clase**
 
-**Juan 17:21**
+**Juan 17,21**
 
-> <sup>21</sup> Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.  
+> <sup>21</sup> Ruego que todos sean una misma cosa: y que como tú ¡oh Padre! estás en mí, y yo en tí por identidad de naturaleza, así sean ellos una misma cosa en nosotros por union de amor: para que crea el mundo que tú me has enviado.  
 
-**Marcos 9:38-40**
+**Marcos 9,38-40**
 
-> <sup>38</sup> Y respondióle Juan, diciendo: Maestro, hemos visto á uno que en tu nombre echaba fuera los demonios, el cual no nos sigue; y se lo prohibimos, porque no nos sigue.  
-> <sup>39</sup> Y Jesús dijo: No se lo prohibáis; porque ninguno hay que haga milagro en mi nombre que luego pueda decir mal de mí.  
-> <sup>40</sup> Porque el que no es contra nosotros, por nosotros es.  
+*En esta Biblia, que sigue la numeración de la Vulgata, estos versículos son 9,37-39.*
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+> <sup>37</sup> Tomando despues Juan la palabra, le dijo: Maestro, hemos visto á uno que andaba lanzando los demonios en tu nombre, que no es de nuestra compañía, y se lo prohibimos.  
+> <sup>38</sup> No hay para qué prohibírselo, respondió Jesus: puesto que ninguno que haga milagros en mi nombre, podrá luego hablar mal de mí.  
+> <sup>39</sup> Que quien no es contrario vuestro, de vuestro partido es.  
+
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1158,15 +1160,15 @@ Respuesta: Que impidan hacer algo en su nombre a una persona solo por no pertene
 
 **El pasaje de esta clase**
 
-**Hechos 17:27**
+**Hechos 17,27**
 
-> <sup>27</sup> Para que buscasen á Dios, si en alguna manera, palpando, le hallen; aunque cierto no está lejos de cada uno de nosotros:  
+> <sup>27</sup> Queriendo con esto que buscasen á Dios, por si rastreando, y como palpando, pudiesen por fortuna hallarle, como quiera que no está lejos de cada uno de nosotros.  
 
-**Marcos 1:35**
+**Marcos 1,35**
 
-> <sup>35</sup> Y levantándose muy de mañana, aun muy de noche, salió y se fué á un lugar desierto, y allí oraba.  
+> <sup>35</sup> Por la mañana muy de madrugada salió fuera á un lugar solitario, y hacia allí oracion.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

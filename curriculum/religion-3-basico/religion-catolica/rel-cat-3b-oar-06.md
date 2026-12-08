@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,14 +66,14 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Marcos 10:13-16**
+**Marcos 10,13-16**
 
-> <sup>13</sup> Y le presentaban niños para que los tocase; y los discípulos reñían á los que los presentaban.  
-> <sup>14</sup> Y viéndolo Jesús, se enojó, y les dijo: Dejad los niños venir, y no se lo estorbéis; porque de los tales es el reino de Dios.  
-> <sup>15</sup> De cierto os digo, que el que no recibiere el reino de Dios como un niño, no entrará en él.  
-> <sup>16</sup> Y tomándolos en los brazos, poniendo las manos sobre ellos, los bendecía.  
+> <sup>13</sup> Como le presentasen unos niños para que los tocase y bendijese, los discípulos reñian á los que venian á presentárselos.  
+> <sup>14</sup> Lo que advirtiendo Jesus, lo llevó muy á mal, y les dijo: Dejad que vengan á mí los niños, y no se lo estorbeis: porque de los que se asemejan á ellos es el reino de Dios.  
+> <sup>15</sup> En verdad os digo, que quien no recibiere como niño inocente el reino de Dios, no entrará en él.  
+> <sup>16</sup> Y estrechándolos entre sus brazos, y poniendo sobre ellos las manos, los bendecia.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -280,19 +280,19 @@ Respuesta: Los discípulos apartan y Jesús acoge
 
 **El pasaje de esta clase**
 
-**Lucas 17:11-19**
+**Lucas 17,11-19**
 
-> <sup>11</sup> Y aconteció que yendo él á Jerusalem, pasaba por medio de Samaria y de Galilea.  
-> <sup>12</sup> Y entrando en una aldea, viniéronle al encuentro diez hombres leprosos, los cuales se pararon de lejos,  
-> <sup>13</sup> Y alzaron la voz, diciendo: Jesús, Maestro, ten misericordia de nosotros.  
-> <sup>14</sup> Y como él los vió, les dijo: Id, mostraos á los sacerdotes. Y aconteció, que yendo ellos, fueron limpios.  
-> <sup>15</sup> Entonces uno de ellos, como se vió que estaba limpio, volvió, glorificando á Dios á gran voz;  
-> <sup>16</sup> Y derribóse sobre el rostro á sus pies, dándole gracias: y éste era Samaritano.  
-> <sup>17</sup> Y respondiendo Jesús, dijo: ¿No son diez los que fueron limpios? ¿Y los nueve dónde están?  
-> <sup>18</sup> ¿No hubo quien volviese y diese gloria á Dios sino este extranjero?  
-> <sup>19</sup> Y díjole: Levántate, vete; tu fe te ha salvado.  
+> <sup>11</sup> Caminando Jesus hácia Jerusalem, atravesaba las provincias de Samaria y de Galiléa.  
+> <sup>12</sup> Y estando para entrar en una poblacion, le salieron al encuentro diez leprosos, los cuales se pararon á lo lejos:  
+> <sup>13</sup> Y levantaron la voz, diciendo: Jesus nuestro Maestro, ten lástima de nosotros.  
+> <sup>14</sup> Luego que Jesus los vió, les dijo: Id, mostraos á los sacerdotes. Y cuando iban quedaron curados.  
+> <sup>15</sup> Uno de ellos, apenas echó de ver que estaba limpio, volvió atrás, glorificando á Dios á grandes voces,  
+> <sup>16</sup> Y postróse á los piés de Jesus, pecho por tierra, dándole gracias: y éste era un Samaritano.  
+> <sup>17</sup> Jesus dijo entonces: ¿Pues qué, no son diez los curados? ¿y los nueve dónde están?  
+> <sup>18</sup> No ha habido quien volviese á dar á Dios la gloria, sino este extranjero.  
+> <sup>19</sup> Despues le dijo: Levántate, vete: que tu fe te ha salvado.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -499,15 +499,15 @@ Respuesta: Para que se reconociera que podían volver con su gente
 
 **El pasaje de esta clase**
 
-**Lucas 15:3-7**
+**Lucas 15,3-7**
 
-> <sup>3</sup> Y él les propuso esta parábola, diciendo:  
-> <sup>4</sup> ¿Qué hombre de vosotros, teniendo cien ovejas, si perdiere una de ellas, no deja las noventa y nueve en el desierto, y va á la que se perdió, hasta que la halle?  
-> <sup>5</sup> Y hallada, la pone sobre sus hombros gozoso;  
-> <sup>6</sup> Y viniendo á casa, junta á los amigos y á los vecinos, diciéndoles: Dadme el parabién, porque he hallado mi oveja que se había perdido.  
-> <sup>7</sup> Os digo, que así habrá más gozo en el cielo de un pecador que se arrepiente, que de noventa y nueve justos, que no necesitan arrepentimiento.  
+> <sup>3</sup> Entonces les propuso esta parábola:  
+> <sup>4</sup> ¿Quién hay de vosotros que, teniendo cien ovejas, y habiendo perdido una de ellas, no deje las noventa y nueve en la dehesa, y no vaya en busca de la que se perdió, hasta encontrarla?  
+> <sup>5</sup> En hallándola se la pone sobre los hombros muy gozoso:  
+> <sup>6</sup> Y llegado á casa, convoca á sus amigos, y vecinos, diciéndoles: Regocijaos conmigo, porque he hallado la oveja mia, que se me habia perdido.  
+> <sup>7</sup> Os digo, que á este modo habrá mas fiesta en el cielo por un pecador que se arrepiente, que por noventa y nueve justos, que no tienen necesidad de penitencia.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -715,14 +715,14 @@ Respuesta: Cuando la encuentra, y luego celebra con otros
 
 **El pasaje de esta clase**
 
-**Marcos 12:28-31**
+**Marcos 12,28-31**
 
-> <sup>28</sup> Y llegándose uno de los escribas, que los había oído disputar, y sabía que les había respondido bien, le preguntó: ¿Cuál es el primer mandamiento de todos?  
-> <sup>29</sup> Y Jesús le respondió: El primer mandamiento de todos es: Oye, Israel, el Señor nuestro Dios, el Señor uno es.  
-> <sup>30</sup> Amarás pues al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente, y de todas tus fuerzas; este es el principal mandamiento.  
-> <sup>31</sup> Y el segundo es semejante á él: Amarás á tu prójimo como á ti mismo. No hay otro mandamiento mayor que éstos.  
+> <sup>28</sup> Uno de los Escribas, que habia oido esta disputa, viendo lo bien que les habia respondido, se arrimó, y le preguntó cuál era el primero de todos los mandamientos.  
+> <sup>29</sup> Y Jesus le respondió: El primero de todos los mandamientos es este: Escucha ¡oh Israél! el Señor Dios tuyo, es el solo Dios:  
+> <sup>30</sup> Y así amarás al Señor Dios tuyo con todo tu corazon, y con toda tu alma, y con toda tu mente, y con todas tus fuerzas. Este es el mandamiento primero.  
+> <sup>31</sup> El segundo semejante al primero es: Amarás á tu prójimo como á tí mismo. No hay otro mandamiento que sea mayor que estos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -929,16 +929,16 @@ Respuesta: Esa ayuda sin burlas es la que se puede ofrecer a Matías
 
 **El pasaje de esta clase**
 
-**Lucas 5:27-32**
+**Lucas 5,27-32**
 
-> <sup>27</sup> Y después de estas cosas salió, y vió á un publicano llamado Leví, sentado al banco de los públicos tributos, y le dijo: Sígueme.  
-> <sup>28</sup> Y dejadas todas las cosas, levantándose, le siguió.  
-> <sup>29</sup> E hizo Leví gran banquete en su casa; y había mucha compañía de publicanos y de otros, los cuales estaban á la mesa con ellos.  
-> <sup>30</sup> Y los escribas y los Fariseos murmuraban contra sus discípulos, diciendo: ¿Por qué coméis y bebéis con los publicanos y pecadores?  
-> <sup>31</sup> Y respondiendo Jesús, les dijo: Los que están sanos no necesitan médico, sino los que están enfermos.  
-> <sup>32</sup> No he venido á llamar justos, sino pecadores á arrepentimiento.  
+> <sup>27</sup> Despues de esto, saliendo á fuera, hácia el lago de Genezareth, vió á un publicano llamado Leví, sentado al banco ó mesa de los tributos, y díjole: Sígueme.  
+> <sup>28</sup> Y Leví abandonándolo todo, se levantó y le siguió.  
+> <sup>29</sup> Dióle Leví despues un gran convite en su casa: al cual asistió un grandísimo número de publicanos, y de otros que los acompañaban á la mesa.  
+> <sup>30</sup> De lo cual murmuraban los Phariséos y los Escribas de los Judíos, diciendo á los discípulos de Jesus: ¿Cómo es que comeis y bebeis con publicanos, y con gentes de mala vida?  
+> <sup>31</sup> Pero Jesus, tomando la palabra, les dijo: Los sanos no necesitan de médico, sino los enfermos.  
+> <sup>32</sup> No son los justos, sino los pecadores á los que he venido yo á llamar á penitencia.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1146,50 +1146,50 @@ Respuesta: Invitarlo con las reglas claras y revisadas
 
 **El pasaje de esta clase**
 
-**Marcos 10:13-16**
+**Marcos 10,13-16**
 
-> <sup>13</sup> Y le presentaban niños para que los tocase; y los discípulos reñían á los que los presentaban.  
-> <sup>14</sup> Y viéndolo Jesús, se enojó, y les dijo: Dejad los niños venir, y no se lo estorbéis; porque de los tales es el reino de Dios.  
-> <sup>15</sup> De cierto os digo, que el que no recibiere el reino de Dios como un niño, no entrará en él.  
-> <sup>16</sup> Y tomándolos en los brazos, poniendo las manos sobre ellos, los bendecía.  
+> <sup>13</sup> Como le presentasen unos niños para que los tocase y bendijese, los discípulos reñian á los que venian á presentárselos.  
+> <sup>14</sup> Lo que advirtiendo Jesus, lo llevó muy á mal, y les dijo: Dejad que vengan á mí los niños, y no se lo estorbeis: porque de los que se asemejan á ellos es el reino de Dios.  
+> <sup>15</sup> En verdad os digo, que quien no recibiere como niño inocente el reino de Dios, no entrará en él.  
+> <sup>16</sup> Y estrechándolos entre sus brazos, y poniendo sobre ellos las manos, los bendecia.  
 
-**Lucas 17:11-19**
+**Lucas 17,11-19**
 
-> <sup>11</sup> Y aconteció que yendo él á Jerusalem, pasaba por medio de Samaria y de Galilea.  
-> <sup>12</sup> Y entrando en una aldea, viniéronle al encuentro diez hombres leprosos, los cuales se pararon de lejos,  
-> <sup>13</sup> Y alzaron la voz, diciendo: Jesús, Maestro, ten misericordia de nosotros.  
-> <sup>14</sup> Y como él los vió, les dijo: Id, mostraos á los sacerdotes. Y aconteció, que yendo ellos, fueron limpios.  
-> <sup>15</sup> Entonces uno de ellos, como se vió que estaba limpio, volvió, glorificando á Dios á gran voz;  
-> <sup>16</sup> Y derribóse sobre el rostro á sus pies, dándole gracias: y éste era Samaritano.  
-> <sup>17</sup> Y respondiendo Jesús, dijo: ¿No son diez los que fueron limpios? ¿Y los nueve dónde están?  
-> <sup>18</sup> ¿No hubo quien volviese y diese gloria á Dios sino este extranjero?  
-> <sup>19</sup> Y díjole: Levántate, vete; tu fe te ha salvado.  
+> <sup>11</sup> Caminando Jesus hácia Jerusalem, atravesaba las provincias de Samaria y de Galiléa.  
+> <sup>12</sup> Y estando para entrar en una poblacion, le salieron al encuentro diez leprosos, los cuales se pararon á lo lejos:  
+> <sup>13</sup> Y levantaron la voz, diciendo: Jesus nuestro Maestro, ten lástima de nosotros.  
+> <sup>14</sup> Luego que Jesus los vió, les dijo: Id, mostraos á los sacerdotes. Y cuando iban quedaron curados.  
+> <sup>15</sup> Uno de ellos, apenas echó de ver que estaba limpio, volvió atrás, glorificando á Dios á grandes voces,  
+> <sup>16</sup> Y postróse á los piés de Jesus, pecho por tierra, dándole gracias: y éste era un Samaritano.  
+> <sup>17</sup> Jesus dijo entonces: ¿Pues qué, no son diez los curados? ¿y los nueve dónde están?  
+> <sup>18</sup> No ha habido quien volviese á dar á Dios la gloria, sino este extranjero.  
+> <sup>19</sup> Despues le dijo: Levántate, vete: que tu fe te ha salvado.  
 
-**Lucas 15:3-7**
+**Lucas 15,3-7**
 
-> <sup>3</sup> Y él les propuso esta parábola, diciendo:  
-> <sup>4</sup> ¿Qué hombre de vosotros, teniendo cien ovejas, si perdiere una de ellas, no deja las noventa y nueve en el desierto, y va á la que se perdió, hasta que la halle?  
-> <sup>5</sup> Y hallada, la pone sobre sus hombros gozoso;  
-> <sup>6</sup> Y viniendo á casa, junta á los amigos y á los vecinos, diciéndoles: Dadme el parabién, porque he hallado mi oveja que se había perdido.  
-> <sup>7</sup> Os digo, que así habrá más gozo en el cielo de un pecador que se arrepiente, que de noventa y nueve justos, que no necesitan arrepentimiento.  
+> <sup>3</sup> Entonces les propuso esta parábola:  
+> <sup>4</sup> ¿Quién hay de vosotros que, teniendo cien ovejas, y habiendo perdido una de ellas, no deje las noventa y nueve en la dehesa, y no vaya en busca de la que se perdió, hasta encontrarla?  
+> <sup>5</sup> En hallándola se la pone sobre los hombros muy gozoso:  
+> <sup>6</sup> Y llegado á casa, convoca á sus amigos, y vecinos, diciéndoles: Regocijaos conmigo, porque he hallado la oveja mia, que se me habia perdido.  
+> <sup>7</sup> Os digo, que á este modo habrá mas fiesta en el cielo por un pecador que se arrepiente, que por noventa y nueve justos, que no tienen necesidad de penitencia.  
 
-**Marcos 12:28-31**
+**Marcos 12,28-31**
 
-> <sup>28</sup> Y llegándose uno de los escribas, que los había oído disputar, y sabía que les había respondido bien, le preguntó: ¿Cuál es el primer mandamiento de todos?  
-> <sup>29</sup> Y Jesús le respondió: El primer mandamiento de todos es: Oye, Israel, el Señor nuestro Dios, el Señor uno es.  
-> <sup>30</sup> Amarás pues al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente, y de todas tus fuerzas; este es el principal mandamiento.  
-> <sup>31</sup> Y el segundo es semejante á él: Amarás á tu prójimo como á ti mismo. No hay otro mandamiento mayor que éstos.  
+> <sup>28</sup> Uno de los Escribas, que habia oido esta disputa, viendo lo bien que les habia respondido, se arrimó, y le preguntó cuál era el primero de todos los mandamientos.  
+> <sup>29</sup> Y Jesus le respondió: El primero de todos los mandamientos es este: Escucha ¡oh Israél! el Señor Dios tuyo, es el solo Dios:  
+> <sup>30</sup> Y así amarás al Señor Dios tuyo con todo tu corazon, y con toda tu alma, y con toda tu mente, y con todas tus fuerzas. Este es el mandamiento primero.  
+> <sup>31</sup> El segundo semejante al primero es: Amarás á tu prójimo como á tí mismo. No hay otro mandamiento que sea mayor que estos.  
 
-**Lucas 5:27-32**
+**Lucas 5,27-32**
 
-> <sup>27</sup> Y después de estas cosas salió, y vió á un publicano llamado Leví, sentado al banco de los públicos tributos, y le dijo: Sígueme.  
-> <sup>28</sup> Y dejadas todas las cosas, levantándose, le siguió.  
-> <sup>29</sup> E hizo Leví gran banquete en su casa; y había mucha compañía de publicanos y de otros, los cuales estaban á la mesa con ellos.  
-> <sup>30</sup> Y los escribas y los Fariseos murmuraban contra sus discípulos, diciendo: ¿Por qué coméis y bebéis con los publicanos y pecadores?  
-> <sup>31</sup> Y respondiendo Jesús, les dijo: Los que están sanos no necesitan médico, sino los que están enfermos.  
-> <sup>32</sup> No he venido á llamar justos, sino pecadores á arrepentimiento.  
+> <sup>27</sup> Despues de esto, saliendo á fuera, hácia el lago de Genezareth, vió á un publicano llamado Leví, sentado al banco ó mesa de los tributos, y díjole: Sígueme.  
+> <sup>28</sup> Y Leví abandonándolo todo, se levantó y le siguió.  
+> <sup>29</sup> Dióle Leví despues un gran convite en su casa: al cual asistió un grandísimo número de publicanos, y de otros que los acompañaban á la mesa.  
+> <sup>30</sup> De lo cual murmuraban los Phariséos y los Escribas de los Judíos, diciendo á los discípulos de Jesus: ¿Cómo es que comeis y bebeis con publicanos, y con gentes de mala vida?  
+> <sup>31</sup> Pero Jesus, tomando la palabra, les dijo: Los sanos no necesitan de médico, sino los enfermos.  
+> <sup>32</sup> No son los justos, sino los pecadores á los que he venido yo á llamar á penitencia.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

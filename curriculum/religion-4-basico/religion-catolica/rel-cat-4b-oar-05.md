@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,20 +66,20 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**2 Timoteo 3:15-17**
+**2 Timoteo 3,15-17**
 
-> <sup>15</sup> Y que desde la niñez has sabido las Sagradas Escrituras, las cuales te pueden hacer sabio para la salud por la fe que es en Cristo Jesús.  
-> <sup>16</sup> Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,  
-> <sup>17</sup> Para que el hombre de Dios sea perfecto, enteramente instruído para toda buena obra.  
+> <sup>15</sup> Y tambien que desde la niñez aprendiste las sagradas letras, que te pueden instruir para la salvacion, mediante la fe que cree en Jesu-Christo.  
+> <sup>16</sup> Toda escritura inspirada de Dios es propia para enseñar, para convencer, para corregir á los pecadores, para dirigir á los buenos en la justicia ó virtud:  
+> <sup>17</sup> En fin para que el hombre de Dios ó el Cristiano sea perfecto, y esté apercibido para toda obra buena.  
 
-**Lucas 1:1-4**
+**Lucas 1,1-4**
 
-> <sup>1</sup> HABIENDO muchos tentado á poner en orden la historia de las cosas que entre nosotros han sido ciertísimas,  
-> <sup>2</sup> Como nos lo enseñaron los que desde el principio lo vieron por sus ojos, y fueron ministros de la palabra;  
-> <sup>3</sup> Me ha parecido también á mí, después de haber entendido todas las cosas desde el principio con diligencia, escribírtelas por orden, oh muy buen Teófilo,  
-> <sup>4</sup> Para que conozcas la verdad de las cosas en las cuales has sido enseñado.  
+> <sup>1</sup> Ya que muchos han emprendido ordenar la narracion de los sucesos que se han cumplido entre nosotros:  
+> <sup>2</sup> Conforme nos los tienen referidos aquellos mismos que desde su principio han sido testigos de vista y ministros de la palabra evangélica:  
+> <sup>3</sup> Parecióme tambien á mí, despues de haberme informado de todo exactamente desde su primer orígen, escribírtelos por su órden, oh dignísimo Theóphilo,  
+> <sup>4</sup> Á fin de que conozcas la verdad de lo que se te ha enseñado.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -286,16 +286,16 @@ Respuesta: Investigó con cuidado desde el comienzo y escribió en orden
 
 **El pasaje de esta clase**
 
-**Juan 1:1.14**
+**Juan 1,1.14**
 
-> <sup>1</sup> EN el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios.  
-> <sup>14</sup> Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.  
+> <sup>1</sup> En el principio era ya el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios.  
+> <sup>14</sup> Y para eso el Verbo se hizo carne, y habitó en medio de nosotros: y nosotros hemos visto su gloria, gloria cual el Unigénito debia recibir del Padre, lleno de gracia y de verdad.  
 
-**Juan 14:9**
+**Juan 14,9**
 
-> <sup>9</sup> Jesús le dice: ¿Tanto tiempo ha que estoy con vosotros, y no me has conocido, Felipe? El que me ha visto, ha visto al Padre; ¿cómo, pues, dices tú: Muéstranos el Padre?  
+> <sup>9</sup> Jesus le responde: Tanto tiempo ha que estoy con vosotros: ¿y aun no me habeis conocido? Phelipe, quien me ve á mí, ve tambien al Padre. Pues ¿cómo dices tú: Muéstranos al Padre?  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -502,24 +502,24 @@ Respuesta: Muestra que llegar en persona comunica de un modo más cercano
 
 **El pasaje de esta clase**
 
-**Lucas 3:21**
+**Lucas 3,21**
 
-> <sup>21</sup> Y aconteció que, como todo el pueblo se bautizaba, también Jesús fué bautizado; y orando, el cielo se abrió,  
+> <sup>21</sup> En el tiempo en que concurria todo el pueblo á recibir el bautismo, habiendo sido tambien Jesus bautizado, y estando en oracion, sucedió el abrirse el cielo:  
 
-**Lucas 5:16**
+**Lucas 5,16**
 
-> <sup>16</sup> Mas él se apartaba á los desiertos, y oraba.  
+> <sup>16</sup> Mas no por eso dejaba él de retirarse á la soledad, y de hacer allí oracion.  
 
-**Lucas 6:12-13**
+**Lucas 6,12-13**
 
-> <sup>12</sup> Y aconteció en aquellos días, que fué al monte á orar, y pasó la noche orando á Dios.  
-> <sup>13</sup> Y como fué de día, llamó á sus discípulos, y escogió doce de ellos, á los cuales también llamó apóstoles:  
+> <sup>12</sup> Por este tiempo se retiró á orar en un monte, y pasó toda la noche haciendo oracion á Dios.  
+> <sup>13</sup> Así que fué de dia, llamó á sus discípulos: y escogió doce de entre ellos (á los cuales dió el nombre de Apóstoles), á saber:  
 
-**Lucas 11:1**
+**Lucas 11,1**
 
-> <sup>1</sup> Y ACONTECIÓ que estando él orando en un lugar, como acabó, uno de sus discípulos le dijo: Señor, enséñanos á orar, como también Juan enseñó á sus discípulos.  
+> <sup>1</sup> Un dia estando Jesus orando en cierto lugar, acabada la oracion, díjole uno de sus discípulos: Señor, enséñanos á orar, como enseñó tambien Juan á sus discípulos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -726,19 +726,19 @@ Respuesta: Mucha gente lo buscaba y él se apartaba a orar
 
 **El pasaje de esta clase**
 
-**Lucas 11:9-13**
+**Lucas 11,9-13**
 
-> <sup>9</sup> Y yo os digo: Pedid, y se os dará; buscad, y hallaréis; llamad, y os será abierto.  
-> <sup>10</sup> Porque todo aquel que pide, recibe; y el que busca, halla; y al que llama, se abre.  
-> <sup>11</sup> ¿Y cuál padre de vosotros, si su hijo le pidiere pan, le dará una piedra? ó, si pescado, ¿en lugar de pescado, le dará una serpiente?  
-> <sup>12</sup> O, si le pidiere un huevo, ¿le dará un escorpión?  
-> <sup>13</sup> Pues si vosotros, siendo malos, sabéis dar buenas dádivas á vuestros hijos, ¿cuánto más vuestro Padre celestial dará el Espíritu Santo á los que lo pidieren de él?  
+> <sup>9</sup> Así os digo yo, añadió Jesus: Pedid, y se os dará: buscad, y hallareis: llamad, y se os abrirá.  
+> <sup>10</sup> Porque todo aquel que pide, recibe: y quien busca, halla: y al que llama, se le abrirá.  
+> <sup>11</sup> Que si entre vosotros un hijo pide pan á su padre, ¿acaso le dará una piedra? Ó si pide un pez, ¿le dará en lugar de un pez una sierpe?  
+> <sup>12</sup> Ó si pide un huevo, ¿por ventura le dará un escorpion ó alacran?  
+> <sup>13</sup> Pues si vosotros siendo malos como sois, sabeis dar cosas buenas á vuestros hijos: ¿cuánto mas vuestro Padre que está en los cielos dará el espíritu bueno á los que se le piden?  
 
-**Lucas 23:46**
+**Lucas 23,46**
 
-> <sup>46</sup> Entonces Jesús, clamando á gran voz, dijo: Padre, en tus manos encomiendo mi espíritu. Y habiendo dicho esto, espiró.  
+> <sup>46</sup> Entonces Jesus clamando con una voz muy grande, dijo: Padre mio, en tus manos encomiendo mi espíritu. Y diciendo esto, espiró.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -945,32 +945,32 @@ Respuesta: Que el Padre del cielo da cosas buenas, según Jesús
 
 **El pasaje de esta clase**
 
-**Lucas 15:11-32**
+**Lucas 15,11-32**
 
-> <sup>11</sup> Y dijo: Un hombre tenía dos hijos;  
-> <sup>12</sup> Y el menor de ellos dijo á su padre: Padre, dame la parte de la hacienda que me pertenece: y les repartió la hacienda.  
-> <sup>13</sup> Y no muchos días después, juntándolo todo el hijo menor, partió lejos á una provincia apartada; y allí desperdició su hacienda viviendo perdidamente.  
-> <sup>14</sup> Y cuando todo lo hubo malgastado, vino una grande hambre en aquella provincia, y comenzóle á faltar.  
-> <sup>15</sup> Y fué y se llegó á uno de los ciudadanos de aquella tierra, el cual le envió á su hacienda para que apacentase los puercos.  
-> <sup>16</sup> Y deseaba henchir su vientre de las algarrobas que comían los puercos; mas nadie se las daba.  
-> <sup>17</sup> Y volviendo en sí, dijo: ¡Cuántos jornaleros en casa de mi padre tienen abundancia de pan, y yo aquí perezco de hambre!  
-> <sup>18</sup> Me levantaré, é iré á mi padre, y le diré: Padre, he pecado contra el cielo, y contra ti;  
-> <sup>19</sup> Ya no soy digno de ser llamado tu hijo; hazme como á uno de tus jornaleros.  
-> <sup>20</sup> Y levantándose, vino á su padre. Y como aun estuviese lejos, viólo su padre, y fué movido á misericordia, y corrió, y echóse sobre su cuello, y besóle.  
-> <sup>21</sup> Y el hijo le dijo: Padre, he pecado contra el cielo, y contra ti, y ya no soy digno de ser llamado tu hijo.  
-> <sup>22</sup> Mas el padre dijo á sus siervos: Sacad el principal vestido, y vestidle; y poned un anillo en su mano, y zapatos en sus pies.  
-> <sup>23</sup> Y traed el becerro grueso, y matadlo, y comamos, y hagamos fiesta:  
-> <sup>24</sup> Porque este mi hijo muerto era, y ha revivido; habíase perdido, y es hallado. Y comenzaron á regocijarse.  
-> <sup>25</sup> Y su hijo el mayor estaba en el campo; el cual como vino, y llegó cerca de casa, oyó la sinfonía y las danzas;  
-> <sup>26</sup> Y llamando á uno de los criados, preguntóle qué era aquello.  
-> <sup>27</sup> Y él le dijo: Tu hermano ha venido; y tu padre ha muerto el becerro grueso, por haberle recibido salvo.  
-> <sup>28</sup> Entonces se enojó, y no quería entrar. Salió por tanto su padre, y le rogaba que entrase.  
-> <sup>29</sup> Mas él respondiendo, dijo al padre: He aquí tantos años te sirvo, no habiendo traspasado jamás tu mandamiento, y nunca me has dado un cabrito para gozarme con mis amigos:  
-> <sup>30</sup> Mas cuando vino éste tu hijo, que ha consumido tu hacienda con rameras, has matado para él el becerro grueso.  
-> <sup>31</sup> El entonces le dijo: Hijo, tú siempre estás conmigo, y todas mis cosas son tuyas.  
-> <sup>32</sup> Mas era menester hacer fiesta y holgar nos, porque este tu hermano muerto era, y ha revivido; habíase perdido, y es hallado.  
+> <sup>11</sup> Añadió tambien: Un hombre tenia dos hijos:  
+> <sup>12</sup> De los cuales el mas mozo dijo á su padre: Padre, dame la parte de la herencia que me toca. Y el padre repartió entre los dos la hacienda.  
+> <sup>13</sup> No se pasaron muchos dias que aquel hijo mas mozo, recogidas todas sus cosas, se marchó á un país muy remoto, y allí malbarató todo su caudal, viviendo disolutamente.  
+> <sup>14</sup> Despues que lo gastó todo, sobrevino una grande hambre en aquel país, y comenzó á padecer necesidad.  
+> <sup>15</sup> De resultas púsose á servir á un morador de aquella tierra, el cual le envió á su granja á guardar cerdos.  
+> <sup>16</sup> Allí deseaba con ansia henchir su vientre de las algarrobas y mondaduras que comian los cerdos: y nadie se las daba.  
+> <sup>17</sup> Y volviendo en sí, dijo: ¡Ay cuántos jornaleros en casa de mi padre tienen pan en abundancia, mientras que yo estoy aquí pereciendo de hambre!  
+> <sup>18</sup> No: yo iré á mi padre, y le diré: Padre mio, pequé contra el cielo, y contra tí:  
+> <sup>19</sup> Ya no soy digno de ser llamado hijo tuyo: trátame como á uno de tus jornaleros.  
+> <sup>20</sup> Con esta resolucion se puso en camino para la casa de su padre. Estando todavía lejos, avistóle su padre, y enterneciéronsele las entrañas, y corriendo á su encuentro, le echó los brazos al cuello, y le dió mil besos.  
+> <sup>21</sup> Díjole el hijo: Padre mio, yo he pecado contra el cielo, y contra tí, ya no soy digno de ser llamado hijo tuyo.  
+> <sup>22</sup> Mas el padre por respuesta dijo á sus criados: Presto, traed aquí luego el vestido mas precioso que hay en casa, y ponédsele, ponedle un anillo en el dedo, y calzadle las sandalias:  
+> <sup>23</sup> Y traed un ternero cebado, matadle, y comamos, y celebremos un banquete:  
+> <sup>24</sup> Pues que este hijo mio estaba muerto, y ha resucitado; habíase perdido, y ha sido hallado. Y con eso dieron principio al banquete.  
+> <sup>25</sup> Hallábase á la sazon el hijo mayor en el campo: y á la vuelta, estando ya cerca de su casa, oyó el concierto de música y el baile:  
+> <sup>26</sup> Y llamó á uno de sus criados, y preguntóle qué venia á ser aquello:  
+> <sup>27</sup> El cual le respondió: Ha vuelto tu hermano, y tu padre ha mandado matar un becerro cebado, por haberle recobrado en buena salud.  
+> <sup>28</sup> Al oir esto, indignóse, y no queria entrar. Salió pues su padre á fuera, y empezó á instarle con ruegos.  
+> <sup>29</sup> Pero él le replicó diciendo: Es bueno que tantos años ha que te sirvo, sin haberte jamás desobedecido en cosa alguna que me hayas mandado, y nunca me has dado un cabrito para merendar con mis amigos:  
+> <sup>30</sup> Y ahora que ha venido este hijo tuyo, el cual ha consumido su hacienda con meretrices, luego has hecho matar para él un becerro cebado.  
+> <sup>31</sup> Hijo mio, respondió el padre, tú siempre estás conmigo, y todos los bienes mios son tuyos:  
+> <sup>32</sup> Mas ya ves que era muy justo el tener un banquete, y regocijarnos, por cuanto este tu hermano habia muerto, y ha resucitado; estaba perdido, y se ha hallado.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1177,36 +1177,36 @@ Respuesta: Sale a hablar con él con cariño
 
 **El pasaje de esta clase**
 
-**Juan 1:14**
+**Juan 1,14**
 
-> <sup>14</sup> Y aquel Verbo fué hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.  
+> <sup>14</sup> Y para eso el Verbo se hizo carne, y habitó en medio de nosotros: y nosotros hemos visto su gloria, gloria cual el Unigénito debia recibir del Padre, lleno de gracia y de verdad.  
 
-**Lucas 15:11-32**
+**Lucas 15,11-32**
 
-> <sup>11</sup> Y dijo: Un hombre tenía dos hijos;  
-> <sup>12</sup> Y el menor de ellos dijo á su padre: Padre, dame la parte de la hacienda que me pertenece: y les repartió la hacienda.  
-> <sup>13</sup> Y no muchos días después, juntándolo todo el hijo menor, partió lejos á una provincia apartada; y allí desperdició su hacienda viviendo perdidamente.  
-> <sup>14</sup> Y cuando todo lo hubo malgastado, vino una grande hambre en aquella provincia, y comenzóle á faltar.  
-> <sup>15</sup> Y fué y se llegó á uno de los ciudadanos de aquella tierra, el cual le envió á su hacienda para que apacentase los puercos.  
-> <sup>16</sup> Y deseaba henchir su vientre de las algarrobas que comían los puercos; mas nadie se las daba.  
-> <sup>17</sup> Y volviendo en sí, dijo: ¡Cuántos jornaleros en casa de mi padre tienen abundancia de pan, y yo aquí perezco de hambre!  
-> <sup>18</sup> Me levantaré, é iré á mi padre, y le diré: Padre, he pecado contra el cielo, y contra ti;  
-> <sup>19</sup> Ya no soy digno de ser llamado tu hijo; hazme como á uno de tus jornaleros.  
-> <sup>20</sup> Y levantándose, vino á su padre. Y como aun estuviese lejos, viólo su padre, y fué movido á misericordia, y corrió, y echóse sobre su cuello, y besóle.  
-> <sup>21</sup> Y el hijo le dijo: Padre, he pecado contra el cielo, y contra ti, y ya no soy digno de ser llamado tu hijo.  
-> <sup>22</sup> Mas el padre dijo á sus siervos: Sacad el principal vestido, y vestidle; y poned un anillo en su mano, y zapatos en sus pies.  
-> <sup>23</sup> Y traed el becerro grueso, y matadlo, y comamos, y hagamos fiesta:  
-> <sup>24</sup> Porque este mi hijo muerto era, y ha revivido; habíase perdido, y es hallado. Y comenzaron á regocijarse.  
-> <sup>25</sup> Y su hijo el mayor estaba en el campo; el cual como vino, y llegó cerca de casa, oyó la sinfonía y las danzas;  
-> <sup>26</sup> Y llamando á uno de los criados, preguntóle qué era aquello.  
-> <sup>27</sup> Y él le dijo: Tu hermano ha venido; y tu padre ha muerto el becerro grueso, por haberle recibido salvo.  
-> <sup>28</sup> Entonces se enojó, y no quería entrar. Salió por tanto su padre, y le rogaba que entrase.  
-> <sup>29</sup> Mas él respondiendo, dijo al padre: He aquí tantos años te sirvo, no habiendo traspasado jamás tu mandamiento, y nunca me has dado un cabrito para gozarme con mis amigos:  
-> <sup>30</sup> Mas cuando vino éste tu hijo, que ha consumido tu hacienda con rameras, has matado para él el becerro grueso.  
-> <sup>31</sup> El entonces le dijo: Hijo, tú siempre estás conmigo, y todas mis cosas son tuyas.  
-> <sup>32</sup> Mas era menester hacer fiesta y holgar nos, porque este tu hermano muerto era, y ha revivido; habíase perdido, y es hallado.  
+> <sup>11</sup> Añadió tambien: Un hombre tenia dos hijos:  
+> <sup>12</sup> De los cuales el mas mozo dijo á su padre: Padre, dame la parte de la herencia que me toca. Y el padre repartió entre los dos la hacienda.  
+> <sup>13</sup> No se pasaron muchos dias que aquel hijo mas mozo, recogidas todas sus cosas, se marchó á un país muy remoto, y allí malbarató todo su caudal, viviendo disolutamente.  
+> <sup>14</sup> Despues que lo gastó todo, sobrevino una grande hambre en aquel país, y comenzó á padecer necesidad.  
+> <sup>15</sup> De resultas púsose á servir á un morador de aquella tierra, el cual le envió á su granja á guardar cerdos.  
+> <sup>16</sup> Allí deseaba con ansia henchir su vientre de las algarrobas y mondaduras que comian los cerdos: y nadie se las daba.  
+> <sup>17</sup> Y volviendo en sí, dijo: ¡Ay cuántos jornaleros en casa de mi padre tienen pan en abundancia, mientras que yo estoy aquí pereciendo de hambre!  
+> <sup>18</sup> No: yo iré á mi padre, y le diré: Padre mio, pequé contra el cielo, y contra tí:  
+> <sup>19</sup> Ya no soy digno de ser llamado hijo tuyo: trátame como á uno de tus jornaleros.  
+> <sup>20</sup> Con esta resolucion se puso en camino para la casa de su padre. Estando todavía lejos, avistóle su padre, y enterneciéronsele las entrañas, y corriendo á su encuentro, le echó los brazos al cuello, y le dió mil besos.  
+> <sup>21</sup> Díjole el hijo: Padre mio, yo he pecado contra el cielo, y contra tí, ya no soy digno de ser llamado hijo tuyo.  
+> <sup>22</sup> Mas el padre por respuesta dijo á sus criados: Presto, traed aquí luego el vestido mas precioso que hay en casa, y ponédsele, ponedle un anillo en el dedo, y calzadle las sandalias:  
+> <sup>23</sup> Y traed un ternero cebado, matadle, y comamos, y celebremos un banquete:  
+> <sup>24</sup> Pues que este hijo mio estaba muerto, y ha resucitado; habíase perdido, y ha sido hallado. Y con eso dieron principio al banquete.  
+> <sup>25</sup> Hallábase á la sazon el hijo mayor en el campo: y á la vuelta, estando ya cerca de su casa, oyó el concierto de música y el baile:  
+> <sup>26</sup> Y llamó á uno de sus criados, y preguntóle qué venia á ser aquello:  
+> <sup>27</sup> El cual le respondió: Ha vuelto tu hermano, y tu padre ha mandado matar un becerro cebado, por haberle recobrado en buena salud.  
+> <sup>28</sup> Al oir esto, indignóse, y no queria entrar. Salió pues su padre á fuera, y empezó á instarle con ruegos.  
+> <sup>29</sup> Pero él le replicó diciendo: Es bueno que tantos años ha que te sirvo, sin haberte jamás desobedecido en cosa alguna que me hayas mandado, y nunca me has dado un cabrito para merendar con mis amigos:  
+> <sup>30</sup> Y ahora que ha venido este hijo tuyo, el cual ha consumido su hacienda con meretrices, luego has hecho matar para él un becerro cebado.  
+> <sup>31</sup> Hijo mio, respondió el padre, tú siempre estás conmigo, y todos los bienes mios son tuyos:  
+> <sup>32</sup> Mas ya ves que era muy justo el tener un banquete, y regocijarnos, por cuanto este tu hermano habia muerto, y ha resucitado; estaba perdido, y se ha hallado.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

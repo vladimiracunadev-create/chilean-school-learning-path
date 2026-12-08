@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,12 +66,12 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Marcos 1:14-15**
+**Marcos 1,14-15**
 
-> <sup>14</sup> Mas después que Juan fué encarcelado, Jesús vino á Galilea predicando el evangelio del reino de Dios,  
-> <sup>15</sup> Y diciendo: El tiempo es cumplido, y el reino de Dios está cerca: arrepentíos, y creed al evangelio.  
+> <sup>14</sup> Pero despues que Juan fué puesto en la cárcel, vino Jesus á la alta Galiléa, predicando el Evangelio del reino de Dios,  
+> <sup>15</sup> Y diciendo: Se ha cumplido ya el tiempo, y el reino de Dios está cerca: haced penitencia, y creed al Evangelio.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -279,13 +279,13 @@ Respuesta: En la segunda ficha, como explicación del programa
 
 **El pasaje de esta clase**
 
-**Mateo 13:31-33**
+**Mateo 13,31-33**
 
-> <sup>31</sup> Otra parábola les propuso, diciendo: El reino de los cielos es semejante al grano de mostaza, que tomándolo alguno lo sembró en su campo:  
-> <sup>32</sup> El cual á la verdad es la más pequeña de todas las simientes; mas cuando ha crecido, es la mayor de las hortalizas, y se hace árbol, que vienen las aves del cielo y hacen nidos en sus ramas.  
-> <sup>33</sup> Otra parábola les dijo: El reino de los cielos es semejante á la levadura que tomó una mujer, y escondió en tres medidas de harina, hasta que todo quedó leudo.  
+> <sup>31</sup> Propúsoles otra parábola, diciendo: El reino de los cielos es semejante al grano de mostaza, que tomó en su mano un hombre y le sembró en su campo,  
+> <sup>32</sup> El cual es á la vista menudísimo entre todas las semillas: mas en creciendo, viene á ser mayor que todas las legumbres, y hácese árbol, de forma que las aves del cielo bajan, y posan en sus ramas.  
+> <sup>33</sup> Y añadió esta otra parábola. El reino de los cielos es semejante á la levadura, que cogió una mujer y mezclóla con tres satos ó celemines de harina, hasta que toda la masa quedó fermentada.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -493,11 +493,11 @@ Respuesta: La del grano de mostaza
 
 **El pasaje de esta clase**
 
-**Romanos 14:17**
+**Romanos 14,17**
 
-> <sup>17</sup> Que el reino de Dios no es comida ni bebida, sino justicia y paz y gozo por el Espíritu Santo.  
+> <sup>17</sup> Que no consiste el reino de Dios en el comer, ni en el beber esto ú aquello: sino en la justicia, en la paz, y en el gozo del Espíritu Santo:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -706,14 +706,14 @@ Respuesta: Sí; trabaja con otros por un fin, con sus propias razones
 
 **El pasaje de esta clase**
 
-**Mateo 5:13-16**
+**Mateo 5,13-16**
 
-> <sup>13</sup> Vosotros sois la sal de la tierra: y si la sal se desvaneciere ¿con qué será salada? no vale más para nada, sino para ser echada fuera y hollada de los hombres.  
-> <sup>14</sup> Vosotros sois la luz del mundo: una ciudad asentada sobre un monte no se puede esconder.  
-> <sup>15</sup> Ni se enciende una lámpara y se pone debajo de un almud, mas sobre el candelero, y alumbra á todos los que están en casa.  
-> <sup>16</sup> Así alumbre vuestra luz delante de los hombres, para que vean vuestras obras buenas, y glorifiquen á vuestro Padre que está en los cielos.  
+> <sup>13</sup> Vosotros sois la sal de la tierra. Y si la sal se hace insípida, ¿con qué se le volverá el sabor? para nada sirve ya, sino para ser arrojada y pisada de las gentes.  
+> <sup>14</sup> Vosotros sois la luz del mundo. No se puede encubrir una ciudad edificada sobre un monte:  
+> <sup>15</sup> Ni se enciende la luz para ponerla debajo de un celemin, sino sobre un candelero, á fin de que alumbre á todos los de la casa.  
+> <sup>16</sup> Brille así vuestra luz ante los hombres, de manera que vean vuestras buenas obras, y glorifiquen á vuestro Padre que está en los cielos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -922,13 +922,15 @@ Respuesta: El plazo, por ejemplo antes del miércoles
 
 **El pasaje de esta clase**
 
-**Marcos 9:38-40**
+**Marcos 9,38-40**
 
-> <sup>38</sup> Y respondióle Juan, diciendo: Maestro, hemos visto á uno que en tu nombre echaba fuera los demonios, el cual no nos sigue; y se lo prohibimos, porque no nos sigue.  
-> <sup>39</sup> Y Jesús dijo: No se lo prohibáis; porque ninguno hay que haga milagro en mi nombre que luego pueda decir mal de mí.  
-> <sup>40</sup> Porque el que no es contra nosotros, por nosotros es.  
+*En esta Biblia, que sigue la numeración de la Vulgata, estos versículos son 9,37-39.*
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+> <sup>37</sup> Tomando despues Juan la palabra, le dijo: Maestro, hemos visto á uno que andaba lanzando los demonios en tu nombre, que no es de nuestra compañía, y se lo prohibimos.  
+> <sup>38</sup> No hay para qué prohibírselo, respondió Jesus: puesto que ninguno que haga milagros en mi nombre, podrá luego hablar mal de mí.  
+> <sup>39</sup> Que quien no es contrario vuestro, de vuestro partido es.  
+
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1136,25 +1138,25 @@ Respuesta: Agradecer las sillas y acordar juntos dónde ponerlas
 
 **El pasaje de esta clase**
 
-**Marcos 1:14-15**
+**Marcos 1,14-15**
 
-> <sup>14</sup> Mas después que Juan fué encarcelado, Jesús vino á Galilea predicando el evangelio del reino de Dios,  
-> <sup>15</sup> Y diciendo: El tiempo es cumplido, y el reino de Dios está cerca: arrepentíos, y creed al evangelio.  
+> <sup>14</sup> Pero despues que Juan fué puesto en la cárcel, vino Jesus á la alta Galiléa, predicando el Evangelio del reino de Dios,  
+> <sup>15</sup> Y diciendo: Se ha cumplido ya el tiempo, y el reino de Dios está cerca: haced penitencia, y creed al Evangelio.  
 
-**Mateo 13:31-33**
+**Mateo 13,31-33**
 
-> <sup>31</sup> Otra parábola les propuso, diciendo: El reino de los cielos es semejante al grano de mostaza, que tomándolo alguno lo sembró en su campo:  
-> <sup>32</sup> El cual á la verdad es la más pequeña de todas las simientes; mas cuando ha crecido, es la mayor de las hortalizas, y se hace árbol, que vienen las aves del cielo y hacen nidos en sus ramas.  
-> <sup>33</sup> Otra parábola les dijo: El reino de los cielos es semejante á la levadura que tomó una mujer, y escondió en tres medidas de harina, hasta que todo quedó leudo.  
+> <sup>31</sup> Propúsoles otra parábola, diciendo: El reino de los cielos es semejante al grano de mostaza, que tomó en su mano un hombre y le sembró en su campo,  
+> <sup>32</sup> El cual es á la vista menudísimo entre todas las semillas: mas en creciendo, viene á ser mayor que todas las legumbres, y hácese árbol, de forma que las aves del cielo bajan, y posan en sus ramas.  
+> <sup>33</sup> Y añadió esta otra parábola. El reino de los cielos es semejante á la levadura, que cogió una mujer y mezclóla con tres satos ó celemines de harina, hasta que toda la masa quedó fermentada.  
 
-**Mateo 5:13-16**
+**Mateo 5,13-16**
 
-> <sup>13</sup> Vosotros sois la sal de la tierra: y si la sal se desvaneciere ¿con qué será salada? no vale más para nada, sino para ser echada fuera y hollada de los hombres.  
-> <sup>14</sup> Vosotros sois la luz del mundo: una ciudad asentada sobre un monte no se puede esconder.  
-> <sup>15</sup> Ni se enciende una lámpara y se pone debajo de un almud, mas sobre el candelero, y alumbra á todos los que están en casa.  
-> <sup>16</sup> Así alumbre vuestra luz delante de los hombres, para que vean vuestras obras buenas, y glorifiquen á vuestro Padre que está en los cielos.  
+> <sup>13</sup> Vosotros sois la sal de la tierra. Y si la sal se hace insípida, ¿con qué se le volverá el sabor? para nada sirve ya, sino para ser arrojada y pisada de las gentes.  
+> <sup>14</sup> Vosotros sois la luz del mundo. No se puede encubrir una ciudad edificada sobre un monte:  
+> <sup>15</sup> Ni se enciende la luz para ponerla debajo de un celemin, sino sobre un candelero, á fin de que alumbre á todos los de la casa.  
+> <sup>16</sup> Brille así vuestra luz ante los hombres, de manera que vean vuestras buenas obras, y glorifiquen á vuestro Padre que está en los cielos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

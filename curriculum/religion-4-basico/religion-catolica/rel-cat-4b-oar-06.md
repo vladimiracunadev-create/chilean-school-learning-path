@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,17 +66,17 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Marcos 1:14-15**
+**Marcos 1,14-15**
 
-> <sup>14</sup> Mas después que Juan fué encarcelado, Jesús vino á Galilea predicando el evangelio del reino de Dios,  
-> <sup>15</sup> Y diciendo: El tiempo es cumplido, y el reino de Dios está cerca: arrepentíos, y creed al evangelio.  
+> <sup>14</sup> Pero despues que Juan fué puesto en la cárcel, vino Jesus á la alta Galiléa, predicando el Evangelio del reino de Dios,  
+> <sup>15</sup> Y diciendo: Se ha cumplido ya el tiempo, y el reino de Dios está cerca: haced penitencia, y creed al Evangelio.  
 
-**Lucas 17:20-21**
+**Lucas 17,20-21**
 
-> <sup>20</sup> Y preguntado por los Fariseos, cuándo había de venir el reino de Dios, les respondió y dijo: El reino de Dios no vendrá con advertencia;  
-> <sup>21</sup> Ni dirán: Helo aquí, ó helo allí: porque he aquí el reino de Dios entre vosotros está.  
+> <sup>20</sup> Preguntado por los Phariséos: Cuándo vendrá el reino de Dios? les dió por respuesta: El reino de Dios no ha de venir con muestras de aparato.  
+> <sup>21</sup> Ni se dirá: Véle aquí ó véle allí. Antes tened por cierto que ya el reino de Dios ó el Mesías está en medio de vosotros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -283,13 +283,13 @@ Respuesta: Que no es un país con fronteras, sino una vida según el amor de Dio
 
 **El pasaje de esta clase**
 
-**Mateo 13:31-33**
+**Mateo 13,31-33**
 
-> <sup>31</sup> Otra parábola les propuso, diciendo: El reino de los cielos es semejante al grano de mostaza, que tomándolo alguno lo sembró en su campo:  
-> <sup>32</sup> El cual á la verdad es la más pequeña de todas las simientes; mas cuando ha crecido, es la mayor de las hortalizas, y se hace árbol, que vienen las aves del cielo y hacen nidos en sus ramas.  
-> <sup>33</sup> Otra parábola les dijo: El reino de los cielos es semejante á la levadura que tomó una mujer, y escondió en tres medidas de harina, hasta que todo quedó leudo.  
+> <sup>31</sup> Propúsoles otra parábola, diciendo: El reino de los cielos es semejante al grano de mostaza, que tomó en su mano un hombre y le sembró en su campo,  
+> <sup>32</sup> El cual es á la vista menudísimo entre todas las semillas: mas en creciendo, viene á ser mayor que todas las legumbres, y hácese árbol, de forma que las aves del cielo bajan, y posan en sus ramas.  
+> <sup>33</sup> Y añadió esta otra parábola. El reino de los cielos es semejante á la levadura, que cogió una mujer y mezclóla con tres satos ó celemines de harina, hasta que toda la masa quedó fermentada.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -496,21 +496,21 @@ Respuesta: Porque actúa desde adentro y cambia el conjunto
 
 **El pasaje de esta clase**
 
-**Mateo 6:9-13**
+**Mateo 6,9-13**
 
-> <sup>9</sup> Vosotros pues, oraréis así: Padre nuestro que estás en los cielos, santificado sea tu nombre.  
-> <sup>10</sup> Venga tu reino. Sea hecha tu voluntad, como en el cielo, así también en la tierra.  
-> <sup>11</sup> Danos hoy nuestro pan cotidiano.  
-> <sup>12</sup> Y perdónanos nuestras deudas, como también nosotros perdonamos á nuestros deudores.  
-> <sup>13</sup> Y no nos metas en tentación, mas líbranos del mal: porque tuyo es el reino, y el poder, y la gloria, por todos los siglos. Amén.  
+> <sup>9</sup> Ved pues cómo habeis de orar: Padre nuestro, que estás en los cielos: santificado sea el tu nombre.  
+> <sup>10</sup> Venga el tu reino. Hágase tu voluntad, como en el cielo, así tambien en la tierra.  
+> <sup>11</sup> El pan nuestro de cada dia dánosle hoy.  
+> <sup>12</sup> Y perdónanos nuestras deudas, así como nosotros perdonamos á nuestros deudores.  
+> <sup>13</sup> Y no nos dejes caer en la tentacion. Mas líbranos de mal. Amen.  
 
-**Lucas 11:2-4**
+**Lucas 11,2-4**
 
-> <sup>2</sup> Y les dijo: Cuando orareis, decid: Padre nuestro que estás en los cielos; sea tu nombre santificado. Venga tu reino. Sea hecha tu voluntad, como en el cielo, así también en la tierra.  
-> <sup>3</sup> El pan nuestro de cada día, dános lo hoy.  
-> <sup>4</sup> Y perdónanos nuestros pecados, porque también nosotros perdonamos á todos los que nos deben. Y no nos metas en tentación, mas líbranos del malo.  
+> <sup>2</sup> Y Jesus les respondió: Cuando os pongais á orar, habeis de decir: Padre, sea santificado el tu nombre. Venga á nos el tu reino.  
+> <sup>3</sup> El pan nuestro de cada dia dánosle hoy.  
+> <sup>4</sup> Y perdónanos nuestros pecados, puesto que tambien nosotros perdonamos á nuestros deudores. Y no nos dejes caer en la tentacion.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -717,18 +717,18 @@ Respuesta: La de Mateo es más larga que la de Lucas
 
 **El pasaje de esta clase**
 
-**Juan 20:21-23**
+**Juan 20,21-23**
 
-> <sup>21</sup> Entonces les dijo Jesús otra vez: Paz á vosotros; como me envió el Padre, así también yo os envío.  
-> <sup>22</sup> Y como hubo dicho esto, sopló, y díjoles: Tomad el Espíritu Santo:  
-> <sup>23</sup> A los que remitiereis los pecados, les son remitidos: á quienes los retuviereis, serán retenidos.  
+> <sup>21</sup> El cual les repitió: La paz sea con vosotros. Como mi Padre me envió, así os envío tambien á vosotros.  
+> <sup>22</sup> Dichas estas palabras, alentó ó dirigió el aliento hácia ellos, y les dijo: Recibid el Espíritu Santo:  
+> <sup>23</sup> Quedan perdonados los pecados á aquellos á quienes los perdonáreis: y quedan retenidos, á los que se los retuviereis.  
 
-**Mateo 18:21-22**
+**Mateo 18,21-22**
 
-> <sup>21</sup> Entonces Pedro, llegándose á él, dijo: Señor, ¿cuántas veces perdonaré á mi hermano que pecare contra mí? ¿hasta siete?  
-> <sup>22</sup> Jesús le dice: No te digo hasta siete, mas aun hasta setenta veces siete.  
+> <sup>21</sup> En esta sazon, arrimándosele Pedro, le dijo: Señor, ¿cuántas veces deberé perdonar á mi hermano cuando pecare contra mí? ¿hasta siete veces?  
+> <sup>22</sup> Respondióle Jesus: No te digo yo hasta siete veces, sino hasta setenta veces siete, ó cuantas te ofendiere.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -935,20 +935,20 @@ Respuesta: Que el perdón entre hermanos no tiene un tope fijo
 
 **El pasaje de esta clase**
 
-**Mateo 25:35-40**
+**Mateo 25,35-40**
 
-> <sup>35</sup> Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;  
-> <sup>36</sup> Desnudo, y me cubristeis; enfermo, y me visitasteis; estuve en la cárcel, y vinisteis á mí.  
-> <sup>37</sup> Entonces los justos le responderán, diciendo: Señor, ¿cuándo te vimos hambriento, y te sustentamos? ¿ó sediento, y te dimos de beber?  
-> <sup>38</sup> ¿Y cuándo te vimos huésped, y te recogimos? ¿ó desnudo, y te cubrimos?  
-> <sup>39</sup> ¿O cuándo te vimos enfermo, ó en la cárcel, y vinimos á ti?  
-> <sup>40</sup> Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.  
+> <sup>35</sup> Porque yo tuve hambre, y me disteis de comer: tuve sed, y me disteis de beber: era peregrino, y me hospedasteis:  
+> <sup>36</sup> Estando desnudo, me cubristeis: enfermo, y me visitasteis: encarcelado, y vinisteis á verme y consolarme.  
+> <sup>37</sup> Á lo cual los justos le responderán, diciendo: Señor, ¿cuándo te vimos nosotros hambriento, y te dimos de comer: sediento, y te dimos de beber?  
+> <sup>38</sup> ¿Cuándo te hallamos de peregrino, y te hospedamos: desnudo, y te vestimos?  
+> <sup>39</sup> Ó ¿cuándo te vimos enfermo, ó en la cárcel, y fuimos á visitarte?  
+> <sup>40</sup> Y el Rey en respuesta les dirá: En verdad os digo, siempre que lo hicisteis con alguno de estos mis mas pequeños hermanos, conmigo lo hicisteis.  
 
-**Romanos 14:17**
+**Romanos 14,17**
 
-> <sup>17</sup> Que el reino de Dios no es comida ni bebida, sino justicia y paz y gozo por el Espíritu Santo.  
+> <sup>17</sup> Que no consiste el reino de Dios en el comer, ni en el beber esto ú aquello: sino en la justicia, en la paz, y en el gozo del Espíritu Santo:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1155,17 +1155,17 @@ Respuesta: Paz y justicia, mediante un acuerdo equitativo
 
 **El pasaje de esta clase**
 
-**Marcos 1:15**
+**Marcos 1,15**
 
-> <sup>15</sup> Y diciendo: El tiempo es cumplido, y el reino de Dios está cerca: arrepentíos, y creed al evangelio.  
+> <sup>15</sup> Y diciendo: Se ha cumplido ya el tiempo, y el reino de Dios está cerca: haced penitencia, y creed al Evangelio.  
 
-**Mateo 13:31-33**
+**Mateo 13,31-33**
 
-> <sup>31</sup> Otra parábola les propuso, diciendo: El reino de los cielos es semejante al grano de mostaza, que tomándolo alguno lo sembró en su campo:  
-> <sup>32</sup> El cual á la verdad es la más pequeña de todas las simientes; mas cuando ha crecido, es la mayor de las hortalizas, y se hace árbol, que vienen las aves del cielo y hacen nidos en sus ramas.  
-> <sup>33</sup> Otra parábola les dijo: El reino de los cielos es semejante á la levadura que tomó una mujer, y escondió en tres medidas de harina, hasta que todo quedó leudo.  
+> <sup>31</sup> Propúsoles otra parábola, diciendo: El reino de los cielos es semejante al grano de mostaza, que tomó en su mano un hombre y le sembró en su campo,  
+> <sup>32</sup> El cual es á la vista menudísimo entre todas las semillas: mas en creciendo, viene á ser mayor que todas las legumbres, y hácese árbol, de forma que las aves del cielo bajan, y posan en sus ramas.  
+> <sup>33</sup> Y añadió esta otra parábola. El reino de los cielos es semejante á la levadura, que cogió una mujer y mezclóla con tres satos ó celemines de harina, hasta que toda la masa quedó fermentada.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

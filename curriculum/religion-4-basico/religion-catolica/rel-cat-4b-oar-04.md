@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,17 +67,17 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Josué 4:1-7**
+**Josué 4,1-7**
 
-> <sup>1</sup> Y CUANDO toda la gente hubo acabado de pasar el Jordán, Jehová habló á Josué, diciendo:  
-> <sup>2</sup> Tomad del pueblo doce hombres, de cada tribu uno,  
-> <sup>3</sup> Y mandadles, diciendo: Tomaos de aquí del medio del Jordán, del lugar donde están firmes los pies de los sacerdotes, doce piedras, las cuales pasaréis con vosotros, y las asentaréis en el alojamiento donde habéis de tener la noche.  
-> <sup>4</sup> Entonces Josué llamó á los doce hombres, los cuales había él ordenado de entre los hijos de Israel, de cada tribu uno;  
-> <sup>5</sup> Y díjoles Josué: Pasad delante del arca de Jehová vuestro Dios al medio del Jordán; y cada uno de vosotros tome una piedra sobre su hombro, conforme al número de las tribus de los hijos de Israel;  
-> <sup>6</sup> Para que esto sea señal entre vosotros; y cuando vuestros hijos preguntaren á sus padres mañana, diciendo: ¿Qué os significan estas piedras?  
-> <sup>7</sup> Les responderéis: Que las aguas del Jordán fueron partidas delante del arca del pacto de Jehová; cuando ella pasó el Jordán, las aguas del Jordán se partieron: y estas piedras serán por memoria á los hijos de Israel para siempre.  
+> <sup>1</sup> Luego que acabaron de pasar, dijo el Señor á Josué:  
+> <sup>2</sup> Escoge doce varones, uno de cada tribu;  
+> <sup>3</sup> Y mándales que tomen de en medio del álveo del Jordan, donde estuvieron parados los sacerdotes, doce piedras solidísimas, que colocareis en el lugar del campamento, en que plantareis esta noche las tiendas.  
+> <sup>4</sup> Llamó pues Josué á los doce varones que habia elegido de entre los hijos de Israél, uno de cada tribu,  
+> <sup>5</sup> Y díjoles: Id delante del Arca del Señor Dios vuestro al medio del Jordan, y traed de allí una piedra cada uno sobre vuestros hombros, conforme al número de las tribus de los hijos de Israél,  
+> <sup>6</sup> Para que sirvan de monumento entre vosotros; y cuando el dia de mañana os preguntaren vuestros hijos, diciendo: ¿Qué significan esas piedras?  
+> <sup>7</sup> Les habeis de responder: Desaparecieron las aguas del Jordan á vista del Arca del Testamento del Señor, cuando iba ella pasándole: por esto se pusieron esas piedras para eterno monumento de los hijos de Israél.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -284,27 +284,27 @@ Respuesta: Para recordar el cruce del río y contarlo a los niños
 
 **El pasaje de esta clase**
 
-**Génesis 9:12-17**
+**Génesis 9,12-17**
 
-> <sup>12</sup> Y dijo Dios: Esta será la señal del pacto que yo establezco entre mí y vosotros y toda alma viviente que está con vosotros, por siglos perpetuos:  
-> <sup>13</sup> Mi arco pondré en las nubes, el cual será por señal de convenio entre mí y la tierra.  
-> <sup>14</sup> Y será que cuando haré venir nubes sobre la tierra, se dejará ver entonces mi arco en las nubes.  
-> <sup>15</sup> Y acordarme he del pacto mío, que hay entre mí y vosotros y toda alma viviente de toda carne; y no serán más las aguas por diluvio para destruir toda carne.  
-> <sup>16</sup> Y estará el arco en las nubes, y verlo he para acordarme del pacto perpetuo entre Dios y toda alma viviente, con toda carne que hay sobre la tierra.  
-> <sup>17</sup> Dijo, pues, Dios á Noé: Esta será la señal del pacto que he establecido entre mí y toda carne que está sobre la tierra.  
+> <sup>12</sup> Y dijo Dios: Esta es la señal de la alianza que establezco por generaciones perpetuas ó para siempre entre mí y vosotros, y con todo animal viviente, que mora con vosotros.  
+> <sup>13</sup> Pondré mi arco que coloqué en las nubes, y será señal de la alianza entre mí y entre la tierra.  
+> <sup>14</sup> Y cuando yo cubriere el cielo de nubes, aparecerá mi arco en ellas:  
+> <sup>15</sup> Y me acordaré de mi alianza con vosotros, y con toda ánima viviente que vivifica la carne: y ya no habrá mas aguas de diluvio que destruyan todos los vivientes.  
+> <sup>16</sup> Mi arco pues estará en las nubes, y en viéndole, me acordaré de la alianza sempiterna, concertada entre Dios y toda ánima viviente, de toda carne que habita sobre la tierra.  
+> <sup>17</sup> Y repitió Dios á Noé: Esta es la señal de la alianza, que tengo establecida entre mí y todo viviente sobre la tierra.  
 
-**Génesis 8:8-11**
+**Génesis 8,8-11**
 
-> <sup>8</sup> Envió también de sí á la paloma, para ver si las aguas se habían retirado de sobre la faz de la tierra;  
-> <sup>9</sup> Y no halló la paloma donde sentar la planta de su pie, y volvióse á él al arca, porque las aguas estaban aún sobre la faz de toda la tierra: entonces él extendió su mano, y cogiéndola, hízola entrar consigo en el arca.  
-> <sup>10</sup> Y esperó aún otros siete días, y volvió á enviar la paloma fuera del arca.  
-> <sup>11</sup> Y la paloma volvió á él á la hora de la tarde; y he aquí que traía una hoja de oliva tomada en su pico: y entendió Noé que las aguas se habían retirado de sobre la tierra.  
+> <sup>8</sup> Envió tambien despues de él la paloma, para ver si ya se habian acabado las aguas en el suelo de la tierra.  
+> <sup>9</sup> La cual como no hallase donde poner su pié, se volvió á él al arca: porque habia aun agua sobre toda la tierra: así alargó la mano, y cogiéndola la metió en el arca.  
+> <sup>10</sup> Esperando pues otros siete dias mas, segunda vez echó á volar la paloma fuera del arca.  
+> <sup>11</sup> Mas ella volvió á Noé por la tarde, trayendo en el pico un ramo de olivo con las hojas verdes: por donde conoció Noé que las aguas habian cesado de cubrir la tierra.  
 
-**1 Samuel 16:13**
+**1 Samuel 16,13**
 
-> <sup>13</sup> Y Samuel tomó el cuerno del aceite, y ungiólo de entre sus hermanos: y desde aquel día en adelante el espíritu de Jehová tomó á David. Levantóse luego Samuel, y volvióse á Rama.  
+> <sup>13</sup> Tomó pues Samuel la cuerna del óleo que habia traido, y ungióle á presencia de sus hermanos, y desde aquel dia en adelante el espíritu del Señor quedó infundido en David; y Samuel volvióse á Ramatha.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -511,20 +511,20 @@ Respuesta: Porque la paloma volvió con una hoja de olivo en el pico
 
 **El pasaje de esta clase**
 
-**Mateo 28:19**
+**Mateo 28,19**
 
-> <sup>19</sup> Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
+> <sup>19</sup> Id pues, é instruid á todas las naciones en el camino de la salud, bautizándolas en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
 
-**Juan 8:12**
+**Juan 8,12**
 
-> <sup>12</sup> Y hablóles Jesús otra vez, diciendo: Yo soy la luz del mundo: el que me sigue, no andará en tinieblas, mas tendrá la lumbre de la vida.  
+> <sup>12</sup> Y volviendo Jesus á hablar al pueblo, dijo: Yo soy la luz del mundo: el que me sigue, no camina á oscuras, sino que tendrá la luz de la vida.  
 
-**Lucas 22:19-20**
+**Lucas 22,19-20**
 
-> <sup>19</sup> Y tomando el pan, habiendo dado gracias, partió, y les dió, diciendo: Esto es mi cuerpo, que por vosotros es dado: haced esto en memoria de mí.  
-> <sup>20</sup> Asimismo también el vaso, después que hubo cenado, diciendo: Este vaso es el nuevo pacto en mi sangre, que por vosotros se derrama.  
+> <sup>19</sup> Despues de acabada la cena tomó el pan, dió de nuevo gracias, le partió, y diósele, diciendo: Este es mi cuerpo, el cual se da por vosotros: haced esto en memoria mia.  
+> <sup>20</sup> Del mismo modo tomó el cáliz, despues que hubo cenado, diciendo: Este cáliz es la nueva alianza sellada con mi sangre, que se derramará por vosotros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -733,20 +733,20 @@ Respuesta: No; el versículo habla de la luz y la tradición la expresa con el c
 
 **Salmo 150**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*Se muestra el salmo completo.*
 
-> <sup>1</sup> Aleluya. ALABAD á Dios en su santuario: alabadle en la extensión de su fortaleza.  
-> <sup>2</sup> Alabadle por sus proezas: alabadle conforme á la muchedumbre de su grandeza.  
-> <sup>3</sup> Alabadle á son de bocina: alabadle con salterio y arpa.  
-> <sup>4</sup> Alabadle con adufe y flauta: alabadle con cuerdas y órgano.  
-> <sup>5</sup> Alabadle con címbalos resonantes: alabadle con címbalos de júbilo.  
-> <sup>6</sup> Todo lo que respira alabe á JAH. Aleluya.  
+> <sup>1</sup> Aleluya. Alabad al Señor que reside en su celestial Santuario: alabadle sentado en el firmamento ó trono de su poder.  
+> <sup>2</sup> Alabadle por sus prodigios á favor vuestro: alabadle por su inmensa grandeza.  
+> <sup>3</sup> Alabadle al son de clarines: alabadle con el salterio y la cítara.  
+> <sup>4</sup> Alabadle con panderos y armoniosos conciertos: alabadle con instrumentos músicos de cuerdas y de viento.  
+> <sup>5</sup> Alabadle con sonoros címbalos; alabadle con címbalos de júbilo.  
+> <sup>6</sup> Empléese todo espíritu en alabar á Dios. Aleluya.  
 
-**Mateo 7:12**
+**Mateo 7,12**
 
-> <sup>12</sup> Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.  
+> <sup>12</sup> Y así haced vosotros con los demás hombres todo lo que deseais que hagan ellos con vosotros. Porque esta es la suma de la Ley, y de los Profetas.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -955,36 +955,37 @@ Respuesta: Tratarla como uno quiere ser tratado: escuchando sin burlas
 
 **Salmo 19**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 18. Se muestra el salmo completo.*
 
-> <sup>1</sup> Al Músico principal: Salmo de David. LOS cielos cuentan la gloria de Dios, y la expansión denuncia la obra de sus manos.  
-> <sup>2</sup> El un día emite palabra al otro día, y la una noche á la otra noche declara sabiduría.  
-> <sup>3</sup> No hay dicho, ni palabras, ni es oída su voz.  
-> <sup>4</sup> Por toda la tierra salió su hilo, y al cabo del mundo sus palabras. En ellos puso tabernáculo para el sol.  
-> <sup>5</sup> Y él, como un novio que sale de su tálamo, alégrase cual gigante para correr el camino.  
-> <sup>6</sup> Del un cabo de los cielos es su salida, y su giro hasta la extremidad de ellos: y no hay quien se esconda de su calor.  
-> <sup>7</sup> La ley de Jehová es perfecta, que vuelve el alma: el testimonio de Jehová, fiel, que hace sabio al pequeño.  
-> <sup>8</sup> Los mandamientos de Jehová son rectos, que alegran el corazón: el precepto de Jehová, puro, que alumbra los ojos.  
-> <sup>9</sup> El temor de Jehová, limpio, que permanece para siempre; los juicios de Jehová son verdad, todos justos.  
-> <sup>10</sup> Deseables son más que el oro, y más que mucho oro afinado; y dulces más que miel, y que la que destila del panal.  
-> <sup>11</sup> Tu siervo es además amonestado con ellos: en guardarlos hay grande galardón.  
-> <sup>12</sup> Los errores, ¿quién los entenderá? Líbrame de los que me son ocultos.  
-> <sup>13</sup> Detén asimismo á tu siervo de las soberbias; que no se enseñoreen de mí: entonces seré íntegro, y estaré limpio de gran rebelión.  
-> <sup>14</sup> Sean gratos los dichos de mi boca y la meditación de mi corazón delante de ti, oh Jehová, roca mía, y redentor mío.  
+> <sup>1</sup> Para el fin: Salvo de David.  
+> <sup>2</sup> Los cielos publican la gloria de Dios, y el firmamento anuncia la grandeza de las obras de sus manos.  
+> <sup>3</sup> Cada dia trasmite con abundancia al siguiente dia estas voces ó anuncios, y la una noche las comunica á la otra noche.  
+> <sup>4</sup> No hay lenguaje, ni idioma, en los cuales no sean entendidas estas sus voces.  
+> <sup>5</sup> Su sonido se ha propagado por toda la tierra, y hasta el cabo del mundo se han oido sus palabras.  
+> <sup>6</sup> Puso Dios especialmente en el sol su tabernáculo; y á manera de un esposo que sale de su tálamo,—salta como gigante á correr su carrera:  
+> <sup>7</sup> Sale de una extremidad del cielo,—y corre hasta la otra extremidad del mismo; ni hay quien pueda esconderse de su calor.  
+> <sup>8</sup> La Ley del Señor es inmaculada, y ella convierte á sí las almas: el testimonio del Señor es fiel, y da sabiduría á los pequeñuelos.  
+> <sup>9</sup> Los mandamientos del Señor son rectos, y alegran los corazones: el luminoso precepto del Señor es el que alumbra los ojos.  
+> <sup>10</sup> El puro y santo temor del Señor permanece por todos los siglos: los juicios del Señor son verdad: en sí mismos están justificados:  
+> <sup>11</sup> Son mas codiciables que la abundancia de oro y de piedras preciosas: mas dulces que la miel, y el panal.  
+> <sup>12</sup> Por eso tu siervo los guarda; y en el guardarlos queda abundantemente galardonado.  
+> <sup>13</sup> ¿Quién es el que conoce todos sus yerros? Purifícame de los mios ocultos,  
+> <sup>14</sup> Y perdona á tu siervo los ajenos.—Si no dominaren sobre mí, entonces estaré limpio de toda mancha, y purificado de delito muy grande.  
+> <sup>15</sup> Con lo que te serán aceptas las palabras ó cánticos de mi boca, como tambien la meditacion de mi corazon que haré yo siempre en tu acatamiento.—Oh Señor, amparo mio, y Redentor mio.  
 
 **Salmo 131**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 130. Se muestra el salmo completo.*
 
-> <sup>1</sup> Cántico gradual: de David. JEHOVÁ, no se ha envanecido mi corazón, ni mis ojos se enaltecieron; ni anduve en grandezas, ni en cosas para mí demasiado sublimes.  
-> <sup>2</sup> En verdad que me he comportado y he acallado mi alma, como un niño destetado de su madre: como un niño destetado está mi alma.  
-> <sup>3</sup> Espera, oh Israel, en Jehová desde ahora y para siempre.  
+> <sup>1</sup> Cántico gradual de David. Oh Señor, no se ha engreido mi corazon, ni mis ojos se han mostrado altivos.—No he aspirado á cosas grandes, ni á cosas elevadas sobre mi capacidad.  
+> <sup>2</sup> Si yo no he sentido bajamente de mí, sino que al contrario se ha ensoberbecido mi ánimo;—como el niño recien destetado está penando en los brazos de su madre, tal sea la pena dentro de mi corazon.  
+> <sup>3</sup> Espere Israél en el Señor, desde ahora y por siempre jamás.  
 
-**Lucas 2:19**
+**Lucas 2,19**
 
-> <sup>19</sup> Mas María guardaba todas estas cosas, confiriéndolas en su corazón.  
+> <sup>19</sup> María empero conservaba todas estas cosas dentro de sí, ponderándolas en su corazon.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1191,21 +1192,21 @@ Respuesta: Comunica calma y confianza
 
 **El pasaje de esta clase**
 
-**Génesis 9:12-17**
+**Génesis 9,12-17**
 
-> <sup>12</sup> Y dijo Dios: Esta será la señal del pacto que yo establezco entre mí y vosotros y toda alma viviente que está con vosotros, por siglos perpetuos:  
-> <sup>13</sup> Mi arco pondré en las nubes, el cual será por señal de convenio entre mí y la tierra.  
-> <sup>14</sup> Y será que cuando haré venir nubes sobre la tierra, se dejará ver entonces mi arco en las nubes.  
-> <sup>15</sup> Y acordarme he del pacto mío, que hay entre mí y vosotros y toda alma viviente de toda carne; y no serán más las aguas por diluvio para destruir toda carne.  
-> <sup>16</sup> Y estará el arco en las nubes, y verlo he para acordarme del pacto perpetuo entre Dios y toda alma viviente, con toda carne que hay sobre la tierra.  
-> <sup>17</sup> Dijo, pues, Dios á Noé: Esta será la señal del pacto que he establecido entre mí y toda carne que está sobre la tierra.  
+> <sup>12</sup> Y dijo Dios: Esta es la señal de la alianza que establezco por generaciones perpetuas ó para siempre entre mí y vosotros, y con todo animal viviente, que mora con vosotros.  
+> <sup>13</sup> Pondré mi arco que coloqué en las nubes, y será señal de la alianza entre mí y entre la tierra.  
+> <sup>14</sup> Y cuando yo cubriere el cielo de nubes, aparecerá mi arco en ellas:  
+> <sup>15</sup> Y me acordaré de mi alianza con vosotros, y con toda ánima viviente que vivifica la carne: y ya no habrá mas aguas de diluvio que destruyan todos los vivientes.  
+> <sup>16</sup> Mi arco pues estará en las nubes, y en viéndole, me acordaré de la alianza sempiterna, concertada entre Dios y toda ánima viviente, de toda carne que habita sobre la tierra.  
+> <sup>17</sup> Y repitió Dios á Noé: Esta es la señal de la alianza, que tengo establecida entre mí y todo viviente sobre la tierra.  
 
-**Lucas 22:19-20**
+**Lucas 22,19-20**
 
-> <sup>19</sup> Y tomando el pan, habiendo dado gracias, partió, y les dió, diciendo: Esto es mi cuerpo, que por vosotros es dado: haced esto en memoria de mí.  
-> <sup>20</sup> Asimismo también el vaso, después que hubo cenado, diciendo: Este vaso es el nuevo pacto en mi sangre, que por vosotros se derrama.  
+> <sup>19</sup> Despues de acabada la cena tomó el pan, dió de nuevo gracias, le partió, y diósele, diciendo: Este es mi cuerpo, el cual se da por vosotros: haced esto en memoria mia.  
+> <sup>20</sup> Del mismo modo tomó el cáliz, despues que hubo cenado, diciendo: Este cáliz es la nueva alianza sellada con mi sangre, que se derramará por vosotros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

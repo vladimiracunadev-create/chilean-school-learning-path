@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,11 +67,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Génesis 1:29**
+**Génesis 1,29**
 
-> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
+> <sup>29</sup> Y añadió Dios: Ved que os he dado todas las yerbas las cuales producen simiente sobre la tierra, y todos los árboles los cuales tienen en sí mismos simiente de su especie, para que os sirvan de alimento á vosotros;  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,18 +278,18 @@ Respuesta: La sombra de un árbol
 
 **El pasaje de esta clase**
 
-**Génesis 2:8-15**
+**Génesis 2,8-15**
 
-> <sup>8</sup> Y había Jehová Dios plantado un huerto en Edén al oriente, y puso allí al hombre que había formado.  
-> <sup>9</sup> Y había Jehová Dios hecho nacer de la tierra todo árbol delicioso á la vista, y bueno para comer: también el árbol de vida en medio del huerto, y el árbol de ciencia del bien y del mal.  
-> <sup>10</sup> Y salía de Edén un río para regar el huerto, y de allí se repartía en cuatro ramales.  
-> <sup>11</sup> El nombre del uno era Pisón: éste es el que cerca toda la tierra de Havilah, donde hay oro:  
-> <sup>12</sup> Y el oro de aquella tierra es bueno: hay allí también bdelio y piedra cornerina.  
-> <sup>13</sup> El nombre del segundo río es Gihón: éste es el que rodea toda la tierra de Etiopía.  
-> <sup>14</sup> Y el nombre del tercer río es Hiddekel: éste es el que va delante de Asiria. Y el cuarto río es el Eufrates.  
-> <sup>15</sup> Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.  
+> <sup>8</sup> Habia plantado el Señor Dios desde el principio un jardin delicioso: en que colocó al hombre que habia formado.  
+> <sup>9</sup> Y en donde el Señor Dios habia hecho nacer de la tierra misma toda suerte de árboles hermosos á la vista, y de frutos suaves al paladar: y tambien el árbol de la vida en medio del paraíso, y el árbol de la ciencia del bien y del mal.  
+> <sup>10</sup> De este lugar de delicias salia un rio para regar el paraíso, rio que desde allí se dividia en cuatro brazos.  
+> <sup>11</sup> Uno se llama Phison: y es el que circula por todo el país de Hevilath, en donde se halla el oro:  
+> <sup>12</sup> Y el oro de aquella tierra es finísimo: allí se encuentra el bdelio, y la piedra cornerina.  
+> <sup>13</sup> El nombre del segundo rio es Gehon: este es el que rodea toda la tierra de Ethyopia.  
+> <sup>14</sup> El tercer rio tiene por nombre Tygris: este va corriendo hácia los Assyrios. Y el cuarto rio es el Euphrates.  
+> <sup>15</sup> Tomó pues el Señor Dios al hombre, y púsole en el paraíso de delicias, para que le cultivase y guardase:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -496,23 +496,23 @@ Respuesta: Un cartel con un nombre por día
 
 **El pasaje de esta clase**
 
-**Lucas 10:25-37**
+**Lucas 10,25-37**
 
-> <sup>25</sup> Y he aquí, un doctor de la ley se levantó, tentándole y diciendo: Maestro, ¿haciendo qué cosa poseeré la vida eterna?  
-> <sup>26</sup> Y él le dijo: ¿Qué está escrito en la ley? ¿cómo lees?  
-> <sup>27</sup> Y él respondiendo, dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de todas tus fuerzas, y de todo tu entendimiento; y á tu prójimo como á ti mismo.  
-> <sup>28</sup> Y díjole: Bien has respondido: haz esto, y vivirás.  
-> <sup>29</sup> Mas él, queriéndose justificar á sí mismo, dijo á Jesús: ¿Y quién es mi prójimo?  
-> <sup>30</sup> Y respondiendo Jesús, dijo: Un hombre descendía de Jerusalem á Jericó, y cayó en manos de ladrones, los cuales le despojaron; é hiriéndole, se fueron, dejándole medio muerto.  
-> <sup>31</sup> Y aconteció, que descendió un sacerdote por aquel camino, y viéndole, se pasó de un lado.  
-> <sup>32</sup> Y asimismo un Levita, llegando cerca de aquel lugar, y viéndole, se pasó de un lado.  
-> <sup>33</sup> Mas un Samaritano que transitaba, viniendo cerca de él, y viéndole, fué movido á misericordia;  
-> <sup>34</sup> Y llegándose, vendó sus heridas, echándo les aceite y vino; y poniéndole sobre su cabalgadura, llevóle al mesón, y cuidó de él.  
-> <sup>35</sup> Y otro día al partir, sacó dos denarios, y diólos al huésped, y le dijo: Cuídamele; y todo lo que de más gastares, yo cuando vuelva te lo pagaré.  
-> <sup>36</sup> ¿Quién, pues, de estos tres te parece que fué el prójimo de aquél que cayó en manos de los ladrones?  
-> <sup>37</sup> Y él dijo: El que usó con él de misericordia. Entonces Jesús le dijo: Ve, y haz tú lo mismo.  
+> <sup>25</sup> Levantóse entonces un doctor de la Ley, y díjole con el fin de tentarle: Maestro, ¿qué debo yo hacer para conseguir la vida eterna?  
+> <sup>26</sup> Díjole Jesus: ¿Qué es lo que se halla escrito en la Ley? ¿qué es lo que en ella lees?  
+> <sup>27</sup> Respondió él: Amarás al Señor Dios tuyo de todo tu corazon, y con toda tu alma, y con todas tus fuerzas, y con toda tu mente: y al prójimo como á tí mismo.  
+> <sup>28</sup> Replicóle Jesus: Bien has respondido: haz eso y vivirás.  
+> <sup>29</sup> Mas él, queriendo dar á entender que era justo, preguntó á Jesus: ¿Y quién es mi prójimo?  
+> <sup>30</sup> Entonces Jesus tomando la palabra, dijo: Bajaba un hombre de Jerusalem á Jerichó, y cayó en manos de ladrones, que le despojaron de todo, le cubrieron de heridas, y se fueron, dejándole medio muerto.  
+> <sup>31</sup> Bajaba casualmente por el mismo camino un sacerdote: y aunque le vió, pasóse de largo.  
+> <sup>32</sup> Igualmente un Levita, á pesar de que se halló vecino al sitio, y le miró, tiró adelante.  
+> <sup>33</sup> Pero un pasajero de nacion Samaritano, llegóse á donde estaba: y viéndole movióse á compasion.  
+> <sup>34</sup> Y arrimándose, vendó sus heridas, bañándolas con aceite, y vino: y subiéndole en su cabalgadura, le condujo al meson, y cuidó de él en un todo.  
+> <sup>35</sup> Al dia siguiente sacó dos denarios de plata, y dióselos al mesonero, diciéndole: Cúidame este hombre: y todo lo que gastares de mas, yo te lo abonaré á mi vuelta.  
+> <sup>36</sup> ¿Quién de estos tres te parece haber sido prójimo del que cayó en manos de los ladrones?  
+> <sup>37</sup> Aquel, respondió el doctor, que usó con él de misericordia. Pues anda, díjole Jesus, y haz tú otro tanto.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -721,13 +721,13 @@ Respuesta: Pide ayuda adulta y acompaña
 
 **El pasaje de esta clase**
 
-**Génesis 6:19-21**
+**Génesis 6,19-21**
 
-> <sup>19</sup> Y de todo lo que vive, de toda carne, dos de cada especie meterás en el arca, para que tengan vida contigo; macho y hembra serán.  
-> <sup>20</sup> De las aves según su especie, y de las bestias según su especie, de todo reptil de la tierra según su especie, dos de cada especie entrarán contigo para que hayan vida.  
-> <sup>21</sup> Y toma contigo de toda vianda que se come, y allégala á ti; servirá de alimento para ti y para ellos.  
+> <sup>19</sup> Y de todos los animales de toda especie meterás dos en el arca, macho y hembra: para que vivan contigo.  
+> <sup>20</sup> De las aves segun su especie, de las bestias segun la suya, y de todos los que arrastran por la tierra segun su casta: dos de cada cual entrarán contigo, para que puedan conservarse.  
+> <sup>21</sup> Por tanto tomarás contigo de toda especie de comestibles, y los pondrás en tu morada: y te servirán tanto á tí como á ellos de alimento.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -934,11 +934,11 @@ Respuesta: Avisa sin tocarlo
 
 **El pasaje de esta clase**
 
-**Mateo 7:12**
+**Mateo 7,12**
 
-> <sup>12</sup> Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.  
+> <sup>12</sup> Y así haced vosotros con los demás hombres todo lo que deseais que hagan ellos con vosotros. Porque esta es la suma de la Ley, y de los Profetas.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1145,27 +1145,27 @@ Respuesta: No rayarlos y cuidarlos
 
 **El pasaje de esta clase**
 
-**Génesis 2:15**
+**Génesis 2,15**
 
-> <sup>15</sup> Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.  
+> <sup>15</sup> Tomó pues el Señor Dios al hombre, y púsole en el paraíso de delicias, para que le cultivase y guardase:  
 
-**Lucas 10:25-37**
+**Lucas 10,25-37**
 
-> <sup>25</sup> Y he aquí, un doctor de la ley se levantó, tentándole y diciendo: Maestro, ¿haciendo qué cosa poseeré la vida eterna?  
-> <sup>26</sup> Y él le dijo: ¿Qué está escrito en la ley? ¿cómo lees?  
-> <sup>27</sup> Y él respondiendo, dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de todas tus fuerzas, y de todo tu entendimiento; y á tu prójimo como á ti mismo.  
-> <sup>28</sup> Y díjole: Bien has respondido: haz esto, y vivirás.  
-> <sup>29</sup> Mas él, queriéndose justificar á sí mismo, dijo á Jesús: ¿Y quién es mi prójimo?  
-> <sup>30</sup> Y respondiendo Jesús, dijo: Un hombre descendía de Jerusalem á Jericó, y cayó en manos de ladrones, los cuales le despojaron; é hiriéndole, se fueron, dejándole medio muerto.  
-> <sup>31</sup> Y aconteció, que descendió un sacerdote por aquel camino, y viéndole, se pasó de un lado.  
-> <sup>32</sup> Y asimismo un Levita, llegando cerca de aquel lugar, y viéndole, se pasó de un lado.  
-> <sup>33</sup> Mas un Samaritano que transitaba, viniendo cerca de él, y viéndole, fué movido á misericordia;  
-> <sup>34</sup> Y llegándose, vendó sus heridas, echándo les aceite y vino; y poniéndole sobre su cabalgadura, llevóle al mesón, y cuidó de él.  
-> <sup>35</sup> Y otro día al partir, sacó dos denarios, y diólos al huésped, y le dijo: Cuídamele; y todo lo que de más gastares, yo cuando vuelva te lo pagaré.  
-> <sup>36</sup> ¿Quién, pues, de estos tres te parece que fué el prójimo de aquél que cayó en manos de los ladrones?  
-> <sup>37</sup> Y él dijo: El que usó con él de misericordia. Entonces Jesús le dijo: Ve, y haz tú lo mismo.  
+> <sup>25</sup> Levantóse entonces un doctor de la Ley, y díjole con el fin de tentarle: Maestro, ¿qué debo yo hacer para conseguir la vida eterna?  
+> <sup>26</sup> Díjole Jesus: ¿Qué es lo que se halla escrito en la Ley? ¿qué es lo que en ella lees?  
+> <sup>27</sup> Respondió él: Amarás al Señor Dios tuyo de todo tu corazon, y con toda tu alma, y con todas tus fuerzas, y con toda tu mente: y al prójimo como á tí mismo.  
+> <sup>28</sup> Replicóle Jesus: Bien has respondido: haz eso y vivirás.  
+> <sup>29</sup> Mas él, queriendo dar á entender que era justo, preguntó á Jesus: ¿Y quién es mi prójimo?  
+> <sup>30</sup> Entonces Jesus tomando la palabra, dijo: Bajaba un hombre de Jerusalem á Jerichó, y cayó en manos de ladrones, que le despojaron de todo, le cubrieron de heridas, y se fueron, dejándole medio muerto.  
+> <sup>31</sup> Bajaba casualmente por el mismo camino un sacerdote: y aunque le vió, pasóse de largo.  
+> <sup>32</sup> Igualmente un Levita, á pesar de que se halló vecino al sitio, y le miró, tiró adelante.  
+> <sup>33</sup> Pero un pasajero de nacion Samaritano, llegóse á donde estaba: y viéndole movióse á compasion.  
+> <sup>34</sup> Y arrimándose, vendó sus heridas, bañándolas con aceite, y vino: y subiéndole en su cabalgadura, le condujo al meson, y cuidó de él en un todo.  
+> <sup>35</sup> Al dia siguiente sacó dos denarios de plata, y dióselos al mesonero, diciéndole: Cúidame este hombre: y todo lo que gastares de mas, yo te lo abonaré á mi vuelta.  
+> <sup>36</sup> ¿Quién de estos tres te parece haber sido prójimo del que cayó en manos de los ladrones?  
+> <sup>37</sup> Aquel, respondió el doctor, que usó con él de misericordia. Pues anda, díjole Jesus, y haz tú otro tanto.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

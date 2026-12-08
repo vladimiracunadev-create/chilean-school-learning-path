@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,11 +66,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Génesis 2:18**
+**Génesis 2,18**
 
-> <sup>18</sup> Y dijo Jehová Dios: No es bueno que el hombre esté solo; haréle ayuda idónea para él.  
+> <sup>18</sup> Dijo asimismo el Señor Dios: No es bueno que el hombre esté solo: hagámosle ayuda y compañía semejante á él.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -277,23 +277,23 @@ Respuesta: Atiende su salud
 
 **El pasaje de esta clase**
 
-**Rut 1:6-18**
+**Rut 1,6-18**
 
-> <sup>6</sup> Entonces se levantó con sus nueras, y volvióse de los campos de Moab: porque oyó en el campo de Moab que Jehová había visitado á su pueblo para darles pan.  
-> <sup>7</sup> Salió pues del lugar donde había estado, y con ella sus dos nueras, y comenzaron á caminar para volverse á la tierra de Judá.  
-> <sup>8</sup> Y Noemi dijo á sus dos nueras: Andad, volveos cada una á la casa de su madre: Jehová haga con vosotras misericordia, como la habéis hecho con los muertos y conmigo.  
-> <sup>9</sup> Déos Jehová que halléis descanso, cada una en casa de su marido: besólas luego, y ellas lloraron á voz en grito.  
-> <sup>10</sup> Y dijéronle: Ciertamente nosotras volveremos contigo á tu pueblo.  
-> <sup>11</sup> Y Noemi respondió: Volveos, hijas mías: ¿para qué habéis de ir conmigo? ¿tengo yo más hijos en el vientre, que puedan ser vuestros maridos?  
-> <sup>12</sup> Volveos, hijas mías, é idos; que yo ya soy vieja para ser para varón. Y aunque dijese: Esperanza tengo; y esta noche fuese con varón, y aun pariese hijos;  
-> <sup>13</sup> ¿Habíais vosotras de esperarlos hasta que fuesen grandes? ¿habías vosotras de quedaros sin casar por amor de ellos? No, hijas mías; que mayor amargura tengo yo que vosotras, pues la mano de Jehová ha salido contra mí.  
-> <sup>14</sup> Mas ellas alzando otra vez su voz, lloraron: y Orpha besó á su suegra, mas Ruth se quedó con ella.  
-> <sup>15</sup> Y Noemi dijo: He aquí tu cuñada se ha vuelto á su pueblo y á sus dioses; vuélvete tú tras ella.  
-> <sup>16</sup> Y Ruth respondió: No me ruegues que te deje, y me aparte de ti: porque donde quiera que tú fueres, iré yo; y donde quiera que vivieres, viviré. Tu pueblo será mi pueblo, y tu Dios mi Dios.  
-> <sup>17</sup> Donde tú murieres, moriré yo, y allí seré sepultada: así me haga Jehová, y así me dé, que sólo la muerte hará separación entre mí y ti.  
-> <sup>18</sup> Y viendo Noemi que estaba tan resuelta á ir con ella, dejó de hablarle.  
+> <sup>6</sup> Resolvió pues volverse del país de Moab con sus dos nueras á su patria; por haber oido que el Señor habia vuelto sus ojos hácia su pueblo, y dádole alimentos.  
+> <sup>7</sup> Luego que salió del lugar de su peregrinacion con ambas nueras, puesta ya en camino para volver á la tierra de Judá,  
+> <sup>8</sup> Les dijo: Volveos á casa de vuestras madres. El Señor use de misericordia con vosotras, como la habeis usado vosotras con los difuntos y conmigo.  
+> <sup>9</sup> Concédaos el hallar descanso en las casas de los maridos que la buena suerte os deparare. Besólas en seguida; y ellas á voz en grito empezaron á llorar,  
+> <sup>10</sup> Y decir: Contigo iremos á tu pueblo.  
+> <sup>11</sup> A las cuales replicó Noemí: Volveos, hijas mias; ¿para qué venir conmigo? ¿Tengo yo por ventura mas hijos en mi seno, para que de mí podais esperar otros maridos?  
+> <sup>12</sup> Idos, hijas mias, volveos; porque yo estoy ya consumida de la vejez, é incapaz de nuevo matrimonio; y aun dado caso que pudiera esta noche concebir y parir hijos,  
+> <sup>13</sup> Si quisieseis esperarlos á que creciesen, y llegasen á los años de la pubertad, seriais antes viejas que esposas. Os suplico, hijas mias, que no prosigais: mirad que vuestra afliccion no hace mas que acrecentar la mia; porque la mano del Señor está levantada contra mí.  
+> <sup>14</sup> Entonces á voz en grito echaron de nuevo á llorar. Orpha besó á su suegra, y volvióse: mas Ruth se quedó con ella.  
+> <sup>15</sup> Y díjola Noemí: Ya ves que tu cuñada se ha vuelto á su pueblo, y á sus dioses: anda, vete con ella.  
+> <sup>16</sup> Respondió Ruth: No me instes mas sobre que te deje y me vaya; porque á do quiera que tú fueres, he de ir yo, y donde tú morares, he de morar yo igualmente. Tu pueblo es mi pueblo, y tu Dios es mi Dios.  
+> <sup>17</sup> En la tierra en que murieres tú, allí moriré yo; y donde fueres sepultada, allí lo seré yo igualmente. No me haga Dios bien, si otra cosa que la muerte sola me separare de tí.  
+> <sup>18</sup> Viendo pues Noemí que Ruth con ánimo resuelto estaba determinada á seguirla, no quiso contradecirla mas, ni persuadirla que se volviese á los suyos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -500,18 +500,19 @@ Respuesta: Noemí
 
 **El pasaje de esta clase**
 
-**1 Samuel 18:1-4**
+**1 Samuel 18,1-4**
 
-> <sup>1</sup> Y ASÍ que él hubo acabado de hablar con Saúl, el alma de Jonathán fué ligada con la de David, y amólo Jonathán como á su alma.  
-> <sup>2</sup> Y Saúl le tomó aquel día, y no le dejó volver á casa de su padre.  
-> <sup>3</sup> E hicieron alianza Jonathán y David, porque él le amaba como á su alma.  
-> <sup>4</sup> Y Jonathán se desnudó la ropa que tenía sobre sí, y dióla á David, y otras ropas suyas, hasta su espada, y su arco, y su talabarte.  
+> <sup>1</sup> Al punto que David acabó de hablar con Saul, el alma de Jonathás se unió estrechamente con el alma de David; y amóle Jonathás como á su propia vida.  
+> <sup>2</sup> Desde aquel dia quiso Saul tenerle siempre consigo, y no le permitió volverse á casa de su padre.  
+> <sup>3</sup> Y contrajeron entonces David y Jonathás una grande amistad; pues que amaba éste á David como á sí mismo.  
+> <sup>4</sup> De aquí es que se quitó Jonathás la túnica que vestia, y diósela á David con otras ropas suyas, hasta su espada y arco y aun el tahalí.  
 
-**1 Samuel 20:42**
+**1 Samuel 20,42**
 
-> <sup>42</sup> Y Jonathán dijo á David: Vete en paz, que ambos hemos jurado por el nombre de Jehová, diciendo: Jehová sea entre mí y ti, entre mi simiente y la simiente tuya, para siempre. Y él se levantó y fuése: y Jonathán se entró en la ciudad.  
+> <sup>42</sup> En conclusion Jonathás dijo á David: Vete en paz: todo aquello que los dos hemos jurado en el nombre del Señor, diciendo: El Señor sea testigo entre mí y entre tí, entre mi descendencia y la tuya para siempre.....  
+> <sup>43</sup> Y levantóse David y se fué: mas Jonathás volvióse á la ciudad.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -718,12 +719,12 @@ Respuesta: Es un gesto de amistad
 
 **El pasaje de esta clase**
 
-**Lucas 2:51-52**
+**Lucas 2,51-52**
 
-> <sup>51</sup> Y descendió con ellos, y vino á Nazaret, y estaba sujeto á ellos. Y su madre guardaba todas estas cosas en su corazón.  
-> <sup>52</sup> Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres.  
+> <sup>51</sup> En seguida se fué con ellos, y vino á Nazareth: y les estaba sujeto. Y su madre conservaba todas estas cosas en su corazon.  
+> <sup>52</sup> Jesus entre tanto crecia en sabiduría, en edad, y en gracia delante de Dios y de los hombres.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -930,13 +931,13 @@ Respuesta: No lo copia y pide con calma
 
 **El pasaje de esta clase**
 
-**Colosenses 3:12-14**
+**Colosenses 3,12-14**
 
-> <sup>12</sup> Vestíos pues, como escogidos de Dios, santos y amados, de entrañas de misericordia, de benignidad, de humildad, de mansedumbre, de tolerancia;  
-> <sup>13</sup> Sufriéndoos los unos á los otros, y perdonándoos los unos á los otros si alguno tuviere queja del otro: de la manera que Cristo os perdonó, así también hacedlo vosotros.  
-> <sup>14</sup> Y sobre todas estas cosas vestíos de caridad, la cual es el vínculo de la perfección.  
+> <sup>12</sup> Revestíos pues como escogidos que sois de Dios, santos, y amados, revestíos de entrañas de compasion, de benignidad, de humildad, de modestia, de paciencia:  
+> <sup>13</sup> Sufriéndoos los unos á los otros, y perdonándoos mútuamente, si alguno tiene queja contra otro: así como el Señor os ha perdonado, así lo habeis de hacer tambien vosotros.  
+> <sup>14</sup> Pero sobre todo mantened la caridad, la cual es el vínculo de la perfeccion:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1144,15 +1145,15 @@ Respuesta: Pide ayuda a un adulto
 
 **El pasaje de esta clase**
 
-**Rut 1:16**
+**Rut 1,16**
 
-> <sup>16</sup> Y Ruth respondió: No me ruegues que te deje, y me aparte de ti: porque donde quiera que tú fueres, iré yo; y donde quiera que vivieres, viviré. Tu pueblo será mi pueblo, y tu Dios mi Dios.  
+> <sup>16</sup> Respondió Ruth: No me instes mas sobre que te deje y me vaya; porque á do quiera que tú fueres, he de ir yo, y donde tú morares, he de morar yo igualmente. Tu pueblo es mi pueblo, y tu Dios es mi Dios.  
 
-**Génesis 2:18**
+**Génesis 2,18**
 
-> <sup>18</sup> Y dijo Jehová Dios: No es bueno que el hombre esté solo; haréle ayuda idónea para él.  
+> <sup>18</sup> Dijo asimismo el Señor Dios: No es bueno que el hombre esté solo: hagámosle ayuda y compañía semejante á él.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

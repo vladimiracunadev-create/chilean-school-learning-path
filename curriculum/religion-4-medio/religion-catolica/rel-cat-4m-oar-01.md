@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,11 +67,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Génesis 2:18**
+**Génesis 2,18**
 
-> <sup>18</sup> Y dijo Jehová Dios: No es bueno que el hombre esté solo; haréle ayuda idónea para él.  
+> <sup>18</sup> Dijo asimismo el Señor Dios: No es bueno que el hombre esté solo: hagámosle ayuda y compañía semejante á él.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -281,11 +281,11 @@ Respuesta: Solo en parte: hubo trabajo coordinado, pero faltó cuidar y escuchar
 
 **El pasaje de esta clase**
 
-**Juan 17:21**
+**Juan 17,21**
 
-> <sup>21</sup> Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.  
+> <sup>21</sup> Ruego que todos sean una misma cosa: y que como tú ¡oh Padre! estás en mí, y yo en tí por identidad de naturaleza, así sean ellos una misma cosa en nosotros por union de amor: para que crea el mundo que tú me has enviado.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -495,11 +495,11 @@ Respuesta: Se acerca la ayuda de Nicolás, porque es una entrega libre; callar a
 
 **El pasaje de esta clase**
 
-**Génesis 2:15**
+**Génesis 2,15**
 
-> <sup>15</sup> Tomó, pues, Jehová Dios al hombre, y le puso en el huerto de Edén, para que lo labrara y lo guardase.  
+> <sup>15</sup> Tomó pues el Señor Dios al hombre, y púsole en el paraíso de delicias, para que le cultivase y guardase:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -708,17 +708,17 @@ Respuesta: La primera, porque une cultivar y cuidar; la segunda separa el benefi
 
 **El pasaje de esta clase**
 
-**Mateo 2:13-14**
+**Mateo 2,13-14**
 
-> <sup>13</sup> Y partidos ellos, he aquí el ángel del Señor aparece en sueños á José, diciendo: Levántate, y toma al niño y á su madre, y huye á Egipto, y estáte allá hasta que yo te lo diga; porque ha de acontecer, que Herodes buscará al niño para matarlo.  
-> <sup>14</sup> Y él despertando, tomó al niño y á su madre de noche, y se fué á Egipto;  
+> <sup>13</sup> Despues que ellos partieron, un Ángel del Señor apareció en sueños á Joseph, diciéndole: Levántate, toma al niño, y á su madre, y huye á Egypto, y estáte allí hasta que yo te avise. Porque Herodes ha de buscar al niño para matarle.  
+> <sup>14</sup> Levantándose Joseph tomó al niño y á su madre de noche: y se retiró á Egypto,  
 
-**Deuteronomio 10:18-19**
+**Deuteronomio 10,18-19**
 
-> <sup>18</sup> Que hace justicia al huérfano y á la viuda; que ama también al extranjero dándole pan y vestido.  
-> <sup>19</sup> Amaréis pues al extranjero: porque extranjeros fuisteis vosotros en tierra de Egipto.  
+> <sup>18</sup> Hace justicia al huérfano y á la viuda: ama al extranjero, y le da sustento y vestido.  
+> <sup>19</sup> Y así vosotros amad tambien á los extranjeros, pues lo fuisteis igualmente en la tierra de Egypto.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

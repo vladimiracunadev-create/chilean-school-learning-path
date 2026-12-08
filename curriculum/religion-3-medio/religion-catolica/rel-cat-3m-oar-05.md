@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -273,17 +273,17 @@ Respuesta: Confunde el riesgo de sanción con la calidad moral de la acción.
 
 **El pasaje de esta clase**
 
-**Mateo 19:16-22**
+**Mateo 19,16-22**
 
-> <sup>16</sup> Y he aquí, uno llegándose le dijo: Maestro bueno, ¿qué bien haré para tener la vida eterna?  
-> <sup>17</sup> Y él le dijo: ¿Por qué me llamas bueno? Ninguno es bueno sino uno, es á saber, Dios: y si quieres entrar en la vida, guarda los mandamientos.  
-> <sup>18</sup> Dícele: ¿Cuáles? Y Jesús dijo: No matarás: No adulterarás: No hurtarás: No dirás falso testimonio:  
-> <sup>19</sup> Honra á tu padre y á tu madre: y, Amarás á tu prójimo como á ti mismo.  
-> <sup>20</sup> Dícele el mancebo: Todo esto guardé desde mi juventud: ¿qué más me falta?  
-> <sup>21</sup> Dícele Jesús: Si quieres ser perfecto, anda, vende lo que tienes, y da lo á los pobres, y tendrás tesoro en el cielo; y ven, sígueme.  
-> <sup>22</sup> Y oyendo el mancebo esta palabra, se fué triste, porque tenía muchas posesiones.  
+> <sup>16</sup> Acercósele entonces un hombre jóven que le dijo: Maestro bueno, ¿qué obras buenas debo hacer para conseguir la vida eterna?  
+> <sup>17</sup> El cual le respondió: ¿Por qué me llamas bueno? Dios solo es bueno. Por lo demás, si quieres entrar en la vida eterna, guarda los mandamientos.  
+> <sup>18</sup> Díjole él: ¿Qué mandamientos? Respondió Jesus: No matarás: No cometerás adulterio: No hurtarás: No levantarás falso testimonio:  
+> <sup>19</sup> Honra á tu padre y á tu madre; y ama á tu prójimo como á tí mismo.  
+> <sup>20</sup> Dícele el jóven: Todos esos los he guardado desde mi juventud, ¿qué mas me falta?  
+> <sup>21</sup> Respondióle Jesus: Si quieres ser perfecto, anda, y vende cuanto tienes, y dáselo á los pobres, y tendrás un tesoro en el cielo: ven despues, y sígueme.  
+> <sup>22</sup> Habiendo oido el jóven estas palabras, se retiró entristecido: y era que tenia muchas posesiones.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -699,11 +699,11 @@ Respuesta: No lo es; puede reparar devolviendo o pidiendo autorización y buscar
 
 **El pasaje de esta clase**
 
-**Lucas 6:31**
+**Lucas 6,31**
 
-> <sup>31</sup> Y como queréis que os hagan los hombres, así hacedles también vosotros:  
+> <sup>31</sup> Tratad á los hombres de la misma manera que quisierais que ellos os tratasen á vosotros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -913,12 +913,12 @@ Respuesta: Se informa lo que consta y se deja a los adultos responsables averigu
 
 **El pasaje de esta clase**
 
-**Romanos 2:14-15**
+**Romanos 2,14-15**
 
-> <sup>14</sup> Porque los Gentiles que no tienen ley, naturalmente haciendo lo que es de la ley, los tales, aunque no tengan ley, ellos son ley á sí mismos:  
-> <sup>15</sup> Mostrando la obra de la ley escrita en sus corazones, dando testimonio juntamente sus conciencias, y acusándose y también excusándose sus pensamientos unos con otros;  
+> <sup>14</sup> En efecto cuando los Gentiles, que no tienen ley escrita, hacen por razon natural lo que manda la ley, estos tales no teniendo ley, son para sí mismos ley viva:  
+> <sup>15</sup> Y ellos hacen ver que lo que la ley ordena está escrito en sus corazones, como se lo atestigua su propia conciencia, y las diferentes reflexiones que allá en su interior ya los acusan, ya los defienden,  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1128,17 +1128,17 @@ Respuesta: El diálogo reconoce el riesgo y precisa que perdón no equivale a im
 
 **El pasaje de esta clase**
 
-**Filipenses 2:3-5**
+**Filipenses 2,3-5**
 
-> <sup>3</sup> Nada hagáis por contienda ó por vanagloria; antes bien en humildad, estimándoos inferiores los unos á los otros:  
-> <sup>4</sup> No mirando cada uno á lo suyo propio, sino cada cual también á lo de los otros.  
-> <sup>5</sup> Haya, pues, en vosotros este sentir que hubo también en Cristo Jesús:  
+> <sup>3</sup> No haciendo nada por tema, ni por vanagloria: sino que cada uno por humildad mire como superiores á los otros,  
+> <sup>4</sup> Atendiendo cada cual no solamente al bien de sí mismo, sino á lo que redunda en bien del prójimo.  
+> <sup>5</sup> Porque habeis de tener en vuestros corazones los mismos sentimientos, que tuvo Jesu-Christo en el suyo:  
 
-**Lucas 6:31**
+**Lucas 6,31**
 
-> <sup>31</sup> Y como queréis que os hagan los hombres, así hacedles también vosotros:  
+> <sup>31</sup> Tratad á los hombres de la misma manera que quisierais que ellos os tratasen á vosotros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

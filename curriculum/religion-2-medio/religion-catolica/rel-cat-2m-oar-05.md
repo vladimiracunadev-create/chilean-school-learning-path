@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,17 +68,20 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **Salmo 8**
 
-> <sup>1</sup> Al Músico principal: sobre Gittith: Salmo de David. OH Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra, que has puesto tu gloria sobre los cielos!  
-> <sup>2</sup> De la boca de los chiquitos y de los que maman, fundaste la fortaleza, á causa de tus enemigos, para hacer cesar al enemigo, y al que se venga.  
-> <sup>3</sup> Cuando veo tus cielos, obra de tus dedos, la luna y las estrellas que tú formaste:  
-> <sup>4</sup> Digo: ¿Qué es el hombre, para que tengas de él memoria, y el hijo del hombre, que lo visites?  
-> <sup>5</sup> Pues le has hecho poco menor que los ángeles, y coronástelo de gloria y de lustre.  
-> <sup>6</sup> Hicístelo enseñorear de las obras de tus manos; todo lo pusiste debajo de sus pies:  
-> <sup>7</sup> Ovejas, y bueyes, todo ello; y asimismo las bestias del campo;  
-> <sup>8</sup> Las aves de los cielos, y los peces de la mar; todo cuanto pasa por los senderos de la mar.  
-> <sup>9</sup> Oh Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra!  
+*Se muestra el salmo completo.*
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+> <sup>1</sup> Al fin: para los lagares: Salmo de David.  
+> <sup>2</sup> Oh Señor, Soberano dueño nuestro, ¡cuán admirable es tu santo Nombre en toda la redondez de la tierra!—Porque tu majestad se ve ensalzada sobre los cielos.  
+> <sup>3</sup> De la boca de los niños, y de los que están aun pendientes del pecho de sus madres, hiciste tú salir perfecta alabanza, por razon de tus enemigos, para destruir al enemigo y al vengativo.  
+> <sup>4</sup> Yo contemplo tus cielos, obra de tus dedos, la luna y las estrellas que tú criaste, y exclamo:  
+> <sup>5</sup> ¿Qué es el hombre, para que tú te acuerdes de él? ¿O qué es el hijo del hombre, para que vengas á visitarle?  
+> <sup>6</sup> Hicístele un poco inferior á los ángeles, coronástele de gloria y de honor,  
+> <sup>7</sup> Y le has dado el mando sobre las obras de tus manos.  
+> <sup>8</sup> Todas ellas las pusiste á sus piés: todas las ovejas y bueyes, y aun las bestias del campo:  
+> <sup>9</sup> Las aves del cielo, y los peces del mar que hienden sus ondas.  
+> <sup>10</sup> Oh Señor, Soberano dueño nuestro, ¡y cuán admirable es tu Nombre en toda la redondez de la tierra!  
+
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -287,23 +290,23 @@ Respuesta: La pregunta nace al contemplar el cielo; la respuesta afirma, desde l
 
 **El pasaje de esta clase**
 
-**Eclesiastés 1:2-3**
+**Eclesiastés 1,2-3**
 
-> <sup>2</sup> Vanidad de vanidades, dijo el Predicador; vanidad de vanidades, todo vanidad.  
-> <sup>3</sup> ¿Qué provecho tiene el hombre de todo su trabajo con que se afana debajo del sol?  
+> <sup>2</sup> Vanidad de vanidades, dijo el Ecclesiastés; vanidad de vanidades, y todo lo de acá bajo no es mas que vanidad.  
+> <sup>3</sup> ¿Qué saca el hombre de todo el trabajo con que se afana sobre la tierra ó debajo de la capa del sol?  
 
-**Eclesiastés 3:1-8**
+**Eclesiastés 3,1-8**
 
-> <sup>1</sup> PARA todas las cosas hay sazón, y todo lo que se quiere debajo del cielo, tiene su tiempo:  
-> <sup>2</sup> Tiempo de nacer, y tiempo de morir; tiempo de plantar, y tiempo de arrancar lo plantado;  
-> <sup>3</sup> Tiempo de matar, y tiempo de curar; tiempo de destruir, y tiempo de edificar;  
-> <sup>4</sup> Tiempo de llorar, y tiempo de reir; tiempo de endechar, y tiempo de bailar;  
-> <sup>5</sup> Tiempo de esparcir las piedras, y tiempo de allegar las piedras; tiempo de abrazar, y tiempo de alejarse de abrazar;  
-> <sup>6</sup> Tiempo de agenciar, y tiempo de perder; tiempo de guardar, y tiempo de arrojar;  
-> <sup>7</sup> Tiempo de romper, y tiempo de coser; tiempo de callar, y tiempo de hablar;  
-> <sup>8</sup> Tiempo de amar, y tiempo de aborrecer; tiempo de guerra, y tiempo de paz.  
+> <sup>1</sup> Todas las cosas tienen su tiempo, y todo lo que hay debajo del cielo pasa en el término que se le ha prescrito.  
+> <sup>2</sup> Hay tiempo de nacer y tiempo de morir:—tiempo de plantar, y tiempo de arrancar lo que se plantó:  
+> <sup>3</sup> Tiempo de dar muerte, y tiempo de dar vida:—tiempo de derribar, y tiempo de edificar:  
+> <sup>4</sup> Tiempo de llorar, y tiempo de reir:—tiempo de luto, y tiempo de gala:  
+> <sup>5</sup> Tiempo de esparcir piedras, y tiempo de recogerlas:—tiempo de abrazar, y tiempo de alejarse de los abrazos:  
+> <sup>6</sup> Tiempo de ganar, y tiempo de perder:—tiempo de conservar, y tiempo de arrojar:  
+> <sup>7</sup> Tiempo de rasgar, y tiempo de coser:—tiempo de callar, y tiempo de hablar:  
+> <sup>8</sup> Tiempo de amor, y tiempo de ódio:—tiempo de guerra, y tiempo de paz.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -513,15 +516,15 @@ Respuesta: Que las etapas cambian y piden distintas acciones, sin que el texto i
 
 **El pasaje de esta clase**
 
-**Juan 14:26**
+**Juan 14,26**
 
-> <sup>26</sup> Mas el Consolador, el Espíritu Santo, al cual el Padre enviará en mi nombre, él os enseñará todas las cosas, y os recordará todas las cosas que os he dicho.  
+> <sup>26</sup> Mas el Consolador, el Espíritu Santo, que mi Padre enviará en mi nombre, os lo enseñará todo, y os recordará cuantas cosas os tengo dichas.  
 
-**Juan 16:13**
+**Juan 16,13**
 
-> <sup>13</sup> Pero cuando viniere aquel Espíritu de verdad, él os guiará á toda verdad; porque no hablará de sí mismo, sino que hablará todo lo que oyere, y os hará saber las cosas que han de venir.  
+> <sup>13</sup> Cuando empero venga el Espíritu de verdad, él os enseñará todas las verdades necesarias para la salvacion: pues no hablará de suyo: sino que dirá todas las cosas que habrá oido, y os prenunciará las venideras.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -730,27 +733,27 @@ Respuesta: En la tradición católica se enseña, a partir de Juan 14,26 y 16,13
 
 **El pasaje de esta clase**
 
-**Marcos 10:17-22**
+**Marcos 10,17-22**
 
-> <sup>17</sup> Y saliendo él para ir su camino, vino uno corriendo, é hincando la rodilla delante de él, le preguntó: Maestro bueno, ¿qué haré para poseer la vida eterna?  
-> <sup>18</sup> Y Jesús le dijo: ¿Por qué me dices bueno? Ninguno hay bueno, sino sólo uno, Dios.  
-> <sup>19</sup> Los mandamientos sabes: No adulteres: No mates: No hurtes: No digas falso testimonio: No defraudes: Honra á tu padre y á tu madre.  
-> <sup>20</sup> El entonces respondiendo, le dijo: Maestro, todo esto he guardado desde mi mocedad.  
-> <sup>21</sup> Entonces Jesús mirándole, amóle, y díjole: Una cosa te falta: ve, vende todo lo que tienes, y da á los pobres, y tendrás tesoro en el cielo; y ven, sígueme, tomando tu cruz.  
-> <sup>22</sup> Mas él, entristecido por esta palabra, se fué triste, porque tenía muchas posesiones.  
+> <sup>17</sup> Así que salió para ponerse en camino, vino corriendo uno, y arrodillado á sus piés, le preguntó: ¡Oh buen Maestro! ¿qué debo yo hacer para conseguir la vida eterna?  
+> <sup>18</sup> Jesus le dijo: ¿Por qué me llamas bueno? Nadie es bueno, sino solo Dios.  
+> <sup>19</sup> Ya sabes los mandamientos que conducen á la vida: No cometer adulterio: No matar: No hurtar: No decir falso testimonio: No hacer mal á nadie: Honrar padre y madre.  
+> <sup>20</sup> Á esto respondió él, y le dijo: Maestro, todas esas cosas las he observado desde mi mocedad.  
+> <sup>21</sup> Y Jesus, mirándole de hito en hito, mostró quedar prendado de él, y le dijo: Una cosa te falta aun: anda, vende cuanto tienes, y dalo á los pobres, que así tendrás un tesoro en el cielo: y ven despues, y sígueme.  
+> <sup>22</sup> Á esta propuesta entristecido el jóven, fuése muy afligido, pues tenia muchos bienes.  
 
-**Juan 3:1-8**
+**Juan 3,1-8**
 
-> <sup>1</sup> Y HABÍA un hombre de los Fariseos que se llamaba Nicodemo, príncipe de los Judíos.  
-> <sup>2</sup> Este vino á Jesús de noche, y díjole: Rabbí, sabemos que has venido de Dios por maestro; porque nadie puede hacer estas señales que tú haces, si no fuere Dios con él.  
-> <sup>3</sup> Respondió Jesús, y díjole: De cierto, de cierto te digo, que el que no naciere otra vez, no puede ver el reino de Dios.  
-> <sup>4</sup> Dícele Nicodemo: ¿Cómo puede el hombre nacer siendo viejo? ¿puede entrar otra vez en el vientre de su madre, y nacer?  
-> <sup>5</sup> Respondió Jesús: De cierto, de cierto te digo, que el que no naciere de agua y del Espíritu, no puede entrar en el reino de Dios.  
-> <sup>6</sup> Lo que es nacido de la carne, carne es; y lo que es nacido del Espíritu, espíritu es.  
-> <sup>7</sup> No te maravilles de que te dije: Os es necesario nacer otra vez.  
-> <sup>8</sup> El viento de donde quiere sopla, y oyes su sonido; mas ni sabes de dónde viene, ni á dónde vaya: así es todo aquel que es nacido del Espíritu.  
+> <sup>1</sup> Habia un hombre de la secta de los Phariséos, llamado Nicodemo, varon principal entre los Judíos,  
+> <sup>2</sup> El cual fué de noche á Jesus, y le dijo: Maestro, nosotros conocemos que eres un Maestro enviado de Dios para instruirnos: porque ninguno puede hacer los milagros que tú haces, á no tener á Dios consigo.  
+> <sup>3</sup> Respondióle Jesus: Pues en verdad, en verdad te digo, que quien no naciere de nuevo, no puede ver el reino de Dios ó tener parte en él.  
+> <sup>4</sup> Dícele Nicodemo: ¿Cómo puede nacer un hombre, siendo viejo? ¿puede acaso volver otra vez al seno de su madre para renacer?  
+> <sup>5</sup> En verdad, en verdad te digo, respondió Jesus, que quien no renaciere por el bautismo del agua, y la gracia del Espíritu Santo, no puede entrar en el reino de Dios.  
+> <sup>6</sup> Lo que ha nacido de la carne, carne es: mas lo que ha nacido del espíritu, es espíritu ó espiritual.  
+> <sup>7</sup> Por tanto no extrañes que te haya dicho: Os es preciso nacer otra vez.  
+> <sup>8</sup> Pues el espíritu ó el aire sopla donde quiere: y tú oyes su sonido, mas no sabes de dónde sale, ó á dónde va: eso mismo sucede al que nace del espíritu.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1164,22 +1167,22 @@ Respuesta: Una versión justa dice que Sócrates propone revisar la propia vida 
 
 **El pasaje de esta clase**
 
-**Eclesiastés 3:1-8**
+**Eclesiastés 3,1-8**
 
-> <sup>1</sup> PARA todas las cosas hay sazón, y todo lo que se quiere debajo del cielo, tiene su tiempo:  
-> <sup>2</sup> Tiempo de nacer, y tiempo de morir; tiempo de plantar, y tiempo de arrancar lo plantado;  
-> <sup>3</sup> Tiempo de matar, y tiempo de curar; tiempo de destruir, y tiempo de edificar;  
-> <sup>4</sup> Tiempo de llorar, y tiempo de reir; tiempo de endechar, y tiempo de bailar;  
-> <sup>5</sup> Tiempo de esparcir las piedras, y tiempo de allegar las piedras; tiempo de abrazar, y tiempo de alejarse de abrazar;  
-> <sup>6</sup> Tiempo de agenciar, y tiempo de perder; tiempo de guardar, y tiempo de arrojar;  
-> <sup>7</sup> Tiempo de romper, y tiempo de coser; tiempo de callar, y tiempo de hablar;  
-> <sup>8</sup> Tiempo de amar, y tiempo de aborrecer; tiempo de guerra, y tiempo de paz.  
+> <sup>1</sup> Todas las cosas tienen su tiempo, y todo lo que hay debajo del cielo pasa en el término que se le ha prescrito.  
+> <sup>2</sup> Hay tiempo de nacer y tiempo de morir:—tiempo de plantar, y tiempo de arrancar lo que se plantó:  
+> <sup>3</sup> Tiempo de dar muerte, y tiempo de dar vida:—tiempo de derribar, y tiempo de edificar:  
+> <sup>4</sup> Tiempo de llorar, y tiempo de reir:—tiempo de luto, y tiempo de gala:  
+> <sup>5</sup> Tiempo de esparcir piedras, y tiempo de recogerlas:—tiempo de abrazar, y tiempo de alejarse de los abrazos:  
+> <sup>6</sup> Tiempo de ganar, y tiempo de perder:—tiempo de conservar, y tiempo de arrojar:  
+> <sup>7</sup> Tiempo de rasgar, y tiempo de coser:—tiempo de callar, y tiempo de hablar:  
+> <sup>8</sup> Tiempo de amor, y tiempo de ódio:—tiempo de guerra, y tiempo de paz.  
 
-**Juan 14:26**
+**Juan 14,26**
 
-> <sup>26</sup> Mas el Consolador, el Espíritu Santo, al cual el Padre enviará en mi nombre, él os enseñará todas las cosas, y os recordará todas las cosas que os he dicho.  
+> <sup>26</sup> Mas el Consolador, el Espíritu Santo, que mi Padre enviará en mi nombre, os lo enseñará todo, y os recordará cuantas cosas os tengo dichas.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

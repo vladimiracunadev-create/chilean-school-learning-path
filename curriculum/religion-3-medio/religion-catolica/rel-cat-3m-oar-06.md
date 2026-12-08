@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -272,14 +272,14 @@ Respuesta: Principalmente política, con posibles efectos culturales y sociales 
 
 **El pasaje de esta clase**
 
-**Lucas 12:54-57**
+**Lucas 12,54-57**
 
-> <sup>54</sup> Y decía también á las gentes: Cuando veis la nube que sale del poniente, luego decís: Agua viene; y es así.  
-> <sup>55</sup> Y cuando sopla el austro, decís: Habrá calor; y lo hay.  
-> <sup>56</sup> ¡Hipócritas! Sabéis examinar la faz del cielo y de la tierra; ¿y cómo no reconocéis este tiempo?  
-> <sup>57</sup> ¿Y por qué aun de vosotros mismos no juzgáis lo que es justo?  
+> <sup>54</sup> Decia tambien al pueblo: En viendo una nube que se levanta del ocaso, al instante decís: Tempestad tenemos: y así sucede.  
+> <sup>55</sup> Y cuando veis que sopla el aire de Mediodía, decís: Hará calor: y le hace.  
+> <sup>56</sup> Hipócritas, si sabeis pronosticar por los varios aspectos del cielo y de la tierra, ¿cómo no conoceis este tiempo del Mesías?  
+> <sup>57</sup> Ó ¿cómo por lo que pasa en vosotros mismos, no discernís lo que es justo que hagais ahora?  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -695,19 +695,19 @@ Respuesta: La clave descarta tanto el abandono como la absorción; pide apoyo a 
 
 **El pasaje de esta clase**
 
-**Amós 5:21-24**
+**Amós 5,21-24**
 
-> <sup>21</sup> Aborrecí, abominé vuestras solemnidades, y no me darán buen olor vuestras asambleas.  
-> <sup>22</sup> Y si me ofreciereis holocaustos y vuestros presentes, no los recibiré; ni miraré á los pacíficos de vuestros engordados.  
-> <sup>23</sup> Quita de mí la multitud de tus cantares, que no escucharé las salmodias de tus instrumentos.  
-> <sup>24</sup> Antes corra el juicio como las aguas, y la justicia como impetuoso arroyo.  
+> <sup>21</sup> Yo aborrezco y desecho vuestras festividades, ni me es agradable el olor de los sacrificios en vuestras reuniones.  
+> <sup>22</sup> Y cuando vosotros me presentareis vuestros holocaustos y dones, yo no los aceptaré: ni volveré mi vista hácia las gordas víctimas que me ofrecereis en voto.  
+> <sup>23</sup> Lejos de mí vuestros tumultuosos ó estrepitosos himnos; yo no escucharé las canciones al son de vuestra lira.  
+> <sup>24</sup> Sino que la venganza mia se derramará como agua, y la justicia cual torrente impetuoso.  
 
-**Isaías 1:16-17**
+**Isaías 1,16-17**
 
-> <sup>16</sup> Lavad, limpiaos; quitad la iniquidad de vuestras obras de ante mis ojos; dejad de hacer lo malo:  
-> <sup>17</sup> Aprended á hacer bien; buscad juicio, restituid al agraviado, oid en derecho al huérfano, amparad á la viuda.  
+> <sup>16</sup> Lavaos pues, purificaos, apartad de mis ojos la malignidad de vuestros pensamientos, cesad de obrar mal,  
+> <sup>17</sup> Aprended á hacer bien, buscad lo que es justo, socorred al oprimido, haced justicia al huérfano, amparad á la viuda.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1123,16 +1123,16 @@ Respuesta: Las fuentes no respaldan imponer una sola opción en este asunto; se 
 
 **El pasaje de esta clase**
 
-**Lucas 4:16-21**
+**Lucas 4,16-21**
 
-> <sup>16</sup> Y vino á Nazaret, donde había sido criado; y entró, conforme á su costumbre, el día del sábado en la sinagoga, y se levantó á leer.  
-> <sup>17</sup> Y fuéle dado el libro del profeta Isaías; y como abrió el libro, halló el lugar donde estaba escrito:  
-> <sup>18</sup> El Espíritu del Señor es sobre mí, por cuanto me ha ungido para dar buenas nuevas á los pobres: me ha enviado para sanar á los quebrantados de corazón; para pregonar á los cautivos libertad, y á los ciegos vista; para poner en libertad á los quebrantados:  
-> <sup>19</sup> Para predicar el año agradable del Señor.  
-> <sup>20</sup> Y rollando el libro, lo dió al ministro, y sentóse: y los ojos de todos en la sinagoga estaban fijos en él.  
-> <sup>21</sup> Y comenzó á decirles: Hoy se ha cumplido esta Escritura en vuestros oídos.  
+> <sup>16</sup> Habiendo ido á Nazareth, donde se habia criado, entró, segun su costumbre, el dia de sábado en la synagoga, y se levantó para encargarse de la leyenda é interpretacion.  
+> <sup>17</sup> Fuéle dado el libro del Profeta Isaías. Y en abriéndole, halló el lugar donde estaba escrito:  
+> <sup>18</sup> El Espíritu del Señor reposó sobre mí: por lo cual me ha consagrado con su uncion divina, y me ha enviado á evangelizar ó dar buenas nuevas á los pobres, á curar á los que tienen el corazon contrito,  
+> <sup>19</sup> Á anunciar libertad á los cautivos, y á los ciegos vista, á soltar á los que están oprimidos, á promulgar el año de las misericordias del Señor ó del jubileo, y el dia de la retribucion.  
+> <sup>20</sup> Y arrollado ó cerrado el libro, entregósele al ministro, y sentóse. Todos en la synagoga tenian fijos en él los ojos.  
+> <sup>21</sup> Su discurso le comenzó diciendo: La Escritura que acabais de oir, hoy se ha cumplido.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

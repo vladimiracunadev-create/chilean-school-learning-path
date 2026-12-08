@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,17 +66,17 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Lucas 12:15-21**
+**Lucas 12,15-21**
 
-> <sup>15</sup> Y díjoles: Mirad, y guardaos de toda avaricia; porque la vida del hombre no consiste en la abundancia de los bienes que posee.  
-> <sup>16</sup> Y refirióles una parábola, diciendo: La heredad de un hombre rico había llevado mucho;  
-> <sup>17</sup> Y él pensaba dentro de sí, diciendo: ¿Qué haré, porque no tengo donde juntar mis frutos?  
-> <sup>18</sup> Y dijo: Esto haré: derribaré mis alfolíes, y los edificaré mayores, y allí juntaré todos mis frutos y mis bienes;  
-> <sup>19</sup> Y diré á mi alma: Alma, muchos bienes tienes almacenados para muchos años; repósate, come, bebe, huélgate.  
-> <sup>20</sup> Y díjole Dios: Necio, esta noche vuelven á pedir tu alma; y lo que has prevenido, ¿de quién será?  
-> <sup>21</sup> Así es el que hace para sí tesoro, y no es rico en Dios.  
+> <sup>15</sup> Con esta ocasion les dijo: Estad alerta, y guardaos de toda avaricia: que no depende la vida del hombre de la abundancia de los bienes que él posee.  
+> <sup>16</sup> Y en seguida les propuso esta parábola: Un hombre rico tuvo una extraordinaria cosecha de frutos en su heredad:  
+> <sup>17</sup> Y discurria para consigo, diciendo: ¿Qué haré, que no tengo sitio capaz para encerrar mis granos?  
+> <sup>18</sup> Al fin dijo: Haré esto: derribaré mis graneros, y construiré otros mayores, donde almacenaré todos mis productos y mis bienes,  
+> <sup>19</sup> Con lo que diré á mi alma: ¡Oh alma mia! ya tienes muchos bienes de repuesto para muchísimos años: descansa, come, bebe, y date buena vida.  
+> <sup>20</sup> Pero al punto le dijo Dios: ¡Insensato! esta misma noche han de exigir de tí la entrega de tu alma: ¿de quién será cuanto has almacenado?  
+> <sup>21</sup> Esto es lo que sucede, concluyó Jesus, al que atesora para sí, y no es rico á los ojos de Dios.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -285,22 +285,22 @@ Respuesta: No: es previsión responsable; la parábola critica la codicia y el v
 
 **El pasaje de esta clase**
 
-**Juan 11:20-27**
+**Juan 11,20-27**
 
-> <sup>20</sup> Entonces Marta, como oyó que Jesús venía, salió á encontrarle; mas María se estuvo en casa.  
-> <sup>21</sup> Y Marta dijo á Jesús: Señor, si hubieses estado aquí, mi hermano no fuera muerto;  
-> <sup>22</sup> Mas también sé ahora, que todo lo que pidieres de Dios, te dará Dios.  
-> <sup>23</sup> Dícele Jesús: Resucitará tu hermano.  
-> <sup>24</sup> Marta le dice: Yo sé que resucitará en la resurrección en el día postrero.  
-> <sup>25</sup> Dícele Jesús: Yo soy la resurrección y la vida: el que cree en mí, aunque esté muerto, vivirá.  
-> <sup>26</sup> Y todo aquel que vive y cree en mí, no morirá eternamente. ¿Crees esto?  
-> <sup>27</sup> Dícele: Sí, Señor; yo he creído que tú eres el Cristo, el Hijo de Dios, que has venido al mundo.  
+> <sup>20</sup> Martha luego que oyó que Jesus venia, le salió á recibir: y María se quedó en casa.  
+> <sup>21</sup> Dijo pues Martha á Jesus: Señor, si hubieses estado aquí, no hubiera muerto mi hermano:  
+> <sup>22</sup> Bien que estoy persuadida de que ahora mismo te concederá Dios cualquiera cosa que le pidieres.  
+> <sup>23</sup> Dícele Jesus: Tu hermano resucitará.  
+> <sup>24</sup> Respóndele Martha: Bien sé que resucitará en la resurreccion universal, que será en el último dia.  
+> <sup>25</sup> Díjole Jesus: Yo soy la resurreccion, y la vida: quien cree en mí, aunque hubiere muerto, vivirá:  
+> <sup>26</sup> Y todo aquel que vive, y cree en mí, no morirá para siempre. ¿Crees tú esto?  
+> <sup>27</sup> Respondióle: ¡Oh Señor! sí que lo creo, y que tú eres el Christo el Hijo de Dios vivo, que has venido á este mundo.  
 
-**Juan 14:6**
+**Juan 14,6**
 
-> <sup>6</sup> Jesús le dice: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.  
+> <sup>6</sup> Respóndele Jesus: Yo soy el camino, y la verdad, y la vida: nadie viene al Padre, sino por mí.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -714,14 +714,14 @@ Respuesta: Su postura puede ser razonable sin quedar demostrada como un hecho.
 
 **El pasaje de esta clase**
 
-**Hechos 4:32-35**
+**Hechos 4,32-35**
 
-> <sup>32</sup> Y la multitud de los que habían creído era de un corazón y un alma: y ninguno decía ser suyo algo de lo que poseía; mas todas las cosas les eran comunes.  
-> <sup>33</sup> Y los apóstoles daban testimonio de la resurrección del Señor Jesús con gran esfuerzo; y gran gracia era en todos ellos.  
-> <sup>34</sup> Que ningún necesitado había entre ellos: porque todos los que poseían heredades ó casas, vendiéndolas, traían el precio de lo vendido,  
-> <sup>35</sup> Y lo ponían á los pies de los apóstoles; y era repartido á cada uno según que había menester.  
+> <sup>32</sup> Toda la multitud de los fieles tenia un mismo corazon, y una misma alma: ni habia entre ellos quien considerase como suyo lo que poseia, sino que tenian todas las cosas en comun.  
+> <sup>33</sup> Los Apóstoles con gran valor daban testimonio de la resurreccion de Jesu-Christo Señor nuestro: y en todos los fieles resplandecia la gracia con abundancia.  
+> <sup>34</sup> Así es que no habia entre ellos persona necesitada; pues todos los que tenian posesiones ó casas, vendiéndolas, traian el precio de ellas,  
+> <sup>35</sup> Y le ponian á los piés de los Apóstoles, el cual despues se distribuia segun la necesidad de cada uno.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1135,29 +1135,29 @@ Respuesta: No: el documento admite que la propia conducta de los creyentes puede
 
 **El pasaje de esta clase**
 
-**Lucas 24:13-31**
+**Lucas 24,13-31**
 
-> <sup>13</sup> Y he aquí, dos de ellos iban el mismo día á una aldea que estaba de Jerusalem sesenta estadios, llamada Emmaús.  
-> <sup>14</sup> E iban hablando entre sí de todas aquellas cosas que habían acaecido.  
-> <sup>15</sup> Y aconteció que yendo hablando entre sí, y preguntándose el uno al otro, el mismo Jesús se llegó, é iba con ellos juntamente.  
-> <sup>16</sup> Mas los ojos de ellos estaban embargados, para que no le conociesen.  
-> <sup>17</sup> Y díjoles: ¿Qué pláticas son estas que tratáis entre vosotros andando, y estáis tristes?  
-> <sup>18</sup> Y respondiendo el uno, que se llamaba Cleofas, le dijo: ¿Tú sólo peregrino eres en Jerusalem, y no has sabido las cosas que en ella han acontecido estos días?  
-> <sup>19</sup> Entonces él les dijo: ¿Qué cosas? Y ellos le dijeron: De Jesús Nazareno, el cual fué varón profeta, poderoso en obra y en palabra delante de Dios y de todo el pueblo;  
-> <sup>20</sup> Y cómo le entregaron los príncipes de los sacerdotes y nuestros príncipes á condenación de muerte, y le crucificaron.  
-> <sup>21</sup> Mas nosotros esperábamos que él era el que había de redimir á Israel: y ahora sobre todo esto, hoy es el tercer día que esto ha acontecido.  
-> <sup>22</sup> Aunque también unas mujeres de los nuestros nos han espantado, las cuales antes del día fueron al sepulcro:  
-> <sup>23</sup> Y no hallando su cuerpo, vinieron diciendo que también habían visto visión de ángeles, los cuales dijeron que él vive.  
-> <sup>24</sup> Y fueron algunos de los nuestros al sepulcro, y hallaron así como las mujeres habían dicho; mas á él no le vieron.  
-> <sup>25</sup> Entonces él les dijo: ¡Oh insensatos, y tardos de corazón para creer todo lo que los profetas han dicho!  
-> <sup>26</sup> ¿No era necesario que el Cristo padeciera estas cosas, y que entrara en su gloria?  
-> <sup>27</sup> Y comenzando desde Moisés, y de todos los profetas, declarábales en todas las Escrituras lo que de él decían.  
-> <sup>28</sup> Y llegaron á la aldea á donde iban: y él hizo como que iba más lejos.  
-> <sup>29</sup> Mas ellos le detuvieron por fuerza, diciendo: Quédate con nosotros, porque se hace tarde, y el día ya ha declinado. Entró pues á estarse con ellos.  
-> <sup>30</sup> Y aconteció, que estando sentado con ellos á la mesa, tomando el pan, bendijo, y partió, y dióles.  
-> <sup>31</sup> Entonces fueron abiertos los ojos de ellos, y le conocieron; mas él se desapareció de los ojos de ellos.  
+> <sup>13</sup> En este mismo dia dos de ellos iban á una aldea llamada Emmaús, distante de Jerusalem el espacio de sesenta estadios.  
+> <sup>14</sup> Y conversaban entre sí de todas las cosas que habian acontecido.  
+> <sup>15</sup> Mientras así discurrian y conferenciaban recíprocamente, él mismo Jesus juntándose con ellos caminaba en su compañía:  
+> <sup>16</sup> Mas sus ojos estaban como deslumbrados para que no le reconociesen.  
+> <sup>17</sup> Díjoles pues: ¿Qué conversacion es esa que, caminando, llevais entre los dos, y por qué estais tan tristes?  
+> <sup>18</sup> Uno de ellos, llamado Cleophas, respondiendo le dijo: ¿Tú solo eres tan extranjero en Jerusalem, que no sabes lo que ha pasado en ella estos dias?  
+> <sup>19</sup> Replicó él: ¿Qué? Lo de Jesus Nazareno, respondieron, el cual fué un Profeta, poderoso en obras y en palabras, á los ojos de Dios y de todo el pueblo:  
+> <sup>20</sup> Y cómo los príncipes de los sacerdotes y nuestros jefes le entregaron á Pilato para que fuese condenado á muerte, y le han crucificado:  
+> <sup>21</sup> Mas nosotros esperábamos que él era el que habia de redimir á Israél: y no obstante, despues de todo esto, hé aquí que estamos ya en el tercer dia despues que acaecieron dichas cosas.  
+> <sup>22</sup> Bien es verdad que algunas mujeres de entre nosotros nos han sobresaltado, porque antes de ser de dia fueron al sepulcro,  
+> <sup>23</sup> Y, no habiendo hallado su cuerpo, volvieron, diciendo habérseles aparecido unos ángeles, los cuales les han asegurado que está vivo.  
+> <sup>24</sup> Con eso algunos de los nuestros han ido al sepulcro, y hallado ser cierto lo que las mujeres dijeron: pero á Jesus no le han encontrado.  
+> <sup>25</sup> Entonces les dijo él: ¡Oh necios, y tardos de corazon para creer todo lo que anunciaron ya los profetas!  
+> <sup>26</sup> Pues qué, ¿por ventura no era conveniente que el Christo padeciese todas estas cosas, y entrase así en su gloria?  
+> <sup>27</sup> Y empezando por Moysés, y discurriendo por todos los profetas, les interpretaba en todas las Escrituras los lugares que hablaban de él.  
+> <sup>28</sup> En esto llegaron cerca de la aldea á donde iban: y él hizo ademan de pasar adelante.  
+> <sup>29</sup> Mas le detuvieron por fuerza, diciendo: Quédate con nosotros, porque ya es tarde, y va ya el dia de caida. Entró pues con ellos.  
+> <sup>30</sup> Y estando juntos á la mesa, tomó el pan, y le bendijo, y habiéndole partido, se le dió.  
+> <sup>31</sup> Con lo cual se les abrieron los ojos, y le conocieron: mas él de repente desapareció de su vista.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

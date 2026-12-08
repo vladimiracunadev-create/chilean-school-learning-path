@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,11 +66,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Mateo 7:12**
+**Mateo 7,12**
 
-> <sup>12</sup> Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.  
+> <sup>12</sup> Y así haced vosotros con los demás hombres todo lo que deseais que hagan ellos con vosotros. Porque esta es la suma de la Ley, y de los Profetas.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,23 +278,23 @@ Respuesta: Tratar como quisiera ser tratado incluye preguntar cómo desea saluda
 
 **El pasaje de esta clase**
 
-**Juan 13:3-15**
+**Juan 13,3-15**
 
-> <sup>3</sup> Sabiendo Jesús que el Padre le había dado todas las cosas en las manos, y que había salido de Dios, y á Dios iba,  
-> <sup>4</sup> Levántase de la cena, y quítase su ropa, y tomando una toalla, ciñóse.  
-> <sup>5</sup> Luego puso agua en un lebrillo, y comenzó á lavar los pies de los discípulos, y á limpiarlos con la toalla con que estaba ceñido.  
-> <sup>6</sup> Entonces vino á Simón Pedro; y Pedro le dice: ¿Señor, tú me lavas los pies?  
-> <sup>7</sup> Respondió Jesús, y díjole: Lo que yo hago, tú no entiendes ahora; mas lo entenderás después.  
-> <sup>8</sup> Dícele Pedro: No me lavarás los pies jamás. Respondióle Jesús: Si no te lavare, no tendrás parte conmigo.  
-> <sup>9</sup> Dícele Simón Pedro: Señor, no sólo mis pies, mas aun las manos y la cabeza.  
-> <sup>10</sup> Dícele Jesús: El que está lavado, no necesita sino que lave los pies, mas está todo limpio: y vosotros limpios estáis, aunque no todos.  
-> <sup>11</sup> Porque sabía quién le había de entregar; por eso dijo: No estáis limpios todos.  
-> <sup>12</sup> Así que, después que les hubo lavado los pies, y tomado su ropa, volviéndose á sentar á la mesa, díjoles: ¿Sabéis lo que os he hecho?  
-> <sup>13</sup> Vosotros me llamáis, Maestro, y, Señor: y decís bien; porque lo soy.  
-> <sup>14</sup> Pues si yo, el Señor y el Maestro, he lavado vuestros pies, vosotros también debéis lavar los pies los unos á los otros.  
-> <sup>15</sup> Porque ejemplo os he dado, para que como yo os he hecho, vosotros también hagáis.  
+> <sup>3</sup> Jesus, que sabia que el Padre le habia puesto todas las cosas en sus manos, y que como era venido de Dios, á Dios volvia:  
+> <sup>4</sup> Levántase de la mesa, y quítase sus vestidos: y habiendo tomado una toalla, se la ciñe.  
+> <sup>5</sup> Echa despues agua en un lebrillo, y pónese á lavar los piés de los discípulos, y á limpiarlos con la toalla que se habia ceñido.  
+> <sup>6</sup> Viene á Simon Pedro, y Pedro le dice: ¡Señor! ¿tú lavarme á mí los piés?  
+> <sup>7</sup> Respondióle Jesus, y le dijo: Lo que yo hago, tú no lo entiendes ahora, lo entenderás despues.  
+> <sup>8</sup> Dícele Pedro: Jamás por jamás no me lavarás tú á mí los piés. Respondióle Jesus: Si yo no te lavare, no tendrás parte conmigo.  
+> <sup>9</sup> Dícele Simon Pedro: Señor, no solamente mis piés, sino las manos tambien, y la cabeza.  
+> <sup>10</sup> Jesus le dice: El que acaba de lavarse, no necesita lavarse mas que los piés, estando como está limpio todo lo demás. Y en cuanto á vosotros, limpios estais, bien que no todos.  
+> <sup>11</sup> Que como sabia quién era el que le habia de hacer traicion, por eso dijo: No todos estais limpios.  
+> <sup>12</sup> Despues en fin que les hubo lavado los piés, y tomó otra vez su vestido, puesto de nuevo á la mesa, díjoles: ¿Comprendeis lo que acabo de hacer con vosotros?  
+> <sup>13</sup> Vosotros me llamais Maestro, y Señor: y decís bien; porque lo soy.  
+> <sup>14</sup> Pues si yo, que soy el Maestro, y el Señor, os he lavado los piés: debeis tambien vosotros lavaros los piés uno al otro.  
+> <sup>15</sup> Porque ejemplo os he dado, para que pensando lo que yo he hecho con vosotros, así lo hagais vosotros tambien.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1121,16 +1121,16 @@ Respuesta: No basta tomar una autorización como prueba de participación de tod
 
 **El pasaje de esta clase**
 
-**1 Pedro 4:10**
+**1 Pedro 4,10**
 
-> <sup>10</sup> Cada uno según el don que ha recibido, adminístrelo á los otros, como buenos dispensadores de las diferentes gracias de Dios.  
+> <sup>10</sup> Comunique cada cual al prójimo la gracia ó don, segun que la recibió, como buenos dispensadores de los dones de Dios, los cuales son de muchas maneras.  
 
-**Juan 13:14-15**
+**Juan 13,14-15**
 
-> <sup>14</sup> Pues si yo, el Señor y el Maestro, he lavado vuestros pies, vosotros también debéis lavar los pies los unos á los otros.  
-> <sup>15</sup> Porque ejemplo os he dado, para que como yo os he hecho, vosotros también hagáis.  
+> <sup>14</sup> Pues si yo, que soy el Maestro, y el Señor, os he lavado los piés: debeis tambien vosotros lavaros los piés uno al otro.  
+> <sup>15</sup> Porque ejemplo os he dado, para que pensando lo que yo he hecho con vosotros, así lo hagais vosotros tambien.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

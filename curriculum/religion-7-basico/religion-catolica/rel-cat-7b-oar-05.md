@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,14 +67,14 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Juan 11:33-36**
+**Juan 11,33-36**
 
-> <sup>33</sup> Jesús entonces, como la vió llorando, y á los Judíos que habían venido juntamente con ella llorando, se conmovió en espíritu, y turbóse,  
-> <sup>34</sup> Y dijo: ¿Dónde le pusisteis? Dícenle: Señor, ven, y ve.  
-> <sup>35</sup> Y lloró Jesús.  
-> <sup>36</sup> Dijeron entonces los Judíos: Mirad cómo le amaba.  
+> <sup>33</sup> Jesus, al verla llorar, y llorar tambien los Judíos que habian venido con ella, estremecióse en su alma, y conturbóse á sí mismo,  
+> <sup>34</sup> Y dijo: ¿Dónde le pusisteis? Ven, Señor, le dijeron, y lo verás.  
+> <sup>35</sup> Entonces á Jesus se le arrasaron los ojos en lágrimas.  
+> <sup>36</sup> En vista de lo cual dijeron los Judíos: Mirad como le amaba.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -282,23 +282,23 @@ Respuesta: Se conmovió y lloró por su amigo
 
 **El pasaje de esta clase**
 
-**1 Corintios 13:1-13**
+**1 Corintios 13,1-13**
 
-> <sup>1</sup> SI yo hablase lenguas humanas y angélicas, y no tengo caridad, vengo á ser como metal que resuena, ó címbalo que retiñe.  
-> <sup>2</sup> Y si tuviese profecía, y entendiese todos los misterios y toda ciencia; y si tuviese toda la fe, de tal manera que traspasase los montes, y no tengo caridad, nada soy.  
-> <sup>3</sup> Y si repartiese toda mi hacienda para dar de comer á pobres, y si entregase mi cuerpo para ser quemado, y no tengo caridad, de nada me sirve.  
-> <sup>4</sup> La caridad es sufrida, es benigna; la caridad no tiene envidia, la caridad no hace sinrazón, no se ensancha;  
-> <sup>5</sup> No es injuriosa, no busca lo suyo, no se irrita, no piensa el mal;  
-> <sup>6</sup> No se huelga de la injusticia, mas se huelga de la verdad;  
-> <sup>7</sup> Todo lo sufre, todo lo cree, todo lo espera, todo lo soporta.  
-> <sup>8</sup> La caridad nunca deja de ser: mas las profecías se han de acabar, y cesarán las lenguas, y la ciencia ha de ser quitada;  
-> <sup>9</sup> Porque en parte conocemos, y en parte profetizamos;  
-> <sup>10</sup> Mas cuando venga lo que es perfecto, entonces lo que es en parte será quitado.  
-> <sup>11</sup> Cuando yo era niño, hablaba como niño, pensaba como niño, juzgaba como niño; mas cuando ya fuí hombre hecho, dejé lo que era de niño.  
-> <sup>12</sup> Ahora vemos por espejo, en obscuridad; mas entonces veremos cara á cara: ahora conozco en parte; mas entonces conoceré como soy conocido.  
-> <sup>13</sup> Y ahora permanecen la fe, la esperanza, y la caridad, estas tres: empero la mayor de ellas es la caridad.  
+> <sup>1</sup> Cuando yo hablara todas las lenguas de los hombres, y el lenguaje de los ángeles mismos, si no tuviere caridad, vengo á ser como un metal que suena, ó campana que retiñe.  
+> <sup>2</sup> Y cuando tuviera el don de profecía, y penetrase todos los misterios, y poseyese todas las ciencias: cuando tuviera toda la fe posible, de manera que trasladase de una á otra parte los montes, no teniendo caridad, soy un nada.  
+> <sup>3</sup> Cuando yo distribuyese todos mis bienes para sustento de los pobres, y cuando entregara mi cuerpo á las llamas, si la caridad me falta, todo lo dicho no me sirve de nada.  
+> <sup>4</sup> La caridad es sufrida, es dulce y bienhechora: La caridad no tiene envidia, no obra precipitada ni temerariamente, no se ensoberbece,  
+> <sup>5</sup> No es ambiciosa, no busca sus intereses, no se irrita, no piensa mal,  
+> <sup>6</sup> No se huelga de la injusticia, complácese sí en la verdad:  
+> <sup>7</sup> Á todo se acomoda, cree todo el bien del prójimo, todo lo espera, y lo soporta todo.  
+> <sup>8</sup> La caridad nunca fenece; en lugar de que las profecías se terminarán, y cesarán las lenguas, y se acabará la ciencia.  
+> <sup>9</sup> Porque ahora nuestro conocimiento es imperfecto, é imperfecta la profecía.  
+> <sup>10</sup> Mas llegado que sea lo perfecto, desaparecerá lo imperfecto.  
+> <sup>11</sup> Así cuando yo era niño, hablaba como niño, juzgaba como niño, discurria como niño. Pero cuando fuí ya hombre hecho, dí de mano á las cosas de niño.  
+> <sup>12</sup> Al presente no vemos á Dios sino como en un espejo, y bajo imágenes oscuras: pero entonces le veremos cara á cara. Yo no le conozco ahora sino imperfectamente: mas entonces le conoceré con una vision clara, á la manera que soy yo conocido.  
+> <sup>13</sup> Ahora permanecen estas tres virtudes, la fe, la esperanza, y la caridad: pero de las tres la caridad es la mas excelente de todas.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -506,14 +506,14 @@ Respuesta: Porque sin amor el talento pierde su valor
 
 **El pasaje de esta clase**
 
-**Santiago 2:14-17**
+**Santiago 2,14-17**
 
-> <sup>14</sup> Hermanos míos, ¿qué aprovechará si alguno dice que tiene fe, y no tiene obras? ¿Podrá la fe salvarle?  
-> <sup>15</sup> Y si el hermano ó la hermana están desnudos, y tienen necesidad del mantenimiento de cada día,  
-> <sup>16</sup> Y alguno de vosotros les dice: Id en paz, calentaos y hartaos; pero no les diereis las cosas que son necesarias para el cuerpo: ¿qué aprovechará?  
-> <sup>17</sup> Así también la fe, si no tuviere obras, es muerta en sí misma.  
+> <sup>14</sup> ¿De qué servirá, hermanos mios, el que uno diga tener fe, si no tiene obras? ¿Por ventura á este tal la fe podrá salvarle?  
+> <sup>15</sup> Caso que un hermano, ó una hermana estén desnudos, y necesitados del alimento diario,  
+> <sup>16</sup> ¿De qué les servirá que alguno de vosotros les diga: Id en paz, defendeos del frio, y comed á satisfaccion: si no les dais lo necesario para reparo del cuerpo?  
+> <sup>17</sup> Así la fe, si no es acompañada de obras, está muerta en sí misma.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -722,20 +722,20 @@ Respuesta: Palabras que no se acompañan de obras
 
 **El pasaje de esta clase**
 
-**Lucas 19:1-10**
+**Lucas 19,1-10**
 
-> <sup>1</sup> Y HABIENDO entrado Jesús, iba pasando por Jericó;  
-> <sup>2</sup> Y he aquí un varón llamado Zaqueo, el cual era el principal de los publicanos, y era rico;  
-> <sup>3</sup> Y procuraba ver á Jesús quién fuese; mas no podía á causa de la multitud, porque era pequeño de estatura.  
-> <sup>4</sup> Y corriendo delante, subióse á un árbol sicómoro para verle; porque había de pasar por allí.  
-> <sup>5</sup> Y como vino á aquel lugar Jesús, mirando, le vió, y díjole: Zaqueo, date priesa, desciende, porque hoy es necesario que pose en tu casa.  
-> <sup>6</sup> Entonces él descendió apriesa, y le recibió gozoso.  
-> <sup>7</sup> Y viendo esto, todos murmuraban, diciendo que había entrado á posar con un hombre pecador.  
-> <sup>8</sup> Entonces Zaqueo, puesto en pie, dijo al Señor: He aquí, Señor, la mitad de mis bienes doy á los pobres; y si en algo he defraudado á alguno, lo vuelvo con el cuatro tanto.  
-> <sup>9</sup> Y Jesús le dijo: Hoy ha venido la salvación á esta casa; por cuanto él también es hijo de Abraham.  
-> <sup>10</sup> Porque el Hijo del hombre vino á buscar y á salvar lo que se había perdido.  
+> <sup>1</sup> Habiendo Jesus entrado en Jerichó, atravesaba por la ciudad.  
+> <sup>2</sup> Y hé aquí que un hombre muy rico, llamado Zacheo, principal ó jefe entre los publicanos,  
+> <sup>3</sup> Hacia diligencias para conocer á Jesus de vista: y no pudiendo á causa del gentío, por ser de muy pequeña estatura,  
+> <sup>4</sup> Se adelantó corriendo, y subióse sobre un cabrahigo ó higuera silvestre para verle; porque habia de pasar por allí.  
+> <sup>5</sup> Llegado que hubo Jesus á aquel lugar, alzando los ojos le vió, y díjole: Zacheo, baja luego: porque conviene que yo me hospede hoy en tu casa.  
+> <sup>6</sup> Él bajó á toda priesa, y le recibió gozoso:  
+> <sup>7</sup> Todo el mundo al ver esto, murmuraba diciendo que se habia ido á hospedar en casa de un hombre de mala vida.  
+> <sup>8</sup> Mas Zacheo, puesto en presencia del Señor, le dijo: Señor, desde ahora doy yo la mitad de mis bienes á los pobres: y si he defraudado en algo á alguno, le voy á restituir cuatro tantos mas.  
+> <sup>9</sup> Jesus le respondió: Ciertamente que el dia de hoy ha sido dia de salvacion para esta casa: pues que tambien éste es hijo de la fe de Abraham.  
+> <sup>10</sup> Porque el Hijo del hombre ha venido á buscar, y á salvar lo que habia perecido.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -943,12 +943,12 @@ Respuesta: Decir la verdad y devolver el dinero
 
 **El pasaje de esta clase**
 
-**Gálatas 5:13-14**
+**Gálatas 5,13-14**
 
-> <sup>13</sup> Porque vosotros, hermanos, á libertad habéis sido llamados; solamente que no uséis la libertad como ocasión á la carne, sino servíos por amor los unos á los otros.  
-> <sup>14</sup> Porque toda la ley en aquesta sola palabra se cumple: Amarás á tu prójimo como á ti mismo.  
+> <sup>13</sup> Porque vosotros, hermanos mios, sois llamados á un estado de libertad: cuidad solamente que esta libertad no os sirva de ocasion para vivir segun la carne, pero sed siervos unos de otros por un amor espiritual.  
+> <sup>14</sup> Como quiera que toda la Ley en este precepto se encierra: Amarás á tu prójimo como á tí mismo.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1156,27 +1156,27 @@ Respuesta: Preguntando y usando un trato que ella acepte
 
 **El pasaje de esta clase**
 
-**Lucas 19:1-10**
+**Lucas 19,1-10**
 
-> <sup>1</sup> Y HABIENDO entrado Jesús, iba pasando por Jericó;  
-> <sup>2</sup> Y he aquí un varón llamado Zaqueo, el cual era el principal de los publicanos, y era rico;  
-> <sup>3</sup> Y procuraba ver á Jesús quién fuese; mas no podía á causa de la multitud, porque era pequeño de estatura.  
-> <sup>4</sup> Y corriendo delante, subióse á un árbol sicómoro para verle; porque había de pasar por allí.  
-> <sup>5</sup> Y como vino á aquel lugar Jesús, mirando, le vió, y díjole: Zaqueo, date priesa, desciende, porque hoy es necesario que pose en tu casa.  
-> <sup>6</sup> Entonces él descendió apriesa, y le recibió gozoso.  
-> <sup>7</sup> Y viendo esto, todos murmuraban, diciendo que había entrado á posar con un hombre pecador.  
-> <sup>8</sup> Entonces Zaqueo, puesto en pie, dijo al Señor: He aquí, Señor, la mitad de mis bienes doy á los pobres; y si en algo he defraudado á alguno, lo vuelvo con el cuatro tanto.  
-> <sup>9</sup> Y Jesús le dijo: Hoy ha venido la salvación á esta casa; por cuanto él también es hijo de Abraham.  
-> <sup>10</sup> Porque el Hijo del hombre vino á buscar y á salvar lo que se había perdido.  
+> <sup>1</sup> Habiendo Jesus entrado en Jerichó, atravesaba por la ciudad.  
+> <sup>2</sup> Y hé aquí que un hombre muy rico, llamado Zacheo, principal ó jefe entre los publicanos,  
+> <sup>3</sup> Hacia diligencias para conocer á Jesus de vista: y no pudiendo á causa del gentío, por ser de muy pequeña estatura,  
+> <sup>4</sup> Se adelantó corriendo, y subióse sobre un cabrahigo ó higuera silvestre para verle; porque habia de pasar por allí.  
+> <sup>5</sup> Llegado que hubo Jesus á aquel lugar, alzando los ojos le vió, y díjole: Zacheo, baja luego: porque conviene que yo me hospede hoy en tu casa.  
+> <sup>6</sup> Él bajó á toda priesa, y le recibió gozoso:  
+> <sup>7</sup> Todo el mundo al ver esto, murmuraba diciendo que se habia ido á hospedar en casa de un hombre de mala vida.  
+> <sup>8</sup> Mas Zacheo, puesto en presencia del Señor, le dijo: Señor, desde ahora doy yo la mitad de mis bienes á los pobres: y si he defraudado en algo á alguno, le voy á restituir cuatro tantos mas.  
+> <sup>9</sup> Jesus le respondió: Ciertamente que el dia de hoy ha sido dia de salvacion para esta casa: pues que tambien éste es hijo de la fe de Abraham.  
+> <sup>10</sup> Porque el Hijo del hombre ha venido á buscar, y á salvar lo que habia perecido.  
 
-**Santiago 2:14-17**
+**Santiago 2,14-17**
 
-> <sup>14</sup> Hermanos míos, ¿qué aprovechará si alguno dice que tiene fe, y no tiene obras? ¿Podrá la fe salvarle?  
-> <sup>15</sup> Y si el hermano ó la hermana están desnudos, y tienen necesidad del mantenimiento de cada día,  
-> <sup>16</sup> Y alguno de vosotros les dice: Id en paz, calentaos y hartaos; pero no les diereis las cosas que son necesarias para el cuerpo: ¿qué aprovechará?  
-> <sup>17</sup> Así también la fe, si no tuviere obras, es muerta en sí misma.  
+> <sup>14</sup> ¿De qué servirá, hermanos mios, el que uno diga tener fe, si no tiene obras? ¿Por ventura á este tal la fe podrá salvarle?  
+> <sup>15</sup> Caso que un hermano, ó una hermana estén desnudos, y necesitados del alimento diario,  
+> <sup>16</sup> ¿De qué les servirá que alguno de vosotros les diga: Id en paz, defendeos del frio, y comed á satisfaccion: si no les dais lo necesario para reparo del cuerpo?  
+> <sup>17</sup> Así la fe, si no es acompañada de obras, está muerta en sí misma.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

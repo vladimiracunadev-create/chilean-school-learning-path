@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,11 +66,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Mateo 7:12**
+**Mateo 7,12**
 
-> <sup>12</sup> Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.  
+> <sup>12</sup> Y así haced vosotros con los demás hombres todo lo que deseais que hagan ellos con vosotros. Porque esta es la suma de la Ley, y de los Profetas.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -277,23 +277,23 @@ Respuesta: Joel puede participar y el equipo suma un jugador
 
 **El pasaje de esta clase**
 
-**Lucas 10:25-37**
+**Lucas 10,25-37**
 
-> <sup>25</sup> Y he aquí, un doctor de la ley se levantó, tentándole y diciendo: Maestro, ¿haciendo qué cosa poseeré la vida eterna?  
-> <sup>26</sup> Y él le dijo: ¿Qué está escrito en la ley? ¿cómo lees?  
-> <sup>27</sup> Y él respondiendo, dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de todas tus fuerzas, y de todo tu entendimiento; y á tu prójimo como á ti mismo.  
-> <sup>28</sup> Y díjole: Bien has respondido: haz esto, y vivirás.  
-> <sup>29</sup> Mas él, queriéndose justificar á sí mismo, dijo á Jesús: ¿Y quién es mi prójimo?  
-> <sup>30</sup> Y respondiendo Jesús, dijo: Un hombre descendía de Jerusalem á Jericó, y cayó en manos de ladrones, los cuales le despojaron; é hiriéndole, se fueron, dejándole medio muerto.  
-> <sup>31</sup> Y aconteció, que descendió un sacerdote por aquel camino, y viéndole, se pasó de un lado.  
-> <sup>32</sup> Y asimismo un Levita, llegando cerca de aquel lugar, y viéndole, se pasó de un lado.  
-> <sup>33</sup> Mas un Samaritano que transitaba, viniendo cerca de él, y viéndole, fué movido á misericordia;  
-> <sup>34</sup> Y llegándose, vendó sus heridas, echándo les aceite y vino; y poniéndole sobre su cabalgadura, llevóle al mesón, y cuidó de él.  
-> <sup>35</sup> Y otro día al partir, sacó dos denarios, y diólos al huésped, y le dijo: Cuídamele; y todo lo que de más gastares, yo cuando vuelva te lo pagaré.  
-> <sup>36</sup> ¿Quién, pues, de estos tres te parece que fué el prójimo de aquél que cayó en manos de los ladrones?  
-> <sup>37</sup> Y él dijo: El que usó con él de misericordia. Entonces Jesús le dijo: Ve, y haz tú lo mismo.  
+> <sup>25</sup> Levantóse entonces un doctor de la Ley, y díjole con el fin de tentarle: Maestro, ¿qué debo yo hacer para conseguir la vida eterna?  
+> <sup>26</sup> Díjole Jesus: ¿Qué es lo que se halla escrito en la Ley? ¿qué es lo que en ella lees?  
+> <sup>27</sup> Respondió él: Amarás al Señor Dios tuyo de todo tu corazon, y con toda tu alma, y con todas tus fuerzas, y con toda tu mente: y al prójimo como á tí mismo.  
+> <sup>28</sup> Replicóle Jesus: Bien has respondido: haz eso y vivirás.  
+> <sup>29</sup> Mas él, queriendo dar á entender que era justo, preguntó á Jesus: ¿Y quién es mi prójimo?  
+> <sup>30</sup> Entonces Jesus tomando la palabra, dijo: Bajaba un hombre de Jerusalem á Jerichó, y cayó en manos de ladrones, que le despojaron de todo, le cubrieron de heridas, y se fueron, dejándole medio muerto.  
+> <sup>31</sup> Bajaba casualmente por el mismo camino un sacerdote: y aunque le vió, pasóse de largo.  
+> <sup>32</sup> Igualmente un Levita, á pesar de que se halló vecino al sitio, y le miró, tiró adelante.  
+> <sup>33</sup> Pero un pasajero de nacion Samaritano, llegóse á donde estaba: y viéndole movióse á compasion.  
+> <sup>34</sup> Y arrimándose, vendó sus heridas, bañándolas con aceite, y vino: y subiéndole en su cabalgadura, le condujo al meson, y cuidó de él en un todo.  
+> <sup>35</sup> Al dia siguiente sacó dos denarios de plata, y dióselos al mesonero, diciéndole: Cúidame este hombre: y todo lo que gastares de mas, yo te lo abonaré á mi vuelta.  
+> <sup>36</sup> ¿Quién de estos tres te parece haber sido prójimo del que cayó en manos de los ladrones?  
+> <sup>37</sup> Aquel, respondió el doctor, que usó con él de misericordia. Pues anda, díjole Jesus, y haz tú otro tanto.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -500,16 +500,16 @@ Respuesta: Lo vendó, lo llevó, lo cuidó y pagó al posadero
 
 **El pasaje de esta clase**
 
-**Hechos 2:42-47**
+**Hechos 2,42-47**
 
-> <sup>42</sup> Y perseveraban en la doctrina de los apóstoles, y en la comunión, y en el partimiento del pan, y en las oraciones.  
-> <sup>43</sup> Y toda persona tenía temor: y muchas maravillas y señales eran hechas por los apóstoles.  
-> <sup>44</sup> Y todos los que creían estaban juntos; y tenían todas las cosas comunes;  
-> <sup>45</sup> Y vendían las posesiones, y las haciendas, y repartíanlas á todos, como cada uno había menester.  
-> <sup>46</sup> Y perseverando unánimes cada día en el templo, y partiendo el pan en las casas, comían juntos con alegría y con sencillez de corazón,  
-> <sup>47</sup> Alabando á Dios, y teniendo gracia con todo el pueblo. Y el Señor añadía cada día á la iglesia los que habían de ser salvos.  
+> <sup>42</sup> Y perseveraban todos en oir las instrucciones de los Apóstoles, y en la comunicacion de la fraccion del pan ó Eucaristía, y en la oracion.  
+> <sup>43</sup> Y toda la gente estaba sobrecogida de un respetuoso temor: porque eran muchos los prodigios, y milagros que hacian los Apóstoles en Jerusalem, de suerte que todos universalmente estaban llenos de espanto.  
+> <sup>44</sup> Los creyentes por su parte vivian unidos entre sí, y nada tenian que no fuese comun para todos ellos.  
+> <sup>45</sup> Vendian sus posesiones y demás bienes, y los repartian entre todos, segun la necesidad de cada uno.  
+> <sup>46</sup> Asistiendo asimismo cada dia largos ratos al templo, unidos con un mismo espíritu, y partiendo el pan por las casas de los fieles, tomaban el alimento con alegría, y sencillez de corazon.  
+> <sup>47</sup> Alabando á Dios, y haciéndose amar de todo el pueblo. Y el Señor aumentaba cada dia el número de los que abrazaban el mismo género de vida para salvarse.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -716,16 +716,16 @@ Respuesta: Usándolo juntos y por turnos
 
 **El pasaje de esta clase**
 
-**Hechos 6:1-6**
+**Hechos 6,1-6**
 
-> <sup>1</sup> EN aquellos días, creciendo el número de los discípulos, hubo murmuración de los Griegos contra los Hebreos, de que sus viudas eran menospreciadas en el ministerio cotidiano.  
-> <sup>2</sup> Así que, los doce convocaron la multitud de los discípulos, y dijeron: No es justo que nosotros dejemos la palabra de Dios, y sirvamos á las mesas.  
-> <sup>3</sup> Buscad pues, hermanos, siete varones de vosotros de buen testimonio, llenos de Espíritu Santo y de sabiduría, los cuales pongamos en esta obra.  
-> <sup>4</sup> Y nosotros persistiremos en la oración, y en el ministerio de la palabra.  
-> <sup>5</sup> Y plugo el parecer á toda la multitud; y eligieron á Esteban, varón lleno de fe y de Espíritu Santo, y á Felipe, y á Prócoro, y á Nicanor, y á Timón, y á Parmenas, y á Nicolás, prosélito de Antioquía:  
-> <sup>6</sup> A estos presentaron delante de los apóstoles, los cuales orando les pusieron las manos encima.  
+> <sup>1</sup> Por aquellos dias, creciendo el número de los discípulos, se suscitó una queja de los Judíos Griegos contra los Judíos Hebreos ó nacidos en el país, porque no se hacia caso de sus viudas en el servicio ó distribucion del sustento diario.  
+> <sup>2</sup> En atencion á esto, los doce Apóstoles convocando á todos los discípulos, les dijeron: No es justo que nosotros descuidemos la predicacion de la palabra de Dios, por tener cuidado de las mesas.  
+> <sup>3</sup> Por tanto, hermanos, nombrad de entre vosotros siete sugetos de buena fama, llenos del Espíritu Santo, y de inteligencia, á los cuales encarguemos este ministerio.  
+> <sup>4</sup> Y con esto podremos nosotros emplearnos enteramente en la oracion, y en la predicacion de la palabra divina.  
+> <sup>5</sup> Pareció bien esta propuesta á toda la asamblea; y así nombraron á Esteban, varon lleno de fe, y del Espíritu Santo, y á Phelipe y á Prochoro, á Nicanor y á Timon, á Parmenas y á Nicolás prosélito Antiocheno.  
+> <sup>6</sup> Presentáronlos á los Apóstoles, los cuales, haciendo oracion, les impusieron las manos ó consagraron.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -932,11 +932,11 @@ Respuesta: Escuchar el problema, acordar y nombrar encargados
 
 **El pasaje de esta clase**
 
-**Mateo 18:15**
+**Mateo 18,15**
 
-> <sup>15</sup> Por tanto, si tu hermano pecare contra ti, ve, y redargúyele entre ti y él solo: si te oyere, has ganado á tu hermano.  
+> <sup>15</sup> Que si tu hermano pecare contra tí ó cayere en alguna culpa, vé y corrígele estando á solas con él: si te escucha, habrás ganado á tu hermano:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1143,42 +1143,42 @@ Respuesta: «Fui yo, sin querer. Perdona. Te ayudo a armarla»
 
 **El pasaje de esta clase**
 
-**Mateo 7:12**
+**Mateo 7,12**
 
-> <sup>12</sup> Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.  
+> <sup>12</sup> Y así haced vosotros con los demás hombres todo lo que deseais que hagan ellos con vosotros. Porque esta es la suma de la Ley, y de los Profetas.  
 
-**Lucas 10:30-37**
+**Lucas 10,30-37**
 
-> <sup>30</sup> Y respondiendo Jesús, dijo: Un hombre descendía de Jerusalem á Jericó, y cayó en manos de ladrones, los cuales le despojaron; é hiriéndole, se fueron, dejándole medio muerto.  
-> <sup>31</sup> Y aconteció, que descendió un sacerdote por aquel camino, y viéndole, se pasó de un lado.  
-> <sup>32</sup> Y asimismo un Levita, llegando cerca de aquel lugar, y viéndole, se pasó de un lado.  
-> <sup>33</sup> Mas un Samaritano que transitaba, viniendo cerca de él, y viéndole, fué movido á misericordia;  
-> <sup>34</sup> Y llegándose, vendó sus heridas, echándo les aceite y vino; y poniéndole sobre su cabalgadura, llevóle al mesón, y cuidó de él.  
-> <sup>35</sup> Y otro día al partir, sacó dos denarios, y diólos al huésped, y le dijo: Cuídamele; y todo lo que de más gastares, yo cuando vuelva te lo pagaré.  
-> <sup>36</sup> ¿Quién, pues, de estos tres te parece que fué el prójimo de aquél que cayó en manos de los ladrones?  
-> <sup>37</sup> Y él dijo: El que usó con él de misericordia. Entonces Jesús le dijo: Ve, y haz tú lo mismo.  
+> <sup>30</sup> Entonces Jesus tomando la palabra, dijo: Bajaba un hombre de Jerusalem á Jerichó, y cayó en manos de ladrones, que le despojaron de todo, le cubrieron de heridas, y se fueron, dejándole medio muerto.  
+> <sup>31</sup> Bajaba casualmente por el mismo camino un sacerdote: y aunque le vió, pasóse de largo.  
+> <sup>32</sup> Igualmente un Levita, á pesar de que se halló vecino al sitio, y le miró, tiró adelante.  
+> <sup>33</sup> Pero un pasajero de nacion Samaritano, llegóse á donde estaba: y viéndole movióse á compasion.  
+> <sup>34</sup> Y arrimándose, vendó sus heridas, bañándolas con aceite, y vino: y subiéndole en su cabalgadura, le condujo al meson, y cuidó de él en un todo.  
+> <sup>35</sup> Al dia siguiente sacó dos denarios de plata, y dióselos al mesonero, diciéndole: Cúidame este hombre: y todo lo que gastares de mas, yo te lo abonaré á mi vuelta.  
+> <sup>36</sup> ¿Quién de estos tres te parece haber sido prójimo del que cayó en manos de los ladrones?  
+> <sup>37</sup> Aquel, respondió el doctor, que usó con él de misericordia. Pues anda, díjole Jesus, y haz tú otro tanto.  
 
-**Hechos 2:44-47**
+**Hechos 2,44-47**
 
-> <sup>44</sup> Y todos los que creían estaban juntos; y tenían todas las cosas comunes;  
-> <sup>45</sup> Y vendían las posesiones, y las haciendas, y repartíanlas á todos, como cada uno había menester.  
-> <sup>46</sup> Y perseverando unánimes cada día en el templo, y partiendo el pan en las casas, comían juntos con alegría y con sencillez de corazón,  
-> <sup>47</sup> Alabando á Dios, y teniendo gracia con todo el pueblo. Y el Señor añadía cada día á la iglesia los que habían de ser salvos.  
+> <sup>44</sup> Los creyentes por su parte vivian unidos entre sí, y nada tenian que no fuese comun para todos ellos.  
+> <sup>45</sup> Vendian sus posesiones y demás bienes, y los repartian entre todos, segun la necesidad de cada uno.  
+> <sup>46</sup> Asistiendo asimismo cada dia largos ratos al templo, unidos con un mismo espíritu, y partiendo el pan por las casas de los fieles, tomaban el alimento con alegría, y sencillez de corazon.  
+> <sup>47</sup> Alabando á Dios, y haciéndose amar de todo el pueblo. Y el Señor aumentaba cada dia el número de los que abrazaban el mismo género de vida para salvarse.  
 
-**Hechos 6:1-6**
+**Hechos 6,1-6**
 
-> <sup>1</sup> EN aquellos días, creciendo el número de los discípulos, hubo murmuración de los Griegos contra los Hebreos, de que sus viudas eran menospreciadas en el ministerio cotidiano.  
-> <sup>2</sup> Así que, los doce convocaron la multitud de los discípulos, y dijeron: No es justo que nosotros dejemos la palabra de Dios, y sirvamos á las mesas.  
-> <sup>3</sup> Buscad pues, hermanos, siete varones de vosotros de buen testimonio, llenos de Espíritu Santo y de sabiduría, los cuales pongamos en esta obra.  
-> <sup>4</sup> Y nosotros persistiremos en la oración, y en el ministerio de la palabra.  
-> <sup>5</sup> Y plugo el parecer á toda la multitud; y eligieron á Esteban, varón lleno de fe y de Espíritu Santo, y á Felipe, y á Prócoro, y á Nicanor, y á Timón, y á Parmenas, y á Nicolás, prosélito de Antioquía:  
-> <sup>6</sup> A estos presentaron delante de los apóstoles, los cuales orando les pusieron las manos encima.  
+> <sup>1</sup> Por aquellos dias, creciendo el número de los discípulos, se suscitó una queja de los Judíos Griegos contra los Judíos Hebreos ó nacidos en el país, porque no se hacia caso de sus viudas en el servicio ó distribucion del sustento diario.  
+> <sup>2</sup> En atencion á esto, los doce Apóstoles convocando á todos los discípulos, les dijeron: No es justo que nosotros descuidemos la predicacion de la palabra de Dios, por tener cuidado de las mesas.  
+> <sup>3</sup> Por tanto, hermanos, nombrad de entre vosotros siete sugetos de buena fama, llenos del Espíritu Santo, y de inteligencia, á los cuales encarguemos este ministerio.  
+> <sup>4</sup> Y con esto podremos nosotros emplearnos enteramente en la oracion, y en la predicacion de la palabra divina.  
+> <sup>5</sup> Pareció bien esta propuesta á toda la asamblea; y así nombraron á Esteban, varon lleno de fe, y del Espíritu Santo, y á Phelipe y á Prochoro, á Nicanor y á Timon, á Parmenas y á Nicolás prosélito Antiocheno.  
+> <sup>6</sup> Presentáronlos á los Apóstoles, los cuales, haciendo oracion, les impusieron las manos ó consagraron.  
 
-**Mateo 18:15**
+**Mateo 18,15**
 
-> <sup>15</sup> Por tanto, si tu hermano pecare contra ti, ve, y redargúyele entre ti y él solo: si te oyere, has ganado á tu hermano.  
+> <sup>15</sup> Que si tu hermano pecare contra tí ó cayere en alguna culpa, vé y corrígele estando á solas con él: si te escucha, habrás ganado á tu hermano:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

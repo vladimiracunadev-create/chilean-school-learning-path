@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,11 +66,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Gálatas 6:2**
+**Gálatas 6,2**
 
-> <sup>2</sup> Sobrellevad los unos las cargas de los otros; y cumplid así la ley de Cristo.  
+> <sup>2</sup> Comportad las cargas unos de otros, y con eso cumplireis la Ley de Christo.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -277,20 +277,20 @@ Respuesta: Explicándole los pasos y acompañándolo mientras la resuelve
 
 **El pasaje de esta clase**
 
-**Lucas 19:1-10**
+**Lucas 19,1-10**
 
-> <sup>1</sup> Y HABIENDO entrado Jesús, iba pasando por Jericó;  
-> <sup>2</sup> Y he aquí un varón llamado Zaqueo, el cual era el principal de los publicanos, y era rico;  
-> <sup>3</sup> Y procuraba ver á Jesús quién fuese; mas no podía á causa de la multitud, porque era pequeño de estatura.  
-> <sup>4</sup> Y corriendo delante, subióse á un árbol sicómoro para verle; porque había de pasar por allí.  
-> <sup>5</sup> Y como vino á aquel lugar Jesús, mirando, le vió, y díjole: Zaqueo, date priesa, desciende, porque hoy es necesario que pose en tu casa.  
-> <sup>6</sup> Entonces él descendió apriesa, y le recibió gozoso.  
-> <sup>7</sup> Y viendo esto, todos murmuraban, diciendo que había entrado á posar con un hombre pecador.  
-> <sup>8</sup> Entonces Zaqueo, puesto en pie, dijo al Señor: He aquí, Señor, la mitad de mis bienes doy á los pobres; y si en algo he defraudado á alguno, lo vuelvo con el cuatro tanto.  
-> <sup>9</sup> Y Jesús le dijo: Hoy ha venido la salvación á esta casa; por cuanto él también es hijo de Abraham.  
-> <sup>10</sup> Porque el Hijo del hombre vino á buscar y á salvar lo que se había perdido.  
+> <sup>1</sup> Habiendo Jesus entrado en Jerichó, atravesaba por la ciudad.  
+> <sup>2</sup> Y hé aquí que un hombre muy rico, llamado Zacheo, principal ó jefe entre los publicanos,  
+> <sup>3</sup> Hacia diligencias para conocer á Jesus de vista: y no pudiendo á causa del gentío, por ser de muy pequeña estatura,  
+> <sup>4</sup> Se adelantó corriendo, y subióse sobre un cabrahigo ó higuera silvestre para verle; porque habia de pasar por allí.  
+> <sup>5</sup> Llegado que hubo Jesus á aquel lugar, alzando los ojos le vió, y díjole: Zacheo, baja luego: porque conviene que yo me hospede hoy en tu casa.  
+> <sup>6</sup> Él bajó á toda priesa, y le recibió gozoso:  
+> <sup>7</sup> Todo el mundo al ver esto, murmuraba diciendo que se habia ido á hospedar en casa de un hombre de mala vida.  
+> <sup>8</sup> Mas Zacheo, puesto en presencia del Señor, le dijo: Señor, desde ahora doy yo la mitad de mis bienes á los pobres: y si he defraudado en algo á alguno, le voy á restituir cuatro tantos mas.  
+> <sup>9</sup> Jesus le respondió: Ciertamente que el dia de hoy ha sido dia de salvacion para esta casa: pues que tambien éste es hijo de la fe de Abraham.  
+> <sup>10</sup> Porque el Hijo del hombre ha venido á buscar, y á salvar lo que habia perecido.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -497,15 +497,15 @@ Respuesta: Devuelve 12 monedas
 
 **El pasaje de esta clase**
 
-**Génesis 1:27**
+**Génesis 1,27**
 
-> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>27</sup> Crió pues Dios al hombre á imágen suya: á imágen de Dios le crió: criólos varon y hembra.  
 
-**Gálatas 3:28**
+**Gálatas 3,28**
 
-> <sup>28</sup> No hay Judío, ni Griego; no hay siervo, ni libre; no hay varón, ni hembra: porque todos vosotros sois uno en Cristo Jesús.  
+> <sup>28</sup> Ya no hay distincion de Judío, ni Griego: ni de siervo, ni libre: ni tampoco de hombre, ni mujer. Porque todos vosotros sois una cosa en Jesu-Christo.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -712,14 +712,14 @@ Respuesta: Solidaridad
 
 **El pasaje de esta clase**
 
-**Hechos 4:32-35**
+**Hechos 4,32-35**
 
-> <sup>32</sup> Y la multitud de los que habían creído era de un corazón y un alma: y ninguno decía ser suyo algo de lo que poseía; mas todas las cosas les eran comunes.  
-> <sup>33</sup> Y los apóstoles daban testimonio de la resurrección del Señor Jesús con gran esfuerzo; y gran gracia era en todos ellos.  
-> <sup>34</sup> Que ningún necesitado había entre ellos: porque todos los que poseían heredades ó casas, vendiéndolas, traían el precio de lo vendido,  
-> <sup>35</sup> Y lo ponían á los pies de los apóstoles; y era repartido á cada uno según que había menester.  
+> <sup>32</sup> Toda la multitud de los fieles tenia un mismo corazon, y una misma alma: ni habia entre ellos quien considerase como suyo lo que poseia, sino que tenian todas las cosas en comun.  
+> <sup>33</sup> Los Apóstoles con gran valor daban testimonio de la resurreccion de Jesu-Christo Señor nuestro: y en todos los fieles resplandecia la gracia con abundancia.  
+> <sup>34</sup> Así es que no habia entre ellos persona necesitada; pues todos los que tenian posesiones ó casas, vendiéndolas, traian el precio de ellas,  
+> <sup>35</sup> Y le ponian á los piés de los Apóstoles, el cual despues se distribuia segun la necesidad de cada uno.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -926,15 +926,15 @@ Respuesta: Se acuerda un turno, dando primero a quien la requiere en ese momento
 
 **El pasaje de esta clase**
 
-**Romanos 12:15**
+**Romanos 12,15**
 
-> <sup>15</sup> Gozaos con los que se gozan: llorad con los que lloran.  
+> <sup>15</sup> Alegraos con los que se alegran, y llorad con los que lloran:  
 
-**Efesios 4:25**
+**Efesios 4,25**
 
-> <sup>25</sup> Por lo cual, dejada la mentira, hablad verdad cada uno con su prójimo; porque somos miembros los unos de los otros.  
+> <sup>25</sup> Por lo cual renunciando á la mentira, hable cada uno verdad con su prójimo: puesto que nosotros somos miembros los unos de los otros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1142,27 +1142,27 @@ Respuesta: Felicitándolo y preguntándole qué le gustó del cuento
 
 **El pasaje de esta clase**
 
-**Lucas 19:1-10**
+**Lucas 19,1-10**
 
-> <sup>1</sup> Y HABIENDO entrado Jesús, iba pasando por Jericó;  
-> <sup>2</sup> Y he aquí un varón llamado Zaqueo, el cual era el principal de los publicanos, y era rico;  
-> <sup>3</sup> Y procuraba ver á Jesús quién fuese; mas no podía á causa de la multitud, porque era pequeño de estatura.  
-> <sup>4</sup> Y corriendo delante, subióse á un árbol sicómoro para verle; porque había de pasar por allí.  
-> <sup>5</sup> Y como vino á aquel lugar Jesús, mirando, le vió, y díjole: Zaqueo, date priesa, desciende, porque hoy es necesario que pose en tu casa.  
-> <sup>6</sup> Entonces él descendió apriesa, y le recibió gozoso.  
-> <sup>7</sup> Y viendo esto, todos murmuraban, diciendo que había entrado á posar con un hombre pecador.  
-> <sup>8</sup> Entonces Zaqueo, puesto en pie, dijo al Señor: He aquí, Señor, la mitad de mis bienes doy á los pobres; y si en algo he defraudado á alguno, lo vuelvo con el cuatro tanto.  
-> <sup>9</sup> Y Jesús le dijo: Hoy ha venido la salvación á esta casa; por cuanto él también es hijo de Abraham.  
-> <sup>10</sup> Porque el Hijo del hombre vino á buscar y á salvar lo que se había perdido.  
+> <sup>1</sup> Habiendo Jesus entrado en Jerichó, atravesaba por la ciudad.  
+> <sup>2</sup> Y hé aquí que un hombre muy rico, llamado Zacheo, principal ó jefe entre los publicanos,  
+> <sup>3</sup> Hacia diligencias para conocer á Jesus de vista: y no pudiendo á causa del gentío, por ser de muy pequeña estatura,  
+> <sup>4</sup> Se adelantó corriendo, y subióse sobre un cabrahigo ó higuera silvestre para verle; porque habia de pasar por allí.  
+> <sup>5</sup> Llegado que hubo Jesus á aquel lugar, alzando los ojos le vió, y díjole: Zacheo, baja luego: porque conviene que yo me hospede hoy en tu casa.  
+> <sup>6</sup> Él bajó á toda priesa, y le recibió gozoso:  
+> <sup>7</sup> Todo el mundo al ver esto, murmuraba diciendo que se habia ido á hospedar en casa de un hombre de mala vida.  
+> <sup>8</sup> Mas Zacheo, puesto en presencia del Señor, le dijo: Señor, desde ahora doy yo la mitad de mis bienes á los pobres: y si he defraudado en algo á alguno, le voy á restituir cuatro tantos mas.  
+> <sup>9</sup> Jesus le respondió: Ciertamente que el dia de hoy ha sido dia de salvacion para esta casa: pues que tambien éste es hijo de la fe de Abraham.  
+> <sup>10</sup> Porque el Hijo del hombre ha venido á buscar, y á salvar lo que habia perecido.  
 
-**Hechos 4:32-35**
+**Hechos 4,32-35**
 
-> <sup>32</sup> Y la multitud de los que habían creído era de un corazón y un alma: y ninguno decía ser suyo algo de lo que poseía; mas todas las cosas les eran comunes.  
-> <sup>33</sup> Y los apóstoles daban testimonio de la resurrección del Señor Jesús con gran esfuerzo; y gran gracia era en todos ellos.  
-> <sup>34</sup> Que ningún necesitado había entre ellos: porque todos los que poseían heredades ó casas, vendiéndolas, traían el precio de lo vendido,  
-> <sup>35</sup> Y lo ponían á los pies de los apóstoles; y era repartido á cada uno según que había menester.  
+> <sup>32</sup> Toda la multitud de los fieles tenia un mismo corazon, y una misma alma: ni habia entre ellos quien considerase como suyo lo que poseia, sino que tenian todas las cosas en comun.  
+> <sup>33</sup> Los Apóstoles con gran valor daban testimonio de la resurreccion de Jesu-Christo Señor nuestro: y en todos los fieles resplandecia la gracia con abundancia.  
+> <sup>34</sup> Así es que no habia entre ellos persona necesitada; pues todos los que tenian posesiones ó casas, vendiéndolas, traian el precio de ellas,  
+> <sup>35</sup> Y le ponian á los piés de los Apóstoles, el cual despues se distribuia segun la necesidad de cada uno.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

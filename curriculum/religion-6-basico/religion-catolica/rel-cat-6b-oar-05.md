@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,14 +67,14 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Mateo 7:24-27**
+**Mateo 7,24-27**
 
-> <sup>24</sup> Cualquiera, pues, que me oye estas palabras, y las hace, le compararé á un hombre prudente, que edificó su casa sobre la peña;  
-> <sup>25</sup> Y descendió lluvia, y vinieron ríos, y soplaron vientos, y combatieron aquella casa; y no cayó: porque estaba fundada sobre la peña.  
-> <sup>26</sup> Y cualquiera que me oye estas palabras, y no las hace, le compararé á un hombre insensato, que edificó su casa sobre la arena;  
-> <sup>27</sup> Y descendió lluvia, y vinieron ríos, y soplaron vientos, é hicieron ímpetu en aquella casa; y cayó, y fué grande su ruina.  
+> <sup>24</sup> Por tanto, cualquiera que escucha estas mis instrucciones, y las practica, será semejante á un hombre cuerdo que fundó su casa sobre piedra,  
+> <sup>25</sup> Y cayeron las lluvias, y los rios salieron de madre, y soplaron los vientos, y dieron con ímpetu contra la tal casa, mas no fué destruida: porque estaba fundada sobre piedra.  
+> <sup>26</sup> Pero cualquiera que oye estas instrucciones que doy, y no las pone por obra, será semejante á un hombre loco que fabricó su casa sobre arena:  
+> <sup>27</sup> Y cayeron las lluvias, y los rios salieron de madre, y soplaron los vientos, y dieron con ímpetu contra aquella casa, la cual se desplomó, y su ruina fué grande.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -282,17 +282,17 @@ Respuesta: Todavía no hay coherencia; puede corregirlo cumpliendo la tarea
 
 **El pasaje de esta clase**
 
-**Mateo 25:34-40**
+**Mateo 25,34-40**
 
-> <sup>34</sup> Entonces el Rey dirá á los que estarán á su derecha: Venid, benditos de mi Padre, heredad el reino preparado para vosotros desde la fundación del mundo:  
-> <sup>35</sup> Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;  
-> <sup>36</sup> Desnudo, y me cubristeis; enfermo, y me visitasteis; estuve en la cárcel, y vinisteis á mí.  
-> <sup>37</sup> Entonces los justos le responderán, diciendo: Señor, ¿cuándo te vimos hambriento, y te sustentamos? ¿ó sediento, y te dimos de beber?  
-> <sup>38</sup> ¿Y cuándo te vimos huésped, y te recogimos? ¿ó desnudo, y te cubrimos?  
-> <sup>39</sup> ¿O cuándo te vimos enfermo, ó en la cárcel, y vinimos á ti?  
-> <sup>40</sup> Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.  
+> <sup>34</sup> Entonces el Rey dirá á los que estarán á su derecha: Venid, benditos de mi Padre, á tomar posesion del reino celestial, que os está preparado desde el principio del mundo.  
+> <sup>35</sup> Porque yo tuve hambre, y me disteis de comer: tuve sed, y me disteis de beber: era peregrino, y me hospedasteis:  
+> <sup>36</sup> Estando desnudo, me cubristeis: enfermo, y me visitasteis: encarcelado, y vinisteis á verme y consolarme.  
+> <sup>37</sup> Á lo cual los justos le responderán, diciendo: Señor, ¿cuándo te vimos nosotros hambriento, y te dimos de comer: sediento, y te dimos de beber?  
+> <sup>38</sup> ¿Cuándo te hallamos de peregrino, y te hospedamos: desnudo, y te vestimos?  
+> <sup>39</sup> Ó ¿cuándo te vimos enfermo, ó en la cárcel, y fuimos á visitarte?  
+> <sup>40</sup> Y el Rey en respuesta les dirá: En verdad os digo, siempre que lo hicisteis con alguno de estos mis mas pequeños hermanos, conmigo lo hicisteis.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -500,11 +500,11 @@ Respuesta: Entregarla acompañado por un adulto, sin exponerse
 
 **El pasaje de esta clase**
 
-**Lucas 6:36**
+**Lucas 6,36**
 
-> <sup>36</sup> Sed pues misericordiosos, como también vuestro Padre es misericordioso.  
+> <sup>36</sup> Sed pues misericordiosos, así como tambien vuestro Padre es misericordioso.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -712,17 +712,17 @@ Respuesta: Consolar, una obra espiritual
 
 **El pasaje de esta clase**
 
-**Marcos 10:46-52**
+**Marcos 10,46-52**
 
-> <sup>46</sup> Entonces vienen á Jericó: y saliendo él de Jericó y sus discípulos y una gran compañía, Bartimeo el ciego, hijo de Timeo, estaba sentado junto al camino mendigando.  
-> <sup>47</sup> Y oyendo que era Jesús el Nazareno, comenzó á dar voces y decir: Jesús, Hijo de David, ten misericordia de mí.  
-> <sup>48</sup> Y muchos le reñían, que callase: mas él daba mayores voces: Hijo de David, ten misericordia de mí.  
-> <sup>49</sup> Entonces Jesús parándose, mandó llamarle: y llaman al ciego, diciéndole: Ten confianza: levántate, te llama.  
-> <sup>50</sup> El entonces, echando su capa, se levantó, y vino á Jesús.  
-> <sup>51</sup> Y respondiendo Jesús, le dice: ¿Qué quieres que te haga? Y el ciego le dice: Maestro, que cobre la vista.  
-> <sup>52</sup> Y Jesús le dijo: Ve, tu fe te ha salvado. Y luego cobró la vista, y seguía á Jesús en el camino.  
+> <sup>46</sup> Despues de esto llegaron á Jerichó; y al partir de Jerichó con sus discípulos, seguido de muchísima gente, Bartiméo el ciego, hijo de Timéo, estaba sentado junto al camino pidiendo limosna.  
+> <sup>47</sup> Habiendo oido pues que era Jesus Nazareno el que venia, comenzó á dar voces, diciendo: Jesus, hijo de David, ten misericordia de mí.  
+> <sup>48</sup> Y reñíanle muchos para que callara. Sin embargo él alzaba mucho mas el grito: Hijo de David, ten compasion de mí.  
+> <sup>49</sup> Parándose entonces Jesus, le mandó llamar. Y le llamaron diciéndole: Ea, buen ánimo: levántate, que te llama.  
+> <sup>50</sup> El cual, arrojando su capa, al instante se puso en pié, y vino á él.  
+> <sup>51</sup> Y Jesus le dijo: ¿Qué quieres que te haga? El ciego le respondió: Maestro mio, haz que yo vea.  
+> <sup>52</sup> Y Jesus: Anda, que tu fe te ha curado. Y de repente vió, y le iba siguiendo por el camino.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -930,15 +930,17 @@ Respuesta: Preguntarle si desea ayuda y de qué forma antes de actuar
 
 **El pasaje de esta clase**
 
-**Marcos 9:33-37**
+**Marcos 9,33-37**
 
-> <sup>33</sup> Y llegó á Capernaum; y así que estuvo en casa, les preguntó: ¿Qué disputabais entre vosotros en el camino?  
-> <sup>34</sup> Mas ellos callaron; porque los unos con los otros habían disputado en el camino quién había de ser el mayor.  
-> <sup>35</sup> Entonces sentándose, llamó á los doce, y les dice: Si alguno quiere ser el primero, será el postrero de todos, y el servidor de todos.  
-> <sup>36</sup> Y tomando un niño, púsolo en medio de ellos; y tomándole en sus brazos, les dice:  
-> <sup>37</sup> El que recibiere en mi nombre uno de los tales niños, á mí recibe; y el que á mí recibe, no recibe á mí, mas al que me envió.  
+*En esta Biblia, que sigue la numeración de la Vulgata, estos versículos son 9,32-36.*
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+> <sup>32</sup> En esto llegaron á Capharnaum. Y estando ya en casa, les preguntó: ¿De qué ibais tratando en el camino?  
+> <sup>33</sup> Mas ellos callaban, y es que habian tenido en el camino una disputa entre sí, sobre quién de ellos era el mayor de todos.  
+> <sup>34</sup> Entonces Jesus sentándose, llamó á los doce, y les dijo: Si alguno pretende ser el primero, hágase el último de todos, y el siervo de todos.  
+> <sup>35</sup> Y cogiendo á un niño le puso en medio de ellos: y despues de abrazarle, díjoles:  
+> <sup>36</sup> Cualquiera que acogiere á uno de estos niños por amor mio, á mí me acoge: y cualquiera que me acoge, no tanto me acoge á mí, como al que á mí me ha enviado.  
+
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1146,34 +1148,34 @@ Respuesta: No; es un abuso y conviene contarlo a un adulto de confianza
 
 **El pasaje de esta clase**
 
-**Mateo 7:24-27**
+**Mateo 7,24-27**
 
-> <sup>24</sup> Cualquiera, pues, que me oye estas palabras, y las hace, le compararé á un hombre prudente, que edificó su casa sobre la peña;  
-> <sup>25</sup> Y descendió lluvia, y vinieron ríos, y soplaron vientos, y combatieron aquella casa; y no cayó: porque estaba fundada sobre la peña.  
-> <sup>26</sup> Y cualquiera que me oye estas palabras, y no las hace, le compararé á un hombre insensato, que edificó su casa sobre la arena;  
-> <sup>27</sup> Y descendió lluvia, y vinieron ríos, y soplaron vientos, é hicieron ímpetu en aquella casa; y cayó, y fué grande su ruina.  
+> <sup>24</sup> Por tanto, cualquiera que escucha estas mis instrucciones, y las practica, será semejante á un hombre cuerdo que fundó su casa sobre piedra,  
+> <sup>25</sup> Y cayeron las lluvias, y los rios salieron de madre, y soplaron los vientos, y dieron con ímpetu contra la tal casa, mas no fué destruida: porque estaba fundada sobre piedra.  
+> <sup>26</sup> Pero cualquiera que oye estas instrucciones que doy, y no las pone por obra, será semejante á un hombre loco que fabricó su casa sobre arena:  
+> <sup>27</sup> Y cayeron las lluvias, y los rios salieron de madre, y soplaron los vientos, y dieron con ímpetu contra aquella casa, la cual se desplomó, y su ruina fué grande.  
 
-**Mateo 25:34-40**
+**Mateo 25,34-40**
 
-> <sup>34</sup> Entonces el Rey dirá á los que estarán á su derecha: Venid, benditos de mi Padre, heredad el reino preparado para vosotros desde la fundación del mundo:  
-> <sup>35</sup> Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;  
-> <sup>36</sup> Desnudo, y me cubristeis; enfermo, y me visitasteis; estuve en la cárcel, y vinisteis á mí.  
-> <sup>37</sup> Entonces los justos le responderán, diciendo: Señor, ¿cuándo te vimos hambriento, y te sustentamos? ¿ó sediento, y te dimos de beber?  
-> <sup>38</sup> ¿Y cuándo te vimos huésped, y te recogimos? ¿ó desnudo, y te cubrimos?  
-> <sup>39</sup> ¿O cuándo te vimos enfermo, ó en la cárcel, y vinimos á ti?  
-> <sup>40</sup> Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.  
+> <sup>34</sup> Entonces el Rey dirá á los que estarán á su derecha: Venid, benditos de mi Padre, á tomar posesion del reino celestial, que os está preparado desde el principio del mundo.  
+> <sup>35</sup> Porque yo tuve hambre, y me disteis de comer: tuve sed, y me disteis de beber: era peregrino, y me hospedasteis:  
+> <sup>36</sup> Estando desnudo, me cubristeis: enfermo, y me visitasteis: encarcelado, y vinisteis á verme y consolarme.  
+> <sup>37</sup> Á lo cual los justos le responderán, diciendo: Señor, ¿cuándo te vimos nosotros hambriento, y te dimos de comer: sediento, y te dimos de beber?  
+> <sup>38</sup> ¿Cuándo te hallamos de peregrino, y te hospedamos: desnudo, y te vestimos?  
+> <sup>39</sup> Ó ¿cuándo te vimos enfermo, ó en la cárcel, y fuimos á visitarte?  
+> <sup>40</sup> Y el Rey en respuesta les dirá: En verdad os digo, siempre que lo hicisteis con alguno de estos mis mas pequeños hermanos, conmigo lo hicisteis.  
 
-**Marcos 10:46-52**
+**Marcos 10,46-52**
 
-> <sup>46</sup> Entonces vienen á Jericó: y saliendo él de Jericó y sus discípulos y una gran compañía, Bartimeo el ciego, hijo de Timeo, estaba sentado junto al camino mendigando.  
-> <sup>47</sup> Y oyendo que era Jesús el Nazareno, comenzó á dar voces y decir: Jesús, Hijo de David, ten misericordia de mí.  
-> <sup>48</sup> Y muchos le reñían, que callase: mas él daba mayores voces: Hijo de David, ten misericordia de mí.  
-> <sup>49</sup> Entonces Jesús parándose, mandó llamarle: y llaman al ciego, diciéndole: Ten confianza: levántate, te llama.  
-> <sup>50</sup> El entonces, echando su capa, se levantó, y vino á Jesús.  
-> <sup>51</sup> Y respondiendo Jesús, le dice: ¿Qué quieres que te haga? Y el ciego le dice: Maestro, que cobre la vista.  
-> <sup>52</sup> Y Jesús le dijo: Ve, tu fe te ha salvado. Y luego cobró la vista, y seguía á Jesús en el camino.  
+> <sup>46</sup> Despues de esto llegaron á Jerichó; y al partir de Jerichó con sus discípulos, seguido de muchísima gente, Bartiméo el ciego, hijo de Timéo, estaba sentado junto al camino pidiendo limosna.  
+> <sup>47</sup> Habiendo oido pues que era Jesus Nazareno el que venia, comenzó á dar voces, diciendo: Jesus, hijo de David, ten misericordia de mí.  
+> <sup>48</sup> Y reñíanle muchos para que callara. Sin embargo él alzaba mucho mas el grito: Hijo de David, ten compasion de mí.  
+> <sup>49</sup> Parándose entonces Jesus, le mandó llamar. Y le llamaron diciéndole: Ea, buen ánimo: levántate, que te llama.  
+> <sup>50</sup> El cual, arrojando su capa, al instante se puso en pié, y vino á él.  
+> <sup>51</sup> Y Jesus le dijo: ¿Qué quieres que te haga? El ciego le respondió: Maestro mio, haz que yo vea.  
+> <sup>52</sup> Y Jesus: Anda, que tu fe te ha curado. Y de repente vió, y le iba siguiendo por el camino.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

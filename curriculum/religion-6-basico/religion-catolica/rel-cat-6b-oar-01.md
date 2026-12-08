@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -68,19 +68,20 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **Salmo 8**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*Se muestra el salmo completo.*
 
-> <sup>1</sup> Al Músico principal: sobre Gittith: Salmo de David. OH Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra, que has puesto tu gloria sobre los cielos!  
-> <sup>2</sup> De la boca de los chiquitos y de los que maman, fundaste la fortaleza, á causa de tus enemigos, para hacer cesar al enemigo, y al que se venga.  
-> <sup>3</sup> Cuando veo tus cielos, obra de tus dedos, la luna y las estrellas que tú formaste:  
-> <sup>4</sup> Digo: ¿Qué es el hombre, para que tengas de él memoria, y el hijo del hombre, que lo visites?  
-> <sup>5</sup> Pues le has hecho poco menor que los ángeles, y coronástelo de gloria y de lustre.  
-> <sup>6</sup> Hicístelo enseñorear de las obras de tus manos; todo lo pusiste debajo de sus pies:  
-> <sup>7</sup> Ovejas, y bueyes, todo ello; y asimismo las bestias del campo;  
-> <sup>8</sup> Las aves de los cielos, y los peces de la mar; todo cuanto pasa por los senderos de la mar.  
-> <sup>9</sup> Oh Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra!  
+> <sup>1</sup> Al fin: para los lagares: Salmo de David.  
+> <sup>2</sup> Oh Señor, Soberano dueño nuestro, ¡cuán admirable es tu santo Nombre en toda la redondez de la tierra!—Porque tu majestad se ve ensalzada sobre los cielos.  
+> <sup>3</sup> De la boca de los niños, y de los que están aun pendientes del pecho de sus madres, hiciste tú salir perfecta alabanza, por razon de tus enemigos, para destruir al enemigo y al vengativo.  
+> <sup>4</sup> Yo contemplo tus cielos, obra de tus dedos, la luna y las estrellas que tú criaste, y exclamo:  
+> <sup>5</sup> ¿Qué es el hombre, para que tú te acuerdes de él? ¿O qué es el hijo del hombre, para que vengas á visitarle?  
+> <sup>6</sup> Hicístele un poco inferior á los ángeles, coronástele de gloria y de honor,  
+> <sup>7</sup> Y le has dado el mando sobre las obras de tus manos.  
+> <sup>8</sup> Todas ellas las pusiste á sus piés: todas las ovejas y bueyes, y aun las bestias del campo:  
+> <sup>9</sup> Las aves del cielo, y los peces del mar que hienden sus ondas.  
+> <sup>10</sup> Oh Señor, Soberano dueño nuestro, ¡y cuán admirable es tu Nombre en toda la redondez de la tierra!  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -288,20 +289,20 @@ Respuesta: Llevando su basura y avisando a un adulto sobre lo dañado
 
 **El pasaje de esta clase**
 
-**Levítico 25:2-7**
+**Levítico 25,2-7**
 
-> <sup>2</sup> Habla á los hijos de Israel, y diles: Cuando hubiereis entrado en la tierra que yo os doy, la tierra hará sábado á Jehová.  
-> <sup>3</sup> Seis años sembrarás tu tierra, y seis años podarás tu viña, y cogerás sus frutos;  
-> <sup>4</sup> Y el séptimo año la tierra tendrá sábado de holganza, sábado á Jehová: no sembrarás tu tierra, ni podarás tu viña.  
-> <sup>5</sup> Lo que de suyo se naciere en tu tierra segada, no lo segarás; y las uvas de tu viñedo no vendimiarás: año de holganza será á la tierra.  
-> <sup>6</sup> Mas el sábado de la tierra os será para comer á ti, y á tu siervo, y á tu sierva, y á tu criado, y á tu extranjero que morare contigo:  
-> <sup>7</sup> Y á tu animal, y á la bestia que hubiere en tu tierra, será todo el fruto de ella para comer.  
+> <sup>2</sup> Habla á los hijos de Israél, y díles: Entrado que hayais en la tierra que yo os daré, dejadla descansar un año de siete en siete, á honra del Señor.  
+> <sup>3</sup> Seis años sembrarás tu campo, y seis años podarás tu viña, y cogerás sus frutos.  
+> <sup>4</sup> Pero el año séptimo será para la tierra sábado en honor del descanso del Señor; ni sembrarás el campo, ni podarás la viña.  
+> <sup>5</sup> No has de segar aquello que de suyo produjere la tierra: ni has de recoger de los sarmientos las uvas de que ofrecias tus primicias, como quien vendimia: porque es año de huelga para la tierra:  
+> <sup>6</sup> Sino que las comereis tú y tu esclavo, tu esclava y tu jornalero, y los extranjeros que moran contigo:  
+> <sup>7</sup> Y todo lo que produzca la tierra, servirá tambien para pasto de tus bestias y ganados.  
 
-**Levítico 25:23**
+**Levítico 25,23**
 
-> <sup>23</sup> Y la tierra no se venderá rematadamente, porque la tierra mía es; que vosotros peregrinos y extranjeros sois para conmigo.  
+> <sup>23</sup> La tierra asimismo no se venderá para siempre: por cuanto es mia, y vosotros sois advenedizos, y colonos mios.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -506,6 +507,18 @@ Respuesta: Se pasa de trabajar la tierra a dejarla descansar
 | Cierre | 10 min | Ticket: dice con sus palabras qué significa una de las palabras trabajadas en «Magisterio, encíclica y casa común». |
 
 **Materiales y preparación:** Cuaderno, lápices de colores y tarjetas dibujadas sobre «Magisterio, encíclica y casa común»; el docente narra Sabiduría 11,24-26 con palabras sencillas. No requiere internet ni materiales comprados.
+
+**El pasaje de esta clase**
+
+**Sabiduría 11,24-26**
+
+*En esta Biblia, que sigue la numeración de la Vulgata, estos versículos son 11,25-27.*
+
+> <sup>25</sup> Porque tú amas todo cuanto tiene sér, y nada aborreces de todo lo que has hecho; que si alguna cosa aborrecieras, nunca la hubieras ordenado ni hecho.  
+> <sup>26</sup> ¿Y cómo pudiera durar alguna cosa, si tú no quisieses? ¿ni cómo conservarse nada sin órden tuya?  
+> <sup>27</sup> Pero tú eres indulgente para con todos; porque tuyas son todas las cosas, oh Señor, amador de las almas.  
+
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -713,19 +726,19 @@ Respuesta: No; la encíclica es una de las formas en que se expresa el magisteri
 
 **El pasaje de esta clase**
 
-**Juan 6:5-13**
+**Juan 6,5-13**
 
-> <sup>5</sup> Y como alzó Jesús los ojos, y vió que había venido á él grande multitud, dice á Felipe: ¿De dónde compraremos pan para que coman éstos?  
-> <sup>6</sup> Mas esto decía para probarle; porque él sabía lo que había de hacer.  
-> <sup>7</sup> Respondióle Felipe: Doscientos denarios de pan no les bastarán, para que cada uno de ellos tome un poco.  
-> <sup>8</sup> Dícele uno de sus discípulos, Andrés, hermano de Simón Pedro:  
-> <sup>9</sup> Un muchacho está aquí que tiene cinco panes de cebada y dos pececillos; ¿mas qué es esto entre tantos?  
-> <sup>10</sup> Entonces Jesús dijo: Haced recostar la gente. Y había mucha hierba en aquel lugar: y recostáronse como número de cinco mil varones.  
-> <sup>11</sup> Y tomó Jesús aquellos panes, y habiendo dado gracias, repartió á los discípulos, y los discípulos á los que estaban recostados: asimismo de los peces, cuanto querían.  
-> <sup>12</sup> Y como fueron saciados, dijo á sus discípulos: Recoged los pedazos que han quedado, porque no se pierda nada.  
-> <sup>13</sup> Cogieron pues, é hinchieron doce cestas de pedazos de los cinco panes de cebada, que sobraron á los que habían comido.  
+> <sup>5</sup> Habiendo pues Jesus levantado los ojos, y viendo venir hácia sí un grandísimo gentío, dijo á Phelipe: ¿Dónde compraremos panes para dar de comer á toda esa gente?  
+> <sup>6</sup> Mas esto lo decia para probarle: pues bien sabia él mismo lo que habia de hacer.  
+> <sup>7</sup> Respondióle Phelipe: Doscientos denarios de pan no bastan para que cada uno de ellos tome un bocado.  
+> <sup>8</sup> Dícele uno de sus discípulos, Andrés hermano de Simon Pedro:  
+> <sup>9</sup> Aquí está un muchacho, que tiene cinco panes de cebada, y dos peces: mas ¿qué es esto para tanta gente?  
+> <sup>10</sup> Pero Jesus dijo: Haced sentar á esas gentes. El sitio estaba cubierto de yerba. Sentáronse pues al pié de cinco mil hombres.  
+> <sup>11</sup> Jesus entonces tomó los panes: y despues de haber dado gracias á su eterno Padre, repartiólos por medio de sus discípulos entre los que estaban sentados: y lo mismo hizo con los peces, dando á todos cuanto querian.  
+> <sup>12</sup> Despues que quedaron saciados, dijo á sus discípulos: Recoged los pedazos que han sobrado, para que no se pierdan.  
+> <sup>13</sup> Hiciéronlo así, y llenaron doce cestos de los pedazos que habian sobrado de los cinco panes de cebada, despues que todos hubieron comido.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -933,12 +946,12 @@ Respuesta: No; separar plásticos es una aplicación actual y no está en el rel
 
 **El pasaje de esta clase**
 
-**Filipenses 2:3-4**
+**Filipenses 2,3-4**
 
-> <sup>3</sup> Nada hagáis por contienda ó por vanagloria; antes bien en humildad, estimándoos inferiores los unos á los otros:  
-> <sup>4</sup> No mirando cada uno á lo suyo propio, sino cada cual también á lo de los otros.  
+> <sup>3</sup> No haciendo nada por tema, ni por vanagloria: sino que cada uno por humildad mire como superiores á los otros,  
+> <sup>4</sup> Atendiendo cada cual no solamente al bien de sí mismo, sino á lo que redunda en bien del prójimo.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1148,40 +1161,41 @@ Respuesta: Comprueba que entendió el interés de Nadia antes de buscar un acuer
 
 **Salmo 8**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*Se muestra el salmo completo.*
 
-> <sup>1</sup> Al Músico principal: sobre Gittith: Salmo de David. OH Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra, que has puesto tu gloria sobre los cielos!  
-> <sup>2</sup> De la boca de los chiquitos y de los que maman, fundaste la fortaleza, á causa de tus enemigos, para hacer cesar al enemigo, y al que se venga.  
-> <sup>3</sup> Cuando veo tus cielos, obra de tus dedos, la luna y las estrellas que tú formaste:  
-> <sup>4</sup> Digo: ¿Qué es el hombre, para que tengas de él memoria, y el hijo del hombre, que lo visites?  
-> <sup>5</sup> Pues le has hecho poco menor que los ángeles, y coronástelo de gloria y de lustre.  
-> <sup>6</sup> Hicístelo enseñorear de las obras de tus manos; todo lo pusiste debajo de sus pies:  
-> <sup>7</sup> Ovejas, y bueyes, todo ello; y asimismo las bestias del campo;  
-> <sup>8</sup> Las aves de los cielos, y los peces de la mar; todo cuanto pasa por los senderos de la mar.  
-> <sup>9</sup> Oh Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra!  
+> <sup>1</sup> Al fin: para los lagares: Salmo de David.  
+> <sup>2</sup> Oh Señor, Soberano dueño nuestro, ¡cuán admirable es tu santo Nombre en toda la redondez de la tierra!—Porque tu majestad se ve ensalzada sobre los cielos.  
+> <sup>3</sup> De la boca de los niños, y de los que están aun pendientes del pecho de sus madres, hiciste tú salir perfecta alabanza, por razon de tus enemigos, para destruir al enemigo y al vengativo.  
+> <sup>4</sup> Yo contemplo tus cielos, obra de tus dedos, la luna y las estrellas que tú criaste, y exclamo:  
+> <sup>5</sup> ¿Qué es el hombre, para que tú te acuerdes de él? ¿O qué es el hijo del hombre, para que vengas á visitarle?  
+> <sup>6</sup> Hicístele un poco inferior á los ángeles, coronástele de gloria y de honor,  
+> <sup>7</sup> Y le has dado el mando sobre las obras de tus manos.  
+> <sup>8</sup> Todas ellas las pusiste á sus piés: todas las ovejas y bueyes, y aun las bestias del campo:  
+> <sup>9</sup> Las aves del cielo, y los peces del mar que hienden sus ondas.  
+> <sup>10</sup> Oh Señor, Soberano dueño nuestro, ¡y cuán admirable es tu Nombre en toda la redondez de la tierra!  
 
-**Levítico 25:2-7**
+**Levítico 25,2-7**
 
-> <sup>2</sup> Habla á los hijos de Israel, y diles: Cuando hubiereis entrado en la tierra que yo os doy, la tierra hará sábado á Jehová.  
-> <sup>3</sup> Seis años sembrarás tu tierra, y seis años podarás tu viña, y cogerás sus frutos;  
-> <sup>4</sup> Y el séptimo año la tierra tendrá sábado de holganza, sábado á Jehová: no sembrarás tu tierra, ni podarás tu viña.  
-> <sup>5</sup> Lo que de suyo se naciere en tu tierra segada, no lo segarás; y las uvas de tu viñedo no vendimiarás: año de holganza será á la tierra.  
-> <sup>6</sup> Mas el sábado de la tierra os será para comer á ti, y á tu siervo, y á tu sierva, y á tu criado, y á tu extranjero que morare contigo:  
-> <sup>7</sup> Y á tu animal, y á la bestia que hubiere en tu tierra, será todo el fruto de ella para comer.  
+> <sup>2</sup> Habla á los hijos de Israél, y díles: Entrado que hayais en la tierra que yo os daré, dejadla descansar un año de siete en siete, á honra del Señor.  
+> <sup>3</sup> Seis años sembrarás tu campo, y seis años podarás tu viña, y cogerás sus frutos.  
+> <sup>4</sup> Pero el año séptimo será para la tierra sábado en honor del descanso del Señor; ni sembrarás el campo, ni podarás la viña.  
+> <sup>5</sup> No has de segar aquello que de suyo produjere la tierra: ni has de recoger de los sarmientos las uvas de que ofrecias tus primicias, como quien vendimia: porque es año de huelga para la tierra:  
+> <sup>6</sup> Sino que las comereis tú y tu esclavo, tu esclava y tu jornalero, y los extranjeros que moran contigo:  
+> <sup>7</sup> Y todo lo que produzca la tierra, servirá tambien para pasto de tus bestias y ganados.  
 
-**Juan 6:5-13**
+**Juan 6,5-13**
 
-> <sup>5</sup> Y como alzó Jesús los ojos, y vió que había venido á él grande multitud, dice á Felipe: ¿De dónde compraremos pan para que coman éstos?  
-> <sup>6</sup> Mas esto decía para probarle; porque él sabía lo que había de hacer.  
-> <sup>7</sup> Respondióle Felipe: Doscientos denarios de pan no les bastarán, para que cada uno de ellos tome un poco.  
-> <sup>8</sup> Dícele uno de sus discípulos, Andrés, hermano de Simón Pedro:  
-> <sup>9</sup> Un muchacho está aquí que tiene cinco panes de cebada y dos pececillos; ¿mas qué es esto entre tantos?  
-> <sup>10</sup> Entonces Jesús dijo: Haced recostar la gente. Y había mucha hierba en aquel lugar: y recostáronse como número de cinco mil varones.  
-> <sup>11</sup> Y tomó Jesús aquellos panes, y habiendo dado gracias, repartió á los discípulos, y los discípulos á los que estaban recostados: asimismo de los peces, cuanto querían.  
-> <sup>12</sup> Y como fueron saciados, dijo á sus discípulos: Recoged los pedazos que han quedado, porque no se pierda nada.  
-> <sup>13</sup> Cogieron pues, é hinchieron doce cestas de pedazos de los cinco panes de cebada, que sobraron á los que habían comido.  
+> <sup>5</sup> Habiendo pues Jesus levantado los ojos, y viendo venir hácia sí un grandísimo gentío, dijo á Phelipe: ¿Dónde compraremos panes para dar de comer á toda esa gente?  
+> <sup>6</sup> Mas esto lo decia para probarle: pues bien sabia él mismo lo que habia de hacer.  
+> <sup>7</sup> Respondióle Phelipe: Doscientos denarios de pan no bastan para que cada uno de ellos tome un bocado.  
+> <sup>8</sup> Dícele uno de sus discípulos, Andrés hermano de Simon Pedro:  
+> <sup>9</sup> Aquí está un muchacho, que tiene cinco panes de cebada, y dos peces: mas ¿qué es esto para tanta gente?  
+> <sup>10</sup> Pero Jesus dijo: Haced sentar á esas gentes. El sitio estaba cubierto de yerba. Sentáronse pues al pié de cinco mil hombres.  
+> <sup>11</sup> Jesus entonces tomó los panes: y despues de haber dado gracias á su eterno Padre, repartiólos por medio de sus discípulos entre los que estaban sentados: y lo mismo hizo con los peces, dando á todos cuanto querian.  
+> <sup>12</sup> Despues que quedaron saciados, dijo á sus discípulos: Recoged los pedazos que han sobrado, para que no se pierdan.  
+> <sup>13</sup> Hiciéronlo así, y llenaron doce cestos de los pedazos que habian sobrado de los cinco panes de cebada, despues que todos hubieron comido.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

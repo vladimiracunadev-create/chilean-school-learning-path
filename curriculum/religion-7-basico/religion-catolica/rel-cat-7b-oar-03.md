@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,11 +66,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Lucas 2:52**
+**Lucas 2,52**
 
-> <sup>52</sup> Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres.  
+> <sup>52</sup> Jesus entre tanto crecia en sabiduría, en edad, y en gracia delante de Dios y de los hombres.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,16 +278,16 @@ Respuesta: No: el versículo habla de crecimiento, pero no entrega esa lista
 
 **El pasaje de esta clase**
 
-**Génesis 1:27.31**
+**Génesis 1,27.31**
 
-> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
-> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+> <sup>27</sup> Crió pues Dios al hombre á imágen suya: á imágen de Dios le crió: criólos varon y hembra.  
+> <sup>31</sup> Y vió Dios todas las cosas que habia hecho: y eran en gran manera buenas. Con lo que de la tarde y de la mañana, se formó el dia sexto.  
 
-**Génesis 2:7**
+**Génesis 2,7**
 
-> <sup>7</sup> Formó, pues, Jehová Dios al hombre del polvo de la tierra, y alentó en su nariz soplo de vida; y fué el hombre en alma viviente.  
+> <sup>7</sup> Formó pues el Señor Dios al hombre del lodo de la tierra, é inspiróle en el rostro un soplo ó espíritu de vida, y quedó hecho el hombre viviente con alma racional.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -497,38 +497,38 @@ Respuesta: Las lee como señal de una persona corporal y espiritual a la vez
 
 **Salmo 139**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 138. Se muestra el salmo completo.*
 
-> <sup>1</sup> Al Músico principal: Salmo de David. OH Jehová, tú me has examinado y conocido.  
-> <sup>2</sup> Tú has conocido mi sentarme y mi levantarme, has entendido desde lejos mis pensamientos.  
-> <sup>3</sup> Mi senda y mi acostarme has rodeado, y estás impuesto en todos mis caminos.  
-> <sup>4</sup> Pues aun no está la palabra en mi lengua, y he aquí, oh Jehová, tú la sabes toda.  
-> <sup>5</sup> Detrás y delante me guarneciste, y sobre mí pusiste tu mano.  
-> <sup>6</sup> Más maravillosa es la ciencia que mi capacidad; alta es, no puedo comprenderla.  
-> <sup>7</sup> ¿Adónde me iré de tu espíritu? ¿y adónde huiré de tu presencia?  
-> <sup>8</sup> Si subiere á los cielos, allí estás tú: y si en abismo hiciere mi estrado, he aquí allí tú estás.  
-> <sup>9</sup> Si tomare las alas del alba, y habitare en el extremo de la mar,  
-> <sup>10</sup> Aun allí me guiará tu mano, y me asirá tu diestra.  
-> <sup>11</sup> Si dijere: Ciertamente las tinieblas me encubrirán; aun la noche resplandecerá tocante á mí.  
-> <sup>12</sup> Aun las tinieblas no encubren de ti, y la noche resplandece como el día: lo mismo te son las tinieblas que la luz.  
-> <sup>13</sup> Porque tú poseiste mis riñones; cubrísteme en el vientre de mi madre.  
-> <sup>14</sup> Te alabaré; porque formidables, maravillosas son tus obras: estoy maravillado, y mi alma lo conoce mucho.  
-> <sup>15</sup> No fué encubierto de ti mi cuerpo, bien que en oculto fuí formado, y compaginado en lo más bajo de la tierra.  
-> <sup>16</sup> Mi embrión vieron tus ojos, y en tu libro estaban escritas todas aquellas cosas que fueron luego formadas, sin faltar una de ellas.  
-> <sup>17</sup> Así que ¡cuán preciosos me son, oh Dios, tus pensamientos! ¡cuán multiplicadas son sus cuentas!  
-> <sup>18</sup> Si los cuento, multiplícanse más que la arena: despierto, y aun estoy contigo.  
-> <sup>19</sup> De cierto, oh Dios, matarás al impío; apartaos pues de mí, hombres sanguinarios.  
-> <sup>20</sup> Porque blasfemias dicen ellos contra ti: tus enemigos toman en vano tu nombre.  
-> <sup>21</sup> ¿No tengo en odio, oh Jehová, á los que te aborrecen, y me conmuevo contra tus enemigos?  
-> <sup>22</sup> Aborrézcolos con perfecto odio; téngolos por enemigos.  
-> <sup>23</sup> Examíname, oh Dios, y conoce mi corazón: pruébame y reconoce mis pensamientos:  
-> <sup>24</sup> Y ve si hay en mí camino de perversidad, y guíame en el camino eterno.  
+> <sup>1</sup> Para el fin: Salmo de David. Oh Señor, tú has hecho prueba de mí, y me tienes bien conocido.  
+> <sup>2</sup> Tú sabes cuánto hago, ora esté quieto, ora andando.  
+> <sup>3</sup> De lejos penetras mis pensamientos: averiguaste mis pasos y mis medidas,  
+> <sup>4</sup> Tú previste todas las acciones de mi vida; todo lo sabes, aunque mi lengua no pronuncie palabra.  
+> <sup>5</sup> Todo lo conoces, Señor, lo pasado y lo venidero: tú me formaste, y pusiste sobre mí tu mano bienhechora.  
+> <sup>6</sup> Admirable se ha mostrado tu sabiduría en mi creacion: se ha remontado tanto, que es superior á mi alcance.  
+> <sup>7</sup> ¿Á donde iré yo que me aleje de tu espíritu? ¿Y á dónde huiré que me aparte de tu presencia?  
+> <sup>8</sup> Si subo al cielo, allí estás tú; si bajo al abismo, allí te encuentro.  
+> <sup>9</sup> Si al rayar el alba me pusiere alas, y fuere á posar en el último extremo del mar;  
+> <sup>10</sup> Allá igualmente me conducirá tu mano, y me hallaré bajo del poder de tu diestra.  
+> <sup>11</sup> Tal vez, dije yo, las tinieblas me podrán ocultar: mas la noche se convertirá en claridad para descubrirme en medio de mis placeres.  
+> <sup>12</sup> Porque las tinieblas no son oscuras para tí, y la noche es clara como el dia: oscuridad y claridad son para tí una misma cosa  
+> <sup>13</sup> Tú eres dueño de mis afectos: desde el vientre de mi madre me has tomado por tu cuenta.  
+> <sup>14</sup> Alabarte he, Señor, á vista de tu estupenda grandeza: maravillosas son todas tus obras, de cuyo conocimiento está penetrada toda mi alma.  
+> <sup>15</sup> No te son desconocidos mis huesos formados ocultamente, ni la sustancia mia formada en las entrañas de la tierra.  
+> <sup>16</sup> Todavía era yo un embrion informe, y ya me distinguian tus ojos: todos los mortales están escritos en tu libro: irán y vendrán dias; y ninguno dejará de ser escrito.  
+> <sup>17</sup> Mas yo veo, Dios mio, que tú has honrado sobremanera á tus amigos: su imperio ha llegado á ser sumamente poderoso.  
+> <sup>18</sup> Póngome á contarlos, y veo que son mas que las arenas del mar: me levanto, y me hallo todavía contigo.  
+> <sup>19</sup> ¿No acabarás, oh Dios, con los pecadores? Oh hombres sanguinarios, retiraos de mí:  
+> <sup>20</sup> Vosotros que andais diciendo en vuestro corazon: En vano se hará dueño Israél de tus ciudades.  
+> <sup>21</sup> ¿No es así, Señor, que yo he aborrecido á los que te aborrecian? ¿Y no me consumia interiormente, por causa de tus enemigos?  
+> <sup>22</sup> Odiábalos con ódio extremado, y los miré como á enemigos mios.  
+> <sup>23</sup> Pruébame, oh Dios mio, y sondea mi corazon: examíname y reconoce mis pasos;  
+> <sup>24</sup> Mira si hay en mí algun proceder vicioso, y condúceme por el camino de la eternidad.  
 
-**Génesis 1:27**
+**Génesis 1,27**
 
-> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>27</sup> Crió pues Dios al hombre á imágen suya: á imágen de Dios le crió: criólos varon y hembra.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -736,11 +736,11 @@ Respuesta: Vale lo mismo, porque toda persona tiene dignidad
 
 **El pasaje de esta clase**
 
-**Mateo 7:12**
+**Mateo 7,12**
 
-> <sup>12</sup> Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.  
+> <sup>12</sup> Y así haced vosotros con los demás hombres todo lo que deseais que hagan ellos con vosotros. Porque esta es la suma de la Ley, y de los Profetas.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -948,15 +948,15 @@ Respuesta: Contarlo a un adulto de confianza hasta recibir ayuda
 
 **El pasaje de esta clase**
 
-**Efesios 4:29**
+**Efesios 4,29**
 
-> <sup>29</sup> Ninguna palabra torpe salga de vuestra boca, sino la que sea buena para edificación, para que dé gracia á los oyentes.  
+> <sup>29</sup> De vuestra boca no salga ningun discurso malo: sino los que sean buenos para edificacion de la fe que den gracia ó inspiren piedad á los oyentes.  
 
-**Romanos 12:10**
+**Romanos 12,10**
 
-> <sup>10</sup> Amándoos los unos á los otros con caridad fraternal; previniéndoos con honra los unos á los otros;  
+> <sup>10</sup> Amándoos recíprocamente con ternura y caridad fraternal: Procurando anticiparos unos á otros en las señales de honor y de deferencia:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1164,15 +1164,15 @@ Respuesta: Aceptando que pase, sin insistir ni comentar
 
 **El pasaje de esta clase**
 
-**Génesis 1:27**
+**Génesis 1,27**
 
-> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
+> <sup>27</sup> Crió pues Dios al hombre á imágen suya: á imágen de Dios le crió: criólos varon y hembra.  
 
-**Juan 13:34**
+**Juan 13,34**
 
-> <sup>34</sup> Un mandamiento nuevo os doy: Que os améis unos á otros: como os he amado, que también os améis los unos á los otros.  
+> <sup>34</sup> Entre tanto un nuevo mandamiento os doy, y es: Que os ameis unos á otros: y que del modo que yo os he amado á vosotros, así tambien os ameis recíprocamente.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

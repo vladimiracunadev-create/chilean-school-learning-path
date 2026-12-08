@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -69,13 +69,13 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **Salmo 133**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 132. Se muestra el salmo completo.*
 
-> <sup>1</sup> Cántico gradual: de David. ¡MIRAD cuán bueno y cuán delicioso es habitar los hermanos igualmente en uno!  
-> <sup>2</sup> Es como el buen óleo sobre la cabeza, el cual desciende sobre la barba, la barba de Aarón, y que baja hasta el borde de sus vestiduras;  
-> <sup>3</sup> Como el rocío de Hermón, que desciende sobre los montes de Sión: porque allí envía Jehová bendición, y vida eterna.  
+> <sup>1</sup> Cántico gradual de David. ¡Oh cuán buena y cuán dulce cosa es el vivir los hermanos en mútua union!  
+> <sup>2</sup> Es como el oloroso perfume, que derramado en la cabeza, va destilando por la respetable barba de Aaron,—y desciende hasta la orla de su vestidura:  
+> <sup>3</sup> Como el rocío que cae sobre el monte Hermon, como el que desciende sobre el monte Sion.—Pues allí donde reina la concordia, derrama el Señor sus bendiciones y vida sempiterna.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -282,22 +282,22 @@ Respuesta: Aprendió a esperar su turno para cantar
 
 **El pasaje de esta clase**
 
-**Lucas 2:41-52**
+**Lucas 2,41-52**
 
-> <sup>41</sup> E iban sus padres todos los años á Jerusalem en la fiesta de la Pascua.  
-> <sup>42</sup> Y cuando fué de doce años, subieron ellos á Jerusalem conforme á la costumbre del día de la fiesta.  
-> <sup>43</sup> Y acabados los días, volviendo ellos, se quedó el niño Jesús en Jerusalem, sin saberlo José y su madre.  
-> <sup>44</sup> Y pensando que estaba en la compañía, anduvieron camino de un día; y le buscaban entre los parientes y entre los conocidos:  
-> <sup>45</sup> Mas como no le hallasen, volvieron á Jerusalem buscándole.  
-> <sup>46</sup> Y aconteció, que tres días después le hallaron en el templo, sentado en medio de los doctores, oyéndoles y preguntándoles.  
-> <sup>47</sup> Y todos los que le oían, se pasmaban de su entendimiento y de sus respuestas.  
-> <sup>48</sup> Y cuando le vieron, se maravillaron; y díjole su madre: Hijo, ¿por qué nos has hecho así? He aquí, tu padre y yo te hemos buscado con dolor.  
-> <sup>49</sup> Entonces él les dice: ¿Qué hay? ¿por qué me buscabais? ¿No sabíais que en los negocios de mi Padre me conviene estar?  
-> <sup>50</sup> Mas ellos no entendieron las palabras que les habló.  
-> <sup>51</sup> Y descendió con ellos, y vino á Nazaret, y estaba sujeto á ellos. Y su madre guardaba todas estas cosas en su corazón.  
-> <sup>52</sup> Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres.  
+> <sup>41</sup> Iban sus padres todos los años á Jerusalem por la fiesta solemne de la Pascua.  
+> <sup>42</sup> Y siendo el niño ya de doce años cumplidos, habiendo subido á Jerusalem segun solian en aquella solemnidad,  
+> <sup>43</sup> Acabados aquellos dias, cuando ya se volvian, se quedó el niño Jesus en Jerusalem, sin que sus padres lo advirtiesen.  
+> <sup>44</sup> Antes bien persuadidos de que venia con alguno de los de su comitiva, anduvieron la jornada entera buscándole entre los parientes, y conocidos.  
+> <sup>45</sup> Mas como no le hallasen, retornaron á Jerusalem, en busca suya.  
+> <sup>46</sup> Y al cabo de tres dias de haberle perdido, le hallaron en el templo, sentado en medio de los doctores, que ora los escuchaba, ora les preguntaba.  
+> <sup>47</sup> Y cuantos le oian quedaban pasmados de su sabiduría, y de sus respuestas.  
+> <sup>48</sup> Al verle pues sus padres, quedaron maravillados. Y su madre le dijo: Hijo, ¿por qué te has portado así con nosotros? Mira como tu padre y yo llenos de afliccion te hemos andado buscando.  
+> <sup>49</sup> Y él les respondió: ¿Cómo es que me buscabais? ¿No sabiais que yo debo emplearme en las cosas que miran al servicio de mi Padre?  
+> <sup>50</sup> Mas ellos por entonces no comprendieron el sentido de la respuesta.  
+> <sup>51</sup> En seguida se fué con ellos, y vino á Nazareth: y les estaba sujeto. Y su madre conservaba todas estas cosas en su corazon.  
+> <sup>52</sup> Jesus entre tanto crecia en sabiduría, en edad, y en gracia delante de Dios y de los hombres.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -504,14 +504,14 @@ Respuesta: En sabiduría, estatura y gracia
 
 **El pasaje de esta clase**
 
-**Colosenses 3:12-15**
+**Colosenses 3,12-15**
 
-> <sup>12</sup> Vestíos pues, como escogidos de Dios, santos y amados, de entrañas de misericordia, de benignidad, de humildad, de mansedumbre, de tolerancia;  
-> <sup>13</sup> Sufriéndoos los unos á los otros, y perdonándoos los unos á los otros si alguno tuviere queja del otro: de la manera que Cristo os perdonó, así también hacedlo vosotros.  
-> <sup>14</sup> Y sobre todas estas cosas vestíos de caridad, la cual es el vínculo de la perfección.  
-> <sup>15</sup> Y la paz de Dios gobierne en vuestros corazones, á la cual asimismo sois llamados en un cuerpo; y sed agradecidos.  
+> <sup>12</sup> Revestíos pues como escogidos que sois de Dios, santos, y amados, revestíos de entrañas de compasion, de benignidad, de humildad, de modestia, de paciencia:  
+> <sup>13</sup> Sufriéndoos los unos á los otros, y perdonándoos mútuamente, si alguno tiene queja contra otro: así como el Señor os ha perdonado, así lo habeis de hacer tambien vosotros.  
+> <sup>14</sup> Pero sobre todo mantened la caridad, la cual es el vínculo de la perfeccion:  
+> <sup>15</sup> Y la paz de Christo triunfe en vuestros corazones, paz divina á la cual fuisteis asimismo llamados para formar todos un solo cuerpo: y sed agradecidos á Dios por este y otros beneficios.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -719,14 +719,14 @@ Respuesta: Olga repara y Raúl la perdona
 
 **El pasaje de esta clase**
 
-**Mateo 7:24-27**
+**Mateo 7,24-27**
 
-> <sup>24</sup> Cualquiera, pues, que me oye estas palabras, y las hace, le compararé á un hombre prudente, que edificó su casa sobre la peña;  
-> <sup>25</sup> Y descendió lluvia, y vinieron ríos, y soplaron vientos, y combatieron aquella casa; y no cayó: porque estaba fundada sobre la peña.  
-> <sup>26</sup> Y cualquiera que me oye estas palabras, y no las hace, le compararé á un hombre insensato, que edificó su casa sobre la arena;  
-> <sup>27</sup> Y descendió lluvia, y vinieron ríos, y soplaron vientos, é hicieron ímpetu en aquella casa; y cayó, y fué grande su ruina.  
+> <sup>24</sup> Por tanto, cualquiera que escucha estas mis instrucciones, y las practica, será semejante á un hombre cuerdo que fundó su casa sobre piedra,  
+> <sup>25</sup> Y cayeron las lluvias, y los rios salieron de madre, y soplaron los vientos, y dieron con ímpetu contra la tal casa, mas no fué destruida: porque estaba fundada sobre piedra.  
+> <sup>26</sup> Pero cualquiera que oye estas instrucciones que doy, y no las pone por obra, será semejante á un hombre loco que fabricó su casa sobre arena:  
+> <sup>27</sup> Y cayeron las lluvias, y los rios salieron de madre, y soplaron los vientos, y dieron con ímpetu contra aquella casa, la cual se desplomó, y su ruina fué grande.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -933,12 +933,12 @@ Respuesta: Perdona a Samu y vuelven a ordenar los turnos
 
 **El pasaje de esta clase**
 
-**1 Pedro 3:15-16**
+**1 Pedro 3,15-16**
 
-> <sup>15</sup> Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:  
-> <sup>16</sup> Teniendo buena conciencia, para que en lo que murmuran de vosotros como de malhechores, sean confundidos los que blasfeman vuestra buena conversación en Cristo.  
+> <sup>15</sup> Sino bendecid en vuestros corazones al Señor Jesu-Christo prontos siempre á dar satisfaccion á cualquiera que os pida razon de la esperanza ó religion en que vivís:  
+> <sup>16</sup> Bien que debeis hacerlo con modestia, y circunspeccion, como quien tiene buena conciencia: por manera que, cuando murmuran de vosotros los que calumnian vuestro buen proceder en Christo, queden confundidos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1147,35 +1147,35 @@ Respuesta: «Así lo celebro yo; tú puedes verlo de otra forma»
 
 **Salmo 133**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 132. Se muestra el salmo completo.*
 
-> <sup>1</sup> Cántico gradual: de David. ¡MIRAD cuán bueno y cuán delicioso es habitar los hermanos igualmente en uno!  
-> <sup>2</sup> Es como el buen óleo sobre la cabeza, el cual desciende sobre la barba, la barba de Aarón, y que baja hasta el borde de sus vestiduras;  
-> <sup>3</sup> Como el rocío de Hermón, que desciende sobre los montes de Sión: porque allí envía Jehová bendición, y vida eterna.  
+> <sup>1</sup> Cántico gradual de David. ¡Oh cuán buena y cuán dulce cosa es el vivir los hermanos en mútua union!  
+> <sup>2</sup> Es como el oloroso perfume, que derramado en la cabeza, va destilando por la respetable barba de Aaron,—y desciende hasta la orla de su vestidura:  
+> <sup>3</sup> Como el rocío que cae sobre el monte Hermon, como el que desciende sobre el monte Sion.—Pues allí donde reina la concordia, derrama el Señor sus bendiciones y vida sempiterna.  
 
-**Lucas 2:52**
+**Lucas 2,52**
 
-> <sup>52</sup> Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres.  
+> <sup>52</sup> Jesus entre tanto crecia en sabiduría, en edad, y en gracia delante de Dios y de los hombres.  
 
-**Colosenses 3:12-14**
+**Colosenses 3,12-14**
 
-> <sup>12</sup> Vestíos pues, como escogidos de Dios, santos y amados, de entrañas de misericordia, de benignidad, de humildad, de mansedumbre, de tolerancia;  
-> <sup>13</sup> Sufriéndoos los unos á los otros, y perdonándoos los unos á los otros si alguno tuviere queja del otro: de la manera que Cristo os perdonó, así también hacedlo vosotros.  
-> <sup>14</sup> Y sobre todas estas cosas vestíos de caridad, la cual es el vínculo de la perfección.  
+> <sup>12</sup> Revestíos pues como escogidos que sois de Dios, santos, y amados, revestíos de entrañas de compasion, de benignidad, de humildad, de modestia, de paciencia:  
+> <sup>13</sup> Sufriéndoos los unos á los otros, y perdonándoos mútuamente, si alguno tiene queja contra otro: así como el Señor os ha perdonado, así lo habeis de hacer tambien vosotros.  
+> <sup>14</sup> Pero sobre todo mantened la caridad, la cual es el vínculo de la perfeccion:  
 
-**Mateo 7:24-27**
+**Mateo 7,24-27**
 
-> <sup>24</sup> Cualquiera, pues, que me oye estas palabras, y las hace, le compararé á un hombre prudente, que edificó su casa sobre la peña;  
-> <sup>25</sup> Y descendió lluvia, y vinieron ríos, y soplaron vientos, y combatieron aquella casa; y no cayó: porque estaba fundada sobre la peña.  
-> <sup>26</sup> Y cualquiera que me oye estas palabras, y no las hace, le compararé á un hombre insensato, que edificó su casa sobre la arena;  
-> <sup>27</sup> Y descendió lluvia, y vinieron ríos, y soplaron vientos, é hicieron ímpetu en aquella casa; y cayó, y fué grande su ruina.  
+> <sup>24</sup> Por tanto, cualquiera que escucha estas mis instrucciones, y las practica, será semejante á un hombre cuerdo que fundó su casa sobre piedra,  
+> <sup>25</sup> Y cayeron las lluvias, y los rios salieron de madre, y soplaron los vientos, y dieron con ímpetu contra la tal casa, mas no fué destruida: porque estaba fundada sobre piedra.  
+> <sup>26</sup> Pero cualquiera que oye estas instrucciones que doy, y no las pone por obra, será semejante á un hombre loco que fabricó su casa sobre arena:  
+> <sup>27</sup> Y cayeron las lluvias, y los rios salieron de madre, y soplaron los vientos, y dieron con ímpetu contra aquella casa, la cual se desplomó, y su ruina fué grande.  
 
-**1 Pedro 3:15-16**
+**1 Pedro 3,15-16**
 
-> <sup>15</sup> Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:  
-> <sup>16</sup> Teniendo buena conciencia, para que en lo que murmuran de vosotros como de malhechores, sean confundidos los que blasfeman vuestra buena conversación en Cristo.  
+> <sup>15</sup> Sino bendecid en vuestros corazones al Señor Jesu-Christo prontos siempre á dar satisfaccion á cualquiera que os pida razon de la esperanza ó religion en que vivís:  
+> <sup>16</sup> Bien que debeis hacerlo con modestia, y circunspeccion, como quien tiene buena conciencia: por manera que, cuando murmuran de vosotros los que calumnian vuestro buen proceder en Christo, queden confundidos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

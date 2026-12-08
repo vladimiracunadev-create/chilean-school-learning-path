@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,17 +66,17 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Hechos 17:22-28**
+**Hechos 17,22-28**
 
-> <sup>22</sup> Estando pues Pablo en medio del Areópago, dijo: Varones Atenienses, en todo os veo como más supersticiosos;  
-> <sup>23</sup> Porque pasando y mirando vuestros santuarios, hallé también un altar en el cual estaba esta inscripción: AL DIOS NO CONOCIDO. Aquél pues, que vosotros honráis sin conocerle, á éste os anuncio yo.  
-> <sup>24</sup> El Dios que hizo el mundo y todas las cosas que en él hay, éste, como sea Señor del cielo y de la tierra, no habita en templos hechos de manos,  
-> <sup>25</sup> Ni es honrado con manos de hombres, necesitado de algo; pues él da á todos vida, y respiración, y todas las cosas;  
-> <sup>26</sup> Y de una sangre ha hecho todo el linaje de los hombres, para que habitasen sobre toda la faz de la tierra; y les ha prefijado el orden de los tiempos, y los términos de la habitación de ellos;  
-> <sup>27</sup> Para que buscasen á Dios, si en alguna manera, palpando, le hallen; aunque cierto no está lejos de cada uno de nosotros:  
-> <sup>28</sup> Porque en él vivimos, y nos movemos, y somos; como también algunos de vuestros poetas dijeron: Porque linaje de éste somos también.  
+> <sup>22</sup> Puesto pues Pablo en medio del Areopago, dijo: Ciudadanos Athenienses, echo de ver que vosotros sois casi nimios en todas las cosas de religion.  
+> <sup>23</sup> Porque al pasar, mirando yo las estátuas de vuestros dioses, he encontrado tambien un altar, con esta inscripcion: AL DIOS NO CONOCIDO. Pues ese Dios que vosotros adorais sin conocerle, es el que yo vengo á anunciaros.  
+> <sup>24</sup> El Dios que crió al mundo, y todas las cosas contenidas en él, siendo como es el Señor de cielo y tierra, no está encerrado en templos fabricados por hombres,  
+> <sup>25</sup> Ni necesita del servicio de las manos de los hombres, como si estuviese menesteroso de alguna cosa, antes bien él mismo está dando á todos la vida, y el aliento, y todas las cosas:  
+> <sup>26</sup> Él es el que de uno solo ha hecho nacer todo el linaje de los hombres, para que habitase la vasta extension de la tierra, fijando el órden de los tiempos ó estaciones, y los límites de la habitacion de cada pueblo,  
+> <sup>27</sup> Queriendo con esto que buscasen á Dios, por si rastreando, y como palpando, pudiesen por fortuna hallarle, como quiera que no está lejos de cada uno de nosotros.  
+> <sup>28</sup> Porque dentro de él vivimos, nos movemos, y existimos: y como algunos de vuestros poetas dijeron: Somos del linaje ó descendencia del mismo Dios.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -284,18 +284,18 @@ Respuesta: El árbol parece muy valioso para ellos; falta preguntar si lo consid
 
 **El pasaje de esta clase**
 
-**Mateo 6:5-8**
+**Mateo 6,5-8**
 
-> <sup>5</sup> Y cuando oras, no seas como los hipócritas; porque ellos aman el orar en las sinagogas, y en los cantones de las calles en pie, para ser vistos de los hombres: de cierto os digo, que ya tienen su pago.  
-> <sup>6</sup> Mas tú, cuando oras, éntrate en tu cámara, y cerrada tu puerta, ora á tu Padre que está en secreto; y tu Padre que ve en secreto, te recompensará en público.  
-> <sup>7</sup> Y orando, no seáis prolijos, como los Gentiles; que piensan que por su parlería serán oídos.  
-> <sup>8</sup> No os hagáis, pues, semejantes á ellos; porque vuestro Padre sabe de qué cosas tenéis necesidad, antes que vosotros le pidáis.  
+> <sup>5</sup> Asimismo cuando orais, no habeis de ser como los hipócritas, que de propósito se ponen á orar de pié en las synagogas y en las esquinas de las calles, para ser vistos de los hombres: en verdad os digo, que ya recibieron su recompensa.  
+> <sup>6</sup> Tú, al contrario, cuando hubieres de orar, entra en tu aposento, y cerrada la puerta, ora en secreto á tu Padre, y tu Padre, que ve lo mas secreto, te premiará en público.  
+> <sup>7</sup> En la oracion no afecteis hablar mucho, como hacen los Gentiles: que se imaginan haber de ser oidos á fuerza de palabras.  
+> <sup>8</sup> No querais pues imitarlos; que bien sabe vuestro Padre lo que habeis menester, antes de pedírselo.  
 
-**Hechos 2:42**
+**Hechos 2,42**
 
-> <sup>42</sup> Y perseveraban en la doctrina de los apóstoles, y en la comunión, y en el partimiento del pan, y en las oraciones.  
+> <sup>42</sup> Y perseveraban todos en oir las instrucciones de los Apóstoles, y en la comunicacion de la fraccion del pan ó Eucaristía, y en la oracion.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1115,14 +1115,14 @@ Respuesta: No: la libertad de uno no permite forzar ni perjudicar a otro
 
 **El pasaje de esta clase**
 
-**Mateo 6:5-8**
+**Mateo 6,5-8**
 
-> <sup>5</sup> Y cuando oras, no seas como los hipócritas; porque ellos aman el orar en las sinagogas, y en los cantones de las calles en pie, para ser vistos de los hombres: de cierto os digo, que ya tienen su pago.  
-> <sup>6</sup> Mas tú, cuando oras, éntrate en tu cámara, y cerrada tu puerta, ora á tu Padre que está en secreto; y tu Padre que ve en secreto, te recompensará en público.  
-> <sup>7</sup> Y orando, no seáis prolijos, como los Gentiles; que piensan que por su parlería serán oídos.  
-> <sup>8</sup> No os hagáis, pues, semejantes á ellos; porque vuestro Padre sabe de qué cosas tenéis necesidad, antes que vosotros le pidáis.  
+> <sup>5</sup> Asimismo cuando orais, no habeis de ser como los hipócritas, que de propósito se ponen á orar de pié en las synagogas y en las esquinas de las calles, para ser vistos de los hombres: en verdad os digo, que ya recibieron su recompensa.  
+> <sup>6</sup> Tú, al contrario, cuando hubieres de orar, entra en tu aposento, y cerrada la puerta, ora en secreto á tu Padre, y tu Padre, que ve lo mas secreto, te premiará en público.  
+> <sup>7</sup> En la oracion no afecteis hablar mucho, como hacen los Gentiles: que se imaginan haber de ser oidos á fuerza de palabras.  
+> <sup>8</sup> No querais pues imitarlos; que bien sabe vuestro Padre lo que habeis menester, antes de pedírselo.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

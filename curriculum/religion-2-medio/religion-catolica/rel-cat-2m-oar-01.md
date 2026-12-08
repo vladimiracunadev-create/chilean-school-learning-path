@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,12 +67,12 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Génesis 2:19-20**
+**Génesis 2,19-20**
 
-> <sup>19</sup> Formó, pues, Jehová Dios de la tierra toda bestia del campo, y toda ave de los cielos, y trájolas á Adam, para que viese cómo les había de llamar; y todo lo que Adam llamó á los animales vivientes, ese es su nombre.  
-> <sup>20</sup> Y puso Adam nombres á toda bestia y ave de los cielos y á todo animal del campo: mas para Adam no halló ayuda que estuviese idónea para él.  
+> <sup>19</sup> Formado pues que hubo de la tierra el Señor Dios todos los animales terrestres, y todas las aves del cielo, los trajo á Adam, para que viese cómo los habia de llamar: y en efecto todos los nombres puestos por Adam á los animales vivientes, esos son sus nombres propios.  
+> <sup>20</sup> Llamó pues Adam por sus propios nombres á todos los animales, á todas las aves del cielo, y á todas las bestias de la tierra: mas no se hallaba para Adam ayuda ó compañero á él semejante.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -692,34 +692,34 @@ Respuesta: Puede considerarse patrimonio de ese grupo, ya que lo valora y procur
 
 **El pasaje de esta clase**
 
-**Mateo 25:14-30**
+**Mateo 25,14-30**
 
-> <sup>14</sup> Porque el reino de los cielos es como un hombre que partiéndose lejos llamó á sus siervos, y les entregó sus bienes.  
-> <sup>15</sup> Y á éste dió cinco talentos, y al otro dos, y al otro uno: á cada uno conforme á su facultad; y luego se partió lejos.  
-> <sup>16</sup> Y el que había recibido cinco talentos se fué, y granjeó con ellos, é hizo otros cinco talentos.  
-> <sup>17</sup> Asimismo el que había recibido dos, ganó también él otros dos.  
-> <sup>18</sup> Mas el que había recibido uno, fué y cavó en la tierra, y escondió el dinero de su señor.  
-> <sup>19</sup> Y después de mucho tiempo, vino el señor de aquellos siervos, é hizo cuentas con ellos.  
-> <sup>20</sup> Y llegando el que había recibido cinco talentos, trajo otros cinco talentos, diciendo: Señor, cinco talentos me entregaste; he aquí otros cinco talentos he ganado sobre ellos.  
-> <sup>21</sup> Y su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré: entra en el gozo de tu señor.  
-> <sup>22</sup> Y llegando también el que había recibido dos talentos, dijo: Señor, dos talentos me entregaste; he aquí otros dos talentos he ganado sobre ellos.  
-> <sup>23</sup> Su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré: entra en el gozo de tu señor.  
-> <sup>24</sup> Y llegando también el que había recibido un talento, dijo: Señor, te conocía que eres hombre duro, que siegas donde no sembraste, y recoges donde no esparciste;  
-> <sup>25</sup> Y tuve miedo, y fuí, y escondí tu talento en la tierra: he aquí tienes lo que es tuyo.  
-> <sup>26</sup> Y respondiendo su señor, le dijo: Malo y negligente siervo, sabías que siego donde no sembré y que recojo donde no esparcí;  
-> <sup>27</sup> Por tanto te convenía dar mi dinero á los banqueros, y viniendo yo, hubiera recibido lo que es mío con usura.  
-> <sup>28</sup> Quitadle pues el talento, y dadlo al que tiene diez talentos.  
-> <sup>29</sup> Porque á cualquiera que tuviere, le será dado, y tendrá más; y al que no tuviere, aun lo que tiene le será quitado.  
-> <sup>30</sup> Y al siervo inútil echadle en las tinieblas de afuera: allí será el lloro y el crujir de dientes.  
+> <sup>14</sup> Porque el Señor obrará como un hombre que yéndose á lejanas tierras, convocó á sus criados, y les entregó sus bienes,  
+> <sup>15</sup> Dando al uno cinco talentos, á otro dos, y uno solo á otro, á cada uno segun su capacidad, y marchóse inmediatamente.  
+> <sup>16</sup> El que recibió cinco talentos fué, y negociando con ellos, sacó de ganancia otros cinco.  
+> <sup>17</sup> De la misma suerte, aquel que habia recibido dos, ganó otros dos.  
+> <sup>18</sup> Mas el que recibió uno, fué é hizo un hoyo en la tierra, y escondió el dinero de su señor.  
+> <sup>19</sup> Pasado mucho tiempo volvió el amo de dichos criados, y llamólos á cuentas.  
+> <sup>20</sup> Llegando el que habia recibido cinco talentos, presentóle otros cinco, diciendo: Señor, cinco talentos me entregaste, hé aquí otros cinco mas, que he ganado con ellos.  
+> <sup>21</sup> Respondióle su amo: Muy bien, siervo bueno, siervo diligente, y leal; ya que has sido fiel en lo poco, yo te confiaré lo mucho, ven á tomar parte en el gozo de tu señor.  
+> <sup>22</sup> Llegóse despues el que habia recibido dos talentos, y dijo: Señor, dos talentos me diste, aquí te traigo otros dos, que he granjeado con ellos.  
+> <sup>23</sup> Díjole su amo: Muy bien, siervo bueno y fiel, pues has sido fiel en pocas cosas, yo te confiaré muchas mas, ven á participar del gozo de tu señor.  
+> <sup>24</sup> Por último llegando el que habia recibido un talento, dijo: Señor, yo sé que eres un hombre de recia condicion, que siegas donde no has sembrado, y recoges donde no has esparcido:  
+> <sup>25</sup> Y así, temeroso de perderle, me fuí y escondí tu talento en tierra: aquí tienes lo que es tuyo.  
+> <sup>26</sup> Pero su amo, cogiéndole la palabra, le replicó y dijo: ¡Oh siervo malo y perezoso! tú sabias que yo siego donde no siembro, y recojo donde nada he esparcido;  
+> <sup>27</sup> Pues por eso mismo debias haber dado á los banqueros mi dinero, para que yo á la vuelta recobrase mi caudal con los intereses.  
+> <sup>28</sup> Ea pues, quitadle aquel talento, y dádselo al que tiene diez talentos:  
+> <sup>29</sup> Porque á quien tiene, dársele ha, y estará abundante ó sobrado: mas á quien no tiene, quitarásele aun aquello que parece que tiene.  
+> <sup>30</sup> Ahora bien, á ese siervo inútil arrojadle á las tinieblas de afuera: allí será el llorar, y el crujir de dientes.  
 
-**1 Corintios 12:4-7**
+**1 Corintios 12,4-7**
 
-> <sup>4</sup> Empero hay repartimiento de dones; mas el mismo Espíritu es.  
-> <sup>5</sup> Y hay repartimiento de ministerios; mas el mismo Señor es.  
-> <sup>6</sup> Y hay repartimiento de operaciones; mas el mismo Dios es el que obra todas las cosas en todos.  
-> <sup>7</sup> Empero á cada uno le es dada manifestación del Espíritu para provecho.  
+> <sup>4</sup> Hay, sí, diversidad de dones espirituales, mas el Espíritu es uno mismo:  
+> <sup>5</sup> Hay tambien diversidad de ministerios, mas el Señor es uno mismo:  
+> <sup>6</sup> Hay asimismo diversidad de operaciones sobrenaturales, mas el mismo Dios es el que obra todas las cosas en todos.  
+> <sup>7</sup> Pero los dones visibles del Espíritu Santo se dan á cada uno para la utilidad.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -928,11 +928,11 @@ Respuesta: La frase debe decir que el relato habla de dinero y que, por interpre
 
 **El pasaje de esta clase**
 
-**Hechos 17:28**
+**Hechos 17,28**
 
-> <sup>28</sup> Porque en él vivimos, y nos movemos, y somos; como también algunos de vuestros poetas dijeron: Porque linaje de éste somos también.  
+> <sup>28</sup> Porque dentro de él vivimos, nos movemos, y existimos: y como algunos de vuestros poetas dijeron: Somos del linaje ó descendencia del mismo Dios.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1142,14 +1142,14 @@ Respuesta: Según los datos, el encuentro cumple los tres criterios, aunque falt
 
 **El pasaje de esta clase**
 
-**1 Corintios 12:4-7**
+**1 Corintios 12,4-7**
 
-> <sup>4</sup> Empero hay repartimiento de dones; mas el mismo Espíritu es.  
-> <sup>5</sup> Y hay repartimiento de ministerios; mas el mismo Señor es.  
-> <sup>6</sup> Y hay repartimiento de operaciones; mas el mismo Dios es el que obra todas las cosas en todos.  
-> <sup>7</sup> Empero á cada uno le es dada manifestación del Espíritu para provecho.  
+> <sup>4</sup> Hay, sí, diversidad de dones espirituales, mas el Espíritu es uno mismo:  
+> <sup>5</sup> Hay tambien diversidad de ministerios, mas el Señor es uno mismo:  
+> <sup>6</sup> Hay asimismo diversidad de operaciones sobrenaturales, mas el mismo Dios es el que obra todas las cosas en todos.  
+> <sup>7</sup> Pero los dones visibles del Espíritu Santo se dan á cada uno para la utilidad.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

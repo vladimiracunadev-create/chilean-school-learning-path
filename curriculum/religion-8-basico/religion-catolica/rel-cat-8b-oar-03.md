@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -69,19 +69,20 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **Salmo 8**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*Se muestra el salmo completo.*
 
-> <sup>1</sup> Al Músico principal: sobre Gittith: Salmo de David. OH Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra, que has puesto tu gloria sobre los cielos!  
-> <sup>2</sup> De la boca de los chiquitos y de los que maman, fundaste la fortaleza, á causa de tus enemigos, para hacer cesar al enemigo, y al que se venga.  
-> <sup>3</sup> Cuando veo tus cielos, obra de tus dedos, la luna y las estrellas que tú formaste:  
-> <sup>4</sup> Digo: ¿Qué es el hombre, para que tengas de él memoria, y el hijo del hombre, que lo visites?  
-> <sup>5</sup> Pues le has hecho poco menor que los ángeles, y coronástelo de gloria y de lustre.  
-> <sup>6</sup> Hicístelo enseñorear de las obras de tus manos; todo lo pusiste debajo de sus pies:  
-> <sup>7</sup> Ovejas, y bueyes, todo ello; y asimismo las bestias del campo;  
-> <sup>8</sup> Las aves de los cielos, y los peces de la mar; todo cuanto pasa por los senderos de la mar.  
-> <sup>9</sup> Oh Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra!  
+> <sup>1</sup> Al fin: para los lagares: Salmo de David.  
+> <sup>2</sup> Oh Señor, Soberano dueño nuestro, ¡cuán admirable es tu santo Nombre en toda la redondez de la tierra!—Porque tu majestad se ve ensalzada sobre los cielos.  
+> <sup>3</sup> De la boca de los niños, y de los que están aun pendientes del pecho de sus madres, hiciste tú salir perfecta alabanza, por razon de tus enemigos, para destruir al enemigo y al vengativo.  
+> <sup>4</sup> Yo contemplo tus cielos, obra de tus dedos, la luna y las estrellas que tú criaste, y exclamo:  
+> <sup>5</sup> ¿Qué es el hombre, para que tú te acuerdes de él? ¿O qué es el hijo del hombre, para que vengas á visitarle?  
+> <sup>6</sup> Hicístele un poco inferior á los ángeles, coronástele de gloria y de honor,  
+> <sup>7</sup> Y le has dado el mando sobre las obras de tus manos.  
+> <sup>8</sup> Todas ellas las pusiste á sus piés: todas las ovejas y bueyes, y aun las bestias del campo:  
+> <sup>9</sup> Las aves del cielo, y los peces del mar que hienden sus ondas.  
+> <sup>10</sup> Oh Señor, Soberano dueño nuestro, ¡y cuán admirable es tu Nombre en toda la redondez de la tierra!  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -291,15 +292,15 @@ Respuesta: El Salmo 8 expresa el asombro de quien reza y pregunta por el lugar d
 
 **El pasaje de esta clase**
 
-**1 Reyes 19:9-13**
+**1 Reyes 19,9-13**
 
-> <sup>9</sup> Y allí se metió en una cueva, donde tuvo la noche. Y fué á él palabra de Jehová, el cual le dijo: ¿Qué haces aquí, Elías?  
-> <sup>10</sup> Y él respondió: Sentido he un vivo celo por Jehová Dios de los ejércitos; porque los hijos de Israel han dejado tu alianza, han derribado tus altares, y han muerto á cuchillo tus profetas: y yo solo he quedado, y me buscan para quitarme la vida.  
-> <sup>11</sup> Y él le dijo: Sal fuera, y ponte en el monte delante de Jehová. Y he aquí Jehová que pasaba, y un grande y poderoso viento que rompía los montes, y quebraba las peñas delante de Jehová: mas Jehová no estaba en el viento. Y tras el viento un terremoto: mas Jehová no estaba en el terremoto.  
-> <sup>12</sup> Y tras el terremoto un fuego: mas Jehová no estaba en el fuego. Y tras el fuego un silbo apacible y delicado.  
-> <sup>13</sup> Y cuando lo oyó Elías, cubrió su rostro con su manto, y salió, y paróse á la puerta de la cueva. Y he aquí llegó una voz á él, diciendo: ¿Qué haces aquí, Elías?  
+> <sup>9</sup> Llegado allá hizo asiento en una cueva, y dirigiéndole el Señor la palabra, le dijo: ¿Qué haces ahí, Elías?  
+> <sup>10</sup> A lo que respondió él: Me abraso de celo por tí, oh Señor Dios de los ejércitos; porque los hijos de Israél han abandonado tu alianza, han destruido tus altares, han pasado á cuchillo tus profetas: he quedado yo solo, y me buscan para quitarme la vida.  
+> <sup>11</sup> Díjole el Señor: Sal fuera, y ponte sobre el monte en presencia del Señor; y hé aquí que pasará el Señor, y delante de él correrá un viento fuerte é impetuoso, capaz de trastornar los montes y quebrantar las peñas: no está el Señor en el viento. Despues del viento vendrá un temblor de tierra: tampoco está el Señor en el terremoto.  
+> <sup>12</sup> Tras el terremoto un fuego: no está el Señor en el fuego. Y tras el fuego el soplo de un aura apacible y suave.  
+> <sup>13</sup> Habiendo oido esto Elías, cubrió su rostro con el manto, y saliendo fuera, paróse á la puerta de la cueva, y de repente oye una voz que le dice: ¿Qué haces aquí, Elías?  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -509,14 +510,14 @@ Respuesta: Es una lectura de la tradición católica a partir del relato
 
 **El pasaje de esta clase**
 
-**Lucas 2:16-19**
+**Lucas 2,16-19**
 
-> <sup>16</sup> Y vinieron apriesa, y hallaron á María, y á José, y al niño acostado en el pesebre.  
-> <sup>17</sup> Y viéndolo, hicieron notorio lo que les había sido dicho del niño.  
-> <sup>18</sup> Y todos los que oyeron, se maravillaron de lo que los pastores les decían.  
-> <sup>19</sup> Mas María guardaba todas estas cosas, confiriéndolas en su corazón.  
+> <sup>16</sup> Vinieron pues á toda priesa: y hallaron á María y á Joseph, y al niño reclinado en el pesebre.  
+> <sup>17</sup> Y viéndole, se certificaron de cuanto se les habia dicho de este niño.  
+> <sup>18</sup> Y todos los que supieron el suceso, se maravillaron: igualmente de lo que los pastores les habian contado.  
+> <sup>19</sup> María empero conservaba todas estas cosas dentro de sí, ponderándolas en su corazon.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -726,13 +727,13 @@ Respuesta: María guarda los hechos y los medita con calma, además de lo que si
 
 **El pasaje de esta clase**
 
-**Lucas 6:43-45**
+**Lucas 6,43-45**
 
-> <sup>43</sup> Porque no es buen árbol el que da malos frutos; ni árbol malo el que da buen fruto.  
-> <sup>44</sup> Porque cada árbol por su fruto es conocido: que no cogen higos de los espinos, ni vendimian uvas de las zarzas.  
-> <sup>45</sup> El buen hombre del buen tesoro de su corazón saca bien; y el mal hombre del mal tesoro de su corazón saca mal; porque de la abundancia del corazón habla su boca.  
+> <sup>43</sup> Porque no es árbol bueno, el que da malos frutos: ni árbol malo, el que da frutos buenos.  
+> <sup>44</sup> Pues cada árbol por su fruto se conoce: Que no se cogen higos de los espinos: ni de las zarzas racimos de uvas.  
+> <sup>45</sup> El hombre bueno del buen tesoro de su corazon saca cosas buenas: así como el mal hombre las saca malas del mal tesoro de su corazon. Porque de la abundancia del corazon habla la boca.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -942,20 +943,20 @@ Respuesta: A sus palabras y obras: preguntar con respeto y pedir apoyo
 
 **El pasaje de esta clase**
 
-**Mateo 6:6**
+**Mateo 6,6**
 
-> <sup>6</sup> Mas tú, cuando oras, éntrate en tu cámara, y cerrada tu puerta, ora á tu Padre que está en secreto; y tu Padre que ve en secreto, te recompensará en público.  
+> <sup>6</sup> Tú, al contrario, cuando hubieres de orar, entra en tu aposento, y cerrada la puerta, ora en secreto á tu Padre, y tu Padre, que ve lo mas secreto, te premiará en público.  
 
-**Mateo 25:35-40**
+**Mateo 25,35-40**
 
-> <sup>35</sup> Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;  
-> <sup>36</sup> Desnudo, y me cubristeis; enfermo, y me visitasteis; estuve en la cárcel, y vinisteis á mí.  
-> <sup>37</sup> Entonces los justos le responderán, diciendo: Señor, ¿cuándo te vimos hambriento, y te sustentamos? ¿ó sediento, y te dimos de beber?  
-> <sup>38</sup> ¿Y cuándo te vimos huésped, y te recogimos? ¿ó desnudo, y te cubrimos?  
-> <sup>39</sup> ¿O cuándo te vimos enfermo, ó en la cárcel, y vinimos á ti?  
-> <sup>40</sup> Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis.  
+> <sup>35</sup> Porque yo tuve hambre, y me disteis de comer: tuve sed, y me disteis de beber: era peregrino, y me hospedasteis:  
+> <sup>36</sup> Estando desnudo, me cubristeis: enfermo, y me visitasteis: encarcelado, y vinisteis á verme y consolarme.  
+> <sup>37</sup> Á lo cual los justos le responderán, diciendo: Señor, ¿cuándo te vimos nosotros hambriento, y te dimos de comer: sediento, y te dimos de beber?  
+> <sup>38</sup> ¿Cuándo te hallamos de peregrino, y te hospedamos: desnudo, y te vestimos?  
+> <sup>39</sup> Ó ¿cuándo te vimos enfermo, ó en la cárcel, y fuimos á visitarte?  
+> <sup>40</sup> Y el Rey en respuesta les dirá: En verdad os digo, siempre que lo hicisteis con alguno de estos mis mas pequeños hermanos, conmigo lo hicisteis.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1167,17 +1168,17 @@ Respuesta: Mateo 25,35-40, sobre atender y acoger a quien lo necesita
 
 **El pasaje de esta clase**
 
-**1 Reyes 19:11-13**
+**1 Reyes 19,11-13**
 
-> <sup>11</sup> Y él le dijo: Sal fuera, y ponte en el monte delante de Jehová. Y he aquí Jehová que pasaba, y un grande y poderoso viento que rompía los montes, y quebraba las peñas delante de Jehová: mas Jehová no estaba en el viento. Y tras el viento un terremoto: mas Jehová no estaba en el terremoto.  
-> <sup>12</sup> Y tras el terremoto un fuego: mas Jehová no estaba en el fuego. Y tras el fuego un silbo apacible y delicado.  
-> <sup>13</sup> Y cuando lo oyó Elías, cubrió su rostro con su manto, y salió, y paróse á la puerta de la cueva. Y he aquí llegó una voz á él, diciendo: ¿Qué haces aquí, Elías?  
+> <sup>11</sup> Díjole el Señor: Sal fuera, y ponte sobre el monte en presencia del Señor; y hé aquí que pasará el Señor, y delante de él correrá un viento fuerte é impetuoso, capaz de trastornar los montes y quebrantar las peñas: no está el Señor en el viento. Despues del viento vendrá un temblor de tierra: tampoco está el Señor en el terremoto.  
+> <sup>12</sup> Tras el terremoto un fuego: no está el Señor en el fuego. Y tras el fuego el soplo de un aura apacible y suave.  
+> <sup>13</sup> Habiendo oido esto Elías, cubrió su rostro con el manto, y saliendo fuera, paróse á la puerta de la cueva, y de repente oye una voz que le dice: ¿Qué haces aquí, Elías?  
 
-**Lucas 6:45**
+**Lucas 6,45**
 
-> <sup>45</sup> El buen hombre del buen tesoro de su corazón saca bien; y el mal hombre del mal tesoro de su corazón saca mal; porque de la abundancia del corazón habla su boca.  
+> <sup>45</sup> El hombre bueno del buen tesoro de su corazon saca cosas buenas: así como el mal hombre las saca malas del mal tesoro de su corazon. Porque de la abundancia del corazon habla la boca.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

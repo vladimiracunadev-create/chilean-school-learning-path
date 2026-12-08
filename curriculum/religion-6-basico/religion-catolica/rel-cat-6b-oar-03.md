@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,11 +67,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Lucas 2:52**
+**Lucas 2,52**
 
-> <sup>52</sup> Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres.  
+> <sup>52</sup> Jesus entre tanto crecia en sabiduría, en edad, y en gracia delante de Dios y de los hombres.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,14 +278,14 @@ Respuesta: El crecimiento afectivo
 
 **El pasaje de esta clase**
 
-**Juan 15:12-15**
+**Juan 15,12-15**
 
-> <sup>12</sup> Este es mi mandamiento: Que os améis los unos á los otros, como yo os he amado.  
-> <sup>13</sup> Nadie tiene mayor amor que este, que ponga alguno su vida por sus amigos.  
-> <sup>14</sup> Vosotros sois mis amigos, si hiciereis las cosas que yo os mando.  
-> <sup>15</sup> Ya no os llamaré siervos, porque el siervo no sabe lo que hace su señor: mas os he llamado amigos, porque todas las cosas que oí de mi Padre, os he hecho notorias.  
+> <sup>12</sup> El precepto mio es, que os ameis unos á otros, como yo os he amado á vosotros.  
+> <sup>13</sup> Que nadie tiene amor mas grande, que el que da su vida por sus amigos.  
+> <sup>14</sup> Vosotros sois mis amigos, si haceis lo que yo os mando.  
+> <sup>15</sup> Ya no os llamaré siervos: pues el siervo no es sabedor de lo que hace su amo. Mas á vosotros os he llamado amigos: porque os he hecho y haré saber cuantas cosas oí de mi Padre.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -492,12 +492,12 @@ Respuesta: No; conviene negarse y contar lo ocurrido a un adulto de confianza
 
 **El pasaje de esta clase**
 
-**Gálatas 5:22-23**
+**Gálatas 5,22-23**
 
-> <sup>22</sup> Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,  
-> <sup>23</sup> Mansedumbre, templanza: contra tales cosas no hay ley.  
+> <sup>22</sup> Al contrario, los frutos del espíritu son: caridad, gozo, paz, paciencia, benignidad, bondad, longanimidad,  
+> <sup>23</sup> Mansedumbre, fe ó fidelidad, modestia, continencia, castidad. Para los que viven de esta suerte no hay ley que sea contra ellos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -705,13 +705,13 @@ Respuesta: La paciencia
 
 **El pasaje de esta clase**
 
-**Marcos 6:30-32**
+**Marcos 6,30-32**
 
-> <sup>30</sup> Y los apóstoles se juntaron con Jesús, y le contaron todo lo que habían hecho, y lo que habían enseñado.  
-> <sup>31</sup> Y él les dijo: Venid vosotros aparte al lugar desierto, y reposad un poco. Porque eran muchos los que iban y venían, que ni aun tenían lugar de comer.  
-> <sup>32</sup> Y se fueron en un barco al lugar desierto aparte.  
+> <sup>30</sup> Los Apóstoles, pues, de vuelta á su mision reuniéndose con Jesus, le dieron cuenta de todo lo que habian hecho, y enseñado.  
+> <sup>31</sup> Y él les dijo: Venid á retiraros conmigo en un lugar solitario, y reposareis un poquito. Porque eran tantos los yentes y vinientes, que ni aun tiempo de comer les dejaban.  
+> <sup>32</sup> Embarcándose pues, fueron á buscar un lugar desierto para estar allí solos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -918,11 +918,11 @@ Respuesta: Detenerse, respirar y volver a conversar cuando esté más tranquila
 
 **El pasaje de esta clase**
 
-**Romanos 12:15**
+**Romanos 12,15**
 
-> <sup>15</sup> Gozaos con los que se gozan: llorad con los que lloran.  
+> <sup>15</sup> Alegraos con los que se alegran, y llorad con los que lloran:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1129,23 +1129,23 @@ Respuesta: Acompañarla en calma y ofrecer ayuda sin presionar
 
 **El pasaje de esta clase**
 
-**Lucas 2:52**
+**Lucas 2,52**
 
-> <sup>52</sup> Y Jesús crecía en sabiduría, y en edad, y en gracia para con Dios y los hombres.  
+> <sup>52</sup> Jesus entre tanto crecia en sabiduría, en edad, y en gracia delante de Dios y de los hombres.  
 
-**Juan 15:12-15**
+**Juan 15,12-15**
 
-> <sup>12</sup> Este es mi mandamiento: Que os améis los unos á los otros, como yo os he amado.  
-> <sup>13</sup> Nadie tiene mayor amor que este, que ponga alguno su vida por sus amigos.  
-> <sup>14</sup> Vosotros sois mis amigos, si hiciereis las cosas que yo os mando.  
-> <sup>15</sup> Ya no os llamaré siervos, porque el siervo no sabe lo que hace su señor: mas os he llamado amigos, porque todas las cosas que oí de mi Padre, os he hecho notorias.  
+> <sup>12</sup> El precepto mio es, que os ameis unos á otros, como yo os he amado á vosotros.  
+> <sup>13</sup> Que nadie tiene amor mas grande, que el que da su vida por sus amigos.  
+> <sup>14</sup> Vosotros sois mis amigos, si haceis lo que yo os mando.  
+> <sup>15</sup> Ya no os llamaré siervos: pues el siervo no es sabedor de lo que hace su amo. Mas á vosotros os he llamado amigos: porque os he hecho y haré saber cuantas cosas oí de mi Padre.  
 
-**Gálatas 5:22-23**
+**Gálatas 5,22-23**
 
-> <sup>22</sup> Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe,  
-> <sup>23</sup> Mansedumbre, templanza: contra tales cosas no hay ley.  
+> <sup>22</sup> Al contrario, los frutos del espíritu son: caridad, gozo, paz, paciencia, benignidad, bondad, longanimidad,  
+> <sup>23</sup> Mansedumbre, fe ó fidelidad, modestia, continencia, castidad. Para los que viven de esta suerte no hay ley que sea contra ellos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

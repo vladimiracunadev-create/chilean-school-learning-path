@@ -39,9 +39,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -67,11 +67,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Génesis 41:42**
+**Génesis 41,42**
 
-> <sup>42</sup> Entonces Faraón quitó su anillo de su mano, y púsolo en la mano de José, é hízole vestir de ropas de lino finísimo, y puso un collar de oro en su cuello;  
+> <sup>42</sup> Y luego se quitó el anillo del dedo, y se le puso á Joseph: y le vistió de una ropa talar de lino finísimo, y le puso al rededor del cuello un collar de oro.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,17 +278,17 @@ Respuesta: Mirando el anillo, la ropa de lino y el collar de oro
 
 **El pasaje de esta clase**
 
-**1 Corintios 1:18**
+**1 Corintios 1,18**
 
-> <sup>18</sup> Porque la palabra de la cruz es locura á los que se pierden; mas á los que se salvan, es á saber, á nosotros, es potencia de Dios.  
+> <sup>18</sup> Á la verdad que la predicacion de la cruz ó de un Dios crucificado, parece una necedad á los ojos de los que se pierden: mas para los que se salvan, esto es, para nosotros, es la virtud y poder de Dios.  
 
-**Marcos 1:16-18**
+**Marcos 1,16-18**
 
-> <sup>16</sup> Y pasando junto á la mar de Galilea, vió á Simón, y á Andrés su hermano, que echaban la red en la mar; porque eran pescadores.  
-> <sup>17</sup> Y les dijo Jesús: Venid en pos de mí, y haré que seáis pescadores de hombres.  
-> <sup>18</sup> Y luego, dejadas sus redes, le siguieron.  
+> <sup>16</sup> En esto, pasando por la ribera del mar de Galiléa, vió á Simon y á su hermano Andrés, echando las redes al mar, (pues eran pescadores)  
+> <sup>17</sup> Y díjoles Jesus: Seguidme, y yo haré que vengais á ser pescadores de hombres.  
+> <sup>18</sup> Y ellos prontamente abandonadas las redes, le siguieron.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -495,13 +495,13 @@ Respuesta: Sus letras resumían su fe en Jesús como Cristo, Hijo de Dios y Salv
 
 **El pasaje de esta clase**
 
-**Mateo 5:14-16**
+**Mateo 5,14-16**
 
-> <sup>14</sup> Vosotros sois la luz del mundo: una ciudad asentada sobre un monte no se puede esconder.  
-> <sup>15</sup> Ni se enciende una lámpara y se pone debajo de un almud, mas sobre el candelero, y alumbra á todos los que están en casa.  
-> <sup>16</sup> Así alumbre vuestra luz delante de los hombres, para que vean vuestras obras buenas, y glorifiquen á vuestro Padre que está en los cielos.  
+> <sup>14</sup> Vosotros sois la luz del mundo. No se puede encubrir una ciudad edificada sobre un monte:  
+> <sup>15</sup> Ni se enciende la luz para ponerla debajo de un celemin, sino sobre un candelero, á fin de que alumbre á todos los de la casa.  
+> <sup>16</sup> Brille así vuestra luz ante los hombres, de manera que vean vuestras buenas obras, y glorifiquen á vuestro Padre que está en los cielos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -710,24 +710,24 @@ Respuesta: Es una buena obra visible, como la luz que Jesús describe
 
 **Salmo 149**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*Se muestra el salmo completo.*
 
-> <sup>1</sup> Aleluya. CANTAD á Jehová canción nueva: su alabanza sea en la congregación de los santos.  
-> <sup>2</sup> Alégrese Israel en su Hacedor: los hijos de Sión se gocen en su Rey.  
-> <sup>3</sup> Alaben su nombre con corro: con adufe y arpa á él canten.  
-> <sup>4</sup> Porque Jehová toma contentamiento con su pueblo: hermoseará á los humildes con salud.  
-> <sup>5</sup> Gozarse han los píos con gloria: cantarán sobre sus camas.  
-> <sup>6</sup> Ensalzamientos de Dios modularán en sus gargantas, y espadas de dos filos habrá en sus manos;  
-> <sup>7</sup> Para hacer venganza de las gentes, y castigo en los pueblos;  
-> <sup>8</sup> Para aprisionar sus reyes en grillos, y sus nobles con cadenas de hierro;  
-> <sup>9</sup> Para ejecutar en ellos el juicio escrito: gloria será esta para todos sus santos. Aleluya.  
+> <sup>1</sup> Aleluya. Cantad al Señor un cántico nuevo: resuenen sus loores en la reunion de los santos.  
+> <sup>2</sup> Alégrese Israél en el Señor que le crió, y regocíjense en su rey los hijos de Sion.  
+> <sup>3</sup> Celebren su excelso Nombre con armoniosos conciertos; y publiquen sus alabanzas al son del pandero y salterio.  
+> <sup>4</sup> Porque el Señor ha mirado benignamente á su pueblo; y ha de exaltar á los humildes y salvarlos.  
+> <sup>5</sup> Gozaránse los santos en la gloria, y regocijarse han en sus moradas.  
+> <sup>6</sup> Resonarán en sus bocas elogios sublimes de Dios: y vibrarán en sus manos espadas de dos filos,  
+> <sup>7</sup> Para ejecutar la divina venganza en las naciones, y castigar á los pueblos impíos;  
+> <sup>8</sup> Para aprisionar con grillos á sus reyes, y con esposas de hierro á sus magnates:  
+> <sup>9</sup> Para ejecutar en ellos el juicio decretado; gloria es esta que está reservada para todos sus santos. Aleluya.  
 
-**2 Samuel 6:14-15**
+**2 Samuel 6,14-15**
 
-> <sup>14</sup> Y David saltaba con toda su fuerza delante de Jehová; y tenía vestido David un ephod de lino.  
-> <sup>15</sup> Así David y toda la casa de Israel llevaban el arca de Jehová con júbilo y sonido de trompeta.  
+> <sup>14</sup> Y ceñido David de un Ephod de lino, danzaba con todas sus fuerzas delante del Arca del Señor;  
+> <sup>15</sup> Y de este modo acompañado de toda la casa de Israél, conducia el Arca del Testamento del Señor con júbilo y al son de las trompetas ó clarines.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -934,13 +934,13 @@ Respuesta: En ambos, la danza expresa fe y alabanza
 
 **El pasaje de esta clase**
 
-**Marcos 12:29-31**
+**Marcos 12,29-31**
 
-> <sup>29</sup> Y Jesús le respondió: El primer mandamiento de todos es: Oye, Israel, el Señor nuestro Dios, el Señor uno es.  
-> <sup>30</sup> Amarás pues al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente, y de todas tus fuerzas; este es el principal mandamiento.  
-> <sup>31</sup> Y el segundo es semejante á él: Amarás á tu prójimo como á ti mismo. No hay otro mandamiento mayor que éstos.  
+> <sup>29</sup> Y Jesus le respondió: El primero de todos los mandamientos es este: Escucha ¡oh Israél! el Señor Dios tuyo, es el solo Dios:  
+> <sup>30</sup> Y así amarás al Señor Dios tuyo con todo tu corazon, y con toda tu alma, y con toda tu mente, y con todas tus fuerzas. Este es el mandamiento primero.  
+> <sup>31</sup> El segundo semejante al primero es: Amarás á tu prójimo como á tí mismo. No hay otro mandamiento que sea mayor que estos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1147,15 +1147,15 @@ Respuesta: Con una escena donde un personaje ayuda a otro a llevar cajas
 
 **El pasaje de esta clase**
 
-**1 Corintios 1:18**
+**1 Corintios 1,18**
 
-> <sup>18</sup> Porque la palabra de la cruz es locura á los que se pierden; mas á los que se salvan, es á saber, á nosotros, es potencia de Dios.  
+> <sup>18</sup> Á la verdad que la predicacion de la cruz ó de un Dios crucificado, parece una necedad á los ojos de los que se pierden: mas para los que se salvan, esto es, para nosotros, es la virtud y poder de Dios.  
 
-**Mateo 7:12**
+**Mateo 7,12**
 
-> <sup>12</sup> Así que, todas las cosas que quisierais que los hombres hiciesen con vosotros, así también haced vosotros con ellos; porque esta es la ley y los profetas.  
+> <sup>12</sup> Y así haced vosotros con los demás hombres todo lo que deseais que hagan ellos con vosotros. Porque esta es la suma de la Ley, y de los Profetas.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

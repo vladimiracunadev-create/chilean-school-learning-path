@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,12 +66,12 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Isaías 49:15-16**
+**Isaías 49,15-16**
 
-> <sup>15</sup> ¿Olvidaráse la mujer de lo que parió, para dejar de compadecerse del hijo de su vientre? Aunque se olviden ellas, yo no me olvidaré de ti.  
-> <sup>16</sup> He aquí que en las palmas te tengo esculpida: delante de mí están siempre tus muros.  
+> <sup>15</sup> Pues qué, respondió el Señor, ¿puede la mujer olvidarse de su niño, sin que tenga compasion del hijo de sus entrañas? pero aun cuando ella pudiese olvidarle, yo nunca podré olvidarme de tí.  
+> <sup>16</sup> Mira cómo te llevo yo grabado en mis manos: tus muros los tengo siempre delante de mis ojos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,14 +278,14 @@ Respuesta: Pedir permiso antes
 
 **El pasaje de esta clase**
 
-**Marcos 10:13-16**
+**Marcos 10,13-16**
 
-> <sup>13</sup> Y le presentaban niños para que los tocase; y los discípulos reñían á los que los presentaban.  
-> <sup>14</sup> Y viéndolo Jesús, se enojó, y les dijo: Dejad los niños venir, y no se lo estorbéis; porque de los tales es el reino de Dios.  
-> <sup>15</sup> De cierto os digo, que el que no recibiere el reino de Dios como un niño, no entrará en él.  
-> <sup>16</sup> Y tomándolos en los brazos, poniendo las manos sobre ellos, los bendecía.  
+> <sup>13</sup> Como le presentasen unos niños para que los tocase y bendijese, los discípulos reñian á los que venian á presentárselos.  
+> <sup>14</sup> Lo que advirtiendo Jesus, lo llevó muy á mal, y les dijo: Dejad que vengan á mí los niños, y no se lo estorbeis: porque de los que se asemejan á ellos es el reino de Dios.  
+> <sup>15</sup> En verdad os digo, que quien no recibiere como niño inocente el reino de Dios, no entrará en él.  
+> <sup>16</sup> Y estrechándolos entre sus brazos, y poniendo sobre ellos las manos, los bendecia.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -492,15 +492,15 @@ Respuesta: Marcos cuenta que llevaban niños a Jesús
 
 **El pasaje de esta clase**
 
-**Lucas 15:3-7**
+**Lucas 15,3-7**
 
-> <sup>3</sup> Y él les propuso esta parábola, diciendo:  
-> <sup>4</sup> ¿Qué hombre de vosotros, teniendo cien ovejas, si perdiere una de ellas, no deja las noventa y nueve en el desierto, y va á la que se perdió, hasta que la halle?  
-> <sup>5</sup> Y hallada, la pone sobre sus hombros gozoso;  
-> <sup>6</sup> Y viniendo á casa, junta á los amigos y á los vecinos, diciéndoles: Dadme el parabién, porque he hallado mi oveja que se había perdido.  
-> <sup>7</sup> Os digo, que así habrá más gozo en el cielo de un pecador que se arrepiente, que de noventa y nueve justos, que no necesitan arrepentimiento.  
+> <sup>3</sup> Entonces les propuso esta parábola:  
+> <sup>4</sup> ¿Quién hay de vosotros que, teniendo cien ovejas, y habiendo perdido una de ellas, no deje las noventa y nueve en la dehesa, y no vaya en busca de la que se perdió, hasta encontrarla?  
+> <sup>5</sup> En hallándola se la pone sobre los hombros muy gozoso:  
+> <sup>6</sup> Y llegado á casa, convoca á sus amigos, y vecinos, diciéndoles: Regocijaos conmigo, porque he hallado la oveja mia, que se me habia perdido.  
+> <sup>7</sup> Os digo, que á este modo habrá mas fiesta en el cielo por un pecador que se arrepiente, que por noventa y nueve justos, que no tienen necesidad de penitencia.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -707,20 +707,20 @@ Respuesta: Sale a buscarla
 
 **El pasaje de esta clase**
 
-**Mateo 6:25-34**
+**Mateo 6,25-34**
 
-> <sup>25</sup> Por tanto os digo: No os congojéis por vuestra vida, qué habéis de comer, ó qué habéis de beber; ni por vuestro cuerpo, qué habéis de vestir: ¿no es la vida más que el alimento, y el cuerpo que el vestido?  
-> <sup>26</sup> Mirad las aves del cielo, que no siembran, ni siegan, ni allegan en alfolíes; y vuestro Padre celestial las alimenta. ¿No sois vosotros mucho mejores que ellas?  
-> <sup>27</sup> Mas ¿quién de vosotros podrá, congojándose, añadir á su estatura un codo?  
-> <sup>28</sup> Y por el vestido ¿por qué os congojáis? Reparad los lirios del campo, cómo crecen; no trabajan ni hilan;  
-> <sup>29</sup> Mas os digo, que ni aun Salomón con toda su gloria fué vestido así como uno de ellos.  
-> <sup>30</sup> Y si la hierba del campo que hoy es, y mañana es echada en el horno, Dios la viste así, ¿no hará mucho más á vosotros, hombres de poca fe?  
-> <sup>31</sup> No os congojéis pues, diciendo: ¿Qué comeremos, ó qué beberemos, ó con qué nos cubriremos?  
-> <sup>32</sup> Porque los Gentiles buscan todas estas cosas: que vuestro Padre celestial sabe que de todas estas cosas habéis menester.  
-> <sup>33</sup> Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.  
-> <sup>34</sup> Así que, no os congojéis por el día de mañana; que el día de mañana traerá su fatiga: basta al día su afán.  
+> <sup>25</sup> En razon de esto os digo, no os acongojeis por el cuidado de hallar que comer para sustentar vuestra vida, ó de dónde sacareis vestidos para cubrir vuestro cuerpo. Qué ¿no vale mas la vida ó el alma que el alimento: y el cuerpo que el vestido?  
+> <sup>26</sup> Mirad las aves del cielo, cómo no siembran, ni siegan, ni tienen graneros: y vuestro Padre celestial las alimenta. ¿Pues no valeis vosotros mucho mas sin comparacion que ellas?  
+> <sup>27</sup> Y ¿quién de vosotros á fuerza de discursos puede añadir un codo á su estatura?  
+> <sup>28</sup> Y acerca del vestido ¿á qué propósito inquietaros? Contemplad los lirios del campo como crecen y florecen: ellos no labran, ni tampoco hilan.  
+> <sup>29</sup> Sin embargo yo os digo, que ni Salomon en medio de toda su gloria se vistió con tanto primor como uno de estos lirios.  
+> <sup>30</sup> Pues si una yerba del campo, que hoy es ó florece, y mañana se echa en el horno, Dios así la viste: ¿cuánto mas á vosotros hombres de poca fe?  
+> <sup>31</sup> Así que no vayais diciendo acongojados: ¿Dónde hallaremos que comer y beber? ¿Dónde hallaremos con que vestirnos?  
+> <sup>32</sup> Como hacen los Paganos, los cuales andan ansiosos tras todas estas cosas; que bien sabe vuestro Padre la necesidad que de ellas teneis.  
+> <sup>33</sup> Así que, buscad primero el reino de Dios, y su justicia: y todas las demás cosas se os darán por añadidura.  
+> <sup>34</sup> No andeis pues acongojados por el dia de mañana; que el dia de mañana harto cuidado traerá por sí: bástale ya á cada dia su propio afan ó tarea.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -927,11 +927,11 @@ Respuesta: Sí, confiar y ensayar van juntos
 
 **El pasaje de esta clase**
 
-**Lucas 15:20**
+**Lucas 15,20**
 
-> <sup>20</sup> Y levantándose, vino á su padre. Y como aun estuviese lejos, viólo su padre, y fué movido á misericordia, y corrió, y echóse sobre su cuello, y besóle.  
+> <sup>20</sup> Con esta resolucion se puso en camino para la casa de su padre. Estando todavía lejos, avistóle su padre, y enterneciéronsele las entrañas, y corriendo á su encuentro, le echó los brazos al cuello, y le dió mil besos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1138,26 +1138,26 @@ Respuesta: Con una frase amable
 
 **El pasaje de esta clase**
 
-**Marcos 10:13-16**
+**Marcos 10,13-16**
 
-> <sup>13</sup> Y le presentaban niños para que los tocase; y los discípulos reñían á los que los presentaban.  
-> <sup>14</sup> Y viéndolo Jesús, se enojó, y les dijo: Dejad los niños venir, y no se lo estorbéis; porque de los tales es el reino de Dios.  
-> <sup>15</sup> De cierto os digo, que el que no recibiere el reino de Dios como un niño, no entrará en él.  
-> <sup>16</sup> Y tomándolos en los brazos, poniendo las manos sobre ellos, los bendecía.  
+> <sup>13</sup> Como le presentasen unos niños para que los tocase y bendijese, los discípulos reñian á los que venian á presentárselos.  
+> <sup>14</sup> Lo que advirtiendo Jesus, lo llevó muy á mal, y les dijo: Dejad que vengan á mí los niños, y no se lo estorbeis: porque de los que se asemejan á ellos es el reino de Dios.  
+> <sup>15</sup> En verdad os digo, que quien no recibiere como niño inocente el reino de Dios, no entrará en él.  
+> <sup>16</sup> Y estrechándolos entre sus brazos, y poniendo sobre ellos las manos, los bendecia.  
 
-**Lucas 15:3-7**
+**Lucas 15,3-7**
 
-> <sup>3</sup> Y él les propuso esta parábola, diciendo:  
-> <sup>4</sup> ¿Qué hombre de vosotros, teniendo cien ovejas, si perdiere una de ellas, no deja las noventa y nueve en el desierto, y va á la que se perdió, hasta que la halle?  
-> <sup>5</sup> Y hallada, la pone sobre sus hombros gozoso;  
-> <sup>6</sup> Y viniendo á casa, junta á los amigos y á los vecinos, diciéndoles: Dadme el parabién, porque he hallado mi oveja que se había perdido.  
-> <sup>7</sup> Os digo, que así habrá más gozo en el cielo de un pecador que se arrepiente, que de noventa y nueve justos, que no necesitan arrepentimiento.  
+> <sup>3</sup> Entonces les propuso esta parábola:  
+> <sup>4</sup> ¿Quién hay de vosotros que, teniendo cien ovejas, y habiendo perdido una de ellas, no deje las noventa y nueve en la dehesa, y no vaya en busca de la que se perdió, hasta encontrarla?  
+> <sup>5</sup> En hallándola se la pone sobre los hombros muy gozoso:  
+> <sup>6</sup> Y llegado á casa, convoca á sus amigos, y vecinos, diciéndoles: Regocijaos conmigo, porque he hallado la oveja mia, que se me habia perdido.  
+> <sup>7</sup> Os digo, que á este modo habrá mas fiesta en el cielo por un pecador que se arrepiente, que por noventa y nueve justos, que no tienen necesidad de penitencia.  
 
-**Mateo 6:26**
+**Mateo 6,26**
 
-> <sup>26</sup> Mirad las aves del cielo, que no siembran, ni siegan, ni allegan en alfolíes; y vuestro Padre celestial las alimenta. ¿No sois vosotros mucho mejores que ellas?  
+> <sup>26</sup> Mirad las aves del cielo, cómo no siembran, ni siegan, ni tienen graneros: y vuestro Padre celestial las alimenta. ¿Pues no valeis vosotros mucho mas sin comparacion que ellas?  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

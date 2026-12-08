@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,11 +66,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Eclesiastés 3:7**
+**Eclesiastés 3,7**
 
-> <sup>7</sup> Tiempo de romper, y tiempo de coser; tiempo de callar, y tiempo de hablar;  
+> <sup>7</sup> Tiempo de rasgar, y tiempo de coser:—tiempo de callar, y tiempo de hablar:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -277,16 +277,16 @@ Respuesta: Mostrando con un gesto que necesita un lápiz, o con una nota corta
 
 **El pasaje de esta clase**
 
-**Génesis 1:26-31**
+**Génesis 1,26-31**
 
-> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
-> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
-> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
-> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
-> <sup>30</sup> Y á toda bestia de la tierra, y á todas las aves de los cielos, y á todo lo que se mueve sobre la tierra, en que hay vida, toda hierba verde les será para comer: y fué así.  
-> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+> <sup>26</sup> Y por fin dijo: Hagamos al hombre á imágen y semejanza nuestra; y domine á los peces del mar, y á las aves del cielo, y á las bestias, y á toda la tierra, y á todo reptil que se mueve sobre la tierra.  
+> <sup>27</sup> Crió pues Dios al hombre á imágen suya: á imágen de Dios le crió: criólos varon y hembra.  
+> <sup>28</sup> Y echóles Dios su bendicion, y dijo: Creced y multiplicaos, y henchid la tierra, y enseñoreaos de ella, y dominad á los peces del mar, y á las aves del cielo, y á todos los animales que se mueven sobre la tierra.  
+> <sup>29</sup> Y añadió Dios: Ved que os he dado todas las yerbas las cuales producen simiente sobre la tierra, y todos los árboles los cuales tienen en sí mismos simiente de su especie, para que os sirvan de alimento á vosotros;  
+> <sup>30</sup> Y á todos los animales de la tierra, y á todas las aves del cielo, y á todos cuantos animales vivientes se mueven sobre la tierra, á fin de que tengan que comer. Y así se hizo.  
+> <sup>31</sup> Y vió Dios todas las cosas que habia hecho: y eran en gran manera buenas. Con lo que de la tarde y de la mañana, se formó el dia sexto.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -495,24 +495,25 @@ Respuesta: La tradición católica enseña que ser imagen incluye poder amar
 
 **Salmo 8**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*Se muestra el salmo completo.*
 
-> <sup>1</sup> Al Músico principal: sobre Gittith: Salmo de David. OH Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra, que has puesto tu gloria sobre los cielos!  
-> <sup>2</sup> De la boca de los chiquitos y de los que maman, fundaste la fortaleza, á causa de tus enemigos, para hacer cesar al enemigo, y al que se venga.  
-> <sup>3</sup> Cuando veo tus cielos, obra de tus dedos, la luna y las estrellas que tú formaste:  
-> <sup>4</sup> Digo: ¿Qué es el hombre, para que tengas de él memoria, y el hijo del hombre, que lo visites?  
-> <sup>5</sup> Pues le has hecho poco menor que los ángeles, y coronástelo de gloria y de lustre.  
-> <sup>6</sup> Hicístelo enseñorear de las obras de tus manos; todo lo pusiste debajo de sus pies:  
-> <sup>7</sup> Ovejas, y bueyes, todo ello; y asimismo las bestias del campo;  
-> <sup>8</sup> Las aves de los cielos, y los peces de la mar; todo cuanto pasa por los senderos de la mar.  
-> <sup>9</sup> Oh Jehová, Señor nuestro, ¡cuán grande es tu nombre en toda la tierra!  
+> <sup>1</sup> Al fin: para los lagares: Salmo de David.  
+> <sup>2</sup> Oh Señor, Soberano dueño nuestro, ¡cuán admirable es tu santo Nombre en toda la redondez de la tierra!—Porque tu majestad se ve ensalzada sobre los cielos.  
+> <sup>3</sup> De la boca de los niños, y de los que están aun pendientes del pecho de sus madres, hiciste tú salir perfecta alabanza, por razon de tus enemigos, para destruir al enemigo y al vengativo.  
+> <sup>4</sup> Yo contemplo tus cielos, obra de tus dedos, la luna y las estrellas que tú criaste, y exclamo:  
+> <sup>5</sup> ¿Qué es el hombre, para que tú te acuerdes de él? ¿O qué es el hijo del hombre, para que vengas á visitarle?  
+> <sup>6</sup> Hicístele un poco inferior á los ángeles, coronástele de gloria y de honor,  
+> <sup>7</sup> Y le has dado el mando sobre las obras de tus manos.  
+> <sup>8</sup> Todas ellas las pusiste á sus piés: todas las ovejas y bueyes, y aun las bestias del campo:  
+> <sup>9</sup> Las aves del cielo, y los peces del mar que hienden sus ondas.  
+> <sup>10</sup> Oh Señor, Soberano dueño nuestro, ¡y cuán admirable es tu Nombre en toda la redondez de la tierra!  
 
-**Génesis 2:19-20**
+**Génesis 2,19-20**
 
-> <sup>19</sup> Formó, pues, Jehová Dios de la tierra toda bestia del campo, y toda ave de los cielos, y trájolas á Adam, para que viese cómo les había de llamar; y todo lo que Adam llamó á los animales vivientes, ese es su nombre.  
-> <sup>20</sup> Y puso Adam nombres á toda bestia y ave de los cielos y á todo animal del campo: mas para Adam no halló ayuda que estuviese idónea para él.  
+> <sup>19</sup> Formado pues que hubo de la tierra el Señor Dios todos los animales terrestres, y todas las aves del cielo, los trajo á Adam, para que viese cómo los habia de llamar: y en efecto todos los nombres puestos por Adam á los animales vivientes, esos son sus nombres propios.  
+> <sup>20</sup> Llamó pues Adam por sus propios nombres á todos los animales, á todas las aves del cielo, y á todas las bestias de la tierra: mas no se hallaba para Adam ayuda ó compañero á él semejante.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -719,17 +720,17 @@ Respuesta: Pregunta qué es el ser humano para que Dios se acuerde de él
 
 **El pasaje de esta clase**
 
-**1 Tesalonicenses 5:16-18**
+**1 Tesalonicenses 5,16-18**
 
-> <sup>16</sup> Estad siempre gozosos.  
-> <sup>17</sup> Orad sin cesar.  
-> <sup>18</sup> Dad gracias en todo; porque esta es la voluntad de Dios para con vosotros en Cristo Jesús.  
+> <sup>16</sup> Vivid siempre alegres.  
+> <sup>17</sup> Orad sin intermision.  
+> <sup>18</sup> Dad gracias por todo al Señor: porque esto es lo que quiere Dios que hagais todos en nombre de Jesu-Christo.  
 
-**Filipenses 4:6**
+**Filipenses 4,6**
 
-> <sup>6</sup> Por nada estéis afanosos; sino sean notorias vuestras peticiones delante de Dios en toda oración y ruego, con hacimiento de gracias.  
+> <sup>6</sup> No os inquieteis por la solicitud de cosa alguna: mas en todo presentad á Dios vuestras peticiones por medio de la oracion, y de las plegarias, acompañadas de hacimiento de gracias.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -936,15 +937,15 @@ Respuesta: La primera agradece y la segunda alaba
 
 **El pasaje de esta clase**
 
-**Santiago 1:19**
+**Santiago 1,19**
 
-> <sup>19</sup> Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:  
+> <sup>19</sup> Bien lo sabeis vosotros, hermanos mios muy queridos. Y así sea todo hombre pronto para escuchar; pero detenido en hablar, y refrenado en la ira.  
 
-**Efesios 4:29**
+**Efesios 4,29**
 
-> <sup>29</sup> Ninguna palabra torpe salga de vuestra boca, sino la que sea buena para edificación, para que dé gracia á los oyentes.  
+> <sup>29</sup> De vuestra boca no salga ningun discurso malo: sino los que sean buenos para edificacion de la fe que den gracia ó inspiren piedad á los oyentes.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1151,20 +1152,20 @@ Respuesta: «Me gusta el árbol; si agrandas las letras, se leerá mejor»
 
 **El pasaje de esta clase**
 
-**Génesis 1:26-31**
+**Génesis 1,26-31**
 
-> <sup>26</sup> Y dijo Dios: Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza; y señoree en los peces de la mar, y en las aves de los cielos, y en las bestias, y en toda la tierra, y en todo animal que anda arrastrando sobre la tierra.  
-> <sup>27</sup> Y crió Dios al hombre á su imagen, á imagen de Dios lo crió; varón y hembra los crió.  
-> <sup>28</sup> Y los bendijo Dios; y díjoles Dios: Fructificad y multiplicad, y henchid la tierra, y sojuzgadla, y señoread en los peces de la mar, y en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra.  
-> <sup>29</sup> Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.  
-> <sup>30</sup> Y á toda bestia de la tierra, y á todas las aves de los cielos, y á todo lo que se mueve sobre la tierra, en que hay vida, toda hierba verde les será para comer: y fué así.  
-> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+> <sup>26</sup> Y por fin dijo: Hagamos al hombre á imágen y semejanza nuestra; y domine á los peces del mar, y á las aves del cielo, y á las bestias, y á toda la tierra, y á todo reptil que se mueve sobre la tierra.  
+> <sup>27</sup> Crió pues Dios al hombre á imágen suya: á imágen de Dios le crió: criólos varon y hembra.  
+> <sup>28</sup> Y echóles Dios su bendicion, y dijo: Creced y multiplicaos, y henchid la tierra, y enseñoreaos de ella, y dominad á los peces del mar, y á las aves del cielo, y á todos los animales que se mueven sobre la tierra.  
+> <sup>29</sup> Y añadió Dios: Ved que os he dado todas las yerbas las cuales producen simiente sobre la tierra, y todos los árboles los cuales tienen en sí mismos simiente de su especie, para que os sirvan de alimento á vosotros;  
+> <sup>30</sup> Y á todos los animales de la tierra, y á todas las aves del cielo, y á todos cuantos animales vivientes se mueven sobre la tierra, á fin de que tengan que comer. Y así se hizo.  
+> <sup>31</sup> Y vió Dios todas las cosas que habia hecho: y eran en gran manera buenas. Con lo que de la tarde y de la mañana, se formó el dia sexto.  
 
-**Santiago 1:19**
+**Santiago 1,19**
 
-> <sup>19</sup> Por esto, mis amados hermanos, todo hombre sea pronto para oir, tardío para hablar, tardío para airarse:  
+> <sup>19</sup> Bien lo sabeis vosotros, hermanos mios muy queridos. Y así sea todo hombre pronto para escuchar; pero detenido en hablar, y refrenado en la ira.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

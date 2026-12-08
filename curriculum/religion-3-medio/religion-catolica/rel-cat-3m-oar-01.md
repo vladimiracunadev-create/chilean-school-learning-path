@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -271,11 +271,11 @@ Respuesta: Recibió una técnica y creó un diseño; en la misma acción es here
 
 **El pasaje de esta clase**
 
-**Deuteronomio 30:19**
+**Deuteronomio 30,19**
 
-> <sup>19</sup> A los cielos y la tierra llamo por testigos hoy contra vosotros, que os he puesto delante la vida y la muerte, la bendición y la maldición: escoge pues la vida, porque vivas tú y tu simiente:  
+> <sup>19</sup> Yo invoco hoy por testigos al cielo y á la tierra, de que te he propuesto la vida y la muerte, la bendicion y la maldicion. Escoge desde ahora la vida, para que vivas tú y tu posteridad:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -485,52 +485,52 @@ Respuesta: El texto llama a elegir la vida; usarlo para el reciclaje es una apli
 
 **El pasaje de esta clase**
 
-**1 Juan 4:20-21**
+**1 Juan 4,20-21**
 
-> <sup>20</sup> Si alguno dice, Yo amo á Dios, y aborrece á su hermano, es mentiroso. Porque el que no ama á su hermano al cual ha visto, ¿cómo puede amar á Dios á quien no ha visto?  
-> <sup>21</sup> Y nosotros tenemos este mandamiento de él: Que el que ama á Dios, ame también á su hermano.  
+> <sup>20</sup> Si alguno dice: sí, yo amo á Dios, al paso que aborrece á su hermano, es un mentiroso. Pues el que no ama á su hermano á quien ve, ¿á Dios, á quien no ve, cómo podrá amarle?  
+> <sup>21</sup> Y sobre todo tenemos este mandamiento de Dios: que quien ama á Dios, ame tambien á su hermano.  
 
 **Salmo 104**
 
-*Se muestra el salmo completo: la numeración de los versículos de los salmos cambia entre Biblias.*
+*En esta Biblia, que sigue la numeración de la Vulgata, es el salmo 103. Se muestra el salmo completo.*
 
-> <sup>1</sup> BENDICE, alma mía, á Jehová. Jehová, Dios mío, mucho te has engrandecido; haste vestido de gloria y de magnificencia.  
-> <sup>2</sup> El que se cubre de luz como de vestidura, que extiende los cielos como una cortina;  
-> <sup>3</sup> Que establece sus aposentos entre las aguas; el que pone las nubes por su carroza, el que anda sobre las alas del viento;  
-> <sup>4</sup> El que hace á sus ángeles espíritus, sus ministros al fuego flameante.  
-> <sup>5</sup> El fundó la tierra sobre sus basas; no será jamás removida.  
-> <sup>6</sup> Con el abismo, como con vestido, la cubriste; sobre los montes estaban las aguas.  
-> <sup>7</sup> A tu reprensión huyeron; al sonido de tu trueno se apresuraron;  
-> <sup>8</sup> Subieron los montes, descendieron los valles, al lugar que tú les fundaste.  
-> <sup>9</sup> Pusísteles término, el cual no traspasarán; ni volverán á cubrir la tierra.  
-> <sup>10</sup> Tú eres el que envías las fuentes por los arroyos; van entre los montes.  
-> <sup>11</sup> Abrevan á todas las bestias del campo: quebrantan su sed los asnos montaraces.  
-> <sup>12</sup> Junto á aquellos habitarán las aves de los cielos; entre las ramas dan voces.  
-> <sup>13</sup> El que riega los montes desde sus aposentos: del fruto de sus obras se sacia la tierra.  
-> <sup>14</sup> El que hace producir el heno para las bestias, y la hierba para el servicio del hombre; sacando el pan de la tierra.  
-> <sup>15</sup> Y el vino que alegra el corazón del hombre, y el aceite que hace lucir el rostro, y el pan que sustenta el corazón del hombre.  
-> <sup>16</sup> Llénanse de jugo los árboles de Jehová, los cedros del Líbano que él plantó.  
-> <sup>17</sup> Allí anidan las aves; en las hayas hace su casa la cigüeña.  
-> <sup>18</sup> Los montes altos para las cabras monteses; las peñas, madrigueras para los conejos.  
-> <sup>19</sup> Hizo la luna para los tiempos: el sol conoce su ocaso.  
-> <sup>20</sup> Pone las tinieblas, y es la noche: en ella corretean todas las bestias de la selva.  
-> <sup>21</sup> Los leoncillos braman á la presa, y para buscar de Dios su comida.  
-> <sup>22</sup> Sale el sol, recógense, y échanse en sus cuevas.  
-> <sup>23</sup> Sale el hombre á su hacienda, y á su labranza hasta la tarde.  
-> <sup>24</sup> ¡Cuán muchas son tus obras, oh Jehová! Hiciste todas ellas con sabiduría: la tierra está llena de tus beneficios.  
-> <sup>25</sup> Asimismo esta gran mar y ancha de términos: en ella pescados sin número, animales pequeños y grandes.  
-> <sup>26</sup> Allí andan navíos; allí este leviathán que hiciste para que jugase en ella.  
-> <sup>27</sup> Todos ellos esperan en ti, para que les des su comida á su tiempo.  
-> <sup>28</sup> Les das, recogen; abres tu mano, hártanse de bien.  
-> <sup>29</sup> Escondes tu rostro, túrbanse: les quitas el espíritu, dejan de ser, y tórnanse en su polvo.  
-> <sup>30</sup> Envías tu espíritu, críanse: y renuevas la haz de la tierra.  
-> <sup>31</sup> Sea la gloria de Jehová para siempre; alégrese Jehová en sus obras;  
-> <sup>32</sup> El cual mira á la tierra, y ella tiembla; toca los montes, y humean.  
-> <sup>33</sup> A Jehová cantaré en mi vida: á mi Dios salmearé mientras viviere.  
-> <sup>34</sup> Serme ha suave hablar de él: yo me alegraré en Jehová.  
-> <sup>35</sup> Sean consumidos de la tierra los pecadores, y los impíos dejen de ser. Bendice, alma mía, á Jehová. Aleluya.  
+> <sup>1</sup> Del mismo David. Oh alma mia, bendice al Señor. Señor Dios mio, tú te has engrandecido mucho en gran manera.—Revestido te has de gloria y de majestad;  
+> <sup>2</sup> Cubierto estás de luz, como de un ropaje.—Extendiste los cielos como un pabellon ó cortina;  
+> <sup>3</sup> Y cubriste de aguas la parte superior de ellos.—Tú haces de las nubes tu carroza: corres sobre las alas de los vientos.  
+> <sup>4</sup> Haces que tus ángeles sean veloces como los vientos, y tus ministros activos como fuego abrasador.  
+> <sup>5</sup> Cimentaste la tierra sobre sus propias bases: no se desnivelará jamás.  
+> <sup>6</sup> Hallábase cubierta, como de una capa, de inmensas aguas; sobrepujaban estas los montes.  
+> <sup>7</sup> Á tu amenaza echaron á huir, amedrentadas del estampido de tu trueno.  
+> <sup>8</sup> Álzanse como montes, y abájanse como valles, en el lugar que les estableciste.  
+> <sup>9</sup> Fijásteles un término, que no traspasarán: no volverán ellas á cubrir la tierra.  
+> <sup>10</sup> Tú haces brotar las fuentes en los valles, y que filtren las aguas por en medio de los montes.  
+> <sup>11</sup> Con eso beberán todas las bestias del campo: á ellas correrán, acosados de la sed, los asnos monteses.  
+> <sup>12</sup> Junto á ellas habitarán las aves del cielo: desde entre las peñas harán sentir sus gorjeos.  
+> <sup>13</sup> Tú riegas los montes con las aguas que envias de lo alto: colmas la tierra de frutos que tú haces nacer.  
+> <sup>14</sup> Tú produces el heno para las bestias, y la yerba que da grano para el servicio de los hombres;—á fin de hacer salir pan del seno de la tierra,  
+> <sup>15</sup> Y el vino que recrea el corazon del hombre: de modo que, ungiéndose ó perfumándose, presente alegre su rostro, y con el pan corrobore sus fuerzas.  
+> <sup>16</sup> Llenarse han de jugo los árboles del campo, y los cedros del Líbano, que él plantó.  
+> <sup>17</sup> Allí harán las aves sus nidos:—á las cuales servirá de guia la casa ó nido de la cigüeña.  
+> <sup>18</sup> Los altos montes sirven de asilo á los ciervos; los peñascos de madriguera á los erizos.  
+> <sup>19</sup> El Señor crió la luna para regla de los tiempos. El sol observa puntualmente su ocaso.  
+> <sup>20</sup> Tú ordenaste las tinieblas, y quedó hecha la noche: en ella transitará toda fiera del bosque.  
+> <sup>21</sup> Rugen en busca de presa los cachorros de los leones, y claman á Dios por el alimento.  
+> <sup>22</sup> Mas así que el sol apunta, retíranse todos en tropel, y van á meterse en sus guaridas.  
+> <sup>23</sup> Sale entonces el hombre á su ocupacion y á su trabajo hasta la noche.  
+> <sup>24</sup> ¡Oh Señor, y cuán grandiosas son todas tus obras! Todo lo has hecho sábiamente: llena está la tierra de tus riquezas.  
+> <sup>25</sup> Tuyo es este mar tan grande y de tan anchurosos senos: en él peces sin cuento;—animales chicos y grandes.  
+> <sup>26</sup> Por él transitan las naves.—Ese dragon ó mónstruo que formaste, para que retozara entre sus olas;  
+> <sup>27</sup> Todos los animales esperan de tí que les des á su tiempo el alimento.  
+> <sup>28</sup> Tú se lo das, y acuden ellos á recogerle: en abriendo tú la mano, todos se hartarán de bienes.  
+> <sup>29</sup> Mas si tú apartas tu rostro, túrbanse: les quitas el espíritu, dejan de ser, y vuelven á parar en el polvo de que salieron.  
+> <sup>30</sup> Enviarás tu espíritu, y serán criados, y renovarás la faz de la tierra.  
+> <sup>31</sup> Sea para siempre celebrada la gloria del Señor. Complacerse ha el Señor en sus criaturas;  
+> <sup>32</sup> Aquel Señor que hace estremecer la tierra con sola una mirada, y que si toca los montes humean.  
+> <sup>33</sup> Yo cantaré toda mi vida las alabanzas del Señor: entonaré himnos á mi Dios mientras yo viviere.  
+> <sup>34</sup> Séanle aceptas mis palabras: en cuanto á mí, todas mis delicias las tengo en el Señor.  
+> <sup>35</sup> Desaparezcan de la tierra los pecadores y los inícuos; de suerte que no quede ninguno. Tú, oh alma mia, bendice al Señor.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1151,15 +1151,15 @@ Respuesta: La exigencia contradice esa enseñanza: no hay una sola forma cultura
 
 **El pasaje de esta clase**
 
-**Génesis 1:31**
+**Génesis 1,31**
 
-> <sup>31</sup> Y vió Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fué la tarde y la mañana el día sexto.  
+> <sup>31</sup> Y vió Dios todas las cosas que habia hecho: y eran en gran manera buenas. Con lo que de la tarde y de la mañana, se formó el dia sexto.  
 
-**Deuteronomio 30:19**
+**Deuteronomio 30,19**
 
-> <sup>19</sup> A los cielos y la tierra llamo por testigos hoy contra vosotros, que os he puesto delante la vida y la muerte, la bendición y la maldición: escoge pues la vida, porque vivas tú y tu simiente:  
+> <sup>19</sup> Yo invoco hoy por testigos al cielo y á la tierra, de que te he propuesto la vida y la muerte, la bendicion y la maldicion. Escoge desde ahora la vida, para que vivas tú y tu posteridad:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

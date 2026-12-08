@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,11 +66,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Eclesiastés 3:11**
+**Eclesiastés 3,11**
 
-> <sup>11</sup> Todo lo hizo hermoso en su tiempo: y aun el mundo dió en su corazón, de tal manera que no alcance el hombre la obra de Dios desde el principio hasta el cabo.  
+> <sup>11</sup> Todas las cosas que hizo Dios son buenas, usadas á su tiempo; y el Señor entregó el mundo á las vanas disputas de los hombres: de suerte que ninguno de ellos puede entender perfectamente las obras que Dios crió desde el principio hasta el fin.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,25 +278,25 @@ Respuesta: El que corre para apoyar a su equipo
 
 **El pasaje de esta clase**
 
-**Juan 3:1-15**
+**Juan 3,1-15**
 
-> <sup>1</sup> Y HABÍA un hombre de los Fariseos que se llamaba Nicodemo, príncipe de los Judíos.  
-> <sup>2</sup> Este vino á Jesús de noche, y díjole: Rabbí, sabemos que has venido de Dios por maestro; porque nadie puede hacer estas señales que tú haces, si no fuere Dios con él.  
-> <sup>3</sup> Respondió Jesús, y díjole: De cierto, de cierto te digo, que el que no naciere otra vez, no puede ver el reino de Dios.  
-> <sup>4</sup> Dícele Nicodemo: ¿Cómo puede el hombre nacer siendo viejo? ¿puede entrar otra vez en el vientre de su madre, y nacer?  
-> <sup>5</sup> Respondió Jesús: De cierto, de cierto te digo, que el que no naciere de agua y del Espíritu, no puede entrar en el reino de Dios.  
-> <sup>6</sup> Lo que es nacido de la carne, carne es; y lo que es nacido del Espíritu, espíritu es.  
-> <sup>7</sup> No te maravilles de que te dije: Os es necesario nacer otra vez.  
-> <sup>8</sup> El viento de donde quiere sopla, y oyes su sonido; mas ni sabes de dónde viene, ni á dónde vaya: así es todo aquel que es nacido del Espíritu.  
-> <sup>9</sup> Respondió Nicodemo, y díjole: ¿Cómo puede esto hacerse?  
-> <sup>10</sup> Respondió Jesús, y díjole: ¿Tú eres el maestro de Israel, y no sabes esto?  
-> <sup>11</sup> De cierto, de cierto te digo, que lo que sabemos hablamos, y lo que hemos visto, testificamos; y no recibís nuestro testimonio.  
-> <sup>12</sup> Si os he dicho cosas terrenas, y no creéis, ¿cómo creeréis si os dijere las celestiales?  
-> <sup>13</sup> Y nadie subió al cielo, sino el que descendió del cielo, el Hijo del hombre, que está en el cielo.  
-> <sup>14</sup> Y como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del hombre sea levantado;  
-> <sup>15</sup> Para que todo aquel que en él creyere, no se pierda, sino que tenga vida eterna.  
+> <sup>1</sup> Habia un hombre de la secta de los Phariséos, llamado Nicodemo, varon principal entre los Judíos,  
+> <sup>2</sup> El cual fué de noche á Jesus, y le dijo: Maestro, nosotros conocemos que eres un Maestro enviado de Dios para instruirnos: porque ninguno puede hacer los milagros que tú haces, á no tener á Dios consigo.  
+> <sup>3</sup> Respondióle Jesus: Pues en verdad, en verdad te digo, que quien no naciere de nuevo, no puede ver el reino de Dios ó tener parte en él.  
+> <sup>4</sup> Dícele Nicodemo: ¿Cómo puede nacer un hombre, siendo viejo? ¿puede acaso volver otra vez al seno de su madre para renacer?  
+> <sup>5</sup> En verdad, en verdad te digo, respondió Jesus, que quien no renaciere por el bautismo del agua, y la gracia del Espíritu Santo, no puede entrar en el reino de Dios.  
+> <sup>6</sup> Lo que ha nacido de la carne, carne es: mas lo que ha nacido del espíritu, es espíritu ó espiritual.  
+> <sup>7</sup> Por tanto no extrañes que te haya dicho: Os es preciso nacer otra vez.  
+> <sup>8</sup> Pues el espíritu ó el aire sopla donde quiere: y tú oyes su sonido, mas no sabes de dónde sale, ó á dónde va: eso mismo sucede al que nace del espíritu.  
+> <sup>9</sup> Preguntóle Nicodemo: ¿Cómo puede hacerse esto?  
+> <sup>10</sup> Respondióle Jesus: ¿Y tú eres maestro en Israél, y no entiendes estas cosas?  
+> <sup>11</sup> En verdad, en verdad te digo, que nosotros no hablamos sino lo que sabemos bien, y no atestiguamos sino lo que hemos visto, y vosotros con todo no admitís nuestro testimonio.  
+> <sup>12</sup> Si os he hablado de cosas de la tierra, y no me creeis: ¿cómo me creereis si os hablo de cosas del cielo?  
+> <sup>13</sup> Ello es así que nadie subió al cielo, sino aquel que ha descendido del cielo, á saber, el Hijo del hombre, que está en el cielo.  
+> <sup>14</sup> Al modo que Moysés en el desierto levantó en alto la serpiente de bronce: así tambien es menester que el Hijo del hombre sea levantado en alto:  
+> <sup>15</sup> Para que todo aquel que crea en él, no perezca, sino que logre la vida eterna.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -504,11 +504,11 @@ Respuesta: Se notan, aunque no se controla de dónde vienen ni adónde van
 
 **El pasaje de esta clase**
 
-**2 Corintios 4:18**
+**2 Corintios 4,18**
 
-> <sup>18</sup> No mirando nosotros á las cosas que se ven, sino á las que no se ven: porque las cosas que se ven son temporales, mas las que no se ven son eternas.  
+> <sup>18</sup> Y así no ponemos nosotros la mira en las cosas visibles, sino en las invisibles. Porque las que se ven, son transitorias: mas las que no se ven, son eternas.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -716,18 +716,18 @@ Respuesta: Muestra espiritualidad, no necesariamente religiosidad
 
 **El pasaje de esta clase**
 
-**1 Juan 4:20-21**
+**1 Juan 4,20-21**
 
-> <sup>20</sup> Si alguno dice, Yo amo á Dios, y aborrece á su hermano, es mentiroso. Porque el que no ama á su hermano al cual ha visto, ¿cómo puede amar á Dios á quien no ha visto?  
-> <sup>21</sup> Y nosotros tenemos este mandamiento de él: Que el que ama á Dios, ame también á su hermano.  
+> <sup>20</sup> Si alguno dice: sí, yo amo á Dios, al paso que aborrece á su hermano, es un mentiroso. Pues el que no ama á su hermano á quien ve, ¿á Dios, á quien no ve, cómo podrá amarle?  
+> <sup>21</sup> Y sobre todo tenemos este mandamiento de Dios: que quien ama á Dios, ame tambien á su hermano.  
 
-**Mateo 22:37-39**
+**Mateo 22,37-39**
 
-> <sup>37</sup> Y Jesús le dijo: Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente.  
-> <sup>38</sup> Este es el primero y el grande mandamiento.  
-> <sup>39</sup> Y el segundo es semejante á éste: Amarás á tu prójimo como á ti mismo.  
+> <sup>37</sup> Respondióle Jesus: Amarás al Señor Dios tuyo de todo tu corazon, y con toda tu alma, y con toda tu mente.  
+> <sup>38</sup> Este es el máximo y primer mandamiento.  
+> <sup>39</sup> El segundo es semejante á este, y es: Amarás á tu prójimo como á tí mismo.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -935,12 +935,12 @@ Respuesta: Lleva a una acción de inclusión lo que expresa en la fe
 
 **El pasaje de esta clase**
 
-**1 Pedro 3:15-16**
+**1 Pedro 3,15-16**
 
-> <sup>15</sup> Sino santificad al Señor Dios en vuestros corazones, y estad siempre aparejados para responder con mansedumbre y reverencia á cada uno que os demande razón de la esperanza que hay en vosotros:  
-> <sup>16</sup> Teniendo buena conciencia, para que en lo que murmuran de vosotros como de malhechores, sean confundidos los que blasfeman vuestra buena conversación en Cristo.  
+> <sup>15</sup> Sino bendecid en vuestros corazones al Señor Jesu-Christo prontos siempre á dar satisfaccion á cualquiera que os pida razon de la esperanza ó religion en que vivís:  
+> <sup>16</sup> Bien que debeis hacerlo con modestia, y circunspeccion, como quien tiene buena conciencia: por manera que, cuando murmuran de vosotros los que calumnian vuestro buen proceder en Christo, queden confundidos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1148,30 +1148,30 @@ Respuesta: Dar su razón con respeto y sin atacar
 
 **El pasaje de esta clase**
 
-**Juan 3:1-15**
+**Juan 3,1-15**
 
-> <sup>1</sup> Y HABÍA un hombre de los Fariseos que se llamaba Nicodemo, príncipe de los Judíos.  
-> <sup>2</sup> Este vino á Jesús de noche, y díjole: Rabbí, sabemos que has venido de Dios por maestro; porque nadie puede hacer estas señales que tú haces, si no fuere Dios con él.  
-> <sup>3</sup> Respondió Jesús, y díjole: De cierto, de cierto te digo, que el que no naciere otra vez, no puede ver el reino de Dios.  
-> <sup>4</sup> Dícele Nicodemo: ¿Cómo puede el hombre nacer siendo viejo? ¿puede entrar otra vez en el vientre de su madre, y nacer?  
-> <sup>5</sup> Respondió Jesús: De cierto, de cierto te digo, que el que no naciere de agua y del Espíritu, no puede entrar en el reino de Dios.  
-> <sup>6</sup> Lo que es nacido de la carne, carne es; y lo que es nacido del Espíritu, espíritu es.  
-> <sup>7</sup> No te maravilles de que te dije: Os es necesario nacer otra vez.  
-> <sup>8</sup> El viento de donde quiere sopla, y oyes su sonido; mas ni sabes de dónde viene, ni á dónde vaya: así es todo aquel que es nacido del Espíritu.  
-> <sup>9</sup> Respondió Nicodemo, y díjole: ¿Cómo puede esto hacerse?  
-> <sup>10</sup> Respondió Jesús, y díjole: ¿Tú eres el maestro de Israel, y no sabes esto?  
-> <sup>11</sup> De cierto, de cierto te digo, que lo que sabemos hablamos, y lo que hemos visto, testificamos; y no recibís nuestro testimonio.  
-> <sup>12</sup> Si os he dicho cosas terrenas, y no creéis, ¿cómo creeréis si os dijere las celestiales?  
-> <sup>13</sup> Y nadie subió al cielo, sino el que descendió del cielo, el Hijo del hombre, que está en el cielo.  
-> <sup>14</sup> Y como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del hombre sea levantado;  
-> <sup>15</sup> Para que todo aquel que en él creyere, no se pierda, sino que tenga vida eterna.  
+> <sup>1</sup> Habia un hombre de la secta de los Phariséos, llamado Nicodemo, varon principal entre los Judíos,  
+> <sup>2</sup> El cual fué de noche á Jesus, y le dijo: Maestro, nosotros conocemos que eres un Maestro enviado de Dios para instruirnos: porque ninguno puede hacer los milagros que tú haces, á no tener á Dios consigo.  
+> <sup>3</sup> Respondióle Jesus: Pues en verdad, en verdad te digo, que quien no naciere de nuevo, no puede ver el reino de Dios ó tener parte en él.  
+> <sup>4</sup> Dícele Nicodemo: ¿Cómo puede nacer un hombre, siendo viejo? ¿puede acaso volver otra vez al seno de su madre para renacer?  
+> <sup>5</sup> En verdad, en verdad te digo, respondió Jesus, que quien no renaciere por el bautismo del agua, y la gracia del Espíritu Santo, no puede entrar en el reino de Dios.  
+> <sup>6</sup> Lo que ha nacido de la carne, carne es: mas lo que ha nacido del espíritu, es espíritu ó espiritual.  
+> <sup>7</sup> Por tanto no extrañes que te haya dicho: Os es preciso nacer otra vez.  
+> <sup>8</sup> Pues el espíritu ó el aire sopla donde quiere: y tú oyes su sonido, mas no sabes de dónde sale, ó á dónde va: eso mismo sucede al que nace del espíritu.  
+> <sup>9</sup> Preguntóle Nicodemo: ¿Cómo puede hacerse esto?  
+> <sup>10</sup> Respondióle Jesus: ¿Y tú eres maestro en Israél, y no entiendes estas cosas?  
+> <sup>11</sup> En verdad, en verdad te digo, que nosotros no hablamos sino lo que sabemos bien, y no atestiguamos sino lo que hemos visto, y vosotros con todo no admitís nuestro testimonio.  
+> <sup>12</sup> Si os he hablado de cosas de la tierra, y no me creeis: ¿cómo me creereis si os hablo de cosas del cielo?  
+> <sup>13</sup> Ello es así que nadie subió al cielo, sino aquel que ha descendido del cielo, á saber, el Hijo del hombre, que está en el cielo.  
+> <sup>14</sup> Al modo que Moysés en el desierto levantó en alto la serpiente de bronce: así tambien es menester que el Hijo del hombre sea levantado en alto:  
+> <sup>15</sup> Para que todo aquel que crea en él, no perezca, sino que logre la vida eterna.  
 
-**1 Juan 4:20-21**
+**1 Juan 4,20-21**
 
-> <sup>20</sup> Si alguno dice, Yo amo á Dios, y aborrece á su hermano, es mentiroso. Porque el que no ama á su hermano al cual ha visto, ¿cómo puede amar á Dios á quien no ha visto?  
-> <sup>21</sup> Y nosotros tenemos este mandamiento de él: Que el que ama á Dios, ame también á su hermano.  
+> <sup>20</sup> Si alguno dice: sí, yo amo á Dios, al paso que aborrece á su hermano, es un mentiroso. Pues el que no ama á su hermano á quien ve, ¿á Dios, á quien no ve, cómo podrá amarle?  
+> <sup>21</sup> Y sobre todo tenemos este mandamiento de Dios: que quien ama á Dios, ame tambien á su hermano.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

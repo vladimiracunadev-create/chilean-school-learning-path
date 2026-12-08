@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,20 +66,20 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**1 Samuel 3:1-10**
+**1 Samuel 3,1-10**
 
-> <sup>1</sup> Y EL joven Samuel ministraba á Jehová delante de Eli: y la palabra de Jehová era de estima en aquellos días; no había visión manifiesta.  
-> <sup>2</sup> Y aconteció un día, que estando Eli acostado en su aposento, cuando sus ojos comenzaban á oscurecerse, que no podía ver,  
-> <sup>3</sup> Samuel estaba durmiendo en el templo de Jehová, donde el arca de Dios estaba: y antes que la lámpara de Dios fuese apagada,  
-> <sup>4</sup> Jehová llamó á Samuel; y él respondió: Heme aquí.  
-> <sup>5</sup> Y corriendo luego á Eli, dijo: Heme aquí; ¿para qué me llamaste? Y Eli le dijo: Yo no he llamado; vuélvete á acostar. Y él se volvió, y acostóse.  
-> <sup>6</sup> Y Jehová volvió á llamar otra vez á Samuel. Y levantándose Samuel vino á Eli, y dijo: Heme aquí; ¿para qué me has llamado? Y él dijo: Hijo mío, yo no he llamado; vuelve, y acuéstate.  
-> <sup>7</sup> Y Samuel no había conocido aún á Jehová, ni la palabra de Jehová le había sido revelada.  
-> <sup>8</sup> Jehová pues llamó la tercera vez á Samuel. Y él levantándose vino á Eli, y dijo: Heme aquí; ¿para qué me has llamado? Entonces entendió Eli que Jehová llamaba al joven.  
-> <sup>9</sup> Y dijo Eli á Samuel: Ve, y acuéstate: y si te llamare, dirás: Habla, Jehová, que tu siervo oye. Así se fué Samuel, y acostóse en su lugar.  
-> <sup>10</sup> Y vino Jehová, y paróse, y llamó como las otras veces: ¡Samuel, Samuel! Entonces Samuel dijo: Habla, que tu siervo oye.  
+> <sup>1</sup> Entre tanto el jóven Samuel proseguia sirviendo al Señor bajo la direccion de Helí; y la palabra del Señor ó revelacion era rara, y por consiguiente de mucha estima: no era comun en aquellos dias la profecía.  
+> <sup>2</sup> Sucedió pues un dia que estando Helí, cuyos ojos habian perdido ya la facultad de ver, acostado en su aposento,  
+> <sup>3</sup> Y Samuel durmiendo junto á él en el templo del Señor donde estaba el Arca de Dios; hé aquí que el Señor, antes que fuese apagada la lámpara de Dios, ó candelero de oro,  
+> <sup>4</sup> Llamó á Samuel; y respondiendo éste: Aquí estoy;  
+> <sup>5</sup> Corrió al punto á Helí, y díjole: Héme aquí, pues que me has llamado. Helí le dijo: No te he llamado, vuélvete á dormir. Fuése Samuel, y acostóse de nuevo.  
+> <sup>6</sup> Volvió el Señor por segunda vez á llamar á Samuel, y levantándose éste fué á Helí, y le dijo: Héme aquí, ya que me has llamado. Helí le respondió: Hijo mio, yo no te he llamado: vuélvete á dormir.  
+> <sup>7</sup> Y es que Samuel no conocia todavía la voz del Señor; pues hasta entonces no le habia sido revelada la palabra del Señor.  
+> <sup>8</sup> Repitió el Señor y llamó por tercera vez á Samuel; el cual levantándose volvió á Helí,  
+> <sup>9</sup> Diciendo: Héme aquí, pues que me has llamado. Con esto reconoció Helí que era el Señor quien llamaba al jóven; y dijo á Samuel: Vete á dormir; y si te llamare otra vez, responderás: Hablad, oh Señor, que vuestro siervo os escucha. Volvióse pues Samuel á su aposento, y se puso otra vez á dormir.  
+> <sup>10</sup> Vino entonces el Señor, y llegándose á Samuel, le llamó como las otras veces: Samuel, Samuel. A lo que respondió Samuel: Hablad, Señor, que vuestro siervo os escucha.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -288,34 +288,34 @@ Respuesta: Elí no decidió por él: según el relato, lo ayudó a reconocer la 
 
 **El pasaje de esta clase**
 
-**1 Corintios 12:4-27**
+**1 Corintios 12,4-27**
 
-> <sup>4</sup> Empero hay repartimiento de dones; mas el mismo Espíritu es.  
-> <sup>5</sup> Y hay repartimiento de ministerios; mas el mismo Señor es.  
-> <sup>6</sup> Y hay repartimiento de operaciones; mas el mismo Dios es el que obra todas las cosas en todos.  
-> <sup>7</sup> Empero á cada uno le es dada manifestación del Espíritu para provecho.  
-> <sup>8</sup> Porque á la verdad, á éste es dada por el Espíritu palabra de sabiduría; á otro, palabra de ciencia según el mismo Espíritu;  
-> <sup>9</sup> A otro, fe por el mismo Espíritu; y á otro, dones de sanidades por el mismo Espíritu;  
-> <sup>10</sup> A otro, operaciones de milagros; y á otro, profecía; y á otro, discreción de espíritus; y á otro, géneros de lenguas; y á otro, interpretación de lenguas.  
-> <sup>11</sup> Mas todas estas cosas obra uno y el mismo Espíritu, repartiendo particularmente á cada uno como quiere.  
-> <sup>12</sup> Porque de la manera que el cuerpo es uno, y tiene muchos miembros, empero todos los miembros del cuerpo, siendo muchos, son un cuerpo, así también Cristo.  
-> <sup>13</sup> Porque por un Espíritu somos todos bautizados en un cuerpo, ora Judíos ó Griegos, ora siervos ó libres; y todos hemos bebido de un mismo Espíritu.  
-> <sup>14</sup> Pues ni tampoco el cuerpo es un miembro, sino muchos.  
-> <sup>15</sup> Si dijere el pie: Porque no soy mano, no soy del cuerpo: ¿por eso no será del cuerpo?  
-> <sup>16</sup> Y si dijere la oreja: Porque no soy ojo, no soy del cuerpo: ¿por eso no será del cuerpo?  
-> <sup>17</sup> Si todo el cuerpo fuese ojo, ¿dónde estaría el oído? Si todo fuese oído, ¿dónde estaría el olfato?  
-> <sup>18</sup> Mas ahora Dios ha colocado los miembros cada uno de ellos en el cuerpo, como quiso.  
-> <sup>19</sup> Que si todos fueran un miembro, ¿dónde estuviera el cuerpo?  
-> <sup>20</sup> Mas ahora muchos miembros son á la verdad, empero un cuerpo.  
-> <sup>21</sup> Ni el ojo puede decir á la mano: No te he menester: ni asimismo la cabeza á los pies: No tengo necesidad de vosotros.  
-> <sup>22</sup> Antes, mucho más los miembros del cuerpo que parecen más flacos, son necesarios;  
-> <sup>23</sup> Y á aquellos del cuerpo que estimamos ser más viles, á éstos vestimos más honrosamente; y los que en nosotros son menos honestos, tienen más compostura.  
-> <sup>24</sup> Porque los que en nosotros son más honestos, no tienen necesidad: mas Dios ordenó el cuerpo, dando más abundante honor al que le faltaba;  
-> <sup>25</sup> Para que no haya desavenencia en el cuerpo, sino que los miembros todos se interesen los unos por los otros.  
-> <sup>26</sup> Por manera que si un miembro padece, todos los miembros á una se duelen; y si un miembro es honrado, todos los miembros á una se gozan.  
-> <sup>27</sup> Pues vosotros sois el cuerpo de Cristo, y miembros en parte.  
+> <sup>4</sup> Hay, sí, diversidad de dones espirituales, mas el Espíritu es uno mismo:  
+> <sup>5</sup> Hay tambien diversidad de ministerios, mas el Señor es uno mismo:  
+> <sup>6</sup> Hay asimismo diversidad de operaciones sobrenaturales, mas el mismo Dios es el que obra todas las cosas en todos.  
+> <sup>7</sup> Pero los dones visibles del Espíritu Santo se dan á cada uno para la utilidad.  
+> <sup>8</sup> Así el uno recibe del Espíritu Santo el don de hablar con profunda sabiduría: otro recibe del mismo Espíritu el don de hablar con mucha ciencia:  
+> <sup>9</sup> Á éste le da el mismo Espíritu una fe ó confianza extraordinaria: al otro la gracia de curar enfermedades por el mismo Espíritu:  
+> <sup>10</sup> Á quien el don de hacer milagros, á quien el don de profecía, á quien discrecion de espíritus, á quien don de hablar varios idiomas, á quien el de interpretar las palabras ó razonamientos.  
+> <sup>11</sup> Mas todas estas cosas las causa el mismo indivisible Espíritu, repartiéndolas á cada uno segun quiere.  
+> <sup>12</sup> Porque así como el cuerpo humano es uno, y tiene muchos miembros, y todos los miembros con ser muchos, son un solo cuerpo: así tambien el cuerpo místico de Christo.  
+> <sup>13</sup> Á cuyo fin todos nosotros somos bautizados en un mismo Espíritu para componer un solo cuerpo, ya seamos Judíos, ya Gentiles, ya esclavos, ya libres: y todos hemos bebido un mismo Espíritu.  
+> <sup>14</sup> Que ni tampoco el cuerpo es un solo miembro, sino el conjunto de muchos.  
+> <sup>15</sup> Si dijere el pié: Pues que no soy mano, no soy del cuerpo: ¿dejará por eso de ser del cuerpo?  
+> <sup>16</sup> Y si dijere la oreja: Pues que no soy ojo, no soy del cuerpo: ¿dejará por eso de ser del cuerpo?  
+> <sup>17</sup> Si todo el cuerpo fuese ojo: ¿dónde estaria el oido? Si fuese todo oido: ¿dónde estaria el olfato?  
+> <sup>18</sup> Mas ahora ha puesto Dios en el cuerpo muchos miembros, y los ha colocado en él como le plugo.  
+> <sup>19</sup> Que si todos fuesen un solo miembro: ¿dónde estaria el cuerpo?  
+> <sup>20</sup> Por eso ahora, aunque los miembros sean muchos, el cuerpo es uno.  
+> <sup>21</sup> Ni puede decir el ojo á la mano: No he menester tu ayuda: ni la cabeza á los piés: No me sois necesarios.  
+> <sup>22</sup> Antes bien aquellos miembros que parecen los mas débiles del cuerpo, son los mas necesarios:  
+> <sup>23</sup> Y á los miembros del cuerpo que juzgamos mas viles, á estos ceñimos de mayor adorno; y cubrimos con mas cuidado y honestidad aquellos que son menos honestos.  
+> <sup>24</sup> Al contrario nuestras partes ó miembros honestos, como la cara, manos, ojos, etc., no han menester nada de eso: pero Dios ha puesto tal órden en todo el cuerpo, que se honra mas lo que de suyo es menos digno de honor,  
+> <sup>25</sup> Á fin de que no haya cisma ó division en el cuerpo, antes tengan los miembros la misma solicitud unos de otros.  
+> <sup>26</sup> Por donde si un miembro padece, todos los miembros se compadecen: y si un miembro es honrado, todos los miembros se gozan con él.  
+> <sup>27</sup> Vosotros pues sois el cuerpo místico de Christo, y miembros unidos á otros miembros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -730,14 +730,14 @@ Respuesta: En este uso, laico es un fiel sin orden sagrado ni estado religioso, 
 
 **El pasaje de esta clase**
 
-**Mateo 5:13-16**
+**Mateo 5,13-16**
 
-> <sup>13</sup> Vosotros sois la sal de la tierra: y si la sal se desvaneciere ¿con qué será salada? no vale más para nada, sino para ser echada fuera y hollada de los hombres.  
-> <sup>14</sup> Vosotros sois la luz del mundo: una ciudad asentada sobre un monte no se puede esconder.  
-> <sup>15</sup> Ni se enciende una lámpara y se pone debajo de un almud, mas sobre el candelero, y alumbra á todos los que están en casa.  
-> <sup>16</sup> Así alumbre vuestra luz delante de los hombres, para que vean vuestras obras buenas, y glorifiquen á vuestro Padre que está en los cielos.  
+> <sup>13</sup> Vosotros sois la sal de la tierra. Y si la sal se hace insípida, ¿con qué se le volverá el sabor? para nada sirve ya, sino para ser arrojada y pisada de las gentes.  
+> <sup>14</sup> Vosotros sois la luz del mundo. No se puede encubrir una ciudad edificada sobre un monte:  
+> <sup>15</sup> Ni se enciende la luz para ponerla debajo de un celemin, sino sobre un candelero, á fin de que alumbre á todos los de la casa.  
+> <sup>16</sup> Brille así vuestra luz ante los hombres, de manera que vean vuestras buenas obras, y glorifiquen á vuestro Padre que está en los cielos.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -947,16 +947,16 @@ Respuesta: Su motivo es coherente con unir fe y tarea diaria, y aun así la orga
 
 **El pasaje de esta clase**
 
-**1 Corintios 12:21-26**
+**1 Corintios 12,21-26**
 
-> <sup>21</sup> Ni el ojo puede decir á la mano: No te he menester: ni asimismo la cabeza á los pies: No tengo necesidad de vosotros.  
-> <sup>22</sup> Antes, mucho más los miembros del cuerpo que parecen más flacos, son necesarios;  
-> <sup>23</sup> Y á aquellos del cuerpo que estimamos ser más viles, á éstos vestimos más honrosamente; y los que en nosotros son menos honestos, tienen más compostura.  
-> <sup>24</sup> Porque los que en nosotros son más honestos, no tienen necesidad: mas Dios ordenó el cuerpo, dando más abundante honor al que le faltaba;  
-> <sup>25</sup> Para que no haya desavenencia en el cuerpo, sino que los miembros todos se interesen los unos por los otros.  
-> <sup>26</sup> Por manera que si un miembro padece, todos los miembros á una se duelen; y si un miembro es honrado, todos los miembros á una se gozan.  
+> <sup>21</sup> Ni puede decir el ojo á la mano: No he menester tu ayuda: ni la cabeza á los piés: No me sois necesarios.  
+> <sup>22</sup> Antes bien aquellos miembros que parecen los mas débiles del cuerpo, son los mas necesarios:  
+> <sup>23</sup> Y á los miembros del cuerpo que juzgamos mas viles, á estos ceñimos de mayor adorno; y cubrimos con mas cuidado y honestidad aquellos que son menos honestos.  
+> <sup>24</sup> Al contrario nuestras partes ó miembros honestos, como la cara, manos, ojos, etc., no han menester nada de eso: pero Dios ha puesto tal órden en todo el cuerpo, que se honra mas lo que de suyo es menos digno de honor,  
+> <sup>25</sup> Á fin de que no haya cisma ó division en el cuerpo, antes tengan los miembros la misma solicitud unos de otros.  
+> <sup>26</sup> Por donde si un miembro padece, todos los miembros se compadecen: y si un miembro es honrado, todos los miembros se gozan con él.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1166,11 +1166,11 @@ Respuesta: Su deseo no demuestra superioridad; puede decir que lo prefiere para 
 
 **El pasaje de esta clase**
 
-**1 Pedro 4:10**
+**1 Pedro 4,10**
 
-> <sup>10</sup> Cada uno según el don que ha recibido, adminístrelo á los otros, como buenos dispensadores de las diferentes gracias de Dios.  
+> <sup>10</sup> Comunique cada cual al prójimo la gracia ó don, segun que la recibió, como buenos dispensadores de los dones de Dios, los cuales son de muchas maneras.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

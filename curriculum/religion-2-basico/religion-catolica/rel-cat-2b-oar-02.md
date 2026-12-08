@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,12 +66,12 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Eclesiastés 4:9-10**
+**Eclesiastés 4,9-10**
 
-> <sup>9</sup> Mejores son dos que uno; porque tienen mejor paga de su trabajo.  
-> <sup>10</sup> Porque si cayeren, el uno levantará á su compañero: mas ¡ay del solo! que cuando cayere, no habrá segundo que lo levante.  
+> <sup>9</sup> Mejor es pues vivir dos juntos que uno solo; porque es ventajoso el estar en compañía.  
+> <sup>10</sup> Si uno va á caer, el otro le sostiene. Pero ¡ay del hombre que está solo! pues si cae, no tiene quien le levante.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -278,22 +278,22 @@ Respuesta: Lila guarda los libros y Beto junta las sillas
 
 **El pasaje de esta clase**
 
-**Marcos 2:1-12**
+**Marcos 2,1-12**
 
-> <sup>1</sup> Y ENTRÓ otra vez en Capernaum después de algunos días, y se oyó que estaba en casa.  
-> <sup>2</sup> Y luego se juntaron á él muchos, que ya no cabían ni aun á la puerta; y les predicaba la palabra.  
-> <sup>3</sup> Entonces vinieron á él unos trayendo un paralítico, que era traído por cuatro.  
-> <sup>4</sup> Y como no podían llegar á él á causa del gentío, descubrieron el techo de donde estaba, y haciendo abertura, bajaron el lecho en que yacía el paralítico.  
-> <sup>5</sup> Y viendo Jesús la fe de ellos, dice al paralítico: Hijo, tus pecados te son perdonados.  
-> <sup>6</sup> Y estaban allí sentados algunos de los escribas, los cuales pensando en sus corazones,  
-> <sup>7</sup> Decían: ¿Por qué habla éste así? Blasfemias dice. ¿Quién puede perdonar pecados, sino solo Dios?  
-> <sup>8</sup> Y conociendo luego Jesús en su espíritu que pensaban así dentro de sí mismos, les dijo: ¿Por qué pensáis estas cosas en vuestros corazones?  
-> <sup>9</sup> ¿Qué es más fácil, decir al paralítico: Tus pecados te son perdonados, ó decirle: Levántate, y toma tu lecho y anda?  
-> <sup>10</sup> Pues para que sepáis que el Hijo del hombre tiene potestad en la tierra de perdonar los pecados, (dice al paralítico):  
-> <sup>11</sup> A ti te digo: Levántate, y toma tu lecho, y vete á tu casa.  
-> <sup>12</sup> Entonces él se levantó luego, y tomando su lecho, se salió delante de todos, de manera que todos se asombraron, y glorificaron á Dios, diciendo: Nunca tal hemos visto.  
+> <sup>1</sup> Al cabo de algunos dias volvió á entrar en Capharnaum:  
+> <sup>2</sup> Y corriendo la voz de que estaba en la casa, acudieron muchos en tanto número, que no cabian ni dentro ni aun fuera delante de la puerta, y él les anunciaba la palabra de Dios.  
+> <sup>3</sup> Entonces llegaron unos conduciendo á cierto paralítico, que llevaban entre cuatro.  
+> <sup>4</sup> Y no pudiendo presentárselo por causa del gentío que estaba al rededor, descubrieron el techo por la parte bajo la cual estaba Jesus: y por su abertura descolgaron la camilla en que yacia el paralítico.  
+> <sup>5</sup> Viendo Jesus la fe de aquellos hombres, dijo al paralítico: Hijo, tus pecados te son perdonados.  
+> <sup>6</sup> Estaban allí sentados algunos de los Escribas, y decian en su interior:  
+> <sup>7</sup> ¿Qué es lo que éste habla? Este hombre blasfema. ¿Quién puede perdonar pecados, sino solo Dios?  
+> <sup>8</sup> Mas como Jesus penetrase al momento con su espíritu esto mismo que interiormente pensaban, díceles: ¿Qué andais revolviendo esos pensamientos en vuestros corazones?  
+> <sup>9</sup> ¿Qué es mas fácil, decir al paralítico: Tus pecados te son perdonados: ó decir: Levántate, toma tu camilla, y camina?  
+> <sup>10</sup> Pues para que sepais que el que se llama Hijo del hombre tiene potestad en la tierra de perdonar pecados: Levántate, (dijo al paralítico)  
+> <sup>11</sup> Yo te lo digo: coge tu camilla, y vete á tu casa.  
+> <sup>12</sup> Y al instante se puso en pié, y, cargando con su camilla, se marchó á vista de todo el mundo, de forma que todos estaban pasmados, y dando gloria á Dios decian: Jamás habíamos visto cosa semejante.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -500,12 +500,12 @@ Respuesta: Primero abrieron el techo
 
 **El pasaje de esta clase**
 
-**Juan 13:34-35**
+**Juan 13,34-35**
 
-> <sup>34</sup> Un mandamiento nuevo os doy: Que os améis unos á otros: como os he amado, que también os améis los unos á los otros.  
-> <sup>35</sup> En esto conocerán todos que sois mis discípulos, si tuviereis amor los unos con los otros.  
+> <sup>34</sup> Entre tanto un nuevo mandamiento os doy, y es: Que os ameis unos á otros: y que del modo que yo os he amado á vosotros, así tambien os ameis recíprocamente.  
+> <sup>35</sup> Por aquí conocerán todos que sois mis discípulos, si os teneis un tal amor unos á otros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -712,11 +712,11 @@ Respuesta: Según Juan, Jesús pidió a sus discípulos quererse unos a otros
 
 **El pasaje de esta clase**
 
-**Gálatas 6:2**
+**Gálatas 6,2**
 
-> <sup>2</sup> Sobrellevad los unos las cargas de los otros; y cumplid así la ley de Cristo.  
+> <sup>2</sup> Comportad las cargas unos de otros, y con eso cumplireis la Ley de Christo.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -923,11 +923,11 @@ Respuesta: No; avisan a un adulto
 
 **El pasaje de esta clase**
 
-**Lucas 6:31**
+**Lucas 6,31**
 
-> <sup>31</sup> Y como queréis que os hagan los hombres, así hacedles también vosotros:  
+> <sup>31</sup> Tratad á los hombres de la misma manera que quisierais que ellos os tratasen á vosotros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1134,20 +1134,20 @@ Respuesta: Lo escucha con atención
 
 **El pasaje de esta clase**
 
-**Marcos 2:3-4**
+**Marcos 2,3-4**
 
-> <sup>3</sup> Entonces vinieron á él unos trayendo un paralítico, que era traído por cuatro.  
-> <sup>4</sup> Y como no podían llegar á él á causa del gentío, descubrieron el techo de donde estaba, y haciendo abertura, bajaron el lecho en que yacía el paralítico.  
+> <sup>3</sup> Entonces llegaron unos conduciendo á cierto paralítico, que llevaban entre cuatro.  
+> <sup>4</sup> Y no pudiendo presentárselo por causa del gentío que estaba al rededor, descubrieron el techo por la parte bajo la cual estaba Jesus: y por su abertura descolgaron la camilla en que yacia el paralítico.  
 
-**Juan 13:34**
+**Juan 13,34**
 
-> <sup>34</sup> Un mandamiento nuevo os doy: Que os améis unos á otros: como os he amado, que también os améis los unos á los otros.  
+> <sup>34</sup> Entre tanto un nuevo mandamiento os doy, y es: Que os ameis unos á otros: y que del modo que yo os he amado á vosotros, así tambien os ameis recíprocamente.  
 
-**Lucas 6:31**
+**Lucas 6,31**
 
-> <sup>31</sup> Y como queréis que os hagan los hombres, así hacedles también vosotros:  
+> <sup>31</sup> Tratad á los hombres de la misma manera que quisierais que ellos os tratasen á vosotros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

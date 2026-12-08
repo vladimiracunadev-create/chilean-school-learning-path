@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,11 +66,11 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Amós 5:24**
+**Amós 5,24**
 
-> <sup>24</sup> Antes corra el juicio como las aguas, y la justicia como impetuoso arroyo.  
+> <sup>24</sup> Sino que la venganza mia se derramará como agua, y la justicia cual torrente impetuoso.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -280,34 +280,34 @@ Respuesta: La imagen pide una justicia permanente y abundante, no un acto aislad
 
 **El pasaje de esta clase**
 
-**2 Samuel 12:1-7**
+**2 Samuel 12,1-7**
 
-> <sup>1</sup> Y ENVIÓ Jehová á Nathán á David, el cual viniendo á él, díjole: Había dos hombres en una ciudad, el uno rico, y el otro pobre.  
-> <sup>2</sup> El rico tenía numerosas ovejas y vacas:  
-> <sup>3</sup> Mas el pobre no tenía más que una sola cordera, que él había comprado y criado, y que había crecido con él y con sus hijos juntamente, comiendo de su bocado, y bebiendo de su vaso, y durmiendo en su seno: y teníala como á una hija.  
-> <sup>4</sup> Y vino uno de camino al hombre rico; y él no quiso tomar de sus ovejas y de sus vacas, para guisar al caminante que le había venido, sino que tomó la oveja de aquel hombre pobre, y aderezóla para aquél que le había venido.  
-> <sup>5</sup> Entonces se encendió el furor de David en gran manera contra aquel hombre, y dijo á Nathán: Vive Jehová, que el que tal hizo es digno de muerte.  
-> <sup>6</sup> Y que él debe pagar la cordera con cuatro tantos, porque hizo esta tal cosa, y no tuvo misericordia.  
-> <sup>7</sup> Entonces dijo Nathán á David: Tú eres aquel hombre. Así ha dicho Jehová, Dios de Israel: Yo te ungí por rey sobre Israel, y te libré de la mano de Saúl;  
+> <sup>1</sup> El Señor pues envió Nathán á David, al cual dijo Nathán luego de llegado: Habia dos hombres en una ciudad de tu reino, el uno rico, y el otro pobre.  
+> <sup>2</sup> Tenia el rico ovejas y bueyes en grandísimo número:  
+> <sup>3</sup> El pobre no tenia nada mas que una ovejita que habia comprado y criado, y que habia crecido en su casa entre sus hijos, comiendo de su pan, y bebiendo en su vaso, y durmiendo en su seno, y la queria como si fuera una hija suya.  
+> <sup>4</sup> Mas habiendo llegado un huésped á casa del rico, no quiso éste tocar á sus ovejas, ni á sus bueyes para dar el convite al forastero que le habia llegado; sino que quitó la ovejita al pobre, y aderezóla para dar de comer al huésped que tenia en casa.  
+> <sup>5</sup> Oido esto David, altamente indignado contra aquel hombre, dijo á Nathán: Vive Dios, que hombre que tal hizo es reo de muerte.  
+> <sup>6</sup> Pagará cuatro veces la oveja, por haber hecho ese atentado, y no haber tenido consideracion al pobre.  
+> <sup>7</sup> Dijo entonces Nathán á David: Ese hombre eres tú. Esto dice el Señor Dios de Israél: Yo te ungí rey de Israél, y te libré de la mano de Saul:  
 
-**Amós 5:21-24**
+**Amós 5,21-24**
 
-> <sup>21</sup> Aborrecí, abominé vuestras solemnidades, y no me darán buen olor vuestras asambleas.  
-> <sup>22</sup> Y si me ofreciereis holocaustos y vuestros presentes, no los recibiré; ni miraré á los pacíficos de vuestros engordados.  
-> <sup>23</sup> Quita de mí la multitud de tus cantares, que no escucharé las salmodias de tus instrumentos.  
-> <sup>24</sup> Antes corra el juicio como las aguas, y la justicia como impetuoso arroyo.  
+> <sup>21</sup> Yo aborrezco y desecho vuestras festividades, ni me es agradable el olor de los sacrificios en vuestras reuniones.  
+> <sup>22</sup> Y cuando vosotros me presentareis vuestros holocaustos y dones, yo no los aceptaré: ni volveré mi vista hácia las gordas víctimas que me ofrecereis en voto.  
+> <sup>23</sup> Lejos de mí vuestros tumultuosos ó estrepitosos himnos; yo no escucharé las canciones al son de vuestra lira.  
+> <sup>24</sup> Sino que la venganza mia se derramará como agua, y la justicia cual torrente impetuoso.  
 
-**Jeremías 1:4-10**
+**Jeremías 1,4-10**
 
-> <sup>4</sup> Fué pues palabra de Jehová á mí, diciendo:  
-> <sup>5</sup> Antes que te formase en el vientre te conocí, y antes que salieses de la matriz te santifiqué, te dí por profeta á las gentes.  
-> <sup>6</sup> Y yo dije: ¡Ah! ¡ah! ¡Señor Jehová! He aquí, no sé hablar, porque soy niño.  
-> <sup>7</sup> Y díjome Jehová: No digas, soy niño; porque á todo lo que te enviaré irás tú, y dirás todo lo que te mandaré.  
-> <sup>8</sup> No temas delante de ellos, porque contigo soy para librarte, dice Jehová.  
-> <sup>9</sup> Y extendió Jehová su mano, y tocó sobre mi boca; y díjome Jehová: He aquí he puesto mis palabras en tu boca.  
-> <sup>10</sup> Mira que te he puesto en este día sobre gentes y sobre reinos, para arrancar y para destruir, y para arruinar y para derribar, y para edificar y para plantar.  
+> <sup>4</sup> Y el Señor me habló, diciendo:  
+> <sup>5</sup> Antes que yo te formara en el seno materno te conocí; y antes que tú nacieras te santifiqué ó segregué, y te destiné para Profeta entre las naciones.  
+> <sup>6</sup> A lo que dije yo: ¡Ah! ¡ah! ¡Señor Dios! ¡Ah! bien veis vos que yo casi no sé hablar, porque soy todavía un jovencito.  
+> <sup>7</sup> Y me replicó el Señor: No digas, soy un jovencito: porque con mi auxilio tú ejecutarás todas las cosas para las cuales te comisione, y todo cuanto yo te encomiende que digas, lo dirás.  
+> <sup>8</sup> No temas la presencia de aquellos á quienes te enviaré: porque contigo estoy yo para sacarte de cualquier embarazo, dice el Señor.  
+> <sup>9</sup> Despues alargó el Señor su mano, y tocó mis labios; y añadióme el Señor: Mira, Yo pongo mis palabras en tu boca:  
+> <sup>10</sup> Hé aquí que hoy te doy autoridad sobre las naciones y sobre los reinos para intimarles que los voy á desarraigar, y destruir, y arrasar, y disipar, y á edificar y plantar otros.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -722,17 +722,17 @@ Respuesta: El hecho no se aplaude ni se condena de antemano: primero se examina 
 
 **El pasaje de esta clase**
 
-**Éxodo 23:1**
+**Éxodo 23,1**
 
-> <sup>1</sup> NO admitirás falso rumor. No te concertarás con el impío para ser testigo falso.  
+> <sup>1</sup> No des oidos á calumniadores: ni te prestarás á decir falso testimonio en favor del impío.  
 
-**Mateo 18:15-17**
+**Mateo 18,15-17**
 
-> <sup>15</sup> Por tanto, si tu hermano pecare contra ti, ve, y redargúyele entre ti y él solo: si te oyere, has ganado á tu hermano.  
-> <sup>16</sup> Mas si no te oyere, toma aún contigo uno ó dos, para que en boca de dos ó de tres testigos conste toda palabra.  
-> <sup>17</sup> Y si no oyere á ellos, dilo á la iglesia: y si no oyere á la iglesia, tenle por étnico y publicano.  
+> <sup>15</sup> Que si tu hermano pecare contra tí ó cayere en alguna culpa, vé y corrígele estando á solas con él: si te escucha, habrás ganado á tu hermano:  
+> <sup>16</sup> Si no hiciere caso de tí, todavía válete de una, ó dos personas, á fin de que todo sea confirmado con la autoridad de dos ó tres testigos.  
+> <sup>17</sup> Y si no los escuchare, díselo á la Iglesia: pero si ni á la misma Iglesia oyere, tenle como por gentil y publicano.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -942,13 +942,13 @@ Respuesta: El aviso llega a quien puede investigar, sin acusaciones públicas ni
 
 **El pasaje de esta clase**
 
-**1 Tesalonicenses 5:19-21**
+**1 Tesalonicenses 5,19-21**
 
-> <sup>19</sup> No apaguéis el Espíritu.  
-> <sup>20</sup> No menospreciéis las profecías.  
-> <sup>21</sup> Examinadlo todo; retened lo bueno.  
+> <sup>19</sup> No apagueis el Espíritu de Dios.  
+> <sup>20</sup> No desprecieis las profecías, apreciadlas mucho.  
+> <sup>21</sup> Examinad, sí, todas las cosas: y ateneos á lo bueno y conforme al Evangelio.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1158,11 +1158,11 @@ Respuesta: La emoción no suple las faltas; conviene pedir pruebas antes de apoy
 
 **El pasaje de esta clase**
 
-**Miqueas 6:8**
+**Miqueas 6,8**
 
-> <sup>8</sup> Oh hombre, él te ha declarado qué sea lo bueno, y qué pida de ti Jehová: solamente hacer juicio, y amar misericordia, y humillarte para andar con tu Dios.  
+> <sup>8</sup> Oh hombre, responde el Profeta, yo te mostraré lo que conviene hacer, y lo que el Señor pide de tí: que es el que obres con justicia, y que ames la misericordia, y que andes solícito en el servicio de tu Dios.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 

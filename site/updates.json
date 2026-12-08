@@ -5,7 +5,17 @@
   "updates": [
     {
       "date": "2026-12-08",
-      "title": "Diccionarios de consulta: japonés",
+      "title": "Religión Católica: pasajes bíblicos en Torres Amat",
+      "summary": [
+        "Las **372 clases** de Religión Católica con pasaje bíblico muestran ahora la traducción católica de Félix Torres Amat (edición de Barcelona, 1883-1884, de la Vulgata), de dominio público, en lugar de la Reina-Valera 1909. Incluye el pasaje deuterocanónico (Sabiduría 11), que antes no se mostraba.",
+        "Texto: 1.009 versículos de 35 libros. Transcripción digital Emendatio (CC0) y **segunda lectura propia, versículo a versículo contra la imagen**: 6 correcciones de tilde o puntuación y una errata de imprenta. Prueba de control: 13 errores sembrados, 13 detectados.",
+        "Ortografía de 1884 sin modernizar; cuando la numeración de la Vulgata difiere de la referencia, la página lo avisa. Las clases evangélicas y ortodoxas siguen con la Reina-Valera 1909.",
+        "Límites: lectura hecha por instancias de IA; sin revisión humana ni de autoridad religiosa; no es la Biblia de uso litúrgico en Chile. Fuentes y licencia en `sources/biblia/README.md`."
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Diccionarios de consulta: italiano",
       "summary": [
         "Diccionario de consulta de japonés, sin clases, cuadernos ni objetivos: A1 527, A2 731, B1 1.031 entradas, sin repetir entre etapas.",
         "Escritura japonesa con kana y rōmaji; equivalencia muy aproximada con JLPT N5 a N3, sin copiar sus listas; sin acento tonal.",
@@ -20,16 +30,6 @@
         "Diccionario de consulta de chino mandarín, sin clases, cuadernos ni objetivos: A1 526, A2 728, B1 1.026 entradas, sin repetir entre etapas.",
         "Caracteres simplificados, pinyin con tonos y clasificadores; equivalencia muy aproximada con los primeros niveles HSK, sin copiar sus listas.",
         "Cada archivo dice qué se encontró (07-12-2026) y cómo lo implementan los colegios (art. 31 de la Ley General de Educación; docentes apoyados por el Mineduc y examen HSK).",
-        "Cada entrada pasó por un lector de IA distinto del autor. Límites: sin revisión humana ni audio; la pronunciación no se cotejó con un diccionario de pronunciación."
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Diccionarios de consulta: portugués",
-      "summary": [
-        "Diccionario de consulta de portugués, sin clases, cuadernos ni objetivos: A1 516, A2 725, B1 1.001 entradas, sin repetir entre etapas.",
-        "Portugués de Brasil: sustantivos con artículo y plural; verbos con presente y pasado.",
-        "Cada archivo dice qué se encontró (07-12-2026) y cómo lo implementan los colegios (art. 31 de la Ley General de Educación; certificado Celpe-Bras).",
         "Cada entrada pasó por un lector de IA distinto del autor. Límites: sin revisión humana ni audio; la pronunciación no se cotejó con un diccionario de pronunciación."
       ]
     }

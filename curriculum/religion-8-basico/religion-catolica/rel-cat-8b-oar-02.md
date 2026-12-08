@@ -38,9 +38,9 @@
 - [Programa de Religión Católica (PDF publicado por la institución religiosa)](https://www.iglesia.cl/documentos_sac/19062020_614pm_5eed38bfd5224.pdf)
 
 ## Lecturas y textos
-Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Reina-Valera 1909, una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
+Cada clase indica sus referencias bíblicas y muestra el texto de esos pasajes en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata), una traducción antigua de dominio público (sources/biblia/README.md). Las traducciones modernas de uso común están protegidas y no se copian: para leer con tu comunidad se usa la Biblia que determine la autoridad religiosa o el establecimiento.
 
-Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Reina-Valera 1909 (dominio público).
+Este repositorio no reproduce textos protegidos de los programas ni traducciones bíblicas protegidas; los pasajes bíblicos se muestran en la Biblia de Torres Amat (edición de 1884, traducida de la Vulgata) (dominio público).
 
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
@@ -66,14 +66,14 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 
 **El pasaje de esta clase**
 
-**Marcos 10:13-16**
+**Marcos 10,13-16**
 
-> <sup>13</sup> Y le presentaban niños para que los tocase; y los discípulos reñían á los que los presentaban.  
-> <sup>14</sup> Y viéndolo Jesús, se enojó, y les dijo: Dejad los niños venir, y no se lo estorbéis; porque de los tales es el reino de Dios.  
-> <sup>15</sup> De cierto os digo, que el que no recibiere el reino de Dios como un niño, no entrará en él.  
-> <sup>16</sup> Y tomándolos en los brazos, poniendo las manos sobre ellos, los bendecía.  
+> <sup>13</sup> Como le presentasen unos niños para que los tocase y bendijese, los discípulos reñian á los que venian á presentárselos.  
+> <sup>14</sup> Lo que advirtiendo Jesus, lo llevó muy á mal, y les dijo: Dejad que vengan á mí los niños, y no se lo estorbeis: porque de los que se asemejan á ellos es el reino de Dios.  
+> <sup>15</sup> En verdad os digo, que quien no recibiere como niño inocente el reino de Dios, no entrará en él.  
+> <sup>16</sup> Y estrechándolos entre sus brazos, y poniendo sobre ellos las manos, los bendecia.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -283,33 +283,33 @@ Respuesta: Los abraza, pone las manos sobre ellos y los bendice
 
 **El pasaje de esta clase**
 
-**Lucas 24:13-35**
+**Lucas 24,13-35**
 
-> <sup>13</sup> Y he aquí, dos de ellos iban el mismo día á una aldea que estaba de Jerusalem sesenta estadios, llamada Emmaús.  
-> <sup>14</sup> E iban hablando entre sí de todas aquellas cosas que habían acaecido.  
-> <sup>15</sup> Y aconteció que yendo hablando entre sí, y preguntándose el uno al otro, el mismo Jesús se llegó, é iba con ellos juntamente.  
-> <sup>16</sup> Mas los ojos de ellos estaban embargados, para que no le conociesen.  
-> <sup>17</sup> Y díjoles: ¿Qué pláticas son estas que tratáis entre vosotros andando, y estáis tristes?  
-> <sup>18</sup> Y respondiendo el uno, que se llamaba Cleofas, le dijo: ¿Tú sólo peregrino eres en Jerusalem, y no has sabido las cosas que en ella han acontecido estos días?  
-> <sup>19</sup> Entonces él les dijo: ¿Qué cosas? Y ellos le dijeron: De Jesús Nazareno, el cual fué varón profeta, poderoso en obra y en palabra delante de Dios y de todo el pueblo;  
-> <sup>20</sup> Y cómo le entregaron los príncipes de los sacerdotes y nuestros príncipes á condenación de muerte, y le crucificaron.  
-> <sup>21</sup> Mas nosotros esperábamos que él era el que había de redimir á Israel: y ahora sobre todo esto, hoy es el tercer día que esto ha acontecido.  
-> <sup>22</sup> Aunque también unas mujeres de los nuestros nos han espantado, las cuales antes del día fueron al sepulcro:  
-> <sup>23</sup> Y no hallando su cuerpo, vinieron diciendo que también habían visto visión de ángeles, los cuales dijeron que él vive.  
-> <sup>24</sup> Y fueron algunos de los nuestros al sepulcro, y hallaron así como las mujeres habían dicho; mas á él no le vieron.  
-> <sup>25</sup> Entonces él les dijo: ¡Oh insensatos, y tardos de corazón para creer todo lo que los profetas han dicho!  
-> <sup>26</sup> ¿No era necesario que el Cristo padeciera estas cosas, y que entrara en su gloria?  
-> <sup>27</sup> Y comenzando desde Moisés, y de todos los profetas, declarábales en todas las Escrituras lo que de él decían.  
-> <sup>28</sup> Y llegaron á la aldea á donde iban: y él hizo como que iba más lejos.  
-> <sup>29</sup> Mas ellos le detuvieron por fuerza, diciendo: Quédate con nosotros, porque se hace tarde, y el día ya ha declinado. Entró pues á estarse con ellos.  
-> <sup>30</sup> Y aconteció, que estando sentado con ellos á la mesa, tomando el pan, bendijo, y partió, y dióles.  
-> <sup>31</sup> Entonces fueron abiertos los ojos de ellos, y le conocieron; mas él se desapareció de los ojos de ellos.  
-> <sup>32</sup> Y decían el uno al otro: ¿No ardía nuestro corazón en nosotros, mientras nos hablaba en el camino, y cuando nos abría las Escrituras?  
-> <sup>33</sup> Y levantándose en la misma hora, tornáronse á Jerusalem, y hallaron á los once reunidos, y á los que estaban con ellos.  
-> <sup>34</sup> Que decían: Ha resucitado el Señor verdaderamente, y ha aparecido á Simón.  
-> <sup>35</sup> Entonces ellos contaban las cosas que les habían acontecido en el camino, y cómo había sido conocido de ellos al partir el pan.  
+> <sup>13</sup> En este mismo dia dos de ellos iban á una aldea llamada Emmaús, distante de Jerusalem el espacio de sesenta estadios.  
+> <sup>14</sup> Y conversaban entre sí de todas las cosas que habian acontecido.  
+> <sup>15</sup> Mientras así discurrian y conferenciaban recíprocamente, él mismo Jesus juntándose con ellos caminaba en su compañía:  
+> <sup>16</sup> Mas sus ojos estaban como deslumbrados para que no le reconociesen.  
+> <sup>17</sup> Díjoles pues: ¿Qué conversacion es esa que, caminando, llevais entre los dos, y por qué estais tan tristes?  
+> <sup>18</sup> Uno de ellos, llamado Cleophas, respondiendo le dijo: ¿Tú solo eres tan extranjero en Jerusalem, que no sabes lo que ha pasado en ella estos dias?  
+> <sup>19</sup> Replicó él: ¿Qué? Lo de Jesus Nazareno, respondieron, el cual fué un Profeta, poderoso en obras y en palabras, á los ojos de Dios y de todo el pueblo:  
+> <sup>20</sup> Y cómo los príncipes de los sacerdotes y nuestros jefes le entregaron á Pilato para que fuese condenado á muerte, y le han crucificado:  
+> <sup>21</sup> Mas nosotros esperábamos que él era el que habia de redimir á Israél: y no obstante, despues de todo esto, hé aquí que estamos ya en el tercer dia despues que acaecieron dichas cosas.  
+> <sup>22</sup> Bien es verdad que algunas mujeres de entre nosotros nos han sobresaltado, porque antes de ser de dia fueron al sepulcro,  
+> <sup>23</sup> Y, no habiendo hallado su cuerpo, volvieron, diciendo habérseles aparecido unos ángeles, los cuales les han asegurado que está vivo.  
+> <sup>24</sup> Con eso algunos de los nuestros han ido al sepulcro, y hallado ser cierto lo que las mujeres dijeron: pero á Jesus no le han encontrado.  
+> <sup>25</sup> Entonces les dijo él: ¡Oh necios, y tardos de corazon para creer todo lo que anunciaron ya los profetas!  
+> <sup>26</sup> Pues qué, ¿por ventura no era conveniente que el Christo padeciese todas estas cosas, y entrase así en su gloria?  
+> <sup>27</sup> Y empezando por Moysés, y discurriendo por todos los profetas, les interpretaba en todas las Escrituras los lugares que hablaban de él.  
+> <sup>28</sup> En esto llegaron cerca de la aldea á donde iban: y él hizo ademan de pasar adelante.  
+> <sup>29</sup> Mas le detuvieron por fuerza, diciendo: Quédate con nosotros, porque ya es tarde, y va ya el dia de caida. Entró pues con ellos.  
+> <sup>30</sup> Y estando juntos á la mesa, tomó el pan, y le bendijo, y habiéndole partido, se le dió.  
+> <sup>31</sup> Con lo cual se les abrieron los ojos, y le conocieron: mas él de repente desapareció de su vista.  
+> <sup>32</sup> Entonces se dijeron uno á otro: ¿No es verdad que sentíamos abrasarse nuestro corazon, mientras nos hablaba por el camino, y nos explicaba las Escrituras?  
+> <sup>33</sup> Y levantándose al punto, regresaron á Jerusalem, donde hallaron congregados á los once Apóstoles, y á otros de su séquito,  
+> <sup>34</sup> Que decian: El Señor ha resucitado realmente, y se ha aparecido á Simon.  
+> <sup>35</sup> Ellos por su parte contaban lo que les habia sucedido en el camino: y cómo le habian conocido al partir el pan.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -519,15 +519,15 @@ Respuesta: Lucas cuenta que parte el pan, y la tradición católica relaciona es
 
 **El pasaje de esta clase**
 
-**Efesios 2:8**
+**Efesios 2,8**
 
-> <sup>8</sup> Porque por gracia sois salvos por la fe; y esto no de vosotros, pues es don de Dios:  
+> <sup>8</sup> Porque de pura gracia habeis sido salvados por medio de la fe, y esto no viene de vosotros: siendo como es un don de Dios;  
 
-**Mateo 28:19**
+**Mateo 28,19**
 
-> <sup>19</sup> Por tanto, id, y doctrinad á todos los Gentiles, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
+> <sup>19</sup> Id pues, é instruid á todas las naciones en el camino de la salud, bautizándolas en el nombre del Padre, y del Hijo, y del Espíritu Santo:  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -737,18 +737,18 @@ Respuesta: Porque la tradición la entiende como don gratuito, presentado en Efe
 
 **El pasaje de esta clase**
 
-**1 Reyes 3:5-12**
+**1 Reyes 3,5-12**
 
-> <sup>5</sup> Y aparecióse Jehová á Salomón en Gabaón una noche en sueños, y díjo le Dios: Pide lo que quisieres que yo te dé.  
-> <sup>6</sup> Y Salomón dijo: Tú hiciste gran misericordia á tu siervo David mi padre, según que él anduvo delante de ti en verdad, en justicia, y con rectitud de corazón para contigo: y tú le has guardado esta tu grande misericordia, que le diste hijo que se sentase en su trono, como sucede en este día.  
-> <sup>7</sup> Ahora pues, Jehová Dios mío, tú has puesto á mí tu siervo por rey en lugar de David mi padre: y yo soy mozo pequeño, que no sé cómo entrar ni salir.  
-> <sup>8</sup> Y tu siervo está en medio de tu pueblo al cual tú escogiste; un pueblo grande, que no se puede contar ni numerar por su multitud.  
-> <sup>9</sup> Da pues á tu siervo corazón dócil para juzgar á tu pueblo, para discernir entre lo bueno y lo malo: porque ¿quién podrá gobernar este tu pueblo tan grande?  
-> <sup>10</sup> Y agradó delante de Adonai que Salomón pidiese esto.  
-> <sup>11</sup> Y díjole Dios: Porque has demandado esto, y no pediste para ti muchos días, ni pediste para ti riquezas, ni pediste la vida de tus enemigos, mas demandaste para ti inteligencia para oir juicio;  
-> <sup>12</sup> He aquí lo he hecho conforme á tus palabras: he aquí que te he dado corazón sabio y entendido, tanto que no haya habido antes de ti otro como tú, ni después de ti se levantará otro como tú.  
+> <sup>5</sup> Y aparecióse el Señor por la noche en sueños á Salomon, diciendo: Pide lo que quieres que yo te otorgue.  
+> <sup>6</sup> Respondió Salomon: Tú usaste de gran misericordia con tu siervo David, mi padre; así como él anduvo en tu presencia con verdad, y justicia, y rectitud de corazon para contigo: tú le conservaste tu gran misericordia, y le diste un hijo que se sentase sobre su trono, segun que hoy se verifica.  
+> <sup>7</sup> Ahora pues, Señor Dios, tú me has hecho reinar á mí, siervo tuyo, en lugar de mi padre David; mas yo soy aun como un niño chiquito, que no sabe la manera de conducirse.  
+> <sup>8</sup> Por otra parte se halla tu siervo en medio del pueblo que tú escogiste, pueblo infinito que no puede contarse ni reducirse á número por su muchedumbre.  
+> <sup>9</sup> Da pues á tu siervo un corazon dócil para que sepa hacer justicia, y discernir entre lo bueno y lo malo; porque sino ¿quién será capaz de gobernar este pueblo, este pueblo tuyo tan numeroso?  
+> <sup>10</sup> Agradó esta oracion al Señor; por haber pedido Salomon semejante gracia.  
+> <sup>11</sup> Y díjole el Señor: Por cuanto has hecho esa peticion, y no has pedido para tí larga vida, ni riquezas, ni la muerte de tus enemigos; sino que has pedido sabiduría para discernir lo justo:  
+> <sup>12</sup> Sábete que yo he otorgado tu súplica, y dádote un corazon sábio, y de tanta inteligencia que no le ha habido semejante antes de tí, ni le habrá despues.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -959,17 +959,17 @@ Respuesta: Pide discernimiento y no riquezas ni larga vida
 
 **El pasaje de esta clase**
 
-**1 Juan 4:7**
+**1 Juan 4,7**
 
-> <sup>7</sup> Carísimos, amémonos unos á otros; porque el amor es de Dios. Cualquiera que ama, es nacido de Dios, y conoce á Dios.  
+> <sup>7</sup> Carísimos, amémonos los unos á los otros: porque la caridad procede de Dios. Y todo aquel que así ama, es hijo de Dios, y conoce á Dios.  
 
-**Mateo 5:7-9**
+**Mateo 5,7-9**
 
 > <sup>7</sup> Bienaventurados los misericordiosos: porque ellos alcanzarán misericordia.  
-> <sup>8</sup> Bienaventurados los de limpio corazón: porque ellos verán á Dios.  
-> <sup>9</sup> Bienaventurados los pacificadores: porque ellos serán llamados hijos de Dios.  
+> <sup>8</sup> Bienaventurados los que tienen puro su corazon: porque ellos verán á Dios.  
+> <sup>9</sup> Bienaventurados los pacíficos: porque ellos serán llamados hijos de Dios.  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
@@ -1180,17 +1180,17 @@ Respuesta: A los misericordiosos, a los de corazón limpio y a quienes trabajan 
 
 **El pasaje de esta clase**
 
-**Lucas 24:30-32**
+**Lucas 24,30-32**
 
-> <sup>30</sup> Y aconteció, que estando sentado con ellos á la mesa, tomando el pan, bendijo, y partió, y dióles.  
-> <sup>31</sup> Entonces fueron abiertos los ojos de ellos, y le conocieron; mas él se desapareció de los ojos de ellos.  
-> <sup>32</sup> Y decían el uno al otro: ¿No ardía nuestro corazón en nosotros, mientras nos hablaba en el camino, y cuando nos abría las Escrituras?  
+> <sup>30</sup> Y estando juntos á la mesa, tomó el pan, y le bendijo, y habiéndole partido, se le dió.  
+> <sup>31</sup> Con lo cual se les abrieron los ojos, y le conocieron: mas él de repente desapareció de su vista.  
+> <sup>32</sup> Entonces se dijeron uno á otro: ¿No es verdad que sentíamos abrasarse nuestro corazon, mientras nos hablaba por el camino, y nos explicaba las Escrituras?  
 
-**1 Reyes 3:9**
+**1 Reyes 3,9**
 
-> <sup>9</sup> Da pues á tu siervo corazón dócil para juzgar á tu pueblo, para discernir entre lo bueno y lo malo: porque ¿quién podrá gobernar este tu pueblo tan grande?  
+> <sup>9</sup> Da pues á tu siervo un corazon dócil para que sepa hacer justicia, y discernir entre lo bueno y lo malo; porque sino ¿quién será capaz de gobernar este pueblo, este pueblo tuyo tan numeroso?  
 
-*Texto: Reina-Valera 1909, dominio público. Fuente: eBible.org, traducción spaRV1909.* Es una traducción antigua usada en el mundo evangélico; no es la Biblia católica de uso litúrgico. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
+*Texto: Torres Amat (edición de Barcelona, 1883-1884), dominio público. Fuente: transcripción Emendatio (CC0 1.0), cotejada con las imágenes del impreso.* Es una traducción católica antigua, hecha del latín, y conserva la ortografía de 1884 («á», «dia»). No es la Biblia de uso litúrgico en Chile. Para leer con tu comunidad usa la Biblia que indique tu parroquia o tu establecimiento.
 
 ### Insumo concreto y consigna
 
