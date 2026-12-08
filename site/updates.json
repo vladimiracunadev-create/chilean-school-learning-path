@@ -1,8 +1,20 @@
 {
   "schema_version": 1,
   "source": "CHANGELOG.md",
-  "latest_date": "2026-12-07",
+  "latest_date": "2026-12-08",
   "updates": [
+    {
+      "date": "2026-12-08",
+      "title": "Fase E (Idiomas): Francés, 8.º básico",
+      "summary": [
+        "**120 clases** de Francés de 8.º básico en 15 módulos, cada una con cuaderno del estudiante: dos unidades comunicativas y una de preparación inspirada en el DELF A1 (práctica propia, no es material oficial). Habilidad principal: lectora 24, auditiva 30, escrita 36, oral 30.",
+        "Diccionario de francés de 8.º básico: 495 palabras y 97 verbos, sin repetir los de niveles anteriores publicados.",
+        "Cuadernos y diccionario releídos por lectores de IA distintos de sus autores.",
+        "Idiomas: el recuadro «Ticket de salida» ya no repite la palabra «Ticket».",
+        "Fuente: Programas de Estudio de Francés del Mineduc (2002), cuya vigencia no se comprobó. Los textos de lectura y escucha son más breves que los de la prueba salvo en parte de la simulación. Sin audio y sin revisión humana.",
+        "Avance de la fase de francés: 260 de 860 clases (30,2 %)."
+      ]
+    },
     {
       "date": "2026-12-07",
       "title": "Fase E (Idiomas): Francés, 6.º básico",
@@ -25,16 +37,6 @@
         "Fuente: Programas de Estudio de Francés del Mineduc (2002). Son anteriores a las Bases Curriculares actuales y no se comprobó que sigan vigentes.",
         "Avance de la fase de francés: 70 de 860 clases (8,1 %). Detalle en [docs/IDIOMAS_INVENTARIO.md](docs/IDIOMAS_INVENTARIO.md).",
         "Límites: escrito y leído por IA; sin audio y sin revisión humana."
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Religión: recuadro «Antes» y coherencia de contadores",
-      "summary": [
-        "En la primera clase de cada curso de Religión el recuadro «Antes» aparecía vacío; ahora dice «Inicio del curso · Esta es la primera clase». Una prueba nueva (`test_no_navigation_box_is_empty`) exige que ningún recuadro de navegación de las 969 clases quede vacío.",
-        "Documentación: el inventario de Religión pasa de «710 publicadas; 259 por publicar» a «969 publicadas»; el avance de las fases deja de mostrar «Por contar / Sin avance» en las fases C y D, que ya tienen su sección; el roadmap enumera las religiones publicadas y las pendientes (Judía, Adventista y Metodista, sin programa obtenible).",
-        "About de GitHub: 15.795 clases + 4.156 integraciones, 4.152 OA oficiales, EPJA y Religión optativa (969 clases: Católica, Evangélica, Ortodoxa y Bahá'í), con las cifras del catálogo.",
-        "Seguridad: el escaneo de secretos se autentica con el token del flujo para no fallar por el límite anónimo de la API de GitHub."
       ]
     }
   ]

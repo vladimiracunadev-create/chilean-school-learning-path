@@ -24,12 +24,12 @@ El programa fija la cantidad de lecciones de 45 minutos (sección «Estructura d
 | 5.º básico | 3 | 70 | publicado |
 | 6.º básico | 3 | 70 | publicado |
 | 7.º básico | 3 | 120 | pendiente |
-| 8.º básico | 2 + certificativa | 120 | pendiente |
+| 8.º básico | 2 + certificativa | 120 | publicado |
 | 1.º medio | 3 | 120 | pendiente |
 | 2.º medio | 2 + certificativa | 120 | pendiente |
 | 3.º medio | 2 + certificativa | 120 | pendiente |
 | 4.º medio | 2 + certificativa | 120 | pendiente |
-| **Total** | | **860** | **140 publicadas (16,3 %)** |
+| **Total** | | **860** | **260 publicadas (30,2 %)** |
 
 En las unidades certificativas (preparación al examen DELF) el programa admite módulos variables: las 40 clases de cada una son la proyección del proyecto y se revisarán al abrir ese nivel.
 
@@ -64,6 +64,30 @@ El programa de 6.º mantiene 70 lecciones y sube la expresión escrita: 40 % com
 | Hora | hora justa | cuartos, medias, precios y números hasta 60 |
 | Camino | una indicación con vous | itinerario de varios pasos con obligación |
 | Tiempo | hoy y ayer como bloques | c’était, pasado con être y futuro cercano |
+
+## 3 quáter. Análisis de 8.º básico
+
+8.º prepara la certificación DELF 1 A1: se aplica la columna A1 del cuadro de habilidades de 7.º en adelante (lectora 20 %, auditiva 25 %, escrita 30 %, oral 25 %). En las 120 clases la habilidad principal queda exacta, también por unidad: lectora 24, auditiva 30, escrita 36, oral 30. El programa pide documentos de unas 300 palabras al leer, de 1 minuto y medio al oído (tres escuchas), una carta amistosa de unas 100 palabras y una conversación de unos 10 minutos.
+
+| Unidad | Módulos (objetivo comunicativo) | Gramática en contexto | Clases |
+|---|---|---|---:|
+| 1 · Moi et les autres | caracterizar; gustos y sentimientos; pedir e invitar; proponer y justificar; qué pasó | comparativo y superlativo, condicional de cortesía, lui y leur, tres formas de preguntar, passé composé | 40 |
+| 2 · Vivre ensemble | obligación y prohibición; afirmar y negar; reclamar; instrucciones y consejos; responder invitaciones | imperativo, negaciones, pronombres complemento, futuro cercano, condicional en respuestas | 40 |
+| 3 · Hacia el DELF A1 (certificativa) | justificar; opinar; situar en el tiempo; relatar; simulación | venir de, être en train de, qui y que, depuis e il y a, futuro simple, imperfecto | 40 |
+
+En la unidad certificativa el programa admite módulos variables: los cinco de ocho clases son proyección del proyecto.
+
+**Progresión respecto de 7.º** (según el programa de 7.º):
+
+| Tema | En 7.º | En 8.º |
+|---|---|---|
+| Describir | personas, objetos y conductas | comparar, destacar y atribuir sentimientos |
+| Instrucciones | primeras instrucciones e itinerarios | prohibiciones, consejos y reclamos |
+| Pasado | hecho recién ocurrido | relato ordenado, con imperfecto y passé composé |
+| Opinión | fuera del programa | apreciación simple con argumentos |
+| Carta | unas 60 palabras | unas 100, con propuesta o invitación |
+
+**Límite declarado:** los cuadernos usan como progresión textos de unas 100 a 200 palabras y escuchas de 80 a 140; las extensiones que el programa pide para la certificación (unas 300 palabras y 1 minuto y medio) solo se practican en parte, en la simulación final.
 
 ## 4. Arquitectura
 

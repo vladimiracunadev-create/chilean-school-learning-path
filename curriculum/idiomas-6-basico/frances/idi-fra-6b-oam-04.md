@@ -59,7 +59,7 @@ La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala re
 | Modelado | 20 min | Lee en voz alta, dos veces y con ritmo natural, un diálogo corto del cuaderno que use «Aujourd’hui, c’est la rentrée», «Hier, c’était les vacances», «le matin, l’après-midi»; en la segunda lectura señala quién habla. |
 | Práctica guiada | 25 min | Escuchan otra vez por partes: levantan tarjetas, señalan dibujos u ordenan las frases a medida que las reconocen. |
 | Desempeño individual | 25 min | Con el cuaderno cerrado, cada estudiante escucha un mensaje nuevo con las mismas expresiones y marca o dibuja lo que entendió. |
-| Cierre | 10 min | Ticket: dice en español qué entendió y repite en francés una expresión que reconoció. |
+| Cierre | 10 min | Dice en español qué entendió y repite en francés una expresión que reconoció. |
 
 **Materiales y preparación:** Cuaderno, lápiz y tarjetas hechas a mano. No requiere internet, audio grabado ni materiales comprados: la persona docente lee los textos en voz alta.
 
@@ -331,7 +331,7 @@ Respuesta: No, es algo de hoy.
 | Modelado | 20 min | Lee en voz alta el texto del cuaderno mientras la clase sigue con el dedo, para unir sonido y escritura. |
 | Práctica guiada | 25 min | En parejas subrayan las expresiones «Aujourd’hui, c’est la rentrée», «Hier, c’était les vacances», «le matin, l’après-midi», validan la hipótesis y ordenan la información. |
 | Desempeño individual | 25 min | Cada estudiante responde las preguntas de lectura y cita la palabra o frase del texto que lo demuestra. |
-| Cierre | 10 min | Ticket: explica en español de qué trata el texto y copia una frase que lo pruebe. |
+| Cierre | 10 min | Explica en español de qué trata el texto y copia una frase que lo pruebe. |
 
 **Materiales y preparación:** Cuaderno, lápiz y tarjetas hechas a mano. No requiere internet, audio grabado ni materiales comprados: la persona docente lee los textos en voz alta.
 
@@ -579,7 +579,7 @@ Respuesta: El martes en la mañana y el jueves en la tarde.
 | Modelado | 20 min | Construye en la pizarra una frase con «Aujourd’hui, c’est la rentrée», «Hier, c’était les vacances», «le matin, l’après-midi», mostrando mayúsculas, apóstrofos y tildes. |
 | Práctica guiada | 25 min | En parejas ordenan palabras y completan frases; comparan letra por letra con el modelo. |
 | Desempeño individual | 25 min | Cada estudiante escribe su propio texto breve a partir del modelo y lo revisa con la lista de control. |
-| Cierre | 10 min | Ticket: entrega una frase correcta y señala una letra o tilde que revisó. |
+| Cierre | 10 min | Entrega una frase correcta y señala una letra o tilde que revisó. |
 
 **Materiales y preparación:** Cuaderno, lápiz y tarjetas hechas a mano. No requiere internet, audio grabado ni materiales comprados: la persona docente lee los textos en voz alta.
 
@@ -822,7 +822,7 @@ Respuesta: Je préfère l’histoire. Je suis fort en histoire.
 | Modelado | 20 min | Lee en voz alta, dos veces y con ritmo natural, un diálogo corto del cuaderno que use «Aujourd’hui, c’est la rentrée», «Hier, c’était les vacances», «le matin, l’après-midi»; en la segunda lectura señala quién habla. |
 | Práctica guiada | 25 min | Escuchan otra vez por partes: levantan tarjetas, señalan dibujos u ordenan las frases a medida que las reconocen. |
 | Desempeño individual | 25 min | Con el cuaderno cerrado, cada estudiante escucha un mensaje nuevo con las mismas expresiones y marca o dibuja lo que entendió. |
-| Cierre | 10 min | Ticket: dice en español qué entendió y repite en francés una expresión que reconoció. |
+| Cierre | 10 min | Dice en español qué entendió y repite en francés una expresión que reconoció. |
 
 **Materiales y preparación:** Cuaderno, lápiz y tarjetas hechas a mano. No requiere internet, audio grabado ni materiales comprados: la persona docente lee los textos en voz alta.
 

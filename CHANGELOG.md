@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-08 · Fase E (Idiomas): Francés, 8.º básico
+
+- **120 clases** de Francés de 8.º básico en 15 módulos, cada una con cuaderno del estudiante: dos unidades comunicativas y una de preparación inspirada en el DELF A1 (práctica propia, no es material oficial). Habilidad principal: lectora 24, auditiva 30, escrita 36, oral 30.
+- Diccionario de francés de 8.º básico: 495 palabras y 97 verbos, sin repetir los de niveles anteriores publicados.
+- Cuadernos y diccionario releídos por lectores de IA distintos de sus autores.
+- Idiomas: el recuadro «Ticket de salida» ya no repite la palabra «Ticket».
+- Fuente: Programas de Estudio de Francés del Mineduc (2002), cuya vigencia no se comprobó. Los textos de lectura y escucha son más breves que los de la prueba salvo en parte de la simulación. Sin audio y sin revisión humana.
+- Avance de la fase de francés: 260 de 860 clases (30,2 %).
+
 ## 2026-12-07 · Fase E (Idiomas): Francés, 6.º básico
 
 - **70 clases** de Francés de 6.º básico en 15 módulos, cada una con cuaderno del estudiante, con progresión respecto de 5.º (usted, tercera persona, cantidades, pasado con *être*, cuartos y precios, obligación y futuro cercano). Habilidad principal: auditiva 28, lectora 21, oral 11, escrita 10. Catálogo: 20.091 registros (15.935 clases y 4.156 integradas) y 4.335 objetivos; las cifras de los niveles comunes no cambian.

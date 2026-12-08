@@ -119,7 +119,7 @@ def _steps(skill: str, focus: str, phrases: str, gentilicio: str) -> tuple[str, 
             f"Lee en voz alta, dos veces y con ritmo natural, un diálogo corto del cuaderno que use {phrases}; en la segunda lectura señala quién habla.",
             "Escuchan otra vez por partes: levantan tarjetas, señalan dibujos u ordenan las frases a medida que las reconocen.",
             "Con el cuaderno cerrado, cada estudiante escucha un mensaje nuevo con las mismas expresiones y marca o dibuja lo que entendió.",
-            f"Ticket: dice en español qué entendió y repite en {gentilicio} una expresión que reconoció.",
+            f"Dice en español qué entendió y repite en {gentilicio} una expresión que reconoció.",
         )
     if skill == "Comprensión lectora":
         return (
@@ -127,7 +127,7 @@ def _steps(skill: str, focus: str, phrases: str, gentilicio: str) -> tuple[str, 
             "Lee en voz alta el texto del cuaderno mientras la clase sigue con el dedo, para unir sonido y escritura.",
             f"En parejas subrayan las expresiones {phrases}, validan la hipótesis y ordenan la información.",
             "Cada estudiante responde las preguntas de lectura y cita la palabra o frase del texto que lo demuestra.",
-            "Ticket: explica en español de qué trata el texto y copia una frase que lo pruebe.",
+            "Explica en español de qué trata el texto y copia una frase que lo pruebe.",
         )
     if skill == "Expresión oral":
         return (
@@ -135,14 +135,14 @@ def _steps(skill: str, focus: str, phrases: str, gentilicio: str) -> tuple[str, 
             f"Modela el intercambio completo: marca el grupo de sílabas, la sílaba final fuerte y la entonación del {gentilicio}; la clase repite en coro.",
             "En parejas ensayan el diálogo guiado, cambian los datos con personajes inventados y se corrigen con una sola observación amable.",
             "Cada pareja representa un intercambio sin leer todo; quien lo necesite usa tarjetas con dibujos.",
-            f"Ticket: cada estudiante dice una réplica en {gentilicio} de forma comprensible.",
+            f"Cada estudiante dice una réplica en {gentilicio} de forma comprensible.",
         )
     return (
         f"Presenta un modelo escrito y pregunta qué partes se pueden cambiar. Foco: {focus}.",
         f"Construye en la pizarra una frase con {phrases}, mostrando mayúsculas, apóstrofos y tildes.",
         "En parejas ordenan palabras y completan frases; comparan letra por letra con el modelo.",
         "Cada estudiante escribe su propio texto breve a partir del modelo y lo revisa con la lista de control.",
-        "Ticket: entrega una frase correcta y señala una letra o tilde que revisó.",
+        "Entrega una frase correcta y señala una letra o tilde que revisó.",
     )
 
 
