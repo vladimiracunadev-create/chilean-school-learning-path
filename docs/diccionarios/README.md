@@ -1,4 +1,4 @@
-# Diccionarios por nivel: español e inglés
+# Diccionarios por nivel
 
 [Volver al README principal](../../README.md) · [Glosario del proyecto](../GLOSARIO.md)
 
@@ -46,7 +46,7 @@ Diccionarios del [curso optativo de Francés](../idiomas/idioma-frances.md), con
 
 ## Diccionarios de consulta
 
-Idiomas para los que **no se encontró un programa vigente del Mineduc**. No son asignaturas: no tienen clases, cuadernos ni objetivos. Son una propuesta propia, escrita por IA y sin revisión humana, organizada por etapas A1, A2 y B1 sin repetir entradas. Cada archivo explica cómo los implementan los colegios.
+Idiomas para los que **no se encontró un programa vigente del Mineduc**. No son asignaturas: no tienen clases, cuadernos ni objetivos. Son una propuesta propia, escrita por IA y sin revisión humana, organizada por etapas A1, A2 y B1 sin repetir entradas. Cada archivo explica cómo los implementan los colegios. Ver [Idiomas sin programa](../IDIOMAS_SIN_PROGRAMA.md).
 
 | Idioma | A1 | A2 | B1 | Total |
 |---|---:|---:|---:|---:|
@@ -55,3 +55,17 @@ Idiomas para los que **no se encontró un programa vigente del Mineduc**. No son
 | Portugués | [516](consulta/portugues/a1.md) | [725](consulta/portugues/a2.md) | [1001](consulta/portugues/b1.md) | 2242 |
 | Chino mandarín | [526](consulta/chino-mandarin/a1.md) | [728](consulta/chino-mandarin/a2.md) | [1026](consulta/chino-mandarin/b1.md) | 2280 |
 | Japonés | [527](consulta/japones/a1.md) | [731](consulta/japones/a2.md) | [1031](consulta/japones/b1.md) | 2289 |
+
+## Lenguas de los pueblos originarios
+
+Palabras copiadas de los programas de estudio del Mineduc cuya licencia permite reutilizarlas, de 1.º a 8.º básico. **Sin revisión de hablantes ni de las comunidades**, sin pronunciación y sin audio. Cada diccionario indica su fuente y licencia. Lo que quedó fuera y por qué está en [Fuentes y licencias](../LENGUAS_ORIGINARIAS_FUENTES.md).
+
+| Lengua | 1.º básico | 2.º básico | 3.º básico | 4.º básico | 5.º básico | 6.º básico | 7.º básico | 8.º básico |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Mapuzugun | [228](1-basico/mapuzugun.md) | [137](2-basico/mapuzugun.md) | [162](3-basico/mapuzugun.md) | [81](4-basico/mapuzugun.md) | [73](5-basico/mapuzugun.md) | [92](6-basico/mapuzugun.md) | [82](7-basico/mapuzugun.md) | [116](8-basico/mapuzugun.md) |
+| Aymara | - | - | [98](3-basico/aymara.md) | [153](4-basico/aymara.md) | [150](5-basico/aymara.md) | [258](6-basico/aymara.md) | - | [103](8-basico/aymara.md) |
+| Quechua | [72](1-basico/quechua.md) | [110](2-basico/quechua.md) | [81](3-basico/quechua.md) | [93](4-basico/quechua.md) | [116](5-basico/quechua.md) | [128](6-basico/quechua.md) | [80](7-basico/quechua.md) | [67](8-basico/quechua.md) |
+| Rapa nui | - | [51](2-basico/rapa-nui.md) | [252](3-basico/rapa-nui.md) | [138](4-basico/rapa-nui.md) | [119](5-basico/rapa-nui.md) | [94](6-basico/rapa-nui.md) | [210](7-basico/rapa-nui.md) | [209](8-basico/rapa-nui.md) |
+| Kunza (ckunsa) | - | [61](2-basico/kunza.md) | [85](3-basico/kunza.md) | [64](4-basico/kunza.md) | [82](5-basico/kunza.md) | [61](6-basico/kunza.md) | - | - |
+| Kawésqar | - | [112](2-basico/kawesqar.md) | [215](3-basico/kawesqar.md) | [177](4-basico/kawesqar.md) | [157](5-basico/kawesqar.md) | [260](6-basico/kawesqar.md) | - | - |
+| Yagán | - | [103](2-basico/yagan.md) | [151](3-basico/yagan.md) | [67](4-basico/yagan.md) | [149](5-basico/yagan.md) | [173](6-basico/yagan.md) | - | - |

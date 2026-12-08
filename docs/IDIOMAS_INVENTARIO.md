@@ -1,6 +1,6 @@
 # Idiomas · inventario y lógica de la Fase E
 
-[⬅️ Documentación](README.md) · [Índice de Idiomas](idiomas/README.md) · [Diccionarios](diccionarios/README.md)
+[⬅️ Documentación](README.md) · [Índice de Idiomas](idiomas/README.md) · [Diccionarios](diccionarios/README.md) · [Idiomas sin programa vigente](IDIOMAS_SIN_PROGRAMA.md)
 
 Fecha de lectura de las fuentes: 2026-12-07. Primer idioma: **Francés**.
 

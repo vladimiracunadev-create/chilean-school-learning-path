@@ -600,7 +600,7 @@ Van {_thousands(published)} de {_thousands(planned)} clases planificadas ({publi
   summary.append(f"| [{name}](idioma-{slug}.md) | {', '.join(_lang_level(c[0]) for c in courses)} | {_thousands(published)} | {_thousands(planned)} |")
  (docs/"README.md").write_text("""# Idiomas (cursos optativos)
 
-[⬅️ Documentación](../README.md) · [Inventario de la fase](../IDIOMAS_INVENTARIO.md) · [Diccionarios](../diccionarios/README.md)
+[⬅️ Documentación](../README.md) · [Inventario de la fase](../IDIOMAS_INVENTARIO.md) · [Diccionarios](../diccionarios/README.md) · [Idiomas sin programa vigente](../IDIOMAS_SIN_PROGRAMA.md)
 
 Cada idioma tiene su página de entrada y se recorre **una clase por vez**. Estos cursos no cambian las cifras de los niveles comunes.
 
@@ -627,7 +627,7 @@ def patch_language_entry(objs):
   first,last=e["levels"][0]["name"],e["levels"][-1]["name"]
   return first if first==last else f"{first} a {last}"
  cards="".join(f'<article class="religion-card language-card"><h3>{html.escape(e["name"])}</h3><p>{html.escape(span(e))} · <strong>{_thousands(e["classes"])} clases</strong></p><div class="religion-card-actions"><a class="button primary" href="{html.escape(e["start"])}">Empezar<span class="sr-only"> {html.escape(e["name"])} por la clase 1</span></a><a href="docs/idiomas/idioma-{e["slug"]}.html">Página de {html.escape(e["name"])}</a>'+(f'<a href="{e["levels"][0]["dictionary"]}">Diccionario</a>' if e["levels"][0]["dictionary"] else "")+'</div></article>' for e in entries)
- section=f'<!-- LANG:entry --><section class="religion-entry language-entry" id="idiomas" aria-labelledby="idiomas-title"><div><p class="eyebrow">Cursos optativos</p><h2 id="idiomas-title">Idiomas</h2><p>Elige un idioma y pulsa «Empezar»: se abre su primera clase y desde ahí se avanza de una clase a la siguiente. <a href="docs/idiomas/index.html">Ver idiomas y niveles</a>. Francés sigue un programa de 2002 cuya vigencia no se comprobó; material sin revisión humana.</p></div><div class="religion-cards">{cards}</div></section><!-- /LANG:entry -->\n    '
+ section=f'<!-- LANG:entry --><section class="religion-entry language-entry" id="idiomas" aria-labelledby="idiomas-title"><div><p class="eyebrow">Cursos optativos</p><h2 id="idiomas-title">Idiomas</h2><p>Elige un idioma y pulsa «Empezar»: se abre su primera clase y desde ahí se avanza de una clase a la siguiente. <a href="docs/idiomas/index.html">Ver idiomas y niveles</a> · <a href="docs/idiomas-sin-programa.html">Idiomas sin programa vigente</a>. Francés sigue un programa de 2002 cuya vigencia no se comprobó; material sin revisión humana.</p></div><div class="religion-cards">{cards}</div></section><!-- /LANG:entry -->\n    '
  text=re.sub(r'<!-- LANG:entry -->.*?<!-- /LANG:entry -->\s*','',text,flags=re.S)
  text=text.replace('<section class="evaluation-gateway"',section+'<section class="evaluation-gateway"',1)
  text=re.sub(r'<a class="button primary hero-idiomas"[^>]*>.*?</a>\s*','',text)

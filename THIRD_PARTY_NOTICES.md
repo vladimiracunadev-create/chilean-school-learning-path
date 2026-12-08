@@ -49,3 +49,7 @@ Católica, los documentos del magisterio traducidos ni los escritos bahá'ís: t
 No asumir reutilización porque sean gratuitos o distribuidos por una institución pública.
 Verificar licencia por recurso; si no está clara, usar metadatos/referencias y mantener el
 contenido fuera del corpus redistribuible.
+
+## Diccionarios de lenguas originarias
+
+Los archivos `docs/diccionarios/<nivel>/{mapuzugun,aymara,quechua,rapa-nui,kunza,kawesqar,yagan}.md` y `scripts/dict_data_originarias.json` copian repertorios lingüísticos de programas de estudio del Ministerio de Educación de Chile. **No se rigen por la licencia general del proyecto:** los de 1.º a 6.º básico conservan CC BY-NC-SA (versión no indicada en la ficha) y los de 7.º y 8.º provienen de programas marcados como Dominio público. Detalle en [docs/LENGUAS_ORIGINARIAS_FUENTES.md](docs/LENGUAS_ORIGINARIAS_FUENTES.md).

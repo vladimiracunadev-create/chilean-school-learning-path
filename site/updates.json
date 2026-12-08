@@ -5,6 +5,16 @@
   "updates": [
     {
       "date": "2026-12-08",
+      "title": "Diccionarios de lenguas originarias",
+      "summary": [
+        "**43 diccionarios** por nivel (1.º a 8.º básico) de mapuzugun, aymara, quechua, rapa nui, kunza, kawésqar y yagán: **5.470 entradas** copiadas de los repertorios lingüísticos de programas del Mineduc, con página.",
+        "Solo fuentes que permiten reutilizar: fichas CC BY-NC-SA (1.º a 6.º) o Dominio público (7.º y 8.º). Quedan fuera los 7 programas sin obras derivadas, Lengua Indígena aymara de 7.º, colla y diaguita; ver `docs/LENGUAS_ORIGINARIAS_FUENTES.md`.",
+        "Cotejo contra los PDF por lectores de IA. Sin revisión humana, de hablantes ni de las comunidades; sin pronunciación ni ejemplos.",
+        "Página nueva `docs/IDIOMAS_SIN_PROGRAMA.md`: qué idiomas no tienen programa vigente, qué se encontró y cómo puede enseñarlos un colegio. Sin revisión legal profesional."
+      ]
+    },
+    {
+      "date": "2026-12-08",
       "title": "Diccionarios de consulta: japonés",
       "summary": [
         "Diccionario de consulta de japonés, sin clases, cuadernos ni objetivos: A1 527, A2 731, B1 1.031 entradas, sin repetir entre etapas.",
@@ -20,16 +30,6 @@
         "Diccionario de consulta de chino mandarín, sin clases, cuadernos ni objetivos: A1 526, A2 728, B1 1.026 entradas, sin repetir entre etapas.",
         "Caracteres simplificados, pinyin con tonos y clasificadores; equivalencia muy aproximada con los primeros niveles HSK, sin copiar sus listas.",
         "Cada archivo dice qué se encontró (07-12-2026) y cómo lo implementan los colegios (art. 31 de la Ley General de Educación; docentes apoyados por el Mineduc y examen HSK).",
-        "Cada entrada pasó por un lector de IA distinto del autor. Límites: sin revisión humana ni audio; la pronunciación no se cotejó con un diccionario de pronunciación."
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Diccionarios de consulta: portugués",
-      "summary": [
-        "Diccionario de consulta de portugués, sin clases, cuadernos ni objetivos: A1 516, A2 725, B1 1.001 entradas, sin repetir entre etapas.",
-        "Portugués de Brasil: sustantivos con artículo y plural; verbos con presente y pasado.",
-        "Cada archivo dice qué se encontró (07-12-2026) y cómo lo implementan los colegios (art. 31 de la Ley General de Educación; certificado Celpe-Bras).",
         "Cada entrada pasó por un lector de IA distinto del autor. Límites: sin revisión humana ni audio; la pronunciación no se cotejó con un diccionario de pronunciación."
       ]
     }

@@ -25,7 +25,7 @@ THEMES = (
 )
 
 SIN_PROGRAMA = "../../../IDIOMAS_SIN_PROGRAMA.md"
-LINK_SIN_PROGRAMA = False  # pasar a True cuando el documento esté en main
+LINK_SIN_PROGRAMA = True  # pasar a True cuando el documento esté en main
 
 LANGUAGES = {
     "de": {

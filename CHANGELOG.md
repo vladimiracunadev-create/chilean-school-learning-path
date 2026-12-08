@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-08 · Diccionarios de lenguas originarias
+
+- **43 diccionarios** por nivel (1.º a 8.º básico) de mapuzugun, aymara, quechua, rapa nui, kunza, kawésqar y yagán: **5.470 entradas** copiadas de los repertorios lingüísticos de programas del Mineduc, con página.
+- Solo fuentes que permiten reutilizar: fichas CC BY-NC-SA (1.º a 6.º) o Dominio público (7.º y 8.º). Quedan fuera los 7 programas sin obras derivadas, Lengua Indígena aymara de 7.º, colla y diaguita; ver `docs/LENGUAS_ORIGINARIAS_FUENTES.md`.
+- Cotejo contra los PDF por lectores de IA. Sin revisión humana, de hablantes ni de las comunidades; sin pronunciación ni ejemplos.
+- Página nueva `docs/IDIOMAS_SIN_PROGRAMA.md`: qué idiomas no tienen programa vigente, qué se encontró y cómo puede enseñarlos un colegio. Sin revisión legal profesional.
+
 ## 2026-12-08 · Diccionarios de consulta: japonés
 
 - Diccionario de consulta de japonés, sin clases, cuadernos ni objetivos: A1 527, A2 731, B1 1.031 entradas, sin repetir entre etapas.

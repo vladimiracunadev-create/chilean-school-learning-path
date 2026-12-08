@@ -17,6 +17,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 OUT = ROOT / "docs" / "diccionarios"
 sys.path.insert(0, str(HERE))
+import originarias_dictionaries as originarias  # noqa: E402
 import consultation_dictionaries as consulta  # noqa: E402
 
 DATA = HERE  # carpeta con dict_data_*.py; se cambia con --data-dir
@@ -405,7 +406,7 @@ def main(argv: list[str]) -> int:
 
 def write_index(summary, epja_summary=(), french_summary=(), consulta_summary=()) -> None:
     lines = [
-        "# Diccionarios por nivel: español e inglés", "",
+        "# Diccionarios por nivel", "",
         "[Volver al README principal](../../README.md) · [Glosario del proyecto](../GLOSARIO.md)", "",
         "Para cada nivel, de 1.º básico a 4.º medio, hay dos diccionarios que crecen año a año: uno de **español** "
         "(significado, sílabas, sinónimos, antónimos y tiempos verbales) y uno de **inglés** "
@@ -446,6 +447,7 @@ def write_index(summary, epja_summary=(), french_summary=(), consulta_summary=()
         for slug, name, n_w, n_v in french_summary:
             lines.append(f"| {name} | {n_w} + {n_v} | [Francés]({slug}/frances.md) |")
     lines += consulta.index_lines(consulta_summary)
+    lines += originarias.index_lines(originarias.write(OUT))
     lines.append("")
     (OUT / "README.md").write_text("\n".join(lines), encoding="utf-8", newline="\n")
 
