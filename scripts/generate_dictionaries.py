@@ -253,7 +253,7 @@ def render_french(words, verbs, nivel_slug: str) -> str:
         "en español y una oración de ejemplo con su traducción.", "",
         "> **Sobre la pronunciación:** la columna «Cómo suena» es una aproximación para quien habla español, con la sílaba fuerte "
         "en MAYÚSCULAS. Para la **u** francesa (escrita «ü») di «i» y redondea los labios; «j» francesa se escribe «zh», como una «y» "
-        "arrastrada; la «r» se hace en la garganta; «ã», «õ» y «ẽ» son vocales por la nariz, sin pronunciar una n completa. "
+        "arrastrada; «ö» es una «e» dicha con los labios redondeados; la «r» se hace en la garganta; «ã», «õ» y «ẽ» son vocales por la nariz, sin pronunciar una n completa. "
         "La columna AFI usa el alfabeto fonético internacional. No reemplaza escuchar a una persona que hable francés: no hay audio.", "",
         "> **Importante:** selección propia de este proyecto, escrita por IA y sin revisión humana de especialistas. "
         "No es un listado oficial del Ministerio de Educación ni reemplaza a un diccionario publicado.", "",

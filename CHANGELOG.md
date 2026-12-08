@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-07 · Fase E (Idiomas): Francés, 5.º básico
+
+- Primer curso de idiomas, optativo y separado de los niveles comunes (`idiomas-<nivel>`, cobertura `idiomas-optativo`): **70 clases** de Francés de 5.º básico en 15 módulos, cada una con cuaderno del estudiante (textos y diálogos originales con apoyo en español, vocabulario, gramática en contexto, pronunciación para hispanohablantes y cultura francófona). Catálogo: 20.021 registros (15.865 clases y 4.156 integradas) y 4.320 objetivos; las cifras de los niveles comunes no cambian.
+- Diccionario de francés de 5.º básico: 330 palabras y 51 verbos, con AFI, pronunciación aproximada, significado y ejemplos.
+- Navegación igual a la de Religión: una clase por vez, «Clase N de M del curso», anterior y siguiente, puerta de entrada en la portada, página por idioma y guías. Prueba `tests/test_languages.py`.
+- Fuente: Programas de Estudio de Francés del Mineduc (2002). Son anteriores a las Bases Curriculares actuales y no se comprobó que sigan vigentes.
+- Avance de la fase de francés: 70 de 860 clases (8,1 %). Detalle en [docs/IDIOMAS_INVENTARIO.md](docs/IDIOMAS_INVENTARIO.md).
+- Límites: escrito y leído por IA; sin audio y sin revisión humana.
+
 ## 2026-12-02 · Religión: recuadro «Antes» y coherencia de contadores
 
 - En la primera clase de cada curso de Religión el recuadro «Antes» aparecía vacío; ahora dice «Inicio del curso · Esta es la primera clase». Una prueba nueva (`test_no_navigation_box_is_empty`) exige que ningún recuadro de navegación de las 969 clases quede vacío.

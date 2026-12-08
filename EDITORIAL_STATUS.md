@@ -4,13 +4,13 @@ Fecha de corte: **2026-10-02**. Los conteos provienen de `curriculum/catalog.jso
 
 | Estado | Clases | Significado |
 |---|---:|---|
-| Inventariada | 19.951 | OA, nivel, asignatura, eje y fuente oficial identificados |
-| Secuenciada | 19.951 | posición, fase y duración propuestas dentro del OA |
+| Inventariada | 20.021 | OA, nivel, asignatura, eje y fuente oficial identificados |
+| Secuenciada | 20.021 | posición, fase y duración propuestas dentro del OA |
 | Borrador | 0 | no quedan borradores |
-| Desarrollada | 15.795 | contenido disciplinar específico validado contra el contrato estructural |
+| Desarrollada | 15.865 | contenido disciplinar específico validado contra el contrato estructural |
 | Integrada | 4.156 | habilidades o actitudes incorporadas dentro de las clases de contenido |
 | Revisada | 0 | control pedagógico, disciplinar, documental y técnico humano |
-| Publicada | 19.951 | Markdown y HTML accesibles, enlazados y verificados automáticamente |
+| Publicada | 20.021 | Markdown y HTML accesibles, enlazados y verificados automáticamente |
 
 “Publicada” describe disponibilidad técnica; no sustituye “desarrollada” ni “revisada”. **Desde 1° básico hasta 4° medio, los doce niveles tienen desarrollo interno completo**. La revisión humana permanece separada y pendiente.
 
@@ -396,7 +396,7 @@ Avance de la fase: 969 clases publicadas, todas con cuaderno (100 %). Cursos pro
 - 136 asignaturas o denominaciones curriculares (35 de formación general, 27 electivos HC, 53 de formación técnico-profesional contando las menciones como denominaciones propias, y 17 de EPJA, más 4 de Religión).
 - 4.305 objetivos: 4.152 OA oficiales y 153 objetivos o unidades de Religión (optativa).
 - 595 vínculos de lectura asociados por MINEDUC.
-- 4.305 páginas HTML de OA con anclas estables para 19.951 registros pedagógicos: 15.795 clases y 4.156 experiencias integradas.
+- 4.305 páginas HTML de OA con anclas estables para 20.021 registros pedagógicos: 15.865 clases y 4.156 experiencias integradas.
 
 ## Próximo gate editorial
 
@@ -411,3 +411,10 @@ Un lote solo pasa a “desarrollado” cuando cada clase incluye contenido disci
 | Con cuaderno del estudiante | 8.605 | 1° básico (691 clases), 2° básico (721), 3° básico (757), 4° básico (811), 5° básico (844), 6° básico (876), 7° básico (719), 8° básico (728), 1° medio (753), 2° medio (744), 3° medio Formación General (495) y 4° medio Formación General (466; 339 de las clases de ambos niveles comparten cuaderno) completos en sus 11 asignaturas, con segunda lectura crítica asistida por IA; validación automática aprobada; sin revisión profesional humana |
 | Con revisión profesional del cuaderno | 0 | pendiente: ningún cuaderno tiene revisión disciplinar humana documentada |
 
+## Idiomas (optativo, Fase E)
+
+| Nivel | Idioma | Módulos | Clases | Con cuaderno |
+|---|---|---:|---:|---:|
+| 5.º básico | Francés | 15 | 70 | 70 |
+
+Autor y lector independiente de IA; sin audio y sin revisión humana.

@@ -40,7 +40,7 @@ El programa pone la comprensión primero: 40 % comprensión auditiva, 30 % lecto
 | Unidad | Módulos (objetivo comunicativo) | Gramática en contexto | Pronunciación | Clases |
 |---|---|---|---|---:|
 | 1 · Salut les amis | saludar; presentarse; alfabeto y números; edad; gustos | je/tu, avoir para la edad, negación ne … pas, artículos | letras mudas, entonación, enlaces | 20 |
-| 2 · À l’école | objetos y personas; actividades; instrucciones; la hora; días | un/une/le/la, verbos en -er, imperativo, il est … heures | un/une, grupos cr y gr, enlaces de la hora | 25 |
+| 2 · À l’école | objetos y personas; actividades; instrucciones; la hora; días | un/une/le/la, verbos en -er, imperativo, il est … heures | un/une, grupo cr, enlaces de la hora | 25 |
 | 3 · Là où je vis | domicilio; ubicación y colores; camino; fecha; hoy y ayer | preposiciones, plural y femenino, vous, passé composé como bloque | u/ou, é/e muda, vocales nasales | 25 |
 
 La dosificación completa, clase a clase, está en [`sources/idiomas-programas.json`](../sources/idiomas-programas.json).
