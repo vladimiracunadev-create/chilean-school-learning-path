@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-08 · Diccionarios de consulta: italiano
+
+- Diccionario de consulta de italiano, sin clases, cuadernos ni objetivos: A1 504, A2 748, B1 1.062 entradas, sin repetir entre etapas.
+- Sustantivos con artículo y plural; verbos con presente y passato prossimo. La AFI sigue el italiano estándar; e/o abiertas y s/z cambian según la región.
+- Cada archivo dice qué se encontró (07-12-2026) y cómo lo implementan los colegios (art. 31 de la Ley General de Educación; certificación CILS).
+- Cada entrada pasó por un lector de IA distinto del autor. Límites: sin revisión humana ni audio; la pronunciación no se cotejó con un diccionario de pronunciación.
+
 ## 2026-12-08 · Diccionarios de consulta: alemán
 
 - Primer diccionario de consulta (idiomas sin programa vigente del Mineduc encontrado), separado de las asignaturas: sin clases, cuadernos ni objetivos.

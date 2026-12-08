@@ -51,3 +51,4 @@ Idiomas para los que **no se encontró un programa vigente del Mineduc**. No son
 | Idioma | A1 | A2 | B1 | Total |
 |---|---:|---:|---:|---:|
 | Alemán | [529](consulta/aleman/a1.md) | [700](consulta/aleman/a2.md) | [1071](consulta/aleman/b1.md) | 2300 |
+| Italiano | [504](consulta/italiano/a1.md) | [748](consulta/italiano/a2.md) | [1062](consulta/italiano/b1.md) | 2314 |
