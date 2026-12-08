@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-08 · Actualización general de la documentación
+
+- Corregido un error de conteo: el README y el estado editorial sumaban Religión y Francés dentro de EPJA («4.181 clases en 29 asignaturas»); EPJA tiene 2.352 clases en 24 asignaturas.
+- El desglose de objetivos vuelve a sumar el total (4.280 oficiales del Mineduc, 153 de Religión y 120 módulos de Francés) y la tabla de cobertura incorpora las filas de Francés.
+- Actualizados el cierre de EPJA, la Fase E y el resumen «Qué hay hoy» del README y del roadmap, con límites y pendientes.
+
 ## 2026-11-23 · Fase C (EPJA): EPJA media nivel 2
 
 - Se publica la modalidad de Educación de Personas Jóvenes y Adultas (cursos `epja-basica-n1`, `epja-basica-n2`, `epja-media-n1` y `epja-media-n2`, cobertura `formacion-epja`) con los objetivos de los [programas de estudio EPJA](https://www.curriculumnacional.cl/Curriculum/Bases_Curriculares/epja): cada actividad de desempeño es un objetivo y sus clases son las horas pedagógicas del programa. Catálogo: 21.483 registros (17.327 clases y 4.156 integradas) y 4.553 OA. Total EPJA publicado: 4.181 clases en 29 asignaturas; cuaderno del estudiante escrito en 4.181 de 4.181 (el resto figura como pendiente). Tono de persona adulta o joven, guía propia por asignatura y navegación entre objetivos.

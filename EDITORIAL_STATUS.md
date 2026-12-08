@@ -321,39 +321,34 @@ Los objetivos son los perfiles de egreso de las Bases Curriculares de Formación
 | EPJA | Ciencias Naturales · EPJA Media N2 | 16 | 96 | 96 |
 | EPJA | Lengua y Literatura · EPJA Media N2 | 16 | 96 | 96 |
 | EPJA | Matemática · EPJA Media N2 | 16 | 96 | 96 |
-| EPJA | Religión Católica | 70 | 420 | 420 |
-| EPJA | Religión Evangélica | 60 | 407 | 407 |
-| EPJA | Religión Ortodoxa | 8 | 37 | 37 |
-| EPJA | Religión Bahá'í | 15 | 105 | 105 |
 | EPJA | Ciencias Naturales · EPJA Básica N3 | 16 | 96 | 96 |
 | EPJA | Lenguaje y Comunicación · EPJA Básica N3 | 16 | 96 | 96 |
 | EPJA | Matemática · EPJA Básica N3 | 16 | 96 | 96 |
-| EPJA | Francés | 120 | 860 | 860 |
-| **Total** | **29 asignaturas** | **657** | **4181** | **4181** |
+| **Total** | **24 asignaturas** | **384** | **2352** | **2352** |
 
-Los objetivos son las actividades de desempeño de los programas de estudio EPJA oficiales (4 módulos obligatorios con 4 actividades cada uno); las clases de cada objetivo son las horas pedagógicas que el programa le asigna. Las clases con cuaderno del estudiante son 4181 de 4181; el resto figura como pendiente en [docs/COBERTURA_ESTUDIANTE.md](docs/COBERTURA_ESTUDIANTE.md). Los módulos electivos de proyecto o de problemas reutilizan los mismos conocimientos y no suman clases. Tono de persona adulta o joven, sin infantilizar. Escrito por IA, revisión humana pendiente. Índice en [docs/formacion-epja/README.md](docs/formacion-epja/README.md) e [inventario](docs/EPJA_INVENTARIO.md).
+Los objetivos son las actividades de desempeño de los programas de estudio EPJA oficiales (4 módulos obligatorios con 4 actividades cada uno); las clases de cada objetivo son las horas pedagógicas que el programa le asigna. Las clases con cuaderno del estudiante son 2352 de 2352; el resto figura como pendiente en [docs/COBERTURA_ESTUDIANTE.md](docs/COBERTURA_ESTUDIANTE.md). Los módulos electivos de proyecto o de problemas reutilizan los mismos conocimientos y no suman clases. Tono de persona adulta o joven, sin infantilizar. Escrito por IA, revisión humana pendiente. Índice en [docs/formacion-epja/README.md](docs/formacion-epja/README.md) e [inventario](docs/EPJA_INVENTARIO.md).
 
 <!-- /EPJA:estado -->
 
 <!-- EPJA:cierre -->
-### Cobertura de la Fase C al cierre de la jornada (2026-11-24)
+### Cobertura de la Fase C (actualizada al 2026-12-08)
 
-Se cuentan por separado las clases únicas y los registros del catálogo: las cuatro instrumentales (192 clases únicas) y Artes Visuales y Filosofía (96) se publican con los mismos cuadernos en Media Nivel 1 y Nivel 2, por eso el catálogo registra 1.680 clases EPJA y no 1.392.
+Los bloques 1 a 4, 6 y 7 se publicaron en noviembre. El 8 de diciembre se encontraron programas de 2022 aprobados por el Consejo Nacional de Educación (Acuerdo N.º 019/2022) y se publicaron 624 clases más. El catálogo registra 2.352 clases EPJA (algunas asignaturas comparten cuadernos entre niveles).
 
-| Bloque | Contenido | Clases únicas | Con cuaderno, escritas y leídas | Estado |
-|---|---|---:|---:|---|
-| 1 | Arquitectura EPJA | — | — | en main |
-| 2 | Básica Nivel 1: Lenguaje y Matemática | 238 | 238 | en main |
-| 3 | Instrumentales de media (4 asignaturas) | 192 | 192 | en main |
-| 4 | Básica Nivel 2 sin Inglés (4 asignaturas) | 384 | 384 | en main |
-| 5 | Básica Nivel 3 | 0 | — | sin programa de estudio publicado |
-| 6 | Inglés optativo de Nivel 2 y su diccionario | 96 | 96 | en main |
-| 7 | Media Nivel 1 (6 asignaturas) | 482 | 482 | en main |
-| | **Total con programa publicado** | **1.392** | **1.392** | **100 %** |
+| Bloque | Contenido | Clases | Estado |
+|---|---|---:|---|
+| 1 | Arquitectura EPJA | — | publicado |
+| 2 | Básica Nivel 1: Lenguaje y Matemática | 238 | publicado |
+| 3 | Instrumentales de media (4 asignaturas, en Media N1 y N2) | 192 únicas | publicado |
+| 4 | Básica Nivel 2 sin Inglés (4 asignaturas) | 384 | publicado |
+| 5 | Básica Nivel 3: Lenguaje, Matemática y Ciencias Naturales | 288 | publicado |
+| 6 | Inglés optativo de Nivel 2 y su diccionario | 96 | publicado |
+| 7 | Media Nivel 1 (6 asignaturas) | 482 | publicado |
+| 8 | Media Nivel 2 (Lengua, Matemática, Ciencias) y Educación Física de media | 336 | publicado |
 
-Ciencias Naturales de Media Nivel 1 suma 98 clases y no 96: el programa declara 24 horas para el módulo 4, pero sus cuatro actividades suman 26 (una de 8 horas); se publicó la cifra de los desempeños, como en Lenguaje N1 básico. Pendiente declarado: el Nivel 3 básico, Media Nivel 2 de formación general, Inglés de media, Educación Física y Salud y los oficios no tienen programa de estudio publicado, así que no se inventó una dosificación (ver [EPJA_INVENTARIO.md](docs/EPJA_INVENTARIO.md)).
+Pendiente por falta de programa encontrado: Historia de Básica Nivel 3, Educación Ciudadana, Inglés de Básica Nivel 3 y de media, y formación en oficios. Detalle en el [inventario EPJA](docs/EPJA_INVENTARIO.md).
 
-Límites: escrito por IA y leído por otra instancia de IA, sin revisión humana profesional ni contraste con el Currículum Nacional más allá de lo leído en el sitio oficial; sin audio, video, calculadora real, experimentos ni materiales físicos; los textos de salud, dinero y trámites son lectura de ejemplos con datos inventados, sin consejo clínico, legal ni financiero; la hora pedagógica del programa no coincide con el bloque de 90 minutos del proyecto.
+Límites: escrito por IA y leído por otra instancia de IA, sin revisión humana profesional; sin audio, video, experimentos ni materiales físicos.
 <!-- /EPJA:cierre -->
 
 <!-- REL:estado -->
@@ -405,8 +400,8 @@ Avance de la fase: 969 clases publicadas, todas con cuaderno (100 %). Cursos pro
 ## Cobertura publicada
 
 - 12 niveles, desde 1° básico hasta 4° medio, más 27 electivos HC, especialidades técnico-profesionales de 3° y 4° medio, asignaturas de EPJA y cursos optativos de Religión.
-- 144 asignaturas o denominaciones curriculares (35 de formación general, 27 electivos HC, 53 de formación técnico-profesional contando las menciones como denominaciones propias, y 29 de EPJA).
-- 4.553 objetivos: 4.152 OA oficiales y 153 objetivos o unidades de Religión (optativa).
+- 144 asignaturas o denominaciones curriculares (35 de formación general, 27 electivos HC, 53 de formación técnico-profesional contando las menciones como denominaciones propias, y 24 de EPJA).
+- 4.553 objetivos: 4.280 oficiales del Mineduc (3.784 de la educación escolar y 496 actividades de desempeño de EPJA), 153 objetivos o unidades de Religión (optativa) y 120 módulos de Francés (optativo).
 - 595 vínculos de lectura asociados por MINEDUC.
 - 4.553 páginas HTML de OA con anclas estables para 21.483 registros pedagógicos: 17.327 clases y 4.156 experiencias integradas.
 

@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
   "source": "CHANGELOG.md",
-  "latest_date": "2026-11-23",
+  "latest_date": "2026-12-08",
   "updates": [
+    {
+      "date": "2026-12-08",
+      "title": "Actualización general de la documentación",
+      "summary": [
+        "Corregido un error de conteo: el README y el estado editorial sumaban Religión y Francés dentro de EPJA («4.181 clases en 29 asignaturas»); EPJA tiene 2.352 clases en 24 asignaturas.",
+        "El desglose de objetivos vuelve a sumar el total (4.280 oficiales del Mineduc, 153 de Religión y 120 módulos de Francés) y la tabla de cobertura incorpora las filas de Francés.",
+        "Actualizados el cierre de EPJA, la Fase E y el resumen «Qué hay hoy» del README y del roadmap, con límites y pendientes."
+      ]
+    },
     {
       "date": "2026-11-23",
       "title": "Fase C (EPJA): EPJA media nivel 2",
@@ -19,16 +28,6 @@
         "Fuente: programas de estudio de la Unidad de Currículum del Mineduc de marzo de 2022 (Acuerdo CNED N.º 019/2022). Pueden volver a publicarse antes de 2027.",
         "Cada módulo pasó por un lector de IA distinto del autor.",
         "Límites: sin revisión humana ni de especialista, sin audio, video, imágenes, experimentos ni práctica motriz reales. Siguen sin programa encontrado Educación Ciudadana e Inglés de media y la formación en oficios. Detalle en [docs/EPJA_INVENTARIO.md](docs/EPJA_INVENTARIO.md)."
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Diccionarios de lenguas originarias",
-      "summary": [
-        "**43 diccionarios** por nivel (1.º a 8.º básico) de mapuzugun, aymara, quechua, rapa nui, kunza, kawésqar y yagán: **5.470 entradas** copiadas de los repertorios lingüísticos de programas del Mineduc, con página.",
-        "Solo fuentes que permiten reutilizar: fichas CC BY-NC-SA (1.º a 6.º) o Dominio público (7.º y 8.º). Quedan fuera los 7 programas sin obras derivadas, Lengua Indígena aymara de 7.º, colla y diaguita; ver `docs/LENGUAS_ORIGINARIAS_FUENTES.md`.",
-        "Cotejo contra los PDF por lectores de IA. Sin revisión humana, de hablantes ni de las comunidades; sin pronunciación ni ejemplos.",
-        "Página nueva `docs/IDIOMAS_SIN_PROGRAMA.md`: qué idiomas no tienen programa vigente, qué se encontró y cómo puede enseñarlos un colegio. Sin revisión legal profesional."
       ]
     }
   ]

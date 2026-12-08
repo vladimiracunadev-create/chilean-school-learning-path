@@ -2,7 +2,7 @@
 
 El desarrollo avanza **nivel por nivel**. Los conteos de esta página describen el estado actual; el [changelog](CHANGELOG.md) conserva la historia.
 
-## Estado actual · 2 de octubre de 2026
+## Estado actual · 8 de diciembre de 2026
 
 | Nivel | OA | Clases | Estado |
 |---|---:|---:|---|
@@ -20,6 +20,26 @@ El desarrollo avanza **nivel por nivel**. Los conteos de esta página describen 
 | 4° medio FG | 91 | 466 | Completo: 466 desarrolladas · 17 denominaciones · 0 pendientes |
 
 Total actual: **21.483 propuestas**, **4.553 OA**, **17.327 clases desarrolladas**, **4.156 experiencias integradas**, **0 propuestas pendientes desde 1° básico hasta 4° medio** y **0 clases con revisión humana registrada**.
+
+<!-- HOY -->
+### Qué hay hoy en el proyecto (8 de diciembre de 2026)
+
+| Área | Clases desarrolladas | Dónde |
+|---|---:|---|
+| 1° básico a 4° medio (formación común) | 8.841 | [Cobertura](docs/COBERTURA.md) |
+| Electivos HC de 3° y 4° medio | 1.560 | [Electivos](docs/electivos-hc/README.md) |
+| Especialidades técnico-profesionales | 2.745 | [Formación TP](docs/formacion-tp/README.md) |
+| Educación de Personas Jóvenes y Adultas (EPJA) | 2.352 | [EPJA](docs/formacion-epja/README.md) |
+| Religión (optativa): Católica, Evangélica, Ortodoxa y Bahá'í | 969 | [Religión](docs/religion/README.md) |
+| Francés (optativo), 5.º básico a 4.º medio | 860 | [Idiomas](docs/IDIOMAS_INVENTARIO.md) |
+| **Total** | **17.327** | más 4.156 experiencias transversales integradas |
+
+**Diccionarios:** español e inglés por nivel, francés de 5.º básico a 4.º medio, [lenguas originarias](docs/LENGUAS_ORIGINARIAS_FUENTES.md) (43, 5.470 entradas) y de consulta de alemán, italiano, portugués, chino mandarín y japonés (11.425 entradas). Índice: [Diccionarios](docs/diccionarios/README.md). Idiomas sin programa vigente encontrado: [detalle](docs/IDIOMAS_SIN_PROGRAMA.md).
+
+**Límites que valen para todo:** material escrito y leído por IA, **sin revisión humana** ni de autoridades religiosas o hablantes; la vigencia de los programas de Francés (2002) no está comprobada y las pronunciaciones de los diccionarios de consulta no se cotejaron.
+
+**Pendiente:** 236 clases desarrolladas todavía **sin cuaderno del estudiante** (Inglés de 5.º y 6.º básico, 152; Lengua Indígena de 7.º y 8.º, 84), según la [cobertura de cuadernos](docs/COBERTURA_ESTUDIANTE.md); la navegación «una clase por vez» está en Religión y Francés, no en el resto de las asignaturas; Historia de Básica Nivel 3, Educación Ciudadana e Inglés de EPJA y la formación en oficios no tienen programa encontrado; colla y diaguita no tienen diccionario.
+<!-- /HOY -->
 
 ## Capa longitudinal transversal
 

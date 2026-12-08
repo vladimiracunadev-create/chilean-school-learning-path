@@ -33,13 +33,13 @@
 [![Formación técnico-profesional](https://img.shields.io/badge/formaci%C3%B3n%20t%C3%A9cnico--profesional-2.745%20clases%20%C2%B7%2035%20especialidades-b45309?style=for-the-badge)](docs/formacion-tp/README.md)
 <!-- /TP:badge -->
 <!-- EPJA:badge -->
-[![Educación de Personas Jóvenes y Adultas](https://img.shields.io/badge/EPJA-4.181%20clases%20%C2%B7%2029%20asignaturas-0369a1?style=for-the-badge)](docs/formacion-epja/README.md)
+[![Educación de Personas Jóvenes y Adultas](https://img.shields.io/badge/EPJA-2.352%20clases%20%C2%B7%2024%20asignaturas-0369a1?style=for-the-badge)](docs/formacion-epja/README.md)
 <!-- /EPJA:badge -->
 <!-- REL:badge -->
 [![Religión optativa](https://img.shields.io/badge/religi%C3%B3n%20(optativa)-969%20clases%20%C2%B7%204%20asignaturas-7c2d12?style=for-the-badge)](docs/religion/README.md)
 <!-- /REL:badge -->
-[![Francés optativo](https://img.shields.io/badge/franc%C3%A9s%20(optativo)-860%20de%20860%20clases-1d4ed8?style=for-the-badge)](docs/idiomas/README.md)
-[![Total desarrollado](https://img.shields.io/badge/total%20desarrollado-15.935%20clases-7c5cff?style=for-the-badge)](EDITORIAL_STATUS.md)
+[![Francés optativo](https://img.shields.io/badge/franc%C3%A9s%20(optativo)-860%20clases%20%C2%B7%208%20niveles-1d4ed8?style=for-the-badge)](docs/idiomas/README.md)
+[![Total desarrollado](https://img.shields.io/badge/total%20desarrollado-17.327%20clases-7c5cff?style=for-the-badge)](EDITORIAL_STATUS.md)
 
 [![Currículo](https://img.shields.io/badge/mapa%20curricular-12%20niveles-blue?style=flat-square)](docs/COBERTURA.md)
 [![Markdown](https://img.shields.io/badge/formato-Markdown-000000?style=flat-square&logo=markdown&logoColor=white)](docs/FORMATOS.md)
@@ -95,15 +95,15 @@ Este repositorio ofrece hoy los siguientes recorridos, expresados sin mezclar cl
 - **Usar la formación técnico-profesional de 3° y 4° medio:** publica 2.745 clases (1.281 en 3° y 1.464 en 4° medio) de 35 especialidades de los sectores Administración, Agropecuario, Alimentación, Confección, Construcción, Electricidad, Gráfico, Hotelería y Turismo, Maderero, Marítimo, Metalmecánica, Minero, Química e Industria, Salud y Educación, Tecnología y Comunicaciones, Transversal, con los objetivos de aprendizaje de las Bases Curriculares (Decreto Supremo de Educación N.º 452/2013 según el propio documento) y cuaderno del estudiante en cada clase; solo conceptos y casos en papel, sin taller ni práctica, y no habilita para trabajar. Ver el [índice de especialidades](docs/formacion-tp/README.md) y el [avance de las asignaturas nuevas](docs/AVANCE_ASIGNATURAS_NUEVAS.md).
 <!-- /TP:bullet -->
 <!-- EPJA:bullet -->
-- **Usar la Educación de Personas Jóvenes y Adultas (EPJA):** publica 4.181 clases en 29 asignaturas (Artes Visuales, Ciencias Naturales, Educación Financiera, Educación Física y Salud, Emprendimiento y Empleabilidad, Filosofía, Historia, Geografía y Ciencias Sociales, Inglés, Lengua y Literatura, Lenguaje y Comunicación, Matemática, Pensamiento Computacional, Responsabilidad Personal y Social) de Educación Básica Nivel 1 (1.º a 4.º básico), Educación Básica Nivel 2 (5.º y 6.º básico), Educación Media Nivel 1 (1.º y 2.º medio), Educación Media Nivel 2 (3.º y 4.º medio), Religión (optativa) · 1.º básico, Religión (optativa) · 2.º básico, Religión (optativa) · 3.º básico, Religión (optativa) · 4.º básico, Religión (optativa) · 5.º básico, Religión (optativa) · 6.º básico, Religión (optativa) · 7.º básico, Religión (optativa) · 8.º básico, Religión (optativa) · 1.º medio, Religión (optativa) · 2.º medio, Religión (optativa) · 3.º medio, Religión (optativa) · 4.º medio, Educación Básica Nivel 3 (7.º y 8.º básico), Idiomas (optativo) · 5.º básico, Idiomas (optativo) · 6.º básico, Idiomas (optativo) · 7.º básico, Idiomas (optativo) · 8.º básico, Idiomas (optativo) · 1.º medio, Idiomas (optativo) · 2.º medio, Idiomas (optativo) · 3.º medio, Idiomas (optativo) · 4.º medio, con los objetivos de los programas de estudio oficiales (cada actividad de desempeño es un objetivo y sus clases son sus horas pedagógicas) y tono de persona adulta; cuaderno del estudiante escrito en 4.181 de 4.181 clases (el resto figura como pendiente). Ver el [índice de asignaturas EPJA](docs/formacion-epja/README.md) y el [inventario de la fase](docs/EPJA_INVENTARIO.md).
+- **Usar la Educación de Personas Jóvenes y Adultas (EPJA):** publica 2.352 clases en 24 asignaturas (Artes Visuales, Ciencias Naturales, Educación Financiera, Educación Física y Salud, Emprendimiento y Empleabilidad, Filosofía, Historia, Geografía y Ciencias Sociales, Inglés, Lengua y Literatura, Lenguaje y Comunicación, Matemática, Pensamiento Computacional, Responsabilidad Personal y Social) de Educación Básica Nivel 1 (1.º a 4.º básico), Educación Básica Nivel 2 (5.º y 6.º básico), Educación Media Nivel 1 (1.º y 2.º medio), Educación Media Nivel 2 (3.º y 4.º medio), Educación Básica Nivel 3 (7.º y 8.º básico), con los objetivos de los programas de estudio oficiales (cada actividad de desempeño es un objetivo y sus clases son sus horas pedagógicas) y tono de persona adulta; cuaderno del estudiante escrito en 2.352 de 2.352 clases (el resto figura como pendiente). Ver el [índice de asignaturas EPJA](docs/formacion-epja/README.md) y el [inventario de la fase](docs/EPJA_INVENTARIO.md).
 <!-- /EPJA:bullet -->
 <!-- REL:bullet -->
 - **Usar Religión (asignatura optativa):** publica 969 clases con cuaderno del estudiante en 969 de ellas, de Religión Bahá'í, Religión Católica, Religión Evangélica y Religión Ortodoxa, para 1.º básico, 2.º básico, 3.º básico, 4.º básico, 5.º básico, 6.º básico, 7.º básico, 8.º básico, 1.º medio, 2.º medio, 3.º medio, 4.º medio, en cursos propios separados de los niveles comunes. Material sin aprobación ni revisión de la autoridad religiosa y sin revisión humana. Ver el [índice de Religión](docs/religion/README.md) y el [inventario de la fase](docs/RELIGION_INVENTARIO.md).
 <!-- /REL:bullet -->
-- **Usar Francés (curso optativo, Fase E):** publica 5.º, 6.º, 7.º y 8.º básico, y 1.º, 2.º, 3.º y 4.º medio completos, 860 clases con cuaderno del estudiante (100,0 % de las 860 de la fase), recorridas una por vez, con [diccionarios de francés por nivel](docs/diccionarios/README.md). Sigue el programa del Mineduc de 2002, cuya vigencia no se comprobó; sin audio y sin revisión humana. Ver el [índice de Idiomas](docs/idiomas/README.md) y el [inventario de la fase](docs/IDIOMAS_INVENTARIO.md).
+- **Usar Francés (curso optativo, Fase E):** publica 860 clases con cuaderno del estudiante en 8 niveles (5.º básico a 4.º medio), recorridas una por vez, con [diccionarios de francés por nivel](docs/diccionarios/README.md). Sigue el programa del Mineduc de 2002, cuya vigencia no se comprobó; sin audio y sin revisión humana. Ver el [índice de Idiomas](docs/idiomas/README.md) y el [inventario de la fase](docs/IDIOMAS_INVENTARIO.md).
 - **Diccionarios de consulta (no son asignaturas):** idiomas para los que no se encontró un programa vigente del Mineduc, solo como diccionarios por etapas A1, A2 y B1, sin clases ni objetivos, escritos por IA y sin revisión humana. Cada uno explica cómo lo implementan los colegios. Ver [Diccionarios de consulta](docs/diccionarios/README.md#diccionarios-de-consulta).
 - **Consultar vocabulario de lenguas originarias:** 43 [diccionarios por nivel](docs/diccionarios/README.md#lenguas-de-los-pueblos-originarios) de mapuzugun, aymara, quechua, rapa nui, kunza, kawésqar y yagán (1.º a 8.º básico, según disponibilidad), con 5.470 entradas copiadas de programas del Mineduc con licencia reutilizable. Sin revisión de hablantes ni de las comunidades; ver [fuentes y licencias](docs/LENGUAS_ORIGINARIAS_FUENTES.md) e [idiomas sin programa vigente](docs/IDIOMAS_SIN_PROGRAMA.md).
-- **Consultar el currículo:** organiza 4.553 objetivos: 4.152 OA oficiales, 153 objetivos o unidades de Religión (optativa) y 90 módulos de Francés (optativo), desde 1° básico hasta 4° medio.
+- **Consultar el currículo:** organiza 4.553 objetivos: 4.280 oficiales del Mineduc (3.784 de la educación escolar y 496 actividades de desempeño de EPJA), 153 objetivos o unidades de Religión (optativa) y 120 módulos de Francés (optativo).
 - **Recorrer la trayectoria completa:** los 21.483 registros están desarrollados o integrados; no quedan propuestas solo secuenciadas ni borradores.
 
 Si vienes a preparar clases, abre el mapa de **[1°](docs/1-basico/README.md)**, **[2°](docs/2-basico/README.md)**, **[3°](docs/3-basico/README.md)**, **[4°](docs/4-basico/README.md)**, **[5°](docs/5-basico/README.md)**, **[6°](docs/6-basico/README.md)**, **[7°](docs/7-basico/README.md)**, **[8° básico completo](docs/8-basico/README.md)**, **[1° medio](docs/1-medio/README.md)**, **[2° medio](docs/2-medio/README.md)**, **[3° medio](docs/3-medio/README.md)** o **[4° medio](docs/4-medio/README.md)** y comprueba el estado de cada ficha antes de usarla. Si necesitas revisar el alcance, consulta la **[cobertura editorial](docs/COBERTURA.md)**.
@@ -169,6 +169,26 @@ El punto de partida es el [Currículum Nacional de Chile](https://www.curriculum
 El registro curricular fue comprobado el **2026-09-24** y conserva 595 enlaces de lectura asociados desde fichas oficiales. Esos enlaces son referencias: el repositorio no reproduce las obras ni las declara obligatorias.
 
 ## 📍 Estado actual
+
+<!-- HOY -->
+### Qué hay hoy en el proyecto (8 de diciembre de 2026)
+
+| Área | Clases desarrolladas | Dónde |
+|---|---:|---|
+| 1° básico a 4° medio (formación común) | 8.841 | [Cobertura](docs/COBERTURA.md) |
+| Electivos HC de 3° y 4° medio | 1.560 | [Electivos](docs/electivos-hc/README.md) |
+| Especialidades técnico-profesionales | 2.745 | [Formación TP](docs/formacion-tp/README.md) |
+| Educación de Personas Jóvenes y Adultas (EPJA) | 2.352 | [EPJA](docs/formacion-epja/README.md) |
+| Religión (optativa): Católica, Evangélica, Ortodoxa y Bahá'í | 969 | [Religión](docs/religion/README.md) |
+| Francés (optativo), 5.º básico a 4.º medio | 860 | [Idiomas](docs/IDIOMAS_INVENTARIO.md) |
+| **Total** | **17.327** | más 4.156 experiencias transversales integradas |
+
+**Diccionarios:** español e inglés por nivel, francés de 5.º básico a 4.º medio, [lenguas originarias](docs/LENGUAS_ORIGINARIAS_FUENTES.md) (43, 5.470 entradas) y de consulta de alemán, italiano, portugués, chino mandarín y japonés (11.425 entradas). Índice: [Diccionarios](docs/diccionarios/README.md). Idiomas sin programa vigente encontrado: [detalle](docs/IDIOMAS_SIN_PROGRAMA.md).
+
+**Límites que valen para todo:** material escrito y leído por IA, **sin revisión humana** ni de autoridades religiosas o hablantes; la vigencia de los programas de Francés (2002) no está comprobada y las pronunciaciones de los diccionarios de consulta no se cotejaron.
+
+**Pendiente:** 236 clases desarrolladas todavía **sin cuaderno del estudiante** (Inglés de 5.º y 6.º básico, 152; Lengua Indígena de 7.º y 8.º, 84), según la [cobertura de cuadernos](docs/COBERTURA_ESTUDIANTE.md); la navegación «una clase por vez» está en Religión y Francés, no en el resto de las asignaturas; Historia de Básica Nivel 3, Educación Ciudadana e Inglés de EPJA y la formación en oficios no tienen programa encontrado; colla y diaguita no tienen diccionario.
+<!-- /HOY -->
 
 ### Estado actual por nivel
 
@@ -644,7 +664,7 @@ Consulta [Formatos](docs/FORMATOS.md) para entender la correspondencia, abre el 
 
 La cobertura se entiende en dos capas:
 
-- **Contenido desarrollado:** 691 clases de 1° básico, 721 de 2°, 757 de 3°, 811 de 4°, 920 de 5°, 952 de 6°, 760 de 7°, 771 de 8°, 753 de 1° medio, 744 de 2° medio, 495 de 3° medio y 466 de 4° medio de Formación General, y 780 de 3° medio y 780 de 4° medio de electivos HC, y 1.281 de 3° medio y 1.464 de 4° medio de especialidades técnico-profesionales, y 4.181 de EPJA: 17.327 en total.
+- **Contenido desarrollado:** 691 clases de 1° básico, 721 de 2°, 757 de 3°, 811 de 4°, 920 de 5°, 952 de 6°, 760 de 7°, 771 de 8°, 753 de 1° medio, 744 de 2° medio, 495 de 3° medio y 466 de 4° medio de Formación General, y 780 de 3° medio y 780 de 4° medio de electivos HC, y 1.281 de 3° medio y 1.464 de 4° medio de especialidades técnico-profesionales, y 2.352 de EPJA: 17.327 en total.
 - **Contenido integrado:** 343 experiencias de 1° básico, 351 de 2°, 379 de 3°, 384 de 4°, 420 de 5°, 422 de 6°, 515 de 7°, 430 de 8°, 456 de 1° medio y 456 de 2° medio: 4.156 en total; no constituyen clases independientes.
 - **Contenido pendiente:** 0 propuestas desde 1° básico hasta 4° medio.
 

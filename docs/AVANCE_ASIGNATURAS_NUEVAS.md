@@ -131,9 +131,27 @@ Las bases definen **35 especialidades en 15 sectores, con 17 menciones**, y un p
 | *Subtotal Transversal* | 12 | 96 | 96 | 96 | 96 | 100 % |
 | **TOTAL FASE B** | 382 | 2745 | 2745 | 2745 | 2745 | **100 %** |
 
-## Fase E · Otros idiomas y diccionarios
+## Fase E · Idiomas y diccionarios
 
-Por contar (primer paso: verificar si existen bases oficiales). Sin avance.
+| Francés (optativo) | Clases | Con cuaderno y publicadas | Avance |
+|---|---:|---:|---:|
+| Idiomas (optativo) · 5.º básico | 70 | 70 | 100 % |
+| Idiomas (optativo) · 6.º básico | 70 | 70 | 100 % |
+| Idiomas (optativo) · 7.º básico | 120 | 120 | 100 % |
+| Idiomas (optativo) · 8.º básico | 120 | 120 | 100 % |
+| Idiomas (optativo) · 1.º medio | 120 | 120 | 100 % |
+| Idiomas (optativo) · 2.º medio | 120 | 120 | 100 % |
+| Idiomas (optativo) · 3.º medio | 120 | 120 | 100 % |
+| Idiomas (optativo) · 4.º medio | 120 | 120 | 100 % |
+| **Total Francés** | **860** | **860** | **100 %** |
+
+| Diccionarios | Contenido |
+|---|---|
+| Francés por nivel | 8, de 5.º básico a 4.º medio |
+| De consulta (alemán, italiano, portugués, chino mandarín y japonés) | etapas A1, A2 y B1; 11.425 entradas |
+| Lenguas originarias | 43 diccionarios, 5.470 entradas, 7 lenguas; colla y diaguita sin fuente reutilizable |
+
+Idiomas sin programa vigente encontrado: ver [Idiomas sin programa](IDIOMAS_SIN_PROGRAMA.md). Sin revisión humana; la vigencia de los programas de Francés de 2002 no está comprobada.
 
 <!-- EPJA:avance -->
 ## Fase C · Educación de Personas Jóvenes y Adultas (EPJA)
@@ -163,36 +181,31 @@ Fuente: [programas de estudio EPJA](https://www.curriculumnacional.cl/Curriculum
 | Ciencias Naturales · EPJA Media N2 | 16 | 96 | 96 | 0 | 100 % |
 | Lengua y Literatura · EPJA Media N2 | 16 | 96 | 96 | 0 | 100 % |
 | Matemática · EPJA Media N2 | 16 | 96 | 96 | 0 | 100 % |
-| Religión Católica | 70 | 420 | 420 | 0 | 100 % |
-| Religión Evangélica | 60 | 407 | 407 | 0 | 100 % |
-| Religión Ortodoxa | 8 | 37 | 37 | 0 | 100 % |
-| Religión Bahá'í | 15 | 105 | 105 | 0 | 100 % |
 | Ciencias Naturales · EPJA Básica N3 | 16 | 96 | 96 | 0 | 100 % |
 | Lenguaje y Comunicación · EPJA Básica N3 | 16 | 96 | 96 | 0 | 100 % |
 | Matemática · EPJA Básica N3 | 16 | 96 | 96 | 0 | 100 % |
-| Francés | 120 | 860 | 860 | 0 | 100 % |
 
 <!-- /EPJA:avance -->
 
 <!-- EPJA:cierre -->
-### Cobertura de la Fase C al cierre de la jornada (2026-11-24)
+### Cobertura de la Fase C (actualizada al 2026-12-08)
 
-Se cuentan por separado las clases únicas y los registros del catálogo: las cuatro instrumentales (192 clases únicas) y Artes Visuales y Filosofía (96) se publican con los mismos cuadernos en Media Nivel 1 y Nivel 2, por eso el catálogo registra 1.680 clases EPJA y no 1.392.
+Los bloques 1 a 4, 6 y 7 se publicaron en noviembre. El 8 de diciembre se encontraron programas de 2022 aprobados por el Consejo Nacional de Educación (Acuerdo N.º 019/2022) y se publicaron 624 clases más. El catálogo registra 2.352 clases EPJA (algunas asignaturas comparten cuadernos entre niveles).
 
-| Bloque | Contenido | Clases únicas | Con cuaderno, escritas y leídas | Estado |
-|---|---|---:|---:|---|
-| 1 | Arquitectura EPJA | — | — | en main |
-| 2 | Básica Nivel 1: Lenguaje y Matemática | 238 | 238 | en main |
-| 3 | Instrumentales de media (4 asignaturas) | 192 | 192 | en main |
-| 4 | Básica Nivel 2 sin Inglés (4 asignaturas) | 384 | 384 | en main |
-| 5 | Básica Nivel 3 | 0 | — | sin programa de estudio publicado |
-| 6 | Inglés optativo de Nivel 2 y su diccionario | 96 | 96 | en main |
-| 7 | Media Nivel 1 (6 asignaturas) | 482 | 482 | en main |
-| | **Total con programa publicado** | **1.392** | **1.392** | **100 %** |
+| Bloque | Contenido | Clases | Estado |
+|---|---|---:|---|
+| 1 | Arquitectura EPJA | — | publicado |
+| 2 | Básica Nivel 1: Lenguaje y Matemática | 238 | publicado |
+| 3 | Instrumentales de media (4 asignaturas, en Media N1 y N2) | 192 únicas | publicado |
+| 4 | Básica Nivel 2 sin Inglés (4 asignaturas) | 384 | publicado |
+| 5 | Básica Nivel 3: Lenguaje, Matemática y Ciencias Naturales | 288 | publicado |
+| 6 | Inglés optativo de Nivel 2 y su diccionario | 96 | publicado |
+| 7 | Media Nivel 1 (6 asignaturas) | 482 | publicado |
+| 8 | Media Nivel 2 (Lengua, Matemática, Ciencias) y Educación Física de media | 336 | publicado |
 
-Ciencias Naturales de Media Nivel 1 suma 98 clases y no 96: el programa declara 24 horas para el módulo 4, pero sus cuatro actividades suman 26 (una de 8 horas); se publicó la cifra de los desempeños, como en Lenguaje N1 básico. Pendiente declarado: el Nivel 3 básico, Media Nivel 2 de formación general, Inglés de media, Educación Física y Salud y los oficios no tienen programa de estudio publicado, así que no se inventó una dosificación (ver [EPJA_INVENTARIO.md](EPJA_INVENTARIO.md)).
+Pendiente por falta de programa encontrado: Historia de Básica Nivel 3, Educación Ciudadana, Inglés de Básica Nivel 3 y de media, y formación en oficios. Detalle en el [inventario EPJA](EPJA_INVENTARIO.md).
 
-Límites: escrito por IA y leído por otra instancia de IA, sin revisión humana profesional ni contraste con el Currículum Nacional más allá de lo leído en el sitio oficial; sin audio, video, calculadora real, experimentos ni materiales físicos; los textos de salud, dinero y trámites son lectura de ejemplos con datos inventados, sin consejo clínico, legal ni financiero; la hora pedagógica del programa no coincide con el bloque de 90 minutos del proyecto.
+Límites: escrito por IA y leído por otra instancia de IA, sin revisión humana profesional; sin audio, video, experimentos ni materiales físicos.
 <!-- /EPJA:cierre -->
 
 <!-- REL:avance -->

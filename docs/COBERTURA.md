@@ -27,27 +27,7 @@ El catálogo cubre 12 niveles, 4.553 Objetivos de Aprendizaje (OA) y 21.483 regi
 | EPJA · Educación Básica Nivel 2 | 80 | 480 | 480 | 0 | 0 |
 | EPJA · Educación Media Nivel 1 | 176 | 722 | 722 | 0 | 0 |
 | EPJA · Educación Media Nivel 2 | 160 | 624 | 624 | 0 | 0 |
-| Religión | 12 | 73 | 73 | 0 | 0 |
-| Religión | 11 | 71 | 71 | 0 | 0 |
-| Religión | 12 | 78 | 78 | 0 | 0 |
-| Religión | 12 | 72 | 72 | 0 | 0 |
-| Religión | 13 | 80 | 80 | 0 | 0 |
-| Religión | 12 | 75 | 75 | 0 | 0 |
-| Religión | 12 | 78 | 78 | 0 | 0 |
-| Religión | 13 | 76 | 76 | 0 | 0 |
-| Religión | 12 | 83 | 83 | 0 | 0 |
-| Religión | 14 | 82 | 82 | 0 | 0 |
-| Religión | 14 | 98 | 98 | 0 | 0 |
-| Religión | 16 | 103 | 103 | 0 | 0 |
 | EPJA · Educación Básica Nivel 3 | 48 | 288 | 288 | 0 | 0 |
-| Idiomas | 15 | 70 | 70 | 0 | 0 |
-| Idiomas | 15 | 70 | 70 | 0 | 0 |
-| Idiomas | 15 | 120 | 120 | 0 | 0 |
-| Idiomas | 15 | 120 | 120 | 0 | 0 |
-| Idiomas | 15 | 120 | 120 | 0 | 0 |
-| Idiomas | 15 | 120 | 120 | 0 | 0 |
-| Idiomas | 15 | 120 | 120 | 0 | 0 |
-| Idiomas | 15 | 120 | 120 | 0 | 0 |
 <!-- /EPJA:cob -->
 <!-- REL:cob -->
 | Religión (optativa) · 1.º básico | 12 | 73 | 73 | 0 | 0 |
@@ -63,12 +43,22 @@ El catálogo cubre 12 niveles, 4.553 Objetivos de Aprendizaje (OA) y 21.483 regi
 | Religión (optativa) · 3.º medio | 14 | 98 | 98 | 0 | 0 |
 | Religión (optativa) · 4.º medio | 16 | 103 | 103 | 0 | 0 |
 <!-- /REL:cob -->
+<!-- IDI:cob -->
+| Idiomas (optativo) · 5.º básico | 15 | 70 | 70 | 0 | 0 |
+| Idiomas (optativo) · 6.º básico | 15 | 70 | 70 | 0 | 0 |
+| Idiomas (optativo) · 7.º básico | 15 | 120 | 120 | 0 | 0 |
+| Idiomas (optativo) · 8.º básico | 15 | 120 | 120 | 0 | 0 |
+| Idiomas (optativo) · 1.º medio | 15 | 120 | 120 | 0 | 0 |
+| Idiomas (optativo) · 2.º medio | 15 | 120 | 120 | 0 | 0 |
+| Idiomas (optativo) · 3.º medio | 15 | 120 | 120 | 0 | 0 |
+| Idiomas (optativo) · 4.º medio | 15 | 120 | 120 | 0 | 0 |
+<!-- /IDI:cob -->
 | **Total** | **4.553** | **21.483** | **17.327** | **4.156** | **0** |
 
 “Secuenciada” significa que la clase tiene posición y dosificación. “Desarrollada” exige contenido pedagógico completo. “Revisada” exige evidencia humana registrada; actualmente hay 0 clases revisadas. Estas categorías no son equivalentes.
 
 <!-- REL:nota -->
-Del total de 4.553 objetivos, 4.152 son OA oficiales y 153 son objetivos o unidades de Religión (optativa), que se publican en cursos propios fuera de los doce niveles.
+Del total de 4.553 objetivos: 4.280 oficiales del Mineduc (3.784 de la educación escolar y 496 actividades de desempeño de EPJA), 153 objetivos o unidades de Religión (optativa) y 120 módulos de Francés (optativo). Religión y Francés se publican en cursos propios fuera de los doce niveles.
 
 <!-- /REL:nota -->
 En 7° básico, las doce denominaciones curriculares reúnen 760 clases desarrolladas y 515 experiencias integradas. No quedan propuestas secuenciadas ni borradores en el nivel.

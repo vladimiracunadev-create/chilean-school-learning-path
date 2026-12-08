@@ -81,7 +81,7 @@ Aquí puedes responder:
 | Ver la formación técnico-profesional de 3° y 4° medio | [Especialidades TP](formacion-tp/README.md) | 35 especialidades, 2.745 clases con cuaderno del estudiante |
 <!-- /TP:fila -->
 <!-- EPJA:fila -->
-| Ver la Educación de Personas Jóvenes y Adultas | [Asignaturas EPJA](formacion-epja/README.md) | 29 asignaturas, 4.181 clases; cuaderno del estudiante en 4.181; ver el [inventario de la fase](EPJA_INVENTARIO.md) |
+| Ver la Educación de Personas Jóvenes y Adultas | [Asignaturas EPJA](formacion-epja/README.md) | 24 asignaturas, 2.352 clases; cuaderno del estudiante en 2.352; ver el [inventario de la fase](EPJA_INVENTARIO.md) |
 <!-- /EPJA:fila -->
 <!-- REL:fila -->
 | Ver Religión (optativa) | [Religión](religion/README.md) | 969 clases en 1.º básico, 2.º básico, 3.º básico, 4.º básico, 5.º básico, 6.º básico, 7.º básico, 8.º básico, 1.º medio, 2.º medio, 3.º medio, 4.º medio; sin revisión de la autoridad religiosa ni humana; ver el [inventario](RELIGION_INVENTARIO.md) |

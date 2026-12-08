@@ -282,7 +282,7 @@ Las doce denominaciones curriculares tienen desarrollo interno completo; habilid
 <!-- EPJA:syl -->
 ### Educación de Personas Jóvenes y Adultas (EPJA)
 
-29 asignaturas (Artes Visuales, Ciencias Naturales, Educación Financiera, Educación Física y Salud, Emprendimiento y Empleabilidad, Filosofía, Historia, Geografía y Ciencias Sociales, Inglés, Lengua y Literatura, Lenguaje y Comunicación, Matemática, Pensamiento Computacional, Responsabilidad Personal y Social) con los objetivos de los programas de estudio EPJA oficiales y 4.181 clases, de las cuales 4.181 tienen cuaderno del estudiante. Detalle en el [índice de asignaturas EPJA](formacion-epja/README.md).
+24 asignaturas (Artes Visuales, Ciencias Naturales, Educación Financiera, Educación Física y Salud, Emprendimiento y Empleabilidad, Filosofía, Historia, Geografía y Ciencias Sociales, Inglés, Lengua y Literatura, Lenguaje y Comunicación, Matemática, Pensamiento Computacional, Responsabilidad Personal y Social) con los objetivos de los programas de estudio EPJA oficiales y 2.352 clases, de las cuales 2.352 tienen cuaderno del estudiante. Detalle en el [índice de asignaturas EPJA](formacion-epja/README.md).
 
 <!-- /EPJA:syl -->
 <!-- REL:syl -->
