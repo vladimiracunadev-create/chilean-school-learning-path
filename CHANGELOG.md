@@ -6,6 +6,12 @@
 - Solo fuentes que permiten reutilizar: fichas CC BY-NC-SA (1.º a 6.º) o Dominio público (7.º y 8.º). Quedan fuera los 7 programas sin obras derivadas, Lengua Indígena aymara de 7.º, colla y diaguita; ver `docs/LENGUAS_ORIGINARIAS_FUENTES.md`.
 - Cotejo contra los PDF por lectores de IA. Sin revisión humana, de hablantes ni de las comunidades; sin pronunciación ni ejemplos.
 - Página nueva `docs/IDIOMAS_SIN_PROGRAMA.md`: qué idiomas no tienen programa vigente, qué se encontró y cómo puede enseñarlos un colegio. Sin revisión legal profesional.
+## 2026-12-08 · EPJA: Educación Básica Nivel 3
+
+- **288 clases** nuevas de Lenguaje y Comunicación, Matemática y Ciencias Naturales (equivale a 7.º y 8.º básico), cada una con cuaderno del estudiante.
+- Fuente: programas de estudio de la Unidad de Currículum del Mineduc de marzo de 2022 (Acuerdo CNED N.º 019/2022), que antes no se habían encontrado. Pueden volver a publicarse antes de 2027.
+- Cada módulo pasó por un lector de IA distinto del autor.
+- Límites: sin revisión humana ni de especialista, sin audio, video, imágenes ni experimentos reales. Siguen sin programa encontrado Historia e Inglés de este nivel. Detalle en [docs/EPJA_INVENTARIO.md](docs/EPJA_INVENTARIO.md).
 
 ## 2026-12-08 · Diccionarios de consulta: japonés
 

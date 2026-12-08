@@ -27,7 +27,7 @@ LEVEL_NAMES = {
     "3-medio-hc": "3.º medio HC", "4-medio-hc": "4.º medio HC",
     "3-medio-tp": "3.º medio TP", "4-medio-tp": "4.º medio TP",
     "epja-basica-n1": "EPJA básica N1", "epja-basica-n2": "EPJA básica N2",
-    "epja-media-n1": "EPJA media N1", "epja-media-n2": "EPJA media N2",
+    "epja-basica-n3": "EPJA básica N3", "epja-media-n1": "EPJA media N1", "epja-media-n2": "EPJA media N2",
     **{f"religion-{n}-basico": f"Religión {n}.º básico" for n in range(1, 9)},
     **{f"religion-{n}-medio": f"Religión {n}.º medio" for n in range(1, 5)},
     **{f"idiomas-{n}-basico": f"Idiomas {n}.º básico" for n in range(1, 9)},

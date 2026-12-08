@@ -36541,6 +36541,384 @@
           "url": "https://www.curriculumnacional.cl/recursos/programa-estudio-epja-filosofia-nivel-1-2-educacion-media"
         }
       ]
+    },
+    {
+      "course": "EPJA · Educación Básica Nivel 3 (7.º y 8.º básico)",
+      "course_slug": "epja-basica-n3",
+      "course_order": 33,
+      "course_url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf",
+      "subject": "Lenguaje y Comunicación · EPJA Básica N3",
+      "subject_slug": "lenguaje-comunicacion-epja-nb3",
+      "subject_url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf",
+      "coverage": "formacion-epja",
+      "approach": "partir de situaciones de la vida adulta (trabajo, familia, trámites, dinero, salud, vecindario) y de lo que cada persona ya sabe, con apoyo oral y gráfico cuando se necesite",
+      "evidence": "producción breve, oral, escrita o gráfica, que muestre lo aprendido en una situación de la vida diaria",
+      "objectives": [
+        {
+          "code": "EPJA-LECO-NB3-OAD-01",
+          "description": "Analizan textos literarios, aplicando como criterio la caracterización de los personajes principales en una narración. Objetivos de aprendizaje nucleares: OA 2: Analizar textos literarios, considerando el conflicto, los personajes, el narrador, la visión de mundo y los efectos producidos por recursos literarios. (Lectura). OA 4: Dialogar constructivamente para debatir o explorar ideas, considerando al interlocutor para la toma de turnos, la reformulación de lo dicho y la búsqueda de acuerdos. (Comunicación oral). Conocimientos esenciales: Textos literarios: narrativa, poesía, obras dramáticas. Contexto de producción y recepción de las obras literarias. Gramática: sustantivos, adjetivos, adverbios y pronombres; preposiciones y conjunciones, y conjugaciones verbales. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: La lectura literaria permite explorar nuestra herencia cultural e identidad",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        },
+        {
+          "code": "EPJA-LECO-NB3-OAD-02",
+          "description": "Dialogan para explorar ideas a partir del análisis de textos poéticos. Objetivos de aprendizaje nucleares: OA 2: Analizar textos literarios, considerando el conflicto, los personajes, el narrador, la visión de mundo y los efectos producidos por recursos literarios. (Lectura). OA 4: Dialogar constructivamente para debatir o explorar ideas, considerando al interlocutor para la toma de turnos, la reformulación de lo dicho y la búsqueda de acuerdos. (Comunicación oral). Conocimientos esenciales: Textos literarios: narrativa, poesía, obras dramáticas. Estrategias de comprensión lectora y de comprensión oral. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: La lectura literaria permite explorar nuestra herencia cultural e identidad",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        },
+        {
+          "code": "EPJA-LECO-NB3-OAD-03",
+          "description": "Dialogan para explorar ideas a partir del análisis de textos poéticos. Objetivos de aprendizaje nucleares: OA 2: Analizar textos literarios, considerando el conflicto, los personajes, el narrador, la visión de mundo y los efectos producidos por recursos literarios. (Lectura). Conocimientos esenciales: Textos literarios: narrativa, poesía, obras dramáticas. Estrategias de comprensión lectora y de comprensión oral. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: La lectura literaria permite explorar nuestra herencia cultural e identidad",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        },
+        {
+          "code": "EPJA-LECO-NB3-OAD-04",
+          "description": "Escriben un autorretrato, utilizando recursos lingüísticos para enriquecer sus descripciones y construir su identidad. Objetivos de aprendizaje nucleares: OA 2: Analizar textos literarios, considerando el conflicto, los personajes, el narrador, la visión de mundo y los efectos producidos por recursos literarios. (Lectura). Conocimientos esenciales: Textos literarios: narrativa, poesía, obras dramáticas. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: La lectura literaria permite explorar nuestra herencia cultural e identidad",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        },
+        {
+          "code": "EPJA-LECO-NB3-OAD-05",
+          "description": "Distinguen hechos y opiniones en textos no literarios. Objetivos de aprendizaje nucleares: OA 1: Analizar textos no literarios, identificando la función de los recursos lingüísticos y no lingüísticos e infiriendo sus propósitos. (Lectura). OA 5: Sintetizar, registrar y ordenar las ideas de textos escuchados o leídos para satisfacer propósitos. (Investigación). Conocimientos esenciales: Gramática: sustantivos, adjetivos, adverbios y pronombres; preposiciones y conjunciones, y conjugaciones verbales. Coherencia y cohesión del texto. Imágenes, gráficos, tablas, mapas y diagramas. Estrategias de comprensión lectora y de comprensión oral. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: La lectura reflexiva de los medios de comunicación permite evaluar lo que leemos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        },
+        {
+          "code": "EPJA-LECO-NB3-OAD-06",
+          "description": "Analizan la información de un texto no literario, utilizando como criterios la identificación de temas e ideas principales. Objetivos de aprendizaje nucleares: OA 1: Analizar textos no literarios, identificando la función de los recursos lingüísticos y no lingüísticos e infiriendo sus propósitos. (Lectura). OA 5: Sintetizar, registrar y ordenar las ideas de textos escuchados o leídos para satisfacer propósitos. (Investigación). Conocimientos esenciales: Estrategias de comprensión lectora y de comprensión oral. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: La lectura reflexiva de los medios de comunicación permite evaluar lo que leemos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        },
+        {
+          "code": "EPJA-LECO-NB3-OAD-07",
+          "description": "Organizan la información de un texto no literario, utilizando organizadores gráficos. Objetivos de aprendizaje nucleares: OA 1: Analizar textos no literarios, identificando la función de los recursos lingüísticos y no lingüísticos e infiriendo sus propósitos. (Lectura). OA 5: Sintetizar, registrar y ordenar las ideas de textos escuchados o leídos para satisfacer propósitos. (Investigación). Conocimientos esenciales: Estereotipos y prejuicios en los medios de comunicación. Imágenes, gráficos, tablas, mapas y diagramas. Estrategias de comprensión lectora y de comprensión oral. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: La lectura reflexiva de los medios de comunicación permite evaluar lo que leemos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        },
+        {
+          "code": "EPJA-LECO-NB3-OAD-08",
+          "description": "Sintetizan la información elaborando una infografía. Objetivos de aprendizaje nucleares: OA 1: Analizar textos no literarios, identificando la función de los recursos lingüísticos y no lingüísticos e infiriendo sus propósitos. (Lectura). OA 5: Sintetizar, registrar y ordenar las ideas de textos escuchados o leídos para satisfacer propósitos. (Investigación). Conocimientos esenciales: Estereotipos y prejuicios en los medios de comunicación. Imágenes, gráficos, tablas, mapas y diagramas. Estrategias de comprensión lectora y de comprensión oral. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: La lectura reflexiva de los medios de comunicación permite evaluar lo que leemos",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        },
+        {
+          "code": "EPJA-LECO-NB3-OAD-09",
+          "description": "Analizan una entrevista, usando como criterios sus componentes y estructura. Objetivos de aprendizaje nucleares: OA 1: Analizar textos no literarios, identificando la función de los recursos lingüísticos y no lingüísticos e infiriendo sus propósitos. (Lectura). Conocimientos esenciales: Coherencia y cohesión del texto. Estrategias de comprensión lectora y de comprensión oral. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: La escritura nos permite utilizar intencionadamente el lenguaje",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        },
+        {
+          "code": "EPJA-LECO-NB3-OAD-10",
+          "description": "Identifican oraciones interrogativas directas e indirectas en entrevistas, para reforzar el uso de signos de interrogación y la acentuación en pronombres. Objetivos de aprendizaje nucleares: OA 1: Analizar textos no literarios, identificando la función de los recursos lingüísticos y no lingüísticos e infiriendo sus propósitos. (Lectura). Conocimientos esenciales: Estrategias de comprensión lectora y de comprensión oral. Ortografía literal, acentual y puntual. Coherencia y cohesión del texto. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: La escritura nos permite utilizar intencionadamente el lenguaje",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        },
+        {
+          "code": "EPJA-LECO-NB3-OAD-11",
+          "description": "Analizan los recursos lingüísticos de cohesión en textos informativos. Objetivos de aprendizaje nucleares: OA 1: Analizar textos no literarios, identificando la función de los recursos lingüísticos y no lingüísticos e infiriendo sus propósitos. (Lectura). OA 3: Planificar, escribir, revisar, reescribir y editar sus textos en función del contexto, el destinatario y el propósito: informar, narrar, explicar, persuadir. (Escritura). Conocimientos esenciales: Estrategias de comprensión lectora y de comprensión oral. Coherencia y cohesión del texto. Vocabulario: sinónimos, hipónimos, hiperónimos locuciones y comparaciones. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: La escritura nos permite utilizar intencionadamente el lenguaje",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        },
+        {
+          "code": "EPJA-LECO-NB3-OAD-12",
+          "description": "Escriben una entrevista, siguiendo cada una de sus etapas: planificación, escritura, revisión, reescritura y edición. Objetivos de aprendizaje nucleares: OA 3: Planificar, escribir, revisar, reescribir y editar sus textos en función del contexto, el destinatario y el propósito: informar, narrar, explicar, persuadir. (Escritura). Conocimientos esenciales: Ortografía literal, acentual y puntual. Coherencia y cohesión del texto. Vocabulario: sinónimos, hipónimos, hiperónimos locuciones y comparaciones. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: La escritura nos permite utilizar intencionadamente el lenguaje",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        },
+        {
+          "code": "EPJA-LECO-NB3-OAD-13",
+          "description": "Analizan mensajes publicitarios, ya sea orales o escritos, considerando el o los estereotipos presentes. Objetivos de aprendizaje nucleares: OA 1: Analizar textos no literarios, identificando la función de los recursos lingüísticos y no lingüísticos e infiriendo sus propósitos. (Lectura). Conocimientos esenciales: Textos literarios: narrativa, poesía, obras dramáticas. Estereotipos y prejuicios en los medios de comunicación. Estrategias de comprensión lectora y de comprensión oral. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: La investigación nos permite plantear preguntas que desafíen nuestras propias creencias, y que también desafíen ideas de otras personas. El diálogo nos permite compartir y construir ideas con otros",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        },
+        {
+          "code": "EPJA-LECO-NB3-OAD-14",
+          "description": "Analizan textos dramáticos, a través de la caracterización de sus personajes y el conflicto que presentan. Objetivos de aprendizaje nucleares: OA 2: Analizar textos literarios, considerando el conflicto, los personajes, el narrador, la visión de mundo y los efectos producidos por recursos literarios. (Lectura). Conocimientos esenciales: Contexto de producción y recepción de las obras literarias. Textos literarios: narrativa, poesía, obras dramáticas. Estrategias de comprensión lectora y de comprensión oral. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: La investigación nos permite plantear preguntas que desafíen nuestras propias creencias, y que también desafíen ideas de otras personas. El diálogo nos permite compartir y construir ideas con otros",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        },
+        {
+          "code": "EPJA-LECO-NB3-OAD-15",
+          "description": "Analizan personajes tipos presentes en las obras dramáticas, reflexionando sobre su evolución. Objetivos de aprendizaje nucleares: OA 2: Analizar textos literarios, considerando el conflicto, los personajes, el narrador, la visión de mundo y los efectos producidos por recursos literarios. (Lectura). Conocimientos esenciales: Textos literarios: narrativa, poesía, obras dramáticas. Estrategias de comprensión lectora y de comprensión oral. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: La investigación nos permite plantear preguntas que desafíen nuestras propias creencias, y que también desafíen ideas de otras personas. El diálogo nos permite compartir y construir ideas con otros",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        },
+        {
+          "code": "EPJA-LECO-NB3-OAD-16",
+          "description": "Planifican y participan en un debate. Objetivos de aprendizaje nucleares: OA 4: Dialogar constructivamente para debatir o explorar ideas, considerando al interlocutor para la toma de turnos, la reformulación de lo dicho y la búsqueda de acuerdos. (Comunicación oral). OA 5: Sintetizar, registrar y ordenar las ideas de textos escuchados o leídos para satisfacer propósitos. (Investigación). Conocimientos esenciales: Textos literarios: narrativa, poesía, obras dramáticas. Personajes estereotipados. Estrategias de comprensión lectora y de comprensión oral. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: La investigación nos permite plantear preguntas que desafíen nuestras propias creencias, y que también desafíen ideas de otras personas. El diálogo nos permite compartir y construir ideas con otros",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf"
+        }
+      ]
+    },
+    {
+      "course": "EPJA · Educación Básica Nivel 3 (7.º y 8.º básico)",
+      "course_slug": "epja-basica-n3",
+      "course_order": 33,
+      "course_url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf",
+      "subject": "Matemática · EPJA Básica N3",
+      "subject_slug": "matematica-epja-nb3",
+      "subject_url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf",
+      "coverage": "formacion-epja",
+      "approach": "partir de situaciones de la vida adulta (trabajo, familia, trámites, dinero, salud, vecindario) y de lo que cada persona ya sabe, con apoyo oral y gráfico cuando se necesite",
+      "evidence": "producción breve, oral, escrita o gráfica, que muestre lo aprendido en una situación de la vida diaria",
+      "objectives": [
+        {
+          "code": "EPJA-MATE-NB3-OAD-01",
+          "description": "Contrastan información entre distintos niveles de representación en la adición y sustracción de números enteros. Objetivos de aprendizaje nucleares: OA 2: Contrastar información entre distintos niveles de representación para un mismo contenido matemático, valorando las TIC como una oportunidad. (Representar). Conocimientos esenciales: Adición de números enteros. Sustracción de números enteros. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Los números racionales tienen propiedades y estructuras que permiten analizar y resolver problemas en distintas áreas del conocimiento",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NB3-OAD-02",
+          "description": "Expresan acciones y situaciones cotidianas usando la multiplicación de números enteros. Objetivos de aprendizaje nucleares: OA 4: Expresar acciones y situaciones cotidianas en lenguaje matemático, asumiendo posturas razonadas. (Modelar). Conocimientos esenciales: Multiplicación de enteros. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Los números racionales tienen propiedades y estructuras que permiten analizar y resolver problemas en distintas áreas del conocimiento",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NB3-OAD-03",
+          "description": "Expresan acciones y situaciones cotidianas usando la división de números enteros. Objetivos de aprendizaje nucleares: OA 4: Expresar acciones y situaciones cotidianas en lenguaje matemático, asumiendo posturas razonadas. (Modelar). Conocimientos esenciales: División de números enteros. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Los números racionales tienen propiedades y estructuras que permiten analizar y resolver problemas en distintas áreas del conocimiento",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NB3-OAD-04",
+          "description": "Explican soluciones propias y procedimientos utilizados para resolver problemas de operatoria combinada con números racionales. Objetivos de aprendizaje nucleares: OA 6: Seleccionar estrategias, y transferir a nuevas situaciones pensando con perseverancia y proactividad para encontrar soluciones. (Resolución de problemas). Conocimientos esenciales: Adiciones, sustracciones, multiplicaciones y divisiones de números enteros. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Los números racionales tienen propiedades y estructuras que permiten analizar y resolver problemas en distintas áreas del conocimiento",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NB3-OAD-05",
+          "description": "Explican soluciones, procedimientos y reglas para resolver ecuaciones lineales con y sin un contexto asociado y para transferir a otras situaciones. Objetivos de aprendizaje nucleares: OA 5: Explicar soluciones propias, procedimientos utilizados, definiciones y reglas, trabajando con empatía y respeto. (Argumentar y comunicar). Conocimientos esenciales: Ecuaciones lineales. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: Los objetos, procesos y fenómenos de nuestro entorno se organizan siguiendo patrones y reglas que pueden ser identificados, representados y descritos matemáticamente",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NB3-OAD-06",
+          "description": "Contrastan la proporcionalidad directa e inversa utilizando diferentes formas de representación y en diferentes contextos. Objetivos de aprendizaje nucleares: OA 2: Contrastar información entre distintos niveles de representación para un mismo contenido matemático, valorando las TIC como una oportunidad. (Representar). Conocimientos esenciales: Proporciones directas e inversas. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: Los objetos, procesos y fenómenos de nuestro entorno se organizan siguiendo patrones y reglas que pueden ser identificados, representados y descritos matemáticamente",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NB3-OAD-07",
+          "description": "Expresan matemáticamente información de un cambio comenzando con la proporcionalidad directa y construyendo la noción de función lineal. Objetivos de aprendizaje nucleares: OA 4: Expresar acciones y situaciones cotidianas en lenguaje matemático, asumiendo posturas razonadas. (Modelar). Conocimientos esenciales: Proporcionalidad directa. Función lineal. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: Los objetos, procesos y fenómenos de nuestro entorno se organizan siguiendo patrones y reglas que pueden ser identificados, representados y descritos matemáticamente",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NB3-OAD-08",
+          "description": "Expresan acciones y situaciones cotidianas utilizando la función lineal o afín y resolviendo problemas utilizando las ecuaciones. Objetivos de aprendizaje nucleares: OA 4: Expresar acciones y situaciones cotidianas en lenguaje matemático, asumiendo posturas razonadas. (Modelar). OA 6: Seleccionar estrategias, y transferir a nuevas situaciones pensando con perseverancia y proactividad para encontrar soluciones. (Resolución de problemas). Conocimientos esenciales: Función lineal. Función afín. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: Los objetos, procesos y fenómenos de nuestro entorno se organizan siguiendo patrones y reglas que pueden ser identificados, representados y descritos matemáticamente",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NB3-OAD-09",
+          "description": "Expresan acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades desconocidas de diferentes objetos. Objetivos de aprendizaje nucleares: OA 4: Expresar acciones y situaciones cotidianas en lenguaje matemático, asumiendo posturas razonadas. (Modelar). Conocimientos esenciales: Expresiones algebraicas. Ecuaciones lineales. Inecuaciones lineales. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: Las propiedades de las figuras 2D o 3D pueden ser descritas, calculadas y comparadas según teoremas, atributos como su forma y sus medidas",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NB3-OAD-10",
+          "description": "Explican soluciones y procedimientos de la solución de ecuaciones lineales utilizando la reducción de expresiones algebraicas semejantes y las transformaciones equivalentes. Objetivos de aprendizaje nucleares: OA 5: Explicar soluciones propias, procedimientos utilizados, definiciones y reglas, trabajando con empatía y respeto. (Argumentar y comunicar). Conocimientos esenciales: Ecuaciones lineales. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: Las propiedades de las figuras 2D o 3D pueden ser descritas, calculadas y comparadas según teoremas, atributos como su forma y sus medidas",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NB3-OAD-11",
+          "description": "Usan modelos matemáticos del área y volumen de primas rectos con diferentes bases para comprender fenómenos de espacio y transporte. Objetivos de aprendizaje nucleares: OA 3: Usar modelos matemáticos dados para comprender fenómenos, asumiendo posturas razonadas. (Modelar). Conocimientos esenciales: Área y volumen de prismas rectos con diferentes bases y cilindros. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: Las propiedades de las figuras 2D o 3D pueden ser descritas, calculadas y comparadas según teoremas, atributos como su forma y sus medidas",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NB3-OAD-12",
+          "description": "Seleccionan estrategias asociadas al teorema de Pitágoras para encontrar medidas de objetos que no son accesibles físicamente y transfieren a diferentes situaciones. Objetivos de aprendizaje nucleares: OA 6: Seleccionar estrategias, y transferir a nuevas situaciones pensando con perseverancia y proactividad para encontrar soluciones. (Resolución de problemas). Conocimientos esenciales: Teorema de Pitágoras. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: Las propiedades de las figuras 2D o 3D pueden ser descritas, calculadas y comparadas según teoremas, atributos como su forma y sus medidas",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NB3-OAD-13",
+          "description": "Expresan las razones y porcentajes que se encuentran en diferentes contextos, utilizando diversas representaciones. Objetivos de aprendizaje nucleares: OA 1: Expresar matemáticamente información del entorno y de problemas utilizando diversas representaciones interesándose por las posibilidades que ofrece la tecnología (Representar). Conocimientos esenciales: Razones. Porcentaje. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: El comportamiento de los datos y la probabilidad de eventos aleatorios compuestos pueden ser descritos y representados",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NB3-OAD-14",
+          "description": "Usan los modelos de frecuencia absoluta y relativa para comprender el fenómeno de la aleatoriedad y de la probabilidad de ocurrencia de un suceso o evento. Objetivos de aprendizaje nucleares: OA 3: Usar modelos matemáticos dados para comprender fenómenos, asumiendo posturas razonadas. (Modelar). Conocimientos esenciales: Experimentos aleatorios. Frecuencia absoluta. Frecuencia relativa. Probabilidad. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: El comportamiento de los datos y la probabilidad de eventos aleatorios compuestos pueden ser descritos y representados",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NB3-OAD-15",
+          "description": "Usan el modelo de Laplace para comprender y determinar la probabilidad, para luego aplicarla en diferentes situaciones. Objetivos de aprendizaje nucleares: OA 3: Usar modelos matemáticos dados para comprender fenómenos, asumiendo posturas razonadas. (Modelar). Conocimientos esenciales: Probabilidad. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: El comportamiento de los datos y la probabilidad de eventos aleatorios compuestos pueden ser descritos y representados",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        },
+        {
+          "code": "EPJA-MATE-NB3-OAD-16",
+          "description": "Seleccionan estrategias para resolver problemas que involucran razones, porcentajes y probabilidades. Objetivos de aprendizaje nucleares: OA 6: Seleccionar estrategias, y transferir a nuevas situaciones pensando con perseverancia y proactividad para encontrar soluciones. (Resolución de problemas). Conocimientos esenciales: Regla de Laplace. Frecuencia absoluta. Frecuencia relativa. Porcentajes. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: El comportamiento de los datos y la probabilidad de eventos aleatorios compuestos pueden ser descritos y representados",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf"
+        }
+      ]
+    },
+    {
+      "course": "EPJA · Educación Básica Nivel 3 (7.º y 8.º básico)",
+      "course_slug": "epja-basica-n3",
+      "course_order": 33,
+      "course_url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf",
+      "subject": "Ciencias Naturales · EPJA Básica N3",
+      "subject_slug": "ciencias-naturales-epja-nb3",
+      "subject_url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf",
+      "coverage": "formacion-epja",
+      "approach": "partir de situaciones de la vida adulta (trabajo, familia, trámites, dinero, salud, vecindario) y de lo que cada persona ya sabe, con apoyo oral y gráfico cuando se necesite",
+      "evidence": "producción breve, oral, escrita o gráfica, que muestre lo aprendido en una situación de la vida diaria",
+      "objectives": [
+        {
+          "code": "EPJA-CNAT-NB3-OAD-01",
+          "description": "Formulan preguntas sobre aspectos biológicos, afectivos y sociales de la sexualidad humana. Objetivos de aprendizaje nucleares: OA 2: Formular preguntas y/o problemas que puedan ser resueltos mediante una investigación científica a partir de la observación, pensando con flexibilidad para reelaborar las propias ideas, puntos de vista y creencias. (Observar y plantear preguntas). Conocimientos esenciales: Aspectos biológicos, afectivos y sociales en la sexualidad. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Los diversos seres vivos están formados por células y en la célula se realizan todos los procesos vitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NB3-OAD-02",
+          "description": "Investigan métodos de control de la natalidad, considerando aspectos de maternidad y paternidad responsable. Objetivos de aprendizaje nucleares: OA 3: Planificar y desarrollar investigaciones científicas experimentales, no experimentales y/o documentales de forma individual y/o colaborativa trabajando con honestidad e integrando diferentes ideas y puntos de vista para dar respuesta a una pregunta o problema, considerando: • La variable que será manipulada en el estudio. • La selección de instrumentos de medición y materiales a usar de acuerdo a las variables en estudio. • La medición y el registro de evidencias usando herramientas tecnológicas y/o digitales. (Planificar y conducir una investigación). OA 4: Organizar y presentar datos cuantitativos y/o cualitativos en tablas, gráficos u otras representaciones con la ayuda de las TIC actuando responsablemente con las posibilidades que ofrece la tecnología. (Procesar y analizar la evidencia). Conocimientos esenciales: Paternidad y maternidad responsable. Control de natalidad. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Los diversos seres vivos están formados por células y en la célula se realizan todos los procesos vitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NB3-OAD-03",
+          "description": "Analizan datos sobre Infecciones de transmisión sexual, considerando mecanismos de transmisión y medidas de prevención. Objetivos de aprendizaje nucleares: OA 5: Analizar los resultados de una investigación científica determinando las relaciones entre las variables en estudio. (Procesar y analizar la evidencia). OA 7: Evaluar el procedimiento científico y resultados, utilizando modelos, presentaciones, TIC e informes, entre otros. (Evaluar y comunicar). Conocimientos esenciales: ITS, mecanismos de transmisión y medidas de prevención. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Los diversos seres vivos están formados por células y en la célula se realizan todos los procesos vitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NB3-OAD-04",
+          "description": "Investigan las características de los microorganismos y sus efectos en el ambiente y la salud, considerando medidas de autocuidado. Objetivos de aprendizaje nucleares: OA 5: Analizar los resultados de una investigación científica determinando las relaciones entre las variables en estudio. (Procesar y analizar la evidencia). Conocimientos esenciales: Características de microorganismos y virus, sus efectos en el ambiente y la salud, considerando medidas de autocuidado. Horas pedagógicas: 6.",
+          "axis": "Módulo 1: Los diversos seres vivos están formados por células y en la célula se realizan todos los procesos vitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NB3-OAD-05",
+          "description": "Organizan y presentan datos sobre la célula, sus estructuras básicas y los mecanismos de intercambio entre la célula y su entorno. Objetivos de aprendizaje nucleares: OA 3: Planificar y desarrollar investigaciones científicas experimentales, no experimentales y/o documentales de forma individual y/o colaborativa trabajando con honestidad e integrando diferentes ideas y puntos de vista para dar respuesta a una pregunta o problema, considerando: • La variable que será manipulada en el estudio. • La selección de instrumentos de medición y materiales a usar de acuerdo a las variables en estudio. • La medición y el registro de evidencias usando herramientas tecnológicas y/o digitales. (Planificar y conducir una investigación). OA 4: Organizar y presentar datos cuantitativos y/o cualitativos en tablas, gráficos u otras representaciones con la ayuda de las TIC actuando responsablemente con las posibilidades que ofrece la tecnología. (Procesar y analizar la evidencia). Conocimientos esenciales: Teoría celular. Estructura celular básica (procariontes y eucariontes), transporte a nivel celular, y mecanismos de interacción entre la célula y el entorno (difusión y osmosis). Horas pedagógicas: 6.",
+          "axis": "Módulo 2: Los diversos seres vivos están formados por células y en la célula se realizan todos los procesos vitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NB3-OAD-06",
+          "description": "Planifican y analizan resultados de investigaciones sobre los sistemas del cuerpo humano que permiten el funcionamiento del organismo. Objetivos de aprendizaje nucleares: OA 3: Planificar y desarrollar investigaciones científicas experimentales, no experimentales y/o documentales de forma individual y/o colaborativa trabajando con honestidad e integrando diferentes ideas y puntos de vista para dar respuesta a una pregunta o problema, considerando: • La variable que será manipulada en el estudio. • La selección de instrumentos de medición y materiales a usar de acuerdo a las variables en estudio. • La medición y el registro de evidencias usando herramientas tecnológicas y/o digitales. (Planificar y conducir una investigación). Conocimientos esenciales: Interacción entre los sistemas del cuerpo humano: digestivo, circulatorio, respiratorio, excretor. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: Los diversos seres vivos están formados por células y en la célula se realizan todos los procesos vitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NB3-OAD-07",
+          "description": "Analizan resultados de investigaciones sobre los nutrientes y nutrición, considerando medidas de autocuidado y salud. Objetivos de aprendizaje nucleares: OA 5: Analizar los resultados de una investigación científica determinando las relaciones entre las variables en estudio. (Procesar y analizar la evidencia). Conocimientos esenciales: Interacción entre los sistemas del cuerpo humano: digestivo, circulatorio, respiratorio, excretor. Nutrición, nutrientes y salud. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: Los diversos seres vivos están formados por células y en la célula se realizan todos los procesos vitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NB3-OAD-08",
+          "description": "Analizan resultados de investigaciones sobre la reproducción sexual y asexual, como mecanismos de preservación de la vida, estableciendo relaciones con la biodiversidad. Objetivos de aprendizaje nucleares: OA 5: Analizar los resultados de una investigación científica determinando las relaciones entre las variables en estudio. (Procesar y analizar la evidencia). Conocimientos esenciales: Reproducción (sexual y asexual). Biodiversidad en Chile y su preservación. Horas pedagógicas: 6.",
+          "axis": "Módulo 2: Los diversos seres vivos están formados por células y en la célula se realizan todos los procesos vitales",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NB3-OAD-09",
+          "description": "Desarrollan una investigación científica documental para comprender la composición, aplicaciones e historia de elementos químicos en materiales del entorno. Objetivos de aprendizaje nucleares: OA 3: Planificar y desarrollar investigaciones científicas experimentales, no experimentales y/o documentales de forma individual y/o colaborativa trabajando con honestidad e integrando diferentes ideas y puntos de vista para dar respuesta a una pregunta o problema, considerando: • La variable que será manipulada en el estudio. • La selección de instrumentos de medición y materiales a usar de acuerdo a las variables en estudio. • La medición y el registro de evidencias usando herramientas tecnológicas y/o digitales. (Planificar y conducir una investigación). Conocimientos esenciales: El átomo, estructura e historia de los modelos atómicos. Sustancias puras, elementos y compuestos químicos. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: Toda la materia está formada por átomos y se puede clasificar en sustancias puras y mezclas. El sistema solar es una muy pequeña parte de una de millones de galaxias en el Universo",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NB3-OAD-10",
+          "description": "Formulan preguntas de investigación sobre la clasificación periódica de los elementos. Objetivos de aprendizaje nucleares: OA 2: Formular preguntas y/o problemas que puedan ser resueltos mediante una investigación científica a partir de la observación, pensando con flexibilidad para reelaborar las propias ideas, puntos de vista y creencias. (Observar y plantear preguntas). Conocimientos esenciales: Sistema periódico de clasificación de los elementos y elementos constituyentes de la Tierra y los seres vivos (carbono, hidrogeno, oxígeno y nitrógeno). Horas pedagógicas: 6.",
+          "axis": "Módulo 3: Toda la materia está formada por átomos y se puede clasificar en sustancias puras y mezclas. El sistema solar es una muy pequeña parte de una de millones de galaxias en el Universo",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NB3-OAD-11",
+          "description": "Planifican y desarrollan investigaciones documentales sobre estructuras cósmicas para comprender el origen y distribución de los elementos químicos en el universo. Objetivos de aprendizaje nucleares: OA 3: Planificar y desarrollar investigaciones científicas experimentales, no experimentales y/o documentales de forma individual y/o colaborativa trabajando con honestidad e integrando diferentes ideas y puntos de vista para dar respuesta a una pregunta o problema, considerando: • La variable que será manipulada en el estudio. • La selección de instrumentos de medición y materiales a usar de acuerdo a las variables en estudio. • La medición y el registro de evidencias usando herramientas tecnológicas y/o digitales. (Planificar y conducir una investigación). Conocimientos esenciales: Sistema Solar y estructuras cósmicas. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: Toda la materia está formada por átomos y se puede clasificar en sustancias puras y mezclas. El sistema solar es una muy pequeña parte de una de millones de galaxias en el Universo",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NB3-OAD-12",
+          "description": "Analizan los resultados de una investigación científica para determinar relaciones entre energía eléctrica, corriente, voltaje y resistencia, con la finalidad de proponer medidas de seguridad y buen uso eléctrico. Objetivos de aprendizaje nucleares: OA 5: Analizar los resultados de una investigación científica determinando las relaciones entre las variables en estudio. (Procesar y analizar la evidencia). Conocimientos esenciales: Circuito eléctrico, fuerzas y tipos de fuerzas, fuerza eléctrica y energía eléctrica. Medidas de seguridad y buen uso energético. Horas pedagógicas: 6.",
+          "axis": "Módulo 3: Toda la materia está formada por átomos y se puede clasificar en sustancias puras y mezclas. El sistema solar es una muy pequeña parte de una de millones de galaxias en el Universo",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NB3-OAD-13",
+          "description": "Formulan predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano, en base a las características y efectos de las fuerzas. Objetivos de aprendizaje nucleares: OA 1: Formular predicciones sobre objetos, procesos y fenómenos a partir de la observación. (Observar y plantear preguntas). Conocimientos esenciales: Fuerzas y tipos de fuerzas. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: Las fuerzas que se ejercen entre los cuerpos pueden transferir energía entre ellos. La teoría de la tectónica de placas explica los patrones globales de actividad geológica, movimiento continental y clima",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NB3-OAD-14",
+          "description": "Evalúan la validez, confiabilidad y replicabilidad de investigaciones científicas sobre los efectos de fuerzas en el comportamiento de objetos del entorno cotidiano. Objetivos de aprendizaje nucleares: OA 6: Evaluar el proceso de investigación científica con el fin de perfeccionarla con honestidad, responsabilizándose por las implicancias que estas tienen sobre uno mismo y los otros, considerando: • La validez y confiabilidad de los resultados. • La replicabilidad de los procedimientos. (Evaluar y comunicar). Conocimientos esenciales: Fuerzas y tipos de fuerzas. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: Las fuerzas que se ejercen entre los cuerpos pueden transferir energía entre ellos. La teoría de la tectónica de placas explica los patrones globales de actividad geológica, movimiento continental y clima",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NB3-OAD-15",
+          "description": "Formulan predicciones sobre el futuro geológico del planeta Tierra, en base a la teoría de la tectónica de placas y el modelo dinámico de las capas de la geósfera. Objetivos de aprendizaje nucleares: OA 1: Formular predicciones sobre objetos, procesos y fenómenos a partir de la observación. (Observar y plantear preguntas). Conocimientos esenciales: Modelo de la tectónica de placas y su impacto en la naturaleza y sociedad. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: Las fuerzas que se ejercen entre los cuerpos pueden transferir energía entre ellos. La teoría de la tectónica de placas explica los patrones globales de actividad geológica, movimiento continental y clima",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        },
+        {
+          "code": "EPJA-CNAT-NB3-OAD-16",
+          "description": "Planifican y desarrollan investigaciones documentales sobre la actividad sísmica y volcánica en Chile y el mundo. Objetivos de aprendizaje nucleares: OA 3: Planificar y desarrollar investigaciones científicas experimentales, no experimentales y/o documentales de forma individual y/o colaborativa trabajando con honestidad e integrando diferentes ideas y puntos de vista para dar respuesta a una pregunta o problema, considerando: • La variable que será manipulada en el estudio. • La selección de instrumentos de medición y materiales a usar de acuerdo a las variables en estudio. • La medición y el registro de evidencias usando herramientas tecnológicas y/o digitales. (Planificar y conducir una investigación). Conocimientos esenciales: Modelo de la tectónica de placas y su impacto en la naturaleza y sociedad. Horas pedagógicas: 6.",
+          "axis": "Módulo 4: Las fuerzas que se ejercen entre los cuerpos pueden transferir energía entre ellos. La teoría de la tectónica de placas explica los patrones globales de actividad geológica, movimiento continental y clima",
+          "prioritized": false,
+          "url": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf"
+        }
+      ]
     }
   ],
   "readings_verified_at": "2026-09-24"

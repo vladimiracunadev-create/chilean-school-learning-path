@@ -7,7 +7,7 @@ from pathlib import Path
 from scripts import grade_epja_lessons as epja
 
 ROOT = Path(__file__).resolve().parents[1]
-CODE = re.compile(r"^EPJA-[A-Z]{4}-(NB1|NB2|NM1|NM2|NM1y2)-OAD-(0[1-9]|1[0-6])$")
+CODE = re.compile(r"^EPJA-[A-Z]{4}-(NB1|NB2|NB3|NM1|NM2|NM1y2)-OAD-(0[1-9]|1[0-6])$")
 CATALOG = json.loads((ROOT / "curriculum/catalog.json").read_text(encoding="utf-8"))
 SNAPSHOT = json.loads((ROOT / "sources/mineduc-curriculum-snapshot.json").read_text(encoding="utf-8"))
 CHILD_WORDS = re.compile(r"\b(niñ[oa]s?|chiquit[oa]s?|tía|tío|alumnit[oa]s?|chiquill[oa]s?)\b", re.I)
@@ -84,7 +84,7 @@ class EpjaPublishedTests(unittest.TestCase):
             self.assertEqual(record["course"], epja.COURSES[record["course_slug"]][1])
             self.assertEqual(record["course_order"], epja.COURSES[record["course_slug"]][0])
             self.assertEqual(record["coverage"], "formacion-epja")
-        self.assertEqual({v[0] for v in epja.COURSES.values()}, {17, 18, 19, 20})
+        self.assertEqual({v[0] for v in epja.COURSES.values()}, {17, 18, 19, 20, 33})
 
     def test_media_shared_subjects_use_the_same_codes_in_both_courses(self):
         by_subject = {}

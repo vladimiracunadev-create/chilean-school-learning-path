@@ -5,7 +5,7 @@ Currículum Nacional: por asignatura, cuatro módulos obligatorios con horas, cu
 módulo con su frase oficial, objetivos de aprendizaje (OA) nucleares, conocimientos esenciales y horas.
 
 Cada ACTIVIDAD DE DESEMPEÑO es un «objetivo» del snapshot (16 por asignatura), con código estable
-`EPJA-<SIGLA4>-<NB1|NB2|NM1|NM2|NM1y2>-OAD-NN`, donde NN = (módulo - 1) * 4 + n.º de desempeño (01 a 16).
+`EPJA-<SIGLA4>-<NB1|NB2|NB3|NM1|NM2|NM1y2>-OAD-NN`, donde NN = (módulo - 1) * 4 + n.º de desempeño (01 a 16).
 El número de clases de cada objetivo son las horas pedagógicas del desempeño (no un número fijo): es un dato
 del programa, no una decisión de este proyecto. Agregar una asignatura es solo agregar datos: la clave de la
 fuente (por ejemplo `LECO_NB1`) y el snapshot (ver `C:\\dev\\_trabajo-cuadernos\\epja\\LEEME_EPJA.md`).
@@ -31,12 +31,14 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE_PATH = ROOT / "sources/epja-programas.json"
 SNAPSHOT = base.SNAPSHOT
 SITE = "https://www.curriculumnacional.cl"
-EPJA_ORDERS = {17, 18, 19, 20}
+# 33: Nivel 3 básico se agregó después; los órdenes 21 a 32 ya eran de Religión
+EPJA_ORDERS = {17, 18, 19, 20, 33}
 
 #: curso del snapshot: (course_order, nombre)
 COURSES = {
     "epja-basica-n1": (17, "EPJA · Educación Básica Nivel 1 (1.º a 4.º básico)"),
     "epja-basica-n2": (18, "EPJA · Educación Básica Nivel 2 (5.º y 6.º básico)"),
+    "epja-basica-n3": (33, "EPJA · Educación Básica Nivel 3 (7.º y 8.º básico)"),
     "epja-media-n1": (19, "EPJA · Educación Media Nivel 1 (1.º y 2.º medio)"),
     "epja-media-n2": (20, "EPJA · Educación Media Nivel 2 (3.º y 4.º medio)"),
 }
@@ -45,14 +47,16 @@ COURSES = {
 LEVEL_TAGS = {
     "NB1": ("epja-basica-n1",),
     "NB2": ("epja-basica-n2",),
+    "NB3": ("epja-basica-n3",),
     "NM1": ("epja-media-n1",),
     "NM2": ("epja-media-n2",),
     "NM1y2": ("epja-media-n1", "epja-media-n2"),
 }
-LEVEL_LABEL = {"NB1": "Básica N1", "NB2": "Básica N2", "NM1": "Media N1", "NM2": "Media N2", "NM1y2": "Media N1 y N2"}
+LEVEL_LABEL = {"NB1": "Básica N1", "NB2": "Básica N2", "NB3": "Básica N3", "NM1": "Media N1", "NM2": "Media N2", "NM1y2": "Media N1 y N2"}
 PRIOR_LEVEL = {
     "NB1": "su experiencia de vida y de trabajo",
     "NB2": "el Nivel 1 de Educación Básica de la modalidad y su experiencia de vida y de trabajo",
+    "NB3": "el Nivel 2 de Educación Básica de la modalidad y su experiencia de vida y de trabajo",
     "NM1": "la Educación Básica de la modalidad (o su equivalente) y su experiencia de vida y de trabajo",
     "NM2": "el Nivel 1 de Educación Media de la modalidad y su experiencia de vida y de trabajo",
     "NM1y2": "su experiencia de vida y de trabajo y lo que ya conoce de la asignatura",
@@ -60,6 +64,7 @@ PRIOR_LEVEL = {
 LEVEL_CONTINUITY = {
     "NB1": "Este nivel no supone escolaridad previa: parte de lo que cada persona ya sabe por su vida y su trabajo.",
     "NB2": "Retoma lo trabajado en el Nivel 1 de Educación Básica de la modalidad y lo que cada persona ya sabe por su vida y su trabajo.",
+    "NB3": "Retoma lo trabajado en el Nivel 2 de Educación Básica de la modalidad y lo que cada persona ya sabe por su vida y su trabajo.",
     "NM1": "Retoma lo trabajado en la Educación Básica de la modalidad (o su equivalente) y la experiencia de vida y de trabajo de cada persona.",
     "NM2": "Retoma el Nivel 1 de Educación Media de la modalidad y la experiencia de vida y de trabajo de cada persona.",
     "NM1y2": "Se trabaja en los dos niveles de Educación Media de la modalidad y no supone una escolaridad distinta de la del nivel en que se cursa.",
@@ -104,6 +109,12 @@ PROFILES_BY_SIGLA = {
         "vocabulary": "texto, género, propósito, audiencia, argumento, interpretación, recurso, evidencia textual, revisión, voz propia",
         "misconceptions": ("resumir un texto en vez de interpretarlo", "opinar sin apoyarse en lo que dice el texto", "corregir solo la ortografía sin revisar las ideas y la organización"),
         "scenes": ("leer una noticia y discutirla en el trabajo", "escribir una carta o un correo formal", "compartir un cuento o una canción de la familia", "preparar un discurso breve", "participar en un club de lectura del barrio", "redactar un currículum"),
+    },
+    "EFIS": {
+        "continuity": "Retoma la actividad física que las personas ya realizan al caminar, trabajar, cuidar a otras y moverse en su barrio.",
+        "vocabulary": "actividad física, intensidad, calentamiento, resistencia, fuerza, flexibilidad, postura, descanso, autocuidado, vida activa",
+        "misconceptions": ("creer que solo cuenta el deporte intenso", "pensar que el dolor es señal de que el ejercicio sirve", "empezar con exigencia alta sin calentar ni considerar la propia condición"),
+        "scenes": ("moverse durante una jornada de trabajo sentada o de pie", "levantar peso cuidando la postura", "planificar una caminata en el barrio", "organizar una actividad recreativa en familia o comunidad", "revisar los hábitos de descanso", "usar una plaza o un espacio público para ejercitarse"),
     },
     "AVIS": {
         "continuity": "Retoma las imágenes, los colores y los objetos que las personas ya observan, hacen y usan en su vida diaria.",
@@ -190,6 +201,7 @@ _VERBS.update({
     "compara": "comparar", "discuten": "discutir", "experimentan": "experimentar", "llevan": "llevar",
     "transfieren": "transferir",
 })
+_VERBS.update({"aplica": "aplicar", "contrastan": "contrastar", "ejecuta": "ejecutar", "establecen": "establecer", "procesan": "procesar", "promueve": "promover"})
 _UNKNOWN_VERBS: set[str] = set()
 
 

@@ -4674,6 +4674,856 @@
      ]
     }
    ]
+  },
+  "LECO_NB3": {
+   "course_slug": "epja-basica-n3",
+   "sigla": "LECO",
+   "asignatura": "Lenguaje y Comunicación",
+   "pagina": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf",
+   "pdf": "https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf",
+   "version": "Programa de estudio UCE Mineduc, marzo 2022, aprobado por el Consejo Nacional de Educación (Acuerdo N.º 019/2022); consultado el 2026-12-08",
+   "oa_texto": {
+    "1": "Analizar textos no literarios, identificando la función de los recursos lingüísticos y no lingüísticos e infiriendo sus propósitos. (Lectura)",
+    "2": "Analizar textos literarios, considerando el conflicto, los personajes, el narrador, la visión de mundo y los efectos producidos por recursos literarios. (Lectura)",
+    "3": "Planificar, escribir, revisar, reescribir y editar sus textos en función del contexto, el destinatario y el propósito: informar, narrar, explicar, persuadir. (Escritura)",
+    "4": "Dialogar constructivamente para debatir o explorar ideas, considerando al interlocutor para la toma de turnos, la reformulación de lo dicho y la búsqueda de acuerdos. (Comunicación oral)",
+    "5": "Sintetizar, registrar y ordenar las ideas de textos escuchados o leídos para satisfacer propósitos. (Investigación)"
+   },
+   "modulos": [
+    {
+     "modulo": 1,
+     "horas": 24,
+     "gran_idea": "La lectura literaria permite explorar nuestra herencia cultural e identidad.",
+     "oa": [
+      "2",
+      "4"
+     ],
+     "ruta": [
+      "Analizan textos literarios, aplicando como criterio la caracterización de los personajes principales en una narración.",
+      "Dialogan para explorar ideas a partir del análisis de textos poéticos.",
+      "Dialogan para explorar ideas a partir del análisis de textos poéticos.",
+      "Escriben un autorretrato, utilizando recursos lingüísticos para enriquecer sus descripciones y construir su identidad."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Analizan textos literarios, aplicando como criterio la caracterización de los personajes principales en una narración.",
+       "oa": [
+        "2",
+        "4"
+       ],
+       "ce": [
+        "Textos literarios: narrativa, poesía, obras dramáticas.",
+        "Contexto de producción y recepción de las obras literarias.",
+        "Gramática: sustantivos, adjetivos, adverbios y pronombres; preposiciones y conjunciones, y conjugaciones verbales."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Dialogan para explorar ideas a partir del análisis de textos poéticos.",
+       "oa": [
+        "2",
+        "4"
+       ],
+       "ce": [
+        "Textos literarios: narrativa, poesía, obras dramáticas.",
+        "Estrategias de comprensión lectora y de comprensión oral."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Dialogan para explorar ideas a partir del análisis de textos poéticos.",
+       "oa": [
+        "2"
+       ],
+       "ce": [
+        "Textos literarios: narrativa, poesía, obras dramáticas.",
+        "Estrategias de comprensión lectora y de comprensión oral."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Escriben un autorretrato, utilizando recursos lingüísticos para enriquecer sus descripciones y construir su identidad.",
+       "oa": [
+        "2"
+       ],
+       "ce": [
+        "Textos literarios: narrativa, poesía, obras dramáticas."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 2,
+     "horas": 24,
+     "gran_idea": "La lectura reflexiva de los medios de comunicación permite evaluar lo que leemos.",
+     "oa": [
+      "1",
+      "5"
+     ],
+     "ruta": [
+      "Distinguen hechos y opiniones en textos no literarios.",
+      "Analizan la información de un texto no literario, utilizando como criterios la identificación de temas e ideas principales.",
+      "Organizan la información de un texto no literario, utilizando organizadores gráficos.",
+      "Sintetizan la información elaborando una infografía."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Distinguen hechos y opiniones en textos no literarios.",
+       "oa": [
+        "1",
+        "5"
+       ],
+       "ce": [
+        "Gramática: sustantivos, adjetivos, adverbios y pronombres; preposiciones y conjunciones, y conjugaciones verbales.",
+        "Coherencia y cohesión del texto.",
+        "Imágenes, gráficos, tablas, mapas y diagramas.",
+        "Estrategias de comprensión lectora y de comprensión oral."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Analizan la información de un texto no literario, utilizando como criterios la identificación de temas e ideas principales.",
+       "oa": [
+        "1",
+        "5"
+       ],
+       "ce": [
+        "Estrategias de comprensión lectora y de comprensión oral."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Organizan la información de un texto no literario, utilizando organizadores gráficos.",
+       "oa": [
+        "1",
+        "5"
+       ],
+       "ce": [
+        "Estereotipos y prejuicios en los medios de comunicación.",
+        "Imágenes, gráficos, tablas, mapas y diagramas.",
+        "Estrategias de comprensión lectora y de comprensión oral."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Sintetizan la información elaborando una infografía.",
+       "oa": [
+        "1",
+        "5"
+       ],
+       "ce": [
+        "Estereotipos y prejuicios en los medios de comunicación.",
+        "Imágenes, gráficos, tablas, mapas y diagramas.",
+        "Estrategias de comprensión lectora y de comprensión oral."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 3,
+     "horas": 24,
+     "gran_idea": "La escritura nos permite utilizar intencionadamente el lenguaje.",
+     "oa": [
+      "1",
+      "3"
+     ],
+     "ruta": [
+      "Analizan una entrevista, usando como criterios sus componentes y estructura.",
+      "Identifican oraciones interrogativas directas e indirectas en entrevistas, para reforzar el uso de signos de interrogación y la acentuación en pronombres.",
+      "Analizan los recursos lingüísticos de cohesión en textos informativos.",
+      "Escriben una entrevista, siguiendo cada una de sus etapas: planificación, escritura, revisión, reescritura y edición."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Analizan una entrevista, usando como criterios sus componentes y estructura.",
+       "oa": [
+        "1"
+       ],
+       "ce": [
+        "Coherencia y cohesión del texto.",
+        "Estrategias de comprensión lectora y de comprensión oral."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Identifican oraciones interrogativas directas e indirectas en entrevistas, para reforzar el uso de signos de interrogación y la acentuación en pronombres.",
+       "oa": [
+        "1"
+       ],
+       "ce": [
+        "Estrategias de comprensión lectora y de comprensión oral.",
+        "Ortografía literal, acentual y puntual.",
+        "Coherencia y cohesión del texto."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Analizan los recursos lingüísticos de cohesión en textos informativos.",
+       "oa": [
+        "1",
+        "3"
+       ],
+       "ce": [
+        "Estrategias de comprensión lectora y de comprensión oral.",
+        "Coherencia y cohesión del texto.",
+        "Vocabulario: sinónimos, hipónimos, hiperónimos locuciones y comparaciones."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Escriben una entrevista, siguiendo cada una de sus etapas: planificación, escritura, revisión, reescritura y edición.",
+       "oa": [
+        "3"
+       ],
+       "ce": [
+        "Ortografía literal, acentual y puntual.",
+        "Coherencia y cohesión del texto.",
+        "Vocabulario: sinónimos, hipónimos, hiperónimos locuciones y comparaciones."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 4,
+     "horas": 24,
+     "gran_idea": "La investigación nos permite plantear preguntas que desafíen nuestras propias creencias, y que también desafíen ideas de otras personas. El diálogo nos permite compartir y construir ideas con otros.",
+     "oa": [
+      "1",
+      "2",
+      "4",
+      "5"
+     ],
+     "ruta": [
+      "Analizan mensajes publicitarios, ya sea orales o escritos, considerando el o los estereotipos presentes.",
+      "Analizan textos dramáticos, a través de la caracterización de sus personajes y el conflicto que presentan.",
+      "Analizan personajes tipos presentes en las obras dramáticas, reflexionando sobre su evolución.",
+      "Planifican y participan en un debate."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Analizan mensajes publicitarios, ya sea orales o escritos, considerando el o los estereotipos presentes.",
+       "oa": [
+        "1"
+       ],
+       "ce": [
+        "Textos literarios: narrativa, poesía, obras dramáticas.",
+        "Estereotipos y prejuicios en los medios de comunicación.",
+        "Estrategias de comprensión lectora y de comprensión oral."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Analizan textos dramáticos, a través de la caracterización de sus personajes y el conflicto que presentan.",
+       "oa": [
+        "2"
+       ],
+       "ce": [
+        "Contexto de producción y recepción de las obras literarias.",
+        "Textos literarios: narrativa, poesía, obras dramáticas.",
+        "Estrategias de comprensión lectora y de comprensión oral."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Analizan personajes tipos presentes en las obras dramáticas, reflexionando sobre su evolución.",
+       "oa": [
+        "2"
+       ],
+       "ce": [
+        "Textos literarios: narrativa, poesía, obras dramáticas.",
+        "Estrategias de comprensión lectora y de comprensión oral."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Planifican y participan en un debate.",
+       "oa": [
+        "4",
+        "5"
+       ],
+       "ce": [
+        "Textos literarios: narrativa, poesía, obras dramáticas. Personajes estereotipados.",
+        "Estrategias de comprensión lectora y de comprensión oral."
+       ],
+       "horas": 6
+      }
+     ]
+    }
+   ]
+  },
+  "MATE_NB3": {
+   "course_slug": "epja-basica-n3",
+   "sigla": "MATE",
+   "asignatura": "Matemática",
+   "pagina": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf",
+   "pdf": "https://www.curriculumnacional.cl/614/articles-247927_recurso_16.pdf",
+   "version": "Programa de estudio UCE Mineduc, marzo 2022, aprobado por el Consejo Nacional de Educación (Acuerdo N.º 019/2022); consultado el 2026-12-08",
+   "oa_texto": {
+    "1": "Expresar matemáticamente información del entorno y de problemas utilizando diversas representaciones interesándose por las posibilidades que ofrece la tecnología (Representar)",
+    "2": "Contrastar información entre distintos niveles de representación para un mismo contenido matemático, valorando las TIC como una oportunidad. (Representar)",
+    "3": "Usar modelos matemáticos dados para comprender fenómenos, asumiendo posturas razonadas. (Modelar)",
+    "4": "Expresar acciones y situaciones cotidianas en lenguaje matemático, asumiendo posturas razonadas. (Modelar)",
+    "5": "Explicar soluciones propias, procedimientos utilizados, definiciones y reglas, trabajando con empatía y respeto. (Argumentar y comunicar)",
+    "6": "Seleccionar estrategias, y transferir a nuevas situaciones pensando con perseverancia y proactividad para encontrar soluciones. (Resolución de problemas)"
+   },
+   "modulos": [
+    {
+     "modulo": 1,
+     "horas": 24,
+     "gran_idea": "Los números racionales tienen propiedades y estructuras que permiten analizar y resolver problemas en distintas áreas del conocimiento.",
+     "oa": [
+      "2",
+      "4",
+      "5",
+      "6"
+     ],
+     "ruta": [
+      "Contrastan información entre distintos niveles de representación en la adición y sustracción de números enteros.",
+      "Expresan acciones y situaciones cotidianas usando la multiplicación de números enteros.",
+      "Expresan acciones y situaciones cotidianas usando la división de números enteros.",
+      "Explican soluciones propias y procedimientos utilizados para resolver problemas de operatoria combinada con números racionales."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Contrastan información entre distintos niveles de representación en la adición y sustracción de números enteros.",
+       "oa": [
+        "2"
+       ],
+       "ce": [
+        "Adición de números enteros.",
+        "Sustracción de números enteros."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Expresan acciones y situaciones cotidianas usando la multiplicación de números enteros.",
+       "oa": [
+        "4"
+       ],
+       "ce": [
+        "Multiplicación de enteros."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Expresan acciones y situaciones cotidianas usando la división de números enteros.",
+       "oa": [
+        "4"
+       ],
+       "ce": [
+        "División de números enteros."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Explican soluciones propias y procedimientos utilizados para resolver problemas de operatoria combinada con números racionales.",
+       "oa": [
+        "6"
+       ],
+       "ce": [
+        "Adiciones, sustracciones, multiplicaciones y divisiones de números enteros."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 2,
+     "horas": 24,
+     "gran_idea": "Los objetos, procesos y fenómenos de nuestro entorno se organizan siguiendo patrones y reglas que pueden ser identificados, representados y descritos matemáticamente.",
+     "oa": [
+      "2",
+      "4",
+      "5",
+      "6"
+     ],
+     "ruta": [
+      "Explican soluciones, procedimientos y reglas para resolver ecuaciones lineales con y sin un contexto asociado y para transferir a otras situaciones.",
+      "Contrastan la proporcionalidad directa e inversa utilizando diferentes formas de representación y en diferentes contextos.",
+      "Expresan matemáticamente información de un cambio comenzando con la proporcionalidad directa y construyendo la noción de función lineal.",
+      "Expresan acciones y situaciones cotidianas utilizando la función lineal o afín y resolviendo problemas utilizando las ecuaciones."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Explican soluciones, procedimientos y reglas para resolver ecuaciones lineales con y sin un contexto asociado y para transferir a otras situaciones.",
+       "oa": [
+        "5"
+       ],
+       "ce": [
+        "Ecuaciones lineales."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Contrastan la proporcionalidad directa e inversa utilizando diferentes formas de representación y en diferentes contextos.",
+       "oa": [
+        "2"
+       ],
+       "ce": [
+        "Proporciones directas e inversas"
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Expresan matemáticamente información de un cambio comenzando con la proporcionalidad directa y construyendo la noción de función lineal.",
+       "oa": [
+        "4"
+       ],
+       "ce": [
+        "Proporcionalidad directa.",
+        "Función lineal."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Expresan acciones y situaciones cotidianas utilizando la función lineal o afín y resolviendo problemas utilizando las ecuaciones.",
+       "oa": [
+        "4",
+        "6"
+       ],
+       "ce": [
+        "Función lineal.",
+        "Función afín."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 3,
+     "horas": 24,
+     "gran_idea": "Las propiedades de las figuras 2D o 3D pueden ser descritas, calculadas y comparadas según teoremas, atributos como su forma y sus medidas.",
+     "oa": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "ruta": [
+      "Expresan acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades desconocidas de diferentes objetos.",
+      "Explican soluciones y procedimientos de la solución de ecuaciones lineales utilizando la reducción de expresiones algebraicas semejantes y las transformaciones equivalentes.",
+      "Usan modelos matemáticos del área y volumen de primas rectos con diferentes bases para comprender fenómenos de espacio y transporte.",
+      "Seleccionan estrategias asociadas al teorema de Pitágoras para encontrar medidas de objetos que no son accesibles físicamente y transfieren a diferentes situaciones."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Expresan acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades desconocidas de diferentes objetos.",
+       "oa": [
+        "4"
+       ],
+       "ce": [
+        "Expresiones algebraicas",
+        "Ecuaciones lineales",
+        "Inecuaciones lineales."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Explican soluciones y procedimientos de la solución de ecuaciones lineales utilizando la reducción de expresiones algebraicas semejantes y las transformaciones equivalentes.",
+       "oa": [
+        "5"
+       ],
+       "ce": [
+        "Ecuaciones lineales."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Usan modelos matemáticos del área y volumen de primas rectos con diferentes bases para comprender fenómenos de espacio y transporte.",
+       "oa": [
+        "3"
+       ],
+       "ce": [
+        "Área y volumen de prismas rectos con diferentes bases y cilindros."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Seleccionan estrategias asociadas al teorema de Pitágoras para encontrar medidas de objetos que no son accesibles físicamente y transfieren a diferentes situaciones.",
+       "oa": [
+        "6"
+       ],
+       "ce": [
+        "Teorema de Pitágoras."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 4,
+     "horas": 24,
+     "gran_idea": "El comportamiento de los datos y la probabilidad de eventos aleatorios compuestos pueden ser descritos y representados.",
+     "oa": [
+      "1",
+      "3",
+      "6"
+     ],
+     "ruta": [
+      "Expresan las razones y porcentajes que se encuentran en diferentes contextos, utilizando diversas representaciones.",
+      "Usan los modelos de frecuencia absoluta y relativa para comprender el fenómeno de la aleatoriedad y de la probabilidad de ocurrencia de un suceso o evento.",
+      "Usan el modelo de Laplace para comprender y determinar la probabilidad, para luego aplicarla en diferentes situaciones.",
+      "Seleccionan estrategias para resolver problemas que involucran razones, porcentajes y probabilidades."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Expresan las razones y porcentajes que se encuentran en diferentes contextos, utilizando diversas representaciones.",
+       "oa": [
+        "1"
+       ],
+       "ce": [
+        "Razones",
+        "Porcentaje"
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Usan los modelos de frecuencia absoluta y relativa para comprender el fenómeno de la aleatoriedad y de la probabilidad de ocurrencia de un suceso o evento.",
+       "oa": [
+        "3"
+       ],
+       "ce": [
+        "Experimentos aleatorios.",
+        "Frecuencia absoluta.",
+        "Frecuencia relativa.",
+        "Probabilidad."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Usan el modelo de Laplace para comprender y determinar la probabilidad, para luego aplicarla en diferentes situaciones.",
+       "oa": [
+        "3"
+       ],
+       "ce": [
+        "Probabilidad."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Seleccionan estrategias para resolver problemas que involucran razones, porcentajes y probabilidades.",
+       "oa": [
+        "6"
+       ],
+       "ce": [
+        "Regla de Laplace.",
+        "Frecuencia absoluta.",
+        "Frecuencia relativa.",
+        "Porcentajes."
+       ],
+       "horas": 6
+      }
+     ]
+    }
+   ]
+  },
+  "CNAT_NB3": {
+   "course_slug": "epja-basica-n3",
+   "sigla": "CNAT",
+   "asignatura": "Ciencias Naturales",
+   "pagina": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf",
+   "pdf": "https://www.curriculumnacional.cl/614/articles-247927_recurso_15.pdf",
+   "version": "Programa de estudio UCE Mineduc, marzo 2022, aprobado por el Consejo Nacional de Educación (Acuerdo N.º 019/2022); consultado el 2026-12-08",
+   "oa_texto": {
+    "1": "Formular predicciones sobre objetos, procesos y fenómenos a partir de la observación. (Observar y plantear preguntas)",
+    "2": "Formular preguntas y/o problemas que puedan ser resueltos mediante una investigación científica a partir de la observación, pensando con flexibilidad para reelaborar las propias ideas, puntos de vista y creencias. (Observar y plantear preguntas)",
+    "3": "Planificar y desarrollar investigaciones científicas experimentales, no experimentales y/o documentales de forma individual y/o colaborativa trabajando con honestidad e integrando diferentes ideas y puntos de vista para dar respuesta a una pregunta o problema, considerando: • La variable que será manipulada en el estudio. • La selección de instrumentos de medición y materiales a usar de acuerdo a las variables en estudio. • La medición y el registro de evidencias usando herramientas tecnológicas y/o digitales. (Planificar y conducir una investigación)",
+    "4": "Organizar y presentar datos cuantitativos y/o cualitativos en tablas, gráficos u otras representaciones con la ayuda de las TIC actuando responsablemente con las posibilidades que ofrece la tecnología. (Procesar y analizar la evidencia)",
+    "5": "Analizar los resultados de una investigación científica determinando las relaciones entre las variables en estudio. (Procesar y analizar la evidencia)",
+    "6": "Evaluar el proceso de investigación científica con el fin de perfeccionarla con honestidad, responsabilizándose por las implicancias que estas tienen sobre uno mismo y los otros, considerando: • La validez y confiabilidad de los resultados. • La replicabilidad de los procedimientos. (Evaluar y comunicar)",
+    "7": "Evaluar el procedimiento científico y resultados, utilizando modelos, presentaciones, TIC e informes, entre otros. (Evaluar y comunicar)"
+   },
+   "modulos": [
+    {
+     "modulo": 1,
+     "horas": 24,
+     "gran_idea": "Los diversos seres vivos están formados por células y en la célula se realizan todos los procesos vitales.",
+     "oa": [
+      "2",
+      "3",
+      "4",
+      "7"
+     ],
+     "ruta": [
+      "Formulan preguntas sobre aspectos biológicos, afectivos y sociales de la sexualidad humana.",
+      "Investigan métodos de control de la natalidad, considerando aspectos de maternidad y paternidad responsable.",
+      "Analizan datos sobre Infecciones de transmisión sexual, considerando mecanismos de transmisión y medidas de prevención.",
+      "Investigan las características de los microorganismos y sus efectos en el ambiente y la salud, considerando medidas de autocuidado."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Formulan preguntas sobre aspectos biológicos, afectivos y sociales de la sexualidad humana.",
+       "oa": [
+        "2"
+       ],
+       "ce": [
+        "Aspectos biológicos, afectivos y sociales en la sexualidad."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Investigan métodos de control de la natalidad, considerando aspectos de maternidad y paternidad responsable.",
+       "oa": [
+        "3",
+        "4"
+       ],
+       "ce": [
+        "Paternidad y maternidad responsable.",
+        "Control de natalidad."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Analizan datos sobre Infecciones de transmisión sexual, considerando mecanismos de transmisión y medidas de prevención.",
+       "oa": [
+        "5",
+        "7"
+       ],
+       "ce": [
+        "ITS, mecanismos de transmisión y medidas de prevención."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Investigan las características de los microorganismos y sus efectos en el ambiente y la salud, considerando medidas de autocuidado.",
+       "oa": [
+        "5"
+       ],
+       "ce": [
+        "Características de microorganismos y virus, sus efectos en el ambiente y la salud, considerando medidas de autocuidado."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 2,
+     "horas": 24,
+     "gran_idea": "Los diversos seres vivos están formados por células y en la célula se realizan todos los procesos vitales.",
+     "oa": [
+      "3",
+      "4",
+      "5"
+     ],
+     "ruta": [
+      "Organizan y presentan datos sobre la célula, sus estructuras básicas y los mecanismos de intercambio entre la célula y su entorno.",
+      "Planifican y analizan resultados de investigaciones sobre los sistemas del cuerpo humano que permiten el funcionamiento del organismo.",
+      "Analizan resultados de investigaciones sobre los nutrientes y nutrición, considerando medidas de autocuidado y salud.",
+      "Analizan resultados de investigaciones sobre la reproducción sexual y asexual, como mecanismos de preservación de la vida, estableciendo relaciones con la biodiversidad."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Organizan y presentan datos sobre la célula, sus estructuras básicas y los mecanismos de intercambio entre la célula y su entorno.",
+       "oa": [
+        "3",
+        "4"
+       ],
+       "ce": [
+        "Teoría celular. Estructura celular básica (procariontes y eucariontes), transporte a nivel celular, y mecanismos de interacción entre la célula y el entorno (difusión y osmosis)."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Planifican y analizan resultados de investigaciones sobre los sistemas del cuerpo humano que permiten el funcionamiento del organismo.",
+       "oa": [
+        "3"
+       ],
+       "ce": [
+        "Interacción entre los sistemas del cuerpo humano: digestivo, circulatorio, respiratorio, excretor."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Analizan resultados de investigaciones sobre los nutrientes y nutrición, considerando medidas de autocuidado y salud.",
+       "oa": [
+        "5"
+       ],
+       "ce": [
+        "Interacción entre los sistemas del cuerpo humano: digestivo, circulatorio, respiratorio, excretor. Nutrición, nutrientes y salud."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Analizan resultados de investigaciones sobre la reproducción sexual y asexual, como mecanismos de preservación de la vida, estableciendo relaciones con la biodiversidad.",
+       "oa": [
+        "5"
+       ],
+       "ce": [
+        "Reproducción (sexual y asexual).",
+        "Biodiversidad en Chile y su preservación."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 3,
+     "horas": 24,
+     "gran_idea": "Toda la materia está formada por átomos y se puede clasificar en sustancias puras y mezclas. El sistema solar es una muy pequeña parte de una de millones de galaxias en el Universo.",
+     "oa": [
+      "2",
+      "3",
+      "5"
+     ],
+     "ruta": [
+      "Desarrollan una investigación científica documental para comprender la composición, aplicaciones e historia de elementos químicos en materiales del entorno.",
+      "Formulan preguntas de investigación sobre la clasificación periódica de los elementos.",
+      "Planifican y desarrollan investigaciones documentales sobre estructuras cósmicas para comprender el origen y distribución de los elementos químicos en el universo.",
+      "Analizan los resultados de una investigación científica para determinar relaciones entre energía eléctrica, corriente, voltaje y resistencia, con la finalidad de proponer medidas de seguridad y buen uso eléctrico."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Desarrollan una investigación científica documental para comprender la composición, aplicaciones e historia de elementos químicos en materiales del entorno.",
+       "oa": [
+        "3"
+       ],
+       "ce": [
+        "El átomo, estructura e historia de los modelos atómicos. Sustancias puras, elementos y compuestos químicos."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Formulan preguntas de investigación sobre la clasificación periódica de los elementos.",
+       "oa": [
+        "2"
+       ],
+       "ce": [
+        "Sistema periódico de clasificación de los elementos y elementos constituyentes de la Tierra y los seres vivos (carbono, hidrogeno, oxígeno y nitrógeno)."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Planifican y desarrollan investigaciones documentales sobre estructuras cósmicas para comprender el origen y distribución de los elementos químicos en el universo.",
+       "oa": [
+        "3"
+       ],
+       "ce": [
+        "Sistema Solar y estructuras cósmicas."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Analizan los resultados de una investigación científica para determinar relaciones entre energía eléctrica, corriente, voltaje y resistencia, con la finalidad de proponer medidas de seguridad y buen uso eléctrico.",
+       "oa": [
+        "5"
+       ],
+       "ce": [
+        "Circuito eléctrico, fuerzas y tipos de fuerzas, fuerza eléctrica y energía eléctrica. Medidas de seguridad y buen uso energético."
+       ],
+       "horas": 6
+      }
+     ]
+    },
+    {
+     "modulo": 4,
+     "horas": 24,
+     "gran_idea": "Las fuerzas que se ejercen entre los cuerpos pueden transferir energía entre ellos. La teoría de la tectónica de placas explica los patrones globales de actividad geológica, movimiento continental y clima.",
+     "oa": [
+      "1",
+      "3",
+      "6"
+     ],
+     "ruta": [
+      "Formulan predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano, en base a las características y efectos de las fuerzas.",
+      "Evalúan la validez, confiabilidad y replicabilidad de investigaciones científicas sobre los efectos de fuerzas en el comportamiento de objetos del entorno cotidiano.",
+      "Formulan predicciones sobre el futuro geológico del planeta Tierra, en base a la teoría de la tectónica de placas y el modelo dinámico de las capas de la geósfera.",
+      "Planifican y desarrollan investigaciones documentales sobre la actividad sísmica y volcánica en Chile y el mundo."
+     ],
+     "desempenos": [
+      {
+       "num": 1,
+       "frase": "Formulan predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano, en base a las características y efectos de las fuerzas.",
+       "oa": [
+        "1"
+       ],
+       "ce": [
+        "Fuerzas y tipos de fuerzas."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 2,
+       "frase": "Evalúan la validez, confiabilidad y replicabilidad de investigaciones científicas sobre los efectos de fuerzas en el comportamiento de objetos del entorno cotidiano.",
+       "oa": [
+        "6"
+       ],
+       "ce": [
+        "Fuerzas y tipos de fuerzas."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 3,
+       "frase": "Formulan predicciones sobre el futuro geológico del planeta Tierra, en base a la teoría de la tectónica de placas y el modelo dinámico de las capas de la geósfera.",
+       "oa": [
+        "1"
+       ],
+       "ce": [
+        "Modelo de la tectónica de placas y su impacto en la naturaleza y sociedad."
+       ],
+       "horas": 6
+      },
+      {
+       "num": 4,
+       "frase": "Planifican y desarrollan investigaciones documentales sobre la actividad sísmica y volcánica en Chile y el mundo.",
+       "oa": [
+        "3"
+       ],
+       "ce": [
+        "Modelo de la tectónica de placas y su impacto en la naturaleza y sociedad."
+       ],
+       "horas": 6
+      }
+     ]
+    }
+   ]
   }
  }
 }
