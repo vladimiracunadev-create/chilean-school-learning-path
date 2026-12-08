@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-12-08 · Diccionarios de consulta: japonés
+
+- Diccionario de consulta de japonés, sin clases, cuadernos ni objetivos: A1 527, A2 731, B1 1.031 entradas, sin repetir entre etapas.
+- Escritura japonesa con kana y rōmaji; equivalencia muy aproximada con JLPT N5 a N3, sin copiar sus listas; sin acento tonal.
+- Cada archivo dice qué se encontró (07-12-2026) y cómo lo implementan los colegios (art. 31 de la Ley General de Educación; examen JLPT).
+- Cada entrada pasó por un lector de IA distinto del autor. Límites: sin revisión humana ni audio; la pronunciación no se cotejó con un diccionario de pronunciación.
+
+## 2026-12-08 · Diccionarios de consulta: chino mandarín
+
+- Diccionario de consulta de chino mandarín, sin clases, cuadernos ni objetivos: A1 526, A2 728, B1 1.026 entradas, sin repetir entre etapas.
+- Caracteres simplificados, pinyin con tonos y clasificadores; equivalencia muy aproximada con los primeros niveles HSK, sin copiar sus listas.
+- Cada archivo dice qué se encontró (07-12-2026) y cómo lo implementan los colegios (art. 31 de la Ley General de Educación; docentes apoyados por el Mineduc y examen HSK).
+- Cada entrada pasó por un lector de IA distinto del autor. Límites: sin revisión humana ni audio; la pronunciación no se cotejó con un diccionario de pronunciación.
+
+## 2026-12-08 · Diccionarios de consulta: portugués
+
+- Diccionario de consulta de portugués, sin clases, cuadernos ni objetivos: A1 516, A2 725, B1 1.001 entradas, sin repetir entre etapas.
+- Portugués de Brasil: sustantivos con artículo y plural; verbos con presente y pasado.
+- Cada archivo dice qué se encontró (07-12-2026) y cómo lo implementan los colegios (art. 31 de la Ley General de Educación; certificado Celpe-Bras).
+- Cada entrada pasó por un lector de IA distinto del autor. Límites: sin revisión humana ni audio; la pronunciación no se cotejó con un diccionario de pronunciación.
+
 ## 2026-12-08 · Diccionarios de consulta: italiano
 
 - Diccionario de consulta de italiano, sin clases, cuadernos ni objetivos: A1 504, A2 748, B1 1.062 entradas, sin repetir entre etapas.
@@ -10,7 +31,7 @@
 ## 2026-12-08 · Diccionarios de consulta: alemán
 
 - Primer diccionario de consulta (idiomas sin programa vigente del Mineduc encontrado), separado de las asignaturas: sin clases, cuadernos ni objetivos.
-- Alemán por etapas, sin repetir entradas: A1 @A1, A2 @A2, B1 @B1. Sustantivos con artículo y plural; verbos con presente y Perfekt; AFI y pronunciación aproximada.
+- Alemán por etapas, sin repetir entradas: A1 529, A2 700, B1 1.071. Sustantivos con artículo y plural; verbos con presente y Perfekt; AFI y pronunciación aproximada.
 - Cada archivo dice qué se encontró (07-12-2026) y cómo lo implementan los colegios (art. 31 de la Ley General de Educación y apoyo DSD/ZfA).
 - Cada entrada pasó por un lector de IA distinto del autor. Límites: sin revisión humana ni audio; la AFI se revisó sin cotejarla con un diccionario de pronunciación.
 

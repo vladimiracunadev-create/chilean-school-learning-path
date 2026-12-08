@@ -47,7 +47,7 @@ LANGUAGES = {
         "folder": "portugues", "name": "portugués", "title": "Portugués", "column": "Português", "reading": None,
         "found": "No se encontró ningún programa de portugués como idioma extranjero.",
         "support": '**Apoyo del país del idioma:** [Celpe-Bras](https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes/celpe-bras) es el certificado oficial de portugués de Brasil (desde nivel intermedio). Según [un documento de la UCSC](https://direcciones.ucsc.cl/content/uploads/sites/61/2025/12/Certificacion-de-Idiomas-Portugues-Brasileno.pdf), en Chile lo aplica el Centro Cultural Brasil-Chile. No se verificó un apoyo dirigido a colegios.',
-        "sound": "Es el portugués de Brasil. La sílaba en MAYÚSCULAS es la acentuada. Los sustantivos van con su artículo y su plural.",
+        "sound": "Es el portugués de Brasil. La sílaba en MAYÚSCULAS es la acentuada. La «r» al final de sílaba cambia según la región: en «cómo suena» aparece como «r» o como «j». Los sustantivos van con su artículo y su plural.",
     },
     "zh": {
         "folder": "chino-mandarin", "name": "chino mandarín", "title": "Chino mandarín", "column": "汉字", "reading": "Pinyin",
@@ -63,7 +63,7 @@ LANGUAGES = {
         "folder": "japones", "name": "japonés", "title": "Japonés", "column": "日本語", "reading": "Kana · rōmaji",
         "found": "No se encontró ningún programa de japonés.",
         "support": '**Apoyo del país del idioma:** según el [informe 2025 de la Fundación Japón](https://www.jpf.go.jp/j/project/japanese/survey/area/country/2025/chile_2.pdf), el examen JLPT se rinde en Chile desde 2011 (julio y diciembre). El informe no registra un currículo común ni envío de profesores, y no se confirmó enseñanza de japonés en educación media.',
-        "sound": "La lectura va en kana y en rōmaji (sistema Hepburn); la raya sobre una vocal (ō, ū) indica que se alarga.",
+        "sound": "La lectura va en kana y en rōmaji (sistema Hepburn); la raya sobre una vocal (ō, ū) indica que se alarga. La AFI es amplia y no marca el acento tonal; en «cómo suena» los guiones solo ayudan a leer.",
         "levels_note": "Las etapas A1, A2 y B1 se corresponden **de forma muy aproximada** con los niveles N5, N4 y N3 del examen JLPT. "
                        "No se usaron ni se copiaron sus listas y esto no sirve como preparación oficial.",
     },

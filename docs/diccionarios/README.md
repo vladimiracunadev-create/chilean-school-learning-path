@@ -52,3 +52,6 @@ Idiomas para los que **no se encontró un programa vigente del Mineduc**. No son
 |---|---:|---:|---:|---:|
 | Alemán | [529](consulta/aleman/a1.md) | [700](consulta/aleman/a2.md) | [1071](consulta/aleman/b1.md) | 2300 |
 | Italiano | [504](consulta/italiano/a1.md) | [748](consulta/italiano/a2.md) | [1062](consulta/italiano/b1.md) | 2314 |
+| Portugués | [516](consulta/portugues/a1.md) | [725](consulta/portugues/a2.md) | [1001](consulta/portugues/b1.md) | 2242 |
+| Chino mandarín | [526](consulta/chino-mandarin/a1.md) | [728](consulta/chino-mandarin/a2.md) | [1026](consulta/chino-mandarin/b1.md) | 2280 |
+| Japonés | [527](consulta/japones/a1.md) | [731](consulta/japones/a2.md) | [1031](consulta/japones/b1.md) | 2289 |
