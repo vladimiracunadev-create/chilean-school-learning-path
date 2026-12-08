@@ -10,6 +10,12 @@
 - **152 clases** de Inglés de 5.º y 6.º básico (76 por nivel, OA 01 a 16) que estaban desarrolladas sin cuaderno del estudiante ahora lo tienen: textos en inglés originales con apoyo en español, ejemplos resueltos, ejercicios en cinco niveles y actividad abierta con rúbrica. Cada módulo pasó por un lector de IA distinto del autor.
 - Nueva prueba `tests/test_doc_counters.py`: la integración continua falla si las insignias, el resumen «Qué hay hoy», `docs/COBERTURA.md` o la cifra de clases sin cuaderno no coinciden con el catálogo y los cuadernos.
 - Límites: sin revisión humana ni de especialista; sin audio, video ni imágenes (la escucha la lee un adulto y los dibujos van descritos); la pronunciación se explica de forma aproximada.
+## 2026-12-08 · Lengua Indígena 7.º y 8.º básico: cuadernos del estudiante
+
+- **84 cuadernos** nuevos (41 de 7.º y 43 de 8.º), para los objetivos del sector (DS 280/2009), comunes a aymara, quechua, mapuzugun y rapa nui.
+- Trabajan las habilidades de cada objetivo (situar la fuente, escuchar o leer, comparar, atribuir, escribir, investigar) con comunidades, personas y textos **inventados y rotulados**. No enseñan a hablar la lengua ni reproducen relatos, textos o prácticas reales: eso corresponde a la educadora o el educador tradicional y a la comunidad.
+- Las pocas palabras en lengua originaria se copian por programa desde los diccionarios del repositorio (programas marcados como dominio público), con página.
+- Cada módulo pasó por un lector de IA distinto del autor. Sin revisión de hablantes, de las comunidades ni de especialistas, y así lo declara cada cuaderno.
 
 ## 2026-11-23 · Fase C (EPJA): EPJA media nivel 2
 
