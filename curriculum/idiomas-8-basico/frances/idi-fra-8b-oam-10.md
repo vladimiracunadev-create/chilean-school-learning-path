@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20164) · [Clase 2](#cl-20165) · [Clase 3](#cl-20166) · [Clase 4](#cl-20167) · [Clase 5](#cl-20168) · [Clase 6](#cl-20169) · [Clase 7](#cl-20170) · [Clase 8](#cl-20171)
+**Clases de este OA:** [Clase 1](#cl-20284) · [Clase 2](#cl-20285) · [Clase 3](#cl-20286) · [Clase 4](#cl-20287) · [Clase 5](#cl-20288) · [Clase 6](#cl-20289) · [Clase 7](#cl-20290) · [Clase 8](#cl-20291)
 
-### Clase 1 de 8: Escucho respuestas en un contestador {#cl-20164}
+### Clase 1 de 8: Escucho respuestas en un contestador {#cl-20284}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: clasificar quién acepta, quién rechaza y por qué. Pertenece al módulo «Responder invitaciones con cortesía» de la unidad «Vivre ensemble», donde se aprende a invitar y responder aceptando o rechazando, según la formalidad de la situación.
@@ -285,9 +285,9 @@ Respuesta: Acepta, pero se irá a las seis.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-8b-oam-09.md#cl-20163) · [Clase siguiente →](#cl-20165)
+[← Última clase del OA anterior](idi-fra-8b-oam-09.md#cl-20283) · [Clase siguiente →](#cl-20285)
 
-### Clase 2 de 8: Escucho si la ocasión es formal {#cl-20165}
+### Clase 2 de 8: Escucho si la ocasión es formal {#cl-20285}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: inferir el registro por las fórmulas utilizadas. Pertenece al módulo «Responder invitaciones con cortesía» de la unidad «Vivre ensemble», donde se aprende a invitar y responder aceptando o rechazando, según la formalidad de la situación.
@@ -534,9 +534,9 @@ Respuesta: Formal.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20164) · [Clase siguiente →](#cl-20166)
+[← Clase anterior](#cl-20284) · [Clase siguiente →](#cl-20286)
 
-### Clase 3 de 8: Leo tarjetas de invitación y sus respuestas {#cl-20166}
+### Clase 3 de 8: Leo tarjetas de invitación y sus respuestas {#cl-20286}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: relacionar cada respuesta con su tarjeta. Pertenece al módulo «Responder invitaciones con cortesía» de la unidad «Vivre ensemble», donde se aprende a invitar y responder aceptando o rechazando, según la formalidad de la situación.
@@ -781,9 +781,9 @@ Respuesta: A la carte A.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20165) · [Clase siguiente →](#cl-20167)
+[← Clase anterior](#cl-20285) · [Clase siguiente →](#cl-20287)
 
-### Clase 4 de 8: Leo el anuncio de un nacimiento {#cl-20167}
+### Clase 4 de 8: Leo el anuncio de un nacimiento {#cl-20287}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: distinguir anuncio, felicitación e invitación. Pertenece al módulo «Responder invitaciones con cortesía» de la unidad «Vivre ensemble», donde se aprende a invitar y responder aceptando o rechazando, según la formalidad de la situación.
@@ -1034,9 +1034,9 @@ Respuesta: Es una invitación.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20166) · [Clase siguiente →](#cl-20168)
+[← Clase anterior](#cl-20286) · [Clase siguiente →](#cl-20288)
 
-### Clase 5 de 8: Escribo una invitación formal {#cl-20168}
+### Clase 5 de 8: Escribo una invitación formal {#cl-20288}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar fecha, hora, lugar y fórmula de cortesía. Pertenece al módulo «Responder invitaciones con cortesía» de la unidad «Vivre ensemble», donde se aprende a invitar y responder aceptando o rechazando, según la formalidad de la situación.
@@ -1273,9 +1273,9 @@ Respuesta: au gymnase.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20167) · [Clase siguiente →](#cl-20169)
+[← Clase anterior](#cl-20287) · [Clase siguiente →](#cl-20289)
 
-### Clase 6 de 8: Escribo dos respuestas a la misma tarjeta {#cl-20169}
+### Clase 6 de 8: Escribo dos respuestas a la misma tarjeta {#cl-20289}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: aceptar en una y rechazar con tacto en la otra. Pertenece al módulo «Responder invitaciones con cortesía» de la unidad «Vivre ensemble», donde se aprende a invitar y responder aceptando o rechazando, según la formalidad de la situación.
@@ -1528,9 +1528,9 @@ Respuesta: Volontiers ! Je vais apporter du pain.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20168) · [Clase siguiente →](#cl-20170)
+[← Clase anterior](#cl-20288) · [Clase siguiente →](#cl-20290)
 
-### Clase 7 de 8: Invito y me responden {#cl-20170}
+### Clase 7 de 8: Invito y me responden {#cl-20290}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: representar invitaciones formales e informales. Pertenece al módulo «Responder invitaciones con cortesía» de la unidad «Vivre ensemble», donde se aprende a invitar y responder aceptando o rechazando, según la formalidad de la situación.
@@ -1767,9 +1767,9 @@ Respuesta: Désolé, je ne peux pas. Une autre fois ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20169) · [Clase siguiente →](#cl-20171)
+[← Clase anterior](#cl-20289) · [Clase siguiente →](#cl-20291)
 
-### Clase 8 de 8: Cierro la unidad dando consejos y órdenes {#cl-20171}
+### Clase 8 de 8: Cierro la unidad dando consejos y órdenes {#cl-20291}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: reunir obligación, acuerdo, pedido y respuesta en un juego de roles. Pertenece al módulo «Responder invitaciones con cortesía» de la unidad «Vivre ensemble», donde se aprende a invitar y responder aceptando o rechazando, según la formalidad de la situación.
@@ -2006,7 +2006,7 @@ Respuesta: D’accord ! Moi, je vais apporter les gobelets.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20170) · [Primera clase del OA siguiente →](idi-fra-8b-oam-11.md#cl-20172)
+[← Clase anterior](#cl-20290) · [Primera clase del OA siguiente →](idi-fra-8b-oam-11.md#cl-20292)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

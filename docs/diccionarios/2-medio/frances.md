@@ -2,7 +2,7 @@
 
 [Volver a los diccionarios](../README.md) · [Curso de Francés de 2.º medio](../../idiomas/2-medio-frances.md)
 
-Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º medio. Cada entrada trae la categoría (con el género en los sustantivos), la pronunciación, la traducción, el significado explicado en español y una oración de ejemplo con su traducción.
+Este diccionario reúne **528 palabras** y **96 verbos** en francés para 2.º medio. Cada entrada trae la categoría (con el género en los sustantivos), la pronunciación, la traducción, el significado explicado en español y una oración de ejemplo con su traducción.
 
 > **Sobre la pronunciación:** la columna «Cómo suena» es una aproximación para quien habla español, con la sílaba fuerte en MAYÚSCULAS. Para la **u** francesa (escrita «ü») di «i» y redondea los labios; «j» francesa se escribe «zh», como una «y» arrastrada; «ö» es una «e» dicha con los labios redondeados; la «r» se hace en la garganta; «ã», «õ» y «ẽ» son vocales por la nariz, sin pronunciar una n completa. La columna AFI usa el alfabeto fonético internacional. No reemplaza escuchar a una persona que hable francés: no hay audio.
 
@@ -35,9 +35,7 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **actualité** | sustantivo femenino | /ak.tɥa.li.te/ | ak-tüa-li-TÉ | actualidad | Hechos del momento. | Elle suit l’actualité. | Ella sigue la actualidad. |
 | **actuellement** | adverbio | /ak.tɥɛl.mɑ̃/ | ak-tüel-MÃ | actualmente | En este momento. | Actuellement, il étudie à Nantes. | Actualmente él estudia en Nantes. |
 | **addiction** | sustantivo femenino | /a.dik.sjɔ̃/ | a-dik-SIÕ | adicción | Necesidad que domina. | L’addiction aux écrans inquiète. | La adicción a las pantallas preocupa. |
-| **adolescent** | sustantivo masculino | /a.dɔ.lɛ.sɑ̃/ | a-do-le-SÃ | adolescente | Persona entre la niñez y la adultez. | Un adolescent a besoin de sommeil. | Un adolescente necesita dormir. |
 | **adoption** | sustantivo femenino | /a.dɔp.sjɔ̃/ | a-dop-SIÕ | adopción | Acto de acoger como propio. | L’adoption d’un chien demande du temps. | La adopción de un perro requiere tiempo. |
-| **adulte** | sustantivo masculino | /a.dylt/ | a-DÜLT | adulto | Persona mayor de edad. | Parle à un adulte de confiance. | Habla con un adulto de confianza. |
 | **affectueux** | adjetivo | /a.fɛk.tɥø/ | a-fek-TÜÖ | cariñoso | Que muestra mucho afecto. | C’est un chat très affectueux. | Es un gato muy cariñoso. |
 | **affirmation** | sustantivo femenino | /a.fiʁ.ma.sjɔ̃/ | a-fir-ma-SIÕ | afirmación | Lo que se declara cierto. | Cette affirmation est fausse. | Esta afirmación es falsa. |
 | **afin de** | preposición | /a.fɛ̃ də/ | a-FẼ dö | a fin de | Indica finalidad. | Il économise afin de voyager. | Él ahorra para viajar. |
@@ -51,7 +49,6 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **alerte** | sustantivo femenino | /a.lɛʁt/ | a-LERT | alerta | Aviso de un peligro cercano. | Une alerte est arrivée sur mon portable. | Llegó una alerta a mi celular. |
 | **allumette** | sustantivo femenino | /a.ly.mɛt/ | a-lü-MET | fósforo | Palito para encender. | Range les allumettes. | Guarda los fósforos. |
 | **ambition** | sustantivo femenino | /ɑ̃.bi.sjɔ̃/ | ã-bi-SIÕ | ambición | Meta alta. | Elle a de l’ambition. | Ella tiene ambición. |
-| **ampoule** | sustantivo femenino | /ɑ̃.pul/ | ã-PUL | ampolleta | Objeto que da luz. | Change l’ampoule. | Cambia la ampolleta. |
 | **angoisse** | sustantivo femenino | /ɑ̃.ɡwas/ | ã-GUAS | angustia | Inquietud muy fuerte. | L’angoisse diminue quand je respire. | La angustia baja cuando respiro. |
 | **animé** | adjetivo | /a.ni.me/ | a-ni-MÉ | animado | Con mucha actividad. | Le marché est animé. | El mercado está animado. |
 | **antenne** | sustantivo femenino | /ɑ̃.tɛn/ | ã-TEN | antena; aire | Aparato que transmite; estar en el aire. | Nous sommes à l’antenne. | Estamos al aire. |
@@ -78,7 +75,6 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | Français | Clase | AFI | Cómo suena | En español | Significado | Ejemplo | Traducción |
 |---|---|---|---|---|---|---|---|
 | **baccalauréat** | sustantivo masculino | /ba.ka.lɔ.ʁe.a/ | ba-ka-lo-re-A | bachillerato francés | Examen al final del liceo en Francia. | Il prépare le baccalauréat. | Él prepara el bachillerato. |
-| **banc** | sustantivo masculino | /bɑ̃/ | BÃ | banco para sentarse | Asiento largo. | Elle lit sur un banc. | Ella lee en un banco. |
 | **bande originale** | sustantivo femenino | /bɑ̃d ɔ.ʁi.ʒi.nal/ | bãd o-ri-zhi-NAL | banda sonora | Música de una película. | La bande originale m’a plu. | Me gustó la banda sonora. |
 | **bénéfique** | adjetivo | /be.ne.fik/ | be-ne-FIK | beneficioso | Que hace bien. | La marche est bénéfique. | Caminar es beneficioso. |
 | **bénévolat** | sustantivo masculino | /be.ne.vɔ.la/ | be-ne-vo-LA | voluntariado | Trabajo sin pago para ayudar. | Je fais du bénévolat le samedi. | Hago voluntariado los sábados. |
@@ -93,12 +89,10 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **bon courage !** | expresión | /bɔ̃ ku.ʁaʒ/ | bõ ku-RAZH | ¡ánimo! | Desea fuerza ante algo difícil. | Tu as un examen ? Bon courage ! | ¿Tienes un examen? ¡Ánimo! |
 | **bouleversé** | adjetivo | /bul.vɛʁ.se/ | bul-ver-SÉ | conmocionado | Muy afectado. | Elle est bouleversée par la nouvelle. | Ella está conmocionada con la noticia. |
 | **bourse** | sustantivo femenino | /buʁs/ | BURS | beca | Dinero para estudiar. | Elle a obtenu une bourse. | Ella obtuvo una beca. |
-| **boussole** | sustantivo femenino | /bu.sɔl/ | bu-SOL | brújula | Instrumento que señala el norte. | La boussole montre le nord. | La brújula señala el norte. |
 | **branche** | sustantivo femenino | /bʁɑ̃ʃ/ | BRÃSH | rama | Parte de un árbol. | La branche est cassée. | La rama está rota. |
 | **bref** | adverbio | /bʁɛf/ | BREF | en resumen | Cierra resumiendo. | Bref, tout va bien. | En resumen, todo va bien. |
 | **brûlure** | sustantivo femenino | /bʁy.lyʁ/ | brü-LÜR | quemadura | Herida causada por calor. | Passe la brûlure sous l’eau. | Pon la quemadura bajo el agua. |
 | **brusquement** | adverbio | /bʁys.kə.mɑ̃/ | brüs-kö-MÃ | bruscamente | De golpe. | La lumière s’est brusquement éteinte. | La luz se apagó de golpe. |
-| **bruyant** | adjetivo | /bʁɥi.jɑ̃/ | brüi-IÃ | ruidoso | Que hace mucho ruido. | La rue est bruyante. | La calle es ruidosa. |
 | **bulletin météo** | sustantivo masculino | /byl.tɛ̃ me.te.o/ | bül-tẽ me-te-Ó | informe del tiempo | Pronóstico difundido. | Le bulletin météo annonce de l’orage. | El informe anuncia tormenta. |
 | **bulletin scolaire** | sustantivo masculino | /byl.tɛ̃ skɔ.lɛʁ/ | bül-tẽ sko-LER | informe de notas | Documento con calificaciones. | Mes parents lisent le bulletin scolaire. | Mis padres leen el informe de notas. |
 
@@ -112,13 +106,10 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **candidature** | sustantivo femenino | /kɑ̃.di.da.tyʁ/ | kã-di-da-TÜR | candidatura | Presentación como candidato. | J’ai posé ma candidature. | Presenté mi candidatura. |
 | **captivant** | adjetivo | /kap.ti.vɑ̃/ | kap-ti-VÃ | cautivante | Que atrapa la atención. | C’est un récit captivant. | Es un relato cautivante. |
 | **carrière** | sustantivo femenino | /ka.ʁjɛʁ/ | ka-RIER | carrera profesional | Recorrido de una persona en su trabajo. | Elle a une longue carrière à la radio. | Ella tiene una larga carrera en la radio. |
-| **carton** | sustantivo masculino | /kaʁ.tɔ̃/ | kar-TÕ | cartón | Papel grueso. | Plie le carton avant de le jeter. | Dobla el cartón antes de botarlo. |
-| **casserole** | sustantivo femenino | /kas.ʁɔl/ | kas-ROL | olla con mango | Recipiente para cocinar. | Verse l’eau dans la casserole. | Echa el agua en la olla. |
 | **catastrophe** | sustantivo femenino | /ka.tas.tʁɔf/ | ka-tas-TROF | catástrofe | Gran desgracia. | La ville évite la catastrophe. | La ciudad evita la catástrofe. |
 | **cauchemar** | sustantivo masculino | /koʃ.maʁ/ | kosh-MAR | pesadilla | Mal sueño. | J’ai fait un cauchemar. | Tuve una pesadilla. |
 | **cause** | sustantivo femenino | /koz/ | KOZ | causa | Lo que produce algo. | Quelle est la cause du problème ? | ¿Cuál es la causa del problema? |
 | **ce jour-là** | expresión | /sə ʒuʁ la/ | sö zhur LA | aquel día | Sitúa un hecho pasado. | Ce jour-là, tout allait bien. | Aquel día todo iba bien. |
-| **Ce n’est pas grave** | expresión | /sə nɛ pa ɡʁav/ | sö ne pa GRAV | no importa | Sirve para tranquilizar. | Ce n’est pas grave, on recommence. | No importa, empezamos de nuevo. |
 | **certitude** | sustantivo femenino | /sɛʁ.ti.tyd/ | ser-ti-TÜD | certeza | Seguridad total. | Je n’ai aucune certitude. | No tengo ninguna certeza. |
 | **cerveau** | sustantivo masculino | /sɛʁ.vo/ | ser-VÓ | cerebro | Órgano del pensamiento. | Le cerveau a besoin de sommeil. | El cerebro necesita dormir. |
 | **chagrin** | sustantivo masculino | /ʃa.ɡʁɛ̃/ | sha-GRẼ | pena | Tristeza profunda. | Le temps apaise le chagrin. | El tiempo calma la pena. |
@@ -139,8 +130,6 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **circulation** | sustantivo femenino | /siʁ.ky.la.sjɔ̃/ | sir-kü-la-SIÕ | tráfico | Movimiento de vehículos. | La circulation est dense. | El tráfico es denso. |
 | **cohérent** | adjetivo | /kɔ.e.ʁɑ̃/ | ko-e-RÃ | coherente | Sin contradicciones. | Ton argument est cohérent. | Tu argumento es coherente. |
 | **collègue** | sustantivo masculino | /kɔ.lɛɡ/ | ko-LEG | colega | Compañero de trabajo; en femenino es une collègue. | Mon collègue m’explique la tâche. | Mi colega me explica la tarea. |
-| **colline** | sustantivo femenino | /kɔ.lin/ | ko-LIN | colina | Elevación suave. | La maison est sur une colline. | La casa está en una colina. |
-| **comme** | conjunción | /kɔm/ | KOM | como; ya que | Al inicio de frase indica causa. | Comme il pleut, on reste. | Como llueve, nos quedamos. |
 | **compétence** | sustantivo femenino | /kɔ̃.pe.tɑ̃s/ | kõ-pe-TÃS | competencia; habilidad | Capacidad para hacer algo. | Cette compétence est très utile. | Esta habilidad es muy útil. |
 | **complicité** | sustantivo femenino | /kɔ̃.pli.si.te/ | kõ-pli-si-TÉ | complicidad | Entendimiento profundo. | Il y a une complicité entre eux. | Hay complicidad entre ellos. |
 | **compost** | sustantivo masculino | /kɔ̃.pɔst/ | kõ-POST | abono orgánico | Restos transformados en abono. | Les épluchures vont au compost. | Las cáscaras van al compost. |
@@ -164,12 +153,10 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **contre** | preposición | /kɔ̃tʁ/ | KÕTR | contra | Indica oposición. | Je suis contre cette règle. | Estoy contra esta regla. |
 | **contretemps** | sustantivo masculino | /kɔ̃.tʁə.tɑ̃/ | kõ-trö-TÃ | contratiempo | Problema que atrasa. | Ce contretemps nous a retardés. | Este contratiempo nos atrasó. |
 | **convaincu** | adjetivo | /kɔ̃.vɛ̃.ky/ | kõ-vẽ-KÜ | convencido | Seguro de una idea. | Je suis convaincu du contraire. | Estoy convencido de lo contrario. |
-| **couloir** | sustantivo masculino | /ku.lwaʁ/ | ku-LUAR | pasillo | Paso entre salas. | Ne courez pas dans le couloir. | No corran en el pasillo. |
 | **courage** | sustantivo masculino | /ku.ʁaʒ/ | ku-RAZH | valentía | Fuerza ante el miedo. | Il faut du courage pour le dire. | Se necesita valentía para decirlo. |
 | **courrier des lecteurs** | sustantivo masculino | /ku.ʁje de lɛk.tœʁ/ | ku-rié de lek-TÖR | cartas de lectores | Sección con mensajes del público. | Sa lettre paraît dans le courrier des lecteurs. | Su carta aparece en las cartas de lectores. |
 | **courrier du cœur** | sustantivo masculino | /ku.ʁje dy kœʁ/ | ku-rié dü KÖR | consultorio sentimental | Sección de consejos sobre afectos. | Elle écrit au courrier du cœur. | Ella escribe al consultorio sentimental. |
 | **court métrage** | sustantivo masculino | /kuʁ me.tʁaʒ/ | kur me-TRAZH | cortometraje | Película breve. | Nous tournons un court métrage. | Filmamos un cortometraje. |
-| **couverture** | sustantivo femenino | /ku.vɛʁ.tyʁ/ | ku-ver-TÜR | frazada | Tela que abriga. | Prends une couverture. | Toma una frazada. |
 | **couvre-feu** | sustantivo masculino | /ku.vʁə.fø/ | ku-vrö-FÖ | hora límite de llegada | Hora desde la que no se puede salir. | Mes parents fixent un couvre-feu. | Mis padres fijan una hora de llegada. |
 | **crainte** | sustantivo femenino | /kʁɛ̃t/ | KRẼT | temor | Miedo ante algo posible. | J’ai une crainte pour l’examen. | Tengo un temor por el examen. |
 | **crédible** | adjetivo | /kʁe.dibl/ | kre-DIBL | creíble | Que se puede creer. | Son excuse n’est pas crédible. | Su excusa no es creíble. |
@@ -179,7 +166,6 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **croquettes** | sustantivo femenino | /kʁɔ.kɛt/ | kro-KET | comida seca para mascotas | Alimento en trocitos; se usa en plural. | Le chat attend ses croquettes. | El gato espera su comida. |
 | **crue** | sustantivo femenino | /kʁy/ | KRÜ | crecida | Aumento del agua de un río. | La crue a coupé le pont. | La crecida cortó el puente. |
 | **cuisson** | sustantivo femenino | /kɥi.sɔ̃/ | küi-SÕ | cocción | Acción de cocinar. | La cuisson dure vingt minutes. | La cocción dura veinte minutos. |
-| **c’est pourquoi** | expresión | /sɛ puʁ.kwa/ | se pur-KUA | por eso | Introduce una consecuencia. | Il fait froid, c’est pourquoi je rentre. | Hace frío, por eso entro. |
 
 ### D
 
@@ -195,7 +181,6 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **délégué** | sustantivo masculino | /de.le.ɡe/ | de-le-GÉ | delegado | Alumno que representa al curso. | Le délégué parle au directeur. | El delegado habla con el director. |
 | **dénouement** | sustantivo masculino | /de.nu.mɑ̃/ | de-nu-MÃ | desenlace | Final de una historia. | Le dénouement surprend tout le monde. | El desenlace sorprende a todos. |
 | **dépendance** | sustantivo femenino | /de.pɑ̃.dɑ̃s/ | de-pã-DÃS | dependencia | Necesidad difícil de dejar. | La dépendance arrive vite. | La dependencia llega rápido. |
-| **dépliant** | sustantivo masculino | /de.pli.jɑ̃/ | de-pli-IÃ | folleto | Papel doblado con información. | Le dépliant indique les horaires. | El folleto indica los horarios. |
 | **déroulement** | sustantivo masculino | /de.ʁul.mɑ̃/ | de-rul-MÃ | desarrollo | Manera en que ocurre algo. | Il raconte le déroulement de la fête. | Cuenta cómo se desarrolló la fiesta. |
 | **dès que** | conjunción | /dɛ kə/ | de KÖ | apenas | Indica algo inmediato. | Appelle dès que tu arrives. | Llama apenas llegues. |
 | **désaccord** | sustantivo masculino | /de.za.kɔʁ/ | de-za-KOR | desacuerdo | Falta de acuerdo. | Leur désaccord est profond. | Su desacuerdo es profundo. |
@@ -211,18 +196,14 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **discutable** | adjetivo | /dis.ky.tabl/ | dis-kü-TABL | discutible | Que admite dudas. | Ce choix est discutable. | Esta elección es discutible. |
 | **disque** | sustantivo masculino | /disk/ | DISK | disco | Álbum de música. | Son nouveau disque sort demain. | Su nuevo disco sale mañana. |
 | **dissertation** | sustantivo femenino | /di.sɛʁ.ta.sjɔ̃/ | di-ser-ta-SIÕ | ensayo argumentativo | Texto que desarrolla una reflexión. | La dissertation fait deux pages. | El ensayo tiene dos páginas. |
-| **distrait** | adjetivo | /dis.tʁɛ/ | dis-TRE | distraído | Que no pone atención. | Je suis distrait aujourd’hui. | Hoy estoy distraído. |
 | **diversité** | sustantivo femenino | /di.vɛʁ.si.te/ | di-ver-si-TÉ | diversidad | Variedad. | La diversité enrichit la classe. | La diversidad enriquece al curso. |
 | **données personnelles** | sustantivo femenino | /dɔ.ne pɛʁ.sɔ.nɛl/ | do-né per-so-NEL | datos personales | Información privada. | Protège tes données personnelles. | Protege tus datos personales. |
-| **doucement** | adverbio | /dus.mɑ̃/ | dus-MÃ | despacio; suavemente | Con calma. | Avancez doucement. | Avancen despacio. |
 | **doute** | sustantivo masculino | /dut/ | DUT | duda | Falta de certeza. | J’ai un doute. | Tengo una duda. |
 | **dressage** | sustantivo masculino | /dʁɛ.saʒ/ | dre-SAZH | adiestramiento | Enseñanza a un animal. | Le dressage prend du temps. | El adiestramiento toma tiempo. |
 | **drogue** | sustantivo femenino | /dʁɔɡ/ | DROG | droga | Sustancia que daña y crea dependencia. | La drogue détruit des vies. | La droga destruye vidas. |
 | **durable** | adjetivo | /dy.ʁabl/ | dü-RABL | sostenible | Que puede mantenerse en el tiempo. | Nous voulons un tourisme durable. | Queremos un turismo sostenible. |
 | **durée** | sustantivo femenino | /dy.ʁe/ | dü-RÉ | duración | Tiempo que algo toma. | La durée de l’épreuve est d’une heure. | La prueba dura una hora. |
 | **d’ailleurs** | adverbio | /da.jœʁ/ | da-IÖR | por lo demás | Agrega una idea relacionada. | D’ailleurs, je l’ai déjà dit. | Por lo demás, ya lo dije. |
-| **d’autre part** | expresión | /dotʁ paʁ/ | dotr PAR | por otra parte | Abre otro argumento. | D’autre part, c’est utile. | Por otra parte, es útil. |
-| **d’une part** | expresión | /dyn paʁ/ | dün PAR | por una parte | Abre el primer argumento. | D’une part, c’est gratuit. | Por una parte, es gratis. |
 
 ### E
 
@@ -239,7 +220,6 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **emballage** | sustantivo masculino | /ɑ̃.ba.laʒ/ | ã-ba-LAZH | envase | Lo que envuelve un producto. | Cet emballage se recycle. | Este envase se recicla. |
 | **embauche** | sustantivo femenino | /ɑ̃.boʃ/ | ã-BOSH | contratación | Acto de contratar. | L’embauche commence en mars. | La contratación empieza en marzo. |
 | **émouvant** | adjetivo | /e.mu.vɑ̃/ | e-mu-VÃ | conmovedor | Que emociona. | La fin est émouvante. | El final es conmovedor. |
-| **emploi** | sustantivo masculino | /ɑ̃.plwa/ | ã-PLUA | empleo | Trabajo pagado. | Il cherche un emploi d’été. | Busca un empleo de verano. |
 | **en ce qui me concerne** | expresión | /ɑ̃ sə ki mə kɔ̃.sɛʁn/ | ã sö ki mö kõ-SERN | en lo que a mí respecta | Introduce la postura propia. | En ce qui me concerne, c’est non. | En lo que a mí respecta, es no. |
 | **en effet** | expresión | /ɑ̃.n‿e.fɛ/ | ã-ne-FE | en efecto | Confirma y explica. | En effet, la salle est pleine. | En efecto, la sala está llena. |
 | **en raison de** | preposición | /ɑ̃ ʁɛ.zɔ̃ də/ | ã re-ZÕ dö | debido a | Introduce una causa formal. | En raison de la neige, la route ferme. | Debido a la nieve, el camino cierra. |
@@ -262,14 +242,12 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **évacuation** | sustantivo femenino | /e.va.kɥa.sjɔ̃/ | e-va-küa-SIÕ | evacuación | Salida ordenada ante un peligro. | L’évacuation a été rapide. | La evacuación fue rápida. |
 | **évident** | adjetivo | /e.vi.dɑ̃/ | e-vi-DÃ | evidente | Muy claro. | La réponse n’est pas évidente. | La respuesta no es evidente. |
 | **excessif** | adjetivo | /ɛk.sɛ.sif/ | ek-se-SIF | excesivo | Que supera la medida. | Le prix est excessif. | El precio es excesivo. |
-| **excursion** | sustantivo femenino | /ɛk.skyʁ.sjɔ̃/ | ek-skür-SIÕ | excursión | Paseo organizado. | L’excursion part à sept heures. | La excursión sale a las siete. |
 | **exemple** | sustantivo masculino | /ɛɡ.zɑ̃pl/ | eg-ZÃPL | ejemplo | Caso que ilustra una idea. | Donne-moi un exemple concret. | Dame un ejemplo concreto. |
 | **exercice d’évacuation** | sustantivo masculino | /ɛɡ.zɛʁ.sis de.va.kɥa.sjɔ̃/ | eg-zer-sis de-va-küa-SIÕ | simulacro de evacuación | Práctica para salir ante un peligro. | C’est un exercice d’évacuation, pas un vrai incendie. | Es un simulacro, no un incendio real. |
 | **exigeant** | adjetivo | /ɛɡ.zi.ʒɑ̃/ | eg-zi-ZHÃ | exigente | Que pide mucho. | Notre entraîneuse est exigeante. | Nuestra entrenadora es exigente. |
 | **expédition** | sustantivo femenino | /ɛk.spe.di.sjɔ̃/ | ek-spe-di-SIÕ | expedición | Viaje para explorar. | L’expédition dure un mois. | La expedición dura un mes. |
 | **expert** | sustantivo masculino | /ɛk.spɛʁ/ | ek-SPER | experto | Persona que sabe mucho de un tema. | Un expert explique le phénomène. | Un experto explica el fenómeno. |
 | **exploit** | sustantivo masculino | /ɛk.splwa/ | ek-SPLUA | hazaña | Acción extraordinaria. | Traverser les Andes est un exploit. | Cruzar los Andes es una hazaña. |
-| **exposé** | sustantivo masculino | /ɛk.spo.ze/ | ek-spo-ZÉ | exposición oral | Presentación sobre un tema. | Mon exposé dure cinq minutes. | Mi exposición dura cinco minutos. |
 | **extincteur** | sustantivo masculino | /ɛk.stɛ̃k.tœʁ/ | ek-stẽk-TÖR | extintor | Aparato para apagar fuego. | Où est l’extincteur ? | ¿Dónde está el extintor? |
 | **extrait** | sustantivo masculino | /ɛk.stʁɛ/ | ek-STRE | fragmento | Parte de una obra. | Écoutez cet extrait. | Escuchen este fragmento. |
 
@@ -286,15 +264,11 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **fiable** | adjetivo | /fjabl/ | FIABL | confiable | En quien se puede confiar. | Cette source est fiable. | Esta fuente es confiable. |
 | **fiche de révision** | sustantivo femenino | /fiʃ də ʁe.vi.zjɔ̃/ | FISH dö re-vi-ZIÕ | ficha de repaso | Resumen para estudiar. | Cette fiche de révision m’aide. | Esta ficha de repaso me ayuda. |
 | **filière** | sustantivo femenino | /fi.ljɛʁ/ | fi-LIER | especialidad de estudios | Ruta de formación. | Quelle filière vas-tu choisir ? | ¿Qué especialidad vas a elegir? |
-| **finalement** | adverbio | /fi.nal.mɑ̃/ | fi-nal-MÃ | finalmente | Al final. | Finalement, tout s’est bien terminé. | Al final todo terminó bien. |
 | **flamme** | sustantivo femenino | /flam/ | FLAM | llama | Parte visible del fuego. | La flamme grandit. | La llama crece. |
 | **fleuve** | sustantivo masculino | /flœv/ | FLÖV | río que da al mar | Gran corriente de agua. | La Seine est un fleuve. | El Sena es un río. |
 | **flore** | sustantivo femenino | /flɔʁ/ | FLOR | flora | Conjunto de plantas. | La flore des Andes est variée. | La flora de los Andes es variada. |
-| **fontaine à eau** | sustantivo femenino | /fɔ̃.tɛn a o/ | fõ-ten a Ó | bebedero | Aparato que da agua para beber. | La fontaine à eau est au gymnase. | El bebedero está en el gimnasio. |
 | **formation** | sustantivo femenino | /fɔʁ.ma.sjɔ̃/ | for-ma-SIÕ | formación | Estudios para un oficio. | Cette formation dure deux ans. | Esta formación dura dos años. |
 | **forum** | sustantivo masculino | /fɔ.ʁɔm/ | fo-ROM | foro | Espacio para opinar. | J’ai écrit sur un forum. | Escribí en un foro. |
-| **four** | sustantivo masculino | /fuʁ/ | FUR | horno | Aparato para asar. | Préchauffe le four. | Precalienta el horno. |
-| **fragile** | adjetivo | /fʁa.ʒil/ | fra-ZHIL | frágil | Que se rompe fácilmente. | Attention, c’est fragile. | Cuidado, es frágil. |
 | **frais** | sustantivo masculino | /fʁɛ/ | FRE | gastos | Dinero que se gasta; en plural. | Les frais sont élevés. | Los gastos son altos. |
 | **franchement** | adverbio | /fʁɑ̃ʃ.mɑ̃/ | frãsh-MÃ | francamente | Con sinceridad. | Franchement, je n’approuve pas. | Francamente, no lo apruebo. |
 | **frisson** | sustantivo masculino | /fʁi.sɔ̃/ | fri-SÕ | escalofrío | Temblor breve. | Ce film donne des frissons. | Esta película da escalofríos. |
@@ -311,8 +285,6 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **gêne** | sustantivo femenino | /ʒɛn/ | ZHEN | incomodidad | Sensación de no estar a gusto. | Il parle sans gêne. | Él habla sin ningún pudor. |
 | **génération** | sustantivo femenino | /ʒe.ne.ʁa.sjɔ̃/ | zhe-ne-ra-SIÕ | generación | Personas de una misma época. | Chaque génération a ses goûts. | Cada generación tiene sus gustos. |
 | **geste** | sustantivo masculino | /ʒɛst/ | ZHEST | gesto; acción | Pequeña acción. | Chaque geste compte. | Cada gesto cuenta. |
-| **gilet** | sustantivo masculino | /ʒi.lɛ/ | zhi-LE | chaleco | Prenda sin mangas. | Mets ton gilet fluorescent. | Ponte tu chaleco reflectante. |
-| **glacier** | sustantivo masculino | /ɡla.sje/ | gla-SIÉ | glaciar | Gran masa de hielo. | Ce glacier recule. | Este glaciar retrocede. |
 | **glissant** | adjetivo | /ɡli.sɑ̃/ | gli-SÃ | resbaladizo | Donde es fácil resbalar. | Attention, le sol est glissant. | Cuidado, el suelo está resbaladizo. |
 | **gouvernement** | sustantivo masculino | /ɡu.vɛʁ.nə.mɑ̃/ | gu-ver-nö-MÃ | gobierno | Quienes dirigen un país. | Le gouvernement annonce une mesure. | El gobierno anuncia una medida. |
 | **grâce à** | preposición | /ɡʁɑs a/ | GRAS a | gracias a | Introduce una causa positiva. | Grâce à toi, j’ai compris. | Gracias a ti, entendí. |
@@ -342,7 +314,6 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **il vaut mieux** | expresión | /il vo mjø/ | il vo MIÖ | más vale | Aconseja lo preferible. | Il vaut mieux partir tôt. | Más vale salir temprano. |
 | **imaginaire** | adjetivo | /i.ma.ʒi.nɛʁ/ | i-ma-zhi-NER | imaginario | Que solo existe en la mente. | C’est un pays imaginaire. | Es un país imaginario. |
 | **immédiatement** | adverbio | /i.me.djat.mɑ̃/ | i-me-diat-MÃ | inmediatamente | Sin esperar. | Sortez immédiatement. | Salgan de inmediato. |
-| **imperméable** | sustantivo masculino | /ɛ̃.pɛʁ.me.abl/ | ẽ-per-me-ABL | impermeable | Abrigo contra la lluvia. | Prends ton imperméable. | Lleva tu impermeable. |
 | **impôt** | sustantivo masculino | /ɛ̃.po/ | ẽ-PÓ | impuesto | Dinero que se paga al Estado. | L’impôt finance les écoles. | El impuesto financia las escuelas. |
 | **impression** | sustantivo femenino | /ɛ̃.pʁɛ.sjɔ̃/ | ẽ-pre-SIÕ | impresión | Idea que deja algo. | J’ai l’impression que ça va marcher. | Tengo la impresión de que resultará. |
 | **imprévu** | sustantivo masculino | /ɛ̃.pʁe.vy/ | ẽ-pre-VÜ | imprevisto | Algo no esperado. | Nous avons eu un imprévu. | Tuvimos un imprevisto. |
@@ -352,8 +323,6 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **inégalité** | sustantivo femenino | /i.ne.ɡa.li.te/ | i-ne-ga-li-TÉ | desigualdad | Falta de igualdad. | Les inégalités restent fortes. | Las desigualdades siguen siendo fuertes. |
 | **inflammable** | adjetivo | /ɛ̃.fla.mabl/ | ẽ-fla-MABL | inflamable | Que arde fácilmente. | Ce liquide est inflammable. | Este líquido es inflamable. |
 | **informations** | sustantivo femenino | /ɛ̃.fɔʁ.ma.sjɔ̃/ | ẽ-for-ma-SIÕ | noticias; informaciones | Datos sobre la actualidad; en plural. | Les informations commencent à vingt heures. | Las noticias empiezan a las veinte. |
-| **ingrédient** | sustantivo masculino | /ɛ̃.ɡʁe.djɑ̃/ | ẽ-gre-DIÃ | ingrediente | Parte de una preparación. | Il manque un ingrédient. | Falta un ingrediente. |
-| **inscription** | sustantivo femenino | /ɛ̃.skʁip.sjɔ̃/ | ẽ-skrip-SIÕ | inscripción | Registro para participar. | L’inscription ferme vendredi. | La inscripción cierra el viernes. |
 | **insolite** | adjetivo | /ɛ̃.sɔ.lit/ | ẽ-so-LIT | insólito | Fuera de lo común. | J’ai lu une histoire insolite. | Leí una historia insólita. |
 | **insomnie** | sustantivo femenino | /ɛ̃.sɔm.ni/ | ẽ-som-NÍ | insomnio | Dificultad para dormir. | Il souffre d’insomnie. | Él sufre de insomnio. |
 | **intention** | sustantivo femenino | /ɛ̃.tɑ̃.sjɔ̃/ | ẽ-tã-SIÕ | intención | Lo que se quiere hacer. | Mon intention était bonne. | Mi intención era buena. |
@@ -362,7 +331,6 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **intimité** | sustantivo femenino | /ɛ̃.ti.mi.te/ | ẽ-ti-mi-TÉ | intimidad | Espacio privado de alguien. | Respectez mon intimité. | Respeten mi intimidad. |
 | **intrigue** | sustantivo femenino | /ɛ̃.tʁiɡ/ | ẽ-TRIG | trama | Conjunto de hechos de una historia. | L’intrigue est compliquée. | La trama es complicada. |
 | **introduction** | sustantivo femenino | /ɛ̃.tʁɔ.dyk.sjɔ̃/ | ẽ-tro-dük-SIÕ | introducción | Parte inicial de un texto. | L’introduction présente le sujet. | La introducción presenta el tema. |
-| **itinéraire** | sustantivo masculino | /i.ti.ne.ʁɛʁ/ | i-ti-ne-RER | itinerario | Ruta prevista. | Voici notre itinéraire. | Este es nuestro itinerario. |
 
 ### J
 
@@ -372,9 +340,7 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **je m’en veux** | expresión | /ʒə mɑ̃ vø/ | zhö mã VÖ | me culpo | Expresa arrepentimiento. | Je m’en veux d’avoir menti. | Me culpo por haber mentido. |
 | **je n’en reviens pas** | expresión | /ʒə nɑ̃ ʁə.vjɛ̃ pa/ | zhö nã rö-viẽ PA | no lo puedo creer | Expresa gran sorpresa. | Tu as gagné ? Je n’en reviens pas ! | ¿Ganaste? ¡No lo puedo creer! |
 | **Je n’ose pas** | expresión | /ʒə noz pa/ | zhö noz PA | no me atrevo | Expresa falta de valor. | Je n’ose pas poser la question. | No me atrevo a hacer la pregunta. |
-| **jeu vidéo** | sustantivo masculino | /ʒø vi.de.o/ | zhö vi-de-Ó | videojuego | Juego en pantalla. | Ce jeu vidéo est trop violent. | Este videojuego es demasiado violento. |
 | **journal télévisé** | sustantivo masculino | /ʒuʁ.nal te.le.vi.ze/ | zhur-nal te-le-vi-ZÉ | noticiario | Programa de noticias. | Je regarde le journal télévisé. | Veo el noticiario. |
-| **jumeau** | sustantivo masculino | /ʒy.mo/ | zhü-MÓ | gemelo; mellizo | Hermano nacido en el mismo parto. | Mon jumeau me ressemble peu. | Mi mellizo se me parece poco. |
 | **jury** | sustantivo masculino | /ʒy.ʁi/ | zhü-RI | jurado | Grupo que evalúa. | Le jury pose trois questions. | El jurado hace tres preguntas. |
 
 ### L
@@ -383,7 +349,6 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 |---|---|---|---|---|---|---|---|
 | **laboratoire** | sustantivo masculino | /la.bɔ.ʁa.twaʁ/ | la-bo-ra-TUAR | laboratorio | Sala para experimentos. | Au laboratoire, on porte des gants. | En el laboratorio se usan guantes. |
 | **laisse** | sustantivo femenino | /lɛs/ | LES | correa | Cinta para llevar al perro. | Tiens ton chien en laisse. | Lleva a tu perro con correa. |
-| **lampe de poche** | sustantivo femenino | /lɑ̃p də pɔʃ/ | lãp dö POSH | linterna | Luz portátil. | Garde une lampe de poche. | Guarda una linterna. |
 | **larme** | sustantivo femenino | /laʁm/ | LARM | lágrima | Gota que sale de los ojos. | Une larme coule sur sa joue. | Una lágrima corre por su mejilla. |
 | **lecteur** | sustantivo masculino | /lɛk.tœʁ/ | lek-TÖR | lector | Persona que lee. | Un lecteur écrit au journal. | Un lector escribe al diario. |
 | **librement** | adverbio | /li.bʁə.mɑ̃/ | li-brö-MÃ | libremente | Sin restricciones. | On peut entrer librement. | Se puede entrar libremente. |
@@ -494,14 +459,9 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **peu à peu** | expresión | /pø a pø/ | pö a PÖ | poco a poco | Gradualmente. | Peu à peu, le calme revient. | Poco a poco vuelve la calma. |
 | **phénomène** | sustantivo masculino | /fe.nɔ.mɛn/ | fe-no-MEN | fenómeno | Hecho que se observa. | C’est un phénomène rare. | Es un fenómeno poco común. |
 | **pièce de théâtre** | sustantivo femenino | /pjɛs də te.atʁ/ | pies dö te-ATR | obra de teatro | Texto para representar. | Nous jouons une pièce de théâtre. | Representamos una obra de teatro. |
-| **pierre** | sustantivo femenino | /pjɛʁ/ | PIER | piedra | Trozo de roca. | Une pierre bloque le sentier. | Una piedra bloquea el sendero. |
-| **pile** | sustantivo femenino | /pil/ | PIL | pila | Fuente pequeña de energía. | Les piles usées se rapportent au magasin. | Las pilas usadas se devuelven a la tienda. |
-| **pincée** | sustantivo femenino | /pɛ̃.se/ | pẽ-SÉ | pizca | Muy poca cantidad. | Ajoute une pincée de sel. | Agrega una pizca de sal. |
-| **piste cyclable** | sustantivo femenino | /pist si.klabl/ | pist si-KLABL | ciclovía | Vía para bicicletas. | La piste cyclable longe le fleuve. | La ciclovía bordea el río. |
 | **plafond** | sustantivo masculino | /pla.fɔ̃/ | pla-FÕ | techo interior | Parte de arriba de una sala. | Le plafond est fissuré. | El techo está agrietado. |
 | **planning** | sustantivo masculino | /pla.niŋ/ | pla-NING | planificación | Organización del tiempo. | Je fais un planning de révision. | Hago una planificación de repaso. |
 | **plaque** | sustantivo femenino | /plak/ | PLAK | placa de cocina; bandeja | Superficie para cocinar. | La plaque est encore chaude. | La placa todavía está caliente. |
-| **plastique** | sustantivo masculino | /plas.tik/ | plas-TIK | plástico | Material artificial. | Je réduis le plastique. | Reduzco el plástico. |
 | **plutôt** | adverbio | /ply.to/ | plü-TÓ | más bien | Matiza o prefiere. | C’est plutôt une bonne idée. | Es más bien una buena idea. |
 | **poil** | sustantivo masculino | /pwal/ | PUAL | pelo de animal | Cabello corto de animales. | Il y a des poils sur le canapé. | Hay pelos en el sofá. |
 | **point de rassemblement** | sustantivo masculino | /pwɛ̃ də ʁa.sɑ̃.blə.mɑ̃/ | puẽ dö ra-sã-blö-MÃ | punto de encuentro | Lugar seguro donde reunirse. | Rejoignez le point de rassemblement. | Vayan al punto de encuentro. |
@@ -569,7 +529,6 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **rédacteur** | sustantivo masculino | /ʁe.dak.tœʁ/ | re-dak-TÖR | redactor | Persona que escribe textos para un medio. | Le rédacteur corrige son article. | El redactor corrige su artículo. |
 | **réfléchi** | adjetivo | /ʁe.fle.ʃi/ | re-fle-SHÍ | reflexivo | Que piensa antes de actuar. | C’est une fille réfléchie. | Es una chica reflexiva. |
 | **refrain** | sustantivo masculino | /ʁə.fʁɛ̃/ | rö-FRẼ | estribillo | Parte que se repite. | Tout le monde chante le refrain. | Todos cantan el estribillo. |
-| **refuge** | sustantivo masculino | /ʁə.fyʒ/ | rö-FÜZH | refugio | Lugar que acoge a animales o personas. | Ce refuge cherche des bénévoles. | Este refugio busca voluntarios. |
 | **refuge de montagne** | sustantivo masculino | /ʁə.fyʒ də mɔ̃.taɲ/ | rö-füzh dö mõ-TAÑ | refugio de montaña | Albergue en altura. | Nous dormons au refuge de montagne. | Dormimos en el refugio de montaña. |
 | **règle du jeu** | sustantivo femenino | /ʁɛɡl dy ʒø/ | REGL dü ZHÖ | regla del juego | Norma para jugar. | Explique-moi la règle du jeu. | Explícame la regla del juego. |
 | **regret** | sustantivo masculino | /ʁə.ɡʁɛ/ | rö-GRE | pesar; arrepentimiento | Pena por algo hecho o no hecho. | Je pars sans aucun regret. | Me voy sin ningún arrepentimiento. |
@@ -597,8 +556,6 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 
 | Français | Clase | AFI | Cómo suena | En español | Significado | Ejemplo | Traducción |
 |---|---|---|---|---|---|---|---|
-| **sac de couchage** | sustantivo masculino | /sak də ku.ʃaʒ/ | sak dö ku-SHAZH | saco de dormir | Bolsa para dormir. | Apporte ton sac de couchage. | Trae tu saco de dormir. |
-| **sage** | adjetivo | /saʒ/ | SAZH | sensato; tranquilo | Que actúa con juicio. | C’est une décision sage. | Es una decisión sensata. |
 | **salaire** | sustantivo masculino | /sa.lɛʁ/ | sa-LER | sueldo | Pago por el trabajo. | Le salaire est correct. | El sueldo es aceptable. |
 | **sang** | sustantivo masculino | /sɑ̃/ | SÃ | sangre | Líquido que circula por el cuerpo. | Il donne son sang. | Él dona sangre. |
 | **sauf** | preposición | /sof/ | SOF | excepto | Señala una excepción. | Tout le monde vient, sauf Léa. | Vienen todos, excepto Léa. |
@@ -615,22 +572,17 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **semelle** | sustantivo femenino | /sə.mɛl/ | sö-MEL | suela | Parte de abajo del zapato. | La semelle glisse. | La suela resbala. |
 | **sensation** | sustantivo femenino | /sɑ̃.sa.sjɔ̃/ | sã-sa-SIÕ | sensación | Lo que se percibe o siente. | J’ai la sensation de rêver. | Tengo la sensación de soñar. |
 | **sensible** | adjetivo | /sɑ̃.sibl/ | sã-SIBL | sensible | Que siente con intensidad. | Cette élève est très sensible. | Esta alumna es muy sensible. |
-| **sentier** | sustantivo masculino | /sɑ̃.tje/ | sã-TIÉ | sendero | Camino estrecho. | Le sentier traverse le bois. | El sendero atraviesa el bosque. |
 | **si j’étais toi** | expresión | /si ʒe.tɛ twa/ | si zhe-te TUA | si yo fuera tú | Introduce un consejo. | Si j’étais toi, je lui écrirais. | Si yo fuera tú, le escribiría. |
 | **sincère** | adjetivo | /sɛ̃.sɛʁ/ | sẽ-SER | sincero | Que dice lo que siente. | Ses excuses sont sincères. | Sus disculpas son sinceras. |
 | **sinon** | conjunción | /si.nɔ̃/ | si-NÕ | si no | Indica la consecuencia contraria. | Dépêche-toi, sinon on rate le bus. | Apúrate, si no perdemos el bus. |
 | **slogan** | sustantivo masculino | /slɔ.ɡɑ̃/ | slo-GÃ | eslogan | Frase corta que se recuerda. | Notre slogan est simple. | Nuestro eslogan es sencillo. |
 | **soin** | sustantivo masculino | /swɛ̃/ | SUẼ | cuidado | Atención a la salud. | Ce chien reçoit des soins. | Este perro recibe cuidados. |
-| **solidaire** | adjetivo | /sɔ.li.dɛʁ/ | so-li-DER | solidario | Que apoya a otros. | C’est un voisin solidaire. | Es un vecino solidario. |
-| **solide** | adjetivo | /sɔ.lid/ | so-LID | firme; resistente | Que no se rompe fácilmente. | Ce pont est solide. | Este puente es firme. |
 | **solitude** | sustantivo femenino | /sɔ.li.tyd/ | so-li-TÜD | soledad | Estar o sentirse solo. | La solitude lui pèse. | La soledad le pesa. |
 | **sommet** | sustantivo masculino | /sɔ.mɛ/ | so-ME | cumbre | Punto más alto. | Nous avons atteint le sommet. | Alcanzamos la cumbre. |
-| **sondage** | sustantivo masculino | /sɔ̃.daʒ/ | sõ-DAZH | encuesta de opinión | Consulta a muchas personas. | Un sondage montre ce résultat. | Un sondeo muestra este resultado. |
 | **sortie de secours** | sustantivo femenino | /sɔʁ.ti də sə.kuʁ/ | sor-ti dö sö-KUR | salida de emergencia | Puerta para escapar. | La sortie de secours est au fond. | La salida de emergencia está al fondo. |
 | **souhait** | sustantivo masculino | /swɛ/ | SUE | deseo | Lo que se quiere que ocurra. | Mon souhait est de voyager. | Mi deseo es viajar. |
 | **soulagement** | sustantivo masculino | /su.laʒ.mɑ̃/ | su-lazh-MÃ | alivio | Desaparición de una preocupación. | Quel soulagement ! | ¡Qué alivio! |
 | **soupir** | sustantivo masculino | /su.piʁ/ | su-PIR | suspiro | Respiración honda. | Il pousse un soupir. | Da un suspiro. |
-| **sourire** | sustantivo masculino | /su.ʁiʁ/ | su-RIR | sonrisa | Gesto alegre de la boca. | Son sourire me rassure. | Su sonrisa me tranquiliza. |
 | **sous-titre** | sustantivo masculino | /su.titʁ/ | su-TITR | subtítulo | Texto bajo la imagen. | Je lis les sous-titres. | Leo los subtítulos. |
 | **soutien** | sustantivo masculino | /su.tjɛ̃/ | su-TIẼ | apoyo | Ayuda que se da. | Merci pour ton soutien. | Gracias por tu apoyo. |
 | **spectateur** | sustantivo masculino | /spɛk.ta.tœʁ/ | spek-ta-TÖR | espectador | Persona que mira un espectáculo. | Les spectateurs applaudissent. | Los espectadores aplauden. |
@@ -678,7 +630,6 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 
 | Français | Clase | AFI | Cómo suena | En español | Significado | Ejemplo | Traducción |
 |---|---|---|---|---|---|---|---|
-| **uniforme** | sustantivo masculino | /y.ni.fɔʁm/ | ü-ni-FORM | uniforme | Ropa igual para todos. | L’uniforme fait débat. | El uniforme genera debate. |
 | **université** | sustantivo femenino | /y.ni.vɛʁ.si.te/ | ü-ni-ver-si-TÉ | universidad | Centro de estudios superiores. | Ma sœur entre à l’université. | Mi hermana entra a la universidad. |
 | **urbain** | adjetivo | /yʁ.bɛ̃/ | ür-BẼ | urbano | De la ciudad. | Le bruit urbain me fatigue. | El ruido urbano me cansa. |
 | **urgent** | adjetivo | /yʁ.ʒɑ̃/ | ür-ZHÃ | urgente | Que no puede esperar. | C’est un appel urgent. | Es una llamada urgente. |
@@ -690,8 +641,6 @@ Este diccionario reúne **579 palabras** y **101 verbos** en francés para 2.º 
 | **vaccin** | sustantivo masculino | /vak.sɛ̃/ | vak-SẼ | vacuna | Sustancia que protege de una enfermedad. | Son vaccin est à jour. | Su vacuna está al día. |
 | **vacciné** | adjetivo | /vak.si.ne/ | vak-si-NÉ | vacunado | Que recibió vacuna. | Le chaton est vacciné. | El gatito está vacunado. |
 | **valeur** | sustantivo femenino | /va.lœʁ/ | va-LÖR | valor | Principio importante para alguien. | La solidarité est une valeur. | La solidaridad es un valor. |
-| **vers** | preposición | /vɛʁ/ | VER | hacia; a eso de | Indica dirección u hora aproximada. | Je rentre vers six heures. | Vuelvo a eso de las seis. |
-| **vétérinaire** | sustantivo masculino | /ve.te.ʁi.nɛʁ/ | ve-te-ri-NER | veterinario | Médico de animales; en femenino es une vétérinaire. | Le vétérinaire examine le chaton. | El veterinario examina al gatito. |
 | **vexé** | adjetivo | /vɛk.se/ | vek-SÉ | ofendido | Herido en su amor propio. | Elle est partie, un peu vexée. | Ella se fue un poco ofendida. |
 | **vie scolaire** | sustantivo femenino | /vi skɔ.lɛʁ/ | vi sko-LER | vida escolar | Todo lo que pasa en el liceo. | Il s’intéresse à la vie scolaire. | Se interesa por la vida escolar. |
 | **violence** | sustantivo femenino | /vjɔ.lɑ̃s/ | vio-LÃS | violencia | Uso de la fuerza para dañar. | La violence à l’écran me gêne. | La violencia en pantalla me molesta. |
@@ -759,7 +708,6 @@ Cada verbo se muestra en infinitivo y en pasado compuesto (con **il**, él). Los
 | **mentir** | /mɑ̃.tiʁ/ | il a menti | mintió | mentir | miente | Decir algo falso a sabiendas. | Il ne ment jamais. | Él nunca miente. |
 | **négocier** | /ne.ɡɔ.sje/ | il a négocié | negoció | negociar | negocia | Tratar para llegar a acuerdo. | Nous négocions les horaires. | Negociamos los horarios. |
 | **nier** | /nje/ | il a nié | negó | negar | niega | Decir que no es cierto. | Elle nie les faits. | Ella niega los hechos. |
-| **nourrir** | /nu.ʁiʁ/ | il a nourri | alimentó | alimentar | alimenta | Dar de comer. | Il nourrit son chien le matin. | Alimenta a su perro por la mañana. |
 | **nuancer** | /nɥɑ̃.se/ | il a nuancé | matizó | matizar | matiza | Suavizar o precisar un juicio. | Il faut nuancer cette phrase. | Hay que matizar esta frase. |
 | **orienter** | /ɔ.ʁjɑ̃.te/ | il a orienté | orientó | orientar | orienta | Ayudar a elegir. | Elle oriente les élèves. | Ella orienta a los alumnos. |
 | **oser** | /o.ze/ | il a osé | se atrevió | atreverse | se atreve | Tener valor para algo. | Je n’ose pas lui parler. | No me atrevo a hablarle. |
@@ -787,50 +735,46 @@ Cada verbo se muestra en infinitivo y en pasado compuesto (con **il**, él). Los
 | **rougir** | /ʁu.ʒiʁ/ | il a rougi | se sonrojó | sonrojarse | se sonroja | Ponerse rojo de vergüenza. | Il rougit quand on le félicite. | Se sonroja cuando lo felicitan. |
 | **se concentrer** | /sə kɔ̃.sɑ̃.tʁe/ | il s’est concentré | se concentró | concentrarse | se concentra | Fijar la atención. | Je me concentre mieux le matin. | Me concentro mejor en la mañana. |
 | **se débrouiller** | /sə de.bʁu.je/ | il s’est débrouillé | se las arregló | arreglárselas | se las arregla | Resolver por sí mismo. | Il se débrouille bien en français. | Se desenvuelve bien en francés. |
-| **se déplacer** | /sə de.pla.se/ | il s’est déplacé | se desplazó | desplazarse | se desplaza | Ir de un lugar a otro. | Je me déplace à vélo. | Me desplazo en bicicleta. |
 | **se détendre** | /sə de.tɑ̃dʁ/ | il s’est détendu | se relajó | relajarse | se relaja | Quitarse la tensión. | Il se détend avec la musique. | Se relaja con la música. |
 | **se méfier** | /sə me.fje/ | il s’est méfié | desconfió | desconfiar | desconfía | No fiarse. | Méfie-toi du soleil. | Ten cuidado con el sol. |
 | **se plaindre** | /sə plɛ̃dʁ/ | il s’est plaint | se quejó | quejarse | se queja | Expresar disgusto. | Il se plaint du froid. | Él se queja del frío. |
-| **se tromper** | /sə tʁɔ̃.pe/ | il s’est trompé | se equivocó | equivocarse | se equivoca | Cometer un error. | Tu te trompes de jour. | Te equivocas de día. |
 | **soigner** | /swa.ɲe/ | il a soigné | cuidó | cuidar | cuida | Atender para sanar. | Le vétérinaire soigne le chiot. | El veterinario cuida al cachorro. |
 | **souligner** | /su.li.ɲe/ | il a souligné | subrayó | subrayar | subraya | Marcar o destacar. | Je souligne ce point. | Subrayo este punto. |
 | **soutenir** | /sut.niʁ/ | il a soutenu | apoyó | apoyar | apoya | Dar ayuda o respaldo. | Je te soutiens. | Te apoyo. |
 | **suffire** | /sy.fiʁ/ | il a suffi | bastó | bastar | basta | Ser bastante. | L’interdiction ne suffit pas. | La prohibición no basta. |
 | **suggérer** | /syɡ.ʒe.ʁe/ | il a suggéré | sugirió | sugerir | sugiere | Proponer una idea. | Il suggère de partir tôt. | Él sugiere salir temprano. |
-| **suivre** | /sɥivʁ/ | il a suivi | siguió | seguir | sigue | Ir tras algo o hacerle caso. | Je vais suivre ton conseil. | Voy a seguir tu consejo. |
 | **surmonter** | /syʁ.mɔ̃.te/ | il a surmonté | superó | superar | supera | Vencer una dificultad. | Elle a surmonté sa peur. | Ella superó su miedo. |
 | **s’approcher** | /sa.pʁɔ.ʃe/ | il s’est approché | se acercó | acercarse | se acerca | Ponerse más cerca. | Ne vous approchez pas du feu ! | ¡No se acerquen al fuego! |
 | **s’écrouler** | /se.kʁu.le/ | il s’est écroulé | se derrumbó | derrumbarse | se derrumba | Caer de golpe. | Le vieux mur s’est écroulé. | El viejo muro se derrumbó. |
 | **s’éloigner** | /se.lwa.ɲe/ | il s’est éloigné | se alejó | alejarse | se aleja | Ponerse más lejos. | Éloigne-toi de la vitre. | Aléjate del vidrio. |
 | **s’entendre** | /sɑ̃.tɑ̃dʁ/ | il s’est entendu | se llevó bien | llevarse bien | se lleva bien | Tener buena relación. | Je m’entends bien avec elle. | Me llevo bien con ella. |
 | **s’habituer** | /sa.bi.tɥe/ | il s’est habitué | se acostumbró | acostumbrarse | se acostumbra | Hacerse a algo. | Je m’habitue au nouveau lycée. | Me acostumbro al nuevo liceo. |
-| **s’inscrire** | /sɛ̃s.kʁiʁ/ | il s’est inscrit | se inscribió | inscribirse | se inscribe | Anotarse en algo. | Je m’inscris au stage. | Me inscribo en la práctica. |
 | **tenter** | /tɑ̃.te/ | il a tenté | intentó | intentar | intenta | Probar a hacer algo. | Il tente sa chance. | Él prueba suerte. |
 | **trembler** | /tʁɑ̃.ble/ | il a tremblé | tembló | temblar | tiembla | Moverse con sacudidas. | La maison a tremblé. | La casa tembló. |
 | **valoir** | /va.lwaʁ/ | il a valu | valió | valer | vale | Tener un valor. | Il vaut mieux prévenir. | Más vale prevenir. |
 
 ## Palabras por tema
 
-- **Actualidad** (20): abri, actualité, alarmant, alerte, bulletin météo, catastrophe, couverture, crue, inattendu, informations, insolite, journal télévisé, lampe de poche, phénomène, rassurant, raz-de-marée, rescapé, sauveteur, secousse, séisme.
-- **Carácter** (30): attentionné, autoritaire, bienveillant, compréhensif, désordonné, déterminé, distrait, engagé, exigeant, fiable, indépendant, maladroit, malin, méchant, méfiant, modeste, naïf, optimiste, ordonné, orgueilleux, pessimiste, ponctuel, rancunier, réfléchi, réservé, sage, sensible, sincère, spontané, susceptible.
+- **Actualidad** (18): abri, actualité, alarmant, alerte, bulletin météo, catastrophe, crue, inattendu, informations, insolite, journal télévisé, phénomène, rassurant, raz-de-marée, rescapé, sauveteur, secousse, séisme.
+- **Carácter** (28): attentionné, autoritaire, bienveillant, compréhensif, désordonné, déterminé, engagé, exigeant, fiable, indépendant, maladroit, malin, méchant, méfiant, modeste, naïf, optimiste, ordonné, orgueilleux, pessimiste, ponctuel, rancunier, réfléchi, réservé, sensible, sincère, spontané, susceptible.
 - **Cine y teatro** (23): auteur, bande originale, captivant, chef-opérateur, cinéaste, court métrage, critique, décevant, décor, émouvant, extrait, imaginaire, intrigue, pièce de théâtre, projection, réalisme, réaliste, scénario, séance de cinéma, sous-titre, spectateur, violence, violent.
-- **Ciudad** (25): abonnement, animé, banc, bruyant, chaussée, circulation, espace vert, gratuité, heure de pointe, logement, maire, municipalité, nuisance, paisible, passant, pétition, piste cyclable, quartier piéton, réverbère, riverain, rural, station, transport en commun, travaux, urbain.
-- **Cocina** (7): casserole, cuisson, four, ingrédient, mode de cuisson, pincée, plaque.
-- **Conectores** (39): à cause de, à condition que, afin de, au lieu de, autrement, bien que, bref, comme, c’est pourquoi, dès que, d’ailleurs, d’autre part, d’une part, également, en effet, en raison de, en revanche, entièrement, envers, franchement, grâce à, heureusement, malgré, malheureusement, même si, néanmoins, notamment, par conséquent, parmi, plutôt, pour que, puisque, quant à, quoique, sauf, sinon, surtout, tandis que, vraiment.
+- **Ciudad** (22): abonnement, animé, chaussée, circulation, espace vert, gratuité, heure de pointe, logement, maire, municipalité, nuisance, paisible, passant, pétition, quartier piéton, réverbère, riverain, rural, station, transport en commun, travaux, urbain.
+- **Cocina** (3): cuisson, mode de cuisson, plaque.
+- **Conectores** (35): à cause de, à condition que, afin de, au lieu de, autrement, bien que, bref, dès que, d’ailleurs, également, en effet, en raison de, en revanche, entièrement, envers, franchement, grâce à, heureusement, malgré, malheureusement, même si, néanmoins, notamment, par conséquent, parmi, plutôt, pour que, puisque, quant à, quoique, sauf, sinon, surtout, tandis que, vraiment.
 - **Consejos** (7): à ta place, bon courage !, il vaudrait mieux, il vaut mieux, recommandation, si j’étais toi, suggestion.
-- **Disculpas y conflictos** (21): agacé, Ce n’est pas grave, compromis, conflit, faute, furieux, je m’en veux, Mais enfin !, maladresse, malentendu, navré, oubli, pardon, Quel dommage !, rancune, réconciliation, regret, reproche, tant mieux, tant pis, vexé.
-- **Emociones** (39): à l’aise, agacement, angoisse, anxieux, audace, bouleversé, cauchemar, chagrin, confiance en soi, courage, crainte, cri, déception, effrayé, enthousiasme, estime, étonnement, frisson, fureur, gêne, honteux, impression, jalousie, je n’en reviens pas, Je n’ose pas, larme, malaise, mépris, ne t’en fais pas, nostalgie, rassuré, sensation, solitude, soulagement, soupir, sourire, stupéfait, timidité, trac.
-- **Estudios y futuro** (37): ambition, apprentissage, baccalauréat, bourse, bulletin scolaire, chômage, collègue, compétence, concentration, conseiller, conseillère, débouché, délai, dissertation, durée, embauche, emploi, études, fiche de révision, filière, formation, inscription, internat, mémorisation, méthode, motivation, moyenne, objectif, orientation, patron, perspective, planning, salaire, souhait, synthèse, université, vocation.
-- **Liceo y participación** (24): association, campagne de sensibilisation, candidature, Compte sur moi !, concours, conseil de classe, délégué, élection, fontaine à eau, majorité, minorité, préau, proposition de loi, proviseur, punition, récompense, représentante, slogan, soutien, surveillant, tableau d’affichage, uniforme, vie scolaire, vote.
-- **Mascotas y adopción** (24): abandon, adoption, affectueux, chaton, chiot, croquettes, dressage, errant, gamelle, griffe, laisse, maître-chien, morsure, museau, niche, obéissant, patte, poil, puce, queue, refuge, vaccin, vacciné, vétérinaire.
-- **Medio ambiente** (36): ampoule, biodiversité, branche, carton, colline, compost, durable, écologie, écologique, emballage, falaise, faune, fleuve, flore, gaspillage, gaz à effet de serre, geste, glacier, graine, habitat, marée, menacé, nature, pierre, pile, plastique, pollué, racine, rare, réchauffement, récolte, ressource, robinet, rocher, sauvage, tri sélectif.
+- **Disculpas y conflictos** (20): agacé, compromis, conflit, faute, furieux, je m’en veux, Mais enfin !, maladresse, malentendu, navré, oubli, pardon, Quel dommage !, rancune, réconciliation, regret, reproche, tant mieux, tant pis, vexé.
+- **Emociones** (38): à l’aise, agacement, angoisse, anxieux, audace, bouleversé, cauchemar, chagrin, confiance en soi, courage, crainte, cri, déception, effrayé, enthousiasme, estime, étonnement, frisson, fureur, gêne, honteux, impression, jalousie, je n’en reviens pas, Je n’ose pas, larme, malaise, mépris, ne t’en fais pas, nostalgie, rassuré, sensation, solitude, soulagement, soupir, stupéfait, timidité, trac.
+- **Estudios y futuro** (35): ambition, apprentissage, baccalauréat, bourse, bulletin scolaire, chômage, collègue, compétence, concentration, conseiller, conseillère, débouché, délai, dissertation, durée, embauche, études, fiche de révision, filière, formation, internat, mémorisation, méthode, motivation, moyenne, objectif, orientation, patron, perspective, planning, salaire, souhait, synthèse, université, vocation.
+- **Liceo y participación** (22): association, campagne de sensibilisation, candidature, Compte sur moi !, concours, conseil de classe, délégué, élection, majorité, minorité, préau, proposition de loi, proviseur, punition, récompense, représentante, slogan, soutien, surveillant, tableau d’affichage, vie scolaire, vote.
+- **Mascotas y adopción** (22): abandon, adoption, affectueux, chaton, chiot, croquettes, dressage, errant, gamelle, griffe, laisse, maître-chien, morsure, museau, niche, obéissant, patte, poil, puce, queue, vaccin, vacciné.
+- **Medio ambiente** (29): biodiversité, branche, compost, durable, écologie, écologique, emballage, falaise, faune, fleuve, flore, gaspillage, gaz à effet de serre, geste, graine, habitat, marée, menacé, nature, pollué, racine, rare, réchauffement, récolte, ressource, robinet, rocher, sauvage, tri sélectif.
 - **Medios y oficios** (15): antenne, auditeur, carrière, chaîne, débutant, direct, expert, lecteur, parcours, présentateur, présentatrice, rédacteur, reporter, téléspectateur, tournage.
 - **Música** (8): album, disque, fan, mélodie, paroles, refrain, rythme, tournée.
-- **Opinión y debate** (62): absurde, accord, affirmation, bilan, cause, certitude, chiffre, cohérent, conclusion, conséquence, contradiction, contraire, contre, convaincu, courrier des lecteurs, crédible, désaccord, discours, discutable, doute, effet, efficace, en ce qui me concerne, enjeu, essentiel, évident, excessif, exemple, exposé, façon, favorable, forum, intention, interlocuteur, introduction, jury, manière, modérateur, moyen, neutre, nuance, objection, opposé, partial, persuadé, pertinent, point de vue, polémique, position, pour ma part, preuve, priorité, raisonnable, raisonnement, réplique, résultat, secondaire, selon, sondage, sujet, thèse, vous avez tort.
-- **Prevención y seguridad** (39): alarme, allumette, avertissement, blouse, brûlure, couloir, défendu, doucement, évacuation, exercice d’évacuation, extincteur, flamme, fragile, glissant, immédiatement, indice, inflammable, laboratoire, librement, marche, mise en garde, mouillé, mur, plafond, point de rassemblement, précaution, prends garde, prise électrique, produit chimique, prudence, rampe, règle du jeu, risque, secouriste, solide, sortie de secours, toit, toxique, urgent.
-- **Relaciones** (17): adolescent, adulte, aîné, autonomie, aveu, cadet, complicité, confident, courrier du cœur, couvre-feu, entourage, génération, intimité, jumeau, proche, relation, rupture.
-- **Relato** (27): à partir de, actuellement, au moment où, auparavant, aussitôt, biographie, brusquement, ce jour-là, chronique, chronologie, circonstance, contretemps, dénouement, déroulement, désormais, excursion, finalement, imprévu, lors de, panne de courant, peu à peu, récemment, sentier, sommet, suite, témoignage, vers.
+- **Opinión y debate** (60): absurde, accord, affirmation, bilan, cause, certitude, chiffre, cohérent, conclusion, conséquence, contradiction, contraire, contre, convaincu, courrier des lecteurs, crédible, désaccord, discours, discutable, doute, effet, efficace, en ce qui me concerne, enjeu, essentiel, évident, excessif, exemple, façon, favorable, forum, intention, interlocuteur, introduction, jury, manière, modérateur, moyen, neutre, nuance, objection, opposé, partial, persuadé, pertinent, point de vue, polémique, position, pour ma part, preuve, priorité, raisonnable, raisonnement, réplique, résultat, secondaire, selon, sujet, thèse, vous avez tort.
+- **Prevención y seguridad** (35): alarme, allumette, avertissement, blouse, brûlure, défendu, évacuation, exercice d’évacuation, extincteur, flamme, glissant, immédiatement, indice, inflammable, laboratoire, librement, marche, mise en garde, mouillé, mur, plafond, point de rassemblement, précaution, prends garde, prise électrique, produit chimique, prudence, rampe, règle du jeu, risque, secouriste, sortie de secours, toit, toxique, urgent.
+- **Relaciones** (14): aîné, autonomie, aveu, cadet, complicité, confident, courrier du cœur, couvre-feu, entourage, génération, intimité, proche, relation, rupture.
+- **Relato** (23): à partir de, actuellement, au moment où, auparavant, aussitôt, biographie, brusquement, ce jour-là, chronique, chronologie, circonstance, contretemps, dénouement, déroulement, désormais, imprévu, lors de, panne de courant, peu à peu, récemment, sommet, suite, témoignage.
 - **Salud y hábitos** (27): addiction, alcool, bénéfique, bien-être, boisson énergisante, caféine, cerveau, cigarette, consommation, dépendance, drogue, équilibre, guérison, insomnie, muscle, nocif, paresse, peau, poumon, prévention, respiration, sang, sédentarité, soin, stress, sucrerie, tabac.
-- **Sociedad** (25): accès, bénévolat, chantier solidaire, devoir civique, diplomatie, discrimination, diversité, frais, gouvernement, guerre, handicap, impôt, inégalité, majeur, mesure, mineur, nouveau venu, paix, pauvreté, préjugé, richesse, solidaire, subvention, tolérance, valeur.
-- **Tecnología** (7): connexion, données personnelles, écran tactile, harcèlement, jeu vidéo, navigateur, pseudonyme.
-- **Viajes** (20): auberge, boussole, chef de gare, croisière, dépliant, détour, équipement, escale, expédition, exploit, gilet, hébergement, imperméable, itinéraire, refuge de montagne, sac de couchage, semelle, tour du monde, traversée, trousse de secours.
+- **Sociedad** (24): accès, bénévolat, chantier solidaire, devoir civique, diplomatie, discrimination, diversité, frais, gouvernement, guerre, handicap, impôt, inégalité, majeur, mesure, mineur, nouveau venu, paix, pauvreté, préjugé, richesse, subvention, tolérance, valeur.
+- **Tecnología** (6): connexion, données personnelles, écran tactile, harcèlement, navigateur, pseudonyme.
+- **Viajes** (14): auberge, chef de gare, croisière, détour, équipement, escale, expédition, exploit, hébergement, refuge de montagne, semelle, tour du monde, traversée, trousse de secours.

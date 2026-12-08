@@ -6,4 +6,4 @@ Cada idioma tiene su página de entrada y se recorre **una clase por vez**. Esto
 
 | Idioma | Niveles publicados | Clases publicadas | Clases planificadas |
 |---|---|---:|---:|
-| [Francés](idioma-frances.md) | 5.º básico, 6.º básico, 8.º básico, 2.º medio | 380 | 860 |
+| [Francés](idioma-frances.md) | 5.º básico, 6.º básico, 7.º básico, 8.º básico, 2.º medio | 500 | 860 |

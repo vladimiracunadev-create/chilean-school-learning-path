@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20140) · [Clase 2](#cl-20141) · [Clase 3](#cl-20142) · [Clase 4](#cl-20143) · [Clase 5](#cl-20144) · [Clase 6](#cl-20145) · [Clase 7](#cl-20146) · [Clase 8](#cl-20147)
+**Clases de este OA:** [Clase 1](#cl-20260) · [Clase 2](#cl-20261) · [Clase 3](#cl-20262) · [Clase 4](#cl-20263) · [Clase 5](#cl-20264) · [Clase 6](#cl-20265) · [Clase 7](#cl-20266) · [Clase 8](#cl-20267)
 
-### Clase 1 de 8: Escucho quién está de acuerdo {#cl-20140}
+### Clase 1 de 8: Escucho quién está de acuerdo {#cl-20260}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer afirmaciones, negaciones y acuerdos en un debate corto. Pertenece al módulo «Afirmar, negar y tener razón» de la unidad «Vivre ensemble», donde se aprende a afirmar y negar con matices, y decir si se está de acuerdo.
@@ -291,9 +291,9 @@ Respuesta: La segunda expresa un acuerdo mucho más fuerte.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-8b-oam-06.md#cl-20139) · [Clase siguiente →](#cl-20141)
+[← Última clase del OA anterior](idi-fra-8b-oam-06.md#cl-20259) · [Clase siguiente →](#cl-20261)
 
-### Clase 2 de 8: Escucho la diferencia entre jamais y plus {#cl-20141}
+### Clase 2 de 8: Escucho la diferencia entre jamais y plus {#cl-20261}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: discriminar el sentido de cada negación. Pertenece al módulo «Afirmar, negar y tener razón» de la unidad «Vivre ensemble», donde se aprende a afirmar y negar con matices, y decir si se está de acuerdo.
@@ -541,9 +541,9 @@ Respuesta: No toma café en ninguna ocasión.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20140) · [Clase siguiente →](#cl-20142)
+[← Clase anterior](#cl-20260) · [Clase siguiente →](#cl-20262)
 
-### Clase 3 de 8: Leo una encuesta sobre jóvenes y lectura {#cl-20142}
+### Clase 3 de 8: Leo una encuesta sobre jóvenes y lectura {#cl-20262}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: extraer resultados y comparar respuestas. Pertenece al módulo «Afirmar, negar y tener razón» de la unidad «Vivre ensemble», donde se aprende a afirmar y negar con matices, y decir si se está de acuerdo.
@@ -799,9 +799,9 @@ Respuesta: Nueve estudiantes.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20141) · [Clase siguiente →](#cl-20143)
+[← Clase anterior](#cl-20261) · [Clase siguiente →](#cl-20263)
 
-### Clase 4 de 8: Leo un foro con opiniones contrarias {#cl-20143}
+### Clase 4 de 8: Leo un foro con opiniones contrarias {#cl-20263}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar quién apoya y quién rechaza una idea. Pertenece al módulo «Afirmar, negar y tener razón» de la unidad «Vivre ensemble», donde se aprende a afirmar y negar con matices, y decir si se está de acuerdo.
@@ -1045,9 +1045,9 @@ Respuesta: Sí, B va a ir.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20142) · [Clase siguiente →](#cl-20144)
+[← Clase anterior](#cl-20262) · [Clase siguiente →](#cl-20264)
 
-### Clase 5 de 8: Escribo lo contrario de cada frase {#cl-20144}
+### Clase 5 de 8: Escribo lo contrario de cada frase {#cl-20264}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: reformular afirmaciones con la negación adecuada. Pertenece al módulo «Afirmar, negar y tener razón» de la unidad «Vivre ensemble», donde se aprende a afirmar y negar con matices, y decir si se está de acuerdo.
@@ -1283,9 +1283,9 @@ Respuesta: Mina n’a pas de sœur.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20143) · [Clase siguiente →](#cl-20145)
+[← Clase anterior](#cl-20263) · [Clase siguiente →](#cl-20265)
 
-### Clase 6 de 8: Escribo mi respuesta en un foro {#cl-20145}
+### Clase 6 de 8: Escribo mi respuesta en un foro {#cl-20265}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar acuerdo o desacuerdo con una razón. Pertenece al módulo «Afirmar, negar y tener razón» de la unidad «Vivre ensemble», donde se aprende a afirmar y negar con matices, y decir si se está de acuerdo.
@@ -1527,9 +1527,9 @@ Respuesta: Je suis contre, parce qu’on est fatigué.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20144) · [Clase siguiente →](#cl-20146)
+[← Clase anterior](#cl-20264) · [Clase siguiente →](#cl-20266)
 
-### Clase 7 de 8: Contradigo con respeto {#cl-20146}
+### Clase 7 de 8: Contradigo con respeto {#cl-20266}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: reaccionar a una afirmación usando si, non y pas du tout. Pertenece al módulo «Afirmar, negar y tener razón» de la unidad «Vivre ensemble», donde se aprende a afirmar y negar con matices, y decir si se está de acuerdo.
@@ -1771,9 +1771,9 @@ Respuesta: Désolé, mais je ne crois pas : j’aime les maths.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20145) · [Clase siguiente →](#cl-20147)
+[← Clase anterior](#cl-20265) · [Clase siguiente →](#cl-20267)
 
-### Clase 8 de 8: Jugamos a verdadero o falso hablando {#cl-20147}
+### Clase 8 de 8: Jugamos a verdadero o falso hablando {#cl-20267}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: confirmar o corregir datos con frases completas. Pertenece al módulo «Afirmar, negar y tener razón» de la unidad «Vivre ensemble», donde se aprende a afirmar y negar con matices, y decir si se está de acuerdo.
@@ -2017,7 +2017,7 @@ Respuesta: Si ! Le lundi est un jour.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20146) · [Primera clase del OA siguiente →](idi-fra-8b-oam-08.md#cl-20148)
+[← Clase anterior](#cl-20266) · [Primera clase del OA siguiente →](idi-fra-8b-oam-08.md#cl-20268)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

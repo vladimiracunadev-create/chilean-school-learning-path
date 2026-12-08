@@ -12,10 +12,8 @@ NIVEL = "2-medio"
 IDIOMA = "fr"
 
 PALABRAS = """
-refuge|sustantivo masculino|/ʁə.fyʒ/|rö-FÜZH|refugio|Lugar que acoge a animales o personas.|Ce refuge cherche des bénévoles.|Este refugio busca voluntarios.|mascotas y adopción
 adoption|sustantivo femenino|/a.dɔp.sjɔ̃/|a-dop-SIÕ|adopción|Acto de acoger como propio.|L’adoption d’un chien demande du temps.|La adopción de un perro requiere tiempo.|mascotas y adopción
 abandon|sustantivo masculino|/a.bɑ̃.dɔ̃/|a-bã-DÕ|abandono|Dejar a alguien sin cuidado.|L’abandon des animaux augmente en été.|El abandono de animales aumenta en verano.|mascotas y adopción
-vétérinaire|sustantivo masculino|/ve.te.ʁi.nɛʁ/|ve-te-ri-NER|veterinario|Médico de animales; en femenino es une vétérinaire.|Le vétérinaire examine le chaton.|El veterinario examina al gatito.|mascotas y adopción
 chiot|sustantivo masculino|/ʃjo/|SHIÓ|cachorro de perro|Perro muy pequeño.|Ce chiot dort toute la journée.|Este cachorro duerme todo el día.|mascotas y adopción
 chaton|sustantivo masculino|/ʃa.tɔ̃/|sha-TÕ|gatito|Gato muy pequeño.|Le chaton joue avec une ficelle.|El gatito juega con un cordel.|mascotas y adopción
 laisse|sustantivo femenino|/lɛs/|LES|correa|Cinta para llevar al perro.|Tiens ton chien en laisse.|Lleva a tu perro con correa.|mascotas y adopción
@@ -69,7 +67,6 @@ agacé|adjetivo|/a.ɡa.se/|a-ga-SÉ|irritado|Algo molesto.|Il répond d’un ton
 navré|adjetivo|/na.vʁe/|na-VRÉ|muy apenado|Que lamenta sinceramente.|Je suis navré de vous déranger.|Siento mucho molestarlo.|disculpas y conflictos
 Quel dommage !|expresión|/kɛl dɔ.maʒ/|kel do-MAZH|¡qué lástima!|Expresa pesar.|Tu ne viens pas ? Quel dommage !|¿No vienes? ¡Qué lástima!|disculpas y conflictos
 Mais enfin !|expresión|/mɛ ɑ̃.fɛ̃/|me ã-FẼ|¡pero bueno!|Expresa enojo o impaciencia.|Mais enfin ! Écoute-moi.|¡Pero bueno! Escúchame.|disculpas y conflictos
-Ce n’est pas grave|expresión|/sə nɛ pa ɡʁav/|sö ne pa GRAV|no importa|Sirve para tranquilizar.|Ce n’est pas grave, on recommence.|No importa, empezamos de nuevo.|disculpas y conflictos
 je m’en veux|expresión|/ʒə mɑ̃ vø/|zhö mã VÖ|me culpo|Expresa arrepentimiento.|Je m’en veux d’avoir menti.|Me culpo por haber mentido.|disculpas y conflictos
 tant pis|expresión|/tɑ̃ pi/|tã PI|ni modo|Acepta algo que no resultó.|C’est fermé ? Tant pis.|¿Está cerrado? Ni modo.|disculpas y conflictos
 tant mieux|expresión|/tɑ̃ mjø/|tã MIÖ|mejor así|Alegría por una buena noticia.|Tu vas mieux ? Tant mieux !|¿Estás mejor? ¡Qué bueno!|disculpas y conflictos
@@ -81,7 +78,6 @@ orientation|sustantivo femenino|/ɔ.ʁjɑ̃.ta.sjɔ̃/|o-riã-ta-SIÕ|orientaci�
 conseillère|sustantivo femenino|/kɔ̃.se.jɛʁ/|kõ-se-IER|consejera|Mujer que orienta.|La conseillère m’écoute.|La consejera me escucha.|estudios y futuro
 filière|sustantivo femenino|/fi.ljɛʁ/|fi-LIER|especialidad de estudios|Ruta de formación.|Quelle filière vas-tu choisir ?|¿Qué especialidad vas a elegir?|estudios y futuro
 formation|sustantivo femenino|/fɔʁ.ma.sjɔ̃/|for-ma-SIÕ|formación|Estudios para un oficio.|Cette formation dure deux ans.|Esta formación dura dos años.|estudios y futuro
-inscription|sustantivo femenino|/ɛ̃.skʁip.sjɔ̃/|ẽ-skrip-SIÕ|inscripción|Registro para participar.|L’inscription ferme vendredi.|La inscripción cierra el viernes.|estudios y futuro
 bourse|sustantivo femenino|/buʁs/|BURS|beca|Dinero para estudiar.|Elle a obtenu une bourse.|Ella obtuvo una beca.|estudios y futuro
 internat|sustantivo masculino|/ɛ̃.tɛʁ.na/|ẽ-ter-NA|internado|Alojamiento en el liceo.|À l’internat, on dîne tôt.|En el internado se cena temprano.|estudios y futuro
 baccalauréat|sustantivo masculino|/ba.ka.lɔ.ʁe.a/|ba-ka-lo-re-A|bachillerato francés|Examen al final del liceo en Francia.|Il prépare le baccalauréat.|Él prepara el bachillerato.|estudios y futuro
@@ -99,7 +95,6 @@ fiche de révision|sustantivo femenino|/fiʃ də ʁe.vi.zjɔ̃/|FISH dö re-vi-Z
 vie scolaire|sustantivo femenino|/vi skɔ.lɛʁ/|vi sko-LER|vida escolar|Todo lo que pasa en el liceo.|Il s’intéresse à la vie scolaire.|Se interesa por la vida escolar.|liceo y participación
 délégué|sustantivo masculino|/de.le.ɡe/|de-le-GÉ|delegado|Alumno que representa al curso.|Le délégué parle au directeur.|El delegado habla con el director.|liceo y participación
 représentante|sustantivo femenino|/ʁə.pʁe.zɑ̃.tɑ̃t/|rö-pre-zã-TÃT|representante (mujer)|Quien habla en nombre de otros.|Notre représentante prend des notes.|Nuestra representante toma notas.|liceo y participación
-uniforme|sustantivo masculino|/y.ni.fɔʁm/|ü-ni-FORM|uniforme|Ropa igual para todos.|L’uniforme fait débat.|El uniforme genera debate.|liceo y participación
 conseil de classe|sustantivo masculino|/kɔ̃.sɛj də klas/|kõ-sei dö KLAS|consejo de profesores del curso|Reunión de profesores sobre un curso.|Le conseil de classe a lieu mardi.|El consejo de profesores del curso es el martes.|liceo y participación
 élection|sustantivo femenino|/e.lɛk.sjɔ̃/|e-lek-SIÕ|elección|Votación para elegir.|L’élection des délégués commence.|Empieza la elección de delegados.|liceo y participación
 candidature|sustantivo femenino|/kɑ̃.di.da.tyʁ/|kã-di-da-TÜR|candidatura|Presentación como candidato.|J’ai posé ma candidature.|Presenté mi candidatura.|liceo y participación
@@ -126,7 +121,6 @@ polémique|sustantivo femenino|/pɔ.le.mik/|po-le-MIK|polémica|Discusión públ
 interlocuteur|sustantivo masculino|/ɛ̃.tɛʁ.lɔ.ky.tœʁ/|ẽ-ter-lo-kü-TÖR|interlocutor|Persona con quien se habla.|Écoute ton interlocuteur.|Escucha a tu interlocutor.|opinión y debate
 modérateur|sustantivo masculino|/mɔ.de.ʁa.tœʁ/|mo-de-ra-TÖR|moderador|Quien dirige un debate.|Le modérateur donne la parole.|El moderador da la palabra.|opinión y debate
 jury|sustantivo masculino|/ʒy.ʁi/|zhü-RI|jurado|Grupo que evalúa.|Le jury pose trois questions.|El jurado hace tres preguntas.|opinión y debate
-exposé|sustantivo masculino|/ɛk.spo.ze/|ek-spo-ZÉ|exposición oral|Presentación sobre un tema.|Mon exposé dure cinq minutes.|Mi exposición dura cinco minutos.|opinión y debate
 forum|sustantivo masculino|/fɔ.ʁɔm/|fo-ROM|foro|Espacio para opinar.|J’ai écrit sur un forum.|Escribí en un foro.|opinión y debate
 courrier des lecteurs|sustantivo masculino|/ku.ʁje de lɛk.tœʁ/|ku-rié de lek-TÖR|cartas de lectores|Sección con mensajes del público.|Sa lettre paraît dans le courrier des lecteurs.|Su carta aparece en las cartas de lectores.|opinión y debate
 convaincu|adjetivo|/kɔ̃.vɛ̃.ky/|kõ-vẽ-KÜ|convencido|Seguro de una idea.|Je suis convaincu du contraire.|Estoy convencido de lo contrario.|opinión y debate
@@ -152,13 +146,11 @@ au lieu de|preposición|/o ljø də/|o LIÖ dö|en vez de|Indica sustitución.|A
 envers|preposición|/ɑ̃.vɛʁ/|ã-VER|hacia (una persona)|Indica trato hacia alguien.|Sois juste envers lui.|Sé justo con él.|conectores
 parmi|preposición|/paʁ.mi/|par-MI|entre (varios)|Dentro de un grupo.|Parmi ces films, choisis-en un.|Entre estas películas, elige una.|conectores
 puisque|conjunción|/pɥisk/|PÜÍSK|puesto que|Causa ya conocida.|Puisque tu insistes, j’accepte.|Puesto que insistes, acepto.|conectores
-comme|conjunción|/kɔm/|KOM|como; ya que|Al inicio de frase indica causa.|Comme il pleut, on reste.|Como llueve, nos quedamos.|conectores
 pour que|conjunción|/puʁ kə/|pur KÖ|para que|Indica finalidad; pide subjuntivo.|Je répète pour que tu comprennes.|Repito para que entiendas.|conectores
 bien que|conjunción|/bjɛ̃ kə/|biẽ KÖ|aunque|Concesión; pide subjuntivo.|Bien qu’il soit tard, il travaille.|Aunque es tarde, él trabaja.|conectores
 tandis que|conjunción|/tɑ̃.di kə/|tã-di KÖ|mientras que|Señala un contraste.|Il lit tandis que je cuisine.|Él lee mientras yo cocino.|conectores
 dès que|conjunción|/dɛ kə/|de KÖ|apenas|Indica algo inmediato.|Appelle dès que tu arrives.|Llama apenas llegues.|conectores
 sinon|conjunción|/si.nɔ̃/|si-NÕ|si no|Indica la consecuencia contraria.|Dépêche-toi, sinon on rate le bus.|Apúrate, si no perdemos el bus.|conectores
-c’est pourquoi|expresión|/sɛ puʁ.kwa/|se pur-KUA|por eso|Introduce una consecuencia.|Il fait froid, c’est pourquoi je rentre.|Hace frío, por eso entro.|conectores
 par conséquent|expresión|/paʁ kɔ̃.se.kɑ̃/|par kõ-se-KÃ|por consiguiente|Consecuencia formal.|Par conséquent, le match est annulé.|Por consiguiente, el partido se anula.|conectores
 néanmoins|adverbio|/ne.ɑ̃.mwɛ̃/|ne-ã-MUẼ|no obstante|Opone dos ideas.|C’est cher ; néanmoins, c’est utile.|Es caro; no obstante, es útil.|conectores
 en revanche|expresión|/ɑ̃ ʁə.vɑ̃ʃ/|ã rö-VÃSH|en cambio|Contrasta dos ideas.|Le train est lent ; en revanche, il est confortable.|El tren es lento; en cambio, es cómodo.|conectores
@@ -171,7 +163,6 @@ plutôt|adverbio|/ply.to/|plü-TÓ|más bien|Matiza o prefiere.|C’est plutôt 
 vraiment|adverbio|/vʁɛ.mɑ̃/|vre-MÃ|de verdad|Refuerza lo dicho.|Je regrette vraiment.|Lo lamento de verdad.|conectores
 entièrement|adverbio|/ɑ̃.tjɛʁ.mɑ̃/|ã-tier-MÃ|totalmente|Por completo.|Je suis entièrement d’accord.|Estoy totalmente de acuerdo.|conectores
 notamment|adverbio|/nɔ.ta.mɑ̃/|no-ta-MÃ|en particular|Destaca un ejemplo.|J’aime les sports, notamment le judo.|Me gustan los deportes, en particular el judo.|conectores
-finalement|adverbio|/fi.nal.mɑ̃/|fi-nal-MÃ|finalmente|Al final.|Finalement, tout s’est bien terminé.|Al final todo terminó bien.|relato
 auparavant|adverbio|/o.pa.ʁa.vɑ̃/|o-pa-ra-VÃ|antes; con anterioridad|En un momento previo.|Auparavant, il vivait à Lyon.|Antes él vivía en Lyon.|relato
 aussitôt|adverbio|/o.si.to/|o-si-TÓ|enseguida|Inmediatamente.|Il a aussitôt appelé les secours.|Enseguida llamó a emergencias.|relato
 désormais|adverbio|/de.zɔʁ.mɛ/|de-zor-ME|en adelante|Desde ahora.|Désormais, je ferai attention.|De ahora en adelante tendré cuidado.|relato
@@ -187,9 +178,7 @@ circonstance|sustantivo femenino|/siʁ.kɔ̃s.tɑ̃s/|sir-kõs-TÃS|circunstanci
 déroulement|sustantivo masculino|/de.ʁul.mɑ̃/|de-rul-MÃ|desarrollo|Manera en que ocurre algo.|Il raconte le déroulement de la fête.|Cuenta cómo se desarrolló la fiesta.|relato
 dénouement|sustantivo masculino|/de.nu.mɑ̃/|de-nu-MÃ|desenlace|Final de una historia.|Le dénouement surprend tout le monde.|El desenlace sorprende a todos.|relato
 panne de courant|sustantivo femenino|/pan də ku.ʁɑ̃/|PAN dö ku-RÃ|corte de luz|Falta de electricidad.|La panne de courant a duré une heure.|El corte de luz duró una hora.|relato
-excursion|sustantivo femenino|/ɛk.skyʁ.sjɔ̃/|ek-skür-SIÕ|excursión|Paseo organizado.|L’excursion part à sept heures.|La excursión sale a las siete.|relato
 sommet|sustantivo masculino|/sɔ.mɛ/|so-ME|cumbre|Punto más alto.|Nous avons atteint le sommet.|Alcanzamos la cumbre.|relato
-sentier|sustantivo masculino|/sɑ̃.tje/|sã-TIÉ|sendero|Camino estrecho.|Le sentier traverse le bois.|El sendero atraviesa el bosque.|relato
 mise en garde|sustantivo femenino|/miz ɑ̃ ɡaʁd/|miz ã GARD|advertencia|Aviso sobre un peligro.|Écoutez cette mise en garde.|Escuchen esta advertencia.|prevención y seguridad
 avertissement|sustantivo masculino|/a.vɛʁ.tis.mɑ̃/|a-ver-tis-MÃ|aviso; amonestación|Mensaje que previene.|L’avertissement est écrit en rouge.|El aviso está escrito en rojo.|prevención y seguridad
 prudence|sustantivo femenino|/pʁy.dɑ̃s/|prü-DÃS|prudencia|Cuidado para evitar riesgos.|Roulez avec prudence.|Conduzcan con prudencia.|prevención y seguridad
@@ -213,12 +202,8 @@ prends garde|expresión|/pʁɑ̃ ɡaʁd/|prã GARD|ten cuidado|Advertencia.|Pren
 règle du jeu|sustantivo femenino|/ʁɛɡl dy ʒø/|REGL dü ZHÖ|regla del juego|Norma para jugar.|Explique-moi la règle du jeu.|Explícame la regla del juego.|prevención y seguridad
 indice|sustantivo masculino|/ɛ̃.dis/|ẽ-DIS|pista|Señal que ayuda a descubrir.|Le premier indice est sous le banc.|La primera pista está bajo el banco.|prevención y seguridad
 mode de cuisson|sustantivo masculino|/mɔd də kɥi.sɔ̃/|mod dö küi-SÕ|forma de cocción|Manera de cocinar.|Choisis le mode de cuisson.|Elige la forma de cocción.|cocina
-casserole|sustantivo femenino|/kas.ʁɔl/|kas-ROL|olla con mango|Recipiente para cocinar.|Verse l’eau dans la casserole.|Echa el agua en la olla.|cocina
-four|sustantivo masculino|/fuʁ/|FUR|horno|Aparato para asar.|Préchauffe le four.|Precalienta el horno.|cocina
 plaque|sustantivo femenino|/plak/|PLAK|placa de cocina; bandeja|Superficie para cocinar.|La plaque est encore chaude.|La placa todavía está caliente.|cocina
-pincée|sustantivo femenino|/pɛ̃.se/|pẽ-SÉ|pizca|Muy poca cantidad.|Ajoute une pincée de sel.|Agrega una pizca de sal.|cocina
 cuisson|sustantivo femenino|/kɥi.sɔ̃/|küi-SÕ|cocción|Acción de cocinar.|La cuisson dure vingt minutes.|La cocción dura veinte minutos.|cocina
-ingrédient|sustantivo masculino|/ɛ̃.ɡʁe.djɑ̃/|ẽ-gre-DIÃ|ingrediente|Parte de una preparación.|Il manque un ingrédient.|Falta un ingrediente.|cocina
 crainte|sustantivo femenino|/kʁɛ̃t/|KRẼT|temor|Miedo ante algo posible.|J’ai une crainte pour l’examen.|Tengo un temor por el examen.|emociones
 trac|sustantivo masculino|/tʁak/|TRAK|nervios antes de actuar|Miedo escénico.|J’ai le trac avant de chanter.|Me pongo nervioso antes de cantar.|emociones
 timidité|sustantivo femenino|/ti.mi.di.te/|ti-mi-di-TÉ|timidez|Dificultad para mostrarse.|Il a vaincu sa timidité.|Él venció su timidez.|emociones
@@ -249,8 +234,6 @@ relation|sustantivo femenino|/ʁə.la.sjɔ̃/|rö-la-SIÕ|relación|Vínculo ent
 complicité|sustantivo femenino|/kɔ̃.pli.si.te/|kõ-pli-si-TÉ|complicidad|Entendimiento profundo.|Il y a une complicité entre eux.|Hay complicidad entre ellos.|relaciones
 intimité|sustantivo femenino|/ɛ̃.ti.mi.te/|ẽ-ti-mi-TÉ|intimidad|Espacio privado de alguien.|Respectez mon intimité.|Respeten mi intimidad.|relaciones
 autonomie|sustantivo femenino|/o.tɔ.nɔ.mi/|o-to-no-MÍ|autonomía|Capacidad de decidir solo.|Les ados veulent plus d’autonomie.|Los adolescentes quieren más autonomía.|relaciones
-adolescent|sustantivo masculino|/a.dɔ.lɛ.sɑ̃/|a-do-le-SÃ|adolescente|Persona entre la niñez y la adultez.|Un adolescent a besoin de sommeil.|Un adolescente necesita dormir.|relaciones
-adulte|sustantivo masculino|/a.dylt/|a-DÜLT|adulto|Persona mayor de edad.|Parle à un adulte de confiance.|Habla con un adulto de confianza.|relaciones
 génération|sustantivo femenino|/ʒe.ne.ʁa.sjɔ̃/|zhe-ne-ra-SIÕ|generación|Personas de una misma época.|Chaque génération a ses goûts.|Cada generación tiene sus gustos.|relaciones
 entourage|sustantivo masculino|/ɑ̃.tu.ʁaʒ/|ã-tu-RAZH|entorno cercano|Personas que rodean a alguien.|Son entourage l’encourage.|Su entorno lo anima.|relaciones
 couvre-feu|sustantivo masculino|/ku.vʁə.fø/|ku-vrö-FÖ|hora límite de llegada|Hora desde la que no se puede salir.|Mes parents fixent un couvre-feu.|Mis padres fijan una hora de llegada.|relaciones
@@ -267,8 +250,6 @@ crue|sustantivo femenino|/kʁy/|KRÜ|crecida|Aumento del agua de un río.|La cru
 rescapé|sustantivo masculino|/ʁɛs.ka.pe/|res-ka-PÉ|sobreviviente|Persona que se salva.|Les rescapés reçoivent des couvertures.|Los sobrevivientes reciben frazadas.|actualidad
 sauveteur|sustantivo masculino|/sov.tœʁ/|sov-TÖR|rescatista|Persona que salva a otros.|Les sauveteurs arrivent vite.|Los rescatistas llegan rápido.|actualidad
 abri|sustantivo masculino|/a.bʁi/|a-BRI|resguardo|Lugar protegido.|Mettez-vous à l’abri.|Pónganse a resguardo.|actualidad
-couverture|sustantivo femenino|/ku.vɛʁ.tyʁ/|ku-ver-TÜR|frazada|Tela que abriga.|Prends une couverture.|Toma una frazada.|actualidad
-lampe de poche|sustantivo femenino|/lɑ̃p də pɔʃ/|lãp dö POSH|linterna|Luz portátil.|Garde une lampe de poche.|Guarda una linterna.|actualidad
 phénomène|sustantivo masculino|/fe.nɔ.mɛn/|fe-no-MEN|fenómeno|Hecho que se observa.|C’est un phénomène rare.|Es un fenómeno poco común.|actualidad
 inattendu|adjetivo|/i.na.tɑ̃.dy/|i-na-tã-DÜ|inesperado|Que no se esperaba.|Sa visite est inattendue.|Su visita es inesperada.|actualidad
 insolite|adjetivo|/ɛ̃.sɔ.lit/|ẽ-so-LIT|insólito|Fuera de lo común.|J’ai lu une histoire insolite.|Leí una historia insólita.|actualidad
@@ -281,15 +262,12 @@ durable|adjetivo|/dy.ʁabl/|dü-RABL|sostenible|Que puede mantenerse en el tiemp
 geste|sustantivo masculino|/ʒɛst/|ZHEST|gesto; acción|Pequeña acción.|Chaque geste compte.|Cada gesto cuenta.|medio ambiente
 tri sélectif|sustantivo masculino|/tʁi se.lɛk.tif/|tri se-lek-TIF|recogida selectiva|Separación de la basura.|Le tri sélectif est facile.|Separar la basura es fácil.|medio ambiente
 emballage|sustantivo masculino|/ɑ̃.ba.laʒ/|ã-ba-LAZH|envase|Lo que envuelve un producto.|Cet emballage se recycle.|Este envase se recicla.|medio ambiente
-plastique|sustantivo masculino|/plas.tik/|plas-TIK|plástico|Material artificial.|Je réduis le plastique.|Reduzco el plástico.|medio ambiente
-carton|sustantivo masculino|/kaʁ.tɔ̃/|kar-TÕ|cartón|Papel grueso.|Plie le carton avant de le jeter.|Dobla el cartón antes de botarlo.|medio ambiente
 gaspillage|sustantivo masculino|/ɡas.pi.jaʒ/|gas-pi-IAZH|desperdicio|Uso inútil de recursos.|Évitons le gaspillage d’eau.|Evitemos el desperdicio de agua.|medio ambiente
 ressource|sustantivo femenino|/ʁə.suʁs/|rö-SURS|recurso|Bien que sirve para vivir.|L’eau est une ressource précieuse.|El agua es un recurso valioso.|medio ambiente
 réchauffement|sustantivo masculino|/ʁe.ʃof.mɑ̃/|re-shof-MÃ|calentamiento|Aumento de la temperatura.|Le réchauffement inquiète les experts.|El calentamiento inquieta a los expertos.|medio ambiente
 biodiversité|sustantivo femenino|/bjo.di.vɛʁ.si.te/|bio-di-ver-si-TÉ|biodiversidad|Variedad de seres vivos.|La forêt abrite une grande biodiversité.|El bosque alberga gran biodiversidad.|medio ambiente
 gaz à effet de serre|sustantivo masculino|/ɡaz a e.fɛ də sɛʁ/|gaz a e-fe dö SER|gas de efecto invernadero|Gas que retiene calor.|La voiture émet des gaz à effet de serre.|El auto emite gases de efecto invernadero.|medio ambiente
 transport en commun|sustantivo masculino|/tʁɑ̃s.pɔʁ ɑ̃ kɔ.mœ̃/|trãs-por ã ko-MÖ̃|transporte público|Transporte compartido.|Je prends les transports en commun.|Tomo el transporte público.|ciudad
-piste cyclable|sustantivo femenino|/pist si.klabl/|pist si-KLABL|ciclovía|Vía para bicicletas.|La piste cyclable longe le fleuve.|La ciclovía bordea el río.|ciudad
 circulation|sustantivo femenino|/siʁ.ky.la.sjɔ̃/|sir-kü-la-SIÕ|tráfico|Movimiento de vehículos.|La circulation est dense.|El tráfico es denso.|ciudad
 heure de pointe|sustantivo femenino|/œʁ də pwɛ̃t/|ör dö PUẼT|hora punta|Momento de más movimiento.|Évite l’heure de pointe.|Evita la hora punta.|ciudad
 station|sustantivo femenino|/sta.sjɔ̃/|sta-SIÕ|estación de metro|Parada del metro.|Descends à la prochaine station.|Baja en la próxima estación.|ciudad
@@ -315,7 +293,6 @@ stress|sustantivo masculino|/stʁɛs/|STRES|estrés|Tensión nerviosa.|Le stress
 insomnie|sustantivo femenino|/ɛ̃.sɔm.ni/|ẽ-som-NÍ|insomnio|Dificultad para dormir.|Il souffre d’insomnie.|Él sufre de insomnio.|salud y hábitos
 sédentarité|sustantivo femenino|/se.dɑ̃.ta.ʁi.te/|se-dã-ta-ri-TÉ|sedentarismo|Vida con poco movimiento.|La sédentarité fatigue le corps.|El sedentarismo cansa el cuerpo.|salud y hábitos
 écran tactile|sustantivo masculino|/e.kʁɑ̃ tak.til/|e-krã tak-TIL|pantalla táctil|Pantalla que se toca.|L’écran tactile est rayé.|La pantalla táctil está rayada.|tecnología
-jeu vidéo|sustantivo masculino|/ʒø vi.de.o/|zhö vi-de-Ó|videojuego|Juego en pantalla.|Ce jeu vidéo est trop violent.|Este videojuego es demasiado violento.|tecnología
 données personnelles|sustantivo femenino|/dɔ.ne pɛʁ.sɔ.nɛl/|do-né per-so-NEL|datos personales|Información privada.|Protège tes données personnelles.|Protege tus datos personales.|tecnología
 harcèlement|sustantivo masculino|/aʁ.sɛl.mɑ̃/|ar-sel-MÃ|acoso|Maltrato repetido.|Le harcèlement doit être signalé.|El acoso debe denunciarse.|tecnología
 pseudonyme|sustantivo masculino|/psø.dɔ.nim/|psö-do-NIM|seudónimo|Nombre falso.|Il écrit sous un pseudonyme.|Escribe con seudónimo.|tecnología
@@ -357,7 +334,6 @@ cause|sustantivo femenino|/koz/|KOZ|causa|Lo que produce algo.|Quelle est la cau
 conséquence|sustantivo femenino|/kɔ̃.se.kɑ̃s/|kõ-se-KÃS|consecuencia|Lo que resulta de algo.|Chaque choix a des conséquences.|Cada elección tiene consecuencias.|opinión y debate
 effet|sustantivo masculino|/e.fɛ/|e-FE|efecto|Resultado de una causa.|L’effet est immédiat.|El efecto es inmediato.|opinión y debate
 chiffre|sustantivo masculino|/ʃifʁ/|SHIFR|cifra|Número que informa.|Ce chiffre est surprenant.|Esta cifra sorprende.|opinión y debate
-sondage|sustantivo masculino|/sɔ̃.daʒ/|sõ-DAZH|encuesta de opinión|Consulta a muchas personas.|Un sondage montre ce résultat.|Un sondeo muestra este resultado.|opinión y debate
 résultat|sustantivo masculino|/ʁe.zyl.ta/|re-zül-TA|resultado|Lo que se obtiene.|Le résultat est encourageant.|El resultado es alentador.|opinión y debate
 bilan|sustantivo masculino|/bi.lɑ̃/|bi-LÃ|balance|Resumen de lo positivo y negativo.|Faisons le bilan.|Hagamos el balance.|opinión y debate
 priorité|sustantivo femenino|/pʁi.jɔ.ʁi.te/|pri-io-ri-TÉ|prioridad|Lo que va primero.|La sécurité est une priorité.|La seguridad es una prioridad.|opinión y debate
@@ -369,15 +345,10 @@ diversité|sustantivo femenino|/di.vɛʁ.si.te/|di-ver-si-TÉ|diversidad|Varieda
 devoir civique|sustantivo masculino|/də.vwaʁ si.vik/|dö-vuar si-VIK|deber cívico|Obligación como ciudadano.|Voter est un devoir civique.|Votar es un deber cívico.|sociedad
 bénévolat|sustantivo masculino|/be.ne.vɔ.la/|be-ne-vo-LA|voluntariado|Trabajo sin pago para ayudar.|Je fais du bénévolat le samedi.|Hago voluntariado los sábados.|sociedad
 chantier solidaire|sustantivo masculino|/ʃɑ̃.tje sɔ.li.dɛʁ/|shã-tié so-li-DER|trabajo voluntario|Obra hecha para ayudar a otros.|Cet été, je rejoins un chantier solidaire.|Este verano me uno a un trabajo voluntario.|sociedad
-solidaire|adjetivo|/sɔ.li.dɛʁ/|so-li-DER|solidario|Que apoya a otros.|C’est un voisin solidaire.|Es un vecino solidario.|sociedad
 nouveau venu|sustantivo masculino|/nu.vo və.ny/|nu-vó vö-NÜ|recién llegado|Persona que acaba de llegar.|Aide le nouveau venu.|Ayuda al recién llegado.|sociedad
 diplomatie|sustantivo femenino|/di.plɔ.ma.si/|di-plo-ma-SÍ|diplomacia|Tacto para tratar con otros.|Réponds avec diplomatie.|Responde con diplomacia.|sociedad
 auberge|sustantivo femenino|/o.bɛʁʒ/|o-BERZH|albergue; posada|Lugar donde alojarse.|L’auberge est en pleine montagne.|El albergue está en plena montaña.|viajes
-dépliant|sustantivo masculino|/de.pli.jɑ̃/|de-pli-IÃ|folleto|Papel doblado con información.|Le dépliant indique les horaires.|El folleto indica los horarios.|viajes
-sac de couchage|sustantivo masculino|/sak də ku.ʃaʒ/|sak dö ku-SHAZH|saco de dormir|Bolsa para dormir.|Apporte ton sac de couchage.|Trae tu saco de dormir.|viajes
 trousse de secours|sustantivo femenino|/tʁus də sə.kuʁ/|trus dö sö-KUR|botiquín|Estuche de primeros auxilios.|La trousse de secours est dans le sac.|El botiquín está en el bolso.|viajes
-boussole|sustantivo femenino|/bu.sɔl/|bu-SOL|brújula|Instrumento que señala el norte.|La boussole montre le nord.|La brújula señala el norte.|viajes
-itinéraire|sustantivo masculino|/i.ti.ne.ʁɛʁ/|i-ti-ne-RER|itinerario|Ruta prevista.|Voici notre itinéraire.|Este es nuestro itinerario.|viajes
 escale|sustantivo femenino|/ɛs.kal/|es-KAL|escala|Parada durante un viaje.|Nous faisons escale à Madrid.|Hacemos escala en Madrid.|viajes
 hébergement|sustantivo masculino|/e.bɛʁ.ʒə.mɑ̃/|e-ber-zhö-MÃ|alojamiento|Lugar donde dormir.|L’hébergement est compris.|El alojamiento está incluido.|viajes
 croisière|sustantivo femenino|/kʁwa.zjɛʁ/|krua-ZIER|crucero|Viaje turístico en barco.|Ils font une croisière.|Hacen un crucero.|viajes
@@ -386,7 +357,6 @@ exploit|sustantivo masculino|/ɛk.splwa/|ek-SPLUA|hazaña|Acción extraordinaria
 expédition|sustantivo femenino|/ɛk.spe.di.sjɔ̃/|ek-spe-di-SIÕ|expedición|Viaje para explorar.|L’expédition dure un mois.|La expedición dura un mes.|viajes
 aîné|sustantivo masculino|/e.ne/|e-NÉ|hijo mayor|El primero en nacer.|L’aîné garde ses frères.|El mayor cuida a sus hermanos.|relaciones
 cadet|sustantivo masculino|/ka.dɛ/|ka-DE|hijo menor|El que nace después.|Le cadet est très bavard.|El menor es muy conversador.|relaciones
-jumeau|sustantivo masculino|/ʒy.mo/|zhü-MÓ|gemelo; mellizo|Hermano nacido en el mismo parto.|Mon jumeau me ressemble peu.|Mi mellizo se me parece poco.|relaciones
 proche|sustantivo masculino|/pʁɔʃ/|PROSH|ser cercano|Familiar o amigo íntimo.|Il prévient ses proches.|Avisa a sus seres cercanos.|relaciones
 confident|sustantivo masculino|/kɔ̃.fi.dɑ̃/|kõ-fi-DÃ|confidente|Persona a quien se cuentan secretos.|Mon cousin est mon confident.|Mi primo es mi confidente.|relaciones
 rupture|sustantivo femenino|/ʁyp.tyʁ/|rüp-TÜR|ruptura|Fin de una relación.|Après la rupture, elle a écrit.|Después de la ruptura, ella escribió.|relaciones
@@ -399,7 +369,6 @@ enthousiasme|sustantivo masculino|/ɑ̃.tu.zjasm/|ã-tu-ZIASM|entusiasmo|Alegrí
 déception|sustantivo femenino|/de.sɛp.sjɔ̃/|de-sep-SIÕ|decepción|Pena por algo que falla.|Quelle déception !|¡Qué decepción!|emociones
 nostalgie|sustantivo femenino|/nɔs.tal.ʒi/|nos-tal-ZHÍ|nostalgia|Pena al recordar.|J’ai la nostalgie du sud.|Tengo nostalgia del sur.|emociones
 larme|sustantivo femenino|/laʁm/|LARM|lágrima|Gota que sale de los ojos.|Une larme coule sur sa joue.|Una lágrima corre por su mejilla.|emociones
-sourire|sustantivo masculino|/su.ʁiʁ/|su-RIR|sonrisa|Gesto alegre de la boca.|Son sourire me rassure.|Su sonrisa me tranquiliza.|emociones
 cri|sustantivo masculino|/kʁi/|KRI|grito|Voz muy fuerte.|On entend un cri.|Se oye un grito.|emociones
 soupir|sustantivo masculino|/su.piʁ/|su-PIR|suspiro|Respiración honda.|Il pousse un soupir.|Da un suspiro.|emociones
 frisson|sustantivo masculino|/fʁi.sɔ̃/|fri-SÕ|escalofrío|Temblor breve.|Ce film donne des frissons.|Esta película da escalofríos.|emociones
@@ -409,10 +378,8 @@ pessimiste|adjetivo|/pe.si.mist/|pe-si-MIST|pesimista|Que espera lo malo.|Tu es 
 orgueilleux|adjetivo|/ɔʁ.ɡœ.jø/|or-gö-IÖ|orgulloso en exceso|Que se cree superior.|Il est trop orgueilleux pour s’excuser.|Es demasiado orgulloso para disculparse.|carácter
 modeste|adjetivo|/mɔ.dɛst/|mo-DEST|modesto|Que no presume.|Elle reste modeste.|Ella sigue siendo modesta.|carácter
 méchant|adjetivo|/me.ʃɑ̃/|me-SHÃ|malvado; malo|Que quiere dañar.|Ce commentaire est méchant.|Este comentario es cruel.|carácter
-sage|adjetivo|/saʒ/|SAZH|sensato; tranquilo|Que actúa con juicio.|C’est une décision sage.|Es una decisión sensata.|carácter
 naïf|adjetivo|/na.if/|na-ÍF|ingenuo|Que cree todo con facilidad.|Ne sois pas naïf.|No seas ingenuo.|carácter
 malin|adjetivo|/ma.lɛ̃/|ma-LẼ|astuto|Hábil para resolver.|Ce renard est malin.|Este zorro es astuto.|carácter
-distrait|adjetivo|/dis.tʁɛ/|dis-TRE|distraído|Que no pone atención.|Je suis distrait aujourd’hui.|Hoy estoy distraído.|carácter
 ordonné|adjetivo|/ɔʁ.dɔ.ne/|or-do-NÉ|ordenado|Que mantiene el orden.|Ma sœur est très ordonnée.|Mi hermana es muy ordenada.|carácter
 désordonné|adjetivo|/de.zɔʁ.dɔ.ne/|de-zor-do-NÉ|desordenado|Sin orden.|Son bureau est désordonné.|Su escritorio está desordenado.|carácter
 ponctuel|adjetivo|/pɔ̃k.tɥɛl/|põk-TÜEL|puntual|Que llega a la hora.|Il est toujours ponctuel.|Siempre es puntual.|carácter
@@ -442,7 +409,6 @@ intention|sustantivo femenino|/ɛ̃.tɑ̃.sjɔ̃/|ẽ-tã-SIÕ|intención|Lo que
 souhait|sustantivo masculino|/swɛ/|SUE|deseo|Lo que se quiere que ocurra.|Mon souhait est de voyager.|Mi deseo es viajar.|estudios y futuro
 ambition|sustantivo femenino|/ɑ̃.bi.sjɔ̃/|ã-bi-SIÕ|ambición|Meta alta.|Elle a de l’ambition.|Ella tiene ambición.|estudios y futuro
 perspective|sustantivo femenino|/pɛʁ.spɛk.tiv/|per-spek-TIV|perspectiva|Posibilidad futura.|Ce stage ouvre des perspectives.|Esta práctica abre perspectivas.|estudios y futuro
-emploi|sustantivo masculino|/ɑ̃.plwa/|ã-PLUA|empleo|Trabajo pagado.|Il cherche un emploi d’été.|Busca un empleo de verano.|estudios y futuro
 salaire|sustantivo masculino|/sa.lɛʁ/|sa-LER|sueldo|Pago por el trabajo.|Le salaire est correct.|El sueldo es aceptable.|estudios y futuro
 embauche|sustantivo femenino|/ɑ̃.boʃ/|ã-BOSH|contratación|Acto de contratar.|L’embauche commence en mars.|La contratación empieza en marzo.|estudios y futuro
 chômage|sustantivo masculino|/ʃo.maʒ/|sho-MAZH|desempleo|Falta de trabajo.|Le chômage des jeunes baisse.|El desempleo juvenil baja.|estudios y futuro
@@ -487,24 +453,18 @@ subvention|sustantivo femenino|/syb.vɑ̃.sjɔ̃/|süb-vã-SIÕ|subvención|Ayud
 habitat|sustantivo masculino|/a.bi.ta/|a-bi-TA|hábitat|Lugar donde vive una especie.|L’habitat de cet oiseau disparaît.|El hábitat de esta ave desaparece.|medio ambiente
 faune|sustantivo femenino|/fon/|FON|fauna|Conjunto de animales.|La faune est protégée.|La fauna está protegida.|medio ambiente
 flore|sustantivo femenino|/flɔʁ/|FLOR|flora|Conjunto de plantas.|La flore des Andes est variée.|La flora de los Andes es variada.|medio ambiente
-glacier|sustantivo masculino|/ɡla.sje/|gla-SIÉ|glaciar|Gran masa de hielo.|Ce glacier recule.|Este glaciar retrocede.|medio ambiente
 fleuve|sustantivo masculino|/flœv/|FLÖV|río que da al mar|Gran corriente de agua.|La Seine est un fleuve.|El Sena es un río.|medio ambiente
-colline|sustantivo femenino|/kɔ.lin/|ko-LIN|colina|Elevación suave.|La maison est sur une colline.|La casa está en una colina.|medio ambiente
 falaise|sustantivo femenino|/fa.lɛz/|fa-LEZ|acantilado|Pared de roca junto al mar.|Ne t’approche pas de la falaise.|No te acerques al acantilado.|medio ambiente
 marée|sustantivo femenino|/ma.ʁe/|ma-RÉ|marea|Subida y bajada del mar.|La marée monte vite.|La marea sube rápido.|medio ambiente
 rocher|sustantivo masculino|/ʁɔ.ʃe/|ro-SHÉ|roca|Gran piedra.|Il s’assoit sur un rocher.|Se sienta en una roca.|medio ambiente
-pierre|sustantivo femenino|/pjɛʁ/|PIER|piedra|Trozo de roca.|Une pierre bloque le sentier.|Una piedra bloquea el sendero.|medio ambiente
 branche|sustantivo femenino|/bʁɑ̃ʃ/|BRÃSH|rama|Parte de un árbol.|La branche est cassée.|La rama está rota.|medio ambiente
 racine|sustantivo femenino|/ʁa.sin/|ra-SIN|raíz|Parte de la planta bajo tierra.|La racine boit l’eau.|La raíz bebe el agua.|medio ambiente
 graine|sustantivo femenino|/ɡʁɛn/|GREN|semilla|De ella nace una planta.|Je plante une graine.|Planto una semilla.|medio ambiente
 récolte|sustantivo femenino|/ʁe.kɔlt/|re-KOLT|cosecha|Recogida de frutos.|La récolte est bonne.|La cosecha es buena.|medio ambiente
 compost|sustantivo masculino|/kɔ̃.pɔst/|kõ-POST|abono orgánico|Restos transformados en abono.|Les épluchures vont au compost.|Las cáscaras van al compost.|medio ambiente
-ampoule|sustantivo femenino|/ɑ̃.pul/|ã-PUL|ampolleta|Objeto que da luz.|Change l’ampoule.|Cambia la ampolleta.|medio ambiente
 robinet|sustantivo masculino|/ʁɔ.bi.nɛ/|ro-bi-NE|llave de agua|Pieza que deja salir el agua.|Ferme le robinet.|Cierra la llave.|medio ambiente
-pile|sustantivo femenino|/pil/|PIL|pila|Fuente pequeña de energía.|Les piles usées se rapportent au magasin.|Las pilas usadas se devuelven a la tienda.|medio ambiente
 marche|sustantivo femenino|/maʁʃ/|MARSH|escalón; caminata|Peldaño o acción de caminar.|Attention à la marche.|Cuidado con el escalón.|prevención y seguridad
 rampe|sustantivo femenino|/ʁɑ̃p/|RÃP|rampa; baranda|Apoyo para subir.|Tiens la rampe.|Sujétate de la baranda.|prevención y seguridad
-couloir|sustantivo masculino|/ku.lwaʁ/|ku-LUAR|pasillo|Paso entre salas.|Ne courez pas dans le couloir.|No corran en el pasillo.|prevención y seguridad
 plafond|sustantivo masculino|/pla.fɔ̃/|pla-FÕ|techo interior|Parte de arriba de una sala.|Le plafond est fissuré.|El techo está agrietado.|prevención y seguridad
 mur|sustantivo masculino|/myʁ/|MÜR|muro; pared|Pared de una construcción.|Éloigne-toi du mur.|Aléjate de la pared.|prevención y seguridad
 toit|sustantivo masculino|/twa/|TUA|tejado|Cubierta de una casa.|Le vent arrache le toit.|El viento arranca el tejado.|prevención y seguridad
@@ -513,11 +473,8 @@ allumette|sustantivo femenino|/a.ly.mɛt/|a-lü-MET|fósforo|Palito para encende
 flamme|sustantivo femenino|/flam/|FLAM|llama|Parte visible del fuego.|La flamme grandit.|La llama crece.|prevención y seguridad
 secouriste|sustantivo masculino|/sə.ku.ʁist/|sö-ku-RIST|socorrista|Persona que da primeros auxilios.|Le secouriste soigne le blessé.|El socorrista atiende al herido.|prevención y seguridad
 mouillé|adjetivo|/mu.je/|mu-IÉ|mojado|Con agua.|Mes chaussures sont mouillées.|Mis zapatos están mojados.|prevención y seguridad
-solide|adjetivo|/sɔ.lid/|so-LID|firme; resistente|Que no se rompe fácilmente.|Ce pont est solide.|Este puente es firme.|prevención y seguridad
-fragile|adjetivo|/fʁa.ʒil/|fra-ZHIL|frágil|Que se rompe fácilmente.|Attention, c’est fragile.|Cuidado, es frágil.|prevención y seguridad
 urgent|adjetivo|/yʁ.ʒɑ̃/|ür-ZHÃ|urgente|Que no puede esperar.|C’est un appel urgent.|Es una llamada urgente.|prevención y seguridad
 librement|adverbio|/li.bʁə.mɑ̃/|li-brö-MÃ|libremente|Sin restricciones.|On peut entrer librement.|Se puede entrar libremente.|prevención y seguridad
-doucement|adverbio|/dus.mɑ̃/|dus-MÃ|despacio; suavemente|Con calma.|Avancez doucement.|Avancen despacio.|prevención y seguridad
 immédiatement|adverbio|/i.me.djat.mɑ̃/|i-me-diat-MÃ|inmediatamente|Sin esperar.|Sortez immédiatement.|Salgan de inmediato.|prevención y seguridad
 surtout|adverbio|/syʁ.tu/|sür-TU|sobre todo|Destaca lo principal.|Surtout, reste calme.|Sobre todo, mantén la calma.|conectores
 autrement|adverbio|/o.tʁə.mɑ̃/|o-trö-MÃ|de otro modo|De manera distinta.|Dis-le autrement.|Dilo de otro modo.|conectores
@@ -528,14 +485,11 @@ brusquement|adverbio|/bʁys.kə.mɑ̃/|brüs-kö-MÃ|bruscamente|De golpe.|La lu
 peu à peu|expresión|/pø a pø/|pö a PÖ|poco a poco|Gradualmente.|Peu à peu, le calme revient.|Poco a poco vuelve la calma.|relato
 à partir de|preposición|/a paʁ.tiʁ də/|a par-TIR dö|a partir de|Indica un punto de inicio.|À partir de lundi, je cours.|A partir del lunes salgo a correr.|relato
 lors de|preposición|/lɔʁ də/|LOR dö|durante; con ocasión de|Sitúa en un evento.|Lors de la fête, il a chanté.|Durante la fiesta él cantó.|relato
-vers|preposición|/vɛʁ/|VER|hacia; a eso de|Indica dirección u hora aproximada.|Je rentre vers six heures.|Vuelvo a eso de las seis.|relato
 quant à|preposición|/kɑ̃.t‿a/|kã-TA|en cuanto a|Introduce otro tema.|Quant à moi, je reste.|En cuanto a mí, me quedo.|conectores
 sauf|preposición|/sof/|SOF|excepto|Señala una excepción.|Tout le monde vient, sauf Léa.|Vienen todos, excepto Léa.|conectores
 quoique|conjunción|/kwak/|KUAK|si bien|Concesión; pide subjuntivo.|Quoique timide, il participe.|Si bien es tímido, participa.|conectores
 à condition que|expresión|/a kɔ̃.di.sjɔ̃ kə/|a kõ-di-siõ KÖ|a condición de que|Pone una condición; pide subjuntivo.|Tu peux sortir à condition que tu rentres tôt.|Puedes salir a condición de que vuelvas temprano.|conectores
 même si|expresión|/mɛm si/|mem SI|aunque; incluso si|Concesión.|Je viens même s’il pleut.|Voy aunque llueva.|conectores
-d’une part|expresión|/dyn paʁ/|dün PAR|por una parte|Abre el primer argumento.|D’une part, c’est gratuit.|Por una parte, es gratis.|conectores
-d’autre part|expresión|/dotʁ paʁ/|dotr PAR|por otra parte|Abre otro argumento.|D’autre part, c’est utile.|Por otra parte, es útil.|conectores
 bref|adverbio|/bʁɛf/|BREF|en resumen|Cierra resumiendo.|Bref, tout va bien.|En resumen, todo va bien.|conectores
 Je n’ose pas|expresión|/ʒə noz pa/|zhö noz PA|no me atrevo|Expresa falta de valor.|Je n’ose pas poser la question.|No me atrevo a hacer la pregunta.|emociones
 Compte sur moi !|expresión|/kɔ̃t syʁ mwa/|kõt sür MUA|¡cuenta conmigo!|Ofrece apoyo.|Un déménagement ? Compte sur moi !|¿Una mudanza? ¡Cuenta conmigo!|liceo y participación
@@ -553,8 +507,6 @@ traversée|sustantivo femenino|/tʁa.vɛʁ.se/|tra-ver-SÉ|travesía|Viaje de un
 détour|sustantivo masculino|/de.tuʁ/|de-TUR|desvío|Camino más largo.|Nous faisons un détour.|Damos un rodeo.|viajes
 refuge de montagne|sustantivo masculino|/ʁə.fyʒ də mɔ̃.taɲ/|rö-füzh dö mõ-TAÑ|refugio de montaña|Albergue en altura.|Nous dormons au refuge de montagne.|Dormimos en el refugio de montaña.|viajes
 équipement|sustantivo masculino|/e.kip.mɑ̃/|e-kip-MÃ|equipamiento|Cosas necesarias para algo.|Vérifie ton équipement.|Revisa tu equipo.|viajes
-gilet|sustantivo masculino|/ʒi.lɛ/|zhi-LE|chaleco|Prenda sin mangas.|Mets ton gilet fluorescent.|Ponte tu chaleco reflectante.|viajes
-imperméable|sustantivo masculino|/ɛ̃.pɛʁ.me.abl/|ẽ-per-me-ABL|impermeable|Abrigo contra la lluvia.|Prends ton imperméable.|Lleva tu impermeable.|viajes
 semelle|sustantivo femenino|/sə.mɛl/|sö-MEL|suela|Parte de abajo del zapato.|La semelle glisse.|La suela resbala.|viajes
 gamelle|sustantivo femenino|/ɡa.mɛl/|ga-MEL|plato de mascota o campaña|Recipiente para comer.|La gamelle du chien est vide.|El plato del perro está vacío.|mascotas y adopción
 griffe|sustantivo femenino|/ɡʁif/|GRIF|garra; uña|Uña de un animal.|Le chat sort ses griffes.|El gato saca las uñas.|mascotas y adopción
@@ -571,7 +523,6 @@ sauvage|adjetivo|/so.vaʒ/|so-VAZH|salvaje|Que vive libre.|Le puma est un animal
 rare|adjetivo|/ʁaʁ/|RAR|poco común|Que se ve poco.|C’est une plante rare.|Es una planta poco común.|medio ambiente
 menacé|adjetivo|/mə.na.se/|mö-na-SÉ|amenazado|En peligro.|Cette espèce est menacée.|Esta especie está amenazada.|medio ambiente
 pollué|adjetivo|/pɔ.lɥe/|po-LÜÉ|contaminado|Con sustancias dañinas.|La rivière est polluée.|El río está contaminado.|medio ambiente
-bruyant|adjetivo|/bʁɥi.jɑ̃/|brüi-IÃ|ruidoso|Que hace mucho ruido.|La rue est bruyante.|La calle es ruidosa.|ciudad
 paisible|adjetivo|/pɛ.zibl/|pe-ZIBL|apacible|Tranquilo.|Le village est paisible.|El pueblo es apacible.|ciudad
 animé|adjetivo|/a.ni.me/|a-ni-MÉ|animado|Con mucha actividad.|Le marché est animé.|El mercado está animado.|ciudad
 urbain|adjetivo|/yʁ.bɛ̃/|ür-BẼ|urbano|De la ciudad.|Le bruit urbain me fatigue.|El ruido urbano me cansa.|ciudad
@@ -580,9 +531,7 @@ gratuité|sustantivo femenino|/ɡʁa.tɥi.te/|gra-tüi-TÉ|gratuidad|Condición 
 passant|sustantivo masculino|/pa.sɑ̃/|pa-SÃ|transeúnte|Persona que pasa.|Un passant nous renseigne.|Un transeúnte nos informa.|ciudad
 chaussée|sustantivo femenino|/ʃo.se/|sho-SÉ|calzada|Parte de la calle para vehículos.|La chaussée est abîmée.|La calzada está dañada.|ciudad
 réverbère|sustantivo masculino|/ʁe.vɛʁ.bɛʁ/|re-ver-BER|farol|Luz de la calle.|Le réverbère ne marche plus.|El farol ya no funciona.|ciudad
-banc|sustantivo masculino|/bɑ̃/|BÃ|banco para sentarse|Asiento largo.|Elle lit sur un banc.|Ella lee en un banco.|ciudad
 quartier piéton|sustantivo masculino|/kaʁ.tje pje.tɔ̃/|kar-tié pie-TÕ|zona peatonal|Barrio sin autos.|Le quartier piéton est agréable.|La zona peatonal es agradable.|ciudad
-fontaine à eau|sustantivo femenino|/fɔ̃.tɛn a o/|fõ-ten a Ó|bebedero|Aparato que da agua para beber.|La fontaine à eau est au gymnase.|El bebedero está en el gimnasio.|liceo y participación
 préau|sustantivo masculino|/pʁe.o/|pre-Ó|patio techado|Parte cubierta del patio.|On attend sous le préau.|Esperamos bajo el patio techado.|liceo y participación
 proviseur|sustantivo masculino|/pʁɔ.vi.zœʁ/|pro-vi-ZÖR|director de liceo|Quien dirige un liceo en Francia.|Le proviseur reçoit les délégués.|El director recibe a los delegados.|liceo y participación
 surveillant|sustantivo masculino|/syʁ.vɛ.jɑ̃/|sür-ve-IÃ|inspector de patio|Adulto que cuida a los alumnos.|Le surveillant ouvre la porte.|El inspector abre la puerta.|liceo y participación
@@ -597,7 +546,6 @@ VERBOS = """
 adopter|/a.dɔp.te/|il a adopté|adoptó|adoptar|adopta|Acoger como propio.|Nous voulons adopter un chat.|Queremos adoptar un gato.
 abandonner|/a.bɑ̃.dɔ.ne/|il a abandonné|abandonó|abandonar|abandona|Dejar sin cuidado.|On n’abandonne pas un animal.|No se abandona a un animal.
 soigner|/swa.ɲe/|il a soigné|cuidó|cuidar|cuida|Atender para sanar.|Le vétérinaire soigne le chiot.|El veterinario cuida al cachorro.
-nourrir|/nu.ʁiʁ/|il a nourri|alimentó|alimentar|alimenta|Dar de comer.|Il nourrit son chien le matin.|Alimenta a su perro por la mañana.
 regretter|/ʁə.ɡʁɛ.te/|il a regretté|lamentó|lamentar|lamenta|Sentir pena por algo.|Je regrette d’avoir crié.|Lamento haber gritado.
 pardonner|/paʁ.dɔ.ne/|il a pardonné|perdonó|perdonar|perdona|Dejar de guardar rencor.|Elle m’a vite pardonné.|Ella me perdonó rápido.
 énerver|/e.nɛʁ.ve/|il a énervé|irritó|irritar|irrita|Causar enojo.|Ce bruit m’énerve.|Este ruido me irrita.
@@ -606,7 +554,6 @@ reprocher|/ʁə.pʁɔ.ʃe/|il a reproché|reprochó|reprochar|reprocha|Criticar 
 accuser|/a.ky.ze/|il a accusé|acusó|acusar|acusa|Señalar como culpable.|On l’accuse sans preuve.|Lo acusan sin pruebas.
 avouer|/a.vwe/|il a avoué|confesó|confesar|confiesa|Reconocer algo difícil.|J’avoue que j’ai oublié.|Confieso que lo olvidé.
 mentir|/mɑ̃.tiʁ/|il a menti|mintió|mentir|miente|Decir algo falso a sabiendas.|Il ne ment jamais.|Él nunca miente.
-se tromper|/sə tʁɔ̃.pe/|il s’est trompé|se equivocó|equivocarse|se equivoca|Cometer un error.|Tu te trompes de jour.|Te equivocas de día.
 hésiter|/e.zi.te/|il a hésité|titubeó|titubear|titubea|No decidirse.|N’hésite pas à m’appeler.|No dudes en llamarme.
 oser|/o.ze/|il a osé|se atrevió|atreverse|se atreve|Tener valor para algo.|Je n’ose pas lui parler.|No me atrevo a hablarle.
 rassurer|/ʁa.sy.ʁe/|il a rassuré|tranquilizó|tranquilizar|tranquiliza|Quitar el miedo.|Son message me rassure.|Su mensaje me tranquiliza.
@@ -641,10 +588,8 @@ glisser|/ɡli.se/|il a glissé|resbaló|resbalar|resbala|Deslizarse sin querer.|
 brûler|/bʁy.le/|il a brûlé|quemó|quemar|quema|Destruir o herir con fuego.|Le soleil brûle la peau.|El sol quema la piel.
 éviter|/e.vi.te/|il a évité|evitó|evitar|evita|Impedir o no hacer.|Évite de courir ici.|Evita correr aquí.
 interrompre|/ɛ̃.tɛ.ʁɔ̃pʁ/|il a interrompu|interrumpió|interrumpir|interrumpe|Cortar lo que alguien hace.|Ne m’interromps pas.|No me interrumpas.
-suivre|/sɥivʁ/|il a suivi|siguió|seguir|sigue|Ir tras algo o hacerle caso.|Je vais suivre ton conseil.|Voy a seguir tu consejo.
 guider|/ɡi.de/|il a guidé|guio|guiar|guía|Mostrar el camino.|Pourriez-vous me guider ?|¿Podría guiarme?
 orienter|/ɔ.ʁjɑ̃.te/|il a orienté|orientó|orientar|orienta|Ayudar a elegir.|Elle oriente les élèves.|Ella orienta a los alumnos.
-s’inscrire|/sɛ̃s.kʁiʁ/|il s’est inscrit|se inscribió|inscribirse|se inscribe|Anotarse en algo.|Je m’inscris au stage.|Me inscribo en la práctica.
 négocier|/ne.ɡɔ.sje/|il a négocié|negoció|negociar|negocia|Tratar para llegar a acuerdo.|Nous négocions les horaires.|Negociamos los horarios.
 insister|/ɛ̃.sis.te/|il a insisté|insistió|insistir|insiste|Repetir con firmeza.|Puisque tu insistes, je reste.|Ya que insistes, me quedo.
 promettre|/pʁɔ.mɛtʁ/|il a promis|prometió|prometer|promete|Comprometerse a algo.|Je te promets de venir.|Te prometo que iré.
@@ -685,7 +630,6 @@ consommer|/kɔ̃.sɔ.me/|il a consommé|consumió|consumir|consume|Usar o ingeri
 produire|/pʁɔ.dɥiʁ/|il a produit|produjo|producir|produce|Fabricar o causar.|Cette usine produit du papier.|Esta fábrica produce papel.
 construire|/kɔ̃s.tʁɥiʁ/|il a construit|construyó|construir|construye|Levantar o crear.|On construit une piste cyclable.|Construyen una ciclovía.
 détruire|/de.tʁɥiʁ/|il a détruit|destruyó|destruir|destruye|Deshacer por completo.|Le feu détruit la forêt.|El fuego destruye el bosque.
-se déplacer|/sə de.pla.se/|il s’est déplacé|se desplazó|desplazarse|se desplaza|Ir de un lugar a otro.|Je me déplace à vélo.|Me desplazo en bicicleta.
 emmener|/ɑ̃m.ne/|il a emmené|llevó (a alguien)|llevar a alguien|lleva|Ir con alguien a un lugar.|Il emmène son chien au parc.|Lleva a su perro al parque.
 découvrir|/de.ku.vʁiʁ/|il a découvert|descubrió|descubrir|descubre|Conocer algo nuevo.|J’ai découvert ce groupe hier.|Descubrí este grupo ayer.
 inventer|/ɛ̃.vɑ̃.te/|il a inventé|inventó|inventar|inventa|Crear algo nuevo.|Elle invente des histoires.|Ella inventa historias.

@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20220) · [Clase 2](#cl-20221) · [Clase 3](#cl-20222) · [Clase 4](#cl-20223) · [Clase 5](#cl-20224) · [Clase 6](#cl-20225) · [Clase 7](#cl-20226) · [Clase 8](#cl-20227)
+**Clases de este OA:** [Clase 1](#cl-20340) · [Clase 2](#cl-20341) · [Clase 3](#cl-20342) · [Clase 4](#cl-20343) · [Clase 5](#cl-20344) · [Clase 6](#cl-20345) · [Clase 7](#cl-20346) · [Clase 8](#cl-20347)
 
-### Clase 1 de 8: Escucho disculpas y reconozco el tono {#cl-20220}
+### Clase 1 de 8: Escucho disculpas y reconozco el tono {#cl-20340}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir pesar, disculpa y enojo en intercambios de medio minuto. Pertenece al módulo «Lamentar, disculparse y enojarse» de la unidad «Conseiller et raconter», donde se aprende a expresar pesar y arrepentimiento, pedir perdón y manifestar enojo sin romper la relación.
@@ -301,9 +301,9 @@ Respuesta: Enojo o fastidio.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-2m-oam-01.md#cl-20219) · [Clase siguiente →](#cl-20221)
+[← Última clase del OA anterior](idi-fra-2m-oam-01.md#cl-20339) · [Clase siguiente →](#cl-20341)
 
-### Clase 2 de 8: Leo reseñas de restaurantes inventados {#cl-20221}
+### Clase 2 de 8: Leo reseñas de restaurantes inventados {#cl-20341}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: clasificar comentarios positivos, negativos y de pesar. Pertenece al módulo «Lamentar, disculparse y enojarse» de la unidad «Conseiller et raconter», donde se aprende a expresar pesar y arrepentimiento, pedir perdón y manifestar enojo sin romper la relación.
@@ -558,9 +558,9 @@ Respuesta: De pesar.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20220) · [Clase siguiente →](#cl-20222)
+[← Clase anterior](#cl-20340) · [Clase siguiente →](#cl-20342)
 
-### Clase 3 de 8: Escribo un mensaje para pedir perdón {#cl-20222}
+### Clase 3 de 8: Escribo un mensaje para pedir perdón {#cl-20342}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar unas 60 palabras con motivo, disculpa y propuesta de reparación. Pertenece al módulo «Lamentar, disculparse y enojarse» de la unidad «Conseiller et raconter», donde se aprende a expresar pesar y arrepentimiento, pedir perdón y manifestar enojo sin romper la relación.
@@ -801,9 +801,9 @@ Respuesta: Je suis parti trop tard, c’est ma faute.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20221) · [Clase siguiente →](#cl-20223)
+[← Clase anterior](#cl-20341) · [Clase siguiente →](#cl-20343)
 
-### Clase 4 de 8: Reclamo en un restaurante y me responden {#cl-20223}
+### Clase 4 de 8: Reclamo en un restaurante y me responden {#cl-20343}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: actuar un juego de roles entre cliente molesto y encargado. Pertenece al módulo «Lamentar, disculparse y enojarse» de la unidad «Conseiller et raconter», donde se aprende a expresar pesar y arrepentimiento, pedir perdón y manifestar enojo sin romper la relación.
@@ -1050,9 +1050,9 @@ Respuesta: Je suis désolé, je vérifie tout de suite.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20222) · [Clase siguiente →](#cl-20224)
+[← Clase anterior](#cl-20342) · [Clase siguiente →](#cl-20344)
 
-### Clase 5 de 8: Leo mensajes de una amistad enojada {#cl-20224}
+### Clase 5 de 8: Leo mensajes de una amistad enojada {#cl-20344}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ordenar el conflicto e identificar la intención de cada mensaje. Pertenece al módulo «Lamentar, disculparse y enojarse» de la unidad «Conseiller et raconter», donde se aprende a expresar pesar y arrepentimiento, pedir perdón y manifestar enojo sin romper la relación.
@@ -1291,9 +1291,9 @@ Respuesta: Se justifica.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20223) · [Clase siguiente →](#cl-20225)
+[← Clase anterior](#cl-20343) · [Clase siguiente →](#cl-20345)
 
-### Clase 6 de 8: Escucho a alguien que lamenta un mal día {#cl-20225}
+### Clase 6 de 8: Escucho a alguien que lamenta un mal día {#cl-20345}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: ordenar los contratiempos y reconocer de qué se arrepiente. Pertenece al módulo «Lamentar, disculparse y enojarse» de la unidad «Conseiller et raconter», donde se aprende a expresar pesar y arrepentimiento, pedir perdón y manifestar enojo sin romper la relación.
@@ -1544,9 +1544,9 @@ Respuesta: No la tiene.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20224) · [Clase siguiente →](#cl-20226)
+[← Clase anterior](#cl-20344) · [Clase siguiente →](#cl-20346)
 
-### Clase 7 de 8: Expreso mi arrepentimiento por un olvido {#cl-20226}
+### Clase 7 de 8: Expreso mi arrepentimiento por un olvido {#cl-20346}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: explicar qué pasó y qué habría que haber hecho. Pertenece al módulo «Lamentar, disculparse y enojarse» de la unidad «Conseiller et raconter», donde se aprende a expresar pesar y arrepentimiento, pedir perdón y manifestar enojo sin romper la relación.
@@ -1791,9 +1791,9 @@ Respuesta: No se pone nada: «J’ai oublié ton cahier».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20225) · [Clase siguiente →](#cl-20227)
+[← Clase anterior](#cl-20345) · [Clase siguiente →](#cl-20347)
 
-### Clase 8 de 8: Calmo una discusión entre compañeros {#cl-20227}
+### Clase 8 de 8: Calmo una discusión entre compañeros {#cl-20347}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: reaccionar ante el enojo y proponer una salida. Pertenece al módulo «Lamentar, disculparse y enojarse» de la unidad «Conseiller et raconter», donde se aprende a expresar pesar y arrepentimiento, pedir perdón y manifestar enojo sin romper la relación.
@@ -2040,7 +2040,7 @@ Respuesta: Calme-toi, Léo. Je t’écoute.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20226) · [Primera clase del OA siguiente →](idi-fra-2m-oam-03.md#cl-20228)
+[← Clase anterior](#cl-20346) · [Primera clase del OA siguiente →](idi-fra-2m-oam-03.md#cl-20348)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

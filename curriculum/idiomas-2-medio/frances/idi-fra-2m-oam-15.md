@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20324) · [Clase 2](#cl-20325) · [Clase 3](#cl-20326) · [Clase 4](#cl-20327) · [Clase 5](#cl-20328) · [Clase 6](#cl-20329) · [Clase 7](#cl-20330) · [Clase 8](#cl-20331)
+**Clases de este OA:** [Clase 1](#cl-20444) · [Clase 2](#cl-20445) · [Clase 3](#cl-20446) · [Clase 4](#cl-20447) · [Clase 5](#cl-20448) · [Clase 6](#cl-20449) · [Clase 7](#cl-20450) · [Clase 8](#cl-20451)
 
-### Clase 1 de 8: Practico la lectura de puntos de vista {#cl-20324}
+### Clase 1 de 8: Practico la lectura de puntos de vista {#cl-20444}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: responder opción múltiple sobre intenciones y opiniones en unas 250 palabras. Pertenece al módulo «Defender mi postura y simular el DELF A2» de la unidad «Vers le DELF A2», donde se aprende a defender un punto de vista, reaccionar ante un interlocutor y enfrentar la simulación DELF 1 A2.
@@ -305,9 +305,9 @@ Respuesta: Se descarta, porque el autor no afirma eso.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-2m-oam-14.md#cl-20323) · [Clase siguiente →](#cl-20325)
+[← Última clase del OA anterior](idi-fra-2m-oam-14.md#cl-20443) · [Clase siguiente →](#cl-20445)
 
-### Clase 2 de 8: Escribo una carta de lector {#cl-20325}
+### Clase 2 de 8: Escribo una carta de lector {#cl-20445}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: tomar posición en unas 120 palabras a partir de un documento. Pertenece al módulo «Defender mi postura y simular el DELF A2» de la unidad «Vers le DELF A2», donde se aprende a defender un punto de vista, reaccionar ante un interlocutor y enfrentar la simulación DELF 1 A2.
@@ -556,9 +556,9 @@ Respuesta: Je comprends cette inquiétude. Cependant, un essai coûte peu.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20324) · [Clase siguiente →](#cl-20326)
+[← Clase anterior](#cl-20444) · [Clase siguiente →](#cl-20446)
 
-### Clase 3 de 8: Expongo ante un jurado sobre la amistad {#cl-20326}
+### Clase 3 de 8: Expongo ante un jurado sobre la amistad {#cl-20446}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preparar un esquema, exponer y responder preguntas. Pertenece al módulo «Defender mi postura y simular el DELF A2» de la unidad «Vers le DELF A2», donde se aprende a defender un punto de vista, reaccionar ante un interlocutor y enfrentar la simulación DELF 1 A2.
@@ -801,9 +801,9 @@ Respuesta: Un ami sincère dit ce qu’il pense, avec gentillesse.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20325) · [Clase siguiente →](#cl-20327)
+[← Clase anterior](#cl-20445) · [Clase siguiente →](#cl-20447)
 
-### Clase 4 de 8: Replico a quien me contradice {#cl-20327}
+### Clase 4 de 8: Replico a quien me contradice {#cl-20447}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: reconocer la idea ajena, refutarla y sostener la propia. Pertenece al módulo «Defender mi postura y simular el DELF A2» de la unidad «Vers le DELF A2», donde se aprende a defender un punto de vista, reaccionar ante un interlocutor y enfrentar la simulación DELF 1 A2.
@@ -1041,9 +1041,9 @@ Respuesta: C’est faux : regardez le calendrier.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20326) · [Clase siguiente →](#cl-20328)
+[← Clase anterior](#cl-20446) · [Clase siguiente →](#cl-20448)
 
-### Clase 5 de 8: Escucho un cara a cara entre dos estudiantes {#cl-20328}
+### Clase 5 de 8: Escucho un cara a cara entre dos estudiantes {#cl-20448}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar cómo cada uno rebate al otro. Pertenece al módulo «Defender mi postura y simular el DELF A2» de la unidad «Vers le DELF A2», donde se aprende a defender un punto de vista, reaccionar ante un interlocutor y enfrentar la simulación DELF 1 A2.
@@ -1282,9 +1282,9 @@ Respuesta: Pide precisión antes de contestar.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20327) · [Clase siguiente →](#cl-20329)
+[← Clase anterior](#cl-20447) · [Clase siguiente →](#cl-20449)
 
-### Clase 6 de 8: Escucho preguntas de un jurado {#cl-20329}
+### Clase 6 de 8: Escucho preguntas de un jurado {#cl-20449}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer qué se pide precisar antes de responder. Pertenece al módulo «Defender mi postura y simular el DELF A2» de la unidad «Vers le DELF A2», donde se aprende a defender un punto de vista, reaccionar ante un interlocutor y enfrentar la simulación DELF 1 A2.
@@ -1527,9 +1527,9 @@ Respuesta: Excusez-moi, pouvez-vous répéter la question ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20328) · [Clase siguiente →](#cl-20330)
+[← Clase anterior](#cl-20448) · [Clase siguiente →](#cl-20450)
 
-### Clase 7 de 8: Rindo la simulación de lectura A2 {#cl-20330}
+### Clase 7 de 8: Rindo la simulación de lectura A2 {#cl-20450}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: resolver sin ayuda un cuestionario sobre un tema polémico. Pertenece al módulo «Defender mi postura y simular el DELF A2» de la unidad «Vers le DELF A2», donde se aprende a defender un punto de vista, reaccionar ante un interlocutor y enfrentar la simulación DELF 1 A2.
@@ -1772,9 +1772,9 @@ Respuesta: Si no hay línea que la respalde, revisa la respuesta.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20329) · [Clase siguiente →](#cl-20331)
+[← Clase anterior](#cl-20449) · [Clase siguiente →](#cl-20451)
 
-### Clase 8 de 8: Rindo la simulación oral A2 {#cl-20331}
+### Clase 8 de 8: Rindo la simulación oral A2 {#cl-20451}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: exponer y defender si hoy es indispensable hablar varias lenguas. Pertenece al módulo «Defender mi postura y simular el DELF A2» de la unidad «Vers le DELF A2», donde se aprende a defender un punto de vista, reaccionar ante un interlocutor y enfrentar la simulación DELF 1 A2.
@@ -2015,7 +2015,7 @@ Respuesta: Une chose qui nous aide à faire quelque chose.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20330)
+[← Clase anterior](#cl-20450)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

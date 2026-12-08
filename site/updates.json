@@ -8,10 +8,21 @@
       "title": "Fase E (Idiomas): Francés, 2.º medio",
       "summary": [
         "**120 clases** de Francés de 2.º medio en 15 módulos, cada una con cuaderno del estudiante: dos unidades comunicativas y una de preparación inspirada en el DELF A2 (práctica propia, no es material oficial). Habilidad principal: lectora 30, auditiva 30, escrita 24, oral 36.",
-        "Diccionario de francés de 2.º medio: 579 palabras y 101 verbos.",
+        "Diccionario de francés de 2.º medio: 528 palabras y 96 verbos, sin repetir los de niveles anteriores.",
         "Cuadernos y diccionario releídos por lectores de IA distintos de sus autores.",
         "Fuente: Programas de Estudio de Francés del Mineduc (2002), cuya vigencia no se comprobó. Lecturas más breves que las de la prueba. Sin audio y sin revisión humana.",
-        "Avance de la fase de francés: 380 de 860 clases (44,2 %)."
+        "Avance de la fase de francés: 500 de 860 clases (58,1 %)."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Fase E (Idiomas): Francés, 7.º básico",
+      "summary": [
+        "**120 clases** de Francés de 7.º básico (3 unidades × 5 módulos × 8 lecciones), cada una con cuaderno del estudiante y recorridas una por vez. La habilidad principal sigue el reparto del programa: 30 comprensión auditiva, 24 lectora, 30 expresión oral y 36 escrita.",
+        "Diccionario de francés de 7.º básico: 396 palabras y 103 verbos, sin repetir los niveles anteriores.",
+        "Cada módulo y el diccionario pasaron por un lector de IA distinto del autor.",
+        "Avance de la fase de francés: 380 de 860 clases (44,2 %). Análisis del nivel en [docs/IDIOMAS_INVENTARIO.md](docs/IDIOMAS_INVENTARIO.md).",
+        "Límites: programa de 2002 con vigencia no comprobada; escrito y leído por IA, sin audio y sin revisión humana."
       ]
     },
     {
@@ -24,18 +35,6 @@
         "Idiomas: el recuadro «Ticket de salida» ya no repite la palabra «Ticket».",
         "Fuente: Programas de Estudio de Francés del Mineduc (2002), cuya vigencia no se comprobó. Los textos de lectura y escucha son más breves que los de la prueba salvo en parte de la simulación. Sin audio y sin revisión humana.",
         "Avance de la fase de francés: 260 de 860 clases (30,2 %)."
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Fase E (Idiomas): Francés, 6.º básico",
-      "summary": [
-        "**70 clases** de Francés de 6.º básico en 15 módulos, cada una con cuaderno del estudiante, con progresión respecto de 5.º (usted, tercera persona, cantidades, pasado con *être*, cuartos y precios, obligación y futuro cercano). Habilidad principal: auditiva 28, lectora 21, oral 11, escrita 10. Catálogo: 20.091 registros (15.935 clases y 4.156 integradas) y 4.335 objetivos; las cifras de los niveles comunes no cambian.",
-        "Diccionario de francés de 6.º básico: 371 palabras y 60 verbos, sin repetir los de 5.º.",
-        "Cuadernos y diccionario releídos por lectores de IA distintos de sus autores, que corrigieron ejercicios con respuesta múltiple, un itinerario erróneo y detalles de francés, pronunciación y cultura.",
-        "Portada: el menú superior ya no se desborda en ventanas medianas; en móvil es una fila deslizable.",
-        "Fuente: Programas de Estudio de Francés del Mineduc (2002), cuya vigencia no se comprobó. Sin audio y sin revisión humana.",
-        "Avance de la fase de francés: 140 de 860 clases (16,3 %)."
       ]
     }
   ]

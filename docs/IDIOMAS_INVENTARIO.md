@@ -23,13 +23,13 @@ El programa fija la cantidad de lecciones de 45 minutos (sección «Estructura d
 |---|---|---:|---|
 | 5.º básico | 3 | 70 | publicado |
 | 6.º básico | 3 | 70 | publicado |
-| 7.º básico | 3 | 120 | pendiente |
+| 7.º básico | 3 | 120 | publicado |
 | 8.º básico | 2 + certificativa | 120 | publicado |
 | 1.º medio | 3 | 120 | pendiente |
 | 2.º medio | 2 + certificativa | 120 | publicado |
 | 3.º medio | 2 + certificativa | 120 | pendiente |
 | 4.º medio | 2 + certificativa | 120 | pendiente |
-| **Total** | | **860** | **380 publicadas (44,2 %)** |
+| **Total** | | **860** | **500 publicadas (58,1 %)** |
 
 En las unidades certificativas (preparación al examen DELF) el programa admite módulos variables: las 40 clases de cada una son la proyección del proyecto y se revisarán al abrir ese nivel.
 
@@ -64,6 +64,20 @@ El programa de 6.º mantiene 70 lecciones y sube la expresión escrita: 40 % com
 | Hora | hora justa | cuartos, medias, precios y números hasta 60 |
 | Camino | una indicación con vous | itinerario de varios pasos con obligación |
 | Tiempo | hoy y ayer como bloques | c’était, pasado con être y futuro cercano |
+
+## 3 ter. Análisis de 7.º básico
+
+Fuente: Programa 3 del Tomo I (pp. 156 a 223). Desde 7.º el programa apunta a la certificación DELF A1 y **equilibra comprensión y expresión**: fija 25 % de comprensión auditiva, 20 % lectora, 25 % expresión oral y 30 % escrita. Las 120 clases cumplen ese reparto en la habilidad principal: auditiva 30, lectora 24, oral 30, escrita 36.
+
+Frente a 5.º, cambian cuatro cosas: la expresión escrita pasa de apoyo a eje (meta: carta amistosa de unas 70 palabras), los textos de lectura se acercan a las 200 palabras, aparecen el registro formal junto al informal y los tiempos para contar (pasado reciente, passé composé con avoir y con être, reconocimiento del imparfait).
+
+| Unidad | Módulos (8 clases cada uno) | Gramática en contexto | Progresión del relato | Clases |
+|---|---|---|---|---:|
+| 1 · Moi et les autres | cortesía; presentarse; presentar a alguien; gustos; hechos recientes y evaluación | être y avoir, contractos, posesivos, partitivos, negación | venir de + infinitivo | 40 |
+| 2 · En ville et en route | rutina; un lugar; itinerario; transportes; vacaciones y evaluación | pronominales, demostrativos, imperativo, on, futuro cercano | passé composé con avoir | 40 |
+| 3 · Décrire, expliquer, raconter | personas; carácter; objetos; instrucciones; informar, contar y evaluación | concordancia, adverbios, comparativos, obligación, relativo qui | passé composé con être e imparfait reconocido | 40 |
+
+El programa señala los objetivos repetidos como aprendizaje en espiral: «contar un hecho reciente» vuelve en las tres unidades con una forma verbal nueva cada vez. Los títulos de unidad son del proyecto (el programa las numera UP1 a UP3). La última clase de cada unidad es una evaluación formativa.
 
 ## 3 quáter. Análisis de 8.º básico
 
