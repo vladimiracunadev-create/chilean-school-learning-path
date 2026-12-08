@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19086) · [Clase 2](#cl-19087) · [Clase 3](#cl-19088)
+**Clases de este OA:** [Clase 1](#cl-19470) · [Clase 2](#cl-19471) · [Clase 3](#cl-19472)
 
-### Clase 1 de 3: La Última Cena y sus elementos {#cl-19086}
+### Clase 1 de 3: La Última Cena y sus elementos {#cl-19470}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La Última Cena y sus elementos» (unidad 0, objetivo 1): los evangelios cuentan que Jesús comió la Pascua con sus discípulos, les dio pan y una copa y les explicó su sentido.
@@ -307,9 +307,9 @@ Respuesta: Lo partió, lo repartió y dijo que era su cuerpo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19087)
+[Clase siguiente →](#cl-19471)
 
-### Clase 2 de 3: Arresto, juicio y muerte de Jesús {#cl-19087}
+### Clase 2 de 3: Arresto, juicio y muerte de Jesús {#cl-19471}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Arresto, juicio y muerte de Jesús» (unidad 0, objetivo 2): los evangelios cuentan que Jesús fue apresado, juzgado de forma injusta y murió en una cruz; esta tradición enseña que dio su vida por amor.
@@ -564,9 +564,9 @@ Respuesta: Lo condenaron sin mostrar un mal que él hubiera hecho
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19086) · [Clase siguiente →](#cl-19088)
+[← Clase anterior](#cl-19470) · [Clase siguiente →](#cl-19472)
 
-### Clase 3 de 3: La resurrección y la gran comisión {#cl-19088}
+### Clase 3 de 3: La resurrección y la gran comisión {#cl-19472}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La resurrección y la gran comisión» (unidad 0, objetivo 3): Mateo cuenta que Jesús resucitó, que unas mujeres lo encontraron y que él envió a sus discípulos a hacer discípulos, bautizar y enseñar.
@@ -795,7 +795,7 @@ Respuesta: La tarjeta que dice «enseñar»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19087) · [Primera clase del OA siguiente →](rel-eva-2b-oar-01.md#cl-19089)
+[← Clase anterior](#cl-19471) · [Primera clase del OA siguiente →](rel-eva-2b-oar-01.md#cl-19473)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

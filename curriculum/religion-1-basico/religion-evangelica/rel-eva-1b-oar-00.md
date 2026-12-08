@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19013) · [Clase 2](#cl-19014) · [Clase 3](#cl-19015) · [Clase 4](#cl-19016) · [Clase 5](#cl-19017)
+**Clases de este OA:** [Clase 1](#cl-19397) · [Clase 2](#cl-19398) · [Clase 3](#cl-19399) · [Clase 4](#cl-19400) · [Clase 5](#cl-19401)
 
-### Clase 1 de 5: Jesús entra en Jerusalén {#cl-19013}
+### Clase 1 de 5: Jesús entra en Jerusalén {#cl-19397}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús entra en Jerusalén» (unidad 0, objetivo 1): los evangelios cuentan que Jesús llegó a Jerusalén montado en un burrito y mucha gente lo recibió con ramas y alegría.
@@ -299,9 +299,9 @@ Respuesta: «El evangelio cuenta que la gente puso mantos en el camino»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19014)
+[Clase siguiente →](#cl-19398)
 
-### Clase 2 de 5: La última cena: pan y copa {#cl-19014}
+### Clase 2 de 5: La última cena: pan y copa {#cl-19398}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La última cena: pan y copa» (unidad 0, objetivo 2): en la tradición evangélica se enseña que Jesús compartió pan y una copa con sus discípulos y les pidió recordarlo; a esto se le llama Santa Cena.
@@ -531,9 +531,9 @@ Respuesta: Lucas cuenta que Jesús pidió hacerlo para recordarlo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19013) · [Clase siguiente →](#cl-19015)
+[← Clase anterior](#cl-19397) · [Clase siguiente →](#cl-19399)
 
-### Clase 3 de 5: Jesús es arrestado y muere en la cruz {#cl-19015}
+### Clase 3 de 5: Jesús es arrestado y muere en la cruz {#cl-19399}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús es arrestado y muere en la cruz» (unidad 0, objetivo 3, 4): los evangelios cuentan que Jesús fue apresado y murió en una cruz; esta tradición enseña que entregó su vida por amor.
@@ -776,9 +776,9 @@ Respuesta: En esta tradición se enseña que la entregó por amor
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19014) · [Clase siguiente →](#cl-19016)
+[← Clase anterior](#cl-19398) · [Clase siguiente →](#cl-19400)
 
-### Clase 4 de 5: Jesús resucita {#cl-19016}
+### Clase 4 de 5: Jesús resucita {#cl-19400}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús resucita» (unidad 0, objetivo 5): los evangelios cuentan que unas mujeres hallaron vacía la tumba y que Jesús resucitado se encontró con sus seguidores.
@@ -1017,9 +1017,9 @@ Respuesta: Vale cualquier par: Pedro, Santiago, los doce, las quinientas persona
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19015) · [Clase siguiente →](#cl-19017)
+[← Clase anterior](#cl-19399) · [Clase siguiente →](#cl-19401)
 
-### Clase 5 de 5: Ser cristiano hoy {#cl-19017}
+### Clase 5 de 5: Ser cristiano hoy {#cl-19401}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Ser cristiano hoy» (unidad 0, objetivo 6): hoy hay muchas personas cristianas en el mundo que, según esta tradición, siguen las enseñanzas de Jesús reuniéndose, orando, leyendo la Biblia y ayudando.
@@ -1233,7 +1233,7 @@ Respuesta: Sí, porque junta abrigos para quien los necesita
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19016) · [Primera clase del OA siguiente →](rel-eva-1b-oar-01.md#cl-19018)
+[← Clase anterior](#cl-19400) · [Primera clase del OA siguiente →](rel-eva-1b-oar-01.md#cl-19402)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

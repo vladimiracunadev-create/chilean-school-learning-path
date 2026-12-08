@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20460) · [Clase 2](#cl-20461) · [Clase 3](#cl-20462) · [Clase 4](#cl-20463) · [Clase 5](#cl-20464) · [Clase 6](#cl-20465) · [Clase 7](#cl-20466) · [Clase 8](#cl-20467)
+**Clases de este OA:** [Clase 1](#cl-20844) · [Clase 2](#cl-20845) · [Clase 3](#cl-20846) · [Clase 4](#cl-20847) · [Clase 5](#cl-20848) · [Clase 6](#cl-20849) · [Clase 7](#cl-20850) · [Clase 8](#cl-20851)
 
-### Clase 1 de 8: Se busca una mochila y su dueño {#cl-20460}
+### Clase 1 de 8: Se busca una mochila y su dueño {#cl-20844}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar a un personaje por su descripción física y su ropa. Pertenece al módulo «Describir personas» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir el físico y la ropa de una persona.
@@ -297,9 +297,9 @@ Respuesta: Il a les cheveux noirs.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-7b-oam-10.md#cl-20459) · [Clase siguiente →](#cl-20461)
+[← Última clase del OA anterior](idi-fra-7b-oam-10.md#cl-20843) · [Clase siguiente →](#cl-20845)
 
-### Clase 2 de 8: Fichas de personajes de una historieta {#cl-20461}
+### Clase 2 de 8: Fichas de personajes de una historieta {#cl-20845}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer descripciones y asignar cada una a un dibujo descrito. Pertenece al módulo «Describir personas» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir el físico y la ropa de una persona.
@@ -538,9 +538,9 @@ Respuesta: Porque concuerda con el femenino.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20460) · [Clase siguiente →](#cl-20462)
+[← Clase anterior](#cl-20844) · [Clase siguiente →](#cl-20846)
 
-### Clase 3 de 8: Adivina quién es {#cl-20462}
+### Clase 3 de 8: Adivina quién es {#cl-20846}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: describir a un personaje para que otro lo adivine. Pertenece al módulo «Describir personas» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir el físico y la ropa de una persona.
@@ -789,9 +789,9 @@ Respuesta: Elle est petite.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20461) · [Clase siguiente →](#cl-20463)
+[← Clase anterior](#cl-20845) · [Clase siguiente →](#cl-20847)
 
-### Clase 4 de 8: Concordancia en el retrato {#cl-20463}
+### Clase 4 de 8: Concordancia en el retrato {#cl-20847}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir un retrato cuidando género y número. Pertenece al módulo «Describir personas» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir el físico y la ropa de una persona.
@@ -1032,9 +1032,9 @@ Respuesta: une jupe grise ; une longue jupe
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20462) · [Clase siguiente →](#cl-20464)
+[← Clase anterior](#cl-20846) · [Clase siguiente →](#cl-20848)
 
-### Clase 5 de 8: Qué lleva puesto {#cl-20464}
+### Clase 5 de 8: Qué lleva puesto {#cl-20848}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer prendas y colores en un desfile narrado. Pertenece al módulo «Describir personas» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir el físico y la ropa de una persona.
@@ -1277,9 +1277,9 @@ Respuesta: Una gorra azul.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20463) · [Clase siguiente →](#cl-20465)
+[← Clase anterior](#cl-20847) · [Clase siguiente →](#cl-20849)
 
-### Clase 6 de 8: Un aviso de objeto o persona encontrada {#cl-20465}
+### Clase 6 de 8: Un aviso de objeto o persona encontrada {#cl-20849}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer avisos y extraer los rasgos distintivos. Pertenece al módulo «Describir personas» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir el físico y la ropa de una persona.
@@ -1526,9 +1526,9 @@ Respuesta: Donde Madame Perrin, oficina 3.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20464) · [Clase siguiente →](#cl-20466)
+[← Clase anterior](#cl-20848) · [Clase siguiente →](#cl-20850)
 
-### Clase 7 de 8: Cómo me visto cuando hace frío {#cl-20466}
+### Clase 7 de 8: Cómo me visto cuando hace frío {#cl-20850}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: decir qué ropa se lleva según la ocasión. Pertenece al módulo «Describir personas» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir el físico y la ropa de una persona.
@@ -1777,9 +1777,9 @@ Respuesta: Tu t’habilles vite.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20465) · [Clase siguiente →](#cl-20467)
+[← Clase anterior](#cl-20849) · [Clase siguiente →](#cl-20851)
 
-### Clase 8 de 8: Describo a un personaje inventado {#cl-20467}
+### Clase 8 de 8: Describo a un personaje inventado {#cl-20851}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar una descripción completa y respetuosa. Pertenece al módulo «Describir personas» de la unidad «Décrire, expliquer, raconter», donde se aprende a describir el físico y la ropa de una persona.
@@ -2022,7 +2022,7 @@ Respuesta: C’est une vieille femme.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20466) · [Primera clase del OA siguiente →](idi-fra-7b-oam-12.md#cl-20468)
+[← Clase anterior](#cl-20850) · [Primera clase del OA siguiente →](idi-fra-7b-oam-12.md#cl-20852)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

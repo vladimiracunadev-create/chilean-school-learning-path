@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19510) · [Clase 2](#cl-19511) · [Clase 3](#cl-19512) · [Clase 4](#cl-19513) · [Clase 5](#cl-19514) · [Clase 6](#cl-19515)
+**Clases de este OA:** [Clase 1](#cl-19894) · [Clase 2](#cl-19895) · [Clase 3](#cl-19896) · [Clase 4](#cl-19897) · [Clase 5](#cl-19898) · [Clase 6](#cl-19899)
 
-### Clase 1 de 6: Las preguntas que nacen por dentro {#cl-19510}
+### Clase 1 de 6: Las preguntas que nacen por dentro {#cl-19894}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dimensión espiritual y el encuentro con los demás» mediante la etapa de experiencia y preguntas de partida: la dimensión espiritual se nota cuando una persona se asombra, pregunta por el sentido de lo que vive y busca el bien; el salmo 8 muestra a quien mira el cielo y se pregunta qué es el ser humano para que Dios se acuerde de él.
@@ -271,9 +271,9 @@ Respuesta: El Salmo 8 expresa el asombro de quien reza y pregunta por el lugar d
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19511)
+[Clase siguiente →](#cl-19895)
 
-### Clase 2 de 6: Elías y el susurro suave: aprender a escuchar {#cl-19511}
+### Clase 2 de 6: Elías y el susurro suave: aprender a escuchar {#cl-19895}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dimensión espiritual y el encuentro con los demás» mediante la etapa de lo que dice la fuente: el primer libro de los Reyes cuenta que Elías, que se sentía solo, estaba en una cueva del monte Horeb; pasaron un viento fuerte, un terremoto y un fuego, y el Señor no estaba en ellos; luego se oyó un susurro suave y Elías salió a escuchar.
@@ -489,9 +489,9 @@ Respuesta: Es una lectura de la tradición católica a partir del relato
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19510) · [Clase siguiente →](#cl-19512)
+[← Clase anterior](#cl-19894) · [Clase siguiente →](#cl-19896)
 
-### Clase 3 de 6: Interioridad, sentido y trascendencia {#cl-19512}
+### Clase 3 de 6: Interioridad, sentido y trascendencia {#cl-19896}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dimensión espiritual y el encuentro con los demás» mediante la etapa de comprensión y vocabulario: interioridad es el mundo de pensamientos, preguntas y decisiones de cada persona; el evangelio de Lucas cuenta que, tras la visita de los pastores, María guardaba esos hechos y los meditaba en su corazón.
@@ -706,9 +706,9 @@ Respuesta: María guarda los hechos y los medita con calma, además de lo que si
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19511) · [Clase siguiente →](#cl-19513)
+[← Clase anterior](#cl-19895) · [Clase siguiente →](#cl-19897)
 
-### Clase 4 de 6: Del corazón al trato con los demás {#cl-19513}
+### Clase 4 de 6: Del corazón al trato con los demás {#cl-19897}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dimensión espiritual y el encuentro con los demás» mediante la etapa de ejemplo aplicado a la vida: según el evangelio de Lucas, Jesús compara a las personas con árboles que se conocen por sus frutos y enseña que de lo que se guarda en el corazón salen las palabras y las obras.
@@ -922,9 +922,9 @@ Respuesta: A sus palabras y obras: preguntar con respeto y pedir apoyo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19512) · [Clase siguiente →](#cl-19514)
+[← Clase anterior](#cl-19896) · [Clase siguiente →](#cl-19898)
 
-### Clase 5 de 6: Maestros espirituales: interioridad y servicio {#cl-19514}
+### Clase 5 de 6: Maestros espirituales: interioridad y servicio {#cl-19898}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dimensión espiritual y el encuentro con los demás» mediante la etapa de diálogo y reflexión: la tradición católica reconoce como maestros a santa Teresa de Ávila, que escribió sobre la oración, y a san Alberto Hurtado, sacerdote chileno que unió su vida interior con la ayuda a quienes no tenían hogar; el evangelio de Mateo habla de orar en lo secreto y de acoger al necesitado.
@@ -1147,9 +1147,9 @@ Respuesta: Mateo 25,35-40, sobre atender y acoger a quien lo necesita
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19513) · [Clase siguiente →](#cl-19515)
+[← Clase anterior](#cl-19897) · [Clase siguiente →](#cl-19899)
 
-### Clase 6 de 6: Repasamos la dimensión espiritual y el encuentro {#cl-19515}
+### Clase 6 de 6: Repasamos la dimensión espiritual y el encuentro {#cl-19899}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dimensión espiritual y el encuentro con los demás» mediante la etapa de cierre y autoevaluación: repasar los rasgos de la dimensión espiritual, el relato de Elías, la enseñanza sobre el corazón y los maestros espirituales, y proponer formas de encuentro que mejoren la convivencia.
@@ -1367,7 +1367,7 @@ Respuesta: Usar Lucas 6,45 para revisar su interior y hacer una pausa antes de c
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19514) · [Primera clase del OA siguiente →](rel-cat-8b-oar-05.md#cl-19516)
+[← Clase anterior](#cl-19898) · [Primera clase del OA siguiente →](rel-cat-8b-oar-05.md#cl-19900)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

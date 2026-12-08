@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18479) · [Clase 2](#cl-18480) · [Clase 3](#cl-18481) · [Clase 4](#cl-18482) · [Clase 5](#cl-18483) · [Clase 6](#cl-18484)
+**Clases de este OA:** [Clase 1](#cl-18527) · [Clase 2](#cl-18528) · [Clase 3](#cl-18529) · [Clase 4](#cl-18530) · [Clase 5](#cl-18531) · [Clase 6](#cl-18532)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad {#cl-18479}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad {#cl-18527}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «leer y analizar dos obras literarias que mantienen una relación de intertextualidad» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad.
@@ -249,9 +249,9 @@ Respuesta: No hay intertextualidad: informa sin recordar otra obra
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leli-nm1-oad-12.md#cl-18478) · [Clase siguiente →](#cl-18480)
+[← Última clase del OA anterior](epja-leli-nm1-oad-12.md#cl-18526) · [Clase siguiente →](#cl-18528)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad {#cl-18480}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad {#cl-18528}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «leer y analizar dos obras literarias que mantienen una relación de intertextualidad» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad.
@@ -455,9 +455,9 @@ Respuesta: Tema: la espera; símbolo: el tejido
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18479) · [Clase siguiente →](#cl-18481)
+[← Clase anterior](#cl-18527) · [Clase siguiente →](#cl-18529)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad {#cl-18481}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad {#cl-18529}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «leer y analizar dos obras literarias que mantienen una relación de intertextualidad» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad.
@@ -662,9 +662,9 @@ Respuesta: Se repite el gesto y cambia el objeto
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18480) · [Clase siguiente →](#cl-18482)
+[← Clase anterior](#cl-18528) · [Clase siguiente →](#cl-18530)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad {#cl-18482}
+### Clase 4 de 6: Practicar juntos con apoyo: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad {#cl-18530}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «leer y analizar dos obras literarias que mantienen una relación de intertextualidad» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad.
@@ -869,9 +869,9 @@ Respuesta: En el texto nuevo el error se resuelve con humor
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18481) · [Clase siguiente →](#cl-18483)
+[← Clase anterior](#cl-18529) · [Clase siguiente →](#cl-18531)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad {#cl-18483}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad {#cl-18531}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «leer y analizar dos obras literarias que mantienen una relación de intertextualidad» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad.
@@ -1075,9 +1075,9 @@ Respuesta: Cambia quién pone la guía
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18482) · [Clase siguiente →](#cl-18484)
+[← Clase anterior](#cl-18530) · [Clase siguiente →](#cl-18532)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad {#cl-18484}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad {#cl-18532}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «leer y analizar dos obras literarias que mantienen una relación de intertextualidad» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Leer y analizar dos obras literarias que mantienen una relación de intertextualidad.
@@ -1283,7 +1283,7 @@ Respuesta: Relación sólida con tres coincidencias
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18483) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-14.md#cl-18485)
+[← Clase anterior](#cl-18531) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-14.md#cl-18533)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

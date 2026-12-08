@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-21092) · [Clase 2](#cl-21093) · [Clase 3](#cl-21094) · [Clase 4](#cl-21095) · [Clase 5](#cl-21096) · [Clase 6](#cl-21097) · [Clase 7](#cl-21098) · [Clase 8](#cl-21099)
+**Clases de este OA:** [Clase 1](#cl-21476) · [Clase 2](#cl-21477) · [Clase 3](#cl-21478) · [Clase 4](#cl-21479) · [Clase 5](#cl-21480) · [Clase 6](#cl-21481) · [Clase 7](#cl-21482) · [Clase 8](#cl-21483)
 
-### Clase 1 de 8: Leo un reclamo y la respuesta de la empresa {#cl-21092}
+### Clase 1 de 8: Leo un reclamo y la respuesta de la empresa {#cl-21476}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar queja, disculpa y solución propuesta. Pertenece al módulo «Reclamar, reconocer y simular el DELF A4» de la unidad «Vers le DELF A4», donde se aprende a protestar, disculparse, felicitar y animar con el registro adecuado, y enfrentar la simulación DELF 1 A4.
@@ -311,9 +311,9 @@ Respuesta: La solución es parcial: reparan, no cambian.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-4m-oam-14.md#cl-21091) · [Clase siguiente →](#cl-21093)
+[← Última clase del OA anterior](idi-fra-4m-oam-14.md#cl-21475) · [Clase siguiente →](#cl-21477)
 
-### Clase 2 de 8: Escribo una carta de reclamo {#cl-21093}
+### Clase 2 de 8: Escribo una carta de reclamo {#cl-21477}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: protestar con hechos, fechas y petición en registro formal. Pertenece al módulo «Reclamar, reconocer y simular el DELF A4» de la unidad «Vers le DELF A4», donde se aprende a protestar, disculparse, felicitar y animar con el registro adecuado, y enfrentar la simulación DELF 1 A4.
@@ -562,9 +562,9 @@ Respuesta: J’en ai besoin.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21092) · [Clase siguiente →](#cl-21094)
+[← Clase anterior](#cl-21476) · [Clase siguiente →](#cl-21478)
 
-### Clase 3 de 8: Rindo la simulación de lectura y síntesis A4 {#cl-21094}
+### Clase 3 de 8: Rindo la simulación de lectura y síntesis A4 {#cl-21478}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: resolver sin ayuda un documento de unas 300 palabras y reformular lo esencial. Pertenece al módulo «Reclamar, reconocer y simular el DELF A4» de la unidad «Vers le DELF A4», donde se aprende a protestar, disculparse, felicitar y animar con el registro adecuado, y enfrentar la simulación DELF 1 A4.
@@ -809,9 +809,9 @@ Respuesta: Une personne sur cinq part.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21093) · [Clase siguiente →](#cl-21095)
+[← Clase anterior](#cl-21477) · [Clase siguiente →](#cl-21479)
 
-### Clase 4 de 8: Rindo la simulación escrita A4 {#cl-21095}
+### Clase 4 de 8: Rindo la simulación escrita A4 {#cl-21479}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar en 30 minutos un texto coherente a partir de notas. Pertenece al módulo «Reclamar, reconocer y simular el DELF A4» de la unidad «Vers le DELF A4», donde se aprende a protestar, disculparse, felicitar y animar con el registro adecuado, y enfrentar la simulación DELF 1 A4.
@@ -1060,9 +1060,9 @@ Respuesta: Nous comprenons le problème d’argent ; cependant, internet est né
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21094) · [Clase siguiente →](#cl-21096)
+[← Clase anterior](#cl-21478) · [Clase siguiente →](#cl-21480)
 
-### Clase 5 de 8: Rindo la simulación de audición A4 {#cl-21096}
+### Clase 5 de 8: Rindo la simulación de audición A4 {#cl-21480}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: responder un cuestionario sobre un documento de 1 a 2 minutos oído dos veces. Pertenece al módulo «Reclamar, reconocer y simular el DELF A4» de la unidad «Vers le DELF A4», donde se aprende a protestar, disculparse, felicitar y animar con el registro adecuado, y enfrentar la simulación DELF 1 A4.
@@ -1311,9 +1311,9 @@ Respuesta: Se hará, como pronto en invierno.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21095) · [Clase siguiente →](#cl-21097)
+[← Clase anterior](#cl-21479) · [Clase siguiente →](#cl-21481)
 
-### Clase 6 de 8: Escucho disculpas, felicitaciones y protestas {#cl-21097}
+### Clase 6 de 8: Escucho disculpas, felicitaciones y protestas {#cl-21481}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer propósito y nivel de formalidad. Pertenece al módulo «Reclamar, reconocer y simular el DELF A4» de la unidad «Vers le DELF A4», donde se aprende a protestar, disculparse, felicitar y animar con el registro adecuado, y enfrentar la simulación DELF 1 A4.
@@ -1554,9 +1554,9 @@ Respuesta: Protesta familiar o directa.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21096) · [Clase siguiente →](#cl-21098)
+[← Clase anterior](#cl-21480) · [Clase siguiente →](#cl-21482)
 
-### Clase 7 de 8: Felicito y animo tras los resultados {#cl-21098}
+### Clase 7 de 8: Felicito y animo tras los resultados {#cl-21482}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: reaccionar ante logros y fracasos de un compañero. Pertenece al módulo «Reclamar, reconocer y simular el DELF A4» de la unidad «Vers le DELF A4», donde se aprende a protestar, disculparse, felicitar y animar con el registro adecuado, y enfrentar la simulación DELF 1 A4.
@@ -1805,9 +1805,9 @@ Respuesta: Je suis désolé. Tu veux qu’on révise ensemble ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21097) · [Clase siguiente →](#cl-21099)
+[← Clase anterior](#cl-21481) · [Clase siguiente →](#cl-21483)
 
-### Clase 8 de 8: Rindo la simulación oral A4 {#cl-21099}
+### Clase 8 de 8: Rindo la simulación oral A4 {#cl-21483}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: resumir un documento breve a un interlocutor y conversar sobre el tema. Pertenece al módulo «Reclamar, reconocer y simular el DELF A4» de la unidad «Vers le DELF A4», donde se aprende a protestar, disculparse, felicitar y animar con el registro adecuado, y enfrentar la simulación DELF 1 A4.
@@ -2060,7 +2060,7 @@ Respuesta: Excusez-moi, pouvez-vous répéter la question ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21098)
+[← Clase anterior](#cl-21482)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

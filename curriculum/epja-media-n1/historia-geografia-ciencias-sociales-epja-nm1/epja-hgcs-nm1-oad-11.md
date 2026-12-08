@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18371) · [Clase 2](#cl-18372) · [Clase 3](#cl-18373) · [Clase 4](#cl-18374) · [Clase 5](#cl-18375) · [Clase 6](#cl-18376)
+**Clases de este OA:** [Clase 1](#cl-18419) · [Clase 2](#cl-18420) · [Clase 3](#cl-18421) · [Clase 4](#cl-18422) · [Clase 5](#cl-18423) · [Clase 6](#cl-18424)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda {#cl-18371}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda {#cl-18419}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar distintas perspectivas sobre los conflictos internos en chile en la segunda» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda.
@@ -249,9 +249,9 @@ Respuesta: A valora los derechos y B destaca la escasez y el temor
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-hgcs-nm1-oad-10.md#cl-18370) · [Clase siguiente →](#cl-18372)
+[← Última clase del OA anterior](epja-hgcs-nm1-oad-10.md#cl-18418) · [Clase siguiente →](#cl-18420)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda {#cl-18372}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda {#cl-18420}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar distintas perspectivas sobre los conflictos internos en chile en la segunda» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda.
@@ -456,9 +456,9 @@ Respuesta: La transición es el paso político; la memoria es cómo se recuerda
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18371) · [Clase siguiente →](#cl-18373)
+[← Clase anterior](#cl-18419) · [Clase siguiente →](#cl-18421)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda {#cl-18373}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda {#cl-18421}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar distintas perspectivas sobre los conflictos internos en chile en la segunda» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda.
@@ -663,9 +663,9 @@ Respuesta: Fuente secundaria
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18372) · [Clase siguiente →](#cl-18374)
+[← Clase anterior](#cl-18420) · [Clase siguiente →](#cl-18422)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda {#cl-18374}
+### Clase 4 de 6: Practicar juntos con apoyo: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda {#cl-18422}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar distintas perspectivas sobre los conflictos internos en chile en la segunda» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda.
@@ -870,9 +870,9 @@ Respuesta: Informes oficiales y sentencias de tribunales
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18373) · [Clase siguiente →](#cl-18375)
+[← Clase anterior](#cl-18421) · [Clase siguiente →](#cl-18423)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda {#cl-18375}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda {#cl-18423}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar distintas perspectivas sobre los conflictos internos en chile en la segunda» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda.
@@ -1077,9 +1077,9 @@ Respuesta: A prioriza la verdad y la justicia; B, la estabilidad hacia el futuro
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18374) · [Clase siguiente →](#cl-18376)
+[← Clase anterior](#cl-18422) · [Clase siguiente →](#cl-18424)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda {#cl-18376}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda {#cl-18424}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar distintas perspectivas sobre los conflictos internos en chile en la segunda» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Contrastar distintas perspectivas sobre los conflictos internos en Chile en la segunda.
@@ -1284,7 +1284,7 @@ Respuesta: Los informes oficiales y las sentencias establecen violaciones a los 
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18375) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-12.md#cl-18377)
+[← Clase anterior](#cl-18423) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-12.md#cl-18425)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

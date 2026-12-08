@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19114) · [Clase 2](#cl-19115) · [Clase 3](#cl-19116) · [Clase 4](#cl-19117) · [Clase 5](#cl-19118) · [Clase 6](#cl-19119) · [Clase 7](#cl-19120) · [Clase 8](#cl-19121) · [Clase 9](#cl-19122) · [Clase 10](#cl-19123)
+**Clases de este OA:** [Clase 1](#cl-19498) · [Clase 2](#cl-19499) · [Clase 3](#cl-19500) · [Clase 4](#cl-19501) · [Clase 5](#cl-19502) · [Clase 6](#cl-19503) · [Clase 7](#cl-19504) · [Clase 8](#cl-19505) · [Clase 9](#cl-19506) · [Clase 10](#cl-19507)
 
-### Clase 1 de 10: Cuando cuesta esperar: nace Ismael {#cl-19114}
+### Clase 1 de 10: Cuando cuesta esperar: nace Ismael {#cl-19498}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cuando cuesta esperar: nace Ismael» (unidad 4, objetivo 1): Génesis cuenta, y el programa lo presenta como falta de paciencia, que Sarai y Abram buscaron tener un hijo por medio de Agar, quien servía a Sarai; nació Ismael y hubo conflictos, y Dios escuchó a Agar.
@@ -277,9 +277,9 @@ Respuesta: Un mensajero de Dios
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-2b-oar-03.md#cl-19113) · [Clase siguiente →](#cl-19115)
+[← Última clase del OA anterior](rel-eva-2b-oar-03.md#cl-19497) · [Clase siguiente →](#cl-19499)
 
-### Clase 2 de 10: Lo que parecía imposible: nace Isaac {#cl-19115}
+### Clase 2 de 10: Lo que parecía imposible: nace Isaac {#cl-19499}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Lo que parecía imposible: nace Isaac» (unidad 4, objetivo 2): Génesis cuenta que tres visitantes anunciaron a Abraham un hijo, que Sara se rio, y que más tarde nació Isaac como Dios había dicho.
@@ -513,9 +513,9 @@ Respuesta: Sí, nació el hijo anunciado
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19114) · [Clase siguiente →](#cl-19116)
+[← Clase anterior](#cl-19498) · [Clase siguiente →](#cl-19500)
 
-### Clase 3 de 10: La fe de Abraham es probada {#cl-19116}
+### Clase 3 de 10: La fe de Abraham es probada {#cl-19500}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La fe de Abraham es probada» (unidad 4, objetivo 3): Génesis cuenta que Dios probó la fe de Abraham pidiéndole ofrecer a Isaac, que un mensajero lo detuvo para que no le hiciera daño y que Dios proveyó un carnero.
@@ -742,9 +742,9 @@ Respuesta: Un carnero
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19115) · [Clase siguiente →](#cl-19117)
+[← Clase anterior](#cl-19499) · [Clase siguiente →](#cl-19501)
 
-### Clase 4 de 10: Abraham pide por una ciudad {#cl-19117}
+### Clase 4 de 10: Abraham pide por una ciudad {#cl-19501}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Abraham pide por una ciudad» (unidad 4, objetivo 4): Génesis cuenta que Abraham pidió a Dios no destruir Sodoma si había personas justas, y fue preguntando desde cincuenta hasta diez.
@@ -971,9 +971,9 @@ Respuesta: Intercede por él
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19116) · [Clase siguiente →](#cl-19118)
+[← Clase anterior](#cl-19500) · [Clase siguiente →](#cl-19502)
 
-### Clase 5 de 10: Lot sale a tiempo {#cl-19118}
+### Clase 5 de 10: Lot sale a tiempo {#cl-19502}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Lot sale a tiempo» (unidad 4, objetivo 5): Génesis cuenta que dos mensajeros apuraron a Lot y a su familia para salir de la ciudad antes de su destrucción y que Dios se acordó de Abraham.
@@ -1189,9 +1189,9 @@ Respuesta: Que dice la verdad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19117) · [Clase siguiente →](#cl-19119)
+[← Clase anterior](#cl-19501) · [Clase siguiente →](#cl-19503)
 
-### Clase 6 de 10: Una esposa para Isaac {#cl-19119}
+### Clase 6 de 10: Una esposa para Isaac {#cl-19503}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Una esposa para Isaac» (unidad 4, objetivo 6): Génesis cuenta que un servidor de Abraham pidió una señal a Dios, que Rebeca le dio agua a él y a los camellos, y que ella decidió ir.
@@ -1467,9 +1467,9 @@ Respuesta: Pregunta a quien lo cuida y escucha
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19118) · [Clase siguiente →](#cl-19120)
+[← Clase anterior](#cl-19502) · [Clase siguiente →](#cl-19504)
 
-### Clase 7 de 10: Abraham muere en paz {#cl-19120}
+### Clase 7 de 10: Abraham muere en paz {#cl-19504}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Abraham muere en paz» (unidad 4, objetivo 7): Génesis cuenta que Abraham murió anciano, después de una vida larga, que Isaac e Ismael lo sepultaron y que Dios bendijo a Isaac.
@@ -1683,9 +1683,9 @@ Respuesta: Un buen recuerdo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19119) · [Clase siguiente →](#cl-19121)
+[← Clase anterior](#cl-19503) · [Clase siguiente →](#cl-19505)
 
-### Clase 8 de 10: Promesas que llegan hasta hoy {#cl-19121}
+### Clase 8 de 10: Promesas que llegan hasta hoy {#cl-19505}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Promesas que llegan hasta hoy» (unidad 4, objetivo 8): esta tradición enseña que la promesa de bendecir a todas las familias se cumple en Jesús, y Gálatas relaciona a Abraham con quienes creen.
@@ -1904,9 +1904,9 @@ Respuesta: En esta tradición se enseña que se cumple en Jesús
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19120) · [Clase siguiente →](#cl-19122)
+[← Clase anterior](#cl-19504) · [Clase siguiente →](#cl-19506)
 
-### Clase 9 de 10: Cómo era la fe de Abraham {#cl-19122}
+### Clase 9 de 10: Cómo era la fe de Abraham {#cl-19506}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cómo era la fe de Abraham» (unidad 4, objetivo 9): los textos muestran una fe que sale, espera y confía; Santiago recuerda que Abraham fue llamado amigo de Dios.
@@ -2122,9 +2122,9 @@ Respuesta: La carta a los Hebreos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19121) · [Clase siguiente →](#cl-19123)
+[← Clase anterior](#cl-19505) · [Clase siguiente →](#cl-19507)
 
-### Clase 10 de 10: Qué es la fe y quiénes creyeron {#cl-19123}
+### Clase 10 de 10: Qué es la fe y quiénes creyeron {#cl-19507}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Qué es la fe y quiénes creyeron» (unidad 4, objetivo 10): Hebreos describe la fe como confianza en lo que se espera y nombra a Abel, Enoc, Noé y Abraham como ejemplos; el programa la presenta como central para quien cree.
@@ -2344,7 +2344,7 @@ Respuesta: Confiar en lo que se espera
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19122)
+[← Clase anterior](#cl-19506)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

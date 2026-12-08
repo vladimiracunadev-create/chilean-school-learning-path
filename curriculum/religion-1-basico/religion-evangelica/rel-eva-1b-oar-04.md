@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19037) · [Clase 2](#cl-19038) · [Clase 3](#cl-19039) · [Clase 4](#cl-19040) · [Clase 5](#cl-19041) · [Clase 6](#cl-19042) · [Clase 7](#cl-19043) · [Clase 8](#cl-19044)
+**Clases de este OA:** [Clase 1](#cl-19421) · [Clase 2](#cl-19422) · [Clase 3](#cl-19423) · [Clase 4](#cl-19424) · [Clase 5](#cl-19425) · [Clase 6](#cl-19426) · [Clase 7](#cl-19427) · [Clase 8](#cl-19428)
 
-### Clase 1 de 8: ¿Qué es la fe? {#cl-19037}
+### Clase 1 de 8: ¿Qué es la fe? {#cl-19421}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «¿Qué es la fe?» (unidad 4, objetivo 1): Hebreos enseña que la fe es confiar en lo que se espera y no se ve; en esta tradición esa confianza se dirige a Dios.
@@ -271,9 +271,9 @@ Respuesta: «Pablo escribe a los corintios que viven por fe»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-1b-oar-03.md#cl-19036) · [Clase siguiente →](#cl-19038)
+[← Última clase del OA anterior](rel-eva-1b-oar-03.md#cl-19420) · [Clase siguiente →](#cl-19422)
 
-### Clase 2 de 8: Jesús, el camino al Padre {#cl-19038}
+### Clase 2 de 8: Jesús, el camino al Padre {#cl-19422}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús, el camino al Padre» (unidad 4, objetivo 2): la tradición evangélica enseña que Jesús es el camino para llegar a Dios Padre y recibir salvación.
@@ -496,9 +496,9 @@ Respuesta: Ayuda a pensar que un camino lleva a un lugar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19037) · [Clase siguiente →](#cl-19039)
+[← Clase anterior](#cl-19421) · [Clase siguiente →](#cl-19423)
 
-### Clase 3 de 8: Arrepentirse y cambiar {#cl-19039}
+### Clase 3 de 8: Arrepentirse y cambiar {#cl-19423}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Arrepentirse y cambiar» (unidad 4, objetivo 3): arrepentirse es reconocer una falta, pedir perdón y querer cambiar; esta tradición lo une a la conversión.
@@ -712,9 +712,9 @@ Respuesta: Que quiere cambiar y cuidar el trabajo de otros
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19038) · [Clase siguiente →](#cl-19040)
+[← Clase anterior](#cl-19422) · [Clase siguiente →](#cl-19424)
 
-### Clase 4 de 8: La Biblia, Palabra de Dios para esta fe {#cl-19040}
+### Clase 4 de 8: La Biblia, Palabra de Dios para esta fe {#cl-19424}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La Biblia, Palabra de Dios para esta fe» (unidad 4, objetivo 4): las iglesias evangélicas consideran la Biblia Palabra de Dios, que guía como una lámpara.
@@ -932,9 +932,9 @@ Respuesta: Nico, porque escucha y practica
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19039) · [Clase siguiente →](#cl-19041)
+[← Clase anterior](#cl-19423) · [Clase siguiente →](#cl-19425)
 
-### Clase 5 de 8: Escuchar y obedecer a Jesús {#cl-19041}
+### Clase 5 de 8: Escuchar y obedecer a Jesús {#cl-19425}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Escuchar y obedecer a Jesús» (unidad 4, objetivo 4, 5): en esta tradición se enseña que quien es amigo de Jesús procura hacer lo que él enseña.
@@ -1148,9 +1148,9 @@ Respuesta: Guardar lápices junto con su equipo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19040) · [Clase siguiente →](#cl-19042)
+[← Clase anterior](#cl-19424) · [Clase siguiente →](#cl-19426)
 
-### Clase 6 de 8: Jesús enseña sobre la fe {#cl-19042}
+### Clase 6 de 8: Jesús enseña sobre la fe {#cl-19426}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús enseña sobre la fe» (unidad 4, objetivo 6): los evangelios cuentan encuentros en que Jesús destacó la fe de personas que le pidieron ayuda.
@@ -1385,9 +1385,9 @@ Respuesta: Pedir ayuda a una persona adulta
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19041) · [Clase siguiente →](#cl-19043)
+[← Clase anterior](#cl-19425) · [Clase siguiente →](#cl-19427)
 
-### Clase 7 de 8: Personas de fe en la Biblia {#cl-19043}
+### Clase 7 de 8: Personas de fe en la Biblia {#cl-19427}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Personas de fe en la Biblia» (unidad 4, objetivo 7): esta tradición recuerda como ejemplos de fe a Abel, Abraham, Caleb y Natanael.
@@ -1609,9 +1609,9 @@ Respuesta: Natanael
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19042) · [Clase siguiente →](#cl-19044)
+[← Clase anterior](#cl-19426) · [Clase siguiente →](#cl-19428)
 
-### Clase 8 de 8: Confiar en Dios cada día {#cl-19044}
+### Clase 8 de 8: Confiar en Dios cada día {#cl-19428}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Confiar en Dios cada día» (unidad 4, objetivo 8): Proverbios y los Salmos animan a confiar en Dios al tener miedo y al decidir.
@@ -1830,7 +1830,7 @@ Respuesta: Pedir ayuda a una persona adulta de confianza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19043) · [Primera clase del OA siguiente →](rel-eva-1b-oar-05.md#cl-19045)
+[← Clase anterior](#cl-19427) · [Primera clase del OA siguiente →](rel-eva-1b-oar-05.md#cl-19429)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18717) · [Clase 2](#cl-18718)
+**Clases de este OA:** [Clase 1](#cl-18765) · [Clase 2](#cl-18766)
 
-### Clase 1 de 2: Reconocer la idea y su vocabulario: Presentar sus trabajos y analizar los de sus pares {#cl-18717}
+### Clase 1 de 2: Reconocer la idea y su vocabulario: Presentar sus trabajos y analizar los de sus pares {#cl-18765}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «presentar sus trabajos y analizar los de sus pares» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Presentar sus trabajos y analizar los de sus pares.
@@ -248,9 +248,9 @@ Respuesta: Observo letras blancas sobre azul oscuro; interpreto que se leen de l
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-avis-nm1y2-oad-07.md#cl-18716) · [Clase siguiente →](#cl-18718)
+[← Última clase del OA anterior](epja-avis-nm1y2-oad-07.md#cl-18764) · [Clase siguiente →](#cl-18766)
 
-### Clase 2 de 2: Aplicar a una situación de trabajo, hogar o comunidad: Presentar sus trabajos y analizar los de sus pares {#cl-18718}
+### Clase 2 de 2: Aplicar a una situación de trabajo, hogar o comunidad: Presentar sus trabajos y analizar los de sus pares {#cl-18766}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «presentar sus trabajos y analizar los de sus pares» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Presentar sus trabajos y analizar los de sus pares.
@@ -454,7 +454,7 @@ Respuesta: Observo un dibujo pequeño; interpreto que pasa desapercibido, porque
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18717) · [Primera clase del OA siguiente →](epja-avis-nm1y2-oad-09.md#cl-18719)
+[← Clase anterior](#cl-18765) · [Primera clase del OA siguiente →](epja-avis-nm1y2-oad-09.md#cl-18767)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

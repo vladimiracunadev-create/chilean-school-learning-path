@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18389) · [Clase 2](#cl-18390) · [Clase 3](#cl-18391) · [Clase 4](#cl-18392) · [Clase 5](#cl-18393) · [Clase 6](#cl-18394)
+**Clases de este OA:** [Clase 1](#cl-18437) · [Clase 2](#cl-18438) · [Clase 3](#cl-18439) · [Clase 4](#cl-18440) · [Clase 5](#cl-18441) · [Clase 6](#cl-18442)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Evaluar considerando la multicausalidad {#cl-18389}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Evaluar considerando la multicausalidad {#cl-18437}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar considerando la multicausalidad» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Evaluar considerando la multicausalidad.
@@ -249,9 +249,9 @@ Respuesta: El arriendo es una causa, pero hay otras que también influyeron
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-hgcs-nm1-oad-13.md#cl-18388) · [Clase siguiente →](#cl-18390)
+[← Última clase del OA anterior](epja-hgcs-nm1-oad-13.md#cl-18436) · [Clase siguiente →](#cl-18438)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Evaluar considerando la multicausalidad {#cl-18390}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Evaluar considerando la multicausalidad {#cl-18438}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar considerando la multicausalidad» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Evaluar considerando la multicausalidad.
@@ -456,9 +456,9 @@ Respuesta: Es el detonante
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18389) · [Clase siguiente →](#cl-18391)
+[← Clase anterior](#cl-18437) · [Clase siguiente →](#cl-18439)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Evaluar considerando la multicausalidad {#cl-18391}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Evaluar considerando la multicausalidad {#cl-18439}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar considerando la multicausalidad» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Evaluar considerando la multicausalidad.
@@ -663,9 +663,9 @@ Respuesta: Muestra una sola parte; hay que compararla con otros textos
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18390) · [Clase siguiente →](#cl-18392)
+[← Clase anterior](#cl-18438) · [Clase siguiente →](#cl-18440)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Evaluar considerando la multicausalidad {#cl-18392}
+### Clase 4 de 6: Practicar juntos con apoyo: Evaluar considerando la multicausalidad {#cl-18440}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar considerando la multicausalidad» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Evaluar considerando la multicausalidad.
@@ -870,9 +870,9 @@ Respuesta: Es un hecho puntual, de corto plazo
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18391) · [Clase siguiente →](#cl-18393)
+[← Clase anterior](#cl-18439) · [Clase siguiente →](#cl-18441)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Evaluar considerando la multicausalidad {#cl-18393}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Evaluar considerando la multicausalidad {#cl-18441}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar considerando la multicausalidad» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Evaluar considerando la multicausalidad.
@@ -1077,9 +1077,9 @@ Respuesta: Las violaciones de derechos humanos están documentadas; se debaten l
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18392) · [Clase siguiente →](#cl-18394)
+[← Clase anterior](#cl-18440) · [Clase siguiente →](#cl-18442)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Evaluar considerando la multicausalidad {#cl-18394}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Evaluar considerando la multicausalidad {#cl-18442}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar considerando la multicausalidad» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Evaluar considerando la multicausalidad.
@@ -1284,7 +1284,7 @@ Respuesta: Es una interpretación
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18393) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-15.md#cl-18395)
+[← Clase anterior](#cl-18441) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-15.md#cl-18443)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

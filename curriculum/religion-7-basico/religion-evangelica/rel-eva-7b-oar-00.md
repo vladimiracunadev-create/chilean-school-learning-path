@@ -48,9 +48,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19468) · [Clase 2](#cl-19469) · [Clase 3](#cl-19470) · [Clase 4](#cl-19471)
+**Clases de este OA:** [Clase 1](#cl-19852) · [Clase 2](#cl-19853) · [Clase 3](#cl-19854) · [Clase 4](#cl-19855)
 
-### Clase 1 de 4: La existencia histórica de Jesús {#cl-19468}
+### Clase 1 de 4: La existencia histórica de Jesús {#cl-19852}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La existencia histórica de Jesús» (unidad 0, objetivo 1, 2): autores antiguos como Tácito y Josefo mencionan a Jesús y los historiadores aceptan con prudencia que existió; que sea el Hijo de Dios y que haya resucitado son afirmaciones de la fe cristiana.
@@ -267,9 +267,9 @@ Respuesta: Tácito menciona la ejecución; que sea el Hijo de Dios lo afirma la 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19469)
+[Clase siguiente →](#cl-19853)
 
-### Clase 2 de 4: El orden político de Israel y la persecución a la iglesia {#cl-19469}
+### Clase 2 de 4: El orden político de Israel y la persecución a la iglesia {#cl-19853}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El orden político de Israel y la persecución a la iglesia» (unidad 0, objetivo 2): en tiempos de Jesús Roma dominaba la región con un gobernador y gobernantes locales; en Jerusalén actuaban sumos sacerdotes y un Concilio, y después de la ascensión autoridades prohibieron predicar a los apóstoles y los creyentes se dispersaron.
@@ -498,9 +498,9 @@ Respuesta: Se dispersan y siguen anunciando el mensaje en otros lugares
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19468) · [Clase siguiente →](#cl-19470)
+[← Clase anterior](#cl-19852) · [Clase siguiente →](#cl-19854)
 
-### Clase 3 de 4: Acusaciones contra Jesús y la religiosidad de su época {#cl-19470}
+### Clase 3 de 4: Acusaciones contra Jesús y la religiosidad de su época {#cl-19854}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Acusaciones contra Jesús y la religiosidad de su época» (unidad 0, objetivo 3, 2): los evangelios cuentan que Jesús criticó cumplir prácticas para ser visto olvidando la justicia y la misericordia, que fue acusado ante autoridades y que Pilato lo entregó para morir en la cruz.
@@ -754,9 +754,9 @@ Respuesta: Primero el Concilio busca testimonios
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19469) · [Clase siguiente →](#cl-19471)
+[← Clase anterior](#cl-19853) · [Clase siguiente →](#cl-19855)
 
-### Clase 4 de 4: El buen testimonio del cristiano ante el mundo {#cl-19471}
+### Clase 4 de 4: El buen testimonio del cristiano ante el mundo {#cl-19855}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El buen testimonio del cristiano ante el mundo» (unidad 0, objetivo 4, 1, 3): en la tradición evangélica se enseña que el creyente honra la muerte y la resurrección de Jesús cuando sus obras y su trato muestran amor, paz, paciencia, perdón y sinceridad.
@@ -983,7 +983,7 @@ Respuesta: Con mansedumbre y respeto, sin presionar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19470) · [Primera clase del OA siguiente →](rel-eva-7b-oar-01.md#cl-19472)
+[← Clase anterior](#cl-19854) · [Primera clase del OA siguiente →](rel-eva-7b-oar-01.md#cl-19856)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

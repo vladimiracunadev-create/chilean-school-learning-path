@@ -48,9 +48,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19241) · [Clase 2](#cl-19242) · [Clase 3](#cl-19243)
+**Clases de este OA:** [Clase 1](#cl-19625) · [Clase 2](#cl-19626) · [Clase 3](#cl-19627)
 
-### Clase 1 de 3: La traición y la humillación de Jesús {#cl-19241}
+### Clase 1 de 3: La traición y la humillación de Jesús {#cl-19625}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La traición y la humillación de Jesús» (unidad 0, objetivo 1): Mateo cuenta que Judas lo entregó, que sus amigos huyeron, que Pedro dijo no conocerlo y que otros se burlaron de él, mientras algunas personas se mantuvieron cerca.
@@ -303,9 +303,9 @@ Respuesta: En Mateo 26:69-75
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19242)
+[Clase siguiente →](#cl-19626)
 
-### Clase 2 de 3: El sentido de la muerte de Jesús {#cl-19242}
+### Clase 2 de 3: El sentido de la muerte de Jesús {#cl-19626}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El sentido de la muerte de Jesús» (unidad 0, objetivo 2): Marcos cuenta que Jesús murió en la cruz, que la cortina del templo se rasgó y que un centurión lo reconoció como Hijo de Dios; en esta tradición se enseña que entregó su vida una vez y para siempre.
@@ -539,9 +539,9 @@ Respuesta: Un jefe de soldados romanos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19241) · [Clase siguiente →](#cl-19243)
+[← Clase anterior](#cl-19625) · [Clase siguiente →](#cl-19627)
 
-### Clase 3 de 3: Jesús muestra su poder al resucitar {#cl-19243}
+### Clase 3 de 3: Jesús muestra su poder al resucitar {#cl-19627}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús muestra su poder al resucitar» (unidad 0, objetivo 3): los relatos cuentan que las mujeres hallaron la tumba vacía y recibieron la noticia de la resurrección, y que después Jesús se apareció a sus seguidores.
@@ -774,7 +774,7 @@ Respuesta: Marcos empieza con María Magdalena y Pablo con Pedro
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19242) · [Primera clase del OA siguiente →](rel-eva-4b-oar-01.md#cl-19244)
+[← Clase anterior](#cl-19626) · [Primera clase del OA siguiente →](rel-eva-4b-oar-01.md#cl-19628)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

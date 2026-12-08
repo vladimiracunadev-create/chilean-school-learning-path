@@ -51,9 +51,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19252) · [Clase 2](#cl-19253) · [Clase 3](#cl-19254) · [Clase 4](#cl-19255) · [Clase 5](#cl-19256) · [Clase 6](#cl-19257) · [Clase 7](#cl-19258)
+**Clases de este OA:** [Clase 1](#cl-19636) · [Clase 2](#cl-19637) · [Clase 3](#cl-19638) · [Clase 4](#cl-19639) · [Clase 5](#cl-19640) · [Clase 6](#cl-19641) · [Clase 7](#cl-19642)
 
-### Clase 1 de 7: Panorama del libro de Jueces {#cl-19252}
+### Clase 1 de 7: Panorama del libro de Jueces {#cl-19636}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Panorama del libro de Jueces» (unidad 2, objetivo 1): el libro cuenta la época después de Josué, cuando Dios levantaba jueces o líderes para ayudar a Israel; entre ellos están Débora, Gedeón, Jefté y Sansón.
@@ -276,9 +276,9 @@ Respuesta: No exactamente: en el libro, el juez también es líder del pueblo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-4b-oar-01.md#cl-19251) · [Clase siguiente →](#cl-19253)
+[← Última clase del OA anterior](rel-eva-4b-oar-01.md#cl-19635) · [Clase siguiente →](#cl-19637)
 
-### Clase 2 de 7: El ciclo: alejarse, clamar y ser restaurado {#cl-19253}
+### Clase 2 de 7: El ciclo: alejarse, clamar y ser restaurado {#cl-19637}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El ciclo: alejarse, clamar y ser restaurado» (unidad 2, objetivo 2): el libro repite un proceso: el pueblo olvida lo recibido, se aleja, pasa por una crisis, clama por ayuda y Dios lo restaura; la tradición lo compara con la vida de una persona creyente.
@@ -502,9 +502,9 @@ Respuesta: Arreglar el juego junto a otros
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19252) · [Clase siguiente →](#cl-19254)
+[← Clase anterior](#cl-19636) · [Clase siguiente →](#cl-19638)
 
-### Clase 3 de 7: Débora: una jueza sabia y valiente {#cl-19254}
+### Clase 3 de 7: Débora: una jueza sabia y valiente {#cl-19638}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Débora: una jueza sabia y valiente» (unidad 2, objetivo 3): Débora era profetisa y jueza; atendía bajo una palmera, llamó a Barac, lo acompañó y después cantaron para agradecer la victoria.
@@ -730,9 +730,9 @@ Respuesta: Después
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19253) · [Clase siguiente →](#cl-19255)
+[← Clase anterior](#cl-19637) · [Clase siguiente →](#cl-19639)
 
-### Clase 4 de 7: Gedeón: del miedo al valor {#cl-19255}
+### Clase 4 de 7: Gedeón: del miedo al valor {#cl-19639}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Gedeón: del miedo al valor» (unidad 2, objetivo 4): Gedeón trillaba trigo escondido; recibió el saludo de valiente guerrero, se sentía el menor, pidió una señal y obedeció de noche aunque tenía miedo.
@@ -966,9 +966,9 @@ Respuesta: Temor: actuar de noche. Obediencia: cumplir el encargo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19254) · [Clase siguiente →](#cl-19256)
+[← Clase anterior](#cl-19638) · [Clase siguiente →](#cl-19640)
 
-### Clase 5 de 7: La victoria de Gedeón con trescientos {#cl-19256}
+### Clase 5 de 7: La victoria de Gedeón con trescientos {#cl-19640}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La victoria de Gedeón con trescientos» (unidad 2, objetivo 5, 8): el relato cuenta que Dios redujo el grupo de Gedeón a trescientos y que con cuernos, cántaros y antorchas vencieron, para mostrar que la victoria venía de Dios.
@@ -1200,9 +1200,9 @@ Respuesta: Para que no pensaran que se salvaron por su propia fuerza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19255) · [Clase siguiente →](#cl-19257)
+[← Clase anterior](#cl-19639) · [Clase siguiente →](#cl-19641)
 
-### Clase 6 de 7: Jefté: rechazado, pero escogido {#cl-19257}
+### Clase 6 de 7: Jefté: rechazado, pero escogido {#cl-19641}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jefté: rechazado, pero escogido» (unidad 2, objetivo 6): los hermanos de Jefté lo echaron de la casa; tiempo después los ancianos lo buscaron para guiar al pueblo, y la tradición enseña que Dios tenía un plan para él.
@@ -1422,9 +1422,9 @@ Respuesta: No: primero preguntó y luego acordó con ellos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19256) · [Clase siguiente →](#cl-19258)
+[← Clase anterior](#cl-19640) · [Clase siguiente →](#cl-19642)
 
-### Clase 7 de 7: Sansón: la fuerza necesita carácter {#cl-19258}
+### Clase 7 de 7: Sansón: la fuerza necesita carácter {#cl-19642}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Sansón: la fuerza necesita carácter» (unidad 2, objetivo 7): Sansón tuvo una gran fuerza y desde antes de nacer fue apartado para Dios; descuidó su compromiso y perdió la fuerza, y al final volvió a clamar a Dios; la tradición relaciona carácter y unción.
@@ -1655,7 +1655,7 @@ Respuesta: Le falta carácter para cumplir lo acordado
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19257) · [Primera clase del OA siguiente →](rel-eva-4b-oar-03.md#cl-19259)
+[← Clase anterior](#cl-19641) · [Primera clase del OA siguiente →](rel-eva-4b-oar-03.md#cl-19643)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

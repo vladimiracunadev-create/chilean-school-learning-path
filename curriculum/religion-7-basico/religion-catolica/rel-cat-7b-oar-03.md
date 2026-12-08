@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19432) · [Clase 2](#cl-19433) · [Clase 3](#cl-19434) · [Clase 4](#cl-19435) · [Clase 5](#cl-19436) · [Clase 6](#cl-19437)
+**Clases de este OA:** [Clase 1](#cl-19816) · [Clase 2](#cl-19817) · [Clase 3](#cl-19818) · [Clase 4](#cl-19819) · [Clase 5](#cl-19820) · [Clase 6](#cl-19821)
 
-### Clase 1 de 6: Una persona con muchas dimensiones {#cl-19432}
+### Clase 1 de 6: Una persona con muchas dimensiones {#cl-19816}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «afectividad y sexualidad como parte de la persona» mediante la etapa de experiencia y preguntas de partida: una persona es una sola y a la vez tiene dimensiones corporal, afectiva, intelectual, social, moral y espiritual que se influyen entre sí.
@@ -257,9 +257,9 @@ Respuesta: No: el versículo habla de crecimiento, pero no entrega esa lista
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-7b-oar-01.md#cl-19467) · [Clase siguiente →](#cl-19433)
+[← Última clase del OA anterior](rel-cat-7b-oar-01.md#cl-19851) · [Clase siguiente →](#cl-19817)
 
-### Clase 2 de 6: El relato: imagen de Dios y soplo de vida {#cl-19433}
+### Clase 2 de 6: El relato: imagen de Dios y soplo de vida {#cl-19817}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «afectividad y sexualidad como parte de la persona» mediante la etapa de lo que dice la fuente: según el programa católico, Génesis cuenta que Dios creó al ser humano, hombre y mujer, a su imagen, lo formó del polvo, le dio aliento de vida y vio que lo creado era muy bueno.
@@ -474,9 +474,9 @@ Respuesta: Las lee como señal de una persona corporal y espiritual a la vez
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19432) · [Clase siguiente →](#cl-19434)
+[← Clase anterior](#cl-19816) · [Clase siguiente →](#cl-19818)
 
-### Clase 3 de 6: Afectividad, sexualidad y dignidad {#cl-19434}
+### Clase 3 de 6: Afectividad, sexualidad y dignidad {#cl-19818}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «afectividad y sexualidad como parte de la persona» mediante la etapa de comprensión y vocabulario: la afectividad reúne emociones, sentimientos y vínculos; la sexualidad es una dimensión de la persona que se vive con respeto; la dignidad es el valor que toda persona tiene siempre.
@@ -715,9 +715,9 @@ Respuesta: Vale lo mismo, porque toda persona tiene dignidad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19433) · [Clase siguiente →](#cl-19435)
+[← Clase anterior](#cl-19817) · [Clase siguiente →](#cl-19819)
 
-### Clase 4 de 6: Autocuidado y límites sobre el propio cuerpo {#cl-19435}
+### Clase 4 de 6: Autocuidado y límites sobre el propio cuerpo {#cl-19819}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «afectividad y sexualidad como parte de la persona» mediante la etapa de ejemplo aplicado a la vida: cuidarse incluye descansar, pedir ayuda, resguardar la intimidad y decidir sobre las muestras de afecto; pedir y respetar permiso protege la dignidad de ambas personas.
@@ -927,9 +927,9 @@ Respuesta: Contarlo a un adulto de confianza hasta recibir ayuda
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19434) · [Clase siguiente →](#cl-19436)
+[← Clase anterior](#cl-19818) · [Clase siguiente →](#cl-19820)
 
-### Clase 5 de 6: Conversar sobre los afectos sin burlas {#cl-19436}
+### Clase 5 de 6: Conversar sobre los afectos sin burlas {#cl-19820}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «afectividad y sexualidad como parte de la persona» mediante la etapa de diálogo y reflexión: un diálogo respetuoso sobre emociones y cambios del crecimiento evita burlas, rumores y presiones, y deja que cada persona decida qué comparte.
@@ -1143,9 +1143,9 @@ Respuesta: Aceptando que pase, sin insistir ni comentar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19435) · [Clase siguiente →](#cl-19437)
+[← Clase anterior](#cl-19819) · [Clase siguiente →](#cl-19821)
 
-### Clase 6 de 6: Repasamos persona, afectos y cuidado {#cl-19437}
+### Clase 6 de 6: Repasamos persona, afectos y cuidado {#cl-19821}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «afectividad y sexualidad como parte de la persona» mediante la etapa de cierre y autoevaluación: repasar las dimensiones de la persona, el relato de Génesis, las palabras clave, los límites y el amor que, según la tradición católica, respeta la dignidad.
@@ -1359,7 +1359,7 @@ Respuesta: Génesis 1,27, que la tradición relaciona con la dignidad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19436) · [Primera clase del OA siguiente →](rel-cat-7b-oar-04.md#cl-19450)
+[← Clase anterior](#cl-19820) · [Primera clase del OA siguiente →](rel-cat-7b-oar-04.md#cl-19834)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19630) · [Clase 2](#cl-19631) · [Clase 3](#cl-19632) · [Clase 4](#cl-19633) · [Clase 5](#cl-19634) · [Clase 6](#cl-19635)
+**Clases de este OA:** [Clase 1](#cl-20014) · [Clase 2](#cl-20015) · [Clase 3](#cl-20016) · [Clase 4](#cl-20017) · [Clase 5](#cl-20018) · [Clase 6](#cl-20019)
 
-### Clase 1 de 6: Entre lo que se dice y lo que se hace {#cl-19630}
+### Clase 1 de 6: Entre lo que se dice y lo que se hace {#cl-20014}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las bienaventuranzas: una espiritualidad que se hace vida» mediante la etapa de experiencia y preguntas de partida: la carta de Santiago enseña que una fe sin obras está muerta y pone el ejemplo de desear abrigo y alimento a alguien sin dárselos.
@@ -261,9 +261,9 @@ Respuesta: Entregarle los apuntes y acordar un momento para revisar lo pendiente
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-1m-oar-02.md#cl-19617) · [Clase siguiente →](#cl-19631)
+[← Última clase del OA anterior](rel-cat-1m-oar-02.md#cl-20001) · [Clase siguiente →](#cl-20015)
 
-### Clase 2 de 6: El relato de las bienaventuranzas {#cl-19631}
+### Clase 2 de 6: El relato de las bienaventuranzas {#cl-20015}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las bienaventuranzas: una espiritualidad que se hace vida» mediante la etapa de lo que dice la fuente: Mateo cuenta que Jesús subió a un monte, se sentó y enseñó a sus discípulos quiénes son felices: los pobres de espíritu, los que lloran, los mansos, los que tienen hambre y sed de justicia, los misericordiosos, los limpios de corazón, los que trabajan por la paz y los perseguidos por la justicia.
@@ -484,9 +484,9 @@ Respuesta: No es fiel: el relato promete algo a los perseguidos, pero la clase n
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19630) · [Clase siguiente →](#cl-19632)
+[← Clase anterior](#cl-20014) · [Clase siguiente →](#cl-20016)
 
-### Clase 3 de 6: Pobreza de espíritu, mansedumbre y misericordia {#cl-19632}
+### Clase 3 de 6: Pobreza de espíritu, mansedumbre y misericordia {#cl-20016}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las bienaventuranzas: una espiritualidad que se hace vida» mediante la etapa de comprensión y vocabulario: Gaudete et exsultate presenta las bienaventuranzas como el camino que Jesús explicó para ser santo y como carné de identidad del cristiano, e interpreta cada una para la vida actual.
@@ -702,9 +702,9 @@ Respuesta: Un rasgo de pobreza de espíritu: reconoce límites y se abre a otras
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19631) · [Clase siguiente →](#cl-19633)
+[← Clase anterior](#cl-20015) · [Clase siguiente →](#cl-20017)
 
-### Clase 4 de 6: Hambre de justicia y trabajo por la paz hoy {#cl-19633}
+### Clase 4 de 6: Hambre de justicia y trabajo por la paz hoy {#cl-20017}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las bienaventuranzas: una espiritualidad que se hace vida» mediante la etapa de ejemplo aplicado a la vida: en las bienaventuranzas Jesús llama felices a quienes tienen hambre y sed de justicia y a quienes trabajan por la paz; en esta tradición se enseña que eso pide acciones concretas y pacíficas.
@@ -918,9 +918,9 @@ Respuesta: Una carta respetuosa, revisada por la profesora, que pida soluciones 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19632) · [Clase siguiente →](#cl-19634)
+[← Clase anterior](#cl-20016) · [Clase siguiente →](#cl-20018)
 
-### Clase 5 de 6: Diálogo: valores que otros también reconocen {#cl-19634}
+### Clase 5 de 6: Diálogo: valores que otros también reconocen {#cl-20018}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las bienaventuranzas: una espiritualidad que se hace vida» mediante la etapa de diálogo y reflexión: la misericordia que proclaman las bienaventuranzas puede reconocerse en personas cristianas y no cristianas; Gaudete et exsultate la describe como dar, ayudar y servir, y también perdonar y comprender.
@@ -1130,9 +1130,9 @@ Respuesta: Se puede afirmar que ayudó a ese vecino, no que sea la más generosa
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19633) · [Clase siguiente →](#cl-19635)
+[← Clase anterior](#cl-20017) · [Clase siguiente →](#cl-20019)
 
-### Clase 6 de 6: Cierre: actualizar las bienaventuranzas {#cl-19635}
+### Clase 6 de 6: Cierre: actualizar las bienaventuranzas {#cl-20019}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las bienaventuranzas: una espiritualidad que se hace vida» mediante la etapa de cierre y autoevaluación: repasar el relato, el sentido de cada actitud y su relación con las obras para expresar una actualización propia o argumentada.
@@ -1360,7 +1360,7 @@ Respuesta: Altera el sentido; puede decir: «Pide justicia con firmeza y sin vio
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19634) · [Primera clase del OA siguiente →](rel-cat-1m-oar-01.md#cl-19606)
+[← Clase anterior](#cl-20018) · [Primera clase del OA siguiente →](rel-cat-1m-oar-01.md#cl-19990)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

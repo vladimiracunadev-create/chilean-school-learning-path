@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18467) · [Clase 2](#cl-18468) · [Clase 3](#cl-18469) · [Clase 4](#cl-18470) · [Clase 5](#cl-18471) · [Clase 6](#cl-18472)
+**Clases de este OA:** [Clase 1](#cl-18515) · [Clase 2](#cl-18516) · [Clase 3](#cl-18517) · [Clase 4](#cl-18518) · [Clase 5](#cl-18519) · [Clase 6](#cl-18520)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Planificar y escribir un reportaje {#cl-18467}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Planificar y escribir un reportaje {#cl-18515}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y escribir un reportaje» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Planificar y escribir un reportaje.
@@ -248,9 +248,9 @@ Respuesta: Es un reportaje
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leli-nm1-oad-10.md#cl-18466) · [Clase siguiente →](#cl-18468)
+[← Última clase del OA anterior](epja-leli-nm1-oad-10.md#cl-18514) · [Clase siguiente →](#cl-18516)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Planificar y escribir un reportaje {#cl-18468}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Planificar y escribir un reportaje {#cl-18516}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y escribir un reportaje» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Planificar y escribir un reportaje.
@@ -454,9 +454,9 @@ Respuesta: Audiencia: la comunidad del barrio
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18467) · [Clase siguiente →](#cl-18469)
+[← Clase anterior](#cl-18515) · [Clase siguiente →](#cl-18517)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Planificar y escribir un reportaje {#cl-18469}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Planificar y escribir un reportaje {#cl-18517}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y escribir un reportaje» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Planificar y escribir un reportaje.
@@ -660,9 +660,9 @@ Respuesta: Pregunta guía: ¿cómo cambió la lectura en el barrio con la biblio
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18468) · [Clase siguiente →](#cl-18470)
+[← Clase anterior](#cl-18516) · [Clase siguiente →](#cl-18518)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Planificar y escribir un reportaje {#cl-18470}
+### Clase 4 de 6: Practicar juntos con apoyo: Planificar y escribir un reportaje {#cl-18518}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y escribir un reportaje» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Planificar y escribir un reportaje.
@@ -866,9 +866,9 @@ Respuesta: Con el tiempo, el taller se organizó en turnos.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18469) · [Clase siguiente →](#cl-18471)
+[← Clase anterior](#cl-18517) · [Clase siguiente →](#cl-18519)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Planificar y escribir un reportaje {#cl-18471}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Planificar y escribir un reportaje {#cl-18519}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y escribir un reportaje» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Planificar y escribir un reportaje.
@@ -1073,9 +1073,9 @@ Respuesta: Se quita porque rompe la coherencia
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18470) · [Clase siguiente →](#cl-18472)
+[← Clase anterior](#cl-18518) · [Clase siguiente →](#cl-18520)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Planificar y escribir un reportaje {#cl-18472}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Planificar y escribir un reportaje {#cl-18520}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y escribir un reportaje» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Planificar y escribir un reportaje.
@@ -1279,7 +1279,7 @@ Respuesta: Se quita el párrafo ajeno
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18471) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-12.md#cl-18473)
+[← Clase anterior](#cl-18519) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-12.md#cl-18521)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

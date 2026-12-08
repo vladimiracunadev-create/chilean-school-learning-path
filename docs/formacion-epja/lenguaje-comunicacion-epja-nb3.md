@@ -42,12 +42,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy parto de las historias que ya conozco para mirar quién es y cómo actúa un personaje. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-01.md#cl-20048) |
-| 2 | Hoy aprendo las palabras para analizar un personaje: función, rasgos físicos, perfil psicológico y voz propia. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-01.md#cl-20049) |
-| 3 | Hoy veo paso a paso cómo se pasa de lo que el texto dice a lo que se puede inferir de un personaje. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-01.md#cl-20050) |
-| 4 | Hoy practico el diálogo para conversar sobre personajes: tomar turnos, reformular y buscar acuerdos. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-01.md#cl-20051) |
-| 5 | Hoy aplico el análisis a un cuento ligado a una comunidad, mirando cuándo se escribió, para quién y cómo se recibe. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-01.md#cl-20052) |
-| 6 | Hoy reviso lo logrado: caracterizo un personaje completo y decido qué quiero repasar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-01.md#cl-20053) |
+| 1 | Hoy parto de las historias que ya conozco para mirar quién es y cómo actúa un personaje. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-01.md#cl-20432) |
+| 2 | Hoy aprendo las palabras para analizar un personaje: función, rasgos físicos, perfil psicológico y voz propia. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-01.md#cl-20433) |
+| 3 | Hoy veo paso a paso cómo se pasa de lo que el texto dice a lo que se puede inferir de un personaje. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-01.md#cl-20434) |
+| 4 | Hoy practico el diálogo para conversar sobre personajes: tomar turnos, reformular y buscar acuerdos. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-01.md#cl-20435) |
+| 5 | Hoy aplico el análisis a un cuento ligado a una comunidad, mirando cuándo se escribió, para quién y cómo se recibe. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-01.md#cl-20436) |
+| 6 | Hoy reviso lo logrado: caracterizo un personaje completo y decido qué quiero repasar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-01.md#cl-20437) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 
@@ -64,12 +64,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy parto de las canciones, dichos y mensajes que ya conozco para conversar sobre un poema. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-02.md#cl-20054) |
-| 2 | Hoy aprendo el vocabulario para nombrar tema, ánimo y figuras literarias de un poema. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-02.md#cl-20055) |
-| 3 | Hoy veo paso a paso una ruta de cinco etapas para analizar un poema. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-02.md#cl-20056) |
-| 4 | Hoy practico con apoyo el diálogo sobre un poema: turnos, reformulación y acuerdos. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-02.md#cl-20057) |
-| 5 | Hoy aplico lo aprendido a un espacio de la comunidad donde se comparten emociones con cuidado. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-02.md#cl-20058) |
-| 6 | Hoy reviso lo logrado: analizo un poema completo, converso sobre él y decido qué repasar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-02.md#cl-20059) |
+| 1 | Hoy parto de las canciones, dichos y mensajes que ya conozco para conversar sobre un poema. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-02.md#cl-20438) |
+| 2 | Hoy aprendo el vocabulario para nombrar tema, ánimo y figuras literarias de un poema. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-02.md#cl-20439) |
+| 3 | Hoy veo paso a paso una ruta de cinco etapas para analizar un poema. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-02.md#cl-20440) |
+| 4 | Hoy practico con apoyo el diálogo sobre un poema: turnos, reformulación y acuerdos. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-02.md#cl-20441) |
+| 5 | Hoy aplico lo aprendido a un espacio de la comunidad donde se comparten emociones con cuidado. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-02.md#cl-20442) |
+| 6 | Hoy reviso lo logrado: analizo un poema completo, converso sobre él y decido qué repasar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-02.md#cl-20443) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 
@@ -86,12 +86,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy parto de los apodos y dichos que uso para descubrir que las palabras tienen más de un sentido. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-03.md#cl-20060) |
-| 2 | Hoy reconozco la metáfora y las palabras para explicar qué une sus dos términos. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-03.md#cl-20061) |
-| 3 | Hoy veo paso a paso cómo comprender un poema y registrar el análisis en una tabla. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-03.md#cl-20062) |
-| 4 | Hoy practico con apoyo cómo explorar ideas propias y ajenas sobre un poema. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-03.md#cl-20063) |
-| 5 | Hoy aplico el análisis y el diálogo para decidir sobre un poema de la comunidad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-03.md#cl-20064) |
-| 6 | Hoy reviso lo logrado: interpreto un poema, evalúo cómo dialogué y elijo qué repasar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-03.md#cl-20065) |
+| 1 | Hoy parto de los apodos y dichos que uso para descubrir que las palabras tienen más de un sentido. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-03.md#cl-20444) |
+| 2 | Hoy reconozco la metáfora y las palabras para explicar qué une sus dos términos. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-03.md#cl-20445) |
+| 3 | Hoy veo paso a paso cómo comprender un poema y registrar el análisis en una tabla. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-03.md#cl-20446) |
+| 4 | Hoy practico con apoyo cómo explorar ideas propias y ajenas sobre un poema. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-03.md#cl-20447) |
+| 5 | Hoy aplico el análisis y el diálogo para decidir sobre un poema de la comunidad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-03.md#cl-20448) |
+| 6 | Hoy reviso lo logrado: interpreto un poema, evalúo cómo dialogué y elijo qué repasar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-03.md#cl-20449) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 
@@ -107,12 +107,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy parto de cómo me presento en la vida diaria para entender qué es un autorretrato. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-04.md#cl-20066) |
-| 2 | Hoy reconozco los recursos que enriquecen una descripción: adjetivos, comparación, metáfora y enumeración. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-04.md#cl-20067) |
-| 3 | Hoy veo paso a paso cómo pasar de una lista de ideas a un borrador ordenado. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-04.md#cl-20068) |
-| 4 | Hoy practico con apoyo cómo mejorar un borrador: precisar, concordar y agregar imágenes. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-04.md#cl-20069) |
-| 5 | Hoy aplico lo aprendido para escribir un autorretrato destinado a un libro de la comunidad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-04.md#cl-20070) |
-| 6 | Hoy reviso mi autorretrato con una pauta y decido qué seguir practicando. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-04.md#cl-20071) |
+| 1 | Hoy parto de cómo me presento en la vida diaria para entender qué es un autorretrato. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-04.md#cl-20450) |
+| 2 | Hoy reconozco los recursos que enriquecen una descripción: adjetivos, comparación, metáfora y enumeración. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-04.md#cl-20451) |
+| 3 | Hoy veo paso a paso cómo pasar de una lista de ideas a un borrador ordenado. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-04.md#cl-20452) |
+| 4 | Hoy practico con apoyo cómo mejorar un borrador: precisar, concordar y agregar imágenes. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-04.md#cl-20453) |
+| 5 | Hoy aplico lo aprendido para escribir un autorretrato destinado a un libro de la comunidad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-04.md#cl-20454) |
+| 6 | Hoy reviso mi autorretrato con una pauta y decido qué seguir practicando. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-04.md#cl-20455) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 
@@ -140,12 +140,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy separo lo que se puede comprobar de lo que alguien piensa, algo que ya haces cuando escuchas un comentario del barrio. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-05.md#cl-20072) |
-| 2 | Hoy aprendo los nombres de las palabras que delatan una opinión: adjetivos, adverbios y verbos. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-05.md#cl-20073) |
-| 3 | Hoy sigo un método paso a paso para clasificar las oraciones de un artículo y entender cómo se unen. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-05.md#cl-20074) |
-| 4 | Hoy practico con apoyo: uso una tabla para revisar si una nota dice lo que los datos muestran. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-05.md#cl-20075) |
-| 5 | Hoy distingo hechos y opiniones cuando alguien habla, para decidir qué apoyar en una reunión de la comunidad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-05.md#cl-20076) |
-| 6 | Hoy reviso lo que logré: clasifico, explico con señales y verbos, y decido qué debo repasar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-05.md#cl-20077) |
+| 1 | Hoy separo lo que se puede comprobar de lo que alguien piensa, algo que ya haces cuando escuchas un comentario del barrio. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-05.md#cl-20456) |
+| 2 | Hoy aprendo los nombres de las palabras que delatan una opinión: adjetivos, adverbios y verbos. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-05.md#cl-20457) |
+| 3 | Hoy sigo un método paso a paso para clasificar las oraciones de un artículo y entender cómo se unen. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-05.md#cl-20458) |
+| 4 | Hoy practico con apoyo: uso una tabla para revisar si una nota dice lo que los datos muestran. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-05.md#cl-20459) |
+| 5 | Hoy distingo hechos y opiniones cuando alguien habla, para decidir qué apoyar en una reunión de la comunidad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-05.md#cl-20460) |
+| 6 | Hoy reviso lo que logré: clasifico, explico con señales y verbos, y decido qué debo repasar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-05.md#cl-20461) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 
@@ -161,12 +161,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy descubro de qué trata un texto y qué es lo más importante que dice sobre eso. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-06.md#cl-20078) |
-| 2 | Hoy aprendo las palabras para analizar un texto por párrafos: oración clave, apoyo, palabras que se repiten. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-06.md#cl-20079) |
-| 3 | Hoy sigo una estrategia en cuatro pasos para analizar un texto: mirar, preguntar, subrayar y reconstruir. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-06.md#cl-20080) |
-| 4 | Hoy practico con apoyo: separo idea principal, detalles y datos, y descarto resúmenes tramposos. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-06.md#cl-20081) |
-| 5 | Hoy aplico el análisis a una charla del trabajo: escucho, registro el tema, la idea y las acciones. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-06.md#cl-20082) |
-| 6 | Hoy reviso mi análisis completo: tema, idea principal, apoyos y resumen, y decido qué mejorar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-06.md#cl-20083) |
+| 1 | Hoy descubro de qué trata un texto y qué es lo más importante que dice sobre eso. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-06.md#cl-20462) |
+| 2 | Hoy aprendo las palabras para analizar un texto por párrafos: oración clave, apoyo, palabras que se repiten. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-06.md#cl-20463) |
+| 3 | Hoy sigo una estrategia en cuatro pasos para analizar un texto: mirar, preguntar, subrayar y reconstruir. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-06.md#cl-20464) |
+| 4 | Hoy practico con apoyo: separo idea principal, detalles y datos, y descarto resúmenes tramposos. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-06.md#cl-20465) |
+| 5 | Hoy aplico el análisis a una charla del trabajo: escucho, registro el tema, la idea y las acciones. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-06.md#cl-20466) |
+| 6 | Hoy reviso mi análisis completo: tema, idea principal, apoyos y resumen, y decido qué mejorar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-06.md#cl-20467) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 
@@ -184,12 +184,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy convierto un texto en un esquema para ver de un vistazo cómo se ordena la información. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-07.md#cl-20084) |
-| 2 | Hoy aprendo los nombres de los organizadores y cuál conviene para cada tipo de información. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-07.md#cl-20085) |
-| 3 | Hoy armo un mapa conceptual paso a paso, desde subrayar los conceptos hasta revisar los enlaces. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-07.md#cl-20086) |
-| 4 | Hoy practico con apoyo cómo llenar un cuadro comparativo y sacar conclusiones de él. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-07.md#cl-20087) |
-| 5 | Hoy reconozco estereotipos en avisos y los ordeno en un cuadro para analizarlos con criterio. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-07.md#cl-20088) |
-| 6 | Hoy reviso un organizador con errores, lo corrijo y decido qué debo cuidar en los míos. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-07.md#cl-20089) |
+| 1 | Hoy convierto un texto en un esquema para ver de un vistazo cómo se ordena la información. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-07.md#cl-20468) |
+| 2 | Hoy aprendo los nombres de los organizadores y cuál conviene para cada tipo de información. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-07.md#cl-20469) |
+| 3 | Hoy armo un mapa conceptual paso a paso, desde subrayar los conceptos hasta revisar los enlaces. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-07.md#cl-20470) |
+| 4 | Hoy practico con apoyo cómo llenar un cuadro comparativo y sacar conclusiones de él. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-07.md#cl-20471) |
+| 5 | Hoy reconozco estereotipos en avisos y los ordeno en un cuadro para analizarlos con criterio. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-07.md#cl-20472) |
+| 6 | Hoy reviso un organizador con errores, lo corrijo y decido qué debo cuidar en los míos. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-07.md#cl-20473) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 
@@ -207,12 +207,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy descubro qué es una infografía y cómo une pocas palabras con imágenes para informar rápido. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-08.md#cl-20090) |
-| 2 | Hoy aprendo las partes de una infografía y qué función cumple cada una. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-08.md#cl-20091) |
-| 3 | Hoy sintetizo paso a paso un texto para convertirlo en los bloques de una infografía. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-08.md#cl-20092) |
-| 4 | Hoy practico con apoyo cómo mostrar cifras en una infografía sin confundir a quien la lee. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-08.md#cl-20093) |
-| 5 | Hoy aplico lo aprendido a un encargo de la comunidad, cuidando el mensaje y evitando estereotipos. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-08.md#cl-20094) |
-| 6 | Hoy evalúo una infografía con una pauta, propongo mejoras y decido qué reforzar en la mía. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-08.md#cl-20095) |
+| 1 | Hoy descubro qué es una infografía y cómo une pocas palabras con imágenes para informar rápido. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-08.md#cl-20474) |
+| 2 | Hoy aprendo las partes de una infografía y qué función cumple cada una. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-08.md#cl-20475) |
+| 3 | Hoy sintetizo paso a paso un texto para convertirlo en los bloques de una infografía. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-08.md#cl-20476) |
+| 4 | Hoy practico con apoyo cómo mostrar cifras en una infografía sin confundir a quien la lee. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-08.md#cl-20477) |
+| 5 | Hoy aplico lo aprendido a un encargo de la comunidad, cuidando el mensaje y evitando estereotipos. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-08.md#cl-20478) |
+| 6 | Hoy evalúo una infografía con una pauta, propongo mejoras y decido qué reforzar en la mía. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-08.md#cl-20479) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 
@@ -238,12 +238,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy reconozco qué es una entrevista a partir de las preguntas y respuestas que ya conozco de la vida diaria. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-09.md#cl-20096) |
-| 2 | Hoy nombro las partes de una entrevista para poder encontrarlas y hablar de ellas con precisión. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-09.md#cl-20097) |
-| 3 | Hoy sigo, paso a paso, un método para analizar una entrevista y comprobar que se entiende. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-09.md#cl-20098) |
-| 4 | Hoy practico, con apoyo, el análisis de una entrevista fijándome en las preguntas abiertas y las respuestas. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-09.md#cl-20099) |
-| 5 | Hoy aplico el análisis a una entrevista de trabajo, una situación frecuente en la vida adulta. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-09.md#cl-20100) |
-| 6 | Hoy reviso lo aprendido analizando una entrevista completa y detectando lo que no encaja. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-09.md#cl-20101) |
+| 1 | Hoy reconozco qué es una entrevista a partir de las preguntas y respuestas que ya conozco de la vida diaria. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-09.md#cl-20480) |
+| 2 | Hoy nombro las partes de una entrevista para poder encontrarlas y hablar de ellas con precisión. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-09.md#cl-20481) |
+| 3 | Hoy sigo, paso a paso, un método para analizar una entrevista y comprobar que se entiende. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-09.md#cl-20482) |
+| 4 | Hoy practico, con apoyo, el análisis de una entrevista fijándome en las preguntas abiertas y las respuestas. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-09.md#cl-20483) |
+| 5 | Hoy aplico el análisis a una entrevista de trabajo, una situación frecuente en la vida adulta. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-09.md#cl-20484) |
+| 6 | Hoy reviso lo aprendido analizando una entrevista completa y detectando lo que no encaja. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-09.md#cl-20485) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 
@@ -261,12 +261,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy escucho y miro las preguntas que uso a diario para descubrir que no todas llevan signos de interrogación. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-10.md#cl-20102) |
-| 2 | Hoy conozco las palabras interrogativas y su tilde, y las distingo de sus parecidas sin tilde. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-10.md#cl-20103) |
-| 3 | Hoy sigo un método de tres pasos para corregir preguntas: identificar el tipo, poner signos y poner tildes. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-10.md#cl-20104) |
-| 4 | Hoy practico reconociendo preguntas dentro de un relato, donde se mezclan con otras palabras parecidas. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-10.md#cl-20105) |
-| 5 | Hoy aplico lo aprendido corrigiendo un correo para pedir una entrevista en la comunidad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-10.md#cl-20106) |
-| 6 | Hoy reviso mis logros: reconozco, escribo y corrijo preguntas directas e indirectas en una entrevista. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-10.md#cl-20107) |
+| 1 | Hoy escucho y miro las preguntas que uso a diario para descubrir que no todas llevan signos de interrogación. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-10.md#cl-20486) |
+| 2 | Hoy conozco las palabras interrogativas y su tilde, y las distingo de sus parecidas sin tilde. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-10.md#cl-20487) |
+| 3 | Hoy sigo un método de tres pasos para corregir preguntas: identificar el tipo, poner signos y poner tildes. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-10.md#cl-20488) |
+| 4 | Hoy practico reconociendo preguntas dentro de un relato, donde se mezclan con otras palabras parecidas. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-10.md#cl-20489) |
+| 5 | Hoy aplico lo aprendido corrigiendo un correo para pedir una entrevista en la comunidad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-10.md#cl-20490) |
+| 6 | Hoy reviso mis logros: reconozco, escribo y corrijo preguntas directas e indirectas en una entrevista. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-10.md#cl-20491) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 
@@ -284,12 +284,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy descubro las palabras que unen las ideas de un texto, como las que ya usas al contar algo. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-11.md#cl-20108) |
-| 2 | Hoy aprendo a reconocer sinónimos, hiperónimos e hipónimos, que evitan repetir palabras. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-11.md#cl-20109) |
-| 3 | Hoy sigo, paso a paso, las palabras que ordenan y relacionan las ideas de una información. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-11.md#cl-20110) |
-| 4 | Hoy practico, con apoyo, siguiendo una cadena de palabras que nombran lo mismo y los vacíos que no repiten. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-11.md#cl-20111) |
-| 5 | Hoy aplico los recursos de cohesión a una información sobre prevención en la comunidad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-11.md#cl-20112) |
-| 6 | Hoy reviso lo aprendido mejorando un texto repetitivo con los recursos de cohesión. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-11.md#cl-20113) |
+| 1 | Hoy descubro las palabras que unen las ideas de un texto, como las que ya usas al contar algo. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-11.md#cl-20492) |
+| 2 | Hoy aprendo a reconocer sinónimos, hiperónimos e hipónimos, que evitan repetir palabras. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-11.md#cl-20493) |
+| 3 | Hoy sigo, paso a paso, las palabras que ordenan y relacionan las ideas de una información. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-11.md#cl-20494) |
+| 4 | Hoy practico, con apoyo, siguiendo una cadena de palabras que nombran lo mismo y los vacíos que no repiten. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-11.md#cl-20495) |
+| 5 | Hoy aplico los recursos de cohesión a una información sobre prevención en la comunidad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-11.md#cl-20496) |
+| 6 | Hoy reviso lo aprendido mejorando un texto repetitivo con los recursos de cohesión. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-11.md#cl-20497) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 
@@ -307,12 +307,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy preparo el comienzo de mi entrevista: pienso para qué la escribo, quién la leerá y a quién preguntar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-12.md#cl-20114) |
-| 2 | Hoy conozco la ficha de planificación y el vocabulario para ordenar preguntas. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-12.md#cl-20115) |
-| 3 | Hoy veo cómo se pasa de apuntes sueltos a un primer borrador de entrevista. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-12.md#cl-20116) |
-| 4 | Hoy practico la revisión: busco qué mejorar en un borrador antes de reescribirlo. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-12.md#cl-20117) |
-| 5 | Hoy aplico la reescritura: mejoro un texto revisado para que sea claro, variado y unido. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-12.md#cl-20118) |
-| 6 | Hoy edito mi entrevista para publicarla y reviso todo el proceso que seguí. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-12.md#cl-20119) |
+| 1 | Hoy preparo el comienzo de mi entrevista: pienso para qué la escribo, quién la leerá y a quién preguntar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-12.md#cl-20498) |
+| 2 | Hoy conozco la ficha de planificación y el vocabulario para ordenar preguntas. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-12.md#cl-20499) |
+| 3 | Hoy veo cómo se pasa de apuntes sueltos a un primer borrador de entrevista. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-12.md#cl-20500) |
+| 4 | Hoy practico la revisión: busco qué mejorar en un borrador antes de reescribirlo. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-12.md#cl-20501) |
+| 5 | Hoy aplico la reescritura: mejoro un texto revisado para que sea claro, variado y unido. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-12.md#cl-20502) |
+| 6 | Hoy edito mi entrevista para publicarla y reviso todo el proceso que seguí. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-12.md#cl-20503) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 
@@ -341,12 +341,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy parto de los avisos que veo a diario y descubro qué quieren lograr y a quién muestran. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-13.md#cl-20120) |
-| 2 | Hoy aprendo a nombrar las partes de un aviso y a distinguir estereotipo de prejuicio. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-13.md#cl-20121) |
-| 3 | Hoy sigo cuatro pasos para analizar un aviso que se escucha. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-13.md#cl-20122) |
-| 4 | Hoy practico el análisis completo con apoyo, mirando eslogan, foto y letra pequeña. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-13.md#cl-20123) |
-| 5 | Hoy aplico el análisis para revisar y crear un aviso útil para la comunidad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-13.md#cl-20124) |
-| 6 | Hoy compruebo lo aprendido analizando un aviso nuevo y decido qué repasar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-13.md#cl-20125) |
+| 1 | Hoy parto de los avisos que veo a diario y descubro qué quieren lograr y a quién muestran. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-13.md#cl-20504) |
+| 2 | Hoy aprendo a nombrar las partes de un aviso y a distinguir estereotipo de prejuicio. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-13.md#cl-20505) |
+| 3 | Hoy sigo cuatro pasos para analizar un aviso que se escucha. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-13.md#cl-20506) |
+| 4 | Hoy practico el análisis completo con apoyo, mirando eslogan, foto y letra pequeña. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-13.md#cl-20507) |
+| 5 | Hoy aplico el análisis para revisar y crear un aviso útil para la comunidad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-13.md#cl-20508) |
+| 6 | Hoy compruebo lo aprendido analizando un aviso nuevo y decido qué repasar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-13.md#cl-20509) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 
@@ -364,12 +364,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy parto de los conflictos de la vida diaria para entender una escena de teatro. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-14.md#cl-20126) |
-| 2 | Hoy aprendo las palabras para analizar: protagonista, antagonista, motivación y tipo de conflicto. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-14.md#cl-20127) |
-| 3 | Hoy sigo un procedimiento paso a paso para analizar personaje y conflicto. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-14.md#cl-20128) |
-| 4 | Hoy practico con apoyo cómo el contexto en que se escribe y se lee una obra cambia su sentido. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-14.md#cl-20129) |
-| 5 | Hoy aplico el análisis dramático a un conflicto de la comunidad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-14.md#cl-20130) |
-| 6 | Hoy reviso lo logrado analizando una escena nueva con un dilema. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-14.md#cl-20131) |
+| 1 | Hoy parto de los conflictos de la vida diaria para entender una escena de teatro. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-14.md#cl-20510) |
+| 2 | Hoy aprendo las palabras para analizar: protagonista, antagonista, motivación y tipo de conflicto. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-14.md#cl-20511) |
+| 3 | Hoy sigo un procedimiento paso a paso para analizar personaje y conflicto. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-14.md#cl-20512) |
+| 4 | Hoy practico con apoyo cómo el contexto en que se escribe y se lee una obra cambia su sentido. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-14.md#cl-20513) |
+| 5 | Hoy aplico el análisis dramático a un conflicto de la comunidad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-14.md#cl-20514) |
+| 6 | Hoy reviso lo logrado analizando una escena nueva con un dilema. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-14.md#cl-20515) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 
@@ -386,12 +386,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy reconozco figuras que se repiten en historias, teleseries y chistes. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-15.md#cl-20132) |
-| 2 | Hoy aprendo los nombres y rasgos de algunos personajes tipo. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-15.md#cl-20133) |
-| 3 | Hoy sigo cuatro etapas para analizar un personaje tipo comparándolo con su modelo. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-15.md#cl-20134) |
-| 4 | Hoy practico con apoyo usando una comedia clásica para ver cómo los tipos critican a la sociedad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-15.md#cl-20135) |
-| 5 | Hoy aplico el análisis a un personaje tipo de la vida de barrio y reflexiono sobre su efecto. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-15.md#cl-20136) |
-| 6 | Hoy reviso lo aprendido analizando cómo evoluciona un personaje tipo. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-15.md#cl-20137) |
+| 1 | Hoy reconozco figuras que se repiten en historias, teleseries y chistes. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-15.md#cl-20516) |
+| 2 | Hoy aprendo los nombres y rasgos de algunos personajes tipo. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-15.md#cl-20517) |
+| 3 | Hoy sigo cuatro etapas para analizar un personaje tipo comparándolo con su modelo. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-15.md#cl-20518) |
+| 4 | Hoy practico con apoyo usando una comedia clásica para ver cómo los tipos critican a la sociedad. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-15.md#cl-20519) |
+| 5 | Hoy aplico el análisis a un personaje tipo de la vida de barrio y reflexiono sobre su efecto. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-15.md#cl-20520) |
+| 6 | Hoy reviso lo aprendido analizando cómo evoluciona un personaje tipo. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-15.md#cl-20521) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 
@@ -408,12 +408,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy descubro que ya discuto ideas a diario y aprendo en qué se diferencia debatir de pelear. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-16.md#cl-20138) |
-| 2 | Hoy aprendo las partes de un debate y las palabras para participar en él. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-16.md#cl-20139) |
-| 3 | Hoy aprendo paso a paso a sintetizar un texto y ordenar la información para debatir. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-16.md#cl-20140) |
-| 4 | Hoy practico con apoyo cómo respetar turnos, reformular y responder. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-16.md#cl-20141) |
-| 5 | Hoy aplico lo aprendido y planifico un debate completo sobre un conflicto de una obra. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-16.md#cl-20142) |
-| 6 | Hoy reviso cómo participo: escuchar, sintetizar, buscar acuerdos y decidir qué mejorar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-16.md#cl-20143) |
+| 1 | Hoy descubro que ya discuto ideas a diario y aprendo en qué se diferencia debatir de pelear. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-16.md#cl-20522) |
+| 2 | Hoy aprendo las partes de un debate y las palabras para participar en él. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-16.md#cl-20523) |
+| 3 | Hoy aprendo paso a paso a sintetizar un texto y ordenar la información para debatir. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-16.md#cl-20524) |
+| 4 | Hoy practico con apoyo cómo respetar turnos, reformular y responder. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-16.md#cl-20525) |
+| 5 | Hoy aplico lo aprendido y planifico un debate completo sobre un conflicto de una obra. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-16.md#cl-20526) |
+| 6 | Hoy reviso cómo participo: escuchar, sintetizar, buscar acuerdos y decidir qué mejorar. | [Educación Básica Nivel 3](../../curriculum/epja-basica-n3/lenguaje-comunicacion-epja-nb3/epja-leco-nb3-oad-16.md#cl-20527) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/614/articles-247927_recurso_14.pdf)
 

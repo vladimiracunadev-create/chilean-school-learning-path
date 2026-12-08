@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20162) · [Clase 2](#cl-20163) · [Clase 3](#cl-20164) · [Clase 4](#cl-20165) · [Clase 5](#cl-20166) · [Clase 6](#cl-20167)
+**Clases de este OA:** [Clase 1](#cl-20546) · [Clase 2](#cl-20547) · [Clase 3](#cl-20548) · [Clase 4](#cl-20549) · [Clase 5](#cl-20550) · [Clase 6](#cl-20551)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Explicar soluciones propias y procedimientos utilizados para resolver problemas {#cl-20162}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Explicar soluciones propias y procedimientos utilizados para resolver problemas {#cl-20546}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar soluciones propias y procedimientos utilizados para resolver problemas» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Explicar soluciones propias y procedimientos utilizados para resolver problemas.
@@ -248,9 +248,9 @@ Respuesta: −6
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nb3-oad-03.md#cl-20161) · [Clase siguiente →](#cl-20163)
+[← Última clase del OA anterior](epja-mate-nb3-oad-03.md#cl-20545) · [Clase siguiente →](#cl-20547)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Explicar soluciones propias y procedimientos utilizados para resolver problemas {#cl-20163}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Explicar soluciones propias y procedimientos utilizados para resolver problemas {#cl-20547}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar soluciones propias y procedimientos utilizados para resolver problemas» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Explicar soluciones propias y procedimientos utilizados para resolver problemas.
@@ -454,9 +454,9 @@ Respuesta: −3/4
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20162) · [Clase siguiente →](#cl-20164)
+[← Clase anterior](#cl-20546) · [Clase siguiente →](#cl-20548)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Explicar soluciones propias y procedimientos utilizados para resolver problemas {#cl-20164}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Explicar soluciones propias y procedimientos utilizados para resolver problemas {#cl-20548}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar soluciones propias y procedimientos utilizados para resolver problemas» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Explicar soluciones propias y procedimientos utilizados para resolver problemas.
@@ -660,9 +660,9 @@ Respuesta: 13
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20163) · [Clase siguiente →](#cl-20165)
+[← Clase anterior](#cl-20547) · [Clase siguiente →](#cl-20549)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Explicar soluciones propias y procedimientos utilizados para resolver problemas {#cl-20165}
+### Clase 4 de 6: Practicar juntos con apoyo: Explicar soluciones propias y procedimientos utilizados para resolver problemas {#cl-20549}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar soluciones propias y procedimientos utilizados para resolver problemas» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Explicar soluciones propias y procedimientos utilizados para resolver problemas.
@@ -866,9 +866,9 @@ Respuesta: 0,6
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20164) · [Clase siguiente →](#cl-20166)
+[← Clase anterior](#cl-20548) · [Clase siguiente →](#cl-20550)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Explicar soluciones propias y procedimientos utilizados para resolver problemas {#cl-20166}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Explicar soluciones propias y procedimientos utilizados para resolver problemas {#cl-20550}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar soluciones propias y procedimientos utilizados para resolver problemas» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Explicar soluciones propias y procedimientos utilizados para resolver problemas.
@@ -1072,9 +1072,9 @@ Respuesta: −2/5
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20165) · [Clase siguiente →](#cl-20167)
+[← Clase anterior](#cl-20549) · [Clase siguiente →](#cl-20551)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Explicar soluciones propias y procedimientos utilizados para resolver problemas {#cl-20167}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Explicar soluciones propias y procedimientos utilizados para resolver problemas {#cl-20551}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar soluciones propias y procedimientos utilizados para resolver problemas» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Explicar soluciones propias y procedimientos utilizados para resolver problemas.
@@ -1278,7 +1278,7 @@ Respuesta: −28
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20166) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-05.md#cl-20168)
+[← Clase anterior](#cl-20550) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-05.md#cl-20552)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

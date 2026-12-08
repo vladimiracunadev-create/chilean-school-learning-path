@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18674) · [Clase 2](#cl-18675) · [Clase 3](#cl-18676)
+**Clases de este OA:** [Clase 1](#cl-18722) · [Clase 2](#cl-18723) · [Clase 3](#cl-18724)
 
-### Clase 1 de 3: Reconocer la idea y su vocabulario: Identificar acciones que deben seguir en la consecución de metas {#cl-18674}
+### Clase 1 de 3: Reconocer la idea y su vocabulario: Identificar acciones que deben seguir en la consecución de metas {#cl-18722}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «identificar acciones que deben seguir en la consecución de metas» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Identificar acciones que deben seguir en la consecución de metas.
@@ -248,9 +248,9 @@ Respuesta: Comprar por oferta no ayuda
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-rpso-nm1y2-oad-09.md#cl-18673) · [Clase siguiente →](#cl-18675)
+[← Última clase del OA anterior](epja-rpso-nm1y2-oad-09.md#cl-18721) · [Clase siguiente →](#cl-18723)
 
-### Clase 2 de 3: Practicar juntos con apoyo: Identificar acciones que deben seguir en la consecución de metas {#cl-18675}
+### Clase 2 de 3: Practicar juntos con apoyo: Identificar acciones que deben seguir en la consecución de metas {#cl-18723}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «identificar acciones que deben seguir en la consecución de metas» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Identificar acciones que deben seguir en la consecución de metas.
@@ -454,9 +454,9 @@ Respuesta: Reprogramar o dividir el ejercicio
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18674) · [Clase siguiente →](#cl-18676)
+[← Clase anterior](#cl-18722) · [Clase siguiente →](#cl-18724)
 
-### Clase 3 de 3: Aplicar a una situación de trabajo, hogar o comunidad: Identificar acciones que deben seguir en la consecución de metas {#cl-18676}
+### Clase 3 de 3: Aplicar a una situación de trabajo, hogar o comunidad: Identificar acciones que deben seguir en la consecución de metas {#cl-18724}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «identificar acciones que deben seguir en la consecución de metas» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Identificar acciones que deben seguir en la consecución de metas.
@@ -660,7 +660,7 @@ Respuesta: Repartir tareas
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18675) · [Primera clase del OA siguiente →](epja-rpso-nm1y2-oad-11.md#cl-18677)
+[← Clase anterior](#cl-18723) · [Primera clase del OA siguiente →](epja-rpso-nm1y2-oad-11.md#cl-18725)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

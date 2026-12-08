@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19892) · [Clase 2](#cl-19893) · [Clase 3](#cl-19894) · [Clase 4](#cl-19895) · [Clase 5](#cl-19896) · [Clase 6](#cl-19897)
+**Clases de este OA:** [Clase 1](#cl-20276) · [Clase 2](#cl-20277) · [Clase 3](#cl-20278) · [Clase 4](#cl-20279) · [Clase 5](#cl-20280) · [Clase 6](#cl-20281)
 
-### Clase 1 de 6: Vocación: una pregunta por el sentido {#cl-19892}
+### Clase 1 de 6: Vocación: una pregunta por el sentido {#cl-20276}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vocaciones cristianas que dan sentido y aportan a la cultura y la sociedad» mediante la etapa de experiencia y preguntas de partida: vocación significa llamado y en la tradición cristiana se entiende como una invitación de Dios que pide escucha y respuesta libre; el relato cuenta que el joven Samuel necesitó la ayuda de Elí para reconocer quién lo llamaba.
@@ -267,9 +267,9 @@ Respuesta: Elí no decidió por él: según el relato, lo ayudó a reconocer la 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-4m-oar-01.md#cl-19915) · [Clase siguiente →](#cl-19893)
+[← Última clase del OA anterior](rel-cat-4m-oar-01.md#cl-20299) · [Clase siguiente →](#cl-20277)
 
-### Clase 2 de 6: Muchos dones al servicio de un mismo cuerpo {#cl-19893}
+### Clase 2 de 6: Muchos dones al servicio de un mismo cuerpo {#cl-20277}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vocaciones cristianas que dan sentido y aportan a la cultura y la sociedad» mediante la etapa de lo que dice la fuente: Pablo compara a la comunidad con un cuerpo cuyos miembros distintos se necesitan y enseña que los dones se dan para el bien común; Lumen gentium enseña que todos los fieles, en cualquier estado de vida, están llamados a la santidad.
@@ -504,9 +504,9 @@ Respuesta: El documento enseña que todos los fieles, en cualquier estado de vid
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19892) · [Clase siguiente →](#cl-19894)
+[← Clase anterior](#cl-20276) · [Clase siguiente →](#cl-20278)
 
-### Clase 3 de 6: Laicado, ministerio ordenado, vida consagrada y matrimonio {#cl-19894}
+### Clase 3 de 6: Laicado, ministerio ordenado, vida consagrada y matrimonio {#cl-20278}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vocaciones cristianas que dan sentido y aportan a la cultura y la sociedad» mediante la etapa de comprensión y vocabulario: el Concilio Vaticano II describe a los laicos como fieles que buscan el reino de Dios ocupándose de los asuntos del mundo; el ministerio ordenado sirve a la comunidad como obispo, presbítero o diácono; la vida consagrada asume castidad, pobreza y obediencia; el matrimonio es una comunidad de vida y amor.
@@ -709,9 +709,9 @@ Respuesta: En este uso, laico es un fiel sin orden sagrado ni estado religioso, 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19893) · [Clase siguiente →](#cl-19895)
+[← Clase anterior](#cl-20277) · [Clase siguiente →](#cl-20279)
 
-### Clase 4 de 6: Vocaciones que construyen cultura y sociedad {#cl-19895}
+### Clase 4 de 6: Vocaciones que construyen cultura y sociedad {#cl-20279}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vocaciones cristianas que dan sentido y aportan a la cultura y la sociedad» mediante la etapa de ejemplo aplicado a la vida: Gaudium et spes pide no separar la fe de las tareas diarias y profesionales; Lumen gentium encarga a los laicos actuar como fermento en el mundo; en Mateo, Jesús compara a sus discípulos con la sal y la luz.
@@ -926,9 +926,9 @@ Respuesta: Su motivo es coherente con unir fe y tarea diaria, y aun así la orga
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19894) · [Clase siguiente →](#cl-19896)
+[← Clase anterior](#cl-20278) · [Clase siguiente →](#cl-20280)
 
-### Clase 5 de 6: Distintos caminos, igual dignidad {#cl-19896}
+### Clase 5 de 6: Distintos caminos, igual dignidad {#cl-20280}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vocaciones cristianas que dan sentido y aportan a la cultura y la sociedad» mediante la etapa de diálogo y reflexión: Lumen gentium enseña que los miembros de la Iglesia son de verdad iguales en dignidad y comparten una tarea, aunque los servicios sean distintos; Pablo advierte que ningún miembro del cuerpo puede decir a otro que no lo necesita.
@@ -1145,9 +1145,9 @@ Respuesta: Su deseo no demuestra superioridad; puede decir que lo prefiere para 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19895) · [Clase siguiente →](#cl-19897)
+[← Clase anterior](#cl-20279) · [Clase siguiente →](#cl-20281)
 
-### Clase 6 de 6: Cierre: examinar una vocación por su sentido y aporte {#cl-19897}
+### Clase 6 de 6: Cierre: examinar una vocación por su sentido y aporte {#cl-20281}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vocaciones cristianas que dan sentido y aportan a la cultura y la sociedad» mediante la etapa de cierre y autoevaluación: se examinan las vocaciones con cuatro preguntas sobre libertad, sentido, servicio y aporte social; la primera carta de Pedro pide poner el don recibido al servicio de los demás.
@@ -1360,7 +1360,7 @@ Respuesta: Hay un posible aporte cultural, pero aún falta comprobar a quién si
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19896) · [Primera clase del OA siguiente →](rel-cat-4m-oar-04.md#cl-19916)
+[← Clase anterior](#cl-20280) · [Primera clase del OA siguiente →](rel-cat-4m-oar-04.md#cl-20300)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

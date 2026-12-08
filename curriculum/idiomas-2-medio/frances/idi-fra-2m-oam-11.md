@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20820) · [Clase 2](#cl-20821) · [Clase 3](#cl-20822) · [Clase 4](#cl-20823) · [Clase 5](#cl-20824) · [Clase 6](#cl-20825) · [Clase 7](#cl-20826) · [Clase 8](#cl-20827)
+**Clases de este OA:** [Clase 1](#cl-21204) · [Clase 2](#cl-21205) · [Clase 3](#cl-21206) · [Clase 4](#cl-21207) · [Clase 5](#cl-21208) · [Clase 6](#cl-21209) · [Clase 7](#cl-21210) · [Clase 8](#cl-21211)
 
-### Clase 1 de 8: Escucho comentarios sobre un disco nuevo {#cl-20820}
+### Clase 1 de 8: Escucho comentarios sobre un disco nuevo {#cl-21204}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: decidir a quién le gusta y a quién no según tono y palabras. Pertenece al módulo «Decir lo que siento y reconocer intenciones» de la unidad «Vers le DELF A2», donde se aprende a expresar sentimientos y gustos, e identificar y expresar las intenciones de otras personas.
@@ -293,9 +293,9 @@ Respuesta: No: se queja de oír otra vez lo mismo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-2m-oam-10.md#cl-20819) · [Clase siguiente →](#cl-20821)
+[← Última clase del OA anterior](idi-fra-2m-oam-10.md#cl-21203) · [Clase siguiente →](#cl-21205)
 
-### Clase 2 de 8: Leo la ficha de una cantante imaginaria {#cl-20821}
+### Clase 2 de 8: Leo la ficha de una cantante imaginaria {#cl-21205}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: responder verdadero o falso justificando con el texto. Pertenece al módulo «Decir lo que siento y reconocer intenciones» de la unidad «Vers le DELF A2», donde se aprende a expresar sentimientos y gustos, e identificar y expresar las intenciones de otras personas.
@@ -542,9 +542,9 @@ Respuesta: Falso: solo le gustaría hacerlo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20820) · [Clase siguiente →](#cl-20822)
+[← Clase anterior](#cl-21204) · [Clase siguiente →](#cl-21206)
 
-### Clase 3 de 8: Leo las propuestas de candidatos de curso {#cl-20822}
+### Clase 3 de 8: Leo las propuestas de candidatos de curso {#cl-21206}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: atribuir intenciones y deseos a cada persona. Pertenece al módulo «Decir lo que siento y reconocer intenciones» de la unidad «Vers le DELF A2», donde se aprende a expresar sentimientos y gustos, e identificar y expresar las intenciones de otras personas.
@@ -779,9 +779,9 @@ Respuesta: Quiere plantar árboles porque el patio se ve triste.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20821) · [Clase siguiente →](#cl-20823)
+[← Clase anterior](#cl-21205) · [Clase siguiente →](#cl-21207)
 
-### Clase 4 de 8: Escribo sobre la música que se escucha en Chile {#cl-20823}
+### Clase 4 de 8: Escribo sobre la música que se escucha en Chile {#cl-21207}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: dar apreciación y sentimientos en unas 100 palabras. Pertenece al módulo «Decir lo que siento y reconocer intenciones» de la unidad «Vers le DELF A2», donde se aprende a expresar sentimientos y gustos, e identificar y expresar las intenciones de otras personas.
@@ -1020,9 +1020,9 @@ Respuesta: Ces rythmes me plaisent.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20822) · [Clase siguiente →](#cl-20824)
+[← Clase anterior](#cl-21206) · [Clase siguiente →](#cl-21208)
 
-### Clase 5 de 8: Hablo de mis gustos musicales {#cl-20824}
+### Clase 5 de 8: Hablo de mis gustos musicales {#cl-21208}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: decir qué se prefiere, qué se detesta y por qué. Pertenece al módulo «Decir lo que siento y reconocer intenciones» de la unidad «Vers le DELF A2», donde se aprende a expresar sentimientos y gustos, e identificar y expresar las intenciones de otras personas.
@@ -1259,9 +1259,9 @@ Respuesta: Moi, je préfère le piano, parce que ça me calme.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20823) · [Clase siguiente →](#cl-20825)
+[← Clase anterior](#cl-21207) · [Clase siguiente →](#cl-21209)
 
-### Clase 6 de 8: Escucho planes para después del liceo {#cl-20825}
+### Clase 6 de 8: Escucho planes para después del liceo {#cl-21209}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar la intención de cada hablante. Pertenece al módulo «Decir lo que siento y reconocer intenciones» de la unidad «Vers le DELF A2», donde se aprende a expresar sentimientos y gustos, e identificar y expresar las intenciones de otras personas.
@@ -1500,9 +1500,9 @@ Respuesta: Sí, aceptan con gusto.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20824) · [Clase siguiente →](#cl-20826)
+[← Clase anterior](#cl-21208) · [Clase siguiente →](#cl-21210)
 
-### Clase 7 de 8: Transmito lo que otro quiere hacer {#cl-20826}
+### Clase 7 de 8: Transmito lo que otro quiere hacer {#cl-21210}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: informar la opinión ajena con selon lui y elle aimerait. Pertenece al módulo «Decir lo que siento y reconocer intenciones» de la unidad «Vers le DELF A2», donde se aprende a expresar sentimientos y gustos, e identificar y expresar las intenciones de otras personas.
@@ -1739,9 +1739,9 @@ Respuesta: Selon lui, son projet est prêt.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20825) · [Clase siguiente →](#cl-20827)
+[← Clase anterior](#cl-21209) · [Clase siguiente →](#cl-21211)
 
-### Clase 8 de 8: Entrevisto sobre sentimientos y proyectos {#cl-20827}
+### Clase 8 de 8: Entrevisto sobre sentimientos y proyectos {#cl-21211}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar, repreguntar y pedir que repitan o aclaren. Pertenece al módulo «Decir lo que siento y reconocer intenciones» de la unidad «Vers le DELF A2», donde se aprende a expresar sentimientos y gustos, e identificar y expresar las intenciones de otras personas.
@@ -1988,7 +1988,7 @@ Respuesta: Pardon, Madame, qu’est-ce que vous voulez dire ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20826) · [Primera clase del OA siguiente →](idi-fra-2m-oam-12.md#cl-20828)
+[← Clase anterior](#cl-21210) · [Primera clase del OA siguiente →](idi-fra-2m-oam-12.md#cl-21212)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

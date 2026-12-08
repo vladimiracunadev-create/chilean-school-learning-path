@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20532) · [Clase 2](#cl-20533) · [Clase 3](#cl-20534) · [Clase 4](#cl-20535) · [Clase 5](#cl-20536) · [Clase 6](#cl-20537) · [Clase 7](#cl-20538) · [Clase 8](#cl-20539)
+**Clases de este OA:** [Clase 1](#cl-20916) · [Clase 2](#cl-20917) · [Clase 3](#cl-20918) · [Clase 4](#cl-20919) · [Clase 5](#cl-20920) · [Clase 6](#cl-20921) · [Clase 7](#cl-20922) · [Clase 8](#cl-20923)
 
-### Clase 1 de 8: Escucho el relato de una salida accidentada {#cl-20532}
+### Clase 1 de 8: Escucho el relato de una salida accidentada {#cl-20916}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: ordenar los hechos de una narración breve. Pertenece al módulo «Qué pasó y en qué orden» de la unidad «Moi et les autres», donde se aprende a preguntar qué ocurrió y contarlo en orden, situando los hechos en el tiempo y el espacio.
@@ -291,9 +291,9 @@ Respuesta: No: cuenta algo que ya pasó, «encontré una llave».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-8b-oam-04.md#cl-20531) · [Clase siguiente →](#cl-20533)
+[← Última clase del OA anterior](idi-fra-8b-oam-04.md#cl-20915) · [Clase siguiente →](#cl-20917)
 
-### Clase 2 de 8: Leo una noticia breve del barrio {#cl-20533}
+### Clase 2 de 8: Leo una noticia breve del barrio {#cl-20917}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: responder quién, qué, cuándo y dónde. Pertenece al módulo «Qué pasó y en qué orden» de la unidad «Moi et les autres», donde se aprende a preguntar qué ocurrió y contarlo en orden, situando los hechos en el tiempo y el espacio.
@@ -532,9 +532,9 @@ Respuesta: C’est Madame Verdier.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20532) · [Clase siguiente →](#cl-20534)
+[← Clase anterior](#cl-20916) · [Clase siguiente →](#cl-20918)
 
-### Clase 3 de 8: Escribo la secuencia de una mañana {#cl-20534}
+### Clase 3 de 8: Escribo la secuencia de una mañana {#cl-20918}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: unir acciones pasadas con conectores de orden. Pertenece al módulo «Qué pasó y en qué orden» de la unidad «Moi et les autres», donde se aprende a preguntar qué ocurrió y contarlo en orden, situando los hechos en el tiempo y el espacio.
@@ -767,9 +767,9 @@ Respuesta: Je suis partie.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20533) · [Clase siguiente →](#cl-20535)
+[← Clase anterior](#cl-20917) · [Clase siguiente →](#cl-20919)
 
-### Clase 4 de 8: Pregunto qué pasó {#cl-20535}
+### Clase 4 de 8: Pregunto qué pasó {#cl-20919}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: entrevistar a un testigo imaginario y reaccionar. Pertenece al módulo «Qué pasó y en qué orden» de la unidad «Moi et les autres», donde se aprende a preguntar qué ocurrió y contarlo en orden, situando los hechos en el tiempo y el espacio.
@@ -1008,9 +1008,9 @@ Respuesta: Heureusement !
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20534) · [Clase siguiente →](#cl-20536)
+[← Clase anterior](#cl-20918) · [Clase siguiente →](#cl-20920)
 
-### Clase 5 de 8: Escucho dónde estaba cada cosa {#cl-20536}
+### Clase 5 de 8: Escucho dónde estaba cada cosa {#cl-20920}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: ubicar personas y objetos según preposiciones de lugar. Pertenece al módulo «Qué pasó y en qué orden» de la unidad «Moi et les autres», donde se aprende a preguntar qué ocurrió y contarlo en orden, situando los hechos en el tiempo y el espacio.
@@ -1261,9 +1261,9 @@ Respuesta: près du mur; près de l’arbre.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20535) · [Clase siguiente →](#cl-20537)
+[← Clase anterior](#cl-20919) · [Clase siguiente →](#cl-20921)
 
-### Clase 6 de 8: Escribo un mensaje sobre un imprevisto {#cl-20537}
+### Clase 6 de 8: Escribo un mensaje sobre un imprevisto {#cl-20921}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: contar en pocas frases un problema y cómo se resolvió. Pertenece al módulo «Qué pasó y en qué orden» de la unidad «Moi et les autres», donde se aprende a preguntar qué ocurrió y contarlo en orden, situando los hechos en el tiempo y el espacio.
@@ -1498,9 +1498,9 @@ Respuesta: J’arrive dans cinq minutes.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20536) · [Clase siguiente →](#cl-20538)
+[← Clase anterior](#cl-20920) · [Clase siguiente →](#cl-20922)
 
-### Clase 7 de 8: Escribo la carta que cierra la unidad {#cl-20538}
+### Clase 7 de 8: Escribo la carta que cierra la unidad {#cl-20922}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar una carta amistosa con noticia reciente e invitación. Pertenece al módulo «Qué pasó y en qué orden» de la unidad «Moi et les autres», donde se aprende a preguntar qué ocurrió y contarlo en orden, situando los hechos en el tiempo y el espacio.
@@ -1737,9 +1737,9 @@ Respuesta: Arica, le 3 juin
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20537) · [Clase siguiente →](#cl-20539)
+[← Clase anterior](#cl-20921) · [Clase siguiente →](#cl-20923)
 
-### Clase 8 de 8: Cuento una anécdota en orden {#cl-20539}
+### Clase 8 de 8: Cuento una anécdota en orden {#cl-20923}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: narrar un hecho inventado con inicio, desarrollo y final. Pertenece al módulo «Qué pasó y en qué orden» de la unidad «Moi et les autres», donde se aprende a preguntar qué ocurrió y contarlo en orden, situando los hechos en el tiempo y el espacio.
@@ -1976,7 +1976,7 @@ Respuesta: Enfin, j’ai trouvé mon parapluie. Quelle histoire !
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20538) · [Primera clase del OA siguiente →](idi-fra-8b-oam-06.md#cl-20540)
+[← Clase anterior](#cl-20922) · [Primera clase del OA siguiente →](idi-fra-8b-oam-06.md#cl-20924)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

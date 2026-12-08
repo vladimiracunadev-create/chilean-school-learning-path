@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18284) · [Clase 2](#cl-18285) · [Clase 3](#cl-18286)
+**Clases de este OA:** [Clase 1](#cl-18332) · [Clase 2](#cl-18333) · [Clase 3](#cl-18334)
 
-### Clase 1 de 3: Reconocer la idea y su vocabulario: Elaborar una posición respecto del problema filosófico de la libertad {#cl-18284}
+### Clase 1 de 3: Reconocer la idea y su vocabulario: Elaborar una posición respecto del problema filosófico de la libertad {#cl-18332}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar una posición respecto del problema filosófico de la libertad» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Elaborar una posición respecto del problema filosófico de la libertad.
@@ -249,9 +249,9 @@ Respuesta: Condiciona
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-filo-nm1y2-oad-07.md#cl-18283) · [Clase siguiente →](#cl-18285)
+[← Última clase del OA anterior](epja-filo-nm1y2-oad-07.md#cl-18331) · [Clase siguiente →](#cl-18333)
 
-### Clase 2 de 3: Practicar juntos con apoyo: Elaborar una posición respecto del problema filosófico de la libertad {#cl-18285}
+### Clase 2 de 3: Practicar juntos con apoyo: Elaborar una posición respecto del problema filosófico de la libertad {#cl-18333}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar una posición respecto del problema filosófico de la libertad» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Elaborar una posición respecto del problema filosófico de la libertad.
@@ -456,9 +456,9 @@ Respuesta: La premisa 2
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18284) · [Clase siguiente →](#cl-18286)
+[← Clase anterior](#cl-18332) · [Clase siguiente →](#cl-18334)
 
-### Clase 3 de 3: Aplicar a una situación de trabajo, hogar o comunidad: Elaborar una posición respecto del problema filosófico de la libertad {#cl-18286}
+### Clase 3 de 3: Aplicar a una situación de trabajo, hogar o comunidad: Elaborar una posición respecto del problema filosófico de la libertad {#cl-18334}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar una posición respecto del problema filosófico de la libertad» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Elaborar una posición respecto del problema filosófico de la libertad.
@@ -663,7 +663,7 @@ Respuesta: No, no se le puede culpar
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18285) · [Primera clase del OA siguiente →](epja-filo-nm1y2-oad-09.md#cl-18287)
+[← Clase anterior](#cl-18333) · [Primera clase del OA siguiente →](epja-filo-nm1y2-oad-09.md#cl-18335)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

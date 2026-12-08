@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19352) · [Clase 2](#cl-19353) · [Clase 3](#cl-19354) · [Clase 4](#cl-19355) · [Clase 5](#cl-19356)
+**Clases de este OA:** [Clase 1](#cl-19736) · [Clase 2](#cl-19737) · [Clase 3](#cl-19738) · [Clase 4](#cl-19739) · [Clase 5](#cl-19740)
 
-### Clase 1 de 5: Los sacramentos de inicio {#cl-19352}
+### Clase 1 de 5: Los sacramentos de inicio {#cl-19736}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Los sacramentos de inicio» (unidad 1, objetivo 1): el programa ortodoxo nombra siete sacramentos; este primer grupo reúne Bautismo, Comunión y Confirmación; la Biblia cuenta que Jesús fue bautizado y compartió pan y copa con sus discípulos.
@@ -277,9 +277,9 @@ Respuesta: Lucas cuenta que Jesús compartió pan y copa con sus discípulos.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19353)
+[Clase siguiente →](#cl-19737)
 
-### Clase 2 de 5: Los otros sacramentos {#cl-19353}
+### Clase 2 de 5: Los otros sacramentos {#cl-19737}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Los otros sacramentos» (unidad 1, objetivo 1): el programa ortodoxo completa la lista con Confesión, Santa Unción, Orden Sagrado y Matrimonio; la Biblia habla de ayudar a los enfermos, de elegir servidores de la comunidad y de la unión de dos personas.
@@ -504,9 +504,9 @@ Respuesta: Génesis habla de la unión de dos personas.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19352) · [Clase siguiente →](#cl-19354)
+[← Clase anterior](#cl-19736) · [Clase siguiente →](#cl-19738)
 
-### Clase 3 de 5: Un alimento para el espíritu {#cl-19354}
+### Clase 3 de 5: Un alimento para el espíritu {#cl-19738}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Un alimento para el espíritu» (unidad 1, objetivo 2): Juan cuenta que Jesús se llamó a sí mismo pan de vida; el programa ortodoxo enseña que los sacramentos son un alimento espiritual.
@@ -723,9 +723,9 @@ Respuesta: Según el programa ortodoxo, los sacramentos son un alimento espiritu
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19353) · [Clase siguiente →](#cl-19355)
+[← Clase anterior](#cl-19737) · [Clase siguiente →](#cl-19739)
 
-### Clase 4 de 5: La Divina Liturgia {#cl-19355}
+### Clase 4 de 5: La Divina Liturgia {#cl-19739}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «La Divina Liturgia» (unidad 1, objetivo 3): el programa ortodoxo presenta la Divina Liturgia como la celebración donde se reúne la comunidad y donde tiene lugar la presencia de Dios en los sacramentos; Hechos cuenta que los primeros cristianos se reunían a compartir el pan.
@@ -940,9 +940,9 @@ Respuesta: Según el programa ortodoxo, en la Divina Liturgia tiene lugar la pre
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19354) · [Clase siguiente →](#cl-19356)
+[← Clase anterior](#cl-19738) · [Clase siguiente →](#cl-19740)
 
-### Clase 5 de 5: Los sacramentales {#cl-19356}
+### Clase 5 de 5: Los sacramentales {#cl-19740}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Los sacramentales» (unidad 1, objetivo 4): el programa ortodoxo explica que, además de los sacramentos, existen sacramentales, que son signos y bendiciones que ayudan a recordar la fe, como la cruz o el agua bendita.
@@ -1144,7 +1144,7 @@ Respuesta: Es un sacramento, uno de los siete nombres del programa.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19355)
+[← Clase anterior](#cl-19739)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

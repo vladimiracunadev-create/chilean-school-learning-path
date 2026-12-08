@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18551) · [Clase 2](#cl-18552) · [Clase 3](#cl-18553) · [Clase 4](#cl-18554) · [Clase 5](#cl-18555) · [Clase 6](#cl-18556)
+**Clases de este OA:** [Clase 1](#cl-18599) · [Clase 2](#cl-18600) · [Clase 3](#cl-18601) · [Clase 4](#cl-18602) · [Clase 5](#cl-18603) · [Clase 6](#cl-18604)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Expresar situaciones {#cl-18551}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Expresar situaciones {#cl-18599}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar situaciones» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Expresar situaciones.
@@ -249,9 +249,9 @@ Respuesta: Sí, ese par cumple la ecuación
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nm1-oad-08.md#cl-18550) · [Clase siguiente →](#cl-18552)
+[← Última clase del OA anterior](epja-mate-nm1-oad-08.md#cl-18598) · [Clase siguiente →](#cl-18600)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Expresar situaciones {#cl-18552}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Expresar situaciones {#cl-18600}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar situaciones» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Expresar situaciones.
@@ -456,9 +456,9 @@ Respuesta: Sí, el punto está en la recta
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18551) · [Clase siguiente →](#cl-18553)
+[← Clase anterior](#cl-18599) · [Clase siguiente →](#cl-18601)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Expresar situaciones {#cl-18553}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Expresar situaciones {#cl-18601}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar situaciones» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Expresar situaciones.
@@ -662,9 +662,9 @@ Respuesta: Sí, es solución del sistema
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18552) · [Clase siguiente →](#cl-18554)
+[← Clase anterior](#cl-18600) · [Clase siguiente →](#cl-18602)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Expresar situaciones {#cl-18554}
+### Clase 4 de 6: Practicar juntos con apoyo: Expresar situaciones {#cl-18602}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar situaciones» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Expresar situaciones.
@@ -868,9 +868,9 @@ Respuesta: $7.000
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18553) · [Clase siguiente →](#cl-18555)
+[← Clase anterior](#cl-18601) · [Clase siguiente →](#cl-18603)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Expresar situaciones {#cl-18555}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Expresar situaciones {#cl-18603}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar situaciones» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Expresar situaciones.
@@ -1074,9 +1074,9 @@ Respuesta: $9.400
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18554) · [Clase siguiente →](#cl-18556)
+[← Clase anterior](#cl-18602) · [Clase siguiente →](#cl-18604)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Expresar situaciones {#cl-18556}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Expresar situaciones {#cl-18604}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar situaciones» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Expresar situaciones.
@@ -1280,7 +1280,7 @@ Respuesta: No tiene solución
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18555) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-10.md#cl-18557)
+[← Clase anterior](#cl-18603) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-10.md#cl-18605)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

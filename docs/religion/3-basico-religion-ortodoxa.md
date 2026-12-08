@@ -4,7 +4,7 @@
 
 **Religión Ortodoxa · recorrido:** [← 2.º básico](2-basico-religion-ortodoxa.md) · [Todos los niveles de Religión Ortodoxa](credo-ortodoxa.md) · [4.º básico →](4-basico-religion-ortodoxa.md)
 
-**[▶ Empezar por la clase 1](../../curriculum/religion-3-basico/religion-ortodoxa/rel-ort-3b-oar-01.md#cl-19201)**
+**[▶ Empezar por la clase 1](../../curriculum/religion-3-basico/religion-ortodoxa/rel-ort-3b-oar-01.md#cl-19585)**
 
 > **Importante.** La asignatura de Religión es **optativa** (Decreto 924 de 1983 del Ministerio de Educación). Este material **no está aprobado ni revisado por la autoridad religiosa ni por una persona**: antes de usarlo en el aula requiere la revisión de la autoridad religiosa que corresponda y de la persona docente autorizada.
 

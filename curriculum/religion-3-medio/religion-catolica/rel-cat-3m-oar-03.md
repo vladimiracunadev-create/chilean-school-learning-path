@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19796) · [Clase 2](#cl-19797) · [Clase 3](#cl-19798) · [Clase 4](#cl-19799) · [Clase 5](#cl-19800) · [Clase 6](#cl-19801)
+**Clases de este OA:** [Clase 1](#cl-20180) · [Clase 2](#cl-20181) · [Clase 3](#cl-20182) · [Clase 4](#cl-20183) · [Clase 5](#cl-20184) · [Clase 6](#cl-20185)
 
-### Clase 1 de 6: Preguntas que buscan sentido {#cl-19796}
+### Clase 1 de 6: Preguntas que buscan sentido {#cl-20180}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el mensaje de Jesús y el sentido de la existencia» mediante la etapa de experiencia y preguntas de partida: Gaudium et spes reconoce que las personas se preguntan qué es el ser humano, qué sentido tiene el dolor y qué pueden aportar a la sociedad; el evangelio de Marcos cuenta que un hombre corrió a preguntar a Jesús qué debía hacer para heredar la vida eterna.
@@ -257,9 +257,9 @@ Respuesta: La pregunta por el aporte a otros es fundamental porque Gaudium et sp
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-3m-oar-01.md#cl-19789) · [Clase siguiente →](#cl-19797)
+[← Última clase del OA anterior](rel-cat-3m-oar-01.md#cl-20173) · [Clase siguiente →](#cl-20181)
 
-### Clase 2 de 6: El Reino de Dios y la conversión {#cl-19797}
+### Clase 2 de 6: El Reino de Dios y la conversión {#cl-20181}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el mensaje de Jesús y el sentido de la existencia» mediante la etapa de lo que dice la fuente: el evangelio de Marcos resume el anuncio de Jesús así: el Reino de Dios está cerca y pide conversión y fe en la buena noticia; Lucas cuenta que en la sinagoga de Nazaret Jesús leyó a Isaías sobre una buena noticia para los pobres y libertad para los oprimidos; en Mateo compara el Reino con un grano de mostaza y con la levadura.
@@ -487,9 +487,9 @@ Respuesta: La imagen muestra una transformación que se extiende; no afirma que 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19796) · [Clase siguiente →](#cl-19798)
+[← Clase anterior](#cl-20180) · [Clase siguiente →](#cl-20182)
 
-### Clase 3 de 6: Palabras del mensaje: servicio, perdón y libertad {#cl-19798}
+### Clase 3 de 6: Palabras del mensaje: servicio, perdón y libertad {#cl-20182}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el mensaje de Jesús y el sentido de la existencia» mediante la etapa de comprensión y vocabulario: Juan cuenta que Jesús lavó los pies a sus discípulos y les pidió hacer lo mismo; en Marcos enseña que quien quiera ser grande se haga servidor; en Mateo pide perdonar sin llevar la cuenta, y en Juan afirma que la verdad hace libres.
@@ -721,9 +721,9 @@ Respuesta: El perdón no impide denunciar ni protegerse; la justicia y la seguri
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19797) · [Clase siguiente →](#cl-19799)
+[← Clase anterior](#cl-20181) · [Clase siguiente →](#cl-20183)
 
-### Clase 4 de 6: Un caso: el joven rico y Zaqueo {#cl-19799}
+### Clase 4 de 6: Un caso: el joven rico y Zaqueo {#cl-20183}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el mensaje de Jesús y el sentido de la existencia» mediante la etapa de ejemplo aplicado a la vida: Mateo cuenta que un joven que cumplía los mandamientos preguntó qué le faltaba; Jesús lo invitó a vender sus bienes, dar a los pobres y seguirlo, y el joven se fue triste; Lucas cuenta que Zaqueo, tras recibir a Jesús, decidió dar la mitad de sus bienes a los pobres y devolver con creces lo defraudado.
@@ -954,9 +954,9 @@ Respuesta: Mateo cuenta que se fue triste porque tenía muchas riquezas; no menc
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19798) · [Clase siguiente →](#cl-19800)
+[← Clase anterior](#cl-20182) · [Clase siguiente →](#cl-20184)
 
-### Clase 5 de 6: Diálogo: sentido para la vida propia y la de otros {#cl-19800}
+### Clase 5 de 6: Diálogo: sentido para la vida propia y la de otros {#cl-20184}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el mensaje de Jesús y el sentido de la existencia» mediante la etapa de diálogo y reflexión: Mateo presenta como regla enseñada por Jesús tratar a los demás como uno quiere ser tratado; Gaudium et spes enseña que la fidelidad a la conciencia une a los cristianos con otras personas en la búsqueda de la verdad y de soluciones a problemas morales.
@@ -1168,9 +1168,9 @@ Respuesta: La frase no se sostiene: una persona puede tener sentido y valores si
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19799) · [Clase siguiente →](#cl-19801)
+[← Clase anterior](#cl-20183) · [Clase siguiente →](#cl-20185)
 
-### Clase 6 de 6: Cierre: un proyecto de vida con sentido {#cl-19801}
+### Clase 6 de 6: Cierre: un proyecto de vida con sentido {#cl-20185}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el mensaje de Jesús y el sentido de la existencia» mediante la etapa de cierre y autoevaluación: Mateo cuenta que Jesús llamó a sus discípulos sal de la tierra y luz del mundo, y en la parábola de los talentos presenta lo recibido como algo que se hace fructificar; repasar Reino, conversión y valores para argumentar cómo orientan un proyecto de vida.
@@ -1410,7 +1410,7 @@ Respuesta: El texto habla de dinero; relacionarlo con el canto es una interpreta
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19800) · [Primera clase del OA siguiente →](rel-cat-3m-oar-04.md#cl-19802)
+[← Clase anterior](#cl-20184) · [Primera clase del OA siguiente →](rel-cat-3m-oar-04.md#cl-20186)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

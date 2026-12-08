@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20275) · [Clase 2](#cl-20276) · [Clase 3](#cl-20277) · [Clase 4](#cl-20278) · [Clase 5](#cl-20279)
+**Clases de este OA:** [Clase 1](#cl-20659) · [Clase 2](#cl-20660) · [Clase 3](#cl-20661) · [Clase 4](#cl-20662) · [Clase 5](#cl-20663)
 
-### Clase 1 de 5: Escucho la hora {#cl-20275}
+### Clase 1 de 5: Escucho la hora {#cl-20659}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar horas en punto en mensajes cortos. Pertenece al módulo «La hora justa» de la unidad «À l’école», donde se aprende a pedir y dar la hora justa.
@@ -285,9 +285,9 @@ Respuesta: Las 12 del día.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-5b-oam-08.md#cl-20274) · [Clase siguiente →](#cl-20276)
+[← Última clase del OA anterior](idi-fra-5b-oam-08.md#cl-20658) · [Clase siguiente →](#cl-20660)
 
-### Clase 2 de 5: Leo un horario escolar {#cl-20276}
+### Clase 2 de 5: Leo un horario escolar {#cl-20660}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: encontrar actividad y hora en una tabla. Pertenece al módulo «La hora justa» de la unidad «À l’école», donde se aprende a pedir y dar la hora justa.
@@ -523,9 +523,9 @@ Respuesta: À 14 h (a las dos de la tarde).
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20275) · [Clase siguiente →](#cl-20277)
+[← Clase anterior](#cl-20659) · [Clase siguiente →](#cl-20661)
 
-### Clase 3 de 5: Escucho enlaces de la hora {#cl-20277}
+### Clase 3 de 5: Escucho enlaces de la hora {#cl-20661}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: discriminar deux/douze heures y midi/minuit. Pertenece al módulo «La hora justa» de la unidad «À l’école», donde se aprende a pedir y dar la hora justa.
@@ -755,9 +755,9 @@ Respuesta: Minuit: medianoche.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20276) · [Clase siguiente →](#cl-20278)
+[← Clase anterior](#cl-20660) · [Clase siguiente →](#cl-20662)
 
-### Clase 4 de 5: Pregunto y digo la hora {#cl-20278}
+### Clase 4 de 5: Pregunto y digo la hora {#cl-20662}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y responder la hora enlazando. Pertenece al módulo «La hora justa» de la unidad «À l’école», donde se aprende a pedir y dar la hora justa.
@@ -987,9 +987,9 @@ Respuesta: Pardon, Madame, quelle heure est-il, s’il vous plaît ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20277) · [Clase siguiente →](#cl-20279)
+[← Clase anterior](#cl-20661) · [Clase siguiente →](#cl-20663)
 
-### Clase 5 de 5: Escribo mi jornada con horas {#cl-20279}
+### Clase 5 de 5: Escribo mi jornada con horas {#cl-20663}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar frases con la hora y la actividad. Pertenece al módulo «La hora justa» de la unidad «À l’école», donde se aprende a pedir y dar la hora justa.
@@ -1221,7 +1221,7 @@ Respuesta: À neuf heures, je chante.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20278) · [Primera clase del OA siguiente →](idi-fra-5b-oam-10.md#cl-20280)
+[← Clase anterior](#cl-20662) · [Primera clase del OA siguiente →](idi-fra-5b-oam-10.md#cl-20664)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19942) · [Clase 2](#cl-19943) · [Clase 3](#cl-19944) · [Clase 4](#cl-19945) · [Clase 5](#cl-19946)
+**Clases de este OA:** [Clase 1](#cl-20326) · [Clase 2](#cl-20327) · [Clase 3](#cl-20328) · [Clase 4](#cl-20329) · [Clase 5](#cl-20330)
 
-### Clase 1 de 5: La realidad vista desde la verdad de Cristo {#cl-19942}
+### Clase 1 de 5: La realidad vista desde la verdad de Cristo {#cl-20326}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La realidad vista desde la verdad de Cristo» (unidad 4, objetivo 1): según el programa evangélico, Cristo es la sabiduría divina y por Él fueron hechas todas las cosas, de modo que toda forma de pensar, incluida la ciencia, se considera desde esa verdad; la clase explica que el programa lo entiende como una cosmovisión que da sentido a lo que se estudia, sin sustituir el método ni los resultados de cada ciencia.
@@ -297,9 +297,9 @@ Respuesta: Que la idea no reemplaza el método ni los resultados de la ciencia
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-4m-oar-03.md#cl-19941) · [Clase siguiente →](#cl-19943)
+[← Última clase del OA anterior](rel-eva-4m-oar-03.md#cl-20325) · [Clase siguiente →](#cl-20327)
 
-### Clase 2 de 5: Las verdades bíblicas aplicadas a todas las áreas del saber {#cl-19943}
+### Clase 2 de 5: Las verdades bíblicas aplicadas a todas las áreas del saber {#cl-20327}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Las verdades bíblicas aplicadas a todas las áreas del saber» (unidad 4, objetivo 2): según el programa evangélico, la realidad es integral y la fe no se limita a lo religioso: los textos piden hacer todo de manera coherente, practicar lo aprendido y guardar la Palabra; la tradición lo aplica al estudio, al trabajo y a la ciencia, y la clase examina cómo se vería eso y qué límites tiene, entre ellos respetar el método de cada disciplina.
@@ -525,9 +525,9 @@ Respuesta: Que integrar no es mezclar explicaciones de planos distintos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19942) · [Clase siguiente →](#cl-19944)
+[← Clase anterior](#cl-20326) · [Clase siguiente →](#cl-20328)
 
-### Clase 3 de 5: Examinar todo conocimiento a la luz de la Palabra {#cl-19944}
+### Clase 3 de 5: Examinar todo conocimiento a la luz de la Palabra {#cl-20328}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Examinar todo conocimiento a la luz de la Palabra» (unidad 4, objetivo 3): según el programa evangélico, hay que examinarlo todo y quedarse con lo bueno; la tradición pide analizar la información que se recibe, incluida la académica, con la Biblia como criterio, y la clase añade que examinar significa también revisar el propio criterio y aceptar datos que contradicen una expectativa.
@@ -745,9 +745,9 @@ Respuesta: El criterio del tercer paso: la Palabra de Dios, según el programa
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19943) · [Clase siguiente →](#cl-19945)
+[← Clase anterior](#cl-20327) · [Clase siguiente →](#cl-20329)
 
-### Clase 4 de 5: La mente renovada y la crítica positiva del saber {#cl-19945}
+### Clase 4 de 5: La mente renovada y la crítica positiva del saber {#cl-20329}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La mente renovada y la crítica positiva del saber» (unidad 4, objetivo 4): según el programa evangélico, el desarrollo espiritual incluye una mente renovada, que mira el saber con crítica positiva: valora lo que cada área del conocimiento aporta (ciencia, astronomía, biología, arqueología, psicología) y evalúa con criterio lo que se contrapone a su tradición; la clase propone un método de crítica positiva que distingue lo que se acepta, lo que se cuestiona y lo que se deja abierto.
@@ -972,9 +972,9 @@ Respuesta: Ilumina el pasado
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19944) · [Clase siguiente →](#cl-19946)
+[← Clase anterior](#cl-20328) · [Clase siguiente →](#cl-20330)
 
-### Clase 5 de 5: Valientes para confesar a Cristo {#cl-19946}
+### Clase 5 de 5: Valientes para confesar a Cristo {#cl-20330}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Valientes para confesar a Cristo» (unidad 4, objetivo 5): según el programa evangélico, mantenerse fiel a las convicciones tiene un precio: los textos hablan de no avergonzarse del mensaje, de reconocer públicamente a Cristo y de personas que mantuvieron su fidelidad; la clase distingue confesar con respeto de imponer, recuerda que en Chile se reconocen la libertad de conciencia y de culto, y analiza los costos sociales que esta tradición describe, sin presentar a nadie como perseguidor.
@@ -1210,7 +1210,7 @@ Respuesta: Se avisa a un adulto de confianza, porque nadie debe aceptar maltrato
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19945) · [Primera clase del OA siguiente →](rel-eva-4m-oar-05.md#cl-19947)
+[← Clase anterior](#cl-20329) · [Primera clase del OA siguiente →](rel-eva-4m-oar-05.md#cl-20331)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

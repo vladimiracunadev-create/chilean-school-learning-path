@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20222) · [Clase 2](#cl-20223) · [Clase 3](#cl-20224) · [Clase 4](#cl-20225) · [Clase 5](#cl-20226) · [Clase 6](#cl-20227)
+**Clases de este OA:** [Clase 1](#cl-20606) · [Clase 2](#cl-20607) · [Clase 3](#cl-20608) · [Clase 4](#cl-20609) · [Clase 5](#cl-20610) · [Clase 6](#cl-20611)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno {#cl-20222}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno {#cl-20606}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno.
@@ -248,9 +248,9 @@ Respuesta: Imposible
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nb3-oad-13.md#cl-20221) · [Clase siguiente →](#cl-20223)
+[← Última clase del OA anterior](epja-mate-nb3-oad-13.md#cl-20605) · [Clase siguiente →](#cl-20607)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno {#cl-20223}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno {#cl-20607}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno.
@@ -454,9 +454,9 @@ Respuesta: B: 15 veces, 60 %
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20222) · [Clase siguiente →](#cl-20224)
+[← Clase anterior](#cl-20606) · [Clase siguiente →](#cl-20608)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno {#cl-20224}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno {#cl-20608}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno.
@@ -660,9 +660,9 @@ Respuesta: Hay que recontar
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20223) · [Clase siguiente →](#cl-20225)
+[← Clase anterior](#cl-20607) · [Clase siguiente →](#cl-20609)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno {#cl-20225}
+### Clase 4 de 6: Practicar juntos con apoyo: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno {#cl-20609}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno.
@@ -866,9 +866,9 @@ Respuesta: Cerca de 40 %
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20224) · [Clase siguiente →](#cl-20226)
+[← Clase anterior](#cl-20608) · [Clase siguiente →](#cl-20610)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno {#cl-20226}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno {#cl-20610}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno.
@@ -1072,9 +1072,9 @@ Respuesta: Solo con cautela
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20225) · [Clase siguiente →](#cl-20227)
+[← Clase anterior](#cl-20609) · [Clase siguiente →](#cl-20611)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno {#cl-20227}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno {#cl-20611}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Usar los modelos de frecuencia absoluta y relativa para comprender el fenómeno.
@@ -1278,7 +1278,7 @@ Respuesta: No se puede asegurar
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20226) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-15.md#cl-20228)
+[← Clase anterior](#cl-20610) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-15.md#cl-20612)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

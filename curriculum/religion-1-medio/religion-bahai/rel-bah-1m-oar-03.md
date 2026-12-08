@@ -52,9 +52,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19596) · [Clase 2](#cl-19597) · [Clase 3](#cl-19598) · [Clase 4](#cl-19599) · [Clase 5](#cl-19600) · [Clase 6](#cl-19601) · [Clase 7](#cl-19602) · [Clase 8](#cl-19603) · [Clase 9](#cl-19604) · [Clase 10](#cl-19605)
+**Clases de este OA:** [Clase 1](#cl-19980) · [Clase 2](#cl-19981) · [Clase 3](#cl-19982) · [Clase 4](#cl-19983) · [Clase 5](#cl-19984) · [Clase 6](#cl-19985) · [Clase 7](#cl-19986) · [Clase 8](#cl-19987) · [Clase 9](#cl-19988) · [Clase 10](#cl-19989)
 
-### Clase 1 de 10: Los medios masivos y la imitación {#cl-19596}
+### Clase 1 de 10: Los medios masivos y la imitación {#cl-19980}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Los medios masivos y la imitación» (unidad 3, objetivo 1): según el programa bahá'í, los medios promueven materialismo, consumismo e imitación; se propone elegir con criterio lo que se mira y se compra.
@@ -257,9 +257,9 @@ Respuesta: Se comprueban el peso y la impermeabilidad; la admiración es una pro
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-bah-1m-oar-02.md#cl-19595) · [Clase siguiente →](#cl-19597)
+[← Última clase del OA anterior](rel-bah-1m-oar-02.md#cl-19979) · [Clase siguiente →](#cl-19981)
 
-### Clase 2 de 10: Tabaco, alcohol y drogas: daños para la persona {#cl-19597}
+### Clase 2 de 10: Tabaco, alcohol y drogas: daños para la persona {#cl-19981}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Tabaco, alcohol y drogas: daños para la persona» (unidad 3, objetivo 2): el programa bahá'í enseña que tabaco, alcohol y otras drogas dañan el cuerpo, la mente y la voluntad; la ciencia de la salud confirma daños concretos y riesgo de dependencia.
@@ -462,9 +462,9 @@ Respuesta: La primera es una enseñanza atribuida; la segunda es un dato de salu
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19596) · [Clase siguiente →](#cl-19598)
+[← Clase anterior](#cl-19980) · [Clase siguiente →](#cl-19982)
 
-### Clase 3 de 10: Dependencia: efectos en la familia y la sociedad {#cl-19598}
+### Clase 3 de 10: Dependencia: efectos en la familia y la sociedad {#cl-19982}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Dependencia: efectos en la familia y la sociedad» (unidad 3, objetivo 2): el programa bahá'í indica que el consumo con dependencia afecta a la familia y a la sociedad y puede dañar a generaciones futuras.
@@ -667,9 +667,9 @@ Respuesta: Se corrige pasando del insulto a los efectos y a las ayudas posibles.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19597) · [Clase siguiente →](#cl-19599)
+[← Clase anterior](#cl-19981) · [Clase siguiente →](#cl-19983)
 
-### Clase 4 de 10: La oración, una ley bahá'í {#cl-19599}
+### Clase 4 de 10: La oración, una ley bahá'í {#cl-19983}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La oración, una ley bahá'í» (unidad 3, objetivo 3): según la fe bahá'í, cada persona adulta tiene el deber de rezar a diario una oración obligatoria; es un acto personal y libre de cada creyente, y no se impone a nadie más.
@@ -871,9 +871,9 @@ Respuesta: Comparten la calma; cambia el sentido, porque una es práctica religi
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19598) · [Clase siguiente →](#cl-19600)
+[← Clase anterior](#cl-19982) · [Clase siguiente →](#cl-19984)
 
-### Clase 5 de 10: El ayuno bahá'í {#cl-19600}
+### Clase 5 de 10: El ayuno bahá'í {#cl-19984}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El ayuno bahá'í» (unidad 3, objetivo 3): la fe bahá'í tiene un período anual de 19 días de ayuno de sol a sol, con exenciones para niños, personas mayores, enfermas, embarazadas y personas en viaje.
@@ -1076,9 +1076,9 @@ Respuesta: No: la clase describe y nadie debe ayunar por asistir.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19599) · [Clase siguiente →](#cl-19601)
+[← Clase anterior](#cl-19983) · [Clase siguiente →](#cl-19985)
 
-### Clase 6 de 10: El matrimonio como ley bahá'í {#cl-19601}
+### Clase 6 de 10: El matrimonio como ley bahá'í {#cl-19985}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El matrimonio como ley bahá'í» (unidad 3, objetivo 3): según la fe bahá'í, el matrimonio exige la elección libre de ambas personas y el consentimiento de los padres vivos de ambos; se enseña como unión espiritual.
@@ -1280,9 +1280,9 @@ Respuesta: No lo respeta, porque la elección es de la pareja y la presión va c
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19600) · [Clase siguiente →](#cl-19602)
+[← Clase anterior](#cl-19984) · [Clase siguiente →](#cl-19986)
 
-### Clase 7 de 10: Evitar la murmuración {#cl-19602}
+### Clase 7 de 10: Evitar la murmuración {#cl-19986}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Evitar la murmuración» (unidad 3, objetivo 3): la fe bahá'í enseña a no hablar mal de otras personas a sus espaldas porque daña la confianza y el carácter; la murmuración es tratada como una falta de salud espiritual.
@@ -1485,9 +1485,9 @@ Respuesta: No es murmuración: avisar un daño protege a la persona y es distint
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19601) · [Clase siguiente →](#cl-19603)
+[← Clase anterior](#cl-19985) · [Clase siguiente →](#cl-19987)
 
-### Clase 8 de 10: El entierro bahá'í {#cl-19603}
+### Clase 8 de 10: El entierro bahá'í {#cl-19987}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El entierro bahá'í» (unidad 3, objetivo 3): según la fe bahá'í, el cuerpo se entierra con respeto cerca del lugar donde murió, sin cremación y se reza una oración especial; se trata con sobriedad como cierre de una vida.
@@ -1691,9 +1691,9 @@ Respuesta: Acompañar es estar presente con respeto y sin presionar.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19602) · [Clase siguiente →](#cl-19604)
+[← Clase anterior](#cl-19986) · [Clase siguiente →](#cl-19988)
 
-### Clase 9 de 10: El alma y el crecimiento espiritual {#cl-19604}
+### Clase 9 de 10: El alma y el crecimiento espiritual {#cl-19988}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El alma y el crecimiento espiritual» (unidad 3, objetivo 4): la fe bahá'í enseña que el alma se desarrolla con el esfuerzo, el servicio y la práctica de virtudes; el cuerpo es su instrumento y merece cuidado.
@@ -1897,9 +1897,9 @@ Respuesta: Comparten una estructura; la comparación ayuda a comprender, no a de
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19603) · [Clase siguiente →](#cl-19605)
+[← Clase anterior](#cl-19987) · [Clase siguiente →](#cl-19989)
 
-### Clase 10 de 10: Oración, meditación y estudio de los textos {#cl-19605}
+### Clase 10 de 10: Oración, meditación y estudio de los textos {#cl-19989}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Oración, meditación y estudio de los textos» (unidad 3, objetivo 4): según la fe bahá'í, la oración, la meditación y el estudio de los textos sagrados ayudan al desarrollo del cuerpo, la mente y el espíritu; los textos se leen con las palabras de cada comunidad.
@@ -2103,7 +2103,7 @@ Respuesta: Son prácticas distintas que, según la enseñanza, ayudan al desarro
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19604)
+[← Clase anterior](#cl-19988)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

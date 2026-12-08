@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19104) · [Clase 2](#cl-19105) · [Clase 3](#cl-19106) · [Clase 4](#cl-19107) · [Clase 5](#cl-19108) · [Clase 6](#cl-19109) · [Clase 7](#cl-19110) · [Clase 8](#cl-19111) · [Clase 9](#cl-19112) · [Clase 10](#cl-19113)
+**Clases de este OA:** [Clase 1](#cl-19488) · [Clase 2](#cl-19489) · [Clase 3](#cl-19490) · [Clase 4](#cl-19491) · [Clase 5](#cl-19492) · [Clase 6](#cl-19493) · [Clase 7](#cl-19494) · [Clase 8](#cl-19495) · [Clase 9](#cl-19496) · [Clase 10](#cl-19497)
 
-### Clase 1 de 10: Panorama de la historia de Abraham {#cl-19104}
+### Clase 1 de 10: Panorama de la historia de Abraham {#cl-19488}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Panorama de la historia de Abraham» (unidad 3, objetivo 1): Génesis cuenta que Abram salió de Ur con su familia, recibió promesas de Dios, tuvo un hijo llamado Isaac y vivió muchos años.
@@ -284,9 +284,9 @@ Respuesta: No, es la misma persona
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-2b-oar-02.md#cl-19103) · [Clase siguiente →](#cl-19105)
+[← Última clase del OA anterior](rel-eva-2b-oar-02.md#cl-19487) · [Clase siguiente →](#cl-19489)
 
-### Clase 2 de 10: Abram avanza hacia la tierra {#cl-19105}
+### Clase 2 de 10: Abram avanza hacia la tierra {#cl-19489}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Abram avanza hacia la tierra» (unidad 3, objetivo 2): Génesis cuenta que Dios pidió a Abram dejar su tierra y que él partió con Sarai, su sobrino Lot y sus bienes hacia Canaán.
@@ -500,9 +500,9 @@ Respuesta: Salida en Harán y llegada en Canaán
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19104) · [Clase siguiente →](#cl-19106)
+[← Clase anterior](#cl-19488) · [Clase siguiente →](#cl-19490)
 
-### Clase 3 de 10: Las promesas del pacto {#cl-19106}
+### Clase 3 de 10: Las promesas del pacto {#cl-19490}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Las promesas del pacto» (unidad 3, objetivo 3): Génesis cuenta que Dios prometió a Abram hacer de él una gran nación, bendecirlo y que en él serían benditas todas las familias de la tierra.
@@ -713,9 +713,9 @@ Respuesta: No, alcanza a todas las familias de la tierra
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19105) · [Clase siguiente →](#cl-19107)
+[← Clase anterior](#cl-19489) · [Clase siguiente →](#cl-19491)
 
-### Clase 4 de 10: Abram en Egipto {#cl-19107}
+### Clase 4 de 10: Abram en Egipto {#cl-19491}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Abram en Egipto» (unidad 3, objetivo 4): Génesis cuenta que hubo hambre y Abram fue a Egipto; por miedo pidió a Sarai que dijera que era su hermana, hubo problemas y luego salieron de allí.
@@ -935,9 +935,9 @@ Respuesta: Decir la verdad y pedir ayuda a un adulto de confianza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19106) · [Clase siguiente →](#cl-19108)
+[← Clase anterior](#cl-19490) · [Clase siguiente →](#cl-19492)
 
-### Clase 5 de 10: La generosidad: Abram y Lot se separan {#cl-19108}
+### Clase 5 de 10: La generosidad: Abram y Lot se separan {#cl-19492}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La generosidad: Abram y Lot se separan» (unidad 3, objetivo 5): Génesis cuenta que los pastores de Abram y de Lot discutían, que Abram dejó elegir primero a su sobrino y que Dios le renovó la promesa.
@@ -1164,9 +1164,9 @@ Respuesta: Dejar que la otra persona elija primero
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19107) · [Clase siguiente →](#cl-19109)
+[← Clase anterior](#cl-19491) · [Clase siguiente →](#cl-19493)
 
-### Clase 6 de 10: La valentía: Abram rescata a Lot {#cl-19109}
+### Clase 6 de 10: La valentía: Abram rescata a Lot {#cl-19493}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La valentía: Abram rescata a Lot» (unidad 3, objetivo 6): Génesis cuenta que unos reyes se llevaron a Lot y que Abram salió con su gente, lo trajo de vuelta junto con sus bienes.
@@ -1391,9 +1391,9 @@ Respuesta: Avisa a un adulto sin acercarse al perro
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19108) · [Clase siguiente →](#cl-19110)
+[← Clase anterior](#cl-19492) · [Clase siguiente →](#cl-19494)
 
-### Clase 7 de 10: Abram, un hombre de fe {#cl-19110}
+### Clase 7 de 10: Abram, un hombre de fe {#cl-19494}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Abram, un hombre de fe» (unidad 3, objetivo 7): Génesis dice que Abram creyó a Dios y Hebreos que por fe obedeció y salió sin saber a dónde iba.
@@ -1607,9 +1607,9 @@ Respuesta: No; se aleja y avisa a un adulto de confianza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19109) · [Clase siguiente →](#cl-19111)
+[← Clase anterior](#cl-19493) · [Clase siguiente →](#cl-19495)
 
-### Clase 8 de 10: Melquisedec, un rey que bendice {#cl-19111}
+### Clase 8 de 10: Melquisedec, un rey que bendice {#cl-19495}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Melquisedec, un rey que bendice» (unidad 3, objetivo 8): Génesis cuenta que Melquisedec, rey de Salem y sacerdote del Dios Altísimo, trajo pan y vino, bendijo a Abram y Abram le dio una parte; Hebreos lo compara con Cristo.
@@ -1828,9 +1828,9 @@ Respuesta: Un saco
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19110) · [Clase siguiente →](#cl-19112)
+[← Clase anterior](#cl-19494) · [Clase siguiente →](#cl-19496)
 
-### Clase 9 de 10: Como las estrellas del cielo {#cl-19112}
+### Clase 9 de 10: Como las estrellas del cielo {#cl-19496}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Como las estrellas del cielo» (unidad 3, objetivo 9): Génesis cuenta que Dios invitó a Abram a mirar las estrellas y le prometió una descendencia así de numerosa, y Abram le creyó.
@@ -2045,9 +2045,9 @@ Respuesta: Que no tenía hijos que heredaran
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19111) · [Clase siguiente →](#cl-19113)
+[← Clase anterior](#cl-19495) · [Clase siguiente →](#cl-19497)
 
-### Clase 10 de 10: Nombres nuevos {#cl-19113}
+### Clase 10 de 10: Nombres nuevos {#cl-19497}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Nombres nuevos» (unidad 3, objetivo 10): Génesis cuenta que Dios cambió el nombre de Abram por Abraham, que significa padre de muchas naciones, y el de Sarai por Sara.
@@ -2269,7 +2269,7 @@ Respuesta: Primero Dios habló del pacto
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19112) · [Primera clase del OA siguiente →](rel-eva-2b-oar-04.md#cl-19114)
+[← Clase anterior](#cl-19496) · [Primera clase del OA siguiente →](rel-eva-2b-oar-04.md#cl-19498)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

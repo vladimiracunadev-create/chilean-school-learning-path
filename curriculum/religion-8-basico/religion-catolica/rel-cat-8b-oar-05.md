@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19516) · [Clase 2](#cl-19517) · [Clase 3](#cl-19518) · [Clase 4](#cl-19519) · [Clase 5](#cl-19520) · [Clase 6](#cl-19521)
+**Clases de este OA:** [Clase 1](#cl-19900) · [Clase 2](#cl-19901) · [Clase 3](#cl-19902) · [Clase 4](#cl-19903) · [Clase 5](#cl-19904) · [Clase 6](#cl-19905)
 
-### Clase 1 de 6: Fiestas y gestos de fe de un pueblo {#cl-19516}
+### Clase 1 de 6: Fiestas y gestos de fe de un pueblo {#cl-19900}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «religiosidad popular y fe auténtica» mediante la etapa de experiencia y preguntas de partida: se llama religiosidad popular a las formas en que un pueblo expresa su fe con fiestas, procesiones, cantos y bailes; el segundo libro de Samuel cuenta que David danzó mientras el pueblo subía el arca con aclamaciones y sonido de cuernos.
@@ -263,9 +263,9 @@ Respuesta: El baile, que en ambos casos expresa alegría religiosa en medio del 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-8b-oar-03.md#cl-19515) · [Clase siguiente →](#cl-19517)
+[← Última clase del OA anterior](rel-cat-8b-oar-03.md#cl-19899) · [Clase siguiente →](#cl-19901)
 
-### Clase 2 de 6: Subir a Jerusalén: la fuente de la peregrinación {#cl-19517}
+### Clase 2 de 6: Subir a Jerusalén: la fuente de la peregrinación {#cl-19901}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «religiosidad popular y fe auténtica» mediante la etapa de lo que dice la fuente: el evangelio de Lucas cuenta que los padres de Jesús iban cada año a Jerusalén por la Pascua y que a los doce años él subió con ellos; el salmo 122 expresa la alegría de quienes peregrinan hacia la casa del Señor.
@@ -492,9 +492,9 @@ Respuesta: Iban a Jerusalén cada año por la Pascua, y en este viaje Jesús ten
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19516) · [Clase siguiente →](#cl-19518)
+[← Clase anterior](#cl-19900) · [Clase siguiente →](#cl-19902)
 
-### Clase 3 de 6: Santuario, peregrinación, promesa y baile religioso {#cl-19518}
+### Clase 3 de 6: Santuario, peregrinación, promesa y baile religioso {#cl-19902}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «religiosidad popular y fe auténtica» mediante la etapa de comprensión y vocabulario: estas palabras nombran lugares y gestos de la religiosidad popular; el salmo 150 invita a alabar con trompeta, arpa, cítara, tambor y danza, lo que muestra que la alabanza bíblica usa música y cuerpo.
@@ -711,9 +711,9 @@ Respuesta: Cuasimodo: domingo siguiente a Resurrección; jinetes y ciclistas aco
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19517) · [Clase siguiente →](#cl-19519)
+[← Clase anterior](#cl-19901) · [Clase siguiente →](#cl-19903)
 
-### Clase 4 de 6: Analizar una fiesta: origen, símbolos y valores {#cl-19519}
+### Clase 4 de 6: Analizar una fiesta: origen, símbolos y valores {#cl-19903}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «religiosidad popular y fe auténtica» mediante la etapa de ejemplo aplicado a la vida: una fiesta religiosa se puede estudiar según su origen, lugar, personaje honrado, símbolos, valores y peticiones; el evangelio de Mateo cuenta que la multitud recibió a Jesús en Jerusalén con mantos, ramas y aclamaciones.
@@ -926,9 +926,9 @@ Respuesta: La solidaridad, apoyada en el hecho de compartir la comida
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19518) · [Clase siguiente →](#cl-19520)
+[← Clase anterior](#cl-19902) · [Clase siguiente →](#cl-19904)
 
-### Clase 5 de 6: Fe auténtica: gestos que van con la vida {#cl-19520}
+### Clase 5 de 6: Fe auténtica: gestos que van con la vida {#cl-19904}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «religiosidad popular y fe auténtica» mediante la etapa de diálogo y reflexión: en el evangelio de Mateo, Jesús advierte contra hacer obras buenas para ser visto, y la carta de Santiago dice que la fe que no ayuda a quien carece de abrigo y comida está muerta; la tradición pide que celebración y vida coincidan.
@@ -1146,9 +1146,9 @@ Respuesta: Se puede afirmar que entregó alimentos, pero no que lo hizo para luc
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19519) · [Clase siguiente →](#cl-19521)
+[← Clase anterior](#cl-19903) · [Clase siguiente →](#cl-19905)
 
-### Clase 6 de 6: Repasamos la religiosidad popular y la vida en comunidad {#cl-19521}
+### Clase 6 de 6: Repasamos la religiosidad popular y la vida en comunidad {#cl-19905}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «religiosidad popular y fe auténtica» mediante la etapa de cierre y autoevaluación: repasar las expresiones populares y los criterios de una fe auténtica; según Hechos, los primeros creyentes acudían al templo y compartían el pan en las casas con alegría, y hoy existen comunidades, movimientos y congregaciones diversas.
@@ -1366,7 +1366,7 @@ Respuesta: Ambos viven la fe en comunidad y con gestos compartidos de alegría
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19520) · [Primera clase del OA siguiente →](rel-cat-8b-oar-01.md#cl-19540)
+[← Clase anterior](#cl-19904) · [Primera clase del OA siguiente →](rel-cat-8b-oar-01.md#cl-19924)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

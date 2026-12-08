@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20844) · [Clase 2](#cl-20845) · [Clase 3](#cl-20846) · [Clase 4](#cl-20847) · [Clase 5](#cl-20848) · [Clase 6](#cl-20849) · [Clase 7](#cl-20850) · [Clase 8](#cl-20851)
+**Clases de este OA:** [Clase 1](#cl-21228) · [Clase 2](#cl-21229) · [Clase 3](#cl-21230) · [Clase 4](#cl-21231) · [Clase 5](#cl-21232) · [Clase 6](#cl-21233) · [Clase 7](#cl-21234) · [Clase 8](#cl-21235)
 
-### Clase 1 de 8: Escucho críticas a la salida del cine {#cl-20844}
+### Clase 1 de 8: Escucho críticas a la salida del cine {#cl-21228}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer apreciaciones positivas, negativas y matizadas. Pertenece al módulo «Apreciar, matizar y dar ejemplos» de la unidad «Vers le DELF A2», donde se aprende a dar una apreciación positiva o negativa, matizarla y apoyarla con ejemplos y pruebas.
@@ -289,9 +289,9 @@ Respuesta: Le parece que la música debería sonar más fuerte.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-2m-oam-13.md#cl-20843) · [Clase siguiente →](#cl-20845)
+[← Última clase del OA anterior](idi-fra-2m-oam-13.md#cl-21227) · [Clase siguiente →](#cl-21229)
 
-### Clase 2 de 8: Leo opiniones sobre qué se puede mostrar en el cine {#cl-20845}
+### Clase 2 de 8: Leo opiniones sobre qué se puede mostrar en el cine {#cl-21229}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: distinguir sí, no y opinión dividida en unas 250 palabras. Pertenece al módulo «Apreciar, matizar y dar ejemplos» de la unidad «Vers le DELF A2», donde se aprende a dar una apreciación positiva o negativa, matizarla y apoyarla con ejemplos y pruebas.
@@ -544,9 +544,9 @@ Respuesta: Es una opinión dividida.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20844) · [Clase siguiente →](#cl-20846)
+[← Clase anterior](#cl-21228) · [Clase siguiente →](#cl-21230)
 
-### Clase 3 de 8: Escribo una reseña con matices {#cl-20846}
+### Clase 3 de 8: Escribo una reseña con matices {#cl-21230}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: valorar una película inventada con ejemplos. Pertenece al módulo «Apreciar, matizar y dar ejemplos» de la unidad «Vers le DELF A2», donde se aprende a dar una apreciación positiva o negativa, matizarla y apoyarla con ejemplos y pruebas.
@@ -783,9 +783,9 @@ Respuesta: Les images sont belles, par exemple la scène sous la neige.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20845) · [Clase siguiente →](#cl-20847)
+[← Clase anterior](#cl-21229) · [Clase siguiente →](#cl-21231)
 
-### Clase 4 de 8: Recomiendo una película y la comparo {#cl-20847}
+### Clase 4 de 8: Recomiendo una película y la comparo {#cl-21231}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: dar apreciación y apoyarla con un ejemplo. Pertenece al módulo «Apreciar, matizar y dar ejemplos» de la unidad «Vers le DELF A2», donde se aprende a dar una apreciación positiva o negativa, matizarla y apoyarla con ejemplos y pruebas.
@@ -1024,9 +1024,9 @@ Respuesta: Ce film est moins violent que l’autre.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20846) · [Clase siguiente →](#cl-20848)
+[← Clase anterior](#cl-21230) · [Clase siguiente →](#cl-21232)
 
-### Clase 5 de 8: Leo dos críticas de la misma obra de teatro {#cl-20848}
+### Clase 5 de 8: Leo dos críticas de la misma obra de teatro {#cl-21232}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comparar juicios y localizar las pruebas que da cada una. Pertenece al módulo «Apreciar, matizar y dar ejemplos» de la unidad «Vers le DELF A2», donde se aprende a dar una apreciación positiva o negativa, matizarla y apoyarla con ejemplos y pruebas.
@@ -1275,9 +1275,9 @@ Respuesta: No: discrepan sobre el texto.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20847) · [Clase siguiente →](#cl-20849)
+[← Clase anterior](#cl-21231) · [Clase siguiente →](#cl-21233)
 
-### Clase 6 de 8: Escucho un debate sobre los videojuegos {#cl-20849}
+### Clase 6 de 8: Escucho un debate sobre los videojuegos {#cl-21233}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: separar la opinión del ejemplo que la sostiene. Pertenece al módulo «Apreciar, matizar y dar ejemplos» de la unidad «Vers le DELF A2», donde se aprende a dar una apreciación positiva o negativa, matizarla y apoyarla con ejemplos y pruebas.
@@ -1514,9 +1514,9 @@ Respuesta: Cela démontre qu’il faut des limites, pas que tout est nul.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20848) · [Clase siguiente →](#cl-20850)
+[← Clase anterior](#cl-21232) · [Clase siguiente →](#cl-21234)
 
-### Clase 7 de 8: Escribo para suavizar juicios tajantes {#cl-20850}
+### Clase 7 de 8: Escribo para suavizar juicios tajantes {#cl-21234}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: reformular opiniones con plutôt, parfois y pas assez. Pertenece al módulo «Apreciar, matizar y dar ejemplos» de la unidad «Vers le DELF A2», donde se aprende a dar una apreciación positiva o negativa, matizarla y apoyarla con ejemplos y pruebas.
@@ -1749,9 +1749,9 @@ Respuesta: La salle n’est pas assez éclairée.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20849) · [Clase siguiente →](#cl-20851)
+[← Clase anterior](#cl-21233) · [Clase siguiente →](#cl-21235)
 
-### Clase 8 de 8: Pongo un ejemplo para cada afirmación {#cl-20851}
+### Clase 8 de 8: Pongo un ejemplo para cada afirmación {#cl-21235}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: responder a pourquoi y dar un caso con par exemple en parejas. Pertenece al módulo «Apreciar, matizar y dar ejemplos» de la unidad «Vers le DELF A2», donde se aprende a dar una apreciación positiva o negativa, matizarla y apoyarla con ejemplos y pruebas.
@@ -1990,7 +1990,7 @@ Respuesta: La primera es razón; la segunda, ejemplo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20850) · [Primera clase del OA siguiente →](idi-fra-2m-oam-15.md#cl-20852)
+[← Clase anterior](#cl-21234) · [Primera clase del OA siguiente →](idi-fra-2m-oam-15.md#cl-21236)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19229) · [Clase 2](#cl-19230) · [Clase 3](#cl-19231) · [Clase 4](#cl-19232) · [Clase 5](#cl-19233) · [Clase 6](#cl-19234)
+**Clases de este OA:** [Clase 1](#cl-19613) · [Clase 2](#cl-19614) · [Clase 3](#cl-19615) · [Clase 4](#cl-19616) · [Clase 5](#cl-19617) · [Clase 6](#cl-19618)
 
-### Clase 1 de 6: Una buena noticia: el Reino de Dios {#cl-19229}
+### Clase 1 de 6: Una buena noticia: el Reino de Dios {#cl-19613}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el anuncio del Reino de Dios» mediante la etapa de experiencia y preguntas de partida: el evangelio cuenta que Jesús anunció que el Reino de Dios estaba cerca; en la tradición católica no es un país con fronteras, sino la vida según el amor de Dios.
@@ -262,9 +262,9 @@ Respuesta: Que no es un país con fronteras, sino una vida según el amor de Dio
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-4b-oar-05.md#cl-19228) · [Clase siguiente →](#cl-19230)
+[← Última clase del OA anterior](rel-cat-4b-oar-05.md#cl-19612) · [Clase siguiente →](#cl-19614)
 
-### Clase 2 de 6: Parábolas: la semilla de mostaza y la levadura {#cl-19230}
+### Clase 2 de 6: Parábolas: la semilla de mostaza y la levadura {#cl-19614}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el anuncio del Reino de Dios» mediante la etapa de lo que dice la fuente: Jesús comparó el Reino con una semilla pequeña que crece mucho y con levadura que hace subir toda la masa.
@@ -475,9 +475,9 @@ Respuesta: Porque actúa desde adentro y cambia el conjunto
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19229) · [Clase siguiente →](#cl-19231)
+[← Clase anterior](#cl-19613) · [Clase siguiente →](#cl-19615)
 
-### Clase 3 de 6: La oración de Jesús y sus peticiones {#cl-19231}
+### Clase 3 de 6: La oración de Jesús y sus peticiones {#cl-19615}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el anuncio del Reino de Dios» mediante la etapa de comprensión y vocabulario: según el evangelio, Jesús enseñó a llamar Padre a Dios y a pedir la venida del Reino, el pan de cada día, el perdón y la protección.
@@ -696,9 +696,9 @@ Respuesta: La de Mateo es más larga que la de Lucas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19230) · [Clase siguiente →](#cl-19232)
+[← Clase anterior](#cl-19614) · [Clase siguiente →](#cl-19616)
 
-### Clase 4 de 6: Perdonar y reconciliarse {#cl-19232}
+### Clase 4 de 6: Perdonar y reconciliarse {#cl-19616}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el anuncio del Reino de Dios» mediante la etapa de ejemplo aplicado a la vida: la tradición católica enseña que en el sacramento de la Reconciliación se expresa el perdón y el amor de Dios; reconciliarse pide reconocer la falta y reparar.
@@ -914,9 +914,9 @@ Respuesta: Que el perdón entre hermanos no tiene un tope fijo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19231) · [Clase siguiente →](#cl-19233)
+[← Clase anterior](#cl-19615) · [Clase siguiente →](#cl-19617)
 
-### Clase 5 de 6: Vivir el amor hoy: señales del Reino {#cl-19233}
+### Clase 5 de 6: Vivir el amor hoy: señales del Reino {#cl-19617}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el anuncio del Reino de Dios» mediante la etapa de diálogo y reflexión: dar de comer, acoger, visitar y acompañar son acciones que la tradición católica relaciona con el Reino, y pueden hacerlas personas creyentes y no creyentes.
@@ -1134,9 +1134,9 @@ Respuesta: Paz y justicia, mediante un acuerdo equitativo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19232) · [Clase siguiente →](#cl-19234)
+[← Clase anterior](#cl-19616) · [Clase siguiente →](#cl-19618)
 
-### Clase 6 de 6: Repasamos el Reino de Dios {#cl-19234}
+### Clase 6 de 6: Repasamos el Reino de Dios {#cl-19618}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el anuncio del Reino de Dios» mediante la etapa de cierre y autoevaluación: repasar el anuncio, las parábolas, las peticiones de la oración, la reconciliación y las acciones de amor.
@@ -1351,7 +1351,7 @@ Respuesta: Marcos 1,15
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19233)
+[← Clase anterior](#cl-19617)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

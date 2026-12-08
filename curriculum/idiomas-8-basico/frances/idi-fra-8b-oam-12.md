@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20588) · [Clase 2](#cl-20589) · [Clase 3](#cl-20590) · [Clase 4](#cl-20591) · [Clase 5](#cl-20592) · [Clase 6](#cl-20593) · [Clase 7](#cl-20594) · [Clase 8](#cl-20595)
+**Clases de este OA:** [Clase 1](#cl-20972) · [Clase 2](#cl-20973) · [Clase 3](#cl-20974) · [Clase 4](#cl-20975) · [Clase 5](#cl-20976) · [Clase 6](#cl-20977) · [Clase 7](#cl-20978) · [Clase 8](#cl-20979)
 
-### Clase 1 de 8: Escucho opiniones sobre una fiesta {#cl-20588}
+### Clase 1 de 8: Escucho opiniones sobre una fiesta {#cl-20972}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: asociar el comienzo de cada opinión con su final. Pertenece al módulo «Dar mi opinión y argumentar» de la unidad «Vers le DELF A1», donde se aprende a dar una apreciación simple sobre un tema y apoyarla con una razón o un ejemplo.
@@ -285,9 +285,9 @@ Respuesta: Es una crítica.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-8b-oam-11.md#cl-20587) · [Clase siguiente →](#cl-20589)
+[← Última clase del OA anterior](idi-fra-8b-oam-11.md#cl-20971) · [Clase siguiente →](#cl-20973)
 
-### Clase 2 de 8: Leo notas sobre una fiesta de cumpleaños {#cl-20589}
+### Clase 2 de 8: Leo notas sobre una fiesta de cumpleaños {#cl-20973}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: completar un resumen respetando las opiniones leídas. Pertenece al módulo «Dar mi opinión y argumentar» de la unidad «Vers le DELF A1», donde se aprende a dar una apreciación simple sobre un tema y apoyarla con una razón o un ejemplo.
@@ -516,9 +516,9 @@ Respuesta: Solo la segunda es una afirmación segura.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20588) · [Clase siguiente →](#cl-20590)
+[← Clase anterior](#cl-20972) · [Clase siguiente →](#cl-20974)
 
-### Clase 3 de 8: Escribo mi opinión sobre una película {#cl-20590}
+### Clase 3 de 8: Escribo mi opinión sobre una película {#cl-20974}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: dar apreciación, razón y ejemplo en pocas líneas. Pertenece al módulo «Dar mi opinión y argumentar» de la unidad «Vers le DELF A1», donde se aprende a dar una apreciación simple sobre un tema y apoyarla con una razón o un ejemplo.
@@ -755,9 +755,9 @@ Respuesta: cette actrice
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20589) · [Clase siguiente →](#cl-20591)
+[← Clase anterior](#cl-20973) · [Clase siguiente →](#cl-20975)
 
-### Clase 4 de 8: Debatimos si el uniforme es buena idea {#cl-20591}
+### Clase 4 de 8: Debatimos si el uniforme es buena idea {#cl-20975}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: defender una postura y escuchar la contraria. Pertenece al módulo «Dar mi opinión y argumentar» de la unidad «Vers le DELF A1», donde se aprende a dar una apreciación simple sobre un tema y apoyarla con una razón o un ejemplo.
@@ -995,9 +995,9 @@ Respuesta: Je suis pour parce qu’on se repose.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20590) · [Clase siguiente →](#cl-20592)
+[← Clase anterior](#cl-20974) · [Clase siguiente →](#cl-20976)
 
-### Clase 5 de 8: Escucho argumentos a favor y en contra {#cl-20592}
+### Clase 5 de 8: Escucho argumentos a favor y en contra {#cl-20976}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: clasificar argumentos de un diálogo. Pertenece al módulo «Dar mi opinión y argumentar» de la unidad «Vers le DELF A1», donde se aprende a dar una apreciación simple sobre un tema y apoyarla con una razón o un ejemplo.
@@ -1234,9 +1234,9 @@ Respuesta: Je prends un parapluie pour ne pas être mouillé.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20591) · [Clase siguiente →](#cl-20593)
+[← Clase anterior](#cl-20975) · [Clase siguiente →](#cl-20977)
 
-### Clase 6 de 8: Leo cartas de lectores sobre las pantallas {#cl-20593}
+### Clase 6 de 8: Leo cartas de lectores sobre las pantallas {#cl-20977}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar el tema y el punto de vista de cada autor. Pertenece al módulo «Dar mi opinión y argumentar» de la unidad «Vers le DELF A1», donde se aprende a dar una apreciación simple sobre un tema y apoyarla con una razón o un ejemplo.
@@ -1463,9 +1463,9 @@ Respuesta: Postura matizada.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20592) · [Clase siguiente →](#cl-20594)
+[← Clase anterior](#cl-20976) · [Clase siguiente →](#cl-20978)
 
-### Clase 7 de 8: Escribo un correo comentando un trabajo {#cl-20594}
+### Clase 7 de 8: Escribo un correo comentando un trabajo {#cl-20978}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: valorar lo bueno, señalar una mejora y animar. Pertenece al módulo «Dar mi opinión y argumentar» de la unidad «Vers le DELF A1», donde se aprende a dar una apreciación simple sobre un tema y apoyarla con una razón o un ejemplo.
@@ -1706,9 +1706,9 @@ Respuesta: Je trouve que ton plan est très clair.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20593) · [Clase siguiente →](#cl-20595)
+[← Clase anterior](#cl-20977) · [Clase siguiente →](#cl-20979)
 
-### Clase 8 de 8: Respondo a qu’en pensez-vous {#cl-20595}
+### Clase 8 de 8: Respondo a qu’en pensez-vous {#cl-20979}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: reaccionar a una frase polémica con opinión argumentada. Pertenece al módulo «Dar mi opinión y argumentar» de la unidad «Vers le DELF A1», donde se aprende a dar una apreciación simple sobre un tema y apoyarla con una razón o un ejemplo.
@@ -1947,7 +1947,7 @@ Respuesta: Pardon, pouvez-vous répéter ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20594) · [Primera clase del OA siguiente →](idi-fra-8b-oam-13.md#cl-20596)
+[← Clase anterior](#cl-20978) · [Primera clase del OA siguiente →](idi-fra-8b-oam-13.md#cl-20980)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

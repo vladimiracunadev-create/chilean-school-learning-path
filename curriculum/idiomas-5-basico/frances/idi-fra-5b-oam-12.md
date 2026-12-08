@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20290) · [Clase 2](#cl-20291) · [Clase 3](#cl-20292) · [Clase 4](#cl-20293) · [Clase 5](#cl-20294)
+**Clases de este OA:** [Clase 1](#cl-20674) · [Clase 2](#cl-20675) · [Clase 3](#cl-20676) · [Clase 4](#cl-20677) · [Clase 5](#cl-20678)
 
-### Clase 1 de 5: Escucho dónde quedó cada cosa {#cl-20290}
+### Clase 1 de 5: Escucho dónde quedó cada cosa {#cl-20674}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: ubicar objetos según las preposiciones oídas. Pertenece al módulo «Dónde están las cosas y de qué color» de la unidad «Là où je vis», donde se aprende a pedir y dar información sobre la ubicación y las características.
@@ -303,9 +303,9 @@ Respuesta: sont
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-5b-oam-11.md#cl-20289) · [Clase siguiente →](#cl-20291)
+[← Última clase del OA anterior](idi-fra-5b-oam-11.md#cl-20673) · [Clase siguiente →](#cl-20675)
 
-### Clase 2 de 5: Leo una búsqueda del tesoro {#cl-20291}
+### Clase 2 de 5: Leo una búsqueda del tesoro {#cl-20675}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: seguir pistas escritas de lugar. Pertenece al módulo «Dónde están las cosas y de qué color» de la unidad «Là où je vis», donde se aprende a pedir y dar información sobre la ubicación y las características.
@@ -548,9 +548,9 @@ Respuesta: à côté du lit
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20290) · [Clase siguiente →](#cl-20292)
+[← Clase anterior](#cl-20674) · [Clase siguiente →](#cl-20676)
 
-### Clase 3 de 5: Distingo sur y sous, vert y verte {#cl-20292}
+### Clase 3 de 5: Distingo sur y sous, vert y verte {#cl-20676}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: discriminar sonidos que cambian el sentido. Pertenece al módulo «Dónde están las cosas y de qué color» de la unidad «Là où je vis», donde se aprende a pedir y dar información sobre la ubicación y las características.
@@ -800,9 +800,9 @@ Respuesta: verte
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20291) · [Clase siguiente →](#cl-20293)
+[← Clase anterior](#cl-20675) · [Clase siguiente →](#cl-20677)
 
-### Clase 4 de 5: Describo el lugar y el color {#cl-20293}
+### Clase 4 de 5: Describo el lugar y el color {#cl-20677}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y responder où est, où sont y la couleur. Pertenece al módulo «Dónde están las cosas y de qué color» de la unidad «Là où je vis», donde se aprende a pedir y dar información sobre la ubicación y las características.
@@ -1056,9 +1056,9 @@ Respuesta: Elles sont vertes.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20292) · [Clase siguiente →](#cl-20294)
+[← Clase anterior](#cl-20676) · [Clase siguiente →](#cl-20678)
 
-### Clase 5 de 5: Describo una habitación {#cl-20294}
+### Clase 5 de 5: Describo una habitación {#cl-20678}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir frases con preposición y color concordado. Pertenece al módulo «Dónde están las cosas y de qué color» de la unidad «Là où je vis», donde se aprende a pedir y dar información sobre la ubicación y las características.
@@ -1304,7 +1304,7 @@ Respuesta: les gommes vertes
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20293) · [Primera clase del OA siguiente →](idi-fra-5b-oam-13.md#cl-20295)
+[← Clase anterior](#cl-20677) · [Primera clase del OA siguiente →](idi-fra-5b-oam-13.md#cl-20679)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

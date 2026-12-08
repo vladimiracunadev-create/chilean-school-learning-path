@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19808) · [Clase 2](#cl-19809) · [Clase 3](#cl-19810) · [Clase 4](#cl-19811) · [Clase 5](#cl-19812) · [Clase 6](#cl-19813)
+**Clases de este OA:** [Clase 1](#cl-20192) · [Clase 2](#cl-20193) · [Clase 3](#cl-20194) · [Clase 4](#cl-20195) · [Clase 5](#cl-20196) · [Clase 6](#cl-20197)
 
-### Clase 1 de 6: Un bien que nadie consigue solo {#cl-19808}
+### Clase 1 de 6: Un bien que nadie consigue solo {#cl-20192}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el bien común y la tarea de una sociedad más justa» mediante la etapa de experiencia y preguntas de partida: hay bienes que solo se logran y se conservan entre muchos; el Compendio de la Doctrina Social de la Iglesia enseña que el bien común no es la simple suma de bienes particulares; Pablo compara a la comunidad con un cuerpo cuyos miembros se necesitan.
@@ -265,9 +265,9 @@ Respuesta: Desde esta imagen, el sector alto importa porque el sufrimiento de un
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-3m-oar-05.md#cl-19795) · [Clase siguiente →](#cl-19809)
+[← Última clase del OA anterior](rel-cat-3m-oar-05.md#cl-20179) · [Clase siguiente →](#cl-20193)
 
-### Clase 2 de 6: Definiciones de bien común: Iglesia y sociedad {#cl-19809}
+### Clase 2 de 6: Definiciones de bien común: Iglesia y sociedad {#cl-20193}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el bien común y la tarea de una sociedad más justa» mediante la etapa de lo que dice la fuente: Gaudium et spes define el bien común como las condiciones de la vida social que permiten a grupos y personas alcanzar su desarrollo más plena y fácilmente; Juan XXIII, en Pacem in terris, lo une a la defensa de los derechos y deberes de la persona; la Constitución de Chile señala en su artículo 1 que el Estado está al servicio de la persona y tiene por finalidad promover el bien común.
@@ -470,9 +470,9 @@ Respuesta: Se debe revisar si la exclusión afecta derechos y qué deberes asume
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19808) · [Clase siguiente →](#cl-19810)
+[← Clase anterior](#cl-20192) · [Clase siguiente →](#cl-20194)
 
-### Clase 3 de 6: Palabras para construir justicia {#cl-19810}
+### Clase 3 de 6: Palabras para construir justicia {#cl-20194}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el bien común y la tarea de una sociedad más justa» mediante la etapa de comprensión y vocabulario: el Compendio presenta el destino universal de los bienes, la subsidiariedad y la solidaridad como principios de la Doctrina Social, y la justicia como un valor que lleva a reconocer al otro como persona y a darle lo que le corresponde.
@@ -675,9 +675,9 @@ Respuesta: Hay solidaridad por el compromiso sostenido y justicia por el reparto
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19809) · [Clase siguiente →](#cl-19811)
+[← Clase anterior](#cl-20193) · [Clase siguiente →](#cl-20195)
 
-### Clase 4 de 6: Ver, juzgar y actuar ante una injusticia {#cl-19811}
+### Clase 4 de 6: Ver, juzgar y actuar ante una injusticia {#cl-20195}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el bien común y la tarea de una sociedad más justa» mediante la etapa de ejemplo aplicado a la vida: Juan XXIII recomienda en Mater et magistra tres pasos: ver la situación, juzgarla a la luz de principios y actuar; el profeta Isaías une el ayuno que agrada a Dios con liberar al oprimido y compartir el pan; Hechos cuenta que en la primera comunidad se repartía a cada uno según su necesidad.
@@ -897,9 +897,9 @@ Respuesta: El juicio señala una desigualdad de acceso y la acción propone camb
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19810) · [Clase siguiente →](#cl-19812)
+[← Clase anterior](#cl-20194) · [Clase siguiente →](#cl-20196)
 
-### Clase 5 de 6: Diálogo: caminos distintos hacia una sociedad justa {#cl-19812}
+### Clase 5 de 6: Diálogo: caminos distintos hacia una sociedad justa {#cl-20196}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el bien común y la tarea de una sociedad más justa» mediante la etapa de diálogo y reflexión: Gaudium et spes enseña que cristianos igualmente sinceros pueden discrepar sobre soluciones sociales y que nadie puede reservarse para su opinión la autoridad de la Iglesia; Fratelli tutti describe el diálogo como acercarse, expresarse, escucharse, tratar de comprenderse y buscar puntos de contacto.
@@ -1103,9 +1103,9 @@ Respuesta: Nadie puede presentar su solución como la única de la Iglesia; hay 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19811) · [Clase siguiente →](#cl-19813)
+[← Clase anterior](#cl-20195) · [Clase siguiente →](#cl-20197)
 
-### Clase 6 de 6: Cierre: el aporte cristiano a la convivencia {#cl-19813}
+### Clase 6 de 6: Cierre: el aporte cristiano a la convivencia {#cl-20197}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el bien común y la tarea de una sociedad más justa» mediante la etapa de cierre y autoevaluación: el Compendio pide revalorizar el amor en la vida social, y esta enseñanza se relaciona con la civilización del amor, expresión usada por Pablo VI para una sociedad con relaciones y estructuras justas; repasar bien común, principios sociales, método y diálogo para proponer una mejora de la convivencia.
@@ -1310,7 +1310,7 @@ Respuesta: Se presenta como aporte cristiano, y sus fines pueden discutirse y co
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19812) · [Primera clase del OA siguiente →](rel-cat-3m-oar-01.md#cl-19784)
+[← Clase anterior](#cl-20196) · [Primera clase del OA siguiente →](rel-cat-3m-oar-01.md#cl-20168)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

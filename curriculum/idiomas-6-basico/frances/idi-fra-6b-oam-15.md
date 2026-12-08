@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20375) · [Clase 2](#cl-20376) · [Clase 3](#cl-20377) · [Clase 4](#cl-20378) · [Clase 5](#cl-20379)
+**Clases de este OA:** [Clase 1](#cl-20759) · [Clase 2](#cl-20760) · [Clase 3](#cl-20761) · [Clase 4](#cl-20762) · [Clase 5](#cl-20763)
 
-### Clase 1 de 5: Escucho los proyectos de cada quien {#cl-20375}
+### Clase 1 de 5: Escucho los proyectos de cada quien {#cl-20759}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: relacionar personajes con destino y actividad. Pertenece al módulo «Planes para las vacaciones» de la unidad «Les vacances, les fêtes», donde se aprende a preguntar y contar proyectos para las vacaciones.
@@ -300,9 +300,9 @@ Respuesta: Por «ils vont».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-6b-oam-14.md#cl-20374) · [Clase siguiente →](#cl-20376)
+[← Última clase del OA anterior](idi-fra-6b-oam-14.md#cl-20758) · [Clase siguiente →](#cl-20760)
 
-### Clase 2 de 5: Leo una historieta sobre un viaje {#cl-20376}
+### Clase 2 de 5: Leo una historieta sobre un viaje {#cl-20760}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: seguir una historieta y distinguir plan de acción actual. Pertenece al módulo «Planes para las vacaciones» de la unidad «Les vacances, les fêtes», donde se aprende a preguntar y contar proyectos para las vacaciones.
@@ -557,9 +557,9 @@ Respuesta: «Vous partez».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20375) · [Clase siguiente →](#cl-20377)
+[← Clase anterior](#cl-20759) · [Clase siguiente →](#cl-20761)
 
-### Clase 3 de 5: Escucho qué va en la maleta {#cl-20377}
+### Clase 3 de 5: Escucho qué va en la maleta {#cl-20761}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar objetos y el motivo para llevarlos. Pertenece al módulo «Planes para las vacaciones» de la unidad «Les vacances, les fêtes», donde se aprende a preguntar y contar proyectos para las vacaciones.
@@ -816,9 +816,9 @@ Respuesta: «Ta valise».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20376) · [Clase siguiente →](#cl-20378)
+[← Clase anterior](#cl-20760) · [Clase siguiente →](#cl-20762)
 
-### Clase 4 de 5: Cuento mi plan de vacaciones inventado {#cl-20378}
+### Clase 4 de 5: Cuento mi plan de vacaciones inventado {#cl-20762}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y explicar proyectos con aller + infinitivo. Pertenece al módulo «Planes para las vacaciones» de la unidad «Les vacances, les fêtes», donde se aprende a preguntar y contar proyectos para las vacaciones.
@@ -1075,9 +1075,9 @@ Respuesta: «Je vais dessiner».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20377) · [Clase siguiente →](#cl-20379)
+[← Clase anterior](#cl-20761) · [Clase siguiente →](#cl-20763)
 
-### Clase 5 de 5: Cierro el año escribiendo una postal {#cl-20379}
+### Clase 5 de 5: Cierro el año escribiendo una postal {#cl-20763}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: integrar lugar, clima, planes y despedida en una postal. Pertenece al módulo «Planes para las vacaciones» de la unidad «Les vacances, les fêtes», donde se aprende a preguntar y contar proyectos para las vacaciones.
@@ -1334,7 +1334,7 @@ Respuesta: «Il fait chaud, mais il pleut».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20378)
+[← Clase anterior](#cl-20762)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

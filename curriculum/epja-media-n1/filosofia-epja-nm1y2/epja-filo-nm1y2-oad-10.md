@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18290) · [Clase 2](#cl-18291) · [Clase 3](#cl-18292) · [Clase 4](#cl-18293)
+**Clases de este OA:** [Clase 1](#cl-18338) · [Clase 2](#cl-18339) · [Clase 3](#cl-18340) · [Clase 4](#cl-18341)
 
-### Clase 1 de 4: Partir de lo que ya se sabe y de la vida diaria: Participar en un diálogo sobre un problema moral {#cl-18290}
+### Clase 1 de 4: Partir de lo que ya se sabe y de la vida diaria: Participar en un diálogo sobre un problema moral {#cl-18338}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «participar en un diálogo sobre un problema moral» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Participar en un diálogo sobre un problema moral.
@@ -248,9 +248,9 @@ Respuesta: Vender pan de ayer como fresco es incorrecto
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-filo-nm1y2-oad-09.md#cl-18289) · [Clase siguiente →](#cl-18291)
+[← Última clase del OA anterior](epja-filo-nm1y2-oad-09.md#cl-18337) · [Clase siguiente →](#cl-18339)
 
-### Clase 2 de 4: Ver cómo se hace, paso a paso: Participar en un diálogo sobre un problema moral {#cl-18291}
+### Clase 2 de 4: Ver cómo se hace, paso a paso: Participar en un diálogo sobre un problema moral {#cl-18339}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «participar en un diálogo sobre un problema moral» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Participar en un diálogo sobre un problema moral.
@@ -454,9 +454,9 @@ Respuesta: 200 horas semanales
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18290) · [Clase siguiente →](#cl-18292)
+[← Clase anterior](#cl-18338) · [Clase siguiente →](#cl-18340)
 
-### Clase 3 de 4: Aplicar a una situación de trabajo, hogar o comunidad: Participar en un diálogo sobre un problema moral {#cl-18292}
+### Clase 3 de 4: Aplicar a una situación de trabajo, hogar o comunidad: Participar en un diálogo sobre un problema moral {#cl-18340}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «participar en un diálogo sobre un problema moral» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Participar en un diálogo sobre un problema moral.
@@ -660,9 +660,9 @@ Respuesta: Ad hominem
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18291) · [Clase siguiente →](#cl-18293)
+[← Clase anterior](#cl-18339) · [Clase siguiente →](#cl-18341)
 
-### Clase 4 de 4: Revisar lo logrado y decidir los pasos siguientes: Participar en un diálogo sobre un problema moral {#cl-18293}
+### Clase 4 de 4: Revisar lo logrado y decidir los pasos siguientes: Participar en un diálogo sobre un problema moral {#cl-18341}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «participar en un diálogo sobre un problema moral» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Participar en un diálogo sobre un problema moral.
@@ -866,7 +866,7 @@ Respuesta: R5 (respeto) y R2 (razones)
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18292) · [Primera clase del OA siguiente →](epja-filo-nm1y2-oad-11.md#cl-18294)
+[← Clase anterior](#cl-18340) · [Primera clase del OA siguiente →](epja-filo-nm1y2-oad-11.md#cl-18342)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

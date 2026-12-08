@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20556) · [Clase 2](#cl-20557) · [Clase 3](#cl-20558) · [Clase 4](#cl-20559) · [Clase 5](#cl-20560) · [Clase 6](#cl-20561) · [Clase 7](#cl-20562) · [Clase 8](#cl-20563)
+**Clases de este OA:** [Clase 1](#cl-20940) · [Clase 2](#cl-20941) · [Clase 3](#cl-20942) · [Clase 4](#cl-20943) · [Clase 5](#cl-20944) · [Clase 6](#cl-20945) · [Clase 7](#cl-20946) · [Clase 8](#cl-20947)
 
-### Clase 1 de 8: Escucho un reclamo en un restaurante {#cl-20556}
+### Clase 1 de 8: Escucho un reclamo en un restaurante {#cl-20940}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer el problema y la solución que se ofrece. Pertenece al módulo «Pedir, exigir y reclamar» de la unidad «Vivre ensemble», donde se aprende a pedir lo que se necesita y reclamar ante un problema sin perder la cortesía.
@@ -293,9 +293,9 @@ Respuesta: Quería arroz.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-8b-oam-07.md#cl-20555) · [Clase siguiente →](#cl-20557)
+[← Última clase del OA anterior](idi-fra-8b-oam-07.md#cl-20939) · [Clase siguiente →](#cl-20941)
 
-### Clase 2 de 8: Leo un correo de queja por una compra {#cl-20557}
+### Clase 2 de 8: Leo un correo de queja por una compra {#cl-20941}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar qué falló y qué pide la persona. Pertenece al módulo «Pedir, exigir y reclamar» de la unidad «Vivre ensemble», donde se aprende a pedir lo que se necesita y reclamar ante un problema sin perder la cortesía.
@@ -535,9 +535,9 @@ Respuesta: Hacia el 5 de mayo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20556) · [Clase siguiente →](#cl-20558)
+[← Clase anterior](#cl-20940) · [Clase siguiente →](#cl-20942)
 
-### Clase 3 de 8: Escribo pedidos de menos a más firmes {#cl-20558}
+### Clase 3 de 8: Escribo pedidos de menos a más firmes {#cl-20942}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: graduar je voudrais, je veux y j’exige según la situación. Pertenece al módulo «Pedir, exigir y reclamar» de la unidad «Vivre ensemble», donde se aprende a pedir lo que se necesita y reclamar ante un problema sin perder la cortesía.
@@ -772,9 +772,9 @@ Respuesta: J’exige mon argent.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20557) · [Clase siguiente →](#cl-20559)
+[← Clase anterior](#cl-20941) · [Clase siguiente →](#cl-20943)
 
-### Clase 4 de 8: Reclamo en una tienda {#cl-20559}
+### Clase 4 de 8: Reclamo en una tienda {#cl-20943}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: representar un diálogo entre cliente y vendedor. Pertenece al módulo «Pedir, exigir y reclamar» de la unidad «Vivre ensemble», donde se aprende a pedir lo que se necesita y reclamar ante un problema sin perder la cortesía.
@@ -1017,9 +1017,9 @@ Respuesta: Ça ne marche pas. J’ai acheté la radio hier.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20558) · [Clase siguiente →](#cl-20560)
+[← Clase anterior](#cl-20942) · [Clase siguiente →](#cl-20944)
 
-### Clase 5 de 8: Escucho si piden o exigen {#cl-20560}
+### Clase 5 de 8: Escucho si piden o exigen {#cl-20944}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir la intención por las palabras y el tono. Pertenece al módulo «Pedir, exigir y reclamar» de la unidad «Vivre ensemble», donde se aprende a pedir lo que se necesita y reclamar ante un problema sin perder la cortesía.
@@ -1253,9 +1253,9 @@ Respuesta: Exige.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20559) · [Clase siguiente →](#cl-20561)
+[← Clase anterior](#cl-20943) · [Clase siguiente →](#cl-20945)
 
-### Clase 6 de 8: Escribo una solicitud de cambio {#cl-20561}
+### Clase 6 de 8: Escribo una solicitud de cambio {#cl-20945}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: pedir por escrito un cambio indicando fecha de compra, falla y solución esperada. Pertenece al módulo «Pedir, exigir y reclamar» de la unidad «Vivre ensemble», donde se aprende a pedir lo que se necesita y reclamar ante un problema sin perder la cortesía.
@@ -1496,9 +1496,9 @@ Respuesta: Je voudrais échanger la calculatrice contre une calculatrice neuve.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20560) · [Clase siguiente →](#cl-20562)
+[← Clase anterior](#cl-20944) · [Clase siguiente →](#cl-20946)
 
-### Clase 7 de 8: Escribo con le, la y les {#cl-20562}
+### Clase 7 de 8: Escribo con le, la y les {#cl-20946}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: evitar repetir el objeto en un reclamo escrito. Pertenece al módulo «Pedir, exigir y reclamar» de la unidad «Vivre ensemble», donde se aprende a pedir lo que se necesita y reclamar ante un problema sin perder la cortesía.
@@ -1740,9 +1740,9 @@ Respuesta: Je veux les échanger.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20561) · [Clase siguiente →](#cl-20563)
+[← Clase anterior](#cl-20945) · [Clase siguiente →](#cl-20947)
 
-### Clase 8 de 8: Resolvemos un malentendido en la cantina {#cl-20563}
+### Clase 8 de 8: Resolvemos un malentendido en la cantina {#cl-20947}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: explicar el problema, pedir solución y agradecer. Pertenece al módulo «Pedir, exigir y reclamar» de la unidad «Vivre ensemble», donde se aprende a pedir lo que se necesita y reclamar ante un problema sin perder la cortesía.
@@ -1983,7 +1983,7 @@ Respuesta: Il manque le pain. Pouvez-vous me le donner ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20562) · [Primera clase del OA siguiente →](idi-fra-8b-oam-09.md#cl-20564)
+[← Clase anterior](#cl-20946) · [Primera clase del OA siguiente →](idi-fra-8b-oam-09.md#cl-20948)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

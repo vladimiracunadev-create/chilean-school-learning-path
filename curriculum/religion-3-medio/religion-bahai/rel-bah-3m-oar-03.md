@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19767) · [Clase 2](#cl-19768) · [Clase 3](#cl-19769) · [Clase 4](#cl-19770) · [Clase 5](#cl-19771) · [Clase 6](#cl-19772) · [Clase 7](#cl-19773) · [Clase 8](#cl-19774) · [Clase 9](#cl-19775) · [Clase 10](#cl-19776) · [Clase 11](#cl-19777)
+**Clases de este OA:** [Clase 1](#cl-20151) · [Clase 2](#cl-20152) · [Clase 3](#cl-20153) · [Clase 4](#cl-20154) · [Clase 5](#cl-20155) · [Clase 6](#cl-20156) · [Clase 7](#cl-20157) · [Clase 8](#cl-20158) · [Clase 9](#cl-20159) · [Clase 10](#cl-20160) · [Clase 11](#cl-20161)
 
-### Clase 1 de 11: Valores en las religiones y las sociedades {#cl-19767}
+### Clase 1 de 11: Valores en las religiones y las sociedades {#cl-20151}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Valores en las religiones y las sociedades» (unidad 3, objetivo 1): el programa bahá'í señala valores comunes a muchas tradiciones, como la honradez, la compasión y la justicia, que las sociedades expresan de maneras distintas.
@@ -252,9 +252,9 @@ Respuesta: Según el programa bahá'í, muchas tradiciones comparten valores, y 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-bah-3m-oar-02.md#cl-19766) · [Clase siguiente →](#cl-19768)
+[← Última clase del OA anterior](rel-bah-3m-oar-02.md#cl-20150) · [Clase siguiente →](#cl-20152)
 
-### Clase 2 de 11: La transformación del ser humano {#cl-19768}
+### Clase 2 de 11: La transformación del ser humano {#cl-20152}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La transformación del ser humano» (unidad 3, objetivo 1): según la fe bahá'í, una sociedad pacífica requiere una transformación personal: cambiar hábitos, no solo reglas.
@@ -458,9 +458,9 @@ Respuesta: Lo incumplió 3 días y, al final, revisa cuántos días lo logró.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19767) · [Clase siguiente →](#cl-19769)
+[← Clase anterior](#cl-20151) · [Clase siguiente →](#cl-20153)
 
-### Clase 3 de 11: Materialismo y ética {#cl-19769}
+### Clase 3 de 11: Materialismo y ética {#cl-20153}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Materialismo y ética» (unidad 3, objetivo 1): el programa bahá'í sostiene que el materialismo, entendido como poner lo material por encima de todo, debilita la ética; hay otras posturas que no comparten ese diagnóstico.
@@ -664,9 +664,9 @@ Respuesta: Ventaja: da trabajo a mucha gente; límite: no explica qué principio
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19768) · [Clase siguiente →](#cl-19770)
+[← Clase anterior](#cl-20152) · [Clase siguiente →](#cl-20154)
 
-### Clase 4 de 11: Ciencia y religión en armonía {#cl-19770}
+### Clase 4 de 11: Ciencia y religión en armonía {#cl-20154}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Ciencia y religión en armonía» (unidad 3, objetivo 1): según la fe bahá'í, ciencia y religión son dos caminos de conocimiento que se complementan; una guía la técnica y la otra orienta el sentido.
@@ -870,9 +870,9 @@ Respuesta: Según la fe bahá'í, la ciencia guía la técnica y la religión or
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19769) · [Clase siguiente →](#cl-19771)
+[← Clase anterior](#cl-20153) · [Clase siguiente →](#cl-20155)
 
-### Clase 5 de 11: El ser humano en la sociedad ideal {#cl-19771}
+### Clase 5 de 11: El ser humano en la sociedad ideal {#cl-20155}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El ser humano en la sociedad ideal» (unidad 3, objetivo 1): el programa bahá'í describe una sociedad ideal con justicia, educación, igualdad y cooperación, como meta que se construye con esfuerzo.
@@ -1076,9 +1076,9 @@ Respuesta: El barrio Esperanza es una meta que se construye con esfuerzo y sirve
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19770) · [Clase siguiente →](#cl-19772)
+[← Clase anterior](#cl-20154) · [Clase siguiente →](#cl-20156)
 
-### Clase 6 de 11: Causas de los males de la sociedad {#cl-19772}
+### Clase 6 de 11: Causas de los males de la sociedad {#cl-20156}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Causas de los males de la sociedad» (unidad 3, objetivo 2): según la fe bahá'í, los males de la sociedad nacen del prejuicio, la desigualdad extrema, el nacionalismo exagerado y el olvido de los valores; las ciencias sociales añaden otras causas.
@@ -1282,9 +1282,9 @@ Respuesta: No está en la lista: es una causa que las ciencias sociales pueden a
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19771) · [Clase siguiente →](#cl-19773)
+[← Clase anterior](#cl-20155) · [Clase siguiente →](#cl-20157)
 
-### Clase 7 de 11: Principios bahá'ís que construyen la paz {#cl-19773}
+### Clase 7 de 11: Principios bahá'ís que construyen la paz {#cl-20157}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Principios bahá'ís que construyen la paz» (unidad 3, objetivo 2): la fe bahá'í propone la unidad de la humanidad, la justicia, la educación para todos y la consulta como bases de la paz.
@@ -1488,9 +1488,9 @@ Respuesta: Repartir los libros con las mismas reglas para ambos cursos.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19772) · [Clase siguiente →](#cl-19774)
+[← Clase anterior](#cl-20156) · [Clase siguiente →](#cl-20158)
 
-### Clase 8 de 11: Guerra y desarme {#cl-19774}
+### Clase 8 de 11: Guerra y desarme {#cl-20158}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Guerra y desarme» (unidad 3, objetivo 2): según el programa bahá'í, la fe bahá'í condena la guerra y propone un desarme mundial acordado por las naciones; la paz es una meta política y espiritual.
@@ -1694,9 +1694,9 @@ Respuesta: No se ajusta: no está acordada por las naciones juntas.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19773) · [Clase siguiente →](#cl-19775)
+[← Clase anterior](#cl-20157) · [Clase siguiente →](#cl-20159)
 
-### Clase 9 de 11: La Tierra, un solo país {#cl-19775}
+### Clase 9 de 11: La Tierra, un solo país {#cl-20159}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La Tierra, un solo país» (unidad 3, objetivo 2): la fe bahá'í enseña que la Tierra es un solo país y la humanidad sus ciudadanos; esta idea respalda la cooperación entre naciones.
@@ -1900,9 +1900,9 @@ Respuesta: Que los dos países se coordinen para cuidar el lago.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19774) · [Clase siguiente →](#cl-19776)
+[← Clase anterior](#cl-20158) · [Clase siguiente →](#cl-20160)
 
-### Clase 10 de 11: La Promesa de la Paz Mundial {#cl-19776}
+### Clase 10 de 11: La Promesa de la Paz Mundial {#cl-20160}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La Promesa de la Paz Mundial» (unidad 3, objetivo 2): el programa propone estudiar «La Promesa de la Paz Mundial», una declaración de la Casa Universal de Justicia de 1985 dirigida a los pueblos del mundo.
@@ -2106,9 +2106,9 @@ Respuesta: Tesis: distraen en clases; razones: suenan, hay avisos y tientan; pro
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19775) · [Clase siguiente →](#cl-19777)
+[← Clase anterior](#cl-20159) · [Clase siguiente →](#cl-20161)
 
-### Clase 11 de 11: La Declaración de Sevilla sobre la Violencia {#cl-19777}
+### Clase 11 de 11: La Declaración de Sevilla sobre la Violencia {#cl-20161}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La Declaración de Sevilla sobre la Violencia» (unidad 3, objetivo 2): la Declaración de Sevilla, de 1986, es un manifiesto de científicos que afirma que la guerra y la violencia no están determinadas biológicamente; el programa bahá'í propone estudiarla.
@@ -2312,7 +2312,7 @@ Respuesta: La declaración es un documento científico y la lectura bahá'í es 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19776) · [Primera clase del OA siguiente →](rel-bah-3m-oar-04.md#cl-19778)
+[← Clase anterior](#cl-20160) · [Primera clase del OA siguiente →](rel-bah-3m-oar-04.md#cl-20162)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

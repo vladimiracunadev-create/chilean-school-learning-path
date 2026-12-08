@@ -4,7 +4,7 @@
 
 **Religión Bahá'í · recorrido:** [← 3.º medio](3-medio-religion-bahai.md) · [Todos los niveles de Religión Bahá'í](credo-bahai.md) · Último nivel
 
-**[▶ Empezar por la clase 1](../../curriculum/religion-4-medio/religion-bahai/rel-bah-4m-oar-01.md#cl-19849)**
+**[▶ Empezar por la clase 1](../../curriculum/religion-4-medio/religion-bahai/rel-bah-4m-oar-01.md#cl-20233)**
 
 > **Importante.** La asignatura de Religión es **optativa** (Decreto 924 de 1983 del Ministerio de Educación). Este material **no está aprobado ni revisado por la autoridad religiosa ni por una persona**: antes de usarlo en el aula requiere la revisión de la autoridad religiosa que corresponda y de la persona docente autorizada.
 

@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20150) · [Clase 2](#cl-20151) · [Clase 3](#cl-20152) · [Clase 4](#cl-20153) · [Clase 5](#cl-20154) · [Clase 6](#cl-20155)
+**Clases de este OA:** [Clase 1](#cl-20534) · [Clase 2](#cl-20535) · [Clase 3](#cl-20536) · [Clase 4](#cl-20537) · [Clase 5](#cl-20538) · [Clase 6](#cl-20539)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros {#cl-20150}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros {#cl-20534}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar acciones y situaciones cotidianas usando la multiplicación de números enteros» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros.
@@ -248,9 +248,9 @@ Respuesta: −10 grados
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nb3-oad-01.md#cl-20149) · [Clase siguiente →](#cl-20151)
+[← Última clase del OA anterior](epja-mate-nb3-oad-01.md#cl-20533) · [Clase siguiente →](#cl-20535)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros {#cl-20151}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros {#cl-20535}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar acciones y situaciones cotidianas usando la multiplicación de números enteros» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros.
@@ -454,9 +454,9 @@ Respuesta: 45
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20150) · [Clase siguiente →](#cl-20152)
+[← Clase anterior](#cl-20534) · [Clase siguiente →](#cl-20536)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros {#cl-20152}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros {#cl-20536}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar acciones y situaciones cotidianas usando la multiplicación de números enteros» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros.
@@ -660,9 +660,9 @@ Respuesta: 24 litros más
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20151) · [Clase siguiente →](#cl-20153)
+[← Clase anterior](#cl-20535) · [Clase siguiente →](#cl-20537)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros {#cl-20153}
+### Clase 4 de 6: Practicar juntos con apoyo: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros {#cl-20537}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar acciones y situaciones cotidianas usando la multiplicación de números enteros» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros.
@@ -866,9 +866,9 @@ Respuesta: −30
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20152) · [Clase siguiente →](#cl-20154)
+[← Clase anterior](#cl-20536) · [Clase siguiente →](#cl-20538)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros {#cl-20154}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros {#cl-20538}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar acciones y situaciones cotidianas usando la multiplicación de números enteros» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros.
@@ -1072,9 +1072,9 @@ Respuesta: −5 °C
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20153) · [Clase siguiente →](#cl-20155)
+[← Clase anterior](#cl-20537) · [Clase siguiente →](#cl-20539)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros {#cl-20155}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros {#cl-20539}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar acciones y situaciones cotidianas usando la multiplicación de números enteros» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Expresar acciones y situaciones cotidianas usando la multiplicación de números enteros.
@@ -1278,7 +1278,7 @@ Respuesta: Sí
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20154) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-03.md#cl-20156)
+[← Clase anterior](#cl-20538) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-03.md#cl-20540)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19462) · [Clase 2](#cl-19463) · [Clase 3](#cl-19464) · [Clase 4](#cl-19465) · [Clase 5](#cl-19466) · [Clase 6](#cl-19467)
+**Clases de este OA:** [Clase 1](#cl-19846) · [Clase 2](#cl-19847) · [Clase 3](#cl-19848) · [Clase 4](#cl-19849) · [Clase 5](#cl-19850) · [Clase 6](#cl-19851)
 
-### Clase 1 de 6: Observar el colegio como casa común {#cl-19462}
+### Clase 1 de 6: Observar el colegio como casa común {#cl-19846}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «proyectos para cuidar la casa común» mediante la etapa de experiencia y preguntas de partida: el cuidado comienza observando con seguridad el entorno; Génesis cuenta que Dios puso al ser humano en un jardín para cultivarlo y cuidarlo.
@@ -257,9 +257,9 @@ Respuesta: Cultivarlo y cuidarlo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-7b-oar-05.md#cl-19461) · [Clase siguiente →](#cl-19463)
+[← Última clase del OA anterior](rel-cat-7b-oar-05.md#cl-19845) · [Clase siguiente →](#cl-19847)
 
-### Clase 2 de 6: El texto: un salmo de la creación conectada {#cl-19463}
+### Clase 2 de 6: El texto: un salmo de la creación conectada {#cl-19847}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «proyectos para cuidar la casa común» mediante la etapa de lo que dice la fuente: el Salmo 104 alaba a Dios describiendo aguas que dan de beber, plantas que alimentan, árboles donde anidan aves y tiempos para animales y personas.
@@ -505,9 +505,9 @@ Respuesta: No: es un poema de alabanza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19462) · [Clase siguiente →](#cl-19464)
+[← Clase anterior](#cl-19846) · [Clase siguiente →](#cl-19848)
 
-### Clase 3 de 6: Casa común, ecología integral y bien común {#cl-19464}
+### Clase 3 de 6: Casa común, ecología integral y bien común {#cl-19848}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «proyectos para cuidar la casa común» mediante la etapa de comprensión y vocabulario: la encíclica Laudato si', del papa Francisco en 2015, llama casa común al planeta y propone una ecología integral que une ambiente, sociedad, cultura, vida diaria y futuras generaciones.
@@ -732,9 +732,9 @@ Respuesta: El papa Francisco
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19463) · [Clase siguiente →](#cl-19465)
+[← Clase anterior](#cl-19847) · [Clase siguiente →](#cl-19849)
 
-### Clase 4 de 6: Planificar antes de actuar {#cl-19465}
+### Clase 4 de 6: Planificar antes de actuar {#cl-19849}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «proyectos para cuidar la casa común» mediante la etapa de ejemplo aplicado a la vida: un proyecto necesita diagnóstico, un problema elegido, objetivo, acciones, responsables, plazo e indicador; Jesús usa la imagen de quien calcula antes de construir una torre.
@@ -946,9 +946,9 @@ Respuesta: Contar cada semana las hojas aprovechables que se botan
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19464) · [Clase siguiente →](#cl-19466)
+[← Clase anterior](#cl-19848) · [Clase siguiente →](#cl-19850)
 
-### Clase 5 de 6: Conservar y progresar: dialogar con razones {#cl-19466}
+### Clase 5 de 6: Conservar y progresar: dialogar con razones {#cl-19850}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «proyectos para cuidar la casa común» mediante la etapa de diálogo y reflexión: frente a un dilema ambiental se comparan beneficios y daños, se escucha a los afectados y se mira más allá del interés propio, incluidas las próximas generaciones.
@@ -1158,9 +1158,9 @@ Respuesta: Techar un sector ya pavimentado y conservar los árboles, si es posib
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19465) · [Clase siguiente →](#cl-19467)
+[← Clase anterior](#cl-19849) · [Clase siguiente →](#cl-19851)
 
-### Clase 6 de 6: Repasamos y evaluamos el proyecto {#cl-19467}
+### Clase 6 de 6: Repasamos y evaluamos el proyecto {#cl-19851}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «proyectos para cuidar la casa común» mediante la etapa de cierre y autoevaluación: repasar la observación, el salmo, la ecología integral, los pasos del proyecto y el diálogo, y evaluar resultados con un indicador.
@@ -1410,7 +1410,7 @@ Respuesta: Agregar una bandeja y asignar quién la ordena
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19466) · [Primera clase del OA siguiente →](rel-cat-7b-oar-03.md#cl-19432)
+[← Clase anterior](#cl-19850) · [Primera clase del OA siguiente →](rel-cat-7b-oar-03.md#cl-19816)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

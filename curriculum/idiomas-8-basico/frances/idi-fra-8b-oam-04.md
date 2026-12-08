@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20524) · [Clase 2](#cl-20525) · [Clase 3](#cl-20526) · [Clase 4](#cl-20527) · [Clase 5](#cl-20528) · [Clase 6](#cl-20529) · [Clase 7](#cl-20530) · [Clase 8](#cl-20531)
+**Clases de este OA:** [Clase 1](#cl-20908) · [Clase 2](#cl-20909) · [Clase 3](#cl-20910) · [Clase 4](#cl-20911) · [Clase 5](#cl-20912) · [Clase 6](#cl-20913) · [Clase 7](#cl-20914) · [Clase 8](#cl-20915)
 
-### Clase 1 de 8: Escucho si aceptan o rechazan el plan {#cl-20524}
+### Clase 1 de 8: Escucho si aceptan o rechazan el plan {#cl-20908}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: decidir la respuesta de cada persona y su motivo. Pertenece al módulo «Proponer, aceptar, rechazar y justificar» de la unidad «Moi et les autres», donde se aprende a hacer una propuesta, aceptarla o rechazarla y dar una razón sencilla.
@@ -291,9 +291,9 @@ Respuesta: Acepta con gusto.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-8b-oam-03.md#cl-20523) · [Clase siguiente →](#cl-20525)
+[← Última clase del OA anterior](idi-fra-8b-oam-03.md#cl-20907) · [Clase siguiente →](#cl-20909)
 
-### Clase 2 de 8: Escucho tres maneras de preguntar {#cl-20525}
+### Clase 2 de 8: Escucho tres maneras de preguntar {#cl-20909}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir entonación, est-ce que e inversión. Pertenece al módulo «Proponer, aceptar, rechazar y justificar» de la unidad «Moi et les autres», donde se aprende a hacer una propuesta, aceptarla o rechazarla y dar una razón sencilla.
@@ -542,9 +542,9 @@ Respuesta: Pregunta con inversión (forma 3).
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20524) · [Clase siguiente →](#cl-20526)
+[← Clase anterior](#cl-20908) · [Clase siguiente →](#cl-20910)
 
-### Clase 3 de 8: Leo un chat para organizar el sábado {#cl-20526}
+### Clase 3 de 8: Leo un chat para organizar el sábado {#cl-20910}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: seguir quién propone, quién acepta y quién no puede. Pertenece al módulo «Proponer, aceptar, rechazar y justificar» de la unidad «Moi et les autres», donde se aprende a hacer una propuesta, aceptarla o rechazarla y dar una razón sencilla.
@@ -787,9 +787,9 @@ Respuesta: Rechaza y contrapropone.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20525) · [Clase siguiente →](#cl-20527)
+[← Clase anterior](#cl-20909) · [Clase siguiente →](#cl-20911)
 
-### Clase 4 de 8: Leo la cartelera de un fin de semana {#cl-20527}
+### Clase 4 de 8: Leo la cartelera de un fin de semana {#cl-20911}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: elegir una actividad según horario, precio y gusto. Pertenece al módulo «Proponer, aceptar, rechazar y justificar» de la unidad «Moi et les autres», donde se aprende a hacer una propuesta, aceptarla o rechazarla y dar una razón sencilla.
@@ -1026,9 +1026,9 @@ Respuesta: El torneo o la exposición.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20526) · [Clase siguiente →](#cl-20528)
+[← Clase anterior](#cl-20910) · [Clase siguiente →](#cl-20912)
 
-### Clase 5 de 8: Escribo preguntas de tres formas {#cl-20528}
+### Clase 5 de 8: Escribo preguntas de tres formas {#cl-20912}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: formular la misma propuesta cambiando el registro. Pertenece al módulo «Proponer, aceptar, rechazar y justificar» de la unidad «Moi et les autres», donde se aprende a hacer una propuesta, aceptarla o rechazarla y dar una razón sencilla.
@@ -1263,9 +1263,9 @@ Respuesta: Quand est-ce que vous partez ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20527) · [Clase siguiente →](#cl-20529)
+[← Clase anterior](#cl-20911) · [Clase siguiente →](#cl-20913)
 
-### Clase 6 de 8: Escribo un no amable con su razón {#cl-20529}
+### Clase 6 de 8: Escribo un no amable con su razón {#cl-20913}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar un rechazo cortés con parce que y otra propuesta. Pertenece al módulo «Proponer, aceptar, rechazar y justificar» de la unidad «Moi et les autres», donde se aprende a hacer una propuesta, aceptarla o rechazarla y dar una razón sencilla.
@@ -1498,9 +1498,9 @@ Respuesta: Et vendredi, tu es libre ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20528) · [Clase siguiente →](#cl-20530)
+[← Clase anterior](#cl-20912) · [Clase siguiente →](#cl-20914)
 
-### Clase 7 de 8: Negociamos qué hacer juntos {#cl-20530}
+### Clase 7 de 8: Negociamos qué hacer juntos {#cl-20914}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: proponer, contraproponer y llegar a un acuerdo. Pertenece al módulo «Proponer, aceptar, rechazar y justificar» de la unidad «Moi et les autres», donde se aprende a hacer una propuesta, aceptarla o rechazarla y dar una razón sencilla.
@@ -1739,9 +1739,9 @@ Respuesta: Au parc à deux heures, on fait comme ça !
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20529) · [Clase siguiente →](#cl-20531)
+[← Clase anterior](#cl-20913) · [Clase siguiente →](#cl-20915)
 
-### Clase 8 de 8: Explico por qué prefiero otro plan {#cl-20531}
+### Clase 8 de 8: Explico por qué prefiero otro plan {#cl-20915}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: justificar una preferencia usando pronombres tónicos. Pertenece al módulo «Proponer, aceptar, rechazar y justificar» de la unidad «Moi et les autres», donde se aprende a hacer una propuesta, aceptarla o rechazarla y dar una razón sencilla.
@@ -1976,7 +1976,7 @@ Respuesta: Moi, je préfère le musée parce que c’est calme.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20530) · [Primera clase del OA siguiente →](idi-fra-8b-oam-05.md#cl-20532)
+[← Clase anterior](#cl-20914) · [Primera clase del OA siguiente →](idi-fra-8b-oam-05.md#cl-20916)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

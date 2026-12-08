@@ -55,9 +55,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19829) · [Clase 2](#cl-19830) · [Clase 3](#cl-19831) · [Clase 4](#cl-19832) · [Clase 5](#cl-19833) · [Clase 6](#cl-19834) · [Clase 7](#cl-19835) · [Clase 8](#cl-19836) · [Clase 9](#cl-19837) · [Clase 10](#cl-19838)
+**Clases de este OA:** [Clase 1](#cl-20213) · [Clase 2](#cl-20214) · [Clase 3](#cl-20215) · [Clase 4](#cl-20216) · [Clase 5](#cl-20217) · [Clase 6](#cl-20218) · [Clase 7](#cl-20219) · [Clase 8](#cl-20220) · [Clase 9](#cl-20221) · [Clase 10](#cl-20222)
 
-### Clase 1 de 10: El cristianismo primitivo frente a creencias que el programa considera falsas {#cl-19829}
+### Clase 1 de 10: El cristianismo primitivo frente a creencias que el programa considera falsas {#cl-20213}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El cristianismo primitivo frente a creencias que el programa considera falsas» (unidad 3, objetivo 1): según el programa evangélico, la iglesia de los primeros siglos enfrentó persecución de autoridades romanas y también enseñanzas que la tradición considera opuestas a las apostólicas, como el gnosticismo (conocimiento secreto y desprecio de lo material), el montanismo (nueva profecía con disciplina estricta) y el maniqueísmo (dos fuerzas opuestas, luz y oscuridad); los textos piden examinar lo que se enseña.
@@ -287,9 +287,9 @@ Respuesta: Fue una enseñanza surgida en el siglo III que hablaba de dos fuerzas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-3m-oar-02.md#cl-19828) · [Clase siguiente →](#cl-19830)
+[← Última clase del OA anterior](rel-eva-3m-oar-02.md#cl-20212) · [Clase siguiente →](#cl-20214)
 
-### Clase 2 de 10: La fidelidad de Dios ante la imperfección de la iglesia {#cl-19830}
+### Clase 2 de 10: La fidelidad de Dios ante la imperfección de la iglesia {#cl-20214}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La fidelidad de Dios ante la imperfección de la iglesia» (unidad 3, objetivo 2): según el programa evangélico, la iglesia está formada por personas imperfectas y la tradición enseña que Dios permanece fiel; los textos hablan de un Dios que no cambia de palabra, de misericordias que se renuevan cada mañana y de que nadie puede sostenerse por sí solo; el programa lo usa para leer la historia sin idealizar ni descalificar.
@@ -520,9 +520,9 @@ Respuesta: El texto habla de misericordias que se renuevan cada mañana; el prog
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19829) · [Clase siguiente →](#cl-19831)
+[← Clase anterior](#cl-20213) · [Clase siguiente →](#cl-20215)
 
-### Clase 3 de 10: La transición de la iglesia primitiva en el primer siglo {#cl-19831}
+### Clase 3 de 10: La transición de la iglesia primitiva en el primer siglo {#cl-20215}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La transición de la iglesia primitiva en el primer siglo» (unidad 3, objetivo 3): según el programa evangélico, en el primer siglo la comunidad pasó de un grupo pequeño en Jerusalén a comunidades en varias ciudades del mundo romano; los textos hablan de crecimiento diario, de Cristo como único fundamento, de apóstoles y profetas como base y de amar a Dios guardando sus mandamientos; el programa pide fijarse en esas características.
@@ -752,9 +752,9 @@ Respuesta: El texto habla de un edificio sobre el fundamento de los apóstoles; 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19830) · [Clase siguiente →](#cl-19832)
+[← Clase anterior](#cl-20214) · [Clase siguiente →](#cl-20216)
 
-### Clase 4 de 10: La Biblia como base de la sana doctrina y las confesiones de fe {#cl-19832}
+### Clase 4 de 10: La Biblia como base de la sana doctrina y las confesiones de fe {#cl-20216}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La Biblia como base de la sana doctrina y las confesiones de fe» (unidad 3, objetivo 4): según el programa evangélico, ante las grandes discusiones sobre la divinidad de Cristo y del Espíritu Santo, la iglesia redactó confesiones de fe, como las de Nicea y Calcedonia, que la tradición evangélica valora; el programa enseña que la Biblia es la base de la sana doctrina y que toda enseñanza se mide por ella; católicos, ortodoxos y la mayoría de las iglesias protestantes también aceptan esas confesiones.
@@ -984,9 +984,9 @@ Respuesta: Según el programa evangélico, la Biblia es la base de la sana doctr
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19831) · [Clase siguiente →](#cl-19833)
+[← Clase anterior](#cl-20215) · [Clase siguiente →](#cl-20217)
 
-### Clase 5 de 10: ¿Santidad o vida monástica? {#cl-19833}
+### Clase 5 de 10: ¿Santidad o vida monástica? {#cl-20217}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «¿Santidad o vida monástica?» (unidad 3, objetivo 5): según el programa evangélico, la santidad, es decir, vivir de acuerdo con lo que se considera bueno según Dios, se vive en la vida cotidiana y no exige apartarse de la sociedad; el movimiento monástico se desarrolló, según el programa, en los primeros siglos de la Iglesia, cuando muchas personas se retiraron a vivir en comunidades dedicadas a la oración, el trabajo y el estudio; el programa propone compararlo con la santidad en el mundo, y la tradición católica y la ortodoxa valoran el monacato.
@@ -1213,9 +1213,9 @@ Respuesta: Según el programa evangélico, la santidad no exige apartarse de la 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19832) · [Clase siguiente →](#cl-19834)
+[← Clase anterior](#cl-20216) · [Clase siguiente →](#cl-20218)
 
-### Clase 6 de 10: Jesucristo y el desarrollo del papado {#cl-19834}
+### Clase 6 de 10: Jesucristo y el desarrollo del papado {#cl-20218}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesucristo y el desarrollo del papado» (unidad 3, objetivo 6): según el programa evangélico, Cristo es el fundamento y cabeza de la iglesia; el programa sostiene que el desarrollo de la autoridad del obispo de Roma, que se consolidó entre el siglo V y la Alta Edad Media, se alejó de las enseñanzas de Jesús, y lee las palabras a Pedro como referidas a la confesión de fe; la tradición católica entiende en esos textos un papel de primacía para Pedro y sus sucesores, y ambas lecturas se presentan con respeto.
@@ -1437,9 +1437,9 @@ Respuesta: Según el programa evangélico, la roca es la confesión de Pedro de 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19833) · [Clase siguiente →](#cl-19835)
+[← Clase anterior](#cl-20217) · [Clase siguiente →](#cl-20219)
 
-### Clase 7 de 10: La cristianización de los pueblos germánicos {#cl-19835}
+### Clase 7 de 10: La cristianización de los pueblos germánicos {#cl-20219}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La cristianización de los pueblos germánicos» (unidad 3, objetivo 7): según el programa evangélico, tras la caída de la autoridad romana en Occidente los pueblos germánicos se acercaron al cristianismo por distintas razones: la labor de misioneros, la decisión de reyes y los intereses políticos y económicos; el programa valora el mensaje compartido y critica los casos en que se presionó o se buscó ganancia; los textos hablan de enviar mensajeros y de justicia en los bienes.
@@ -1670,9 +1670,9 @@ Respuesta: Según el programa evangélico, es negativo cuando hubo presiones o i
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19834) · [Clase siguiente →](#cl-19836)
+[← Clase anterior](#cl-20218) · [Clase siguiente →](#cl-20220)
 
-### Clase 8 de 10: El verdadero fin de la evangelización y las órdenes monásticas en la Edad Media {#cl-19836}
+### Clase 8 de 10: El verdadero fin de la evangelización y las órdenes monásticas en la Edad Media {#cl-20220}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El verdadero fin de la evangelización y las órdenes monásticas en la Edad Media» (unidad 3, objetivo 8): según el programa evangélico, en la Edad Media surgieron órdenes monásticas y las cruzadas, y el programa sostiene que el verdadero fin de la evangelización es dar a conocer el mensaje por medio de la enseñanza y la palabra, no por la fuerza; los historiadores y las distintas tradiciones evalúan de manera diversa las órdenes y las cruzadas, y reconocen aportes y daños.
@@ -1899,9 +1899,9 @@ Respuesta: Según el programa evangélico, el verdadero fin es dar a conocer el 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19835) · [Clase siguiente →](#cl-19837)
+[← Clase anterior](#cl-20219) · [Clase siguiente →](#cl-20221)
 
-### Clase 9 de 10: Doctrinas contrarias a la fe cristiana: escolástica, cátaros y comienzo de la inquisición {#cl-19837}
+### Clase 9 de 10: Doctrinas contrarias a la fe cristiana: escolástica, cátaros y comienzo de la inquisición {#cl-20221}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Doctrinas contrarias a la fe cristiana: escolástica, cátaros y comienzo de la inquisición» (unidad 3, objetivo 9): según el programa evangélico, la teología escolástica, que fue el método de estudio de las universidades medievales con razonamiento y lógica, puede desplazar a la Biblia si se le da más peso que a ella; los cátaros, un movimiento medieval que creía en dos principios opuestos, bien y mal, se oponen a la fe bíblica, pero ninguna diferencia doctrinal justifica la violencia; la inquisición fue un conjunto de tribunales de la Iglesia para juzgar la herejía, con penas severas a veces aplicadas por autoridades civiles.
@@ -2142,9 +2142,9 @@ Respuesta: Según el programa evangélico, la escolástica puede desplazar a la 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19836) · [Clase siguiente →](#cl-19838)
+[← Clase anterior](#cl-20220) · [Clase siguiente →](#cl-20222)
 
-### Clase 10 de 10: Causas de la pre-reforma {#cl-19838}
+### Clase 10 de 10: Causas de la pre-reforma {#cl-20222}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Causas de la pre-reforma» (unidad 3, objetivo 10): según el programa evangélico, antes de la Reforma hubo críticas y movimientos que pedían volver a la Biblia, motivadas, según el programa, por el amor al dinero, la venta de indulgencias, la idolatría y la corrupción; la tradición católica distingue la indulgencia del perdón de los pecados y reformó después varias prácticas; los textos hablan de la justificación como regalo, de los ídolos y de la codicia.
@@ -2373,7 +2373,7 @@ Respuesta: Según la Iglesia católica, la indulgencia es la remisión de una pe
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19837) · [Primera clase del OA siguiente →](rel-eva-3m-oar-04.md#cl-19839)
+[← Clase anterior](#cl-20221) · [Primera clase del OA siguiente →](rel-eva-3m-oar-04.md#cl-20223)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

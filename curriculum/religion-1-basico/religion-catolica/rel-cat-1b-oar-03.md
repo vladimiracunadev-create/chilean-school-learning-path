@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18983) · [Clase 2](#cl-18984) · [Clase 3](#cl-18985) · [Clase 4](#cl-18986) · [Clase 5](#cl-18987) · [Clase 6](#cl-18988)
+**Clases de este OA:** [Clase 1](#cl-19367) · [Clase 2](#cl-19368) · [Clase 3](#cl-19369) · [Clase 4](#cl-19370) · [Clase 5](#cl-19371) · [Clase 6](#cl-19372)
 
-### Clase 1 de 6: Somos distintos y cada uno puede algo {#cl-18983}
+### Clase 1 de 6: Somos distintos y cada uno puede algo {#cl-19367}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «cómo somos y cómo convivimos con los demás» mediante la etapa de experiencia y preguntas de partida: cada persona tiene rasgos y capacidades propias, como conversar, mirar, oír, reír y ayudar.
@@ -282,9 +282,9 @@ Respuesta: Puede leer el cartel y mostrarle dónde está
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-18984)
+[Clase siguiente →](#cl-19368)
 
-### Clase 2 de 6: El relato: creados a imagen de Dios {#cl-18984}
+### Clase 2 de 6: El relato: creados a imagen de Dios {#cl-19368}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «cómo somos y cómo convivimos con los demás» mediante la etapa de lo que dice la fuente: según el programa católico, Génesis cuenta que Dios creó a las personas a su imagen y vio que todo era muy bueno; el programa enseña además que la vida es fruto de su amor.
@@ -498,9 +498,9 @@ Respuesta: El relato cuenta que Dios les dio plantas y frutas para comer
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-18983) · [Clase siguiente →](#cl-18985)
+[← Clase anterior](#cl-19367) · [Clase siguiente →](#cl-19369)
 
-### Clase 3 de 6: Palabras para entender: don, cualidad y capacidad {#cl-18985}
+### Clase 3 de 6: Palabras para entender: don, cualidad y capacidad {#cl-19369}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «cómo somos y cómo convivimos con los demás» mediante la etapa de comprensión y vocabulario: en esta tradición se llama don a algo bueno que se recibe como regalo y se puede compartir.
@@ -712,9 +712,9 @@ Respuesta: Enseñando los pasos a un compañero
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-18984) · [Clase siguiente →](#cl-18986)
+[← Clase anterior](#cl-19368) · [Clase siguiente →](#cl-19370)
 
-### Clase 4 de 6: Mis capacidades ayudan a convivir {#cl-18986}
+### Clase 4 de 6: Mis capacidades ayudan a convivir {#cl-19370}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «cómo somos y cómo convivimos con los demás» mediante la etapa de ejemplo aplicado a la vida: las capacidades sirven para relacionarse bien: escuchar, pedir perdón, agradecer y colaborar.
@@ -923,9 +923,9 @@ Respuesta: Pide perdón y ayuda a rearmarla
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-18985) · [Clase siguiente →](#cl-18987)
+[← Clase anterior](#cl-19369) · [Clase siguiente →](#cl-19371)
 
-### Clase 5 de 6: Diferentes y con la misma dignidad {#cl-18987}
+### Clase 5 de 6: Diferentes y con la misma dignidad {#cl-19371}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «cómo somos y cómo convivimos con los demás» mediante la etapa de diálogo y reflexión: en esta tradición se enseña que, aunque las personas sean distintas, todas merecen respeto.
@@ -1150,9 +1150,9 @@ Respuesta: Se escuchan y acuerdan sin burlarse
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-18986) · [Clase siguiente →](#cl-18988)
+[← Clase anterior](#cl-19370) · [Clase siguiente →](#cl-19372)
 
-### Clase 6 de 6: Repasamos cómo somos y cómo convivimos {#cl-18988}
+### Clase 6 de 6: Repasamos cómo somos y cómo convivimos {#cl-19372}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «cómo somos y cómo convivimos con los demás» mediante la etapa de cierre y autoevaluación: repasar los rasgos, las capacidades, el relato de Génesis y las formas de convivir con respeto.
@@ -1396,7 +1396,7 @@ Respuesta: Creación, bendición con alimento y mirada final
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-18987) · [Primera clase del OA siguiente →](rel-cat-1b-oar-04.md#cl-18989)
+[← Clase anterior](#cl-19371) · [Primera clase del OA siguiente →](rel-cat-1b-oar-04.md#cl-19373)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

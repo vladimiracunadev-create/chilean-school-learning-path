@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19211) · [Clase 2](#cl-19212) · [Clase 3](#cl-19213) · [Clase 4](#cl-19214) · [Clase 5](#cl-19215) · [Clase 6](#cl-19216)
+**Clases de este OA:** [Clase 1](#cl-19595) · [Clase 2](#cl-19596) · [Clase 3](#cl-19597) · [Clase 4](#cl-19598) · [Clase 5](#cl-19599) · [Clase 6](#cl-19600)
 
-### Clase 1 de 6: Signos y símbolos de cada día {#cl-19211}
+### Clase 1 de 6: Signos y símbolos de cada día {#cl-19595}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «signos y símbolos para comunicarse con Dios y con los demás» mediante la etapa de experiencia y preguntas de partida: un signo entrega un aviso directo y un símbolo representa algo más grande, como un valor, un grupo o un recuerdo.
@@ -263,9 +263,9 @@ Respuesta: Para recordar el cruce del río y contarlo a los niños
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19212)
+[Clase siguiente →](#cl-19596)
 
-### Clase 2 de 6: Símbolos en la Biblia: el arcoíris, la paloma y el aceite {#cl-19212}
+### Clase 2 de 6: Símbolos en la Biblia: el arcoíris, la paloma y el aceite {#cl-19596}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «signos y símbolos para comunicarse con Dios y con los demás» mediante la etapa de lo que dice la fuente: el libro del Génesis cuenta que el arcoíris es señal de una promesa y que una paloma volvió con una hoja de olivo; en la Biblia el aceite acompaña la elección de una persona para una tarea.
@@ -490,9 +490,9 @@ Respuesta: Porque la paloma volvió con una hoja de olivo en el pico
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19211) · [Clase siguiente →](#cl-19213)
+[← Clase anterior](#cl-19595) · [Clase siguiente →](#cl-19597)
 
-### Clase 3 de 6: Los signos de la liturgia: agua, luz, pan y vino {#cl-19213}
+### Clase 3 de 6: Los signos de la liturgia: agua, luz, pan y vino {#cl-19597}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «signos y símbolos para comunicarse con Dios y con los demás» mediante la etapa de comprensión y vocabulario: según el programa católico, en la liturgia se usan signos como el agua en el Bautismo, la luz del cirio y el pan y el vino en la Eucaristía.
@@ -710,9 +710,9 @@ Respuesta: No; el versículo habla de la luz y la tradición la expresa con el c
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19212) · [Clase siguiente →](#cl-19214)
+[← Clase anterior](#cl-19596) · [Clase siguiente →](#cl-19598)
 
-### Clase 4 de 6: Distintas maneras de orar en distintas tradiciones {#cl-19214}
+### Clase 4 de 6: Distintas maneras de orar en distintas tradiciones {#cl-19598}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «signos y símbolos para comunicarse con Dios y con los demás» mediante la etapa de ejemplo aplicado a la vida: personas cristianas, judías, musulmanas y bahá'ís oran con palabras, gestos, tiempos y objetos propios; el diálogo entre religiones busca conocerse y respetarse sin imponerse.
@@ -932,9 +932,9 @@ Respuesta: Tratarla como uno quiere ser tratado: escuchando sin burlas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19213) · [Clase siguiente →](#cl-19215)
+[← Clase anterior](#cl-19597) · [Clase siguiente →](#cl-19599)
 
-### Clase 5 de 6: Silencio, meditación y salmos {#cl-19215}
+### Clase 5 de 6: Silencio, meditación y salmos {#cl-19599}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «signos y símbolos para comunicarse con Dios y con los demás» mediante la etapa de diálogo y reflexión: la meditación es un momento de calma para pensar con atención; la tradición católica usa salmos, poemas de oración, para expresar admiración, confianza y gratitud.
@@ -1171,9 +1171,9 @@ Respuesta: Comunica calma y confianza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19214) · [Clase siguiente →](#cl-19216)
+[← Clase anterior](#cl-19598) · [Clase siguiente →](#cl-19600)
 
-### Clase 6 de 6: Repasamos signos y símbolos {#cl-19216}
+### Clase 6 de 6: Repasamos signos y símbolos {#cl-19600}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «signos y símbolos para comunicarse con Dios y con los demás» mediante la etapa de cierre y autoevaluación: repasar la diferencia entre signo y símbolo, símbolos bíblicos y litúrgicos y el respeto en el diálogo entre tradiciones.
@@ -1392,7 +1392,7 @@ Respuesta: El cirio representa a Cristo, luz, según la tradición católica
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19215) · [Primera clase del OA siguiente →](rel-cat-4b-oar-02.md#cl-19217)
+[← Clase anterior](#cl-19599) · [Primera clase del OA siguiente →](rel-cat-4b-oar-02.md#cl-19601)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

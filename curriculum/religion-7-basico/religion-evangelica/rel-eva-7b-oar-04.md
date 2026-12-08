@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19500) · [Clase 2](#cl-19501) · [Clase 3](#cl-19502) · [Clase 4](#cl-19503)
+**Clases de este OA:** [Clase 1](#cl-19884) · [Clase 2](#cl-19885) · [Clase 3](#cl-19886) · [Clase 4](#cl-19887)
 
-### Clase 1 de 4: Cómo será la segunda venida y cuál es su propósito {#cl-19500}
+### Clase 1 de 4: Cómo será la segunda venida y cuál es su propósito {#cl-19884}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cómo será la segunda venida y cuál es su propósito» (unidad 4, objetivo 1): según el programa evangélico, los textos anuncian que Jesús volverá de manera visible para traer salvación a quienes lo esperan y reunirlos con él.
@@ -279,9 +279,9 @@ Respuesta: Mateo 24:36, porque nadie conoce el día ni la hora
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-7b-oar-03.md#cl-19499) · [Clase siguiente →](#cl-19501)
+[← Última clase del OA anterior](rel-eva-7b-oar-03.md#cl-19883) · [Clase siguiente →](#cl-19885)
 
-### Clase 2 de 4: Las señales que anuncian la venida {#cl-19501}
+### Clase 2 de 4: Las señales que anuncian la venida {#cl-19885}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Las señales que anuncian la venida» (unidad 4, objetivo 2): en Mateo 24 y Marcos 13 Jesús habla de engaños, conflictos y dificultades, pide no alarmarse ni dejarse engañar, anuncia que el mensaje llegará a las naciones y afirma que nadie sabe el día.
@@ -530,9 +530,9 @@ Respuesta: No; ilustra estar atentos, no calcular una fecha
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19500) · [Clase siguiente →](#cl-19502)
+[← Clase anterior](#cl-19884) · [Clase siguiente →](#cl-19886)
 
-### Clase 3 de 4: El cielo nuevo y la tierra nueva {#cl-19502}
+### Clase 3 de 4: El cielo nuevo y la tierra nueva {#cl-19886}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El cielo nuevo y la tierra nueva» (unidad 4, objetivo 3, 2): Apocalipsis 21 describe en visión un cielo nuevo y una tierra nueva donde Dios habita con las personas y ya no hay muerte, llanto ni dolor.
@@ -764,9 +764,9 @@ Respuesta: Una ciudad segura que recibe a las naciones
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19501) · [Clase siguiente →](#cl-19503)
+[← Clase anterior](#cl-19885) · [Clase siguiente →](#cl-19887)
 
-### Clase 4 de 4: Cómo estar preparado para la venida {#cl-19503}
+### Clase 4 de 4: Cómo estar preparado para la venida {#cl-19887}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cómo estar preparado para la venida» (unidad 4, objetivo 4, 3): los textos invitan a velar siendo fieles en lo encargado, volver al primer amor mostrado en obras, crecer en amor y santidad y esperar con alegría.
@@ -997,7 +997,7 @@ Respuesta: Recordar, arrepentirse y volver a las primeras obras
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19502)
+[← Clase anterior](#cl-19886)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

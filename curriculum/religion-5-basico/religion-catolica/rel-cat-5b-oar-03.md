@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19307) · [Clase 2](#cl-19308) · [Clase 3](#cl-19309) · [Clase 4](#cl-19310) · [Clase 5](#cl-19311) · [Clase 6](#cl-19312)
+**Clases de este OA:** [Clase 1](#cl-19691) · [Clase 2](#cl-19692) · [Clase 3](#cl-19693) · [Clase 4](#cl-19694) · [Clase 5](#cl-19695) · [Clase 6](#cl-19696)
 
-### Clase 1 de 6: Gestos que humanizan {#cl-19307}
+### Clase 1 de 6: Gestos que humanizan {#cl-19691}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «valores de la fe cristiana que humanizan» mediante la etapa de experiencia y preguntas de partida: humanizar es lograr que el trato y las condiciones de vida respeten más la dignidad de cada persona; la carta a los Gálatas pide ayudarse a llevar las cargas.
@@ -256,9 +256,9 @@ Respuesta: Explicándole los pasos y acompañándolo mientras la resuelve
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-5b-oar-01.md#cl-19294) · [Clase siguiente →](#cl-19308)
+[← Última clase del OA anterior](rel-cat-5b-oar-01.md#cl-19678) · [Clase siguiente →](#cl-19692)
 
-### Clase 2 de 6: Zaqueo: un encuentro que cambia una vida {#cl-19308}
+### Clase 2 de 6: Zaqueo: un encuentro que cambia una vida {#cl-19692}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «valores de la fe cristiana que humanizan» mediante la etapa de lo que dice la fuente: el evangelio de Lucas cuenta que Zaqueo, jefe de cobradores de impuestos, subió a un árbol para ver a Jesús, lo recibió en su casa, prometió dar la mitad de sus bienes a los pobres y devolver cuatro veces lo defraudado.
@@ -476,9 +476,9 @@ Respuesta: Devuelve 12 monedas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19307) · [Clase siguiente →](#cl-19309)
+[← Clase anterior](#cl-19691) · [Clase siguiente →](#cl-19693)
 
-### Clase 3 de 6: Dignidad, solidaridad e inclusión {#cl-19309}
+### Clase 3 de 6: Dignidad, solidaridad e inclusión {#cl-19693}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «valores de la fe cristiana que humanizan» mediante la etapa de comprensión y vocabulario: la dignidad es el valor de toda persona, la solidaridad es hacerse parte de las necesidades de otros y la inclusión permite que todos participen; la tradición católica funda la dignidad en la creación a imagen de Dios y Gálatas habla de unidad por encima de diferencias.
@@ -691,9 +691,9 @@ Respuesta: Solidaridad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19308) · [Clase siguiente →](#cl-19310)
+[← Clase anterior](#cl-19692) · [Clase siguiente →](#cl-19694)
 
-### Clase 4 de 6: Una comunidad que comparte {#cl-19310}
+### Clase 4 de 6: Una comunidad que comparte {#cl-19694}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «valores de la fe cristiana que humanizan» mediante la etapa de ejemplo aplicado a la vida: el libro de los Hechos cuenta que los primeros creyentes de Jerusalén estaban muy unidos, compartían sus bienes y se repartía según la necesidad de cada uno.
@@ -905,9 +905,9 @@ Respuesta: Se acuerda un turno, dando primero a quien la requiere en ese momento
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19309) · [Clase siguiente →](#cl-19311)
+[← Clase anterior](#cl-19693) · [Clase siguiente →](#cl-19695)
 
-### Clase 5 de 6: Empatía y honestidad en el curso y en casa {#cl-19311}
+### Clase 5 de 6: Empatía y honestidad en el curso y en casa {#cl-19695}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «valores de la fe cristiana que humanizan» mediante la etapa de diálogo y reflexión: la carta a los Romanos invita a alegrarse con quien está alegre y a llorar con quien llora, y la carta a los Efesios pide dejar la mentira y decir la verdad.
@@ -1121,9 +1121,9 @@ Respuesta: Felicitándolo y preguntándole qué le gustó del cuento
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19310) · [Clase siguiente →](#cl-19312)
+[← Clase anterior](#cl-19694) · [Clase siguiente →](#cl-19696)
 
-### Clase 6 de 6: Repasamos y proyectamos valores que humanizan {#cl-19312}
+### Clase 6 de 6: Repasamos y proyectamos valores que humanizan {#cl-19696}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «valores de la fe cristiana que humanizan» mediante la etapa de cierre y autoevaluación: repasar los valores que humanizan y los relatos estudiados para proponer un proyecto de buena convivencia con metas, pasos y difusión.
@@ -1348,7 +1348,7 @@ Respuesta: Preguntando a los nuevos a la semana si conocen los lugares y a algui
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19311) · [Primera clase del OA siguiente →](rel-cat-5b-oar-04.md#cl-19283)
+[← Clase anterior](#cl-19695) · [Primera clase del OA siguiente →](rel-cat-5b-oar-04.md#cl-19667)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

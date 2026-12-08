@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19642) · [Clase 2](#cl-19643) · [Clase 3](#cl-19644) · [Clase 4](#cl-19645) · [Clase 5](#cl-19646)
+**Clases de este OA:** [Clase 1](#cl-20026) · [Clase 2](#cl-20027) · [Clase 3](#cl-20028) · [Clase 4](#cl-20029) · [Clase 5](#cl-20030)
 
-### Clase 1 de 5: La autoridad de Cristo {#cl-19642}
+### Clase 1 de 5: La autoridad de Cristo {#cl-20026}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La autoridad de Cristo» (unidad 1, objetivo 1): según el programa evangélico, los textos presentan a Cristo con autoridad: enseñaba con una autoridad que sorprendía a quienes lo oían, algunos dirigentes le preguntaron con qué derecho actuaba, y una carta del Nuevo Testamento lo describe sobre todo gobierno y poder; esta tradición lo entiende como autoridad sobre todas las áreas de la vida.
@@ -296,9 +296,9 @@ Respuesta: Primero una afirmación, luego una pregunta de los dirigentes y al fi
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19643)
+[Clase siguiente →](#cl-20027)
 
-### Clase 2 de 5: Siervos de Cristo {#cl-19643}
+### Clase 2 de 5: Siervos de Cristo {#cl-20027}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Siervos de Cristo» (unidad 1, objetivo 2): esta tradición enseña que quien sigue a Cristo se entiende como siervo y mayordomo: alguien que sirve y que administra con fidelidad lo que se le confía; los textos citan el lavado de pies a los discípulos como modelo de servicio.
@@ -526,9 +526,9 @@ Respuesta: No: servir no obliga a aceptar un reparto injusto, y se pide ayuda si
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19642) · [Clase siguiente →](#cl-19644)
+[← Clase anterior](#cl-20026) · [Clase siguiente →](#cl-20028)
 
-### Clase 3 de 5: El Reino de Dios y el nuevo nacimiento {#cl-19644}
+### Clase 3 de 5: El Reino de Dios y el nuevo nacimiento {#cl-20028}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El Reino de Dios y el nuevo nacimiento» (unidad 1, objetivo 3): según el programa evangélico, el «nuevo nacimiento» es la entrada al Reino de Dios; los textos hablan de nacer de nuevo, de una persona renovada y de un Reino que se describe con justicia, paz y alegría; la clase describe esta enseñanza y cómo la entiende quien pertenece a esta tradición.
@@ -771,9 +771,9 @@ Respuesta: La primera es la imagen del texto y la segunda es la interpretación 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19643) · [Clase siguiente →](#cl-19645)
+[← Clase anterior](#cl-20027) · [Clase siguiente →](#cl-20029)
 
-### Clase 4 de 5: Estatutos e implicancias del Reino de Dios {#cl-19645}
+### Clase 4 de 5: Estatutos e implicancias del Reino de Dios {#cl-20029}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Estatutos e implicancias del Reino de Dios» (unidad 1, objetivo 2): esta tradición enseña que el Reino tiene estatutos o normas de vida: los diez mandamientos y el sermón del monte; los textos presentan normas sobre la relación con Dios y con el prójimo, y un estilo de vida que va más allá de cumplir reglas por fuera.
@@ -1027,9 +1027,9 @@ Respuesta: Respetar a quienes cuidan y educan mejora la convivencia aunque se va
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19644) · [Clase siguiente →](#cl-19646)
+[← Clase anterior](#cl-20028) · [Clase siguiente →](#cl-20030)
 
-### Clase 5 de 5: La gran comisión {#cl-19646}
+### Clase 5 de 5: La gran comisión {#cl-20030}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La gran comisión» (unidad 1, objetivo 4): según el programa evangélico, la «gran comisión» es el encargo que, según el evangelio de Mateo, Jesús dio a sus discípulos de hacer discípulos en todas las naciones y enseñar lo que él mandó; Hechos habla de ser testigos; la clase analiza esta enseñanza y cómo se vive en forma respetuosa.
@@ -1251,7 +1251,7 @@ Respuesta: Pide ser testigo, no presionar ni imponer; el respeto a la libertad d
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19645) · [Primera clase del OA siguiente →](rel-eva-1m-oar-02.md#cl-19647)
+[← Clase anterior](#cl-20029) · [Primera clase del OA siguiente →](rel-eva-1m-oar-02.md#cl-20031)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

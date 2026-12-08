@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20340) · [Clase 2](#cl-20341) · [Clase 3](#cl-20342) · [Clase 4](#cl-20343) · [Clase 5](#cl-20344)
+**Clases de este OA:** [Clase 1](#cl-20724) · [Clase 2](#cl-20725) · [Clase 3](#cl-20726) · [Clase 4](#cl-20727) · [Clase 5](#cl-20728)
 
-### Clase 1 de 5: Escucho si aceptan o rechazan {#cl-20340}
+### Clase 1 de 5: Escucho si aceptan o rechazan {#cl-20724}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: decidir la respuesta de cada persona ante una propuesta. Pertenece al módulo «Proponer, aceptar y decir que no» de la unidad «Les loisirs, les sports», donde se aprende a proponer una actividad, aceptarla o rechazarla con cortesía.
@@ -285,9 +285,9 @@ Respuesta: Rechaza.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-6b-oam-07.md#cl-20339) · [Clase siguiente →](#cl-20341)
+[← Última clase del OA anterior](idi-fra-6b-oam-07.md#cl-20723) · [Clase siguiente →](#cl-20725)
 
-### Clase 2 de 5: Leo un intercambio de mensajes sobre el fin de semana {#cl-20341}
+### Clase 2 de 5: Leo un intercambio de mensajes sobre el fin de semana {#cl-20725}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: seguir propuestas y respuestas en un chat escrito en una hoja. Pertenece al módulo «Proponer, aceptar y decir que no» de la unidad «Les loisirs, les sports», donde se aprende a proponer una actividad, aceptarla o rechazarla con cortesía.
@@ -523,9 +523,9 @@ Respuesta: Porque Basile no puede el sábado.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20340) · [Clase siguiente →](#cl-20342)
+[← Clase anterior](#cl-20724) · [Clase siguiente →](#cl-20726)
 
-### Clase 3 de 5: Escucho preguntas dichas de dos formas {#cl-20342}
+### Clase 3 de 5: Escucho preguntas dichas de dos formas {#cl-20726}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer la misma pregunta con entonación o con inversión. Pertenece al módulo «Proponer, aceptar y decir que no» de la unidad «Les loisirs, les sports», donde se aprende a proponer una actividad, aceptarla o rechazarla con cortesía.
@@ -767,9 +767,9 @@ Respuesta: Inversión: Voulez-vous chanter ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20341) · [Clase siguiente →](#cl-20343)
+[← Clase anterior](#cl-20725) · [Clase siguiente →](#cl-20727)
 
-### Clase 4 de 5: Leo el programa de actividades de un taller {#cl-20343}
+### Clase 4 de 5: Leo el programa de actividades de un taller {#cl-20727}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: elegir una actividad según los gustos de un personaje. Pertenece al módulo «Proponer, aceptar y decir que no» de la unidad «Les loisirs, les sports», donde se aprende a proponer una actividad, aceptarla o rechazarla con cortesía.
@@ -1011,9 +1011,9 @@ Respuesta: No puede.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20342) · [Clase siguiente →](#cl-20344)
+[← Clase anterior](#cl-20726) · [Clase siguiente →](#cl-20728)
 
-### Clase 5 de 5: Propongo un plan y respondo con cortesía {#cl-20344}
+### Clase 5 de 5: Propongo un plan y respondo con cortesía {#cl-20728}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: proponer, aceptar y rechazar en parejas. Pertenece al módulo «Proponer, aceptar y decir que no» de la unidad «Les loisirs, les sports», donde se aprende a proponer una actividad, aceptarla o rechazarla con cortesía.
@@ -1251,7 +1251,7 @@ Respuesta: Alors, veux-tu faire du vélo ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20343) · [Primera clase del OA siguiente →](idi-fra-6b-oam-09.md#cl-20345)
+[← Clase anterior](#cl-20727) · [Primera clase del OA siguiente →](idi-fra-6b-oam-09.md#cl-20729)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

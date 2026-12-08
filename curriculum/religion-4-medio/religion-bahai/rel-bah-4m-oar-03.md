@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19863) · [Clase 2](#cl-19864) · [Clase 3](#cl-19865) · [Clase 4](#cl-19866) · [Clase 5](#cl-19867) · [Clase 6](#cl-19868) · [Clase 7](#cl-19869) · [Clase 8](#cl-19870)
+**Clases de este OA:** [Clase 1](#cl-20247) · [Clase 2](#cl-20248) · [Clase 3](#cl-20249) · [Clase 4](#cl-20250) · [Clase 5](#cl-20251) · [Clase 6](#cl-20252) · [Clase 7](#cl-20253) · [Clase 8](#cl-20254)
 
-### Clase 1 de 8: Cómo aparecen y desaparecen las religiones {#cl-19863}
+### Clase 1 de 8: Cómo aparecen y desaparecen las religiones {#cl-20247}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Cómo aparecen y desaparecen las religiones» (unidad 3, objetivo 1): según la fe bahá'í, las religiones surgen con un Mensajero y pierden fuerza cuando sus enseñanzas se olvidan o se divide su comunidad; es una lectura de la tradición.
@@ -251,9 +251,9 @@ Respuesta: Corresponde decir «según la lectura de la fe bahá'í» y reconocer
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-bah-4m-oar-02.md#cl-19862) · [Clase siguiente →](#cl-19864)
+[← Última clase del OA anterior](rel-bah-4m-oar-02.md#cl-20246) · [Clase siguiente →](#cl-20248)
 
-### Clase 2 de 8: La decadencia de la sociedad según el programa {#cl-19864}
+### Clase 2 de 8: La decadencia de la sociedad según el programa {#cl-20248}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La decadencia de la sociedad según el programa» (unidad 3, objetivo 1): el programa bahá'í sostiene que la decadencia social (corrupción, ateísmo) se vincula con el alejamiento de Dios; las ciencias sociales señalan múltiples causas, y personas de toda creencia o sin ella construyen sociedad.
@@ -457,9 +457,9 @@ Respuesta: La clase no dice eso: quien no cree no es responsable ni peor persona
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19863) · [Clase siguiente →](#cl-19865)
+[← Clase anterior](#cl-20247) · [Clase siguiente →](#cl-20249)
 
-### Clase 3 de 8: Una solución integral para la crisis {#cl-19865}
+### Clase 3 de 8: Una solución integral para la crisis {#cl-20249}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Una solución integral para la crisis» (unidad 3, objetivo 2): según la fe bahá'í, la crisis humana necesita una solución integral que combine cambio personal, justicia, educación y cooperación mundial.
@@ -663,9 +663,9 @@ Respuesta: Dejaría fuera el cambio personal, la educación y la cooperación.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19864) · [Clase siguiente →](#cl-19866)
+[← Clase anterior](#cl-20248) · [Clase siguiente →](#cl-20250)
 
-### Clase 4 de 8: Igualdad de derechos entre hombre y mujer {#cl-19866}
+### Clase 4 de 8: Igualdad de derechos entre hombre y mujer {#cl-20250}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Igualdad de derechos entre hombre y mujer» (unidad 3, objetivo 2): la fe bahá'í enseña la igualdad de derechos y oportunidades entre hombres y mujeres; la educación de las niñas es prioritaria si faltan recursos.
@@ -869,9 +869,9 @@ Respuesta: Se aplica la prioridad de la educación de las niñas, sin negar la e
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19865) · [Clase siguiente →](#cl-19867)
+[← Clase anterior](#cl-20249) · [Clase siguiente →](#cl-20251)
 
-### Clase 5 de 8: Solución espiritual al problema económico {#cl-19867}
+### Clase 5 de 8: Solución espiritual al problema económico {#cl-20251}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Solución espiritual al problema económico» (unidad 3, objetivo 2): el programa bahá'í propone que los problemas económicos y sociales requieren, además de medidas técnicas, valores como la justicia y la generosidad.
@@ -1075,9 +1075,9 @@ Respuesta: El programa propone valores además de las medidas técnicas, no en l
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19866) · [Clase siguiente →](#cl-19868)
+[← Clase anterior](#cl-20250) · [Clase siguiente →](#cl-20252)
 
-### Clase 6 de 8: Abolición de los prejuicios {#cl-19868}
+### Clase 6 de 8: Abolición de los prejuicios {#cl-20252}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Abolición de los prejuicios» (unidad 3, objetivo 2): según la fe bahá'í, hay que eliminar prejuicios de raza, clase social y nacionalidad con educación y convivencia.
@@ -1281,9 +1281,9 @@ Respuesta: Puede proponer una jornada de trabajo conjunto entre cursos o barrios
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19867) · [Clase siguiente →](#cl-19869)
+[← Clase anterior](#cl-20251) · [Clase siguiente →](#cl-20253)
 
-### Clase 7 de 8: Extremos de riqueza y pobreza {#cl-19869}
+### Clase 7 de 8: Extremos de riqueza y pobreza {#cl-20253}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Extremos de riqueza y pobreza» (unidad 3, objetivo 2): la fe bahá'í propone reducir los extremos de riqueza y de pobreza; el programa lo vincula con la justicia social.
@@ -1487,9 +1487,9 @@ Respuesta: Dice que en el segundo ejemplo los extremos están más cerca.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19868) · [Clase siguiente →](#cl-19870)
+[← Clase anterior](#cl-20252) · [Clase siguiente →](#cl-20254)
 
-### Clase 8 de 8: El trabajo como adoración {#cl-19870}
+### Clase 8 de 8: El trabajo como adoración {#cl-20254}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El trabajo como adoración» (unidad 3, objetivo 2): según la fe bahá'í, el trabajo hecho con servicio y dedicación es una forma de adoración; la fe valora la dignidad de todo oficio.
@@ -1693,7 +1693,7 @@ Respuesta: Responde que la fe bahá'í valora la dignidad de todo oficio y no or
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19869) · [Primera clase del OA siguiente →](rel-bah-4m-oar-04.md#cl-19871)
+[← Clase anterior](#cl-20253) · [Primera clase del OA siguiente →](rel-bah-4m-oar-04.md#cl-20255)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

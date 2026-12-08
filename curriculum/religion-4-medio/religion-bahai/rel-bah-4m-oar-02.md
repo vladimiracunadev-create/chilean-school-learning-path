@@ -47,9 +47,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19854) · [Clase 2](#cl-19855) · [Clase 3](#cl-19856) · [Clase 4](#cl-19857) · [Clase 5](#cl-19858) · [Clase 6](#cl-19859) · [Clase 7](#cl-19860) · [Clase 8](#cl-19861) · [Clase 9](#cl-19862)
+**Clases de este OA:** [Clase 1](#cl-20238) · [Clase 2](#cl-20239) · [Clase 3](#cl-20240) · [Clase 4](#cl-20241) · [Clase 5](#cl-20242) · [Clase 6](#cl-20243) · [Clase 7](#cl-20244) · [Clase 8](#cl-20245) · [Clase 9](#cl-20246)
 
-### Clase 1 de 9: Voces externas: Kazem-Beg y Tolstói {#cl-19854}
+### Clase 1 de 9: Voces externas: Kazem-Beg y Tolstói {#cl-20238}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Voces externas: Kazem-Beg y Tolstói» (unidad 2, objetivo 1): el programa bahá'í propone leer a autores ajenos a la fe: el orientalista ruso Mirza Kazem-Beg escribió sobre el movimiento del Báb, y el escritor León Tolstói se interesó por la fe bahá'í; se aprende a evaluar qué prueba cada fuente.
@@ -253,9 +253,9 @@ Respuesta: Un elogio muestra interés del autor y no prueba que la enseñanza se
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-bah-4m-oar-01.md#cl-19853) · [Clase siguiente →](#cl-19855)
+[← Última clase del OA anterior](rel-bah-4m-oar-01.md#cl-20237) · [Clase siguiente →](#cl-20239)
 
-### Clase 2 de 9: Voces externas: la reina María y Toynbee {#cl-19855}
+### Clase 2 de 9: Voces externas: la reina María y Toynbee {#cl-20239}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Voces externas: la reina María y Toynbee» (unidad 2, objetivo 1): el programa nombra a la reina María de Rumania y al historiador Arnold Toynbee, que escribieron sobre la fe bahá'í; se compara lo que cada uno dice con lo que la fe dice de sí misma.
@@ -459,9 +459,9 @@ Respuesta: Coinciden en el crecimiento de 20 a 60 personas y difieren en la valo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19854) · [Clase siguiente →](#cl-19856)
+[← Clase anterior](#cl-20238) · [Clase siguiente →](#cl-20240)
 
-### Clase 3 de 9: La fe bahá'í en el mundo {#cl-19856}
+### Clase 3 de 9: La fe bahá'í en el mundo {#cl-20240}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La fe bahá'í en el mundo» (unidad 2, objetivo 1): la fe bahá'í está presente en muchos países; en Chile tiene un templo en Peñalolén, Santiago, abierto en 2016; el reconocimiento de la fe como religión es un hecho verificable.
@@ -665,9 +665,9 @@ Respuesta: Sí, se puede verificar en el Decreto Exento 266 de 1991, que se lee 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19855) · [Clase siguiente →](#cl-19857)
+[← Clase anterior](#cl-20239) · [Clase siguiente →](#cl-20241)
 
-### Clase 4 de 9: La declaración del Báb {#cl-19857}
+### Clase 4 de 9: La declaración del Báb {#cl-20241}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La declaración del Báb» (unidad 2, objetivo 2): según la fe bahá'í, en 1844, en Shiraz, el Báb declaró su misión; este hecho marca el inicio de la historia bahá'í.
@@ -871,9 +871,9 @@ Respuesta: Se coloca en 1844, el mismo año que las otras dos marcas.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19856) · [Clase siguiente →](#cl-19858)
+[← Clase anterior](#cl-20240) · [Clase siguiente →](#cl-20242)
 
-### Clase 5 de 9: El episodio de Shaykh Tabarsí {#cl-19858}
+### Clase 5 de 9: El episodio de Shaykh Tabarsí {#cl-20242}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El episodio de Shaykh Tabarsí» (unidad 2, objetivo 2): la historia bahá'í cuenta que en 1848 y 1849 un grupo de seguidores del Báb fue sitiado en el fuerte de Shaykh Tabarsí, en Irán; el programa lo estudia como hecho histórico.
@@ -1077,9 +1077,9 @@ Respuesta: Es fiel, porque coincide con los años y el país que da la explicaci
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19857) · [Clase siguiente →](#cl-19859)
+[← Clase anterior](#cl-20241) · [Clase siguiente →](#cl-20243)
 
-### Clase 6 de 9: El martirio del Báb {#cl-19859}
+### Clase 6 de 9: El martirio del Báb {#cl-20243}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El martirio del Báb» (unidad 2, objetivo 2): según la fe bahá'í, el Báb murió en 1850 en Tabriz por orden de las autoridades; se estudia con sobriedad como un hito histórico y como memoria de la comunidad.
@@ -1283,9 +1283,9 @@ Respuesta: La primera es el hito histórico y la segunda es la memoria de la com
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19858) · [Clase siguiente →](#cl-19860)
+[← Clase anterior](#cl-20242) · [Clase siguiente →](#cl-20244)
 
-### Clase 7 de 9: Bahá'u'lláh en la Fosa Negra {#cl-19860}
+### Clase 7 de 9: Bahá'u'lláh en la Fosa Negra {#cl-20244}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Bahá'u'lláh en la Fosa Negra» (unidad 2, objetivo 2): la fe bahá'í cuenta que en 1852 Bahá'u'lláh estuvo preso en la Fosa Negra de Teherán, una cárcel subterránea; allí, según la tradición, recibió el llamado a su misión.
@@ -1489,9 +1489,9 @@ Respuesta: Estar preso en 1852 en la Fosa Negra es el hecho que se estudia; reci
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19859) · [Clase siguiente →](#cl-19861)
+[← Clase anterior](#cl-20243) · [Clase siguiente →](#cl-20245)
 
-### Clase 8 de 9: Los cuatro destierros de Bahá'u'lláh {#cl-19861}
+### Clase 8 de 9: Los cuatro destierros de Bahá'u'lláh {#cl-20245}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Los cuatro destierros de Bahá'u'lláh» (unidad 2, objetivo 2): según la historia bahá'í, fue desterrado cuatro veces: de Teherán a Bagdad (1853), a Constantinopla, a Adrianópolis y a Acre (1868).
@@ -1695,9 +1695,9 @@ Respuesta: Busca Estambul, que es el nombre moderno de Constantinopla.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19860) · [Clase siguiente →](#cl-19862)
+[← Clase anterior](#cl-20244) · [Clase siguiente →](#cl-20246)
 
-### Clase 9 de 9: El fallecimiento de Bahá'u'lláh {#cl-19862}
+### Clase 9 de 9: El fallecimiento de Bahá'u'lláh {#cl-20246}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El fallecimiento de Bahá'u'lláh» (unidad 2, objetivo 2): según la fe bahá'í, Bahá'u'lláh murió en 1892 cerca de Acre; su testamento fijó la continuidad de la comunidad.
@@ -1901,7 +1901,7 @@ Respuesta: Le falta «según la fe bahá'í», porque es lo que sostiene esa tra
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19861) · [Primera clase del OA siguiente →](rel-bah-4m-oar-03.md#cl-19863)
+[← Clase anterior](#cl-20245) · [Primera clase del OA siguiente →](rel-bah-4m-oar-03.md#cl-20247)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

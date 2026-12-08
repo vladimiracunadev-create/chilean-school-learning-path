@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18515) · [Clase 2](#cl-18516) · [Clase 3](#cl-18517) · [Clase 4](#cl-18518) · [Clase 5](#cl-18519) · [Clase 6](#cl-18520)
+**Clases de este OA:** [Clase 1](#cl-18563) · [Clase 2](#cl-18564) · [Clase 3](#cl-18565) · [Clase 4](#cl-18566) · [Clase 5](#cl-18567) · [Clase 6](#cl-18568)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Representar grandes distancias y situaciones científicas {#cl-18515}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Representar grandes distancias y situaciones científicas {#cl-18563}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar grandes distancias y situaciones científicas» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Representar grandes distancias y situaciones científicas.
@@ -248,9 +248,9 @@ Respuesta: Hay 64 cajas.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nm1-oad-02.md#cl-18514) · [Clase siguiente →](#cl-18516)
+[← Última clase del OA anterior](epja-mate-nm1-oad-02.md#cl-18562) · [Clase siguiente →](#cl-18564)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Representar grandes distancias y situaciones científicas {#cl-18516}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Representar grandes distancias y situaciones científicas {#cl-18564}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar grandes distancias y situaciones científicas» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Representar grandes distancias y situaciones científicas.
@@ -454,9 +454,9 @@ Respuesta: 7.200
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18515) · [Clase siguiente →](#cl-18517)
+[← Clase anterior](#cl-18563) · [Clase siguiente →](#cl-18565)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Representar grandes distancias y situaciones científicas {#cl-18517}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Representar grandes distancias y situaciones científicas {#cl-18565}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar grandes distancias y situaciones científicas» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Representar grandes distancias y situaciones científicas.
@@ -660,9 +660,9 @@ Respuesta: 810.000
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18516) · [Clase siguiente →](#cl-18518)
+[← Clase anterior](#cl-18564) · [Clase siguiente →](#cl-18566)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Representar grandes distancias y situaciones científicas {#cl-18518}
+### Clase 4 de 6: Practicar juntos con apoyo: Representar grandes distancias y situaciones científicas {#cl-18566}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar grandes distancias y situaciones científicas» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Representar grandes distancias y situaciones científicas.
@@ -866,9 +866,9 @@ Respuesta: 2 × 10⁶
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18517) · [Clase siguiente →](#cl-18519)
+[← Clase anterior](#cl-18565) · [Clase siguiente →](#cl-18567)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Representar grandes distancias y situaciones científicas {#cl-18519}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Representar grandes distancias y situaciones científicas {#cl-18567}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar grandes distancias y situaciones científicas» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Representar grandes distancias y situaciones científicas.
@@ -1072,9 +1072,9 @@ Respuesta: Se necesitan 60 camiones.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18518) · [Clase siguiente →](#cl-18520)
+[← Clase anterior](#cl-18566) · [Clase siguiente →](#cl-18568)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Representar grandes distancias y situaciones científicas {#cl-18520}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Representar grandes distancias y situaciones científicas {#cl-18568}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar grandes distancias y situaciones científicas» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Representar grandes distancias y situaciones científicas.
@@ -1278,7 +1278,7 @@ Respuesta: 62.000
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18519) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-04.md#cl-18521)
+[← Clase anterior](#cl-18567) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-04.md#cl-18569)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

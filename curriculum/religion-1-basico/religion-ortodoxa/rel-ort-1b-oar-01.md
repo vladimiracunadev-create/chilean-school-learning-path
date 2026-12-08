@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19052) · [Clase 2](#cl-19053) · [Clase 3](#cl-19054) · [Clase 4](#cl-19055)
+**Clases de este OA:** [Clase 1](#cl-19436) · [Clase 2](#cl-19437) · [Clase 3](#cl-19438) · [Clase 4](#cl-19439)
 
-### Clase 1 de 4: La naturaleza: un regalo para cuidar {#cl-19052}
+### Clase 1 de 4: La naturaleza: un regalo para cuidar {#cl-19436}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «La naturaleza: un regalo para cuidar» (unidad 1, objetivo 1): Génesis cuenta que Dios creó la tierra, el mar, las plantas y los animales; el programa ortodoxo enseña que la naturaleza es un regalo que las personas pueden ayudar a cuidar.
@@ -285,9 +285,9 @@ Respuesta: Cuatro días
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19053)
+[Clase siguiente →](#cl-19437)
 
-### Clase 2 de 4: La vida se vive con otros {#cl-19053}
+### Clase 2 de 4: La vida se vive con otros {#cl-19437}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «La vida se vive con otros» (unidad 1, objetivo 2): Génesis cuenta que Dios dio vida al primer ser humano y dijo que no era bueno que estuviera solo; el programa enseña que la vida se vive mejor en comunidad.
@@ -501,9 +501,9 @@ Respuesta: De Carla y de Diego
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19052) · [Clase siguiente →](#cl-19054)
+[← Clase anterior](#cl-19436) · [Clase siguiente →](#cl-19438)
 
-### Clase 3 de 4: Gracias por las maravillas {#cl-19054}
+### Clase 3 de 4: Gracias por las maravillas {#cl-19438}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Gracias por las maravillas» (unidad 1, objetivo 3): el Salmo 104 alaba a Dios por sus obras, como el mar, las plantas y los animales; según el programa ortodoxo, la gratitud es una respuesta ante lo que se recibe.
@@ -718,9 +718,9 @@ Respuesta: Porque riega las plantas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19053) · [Clase siguiente →](#cl-19055)
+[← Clase anterior](#cl-19437) · [Clase siguiente →](#cl-19439)
 
-### Clase 4 de 4: La comunidad cristiana {#cl-19055}
+### Clase 4 de 4: La comunidad cristiana {#cl-19439}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «La comunidad cristiana» (unidad 1, objetivo 4): el libro de los Hechos cuenta que los primeros seguidores de Jesús se reunían, compartían lo que tenían y se ayudaban; según el programa ortodoxo, Jesús inicia una creación nueva que se vive en comunidad.
@@ -939,7 +939,7 @@ Respuesta: Jugo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19054)
+[← Clase anterior](#cl-19438)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

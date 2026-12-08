@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19938) · [Clase 2](#cl-19939) · [Clase 3](#cl-19940) · [Clase 4](#cl-19941)
+**Clases de este OA:** [Clase 1](#cl-20322) · [Clase 2](#cl-20323) · [Clase 3](#cl-20324) · [Clase 4](#cl-20325)
 
-### Clase 1 de 4: Los evangelios del Nuevo Testamento como fuentes históricas {#cl-19938}
+### Clase 1 de 4: Los evangelios del Nuevo Testamento como fuentes históricas {#cl-20322}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los evangelios del Nuevo Testamento como fuentes históricas» (unidad 3, objetivo 1): según el programa evangélico, los evangelios del Nuevo Testamento son las mejores fuentes históricas sobre Jesús, por su cercanía a los hechos y por su detalle, y tienen más valor histórico que los llamados evangelios gnósticos, que la mayoría de los especialistas ubica más tarde; la clase presenta ese argumento con los criterios con que se evalúa una fuente y con las objeciones de quienes ven en los evangelios textos de fe antes que crónicas.
@@ -330,9 +330,9 @@ Respuesta: El de cercanía: la mayoría de los especialistas ubica los gnóstico
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-4m-oar-02.md#cl-19937) · [Clase siguiente →](#cl-19939)
+[← Última clase del OA anterior](rel-eva-4m-oar-02.md#cl-20321) · [Clase siguiente →](#cl-20323)
 
-### Clase 2 de 4: El contexto histórico y la historia de Jesús {#cl-19939}
+### Clase 2 de 4: El contexto histórico y la historia de Jesús {#cl-20323}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El contexto histórico y la historia de Jesús» (unidad 3, objetivo 2): según el programa evangélico, conocer el contexto ayuda a entender a Jesús; los textos lo sitúan en Judea bajo el dominio del Imperio romano, en tiempos del rey Herodes, con un censo ordenado por el emperador, y los evangelios cuentan su nacimiento, su ministerio y sus enseñanzas; la clase usa solo los datos que traen los textos y los distingue de lo que debaten los historiadores.
@@ -676,9 +676,9 @@ Respuesta: Las fechas exactas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19938) · [Clase siguiente →](#cl-19940)
+[← Clase anterior](#cl-20322) · [Clase siguiente →](#cl-20324)
 
-### Clase 3 de 4: Argumentos históricos de la muerte y la resurrección de Jesús {#cl-19940}
+### Clase 3 de 4: Argumentos históricos de la muerte y la resurrección de Jesús {#cl-20324}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Argumentos históricos de la muerte y la resurrección de Jesús» (unidad 3, objetivo 3): según el programa evangélico, hay argumentos históricos a favor de la muerte y la resurrección de Jesús: los textos narran la crucifixión, la tumba vacía y apariciones a distintas personas, y el origen humilde de Jesús se cita como indicio de que no es una invención; la clase presenta los argumentos con las objeciones de quienes los discuten y distingue qué es dato del texto, qué es argumento y qué es fe; la importancia para el creyente se explica sin pedir adhesión.
@@ -933,9 +933,9 @@ Respuesta: Como un dato incómodo que haría menos probable una invención
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19939) · [Clase siguiente →](#cl-19941)
+[← Clase anterior](#cl-20323) · [Clase siguiente →](#cl-20325)
 
-### Clase 4 de 4: Lo que Jesús dice de sí mismo y su autoridad {#cl-19941}
+### Clase 4 de 4: Lo que Jesús dice de sí mismo y su autoridad {#cl-20325}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Lo que Jesús dice de sí mismo y su autoridad» (unidad 3, objetivo 4): según el programa evangélico, los evangelios presentan a Jesús con una naturaleza y una autoridad divinas: en los textos se describe como luz del mundo, como camino, verdad y vida y como uno con el Padre, y dice que da vida y que ha de juzgar; la tradición lo toma como lo que el texto le atribuye; la clase lee estas frases en su contexto y recuerda que quienes lo escucharon reaccionaron de formas distintas.
@@ -1186,7 +1186,7 @@ Respuesta: Las toma como lo que el texto atribuye a Jesús y las lee con fe
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19940) · [Primera clase del OA siguiente →](rel-eva-4m-oar-04.md#cl-19942)
+[← Clase anterior](#cl-20324) · [Primera clase del OA siguiente →](rel-eva-4m-oar-04.md#cl-20326)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

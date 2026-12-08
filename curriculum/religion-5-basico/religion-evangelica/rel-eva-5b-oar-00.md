@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19313) · [Clase 2](#cl-19314) · [Clase 3](#cl-19315) · [Clase 4](#cl-19316)
+**Clases de este OA:** [Clase 1](#cl-19697) · [Clase 2](#cl-19698) · [Clase 3](#cl-19699) · [Clase 4](#cl-19700)
 
-### Clase 1 de 4: Jesús es recibido como Rey en Jerusalén {#cl-19313}
+### Clase 1 de 4: Jesús es recibido como Rey en Jerusalén {#cl-19697}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús es recibido como Rey en Jerusalén» (unidad 0, objetivo 1): los relatos cuentan que Jesús entró montado en un pollino, que muchos tendieron mantos y ramas y lo aclamaron con alegría, que algunos se molestaron y que él lloró al ver la ciudad.
@@ -286,9 +286,9 @@ Respuesta: Los discípulos celebran; algunos fariseos quieren que callen
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19314)
+[Clase siguiente →](#cl-19698)
 
-### Clase 2 de 4: La Pascua judía y la Pascua cristiana {#cl-19314}
+### Clase 2 de 4: La Pascua judía y la Pascua cristiana {#cl-19698}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La Pascua judía y la Pascua cristiana» (unidad 0, objetivo 2): Éxodo cuenta que Israel celebró la Pascua al salir de Egipto y debía recordarla; los evangelios cuentan que Jesús la celebró y dio un sentido nuevo al pan y a la copa, que la tradición evangélica recuerda en la Cena del Señor.
@@ -543,9 +543,9 @@ Respuesta: No: una recuerda la liberación de Egipto y la otra la muerte de Jes�
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19313) · [Clase siguiente →](#cl-19315)
+[← Clase anterior](#cl-19697) · [Clase siguiente →](#cl-19699)
 
-### Clase 3 de 4: Jesús entrega su vida por amor {#cl-19315}
+### Clase 3 de 4: Jesús entrega su vida por amor {#cl-19699}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús entrega su vida por amor» (unidad 0, objetivo 3): Juan presenta a Jesús como el buen pastor que da su vida por las ovejas y cuenta su muerte en la cruz; Pablo escribe que así Dios muestra su amor; en esta tradición se enseña que fue para el perdón de los pecados.
@@ -781,9 +781,9 @@ Respuesta: Presenta la muerte de Cristo como muestra del amor de Dios hacia quie
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19314) · [Clase siguiente →](#cl-19316)
+[← Clase anterior](#cl-19698) · [Clase siguiente →](#cl-19700)
 
-### Clase 4 de 4: Los últimos momentos de la vida de Cristo {#cl-19316}
+### Clase 4 de 4: Los últimos momentos de la vida de Cristo {#cl-19700}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los últimos momentos de la vida de Cristo» (unidad 0, objetivo 4): Marcos cuenta la cena, la oración en Getsemaní, el arresto, el juicio ante Pilato, la cruz, el sepulcro, la noticia de la resurrección y el encargo final; Hechos cuenta que Jesús subió al cielo.
@@ -1094,7 +1094,7 @@ Respuesta: La tarjeta de Jesús puesto en el sepulcro
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19315) · [Primera clase del OA siguiente →](rel-eva-5b-oar-01.md#cl-19317)
+[← Clase anterior](#cl-19699) · [Primera clase del OA siguiente →](rel-eva-5b-oar-01.md#cl-19701)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

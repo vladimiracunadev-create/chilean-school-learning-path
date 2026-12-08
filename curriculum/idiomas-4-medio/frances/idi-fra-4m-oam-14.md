@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-21084) · [Clase 2](#cl-21085) · [Clase 3](#cl-21086) · [Clase 4](#cl-21087) · [Clase 5](#cl-21088) · [Clase 6](#cl-21089) · [Clase 7](#cl-21090) · [Clase 8](#cl-21091)
+**Clases de este OA:** [Clase 1](#cl-21468) · [Clase 2](#cl-21469) · [Clase 3](#cl-21470) · [Clase 4](#cl-21471) · [Clase 5](#cl-21472) · [Clase 6](#cl-21473) · [Clase 7](#cl-21474) · [Clase 8](#cl-21475)
 
-### Clase 1 de 8: Leo un correo con cambios de última hora {#cl-21084}
+### Clase 1 de 8: Leo un correo con cambios de última hora {#cl-21468}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar qué debe transmitirse, a quién y cuándo. Pertenece al módulo «Transmitir noticias y ubicar» de la unidad «Vers le DELF A4», donde se aprende a transmitir información a distintos destinatarios y situarla en el espacio y en el tiempo.
@@ -301,9 +301,9 @@ Respuesta: Il a écrit qu’il viendrait le lendemain.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-4m-oam-13.md#cl-21083) · [Clase siguiente →](#cl-21085)
+[← Última clase del OA anterior](idi-fra-4m-oam-13.md#cl-21467) · [Clase siguiente →](#cl-21469)
 
-### Clase 2 de 8: Escucho indicaciones para llegar a una entrevista {#cl-21085}
+### Clase 2 de 8: Escucho indicaciones para llegar a una entrevista {#cl-21469}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: seguir el recorrido y marcar el edificio. Pertenece al módulo «Transmitir noticias y ubicar» de la unidad «Vers le DELF A4», donde se aprende a transmitir información a distintos destinatarios y situarla en el espacio y en el tiempo.
@@ -546,9 +546,9 @@ Respuesta: Se marca el edificio azul.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21084) · [Clase siguiente →](#cl-21086)
+[← Clase anterior](#cl-21468) · [Clase siguiente →](#cl-21470)
 
-### Clase 3 de 8: Escribo un recado a partir de notas {#cl-21086}
+### Clase 3 de 8: Escribo un recado a partir de notas {#cl-21470}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: transmitir información cambiando personas y marcas de tiempo. Pertenece al módulo «Transmitir noticias y ubicar» de la unidad «Vers le DELF A4», donde se aprende a transmitir información a distintos destinatarios y situarla en el espacio y en el tiempo.
@@ -795,9 +795,9 @@ Respuesta: Elle a dit qu’elle avait fini la veille.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21085) · [Clase siguiente →](#cl-21087)
+[← Clase anterior](#cl-21469) · [Clase siguiente →](#cl-21471)
 
-### Clase 4 de 8: Escribo la reseña de una visita en París {#cl-21087}
+### Clase 4 de 8: Escribo la reseña de una visita en París {#cl-21471}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: situar monumentos y momentos en unas 120 palabras a partir de notas. Pertenece al módulo «Transmitir noticias y ubicar» de la unidad «Vers le DELF A4», donde se aprende a transmitir información a distintos destinatarios y situarla en el espacio y en el tiempo.
@@ -1048,9 +1048,9 @@ Respuesta: Quand je suis arrivée au musée, j’avais déjà acheté le plan.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21086) · [Clase siguiente →](#cl-21088)
+[← Clase anterior](#cl-21470) · [Clase siguiente →](#cl-21472)
 
-### Clase 5 de 8: Anuncio una novedad según quién escucha {#cl-21088}
+### Clase 5 de 8: Anuncio una novedad según quién escucha {#cl-21472}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: dar la misma noticia a un amigo y a una directora. Pertenece al módulo «Transmitir noticias y ubicar» de la unidad «Vers le DELF A4», donde se aprende a transmitir información a distintos destinatarios y situarla en el espacio y en el tiempo.
@@ -1301,9 +1301,9 @@ Respuesta: Devine quoi ! Je déménage !
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21087) · [Clase siguiente →](#cl-21089)
+[← Clase anterior](#cl-21471) · [Clase siguiente →](#cl-21473)
 
-### Clase 6 de 8: Escucho el aviso grabado de un museo {#cl-21089}
+### Clase 6 de 8: Escucho el aviso grabado de un museo {#cl-21473}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: anotar horarios, ubicaciones y cambios tras dos escuchas. Pertenece al módulo «Transmitir noticias y ubicar» de la unidad «Vers le DELF A4», donde se aprende a transmitir información a distintos destinatarios y situarla en el espacio y en el tiempo.
@@ -1548,9 +1548,9 @@ Respuesta: Nueva sala: 3; antes: 1.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21088) · [Clase siguiente →](#cl-21090)
+[← Clase anterior](#cl-21472) · [Clase siguiente →](#cl-21474)
 
-### Clase 7 de 8: Leo la crónica de una jornada de orientación {#cl-21090}
+### Clase 7 de 8: Leo la crónica de una jornada de orientación {#cl-21474}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ubicar los hechos en un plano y en una línea de tiempo. Pertenece al módulo «Transmitir noticias y ubicar» de la unidad «Vers le DELF A4», donde se aprende a transmitir información a distintos destinatarios y situarla en el espacio y en el tiempo.
@@ -1799,9 +1799,9 @@ Respuesta: La sala B va a la derecha del hall.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21089) · [Clase siguiente →](#cl-21091)
+[← Clase anterior](#cl-21473) · [Clase siguiente →](#cl-21475)
 
-### Clase 8 de 8: Explico un anuncio oficial en palabras simples {#cl-21091}
+### Clase 8 de 8: Explico un anuncio oficial en palabras simples {#cl-21475}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: reformular de viva voz el contenido para un compañero sin perder datos. Pertenece al módulo «Transmitir noticias y ubicar» de la unidad «Vers le DELF A4», donde se aprende a transmitir información a distintos destinatarios y situarla en el espacio y en el tiempo.
@@ -2050,7 +2050,7 @@ Respuesta: C’est un papier qui montre où tu habites.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21090) · [Primera clase del OA siguiente →](idi-fra-4m-oam-15.md#cl-21092)
+[← Clase anterior](#cl-21474) · [Primera clase del OA siguiente →](idi-fra-4m-oam-15.md#cl-21476)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

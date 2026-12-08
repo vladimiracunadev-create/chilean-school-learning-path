@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18443) · [Clase 2](#cl-18444) · [Clase 3](#cl-18445) · [Clase 4](#cl-18446) · [Clase 5](#cl-18447) · [Clase 6](#cl-18448)
+**Clases de este OA:** [Clase 1](#cl-18491) · [Clase 2](#cl-18492) · [Clase 3](#cl-18493) · [Clase 4](#cl-18494) · [Clase 5](#cl-18495) · [Clase 6](#cl-18496)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Evaluar un texto utilizando los criterios de análisis de veracidad {#cl-18443}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Evaluar un texto utilizando los criterios de análisis de veracidad {#cl-18491}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar un texto utilizando los criterios de análisis de veracidad» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Evaluar un texto utilizando los criterios de análisis de veracidad.
@@ -249,9 +249,9 @@ Respuesta: Juicio: no es un dato verificable
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leli-nm1-oad-06.md#cl-18442) · [Clase siguiente →](#cl-18444)
+[← Última clase del OA anterior](epja-leli-nm1-oad-06.md#cl-18490) · [Clase siguiente →](#cl-18492)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Evaluar un texto utilizando los criterios de análisis de veracidad {#cl-18444}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Evaluar un texto utilizando los criterios de análisis de veracidad {#cl-18492}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar un texto utilizando los criterios de análisis de veracidad» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Evaluar un texto utilizando los criterios de análisis de veracidad.
@@ -455,9 +455,9 @@ Respuesta: Aviso desactualizado: hay que confirmar
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18443) · [Clase siguiente →](#cl-18445)
+[← Clase anterior](#cl-18491) · [Clase siguiente →](#cl-18493)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Evaluar un texto utilizando los criterios de análisis de veracidad {#cl-18445}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Evaluar un texto utilizando los criterios de análisis de veracidad {#cl-18493}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar un texto utilizando los criterios de análisis de veracidad» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Evaluar un texto utilizando los criterios de análisis de veracidad.
@@ -662,9 +662,9 @@ Respuesta: Juicio fundamentado con cita
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18444) · [Clase siguiente →](#cl-18446)
+[← Clase anterior](#cl-18492) · [Clase siguiente →](#cl-18494)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Evaluar un texto utilizando los criterios de análisis de veracidad {#cl-18446}
+### Clase 4 de 6: Practicar juntos con apoyo: Evaluar un texto utilizando los criterios de análisis de veracidad {#cl-18494}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar un texto utilizando los criterios de análisis de veracidad» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Evaluar un texto utilizando los criterios de análisis de veracidad.
@@ -868,9 +868,9 @@ Respuesta: Puntaje total: 5 de 6
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18445) · [Clase siguiente →](#cl-18447)
+[← Clase anterior](#cl-18493) · [Clase siguiente →](#cl-18495)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Evaluar un texto utilizando los criterios de análisis de veracidad {#cl-18447}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Evaluar un texto utilizando los criterios de análisis de veracidad {#cl-18495}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar un texto utilizando los criterios de análisis de veracidad» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Evaluar un texto utilizando los criterios de análisis de veracidad.
@@ -1074,9 +1074,9 @@ Respuesta: Se puede verificar en el consultorio
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18446) · [Clase siguiente →](#cl-18448)
+[← Clase anterior](#cl-18494) · [Clase siguiente →](#cl-18496)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Evaluar un texto utilizando los criterios de análisis de veracidad {#cl-18448}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Evaluar un texto utilizando los criterios de análisis de veracidad {#cl-18496}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar un texto utilizando los criterios de análisis de veracidad» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Evaluar un texto utilizando los criterios de análisis de veracidad.
@@ -1281,7 +1281,7 @@ Respuesta: Juicio con decisión
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18447) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-08.md#cl-18449)
+[← Clase anterior](#cl-18495) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-08.md#cl-18497)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

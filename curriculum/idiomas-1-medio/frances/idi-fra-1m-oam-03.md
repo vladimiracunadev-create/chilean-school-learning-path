@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20636) · [Clase 2](#cl-20637) · [Clase 3](#cl-20638) · [Clase 4](#cl-20639) · [Clase 5](#cl-20640) · [Clase 6](#cl-20641) · [Clase 7](#cl-20642) · [Clase 8](#cl-20643)
+**Clases de este OA:** [Clase 1](#cl-21020) · [Clase 2](#cl-21021) · [Clase 3](#cl-21022) · [Clase 4](#cl-21023) · [Clase 5](#cl-21024) · [Clase 6](#cl-21025) · [Clase 7](#cl-21026) · [Clase 8](#cl-21027)
 
-### Clase 1 de 8: La abuela cuenta su barrio {#cl-20636}
+### Clase 1 de 8: La abuela cuenta su barrio {#cl-21020}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: separar lo que había antes de lo que hay ahora en un testimonio. Pertenece al módulo «Recuerdos: antes y ahora» de la unidad «Hier et aujourd’hui», donde se aprende a relatar historias cortas y recuerdos y comparar hechos pasados con presentes.
@@ -291,9 +291,9 @@ Respuesta: Existía antes y existe ahora.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-1m-oam-02.md#cl-20635) · [Clase siguiente →](#cl-20637)
+[← Última clase del OA anterior](idi-fra-1m-oam-02.md#cl-21019) · [Clase siguiente →](#cl-21021)
 
-### Clase 2 de 8: La maleta olvidada {#cl-20637}
+### Clase 2 de 8: La maleta olvidada {#cl-21021}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer una anécdota original y ordenar el fondo de la historia y los sucesos. Pertenece al módulo «Recuerdos: antes y ahora» de la unidad «Hier et aujourd’hui», donde se aprende a relatar historias cortas y recuerdos y comparar hechos pasados con presentes.
@@ -542,9 +542,9 @@ Respuesta: Primero partió el tren.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20636) · [Clase siguiente →](#cl-20638)
+[← Clase anterior](#cl-21020) · [Clase siguiente →](#cl-21022)
 
-### Clase 3 de 8: Cuando yo tenía seis años {#cl-20638}
+### Clase 3 de 8: Cuando yo tenía seis años {#cl-21022}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: contar un recuerdo breve de un personaje con imperfecto. Pertenece al módulo «Recuerdos: antes y ahora» de la unidad «Hier et aujourd’hui», donde se aprende a relatar historias cortas y recuerdos y comparar hechos pasados con presentes.
@@ -787,9 +787,9 @@ Respuesta: J’avais peur des chiens ; aujourd’hui, je les aime.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20637) · [Clase siguiente →](#cl-20639)
+[← Clase anterior](#cl-21021) · [Clase siguiente →](#cl-21023)
 
-### Clase 4 de 8: Imperfecto y passé composé en un relato {#cl-20639}
+### Clase 4 de 8: Imperfecto y passé composé en un relato {#cl-21023}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: elegir el tiempo adecuado y reescribir una historia corta. Pertenece al módulo «Recuerdos: antes y ahora» de la unidad «Hier et aujourd’hui», donde se aprende a relatar historias cortas y recuerdos y comparar hechos pasados con presentes.
@@ -1040,9 +1040,9 @@ Respuesta: Une dame est arrivée.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20638) · [Clase siguiente →](#cl-20640)
+[← Clase anterior](#cl-21022) · [Clase siguiente →](#cl-21024)
 
-### Clase 5 de 8: Un susto en el campamento {#cl-20640}
+### Clase 5 de 8: Un susto en el campamento {#cl-21024}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: responder dónde, cuándo y cómo ocurrió cada hecho del relato. Pertenece al módulo «Recuerdos: antes y ahora» de la unidad «Hier et aujourd’hui», donde se aprende a relatar historias cortas y recuerdos y comparar hechos pasados con presentes.
@@ -1287,9 +1287,9 @@ Respuesta: Es el último momento del relato.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20639) · [Clase siguiente →](#cl-20641)
+[← Clase anterior](#cl-21023) · [Clase siguiente →](#cl-21025)
 
-### Clase 6 de 8: Dos fotos de una misma plaza {#cl-20641}
+### Clase 6 de 8: Dos fotos de una misma plaza {#cl-21025}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer descripciones de dos épocas y completar un cuadro comparativo. Pertenece al módulo «Recuerdos: antes y ahora» de la unidad «Hier et aujourd’hui», donde se aprende a relatar historias cortas y recuerdos y comparar hechos pasados con presentes.
@@ -1536,9 +1536,9 @@ Respuesta: El martes, en ambas épocas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20640) · [Clase siguiente →](#cl-20642)
+[← Clase anterior](#cl-21024) · [Clase siguiente →](#cl-21026)
 
-### Clase 7 de 8: Historia encadenada en pasado {#cl-20642}
+### Clase 7 de 8: Historia encadenada en pasado {#cl-21026}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: construir entre varios un relato usando un jour y tout à coup. Pertenece al módulo «Recuerdos: antes y ahora» de la unidad «Hier et aujourd’hui», donde se aprende a relatar historias cortas y recuerdos y comparar hechos pasados con presentes.
@@ -1777,9 +1777,9 @@ Respuesta: Tout à coup, la lumière s’est éteinte.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20641) · [Clase siguiente →](#cl-20643)
+[← Clase anterior](#cl-21025) · [Clase siguiente →](#cl-21027)
 
-### Clase 8 de 8: Mi colegio de antes y de hoy {#cl-20643}
+### Clase 8 de 8: Mi colegio de antes y de hoy {#cl-21027}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir un texto que compare costumbres pasadas y presentes de un personaje. Pertenece al módulo «Recuerdos: antes y ahora» de la unidad «Hier et aujourd’hui», donde se aprende a relatar historias cortas y recuerdos y comparar hechos pasados con presentes.
@@ -2026,7 +2026,7 @@ Respuesta: Un jour, une surveillante m’a proposé d’aider.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20642) · [Primera clase del OA siguiente →](idi-fra-1m-oam-04.md#cl-20644)
+[← Clase anterior](#cl-21026) · [Primera clase del OA siguiente →](idi-fra-1m-oam-04.md#cl-21028)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

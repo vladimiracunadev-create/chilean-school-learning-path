@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20024) · [Clase 2](#cl-20025) · [Clase 3](#cl-20026) · [Clase 4](#cl-20027) · [Clase 5](#cl-20028) · [Clase 6](#cl-20029)
+**Clases de este OA:** [Clase 1](#cl-20408) · [Clase 2](#cl-20409) · [Clase 3](#cl-20410) · [Clase 4](#cl-20411) · [Clase 5](#cl-20412) · [Clase 6](#cl-20413)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano {#cl-20024}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano {#cl-20408}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano.
@@ -247,9 +247,9 @@ Respuesta: Si empuja más fuerte, el carro ganará rapidez antes, porque la fuer
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-cnat-nb3-oad-12.md#cl-20023) · [Clase siguiente →](#cl-20025)
+[← Última clase del OA anterior](epja-cnat-nb3-oad-12.md#cl-20407) · [Clase siguiente →](#cl-20409)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano {#cl-20025}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano {#cl-20409}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano.
@@ -453,9 +453,9 @@ Respuesta: Vertical, apuntando hacia arriba
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20024) · [Clase siguiente →](#cl-20026)
+[← Clase anterior](#cl-20408) · [Clase siguiente →](#cl-20410)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano {#cl-20026}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano {#cl-20410}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano.
@@ -658,9 +658,9 @@ Respuesta: 40 N a la derecha
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20025) · [Clase siguiente →](#cl-20027)
+[← Clase anterior](#cl-20409) · [Clase siguiente →](#cl-20411)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano {#cl-20027}
+### Clase 4 de 6: Practicar juntos con apoyo: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano {#cl-20411}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano.
@@ -863,9 +863,9 @@ Respuesta: Entre 40 N y 70 N, aproximadamente
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20026) · [Clase siguiente →](#cl-20028)
+[← Clase anterior](#cl-20410) · [Clase siguiente →](#cl-20412)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano {#cl-20028}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano {#cl-20412}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano.
@@ -1068,9 +1068,9 @@ Respuesta: 6 m más
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20027) · [Clase siguiente →](#cl-20029)
+[← Clase anterior](#cl-20411) · [Clase siguiente →](#cl-20413)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano {#cl-20029}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano {#cl-20413}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Formular predicciones sobre el comportamiento de objetos y fenómenos del entorno cotidiano.
@@ -1273,7 +1273,7 @@ Respuesta: La piedra caerá, porque su peso queda sin compensar
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20028) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-14.md#cl-20030)
+[← Clase anterior](#cl-20412) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-14.md#cl-20414)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

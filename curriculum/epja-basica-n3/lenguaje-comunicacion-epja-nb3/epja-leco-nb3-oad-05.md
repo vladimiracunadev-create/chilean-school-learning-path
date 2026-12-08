@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20072) · [Clase 2](#cl-20073) · [Clase 3](#cl-20074) · [Clase 4](#cl-20075) · [Clase 5](#cl-20076) · [Clase 6](#cl-20077)
+**Clases de este OA:** [Clase 1](#cl-20456) · [Clase 2](#cl-20457) · [Clase 3](#cl-20458) · [Clase 4](#cl-20459) · [Clase 5](#cl-20460) · [Clase 6](#cl-20461)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Distinguir hechos y opiniones en textos no literarios {#cl-20072}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Distinguir hechos y opiniones en textos no literarios {#cl-20456}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «distinguir hechos y opiniones en textos no literarios» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Distinguir hechos y opiniones en textos no literarios.
@@ -192,7 +192,7 @@ Respuesta: Es una opinión.
 - **C2.** C) Preguntando a vecinos o mirando el permiso. Testigos y documentos permiten verificar el lugar de la feria.
 - **C3.** A) «carísimas» valora el precio sin dar la cifra. Sin precios, «carísimas» solo muestra cómo le pareció a quien escribe.
 - **A1.** C) El kilo de manzanas costaba 1.500 pesos. Un precio concreto se puede revisar en el cartel del puesto.
-- **A2.** 7puestos. Al total de 18 se le restan los 11 de verduras y frutas. Cálculo: 18 − 11 = 7.
+- **A2.** 7 puestos. Al total de 18 se le restan los 11 de verduras y frutas. Cálculo: 18 − 11 = 7.
 - **A3.** Había 18 puestos.. Esa es la única oración que entrega la cantidad de puestos.
 - **Z1.** A) es sobre un hecho que habría que verificar. La hora se puede comprobar, aunque una de las dos versiones esté equivocada.
 - **Z2.** B) Para saber qué datos se pueden confirmar. Así se distingue la información verificable del juicio personal.
@@ -248,9 +248,9 @@ Respuesta: Es una opinión.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leco-nb3-oad-04.md#cl-20071) · [Clase siguiente →](#cl-20073)
+[← Última clase del OA anterior](epja-leco-nb3-oad-04.md#cl-20455) · [Clase siguiente →](#cl-20457)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Distinguir hechos y opiniones en textos no literarios {#cl-20073}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Distinguir hechos y opiniones en textos no literarios {#cl-20457}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «distinguir hechos y opiniones en textos no literarios» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Distinguir hechos y opiniones en textos no literarios.
@@ -397,7 +397,7 @@ Respuesta: «Mensual» informa y «tediosa» opina.
 - **C1.** B) demasiado. «Demasiado» indica que, para quien escribe, el tiempo no basta.
 - **C2.** C) Todos deberían inscribirse. El verbo «deberían» aconseja y no describe algo ocurrido.
 - **C3.** A) clasifica y se puede comprobar. Indica quién organiza el taller, lo que puede verificarse.
-- **A1.** 240minutos. Cuatro sesiones de 60 minutos suman 240 minutos. Cálculo: 4 × 60 = 240.
+- **A1.** 240 minutos. Cuatro sesiones de 60 minutos suman 240 minutos. Cálculo: 4 × 60 = 240.
 - **A2.** Pienso. «Pienso» avisa que lo que sigue es el punto de vista del hablante.
 - **A3.** B) La monitora respondió todas las preguntas anotadas. Las preguntas anotadas y respondidas se pueden revisar.
 - **Z1.** B) que dura 60 minutos. La duración se mide; considerarla corta depende de cada persona.
@@ -454,9 +454,9 @@ Respuesta: «Mensual» informa y «tediosa» opina.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20072) · [Clase siguiente →](#cl-20074)
+[← Clase anterior](#cl-20456) · [Clase siguiente →](#cl-20458)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Distinguir hechos y opiniones en textos no literarios {#cl-20074}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Distinguir hechos y opiniones en textos no literarios {#cl-20458}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «distinguir hechos y opiniones en textos no literarios» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Distinguir hechos y opiniones en textos no literarios.
@@ -604,7 +604,7 @@ Respuesta: El autor admira la idea, pero le objeta el costo.
 - **C1.** A) se opone a la anterior. Pasa del elogio a una objeción sobre el costo.
 - **C2.** A) una consecuencia. Del alto costo se desprende que le parece un lujo.
 - **C3.** B) Futuro. La terminación indica una acción que aún no ocurre.
-- **A1.** 30pasajeros. Cinco vuelos con 6 pasajeros cada uno suman 30. Cálculo: 5 × 6 = 30.
+- **A1.** 30 pasajeros. Cinco vuelos con 6 pasajeros cada uno suman 30. Cálculo: 5 × 6 = 30.
 - **A2.** B) que la empresa anunció los viajes. El anuncio ya ocurrió; la fecha del vuelo es una promesa.
 - **A3.** me parece. «Me parece» señala que se trata del juicio del autor.
 - **Z1.** B) Le atrae la idea, pero cuestiona su costo. Combina «fascinante» con la objeción de «lujo innecesario».
@@ -661,9 +661,9 @@ Respuesta: El autor admira la idea, pero le objeta el costo.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20073) · [Clase siguiente →](#cl-20075)
+[← Clase anterior](#cl-20457) · [Clase siguiente →](#cl-20459)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Distinguir hechos y opiniones en textos no literarios {#cl-20075}
+### Clase 4 de 6: Practicar juntos con apoyo: Distinguir hechos y opiniones en textos no literarios {#cl-20459}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «distinguir hechos y opiniones en textos no literarios» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Distinguir hechos y opiniones en textos no literarios.
@@ -806,8 +806,8 @@ Respuesta: Decirlo es un hecho; «lento» es una opinión.
 
 - **R1.** B) 380. La lista de la nota asigna 380 a febrero.
 - **R2.** A) marzo. Marzo registra 510, la cifra mayor de las tres.
-- **R3.** 1.310atenciones. Se suman las cifras de los tres meses. Cálculo: 420 + 380 + 510 = 1.310.
-- **C1.** 130atenciones. La diferencia entre marzo y febrero es la resta. Cálculo: 510 − 380 = 130.
+- **R3.** 1.310 atenciones. Se suman las cifras de los tres meses. Cálculo: 420 + 380 + 510 = 1.310.
+- **C1.** 130 atenciones. La diferencia entre marzo y febrero es la resta. Cálculo: 510 − 380 = 130.
 - **C2.** A) la opinión de algunos vecinos. Es un juicio atribuido a vecinos y la tabla no mide calidad.
 - **C3.** C) La directora. La última oración atribuye esa información a la directora.
 - **A1.** A) Que la atención mejoró en calidad. Las cifras cuentan atenciones y no evalúan cómo fueron.
@@ -867,9 +867,9 @@ Respuesta: Decirlo es un hecho; «lento» es una opinión.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20074) · [Clase siguiente →](#cl-20076)
+[← Clase anterior](#cl-20458) · [Clase siguiente →](#cl-20460)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Distinguir hechos y opiniones en textos no literarios {#cl-20076}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Distinguir hechos y opiniones en textos no literarios {#cl-20460}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «distinguir hechos y opiniones en textos no literarios» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Distinguir hechos y opiniones en textos no literarios.
@@ -1016,7 +1016,7 @@ Respuesta: «¿Qué días viste que no se limpió?»
 - **C1.** A) con el comprobante de ingreso. Un documento con fecha deja registro verificable del reclamo.
 - **C2.** B) Si entendí, piden respuesta al reclamo del día 5. Repite la idea con otras palabras para confirmar que se comprendió.
 - **C3.** A) una valoración y un llamado a actuar. La urgencia es un juicio que invita a hacer algo.
-- **A1.** 14días. Se resta el día del reclamo al día actual. Cálculo: 19 − 5 = 14.
+- **A1.** 14 días. Se resta el día del reclamo al día actual. Cálculo: 19 − 5 = 14.
 - **A2.** Yo creo. Ese marcador presenta lo que sigue como pensamiento propio.
 - **A3.** C) ¿Qué número tiene el reclamo?. El número del reclamo es un dato que se puede revisar.
 - **Z1.** A) qué luminarias fallan, dónde y desde cuándo. Los hechos permiten identificar el problema y atenderlo.
@@ -1073,9 +1073,9 @@ Respuesta: «¿Qué días viste que no se limpió?»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20075) · [Clase siguiente →](#cl-20077)
+[← Clase anterior](#cl-20459) · [Clase siguiente →](#cl-20461)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Distinguir hechos y opiniones en textos no literarios {#cl-20077}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Distinguir hechos y opiniones en textos no literarios {#cl-20461}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «distinguir hechos y opiniones en textos no literarios» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Distinguir hechos y opiniones en textos no literarios.
@@ -1219,8 +1219,8 @@ Respuesta: Es una opinión que propone una acción.
 - **R1.** A) un hecho. La frecuencia se mide observando el paradero.
 - **R2.** C) Considero. «Considero» presenta el juicio de quien firma la carta.
 - **R3.** B) algo que ocurría antes. El imperfecto describe una situación habitual del pasado.
-- **C1.** 20minutos. La diferencia entre la frecuencia nueva y la anterior. Cálculo: 40 − 20 = 20.
-- **C2.** 3intervalos. En 120 minutos caben tres intervalos de 40. Cálculo: 120/40 = 3.
+- **C1.** 20 minutos. La diferencia entre la frecuencia nueva y la anterior. Cálculo: 40 − 20 = 20.
+- **C2.** 3 intervalos. En 120 minutos caben tres intervalos de 40. Cálculo: 120/40 = 3.
 - **C3.** C) Ahora hay que esperar el doble entre buses. El intervalo pasó de 20 a 40 minutos, lo que afecta la espera.
 - **A1.** B) una experiencia que el autor informa como ocurrida. Cuenta un suceso terminado, no propone ni valora.
 - **A2.** A) Convencer de volver a la frecuencia anterior. La carta termina pidiendo que se restituya la frecuencia.
@@ -1279,7 +1279,7 @@ Respuesta: Es una opinión que propone una acción.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20076) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-06.md#cl-20078)
+[← Clase anterior](#cl-20460) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-06.md#cl-20462)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

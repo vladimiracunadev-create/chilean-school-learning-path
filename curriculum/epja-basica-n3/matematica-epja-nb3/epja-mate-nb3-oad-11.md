@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20204) · [Clase 2](#cl-20205) · [Clase 3](#cl-20206) · [Clase 4](#cl-20207) · [Clase 5](#cl-20208) · [Clase 6](#cl-20209)
+**Clases de este OA:** [Clase 1](#cl-20588) · [Clase 2](#cl-20589) · [Clase 3](#cl-20590) · [Clase 4](#cl-20591) · [Clase 5](#cl-20592) · [Clase 6](#cl-20593)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases {#cl-20204}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases {#cl-20588}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar modelos matemáticos del área y volumen de primas rectos con diferentes bases» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases.
@@ -247,9 +247,9 @@ Respuesta: 64 dm³
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nb3-oad-10.md#cl-20203) · [Clase siguiente →](#cl-20205)
+[← Última clase del OA anterior](epja-mate-nb3-oad-10.md#cl-20587) · [Clase siguiente →](#cl-20589)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases {#cl-20205}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases {#cl-20589}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar modelos matemáticos del área y volumen de primas rectos con diferentes bases» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases.
@@ -453,9 +453,9 @@ Respuesta: Área total
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20204) · [Clase siguiente →](#cl-20206)
+[← Clase anterior](#cl-20588) · [Clase siguiente →](#cl-20590)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases {#cl-20206}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases {#cl-20590}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar modelos matemáticos del área y volumen de primas rectos con diferentes bases» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases.
@@ -658,9 +658,9 @@ Respuesta: 84 m³
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20205) · [Clase siguiente →](#cl-20207)
+[← Clase anterior](#cl-20589) · [Clase siguiente →](#cl-20591)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases {#cl-20207}
+### Clase 4 de 6: Practicar juntos con apoyo: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases {#cl-20591}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar modelos matemáticos del área y volumen de primas rectos con diferentes bases» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases.
@@ -864,9 +864,9 @@ Respuesta: 25,12 dm²
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20206) · [Clase siguiente →](#cl-20208)
+[← Clase anterior](#cl-20590) · [Clase siguiente →](#cl-20592)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases {#cl-20208}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases {#cl-20592}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar modelos matemáticos del área y volumen de primas rectos con diferentes bases» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases.
@@ -1069,9 +1069,9 @@ Respuesta: 4 cajas en ese lado
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20207) · [Clase siguiente →](#cl-20209)
+[← Clase anterior](#cl-20591) · [Clase siguiente →](#cl-20593)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases {#cl-20209}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases {#cl-20593}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar modelos matemáticos del área y volumen de primas rectos con diferentes bases» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Usar modelos matemáticos del área y volumen de primas rectos con diferentes bases.
@@ -1274,7 +1274,7 @@ Respuesta: El primero tiene 20 cm³ más
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20208) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-12.md#cl-20210)
+[← Clase anterior](#cl-20592) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-12.md#cl-20594)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

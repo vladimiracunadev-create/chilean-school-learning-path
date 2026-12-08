@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20868) · [Clase 2](#cl-20869) · [Clase 3](#cl-20870) · [Clase 4](#cl-20871) · [Clase 5](#cl-20872) · [Clase 6](#cl-20873) · [Clase 7](#cl-20874) · [Clase 8](#cl-20875)
+**Clases de este OA:** [Clase 1](#cl-21252) · [Clase 2](#cl-21253) · [Clase 3](#cl-21254) · [Clase 4](#cl-21255) · [Clase 5](#cl-21256) · [Clase 6](#cl-21257) · [Clase 7](#cl-21258) · [Clase 8](#cl-21259)
 
-### Clase 1 de 8: Anuncio de un intercambio lingüístico {#cl-20868}
+### Clase 1 de 8: Anuncio de un intercambio lingüístico {#cl-21252}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: extraer lo que se ofrece y detectar los datos que faltan. Pertenece al módulo «Pedir y dar informes por carta formal» de la unidad «Écrire et réagir», donde se aprende a redactar una carta formal para pedir o entregar informaciones precisas.
@@ -291,9 +291,9 @@ Respuesta: L’annonce ne précise pas l’adresse de l’association.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-3m-oam-01.md#cl-20867) · [Clase siguiente →](#cl-20869)
+[← Última clase del OA anterior](idi-fra-3m-oam-01.md#cl-21251) · [Clase siguiente →](#cl-21253)
 
-### Clase 2 de 8: Solicitud de informes a un albergue juvenil {#cl-20869}
+### Clase 2 de 8: Solicitud de informes a un albergue juvenil {#cl-21253}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconocer la disposición y el orden de las partes de una carta. Pertenece al módulo «Pedir y dar informes por carta formal» de la unidad «Écrire et réagir», donde se aprende a redactar una carta formal para pedir o entregar informaciones precisas.
@@ -540,9 +540,9 @@ Respuesta: Siete: cupos, precio, tarifa de grupo, condiciones, sala, cena vegeta
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20868) · [Clase siguiente →](#cl-20870)
+[← Clase anterior](#cl-21252) · [Clase siguiente →](#cl-21254)
 
-### Clase 3 de 8: Consulta en la ventanilla de una escuela de cocina {#cl-20870}
+### Clase 3 de 8: Consulta en la ventanilla de una escuela de cocina {#cl-21254}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: anotar requisitos, plazos y costos que se informan. Pertenece al módulo «Pedir y dar informes por carta formal» de la unidad «Écrire et réagir», donde se aprende a redactar una carta formal para pedir o entregar informaciones precisas.
@@ -787,9 +787,9 @@ Respuesta: 340 euros, sin contar los zapatos.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20869) · [Clase siguiente →](#cl-20871)
+[← Clase anterior](#cl-21253) · [Clase siguiente →](#cl-21255)
 
-### Clase 4 de 8: Preguntas corteses sobre una práctica {#cl-20871}
+### Clase 4 de 8: Preguntas corteses sobre una práctica {#cl-21255}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: convertir preguntas directas en peticiones con condicional e interrogación indirecta. Pertenece al módulo «Pedir y dar informes por carta formal» de la unidad «Écrire et réagir», donde se aprende a redactar una carta formal para pedir o entregar informaciones precisas.
@@ -1022,9 +1022,9 @@ Respuesta: Je me demande ce que je ferai (futuro, porque la práctica aún no em
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20870) · [Clase siguiente →](#cl-20872)
+[← Clase anterior](#cl-21254) · [Clase siguiente →](#cl-21256)
 
-### Clase 5 de 8: Respuesta de una secretaría universitaria {#cl-20872}
+### Clase 5 de 8: Respuesta de una secretaría universitaria {#cl-21256}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comprobar qué preguntas se contestan y cuáles quedan pendientes. Pertenece al módulo «Pedir y dar informes por carta formal» de la unidad «Écrire et réagir», donde se aprende a redactar una carta formal para pedir o entregar informaciones precisas.
@@ -1269,9 +1269,9 @@ Respuesta: Nada: sans réponse.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20871) · [Clase siguiente →](#cl-20873)
+[← Clase anterior](#cl-21255) · [Clase siguiente →](#cl-21257)
 
-### Clase 6 de 8: Llamada para precisar un dato {#cl-20873}
+### Clase 6 de 8: Llamada para precisar un dato {#cl-21257}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: pedir por teléfono una aclaración y confirmar lo entendido. Pertenece al módulo «Pedir y dar informes por carta formal» de la unidad «Écrire et réagir», donde se aprende a redactar una carta formal para pedir o entregar informaciones precisas.
@@ -1520,9 +1520,9 @@ Respuesta: Si j’ai bien compris, à 8 h 45, avec des bouchons, c’est ça ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20872) · [Clase siguiente →](#cl-20874)
+[← Clase anterior](#cl-21256) · [Clase siguiente →](#cl-21258)
 
-### Clase 7 de 8: Correo informal frente a correo formal {#cl-20874}
+### Clase 7 de 8: Correo informal frente a correo formal {#cl-21258}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: distinguir registros y clasificar saludos, pedidos y despedidas. Pertenece al módulo «Pedir y dar informes por carta formal» de la unidad «Écrire et réagir», donde se aprende a redactar una carta formal para pedir o entregar informaciones precisas.
@@ -1765,9 +1765,9 @@ Respuesta: No, es familiar.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20873) · [Clase siguiente →](#cl-20875)
+[← Clase anterior](#cl-21257) · [Clase siguiente →](#cl-21259)
 
-### Clase 8 de 8: Carta de petición de informes sobre un curso {#cl-20875}
+### Clase 8 de 8: Carta de petición de informes sobre un curso {#cl-21259}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar unas 100 palabras con preguntas precisas y variadas. Pertenece al módulo «Pedir y dar informes por carta formal» de la unidad «Écrire et réagir», donde se aprende a redactar una carta formal para pedir o entregar informaciones precisas.
@@ -2010,7 +2010,7 @@ Respuesta: J’ai seize ans et je débute en cinéma.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20874) · [Primera clase del OA siguiente →](idi-fra-3m-oam-03.md#cl-20876)
+[← Clase anterior](#cl-21258) · [Primera clase del OA siguiente →](idi-fra-3m-oam-03.md#cl-21260)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

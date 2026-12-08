@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18449) · [Clase 2](#cl-18450) · [Clase 3](#cl-18451) · [Clase 4](#cl-18452) · [Clase 5](#cl-18453) · [Clase 6](#cl-18454)
+**Clases de este OA:** [Clase 1](#cl-18497) · [Clase 2](#cl-18498) · [Clase 3](#cl-18499) · [Clase 4](#cl-18500) · [Clase 5](#cl-18501) · [Clase 6](#cl-18502)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada {#cl-18449}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada {#cl-18497}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «escribir un texto no literario para comunicar su postura de forma coherente y cohesionada» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada.
@@ -248,9 +248,9 @@ Respuesta: Es un argumento con dato
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leli-nm1-oad-07.md#cl-18448) · [Clase siguiente →](#cl-18450)
+[← Última clase del OA anterior](epja-leli-nm1-oad-07.md#cl-18496) · [Clase siguiente →](#cl-18498)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada {#cl-18450}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada {#cl-18498}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «escribir un texto no literario para comunicar su postura de forma coherente y cohesionada» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada.
@@ -454,9 +454,9 @@ Respuesta: Se responde con respeto y una propuesta
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18449) · [Clase siguiente →](#cl-18451)
+[← Clase anterior](#cl-18497) · [Clase siguiente →](#cl-18499)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada {#cl-18451}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada {#cl-18499}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «escribir un texto no literario para comunicar su postura de forma coherente y cohesionada» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada.
@@ -660,9 +660,9 @@ Respuesta: «La plaza es bonita y, además, está limpia»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18450) · [Clase siguiente →](#cl-18452)
+[← Clase anterior](#cl-18498) · [Clase siguiente →](#cl-18500)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada {#cl-18452}
+### Clase 4 de 6: Practicar juntos con apoyo: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada {#cl-18500}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «escribir un texto no literario para comunicar su postura de forma coherente y cohesionada» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada.
@@ -867,9 +867,9 @@ Respuesta: «El paradero no tiene techo. Además, lo usan personas mayores»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18451) · [Clase siguiente →](#cl-18453)
+[← Clase anterior](#cl-18499) · [Clase siguiente →](#cl-18501)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada {#cl-18453}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada {#cl-18501}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «escribir un texto no literario para comunicar su postura de forma coherente y cohesionada» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada.
@@ -1073,9 +1073,9 @@ Respuesta: Se reemplaza una causa no comprobada por una petición de revisión
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18452) · [Clase siguiente →](#cl-18454)
+[← Clase anterior](#cl-18500) · [Clase siguiente →](#cl-18502)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada {#cl-18454}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada {#cl-18502}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «escribir un texto no literario para comunicar su postura de forma coherente y cohesionada» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Escribir un texto no literario para comunicar su postura de forma coherente y cohesionada.
@@ -1279,7 +1279,7 @@ Respuesta: «La calle está en mal estado porque tiene hoyos»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18453) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-09.md#cl-18455)
+[← Clase anterior](#cl-18501) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-09.md#cl-18503)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

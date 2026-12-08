@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19007) · [Clase 2](#cl-19008) · [Clase 3](#cl-19009) · [Clase 4](#cl-19010) · [Clase 5](#cl-19011) · [Clase 6](#cl-19012)
+**Clases de este OA:** [Clase 1](#cl-19391) · [Clase 2](#cl-19392) · [Clase 3](#cl-19393) · [Clase 4](#cl-19394) · [Clase 5](#cl-19395) · [Clase 6](#cl-19396)
 
-### Clase 1 de 6: Gestos de cariño que hacen bien {#cl-19007}
+### Clase 1 de 6: Gestos de cariño que hacen bien {#cl-19391}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el cariño y el cuidado de Dios en relatos de Jesús» mediante la etapa de experiencia y preguntas de partida: un abrazo con permiso, escuchar, preparar comida o curar una herida son gestos de cuidado.
@@ -257,9 +257,9 @@ Respuesta: Pedir permiso antes
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-1b-oar-02.md#cl-19006) · [Clase siguiente →](#cl-19008)
+[← Última clase del OA anterior](rel-cat-1b-oar-02.md#cl-19390) · [Clase siguiente →](#cl-19392)
 
-### Clase 2 de 6: El relato: Jesús recibe a los niños {#cl-19008}
+### Clase 2 de 6: El relato: Jesús recibe a los niños {#cl-19392}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el cariño y el cuidado de Dios en relatos de Jesús» mediante la etapa de lo que dice la fuente: según el programa católico, en Jesús se ve el cariño de Dios; Marcos cuenta que Jesús pidió que dejaran acercarse a los niños.
@@ -471,9 +471,9 @@ Respuesta: Marcos cuenta que llevaban niños a Jesús
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19007) · [Clase siguiente →](#cl-19009)
+[← Clase anterior](#cl-19391) · [Clase siguiente →](#cl-19393)
 
-### Clase 3 de 6: La parábola de la oveja perdida {#cl-19009}
+### Clase 3 de 6: La parábola de la oveja perdida {#cl-19393}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el cariño y el cuidado de Dios en relatos de Jesús» mediante la etapa de comprensión y vocabulario: una parábola es un relato que enseña con un ejemplo; Lucas cuenta que un pastor busca una oveja perdida y se alegra al hallarla.
@@ -686,9 +686,9 @@ Respuesta: Sale a buscarla
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19008) · [Clase siguiente →](#cl-19010)
+[← Clase anterior](#cl-19392) · [Clase siguiente →](#cl-19394)
 
-### Clase 4 de 6: Confiar: las aves y los lirios {#cl-19010}
+### Clase 4 de 6: Confiar: las aves y los lirios {#cl-19394}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el cariño y el cuidado de Dios en relatos de Jesús» mediante la etapa de ejemplo aplicado a la vida: en el evangelio, Jesús habla de las aves y las flores para enseñar que, según esta fe, Dios cuida de las personas.
@@ -906,9 +906,9 @@ Respuesta: Sí, confiar y ensayar van juntos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19009) · [Clase siguiente →](#cl-19011)
+[← Clase anterior](#cl-19393) · [Clase siguiente →](#cl-19395)
 
-### Clase 5 de 6: Cada persona imagina y expresa de forma distinta {#cl-19011}
+### Clase 5 de 6: Cada persona imagina y expresa de forma distinta {#cl-19395}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el cariño y el cuidado de Dios en relatos de Jesús» mediante la etapa de diálogo y reflexión: quienes creen imaginan a Dios como Padre cariñoso y creador; otras personas pueden pensar distinto y todas hablan del cariño con respeto.
@@ -1117,9 +1117,9 @@ Respuesta: Con una frase amable
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19010) · [Clase siguiente →](#cl-19012)
+[← Clase anterior](#cl-19394) · [Clase siguiente →](#cl-19396)
 
-### Clase 6 de 6: Repasamos el cariño y el cuidado {#cl-19012}
+### Clase 6 de 6: Repasamos el cariño y el cuidado {#cl-19396}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el cariño y el cuidado de Dios en relatos de Jesús» mediante la etapa de cierre y autoevaluación: repasar los gestos de cuidado, el relato de los niños, la oveja perdida y la enseñanza de las aves.
@@ -1343,7 +1343,7 @@ Respuesta: Abrazo con permiso
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19011)
+[← Clase anterior](#cl-19395)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

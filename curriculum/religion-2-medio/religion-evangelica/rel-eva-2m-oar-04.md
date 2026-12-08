@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19740) · [Clase 2](#cl-19741) · [Clase 3](#cl-19742) · [Clase 4](#cl-19743) · [Clase 5](#cl-19744) · [Clase 6](#cl-19745)
+**Clases de este OA:** [Clase 1](#cl-20124) · [Clase 2](#cl-20125) · [Clase 3](#cl-20126) · [Clase 4](#cl-20127) · [Clase 5](#cl-20128) · [Clase 6](#cl-20129)
 
-### Clase 1 de 6: Satanás, padre de la mentira, y Dios como verdad {#cl-19740}
+### Clase 1 de 6: Satanás, padre de la mentira, y Dios como verdad {#cl-20124}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Satanás, padre de la mentira, y Dios como verdad» (unidad 4, objetivo 1): según el programa evangélico, la tradición presenta a la mentira como una fuerza opuesta a Dios, que se describe como la verdad; los textos piden no engañarse entre personas y asocian la verdad con la persona de Jesús.
@@ -278,9 +278,9 @@ Respuesta: Que no se debe usar ese texto para acusar a ningún grupo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-2m-oar-03.md#cl-19739) · [Clase siguiente →](#cl-19741)
+[← Última clase del OA anterior](rel-eva-2m-oar-03.md#cl-20123) · [Clase siguiente →](#cl-20125)
 
-### Clase 2 de 6: La verdad frente a rumores, exageraciones y manipulación {#cl-19741}
+### Clase 2 de 6: La verdad frente a rumores, exageraciones y manipulación {#cl-20125}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La verdad frente a rumores, exageraciones y manipulación» (unidad 4, objetivo 2): según el programa, la Biblia valora el habla veraz y rechaza el engaño; la clase distingue cinco cosas: verdad, rumor, exageración, verdad a medias y mentira, para analizar lo que se oye y se lee.
@@ -509,9 +509,9 @@ Respuesta: ¿Quién lo dijo?, ¿cómo lo sabe?, ¿otra fuente lo confirma?
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19740) · [Clase siguiente →](#cl-19742)
+[← Clase anterior](#cl-20124) · [Clase siguiente →](#cl-20126)
 
-### Clase 3 de 6: Medios de comunicación e intereses de poder {#cl-19742}
+### Clase 3 de 6: Medios de comunicación e intereses de poder {#cl-20126}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Medios de comunicación e intereses de poder» (unidad 4, objetivo 3): la tradición enseña a examinar todo y quedarse con lo bueno; el programa pide investigar quién informa, con qué fuentes y con qué interés (político, económico o ideológico) antes de aceptar una información.
@@ -738,9 +738,9 @@ Respuesta: Revisar los datos completos y otras fuentes
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19741) · [Clase siguiente →](#cl-19743)
+[← Clase anterior](#cl-20125) · [Clase siguiente →](#cl-20127)
 
-### Clase 4 de 6: Pautas para distinguir lo verdadero de lo falso {#cl-19743}
+### Clase 4 de 6: Pautas para distinguir lo verdadero de lo falso {#cl-20127}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Pautas para distinguir lo verdadero de lo falso» (unidad 4, objetivo 4): según el programa, el discernimiento examina lo que se oye con criterios; la clase propone una pauta de verificación (quién, qué evidencia, qué fecha, qué otras fuentes) y una tercera categoría: lo que no se puede afirmar ni negar por falta de datos.
@@ -966,9 +966,9 @@ Respuesta: ¿Qué emoción intenta provocar?
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19742) · [Clase siguiente →](#cl-19744)
+[← Clase anterior](#cl-20126) · [Clase siguiente →](#cl-20128)
 
-### Clase 5 de 6: Verdad y prudencia en las redes sociales {#cl-19744}
+### Clase 5 de 6: Verdad y prudencia en las redes sociales {#cl-20128}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Verdad y prudencia en las redes sociales» (unidad 4, objetivo 5): la tradición enseña a decir la verdad con respeto y a cuidar las palabras; en las redes sociales eso se traduce, según el programa, en comprobar antes de compartir, no difamar y pensar el efecto de lo que se publica.
@@ -1186,9 +1186,9 @@ Respuesta: Difamación
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19743) · [Clase siguiente →](#cl-19745)
+[← Clase anterior](#cl-20127) · [Clase siguiente →](#cl-20129)
 
-### Clase 6 de 6: Los medios cristianos: luz que comunica con verdad {#cl-19745}
+### Clase 6 de 6: Los medios cristianos: luz que comunica con verdad {#cl-20129}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los medios cristianos: luz que comunica con verdad» (unidad 4, objetivo 6): según el programa, un medio que se presenta como cristiano debe comunicar solo lo comprobado, sin rumores ni verdades a medias; los textos usan la imagen de la luz para hablar de transparencia y buenas obras visibles.
@@ -1410,7 +1410,7 @@ Respuesta: Corregir públicamente y avisar del cambio
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19744) · [Primera clase del OA siguiente →](rel-eva-2m-oar-05.md#cl-19746)
+[← Clase anterior](#cl-20128) · [Primera clase del OA siguiente →](rel-eva-2m-oar-05.md#cl-20130)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

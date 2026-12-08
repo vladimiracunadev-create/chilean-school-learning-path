@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18323) · [Clase 2](#cl-18324) · [Clase 3](#cl-18325) · [Clase 4](#cl-18326) · [Clase 5](#cl-18327) · [Clase 6](#cl-18328)
+**Clases de este OA:** [Clase 1](#cl-18371) · [Clase 2](#cl-18372) · [Clase 3](#cl-18373) · [Clase 4](#cl-18374) · [Clase 5](#cl-18375) · [Clase 6](#cl-18376)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Caracterizar el desarrollo político {#cl-18323}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Caracterizar el desarrollo político {#cl-18371}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «caracterizar el desarrollo político» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Caracterizar el desarrollo político.
@@ -249,9 +249,9 @@ Respuesta: 131 años
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-hgcs-nm1-oad-02.md#cl-18322) · [Clase siguiente →](#cl-18324)
+[← Última clase del OA anterior](epja-hgcs-nm1-oad-02.md#cl-18370) · [Clase siguiente →](#cl-18372)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Caracterizar el desarrollo político {#cl-18324}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Caracterizar el desarrollo político {#cl-18372}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «caracterizar el desarrollo político» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Caracterizar el desarrollo político.
@@ -456,9 +456,9 @@ Respuesta: Se mantuvo la república con Constitución y presidente
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18323) · [Clase siguiente →](#cl-18325)
+[← Clase anterior](#cl-18371) · [Clase siguiente →](#cl-18373)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Caracterizar el desarrollo político {#cl-18325}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Caracterizar el desarrollo político {#cl-18373}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «caracterizar el desarrollo político» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Caracterizar el desarrollo político.
@@ -663,9 +663,9 @@ Respuesta: Económica y medioambiental
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18324) · [Clase siguiente →](#cl-18326)
+[← Clase anterior](#cl-18372) · [Clase siguiente →](#cl-18374)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Caracterizar el desarrollo político {#cl-18326}
+### Clase 4 de 6: Practicar juntos con apoyo: Caracterizar el desarrollo político {#cl-18374}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «caracterizar el desarrollo político» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Caracterizar el desarrollo político.
@@ -871,9 +871,9 @@ Respuesta: Una muestra la pérdida de tierras y la otra la oferta de esas tierra
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18325) · [Clase siguiente →](#cl-18327)
+[← Clase anterior](#cl-18373) · [Clase siguiente →](#cl-18375)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Caracterizar el desarrollo político {#cl-18327}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Caracterizar el desarrollo político {#cl-18375}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «caracterizar el desarrollo político» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Caracterizar el desarrollo político.
@@ -1078,9 +1078,9 @@ Respuesta: Beneficio: nueva actividad económica. Costo: contaminación de la qu
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18326) · [Clase siguiente →](#cl-18328)
+[← Clase anterior](#cl-18374) · [Clase siguiente →](#cl-18376)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Caracterizar el desarrollo político {#cl-18328}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Caracterizar el desarrollo político {#cl-18376}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «caracterizar el desarrollo político» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Caracterizar el desarrollo político.
@@ -1285,7 +1285,7 @@ Respuesta: Generaliza: no todos los grupos se beneficiaron
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18327) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-04.md#cl-18329)
+[← Clase anterior](#cl-18375) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-04.md#cl-18377)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

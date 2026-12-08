@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20036) · [Clase 2](#cl-20037) · [Clase 3](#cl-20038) · [Clase 4](#cl-20039) · [Clase 5](#cl-20040) · [Clase 6](#cl-20041)
+**Clases de este OA:** [Clase 1](#cl-20420) · [Clase 2](#cl-20421) · [Clase 3](#cl-20422) · [Clase 4](#cl-20423) · [Clase 5](#cl-20424) · [Clase 6](#cl-20425)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Formular predicciones sobre el futuro geológico del planeta Tierra {#cl-20036}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Formular predicciones sobre el futuro geológico del planeta Tierra {#cl-20420}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular predicciones sobre el futuro geológico del planeta tierra» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Formular predicciones sobre el futuro geológico del planeta Tierra.
@@ -247,9 +247,9 @@ Respuesta: No: es una impresión que los fósiles ponen en duda
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-cnat-nb3-oad-14.md#cl-20035) · [Clase siguiente →](#cl-20037)
+[← Última clase del OA anterior](epja-cnat-nb3-oad-14.md#cl-20419) · [Clase siguiente →](#cl-20421)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Formular predicciones sobre el futuro geológico del planeta Tierra {#cl-20037}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Formular predicciones sobre el futuro geológico del planeta Tierra {#cl-20421}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular predicciones sobre el futuro geológico del planeta tierra» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Formular predicciones sobre el futuro geológico del planeta Tierra.
@@ -453,9 +453,9 @@ Respuesta: La convección en el manto
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20036) · [Clase siguiente →](#cl-20038)
+[← Clase anterior](#cl-20420) · [Clase siguiente →](#cl-20422)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Formular predicciones sobre el futuro geológico del planeta Tierra {#cl-20038}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Formular predicciones sobre el futuro geológico del planeta Tierra {#cl-20422}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular predicciones sobre el futuro geológico del planeta tierra» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Formular predicciones sobre el futuro geológico del planeta Tierra.
@@ -659,9 +659,9 @@ Respuesta: Corteza nueva y un océano que se ensancha
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20037) · [Clase siguiente →](#cl-20039)
+[← Clase anterior](#cl-20421) · [Clase siguiente →](#cl-20423)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Formular predicciones sobre el futuro geológico del planeta Tierra {#cl-20039}
+### Clase 4 de 6: Practicar juntos con apoyo: Formular predicciones sobre el futuro geológico del planeta Tierra {#cl-20423}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular predicciones sobre el futuro geológico del planeta tierra» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Formular predicciones sobre el futuro geológico del planeta Tierra.
@@ -864,9 +864,9 @@ Respuesta: Si el ritmo se mantiene, en un millón de años se separarán cerca d
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20038) · [Clase siguiente →](#cl-20040)
+[← Clase anterior](#cl-20422) · [Clase siguiente →](#cl-20424)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Formular predicciones sobre el futuro geológico del planeta Tierra {#cl-20040}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Formular predicciones sobre el futuro geológico del planeta Tierra {#cl-20424}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular predicciones sobre el futuro geológico del planeta tierra» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Formular predicciones sobre el futuro geológico del planeta Tierra.
@@ -1069,9 +1069,9 @@ Respuesta: Habrá que mantener construcciones y planes preparados
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20039) · [Clase siguiente →](#cl-20041)
+[← Clase anterior](#cl-20423) · [Clase siguiente →](#cl-20425)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Formular predicciones sobre el futuro geológico del planeta Tierra {#cl-20041}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Formular predicciones sobre el futuro geológico del planeta Tierra {#cl-20425}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular predicciones sobre el futuro geológico del planeta tierra» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Formular predicciones sobre el futuro geológico del planeta Tierra.
@@ -1274,7 +1274,7 @@ Respuesta: Seguirán los sismos, porque Nazca continúa hundiéndose bajo la pla
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20040) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-16.md#cl-20042)
+[← Clase anterior](#cl-20424) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-16.md#cl-20426)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

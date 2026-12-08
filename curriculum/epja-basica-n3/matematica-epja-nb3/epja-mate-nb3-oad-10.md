@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20198) · [Clase 2](#cl-20199) · [Clase 3](#cl-20200) · [Clase 4](#cl-20201) · [Clase 5](#cl-20202) · [Clase 6](#cl-20203)
+**Clases de este OA:** [Clase 1](#cl-20582) · [Clase 2](#cl-20583) · [Clase 3](#cl-20584) · [Clase 4](#cl-20585) · [Clase 5](#cl-20586) · [Clase 6](#cl-20587)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Explicar soluciones y procedimientos de la solución de ecuaciones lineales {#cl-20198}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Explicar soluciones y procedimientos de la solución de ecuaciones lineales {#cl-20582}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar soluciones y procedimientos de la solución de ecuaciones lineales» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Explicar soluciones y procedimientos de la solución de ecuaciones lineales.
@@ -247,9 +247,9 @@ Respuesta: Es correcto
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nb3-oad-09.md#cl-20197) · [Clase siguiente →](#cl-20199)
+[← Última clase del OA anterior](epja-mate-nb3-oad-09.md#cl-20581) · [Clase siguiente →](#cl-20583)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Explicar soluciones y procedimientos de la solución de ecuaciones lineales {#cl-20199}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Explicar soluciones y procedimientos de la solución de ecuaciones lineales {#cl-20583}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar soluciones y procedimientos de la solución de ecuaciones lineales» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Explicar soluciones y procedimientos de la solución de ecuaciones lineales.
@@ -453,9 +453,9 @@ Respuesta: Sí, son equivalentes
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20198) · [Clase siguiente →](#cl-20200)
+[← Clase anterior](#cl-20582) · [Clase siguiente →](#cl-20584)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Explicar soluciones y procedimientos de la solución de ecuaciones lineales {#cl-20200}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Explicar soluciones y procedimientos de la solución de ecuaciones lineales {#cl-20584}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar soluciones y procedimientos de la solución de ecuaciones lineales» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Explicar soluciones y procedimientos de la solución de ecuaciones lineales.
@@ -658,9 +658,9 @@ Respuesta: x = 20
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20199) · [Clase siguiente →](#cl-20201)
+[← Clase anterior](#cl-20583) · [Clase siguiente →](#cl-20585)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Explicar soluciones y procedimientos de la solución de ecuaciones lineales {#cl-20201}
+### Clase 4 de 6: Practicar juntos con apoyo: Explicar soluciones y procedimientos de la solución de ecuaciones lineales {#cl-20585}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar soluciones y procedimientos de la solución de ecuaciones lineales» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Explicar soluciones y procedimientos de la solución de ecuaciones lineales.
@@ -863,9 +863,9 @@ Respuesta: Coinciden
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20200) · [Clase siguiente →](#cl-20202)
+[← Clase anterior](#cl-20584) · [Clase siguiente →](#cl-20586)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Explicar soluciones y procedimientos de la solución de ecuaciones lineales {#cl-20202}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Explicar soluciones y procedimientos de la solución de ecuaciones lineales {#cl-20586}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar soluciones y procedimientos de la solución de ecuaciones lineales» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Explicar soluciones y procedimientos de la solución de ecuaciones lineales.
@@ -1068,9 +1068,9 @@ Respuesta: x = 6
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20201) · [Clase siguiente →](#cl-20203)
+[← Clase anterior](#cl-20585) · [Clase siguiente →](#cl-20587)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Explicar soluciones y procedimientos de la solución de ecuaciones lineales {#cl-20203}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Explicar soluciones y procedimientos de la solución de ecuaciones lineales {#cl-20587}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar soluciones y procedimientos de la solución de ecuaciones lineales» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Explicar soluciones y procedimientos de la solución de ecuaciones lineales.
@@ -1273,7 +1273,7 @@ Respuesta: Correcto
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20202) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-11.md#cl-20204)
+[← Clase anterior](#cl-20586) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-11.md#cl-20588)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

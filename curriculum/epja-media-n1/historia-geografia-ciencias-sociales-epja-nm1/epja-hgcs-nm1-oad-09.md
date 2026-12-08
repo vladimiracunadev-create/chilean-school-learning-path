@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18359) · [Clase 2](#cl-18360) · [Clase 3](#cl-18361) · [Clase 4](#cl-18362) · [Clase 5](#cl-18363) · [Clase 6](#cl-18364)
+**Clases de este OA:** [Clase 1](#cl-18407) · [Clase 2](#cl-18408) · [Clase 3](#cl-18409) · [Clase 4](#cl-18410) · [Clase 5](#cl-18411) · [Clase 6](#cl-18412)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Comparar en fuentes primarias y secundarias {#cl-18359}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Comparar en fuentes primarias y secundarias {#cl-18407}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «comparar en fuentes primarias y secundarias» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Comparar en fuentes primarias y secundarias.
@@ -249,9 +249,9 @@ Respuesta: Sí: ambos dicen que el terreno nuevo era más pequeño
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-hgcs-nm1-oad-08.md#cl-18358) · [Clase siguiente →](#cl-18360)
+[← Última clase del OA anterior](epja-hgcs-nm1-oad-08.md#cl-18406) · [Clase siguiente →](#cl-18408)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Comparar en fuentes primarias y secundarias {#cl-18360}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Comparar en fuentes primarias y secundarias {#cl-18408}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «comparar en fuentes primarias y secundarias» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Comparar en fuentes primarias y secundarias.
@@ -456,9 +456,9 @@ Respuesta: Fuente primaria
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18359) · [Clase siguiente →](#cl-18361)
+[← Clase anterior](#cl-18407) · [Clase siguiente →](#cl-18409)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Comparar en fuentes primarias y secundarias {#cl-18361}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Comparar en fuentes primarias y secundarias {#cl-18409}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «comparar en fuentes primarias y secundarias» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Comparar en fuentes primarias y secundarias.
@@ -663,9 +663,9 @@ Respuesta: Una joven que quiere estudiar, es decir, una mujer protagonista
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18360) · [Clase siguiente →](#cl-18362)
+[← Clase anterior](#cl-18408) · [Clase siguiente →](#cl-18410)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Comparar en fuentes primarias y secundarias {#cl-18362}
+### Clase 4 de 6: Practicar juntos con apoyo: Comparar en fuentes primarias y secundarias {#cl-18410}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «comparar en fuentes primarias y secundarias» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Comparar en fuentes primarias y secundarias.
@@ -870,9 +870,9 @@ Respuesta: La A exige el derecho y la C muestra cómo se ejerció después
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18361) · [Clase siguiente →](#cl-18363)
+[← Clase anterior](#cl-18409) · [Clase siguiente →](#cl-18411)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Comparar en fuentes primarias y secundarias {#cl-18363}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Comparar en fuentes primarias y secundarias {#cl-18411}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «comparar en fuentes primarias y secundarias» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Comparar en fuentes primarias y secundarias.
@@ -1077,9 +1077,9 @@ Respuesta: A valora el progreso agrícola; B valora los usos del bosque para la 
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18362) · [Clase siguiente →](#cl-18364)
+[← Clase anterior](#cl-18410) · [Clase siguiente →](#cl-18412)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Comparar en fuentes primarias y secundarias {#cl-18364}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Comparar en fuentes primarias y secundarias {#cl-18412}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «comparar en fuentes primarias y secundarias» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Comparar en fuentes primarias y secundarias.
@@ -1284,7 +1284,7 @@ Respuesta: B muestra la experiencia de la pérdida y D explica sus causas genera
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18363) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-10.md#cl-18365)
+[← Clase anterior](#cl-18411) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-10.md#cl-18413)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

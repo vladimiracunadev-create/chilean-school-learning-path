@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20764) · [Clase 2](#cl-20765) · [Clase 3](#cl-20766) · [Clase 4](#cl-20767) · [Clase 5](#cl-20768) · [Clase 6](#cl-20769) · [Clase 7](#cl-20770) · [Clase 8](#cl-20771)
+**Clases de este OA:** [Clase 1](#cl-21148) · [Clase 2](#cl-21149) · [Clase 3](#cl-21150) · [Clase 4](#cl-21151) · [Clase 5](#cl-21152) · [Clase 6](#cl-21153) · [Clase 7](#cl-21154) · [Clase 8](#cl-21155)
 
-### Clase 1 de 8: Escucho una receta paso a paso {#cl-20764}
+### Clase 1 de 8: Escucho una receta paso a paso {#cl-21148}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: anotar cantidades y numerar las instrucciones. Pertenece al módulo «Dar instrucciones y prevenir» de la unidad «Conseiller et raconter», donde se aprende a dar órdenes e instrucciones y advertir de un riesgo.
@@ -297,9 +297,9 @@ Respuesta: No, está prohibido tocarla.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-2m-oam-03.md#cl-20763) · [Clase siguiente →](#cl-20765)
+[← Última clase del OA anterior](idi-fra-2m-oam-03.md#cl-21147) · [Clase siguiente →](#cl-21149)
 
-### Clase 2 de 8: Leo consejos para respetar el bosque {#cl-20765}
+### Clase 2 de 8: Leo consejos para respetar el bosque {#cl-21149}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: separar acciones recomendadas y acciones que se deben evitar. Pertenece al módulo «Dar instrucciones y prevenir» de la unidad «Conseiller et raconter», donde se aprende a dar órdenes e instrucciones y advertir de un riesgo.
@@ -562,9 +562,9 @@ Respuesta: Ne les prenez pas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20764) · [Clase siguiente →](#cl-20766)
+[← Clase anterior](#cl-21148) · [Clase siguiente →](#cl-21150)
 
-### Clase 3 de 8: Leo el reglamento de un juego de pistas {#cl-20766}
+### Clase 3 de 8: Leo el reglamento de un juego de pistas {#cl-21150}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: localizar qué está permitido, qué es obligatorio y qué está prohibido. Pertenece al módulo «Dar instrucciones y prevenir» de la unidad «Conseiller et raconter», donde se aprende a dar órdenes e instrucciones y advertir de un riesgo.
@@ -815,9 +815,9 @@ Respuesta: Il est interdit de chanter.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20765) · [Clase siguiente →](#cl-20767)
+[← Clase anterior](#cl-21149) · [Clase siguiente →](#cl-21151)
 
-### Clase 4 de 8: Escribo advertencias para un laboratorio escolar {#cl-20767}
+### Clase 4 de 8: Escribo advertencias para un laboratorio escolar {#cl-21151}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar instrucciones afirmativas y negativas con pronombres. Pertenece al módulo «Dar instrucciones y prevenir» de la unidad «Conseiller et raconter», donde se aprende a dar órdenes e instrucciones y advertir de un riesgo.
@@ -1064,9 +1064,9 @@ Respuesta: Lave-toi les mains.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20766) · [Clase siguiente →](#cl-20768)
+[← Clase anterior](#cl-21150) · [Clase siguiente →](#cl-21152)
 
-### Clase 5 de 8: Escucho alertas del tiempo antes de salir {#cl-20768}
+### Clase 5 de 8: Escucho alertas del tiempo antes de salir {#cl-21152}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar el peligro, el lugar y la precaución que se pide. Pertenece al módulo «Dar instrucciones y prevenir» de la unidad «Conseiller et raconter», donde se aprende a dar órdenes e instrucciones y advertir de un riesgo.
@@ -1313,9 +1313,9 @@ Respuesta: La columna del lugar.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20767) · [Clase siguiente →](#cl-20769)
+[← Clase anterior](#cl-21151) · [Clase siguiente →](#cl-21153)
 
-### Clase 6 de 8: Explico cómo preparar algo sencillo {#cl-20769}
+### Clase 6 de 8: Explico cómo preparar algo sencillo {#cl-21153}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: dar instrucciones orales ordenadas y comprobar que se entienden. Pertenece al módulo «Dar instrucciones y prevenir» de la unidad «Conseiller et raconter», donde se aprende a dar órdenes e instrucciones y advertir de un riesgo.
@@ -1562,9 +1562,9 @@ Respuesta: Tu as compris ? Je répète ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20768) · [Clase siguiente →](#cl-20770)
+[← Clase anterior](#cl-21152) · [Clase siguiente →](#cl-21154)
 
-### Clase 7 de 8: Prevengo a un visitante sobre mi barrio {#cl-20770}
+### Clase 7 de 8: Prevengo a un visitante sobre mi barrio {#cl-21154}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir una nota amable que advierta de dos o tres riesgos. Pertenece al módulo «Dar instrucciones y prevenir» de la unidad «Conseiller et raconter», donde se aprende a dar órdenes e instrucciones y advertir de un riesgo.
@@ -1805,9 +1805,9 @@ Respuesta: Un conseil : le soir, sors avec un ami.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20769) · [Clase siguiente →](#cl-20771)
+[← Clase anterior](#cl-21153) · [Clase siguiente →](#cl-21155)
 
-### Clase 8 de 8: Dirijo un simulacro de evacuación {#cl-20771}
+### Clase 8 de 8: Dirijo un simulacro de evacuación {#cl-21155}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: dar órdenes breves y claras y reaccionar a preguntas. Pertenece al módulo «Dar instrucciones y prevenir» de la unidad «Conseiller et raconter», donde se aprende a dar órdenes e instrucciones y advertir de un riesgo.
@@ -2054,7 +2054,7 @@ Respuesta: Oui, éteignez-la.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20770) · [Primera clase del OA siguiente →](idi-fra-2m-oam-05.md#cl-20772)
+[← Clase anterior](#cl-21154) · [Primera clase del OA siguiente →](idi-fra-2m-oam-05.md#cl-21156)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

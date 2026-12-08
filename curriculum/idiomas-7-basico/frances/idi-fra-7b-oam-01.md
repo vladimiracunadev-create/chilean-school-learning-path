@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20380) · [Clase 2](#cl-20381) · [Clase 3](#cl-20382) · [Clase 4](#cl-20383) · [Clase 5](#cl-20384) · [Clase 6](#cl-20385) · [Clase 7](#cl-20386) · [Clase 8](#cl-20387)
+**Clases de este OA:** [Clase 1](#cl-20764) · [Clase 2](#cl-20765) · [Clase 3](#cl-20766) · [Clase 4](#cl-20767) · [Clase 5](#cl-20768) · [Clase 6](#cl-20769) · [Clase 7](#cl-20770) · [Clase 8](#cl-20771)
 
-### Clase 1 de 8: Tu o vous según quién habla {#cl-20380}
+### Clase 1 de 8: Tu o vous según quién habla {#cl-20764}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer en diálogos breves si el trato es formal o informal. Pertenece al módulo «Saludar, disculparse y agradecer» de la unidad «Moi et les autres», donde se aprende a saludar, despedirse, disculparse y agradecer según la relación con la otra persona.
@@ -297,9 +297,9 @@ Respuesta: Sugiere que son amigos o compañeros.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[Clase siguiente →](#cl-20381)
+[Clase siguiente →](#cl-20765)
 
-### Clase 2 de 8: Notas de disculpa y de gracias {#cl-20381}
+### Clase 2 de 8: Notas de disculpa y de gracias {#cl-20765}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer mensajes cortos e identificar quién se disculpa, quién agradece y por qué. Pertenece al módulo «Saludar, disculparse y agradecer» de la unidad «Moi et les autres», donde se aprende a saludar, despedirse, disculparse y agradecer según la relación con la otra persona.
@@ -546,9 +546,9 @@ Respuesta: Agradece el libro sobre volcanes.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20380) · [Clase siguiente →](#cl-20382)
+[← Clase anterior](#cl-20764) · [Clase siguiente →](#cl-20766)
 
-### Clase 3 de 8: Disculparse en el pasillo {#cl-20382}
+### Clase 3 de 8: Disculparse en el pasillo {#cl-20766}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: pedir disculpas y responder con la fórmula adecuada. Pertenece al módulo «Saludar, disculparse y agradecer» de la unidad «Moi et les autres», donde se aprende a saludar, despedirse, disculparse y agradecer según la relación con la otra persona.
@@ -791,9 +791,9 @@ Respuesta: Ce n’est pas grave.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20381) · [Clase siguiente →](#cl-20383)
+[← Clase anterior](#cl-20765) · [Clase siguiente →](#cl-20767)
 
-### Clase 4 de 8: Escribo una nota de agradecimiento {#cl-20383}
+### Clase 4 de 8: Escribo una nota de agradecimiento {#cl-20767}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir una nota breve para agradecer a un personaje. Pertenece al módulo «Saludar, disculparse y agradecer» de la unidad «Moi et les autres», donde se aprende a saludar, despedirse, disculparse y agradecer según la relación con la otra persona.
@@ -1045,9 +1045,9 @@ Respuesta: Je vous remercie pour votre livre.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20382) · [Clase siguiente →](#cl-20384)
+[← Clase anterior](#cl-20766) · [Clase siguiente →](#cl-20768)
 
-### Clase 5 de 8: Un mensaje de despedida {#cl-20384}
+### Clase 5 de 8: Un mensaje de despedida {#cl-20768}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar en un mensaje de voz leído quién llama, cómo se despide y cuándo volverá. Pertenece al módulo «Saludar, disculparse y agradecer» de la unidad «Moi et les autres», donde se aprende a saludar, despedirse, disculparse y agradecer según la relación con la otra persona.
@@ -1292,9 +1292,9 @@ Respuesta: Regresa el lunes.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20383) · [Clase siguiente →](#cl-20385)
+[← Clase anterior](#cl-20767) · [Clase siguiente →](#cl-20769)
 
-### Clase 6 de 8: Reglas de cortesía de un club {#cl-20385}
+### Clase 6 de 8: Reglas de cortesía de un club {#cl-20769}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer un reglamento corto y relacionar cada situación con la fórmula esperada. Pertenece al módulo «Saludar, disculparse y agradecer» de la unidad «Moi et les autres», donde se aprende a saludar, despedirse, disculparse y agradecer según la relación con la otra persona.
@@ -1537,9 +1537,9 @@ Respuesta: Se dice «Bonjour».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20384) · [Clase siguiente →](#cl-20386)
+[← Clase anterior](#cl-20768) · [Clase siguiente →](#cl-20770)
 
-### Clase 7 de 8: Cambio de registro {#cl-20386}
+### Clase 7 de 8: Cambio de registro {#cl-20770}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: decir el mismo saludo y la misma petición a un amigo y a una persona adulta. Pertenece al módulo «Saludar, disculparse y agradecer» de la unidad «Moi et les autres», donde se aprende a saludar, despedirse, disculparse y agradecer según la relación con la otra persona.
@@ -1788,9 +1788,9 @@ Respuesta: Comment vas-tu ? (o Tu vas bien ?)
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20385) · [Clase siguiente →](#cl-20387)
+[← Clase anterior](#cl-20769) · [Clase siguiente →](#cl-20771)
 
-### Clase 8 de 8: Diálogo en la boulangerie {#cl-20387}
+### Clase 8 de 8: Diálogo en la boulangerie {#cl-20771}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar y reescribir un diálogo con saludo, petición, gracias y despedida. Pertenece al módulo «Saludar, disculparse y agradecer» de la unidad «Moi et les autres», donde se aprende a saludar, despedirse, disculparse y agradecer según la relación con la otra persona.
@@ -2031,7 +2031,7 @@ Respuesta: Merci, vous aussi.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20386) · [Primera clase del OA siguiente →](idi-fra-7b-oam-02.md#cl-20388)
+[← Clase anterior](#cl-20770) · [Primera clase del OA siguiente →](idi-fra-7b-oam-02.md#cl-20772)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

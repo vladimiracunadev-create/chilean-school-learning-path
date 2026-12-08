@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19369) · [Clase 2](#cl-19370) · [Clase 3](#cl-19371) · [Clase 4](#cl-19372) · [Clase 5](#cl-19373) · [Clase 6](#cl-19374)
+**Clases de este OA:** [Clase 1](#cl-19753) · [Clase 2](#cl-19754) · [Clase 3](#cl-19755) · [Clase 4](#cl-19756) · [Clase 5](#cl-19757) · [Clase 6](#cl-19758)
 
-### Clase 1 de 6: Mirar el cielo y hacerse cargo {#cl-19369}
+### Clase 1 de 6: Mirar el cielo y hacerse cargo {#cl-19753}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el compromiso con la casa común» mediante la etapa de experiencia y preguntas de partida: el salmo 8 expresa el asombro de quien mira el cielo, la luna y las estrellas, se pregunta qué es el ser humano y reconoce que Dios le confió las obras de sus manos; la tradición católica entiende ese encargo como responsabilidad.
@@ -268,9 +268,9 @@ Respuesta: Llevando su basura y avisando a un adulto sobre lo dañado
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-6b-oar-05.md#cl-19380) · [Clase siguiente →](#cl-19370)
+[← Última clase del OA anterior](rel-cat-6b-oar-05.md#cl-19764) · [Clase siguiente →](#cl-19754)
 
-### Clase 2 de 6: La tierra también descansa {#cl-19370}
+### Clase 2 de 6: La tierra también descansa {#cl-19754}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el compromiso con la casa común» mediante la etapa de lo que dice la fuente: el libro del Levítico recoge una norma dada al antiguo Israel: sembrar durante seis años y dejar descansar la tierra el séptimo, considerando que la tierra pertenece a Dios.
@@ -489,9 +489,9 @@ Respuesta: Se pasa de trabajar la tierra a dejarla descansar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19369) · [Clase siguiente →](#cl-19371)
+[← Clase anterior](#cl-19753) · [Clase siguiente →](#cl-19755)
 
-### Clase 3 de 6: Magisterio, encíclica y casa común {#cl-19371}
+### Clase 3 de 6: Magisterio, encíclica y casa común {#cl-19755}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el compromiso con la casa común» mediante la etapa de comprensión y vocabulario: el libro de la Sabiduría dice que Dios ama todo lo que existe y es amigo de la vida; en 2015 el papa Francisco publicó la encíclica Laudato si' sobre el cuidado de la casa común.
@@ -705,9 +705,9 @@ Respuesta: No; la encíclica es una de las formas en que se expresa el magisteri
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19370) · [Clase siguiente →](#cl-19372)
+[← Clase anterior](#cl-19754) · [Clase siguiente →](#cl-19756)
 
-### Clase 4 de 6: Que nada se pierda {#cl-19372}
+### Clase 4 de 6: Que nada se pierda {#cl-19756}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el compromiso con la casa común» mediante la etapa de ejemplo aplicado a la vida: el evangelio de Juan cuenta que, después de dar de comer a una multitud con cinco panes y dos peces, Jesús pidió recoger los trozos sobrantes para que no se perdieran, y llenaron doce canastos.
@@ -925,9 +925,9 @@ Respuesta: No; separar plásticos es una aplicación actual y no está en el rel
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19371) · [Clase siguiente →](#cl-19373)
+[← Clase anterior](#cl-19755) · [Clase siguiente →](#cl-19757)
 
-### Clase 5 de 6: Dialogar para cuidar lo que es de todos {#cl-19373}
+### Clase 5 de 6: Dialogar para cuidar lo que es de todos {#cl-19757}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el compromiso con la casa común» mediante la etapa de diálogo y reflexión: la carta a los Filipenses pide no buscar solo el propio interés, sino también el de los demás; para la enseñanza católica, cuidar la casa común requiere diálogo entre personas distintas.
@@ -1138,9 +1138,9 @@ Respuesta: Comprueba que entendió el interés de Nadia antes de buscar un acuer
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19372) · [Clase siguiente →](#cl-19374)
+[← Clase anterior](#cl-19756) · [Clase siguiente →](#cl-19758)
 
-### Clase 6 de 6: Repasamos nuestro compromiso con la casa común {#cl-19374}
+### Clase 6 de 6: Repasamos nuestro compromiso con la casa común {#cl-19758}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el compromiso con la casa común» mediante la etapa de cierre y autoevaluación: repasar el asombro y la responsabilidad, el descanso de la tierra, la enseñanza de la Iglesia, el no desperdiciar y el diálogo.
@@ -1382,7 +1382,7 @@ Respuesta: El encargado de la semana apaga las luces al salir durante el mes
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19373) · [Primera clase del OA siguiente →](rel-cat-6b-oar-02.md#cl-19363)
+[← Clase anterior](#cl-19757) · [Primera clase del OA siguiente →](rel-cat-6b-oar-02.md#cl-19747)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

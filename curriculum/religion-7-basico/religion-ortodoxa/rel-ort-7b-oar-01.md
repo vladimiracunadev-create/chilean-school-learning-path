@@ -51,9 +51,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19504) · [Clase 2](#cl-19505) · [Clase 3](#cl-19506) · [Clase 4](#cl-19507) · [Clase 5](#cl-19508) · [Clase 6](#cl-19509)
+**Clases de este OA:** [Clase 1](#cl-19888) · [Clase 2](#cl-19889) · [Clase 3](#cl-19890) · [Clase 4](#cl-19891) · [Clase 5](#cl-19892) · [Clase 6](#cl-19893)
 
-### Clase 1 de 6: Un llamado a vivir juntos {#cl-19504}
+### Clase 1 de 6: Un llamado a vivir juntos {#cl-19888}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Un llamado a vivir juntos» (unidad 1, objetivo 1): Génesis cuenta que no era bueno que el ser humano estuviera solo y Éxodo cuenta que Dios llamó a un pueblo; el programa ortodoxo enseña que Dios llama a vivir en sociedad.
@@ -271,9 +271,9 @@ Respuesta: Génesis cuenta que no era bueno que el ser humano estuviera solo.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19505)
+[Clase siguiente →](#cl-19889)
 
-### Clase 2 de 6: Jesús y el Espíritu en la Iglesia {#cl-19505}
+### Clase 2 de 6: Jesús y el Espíritu en la Iglesia {#cl-19889}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Jesús y el Espíritu en la Iglesia» (unidad 1, objetivo 2): Mateo cuenta que Jesús prometió estar con sus discípulos todos los días; Juan y Hechos cuentan la promesa y la llegada del Espíritu Santo; el programa ortodoxo enseña que el Espíritu Santo procede del Padre.
@@ -495,9 +495,9 @@ Respuesta: Según el programa ortodoxo, el Espíritu Santo procede del Padre.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19504) · [Clase siguiente →](#cl-19506)
+[← Clase anterior](#cl-19888) · [Clase siguiente →](#cl-19890)
 
-### Clase 3 de 6: Los primeros tiempos de la Iglesia {#cl-19506}
+### Clase 3 de 6: Los primeros tiempos de la Iglesia {#cl-19890}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Los primeros tiempos de la Iglesia» (unidad 1, objetivo 3): Hechos cuenta que los primeros cristianos se reunían, compartían y escuchaban a los apóstoles, y que en Antioquía se les llamó cristianos por primera vez; el programa ortodoxo presenta estos rasgos y su expansión.
@@ -731,9 +731,9 @@ Respuesta: No: ese nombre aparece en Hechos 11:19-26.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19505) · [Clase siguiente →](#cl-19507)
+[← Clase anterior](#cl-19889) · [Clase siguiente →](#cl-19891)
 
-### Clase 4 de 6: Los pastores de la Iglesia {#cl-19507}
+### Clase 4 de 6: Los pastores de la Iglesia {#cl-19891}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Los pastores de la Iglesia» (unidad 1, objetivo 4): Hechos cuenta que se nombraron responsables en cada comunidad y Filipenses saluda a obispos y diáconos; el programa ortodoxo enseña que hay pastores que guían la comunidad.
@@ -955,9 +955,9 @@ Respuesta: Hechos cuenta que Pablo y Bernabé nombraron responsables en cada com
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19506) · [Clase siguiente →](#cl-19508)
+[← Clase anterior](#cl-19890) · [Clase siguiente →](#cl-19892)
 
-### Clase 5 de 6: Una comunidad que celebra unida {#cl-19508}
+### Clase 5 de 6: Una comunidad que celebra unida {#cl-19892}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Una comunidad que celebra unida» (unidad 1, objetivo 5): Pablo escribió que la comunidad es como un cuerpo con muchas partes; el programa ortodoxo enseña que la liturgia y los sacramentos expresan el compromiso con la comunidad y sus pastores.
@@ -1187,9 +1187,9 @@ Respuesta: Según el programa ortodoxo, la liturgia expresa el compromiso con la
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19507) · [Clase siguiente →](#cl-19509)
+[← Clase anterior](#cl-19891) · [Clase siguiente →](#cl-19893)
 
-### Clase 6 de 6: María en la vida de Jesús {#cl-19509}
+### Clase 6 de 6: María en la vida de Jesús {#cl-19893}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «María en la vida de Jesús» (unidad 1, objetivo 6): Lucas cuenta que un mensajero anunció a María que tendría un hijo, Jesús, y Juan cuenta que ella estuvo en unas bodas en Caná; el programa ortodoxo reconoce su papel en la vida de Jesús y en la Iglesia.
@@ -1436,7 +1436,7 @@ Respuesta: Que la clase no agrega títulos, solo cuenta los tres relatos y lo qu
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19508)
+[← Clase anterior](#cl-19892)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

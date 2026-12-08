@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19725) · [Clase 2](#cl-19726) · [Clase 3](#cl-19727) · [Clase 4](#cl-19728) · [Clase 5](#cl-19729)
+**Clases de este OA:** [Clase 1](#cl-20109) · [Clase 2](#cl-20110) · [Clase 3](#cl-20111) · [Clase 4](#cl-20112) · [Clase 5](#cl-20113)
 
-### Clase 1 de 5: Dios es soberano sobre toda autoridad {#cl-19725}
+### Clase 1 de 5: Dios es soberano sobre toda autoridad {#cl-20109}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Dios es soberano sobre toda autoridad» (unidad 2, objetivo 1): según el programa evangélico, la soberanía de Dios significa que, en esta tradición, toda autoridad humana es limitada y depende de Dios; los textos celebran a un rey eterno y piden gobernar con esa conciencia.
@@ -273,9 +273,9 @@ Respuesta: Que su poder es limitado y debe rendir cuentas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-2m-oar-01.md#cl-19724) · [Clase siguiente →](#cl-19726)
+[← Última clase del OA anterior](rel-eva-2m-oar-01.md#cl-20108) · [Clase siguiente →](#cl-20110)
 
-### Clase 2 de 5: Obediencia a las autoridades sin dañar los principios {#cl-19726}
+### Clase 2 de 5: Obediencia a las autoridades sin dañar los principios {#cl-20110}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Obediencia a las autoridades sin dañar los principios» (unidad 2, objetivo 2): la tradición enseña que Dios pone límites a quien quita la vida, según el pacto con Noé, y que se debe respetar a las autoridades y orar por ellas; Jesús dice a Pilato que su poder viene de lo alto.
@@ -518,9 +518,9 @@ Respuesta: No se obedece; se avisa a un adulto de confianza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19725) · [Clase siguiente →](#cl-19727)
+[← Clase anterior](#cl-20109) · [Clase siguiente →](#cl-20111)
 
-### Clase 3 de 5: El Estado como garante de la justicia {#cl-19727}
+### Clase 3 de 5: El Estado como garante de la justicia {#cl-20111}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El Estado como garante de la justicia» (unidad 2, objetivo 3): según el programa, la Biblia asigna al Estado la tarea de hacer justicia: tratar igual a ricos y pobres, no torcer los juicios, proteger al débil; la tradición entiende ese deber a la luz de Romanos 13.
@@ -752,9 +752,9 @@ Respuesta: Levítico 19:15
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19726) · [Clase siguiente →](#cl-19728)
+[← Clase anterior](#cl-20110) · [Clase siguiente →](#cl-20112)
 
-### Clase 4 de 5: Nuestros deberes con el Estado y criterios al elegir {#cl-19728}
+### Clase 4 de 5: Nuestros deberes con el Estado y criterios al elegir {#cl-20112}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Nuestros deberes con el Estado y criterios al elegir» (unidad 2, objetivo 4): la tradición enseña que el creyente debe obedecer las leyes justas, pagar lo debido y colaborar en el bien común; el programa propone criterios generales (honestidad, justicia, respeto) para evaluar a quienes se postulan, sin indicar partidos.
@@ -977,9 +977,9 @@ Respuesta: Dar lo que corresponde, como enseña Romanos 13:7
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19727) · [Clase siguiente →](#cl-19729)
+[← Clase anterior](#cl-20111) · [Clase siguiente →](#cl-20113)
 
-### Clase 5 de 5: Los límites del sometimiento {#cl-19729}
+### Clase 5 de 5: Los límites del sometimiento {#cl-20113}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los límites del sometimiento» (unidad 2, objetivo 5): según el programa, el respeto a la autoridad tiene límite: cuando una orden exige algo que la tradición considera contrario a sus principios, los textos muestran a personas que dicen que a Dios se obedece primero, sin violencia y aceptando las consecuencias.
@@ -1209,7 +1209,7 @@ Respuesta: No, porque es preferencia y no un principio
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19728) · [Primera clase del OA siguiente →](rel-eva-2m-oar-03.md#cl-19730)
+[← Clase anterior](#cl-20112) · [Primera clase del OA siguiente →](rel-eva-2m-oar-03.md#cl-20114)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

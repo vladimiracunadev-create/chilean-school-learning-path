@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20234) · [Clase 2](#cl-20235) · [Clase 3](#cl-20236) · [Clase 4](#cl-20237) · [Clase 5](#cl-20238) · [Clase 6](#cl-20239)
+**Clases de este OA:** [Clase 1](#cl-20618) · [Clase 2](#cl-20619) · [Clase 3](#cl-20620) · [Clase 4](#cl-20621) · [Clase 5](#cl-20622) · [Clase 6](#cl-20623)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Seleccionar estrategias para resolver problemas que involucran razones {#cl-20234}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Seleccionar estrategias para resolver problemas que involucran razones {#cl-20618}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar estrategias para resolver problemas que involucran razones» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Seleccionar estrategias para resolver problemas que involucran razones.
@@ -248,9 +248,9 @@ Respuesta: $12.600
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nb3-oad-15.md#cl-20233) · [Clase siguiente →](#cl-20235)
+[← Última clase del OA anterior](epja-mate-nb3-oad-15.md#cl-20617) · [Clase siguiente →](#cl-20619)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Seleccionar estrategias para resolver problemas que involucran razones {#cl-20235}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Seleccionar estrategias para resolver problemas que involucran razones {#cl-20619}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar estrategias para resolver problemas que involucran razones» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Seleccionar estrategias para resolver problemas que involucran razones.
@@ -454,9 +454,9 @@ Respuesta: 12,5 %
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20234) · [Clase siguiente →](#cl-20236)
+[← Clase anterior](#cl-20618) · [Clase siguiente →](#cl-20620)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Seleccionar estrategias para resolver problemas que involucran razones {#cl-20236}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Seleccionar estrategias para resolver problemas que involucran razones {#cl-20620}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar estrategias para resolver problemas que involucran razones» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Seleccionar estrategias para resolver problemas que involucran razones.
@@ -662,9 +662,9 @@ Respuesta: 25
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20235) · [Clase siguiente →](#cl-20237)
+[← Clase anterior](#cl-20619) · [Clase siguiente →](#cl-20621)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Seleccionar estrategias para resolver problemas que involucran razones {#cl-20237}
+### Clase 4 de 6: Practicar juntos con apoyo: Seleccionar estrategias para resolver problemas que involucran razones {#cl-20621}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar estrategias para resolver problemas que involucran razones» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Seleccionar estrategias para resolver problemas que involucran razones.
@@ -868,9 +868,9 @@ Respuesta: $45.000
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20236) · [Clase siguiente →](#cl-20238)
+[← Clase anterior](#cl-20620) · [Clase siguiente →](#cl-20622)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Seleccionar estrategias para resolver problemas que involucran razones {#cl-20238}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Seleccionar estrategias para resolver problemas que involucran razones {#cl-20622}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar estrategias para resolver problemas que involucran razones» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Seleccionar estrategias para resolver problemas que involucran razones.
@@ -1074,9 +1074,9 @@ Respuesta: 66 raciones
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20237) · [Clase siguiente →](#cl-20239)
+[← Clase anterior](#cl-20621) · [Clase siguiente →](#cl-20623)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Seleccionar estrategias para resolver problemas que involucran razones {#cl-20239}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Seleccionar estrategias para resolver problemas que involucran razones {#cl-20623}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar estrategias para resolver problemas que involucran razones» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Seleccionar estrategias para resolver problemas que involucran razones.
@@ -1280,7 +1280,7 @@ Respuesta: 20 %
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20238)
+[← Clase anterior](#cl-20622)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20948) · [Clase 2](#cl-20949) · [Clase 3](#cl-20950) · [Clase 4](#cl-20951) · [Clase 5](#cl-20952) · [Clase 6](#cl-20953) · [Clase 7](#cl-20954) · [Clase 8](#cl-20955)
+**Clases de este OA:** [Clase 1](#cl-21332) · [Clase 2](#cl-21333) · [Clase 3](#cl-21334) · [Clase 4](#cl-21335) · [Clase 5](#cl-21336) · [Clase 6](#cl-21337) · [Clase 7](#cl-21338) · [Clase 8](#cl-21339)
 
-### Clase 1 de 8: Convocatoria para monitores de verano {#cl-20948}
+### Clase 1 de 8: Convocatoria para monitores de verano {#cl-21332}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: extraer el perfil buscado y las condiciones. Pertenece al módulo «Presentarse, destacarse y comentar» de la unidad «Vers le DELF 1 A3», donde se aprende a presentarse destacando cualidades ante una convocatoria y comentar o criticar lo leído.
@@ -291,9 +291,9 @@ Respuesta: No: el día de su llegada todavía tiene 16.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-3m-oam-11.md#cl-20947) · [Clase siguiente →](#cl-20949)
+[← Última clase del OA anterior](idi-fra-3m-oam-11.md#cl-21331) · [Clase siguiente →](#cl-21333)
 
-### Clase 2 de 8: Dos cartas de motivación de candidatos inventados {#cl-20949}
+### Clase 2 de 8: Dos cartas de motivación de candidatos inventados {#cl-21333}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comparar cómo cada uno se destaca y cuál convence. Pertenece al módulo «Presentarse, destacarse y comentar» de la unidad «Vers le DELF 1 A3», donde se aprende a presentarse destacando cualidades ante una convocatoria y comentar o criticar lo leído.
@@ -536,9 +536,9 @@ Respuesta: No la cumple.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20948) · [Clase siguiente →](#cl-20950)
+[← Clase anterior](#cl-21332) · [Clase siguiente →](#cl-21334)
 
-### Clase 3 de 8: Entrevista para un voluntariado {#cl-20950}
+### Clase 3 de 8: Entrevista para un voluntariado {#cl-21334}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: anotar cualidades, ejemplos y dudas del entrevistador. Pertenece al módulo «Presentarse, destacarse y comentar» de la unidad «Vers le DELF 1 A3», donde se aprende a presentarse destacando cualidades ante una convocatoria y comentar o criticar lo leído.
@@ -781,9 +781,9 @@ Respuesta: Que Yann dice ser tímido.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20949) · [Clase siguiente →](#cl-20951)
+[← Clase anterior](#cl-21333) · [Clase siguiente →](#cl-21335)
 
-### Clase 4 de 8: Mi perfil en cinco logros {#cl-20951}
+### Clase 4 de 8: Mi perfil en cinco logros {#cl-21335}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar méritos de un personaje con puesta en relieve y completivas. Pertenece al módulo «Presentarse, destacarse y comentar» de la unidad «Vers le DELF 1 A3», donde se aprende a presentarse destacando cualidades ante una convocatoria y comentar o criticar lo leído.
@@ -1026,9 +1026,9 @@ Respuesta: soit
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20950) · [Clase siguiente →](#cl-20952)
+[← Clase anterior](#cl-21334) · [Clase siguiente →](#cl-21336)
 
-### Clase 5 de 8: Crítica de un taller de verano {#cl-20952}
+### Clase 5 de 8: Crítica de un taller de verano {#cl-21336}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: separar comentarios de reproches y hallar su fundamento. Pertenece al módulo «Presentarse, destacarse y comentar» de la unidad «Vers le DELF 1 A3», donde se aprende a presentarse destacando cualidades ante una convocatoria y comentar o criticar lo leído.
@@ -1263,9 +1263,9 @@ Respuesta: Es un comentario.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20951) · [Clase siguiente →](#cl-20953)
+[← Clase anterior](#cl-21335) · [Clase siguiente →](#cl-21337)
 
-### Clase 6 de 8: Tres minutos para destacarme {#cl-20953}
+### Clase 6 de 8: Tres minutos para destacarme {#cl-21337}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: presentarse ante un jurado y responder una repregunta. Pertenece al módulo «Presentarse, destacarse y comentar» de la unidad «Vers le DELF 1 A3», donde se aprende a presentarse destacando cualidades ante una convocatoria y comentar o criticar lo leído.
@@ -1510,9 +1510,9 @@ Respuesta: Reconocería no saber y buscaría la respuesta.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20952) · [Clase siguiente →](#cl-20954)
+[← Clase anterior](#cl-21336) · [Clase siguiente →](#cl-21338)
 
-### Clase 7 de 8: Consejos de una reclutadora para escribir {#cl-20954}
+### Clase 7 de 8: Consejos de una reclutadora para escribir {#cl-21338}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconocer recomendaciones y errores que se deben evitar. Pertenece al módulo «Presentarse, destacarse y comentar» de la unidad «Vers le DELF 1 A3», donde se aprende a presentarse destacando cualidades ante una convocatoria y comentar o criticar lo leído.
@@ -1757,9 +1757,9 @@ Respuesta: Copiar y pegar la misma carta.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20953) · [Clase siguiente →](#cl-20955)
+[← Clase anterior](#cl-21337) · [Clase siguiente →](#cl-21339)
 
-### Clase 8 de 8: Carta de motivación para un museo de barrio {#cl-20955}
+### Clase 8 de 8: Carta de motivación para un museo de barrio {#cl-21339}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar unas 120 palabras que expresen interés y adecuación. Pertenece al módulo «Presentarse, destacarse y comentar» de la unidad «Vers le DELF 1 A3», donde se aprende a presentarse destacando cualidades ante una convocatoria y comentar o criticar lo leído.
@@ -2000,7 +2000,7 @@ Respuesta: Atendió a las familias y descubrió que le gusta informar.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20954) · [Primera clase del OA siguiente →](idi-fra-3m-oam-13.md#cl-20956)
+[← Clase anterior](#cl-21338) · [Primera clase del OA siguiente →](idi-fra-3m-oam-13.md#cl-21340)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

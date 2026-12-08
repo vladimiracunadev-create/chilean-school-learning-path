@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20228) · [Clase 2](#cl-20229) · [Clase 3](#cl-20230) · [Clase 4](#cl-20231) · [Clase 5](#cl-20232) · [Clase 6](#cl-20233)
+**Clases de este OA:** [Clase 1](#cl-20612) · [Clase 2](#cl-20613) · [Clase 3](#cl-20614) · [Clase 4](#cl-20615) · [Clase 5](#cl-20616) · [Clase 6](#cl-20617)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Usar el modelo de Laplace para comprender y determinar la probabilidad {#cl-20228}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Usar el modelo de Laplace para comprender y determinar la probabilidad {#cl-20612}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar el modelo de laplace para comprender y determinar la probabilidad» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Usar el modelo de Laplace para comprender y determinar la probabilidad.
@@ -248,9 +248,9 @@ Respuesta: 3/5
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nb3-oad-14.md#cl-20227) · [Clase siguiente →](#cl-20229)
+[← Última clase del OA anterior](epja-mate-nb3-oad-14.md#cl-20611) · [Clase siguiente →](#cl-20613)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Usar el modelo de Laplace para comprender y determinar la probabilidad {#cl-20229}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Usar el modelo de Laplace para comprender y determinar la probabilidad {#cl-20613}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar el modelo de laplace para comprender y determinar la probabilidad» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Usar el modelo de Laplace para comprender y determinar la probabilidad.
@@ -454,9 +454,9 @@ Respuesta: 5/6
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20228) · [Clase siguiente →](#cl-20230)
+[← Clase anterior](#cl-20612) · [Clase siguiente →](#cl-20614)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Usar el modelo de Laplace para comprender y determinar la probabilidad {#cl-20230}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Usar el modelo de Laplace para comprender y determinar la probabilidad {#cl-20614}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar el modelo de laplace para comprender y determinar la probabilidad» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Usar el modelo de Laplace para comprender y determinar la probabilidad.
@@ -660,9 +660,9 @@ Respuesta: 50 %
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20229) · [Clase siguiente →](#cl-20231)
+[← Clase anterior](#cl-20613) · [Clase siguiente →](#cl-20615)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Usar el modelo de Laplace para comprender y determinar la probabilidad {#cl-20231}
+### Clase 4 de 6: Practicar juntos con apoyo: Usar el modelo de Laplace para comprender y determinar la probabilidad {#cl-20615}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar el modelo de laplace para comprender y determinar la probabilidad» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Usar el modelo de Laplace para comprender y determinar la probabilidad.
@@ -866,9 +866,9 @@ Respuesta: 3/4
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20230) · [Clase siguiente →](#cl-20232)
+[← Clase anterior](#cl-20614) · [Clase siguiente →](#cl-20616)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Usar el modelo de Laplace para comprender y determinar la probabilidad {#cl-20232}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Usar el modelo de Laplace para comprender y determinar la probabilidad {#cl-20616}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar el modelo de laplace para comprender y determinar la probabilidad» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Usar el modelo de Laplace para comprender y determinar la probabilidad.
@@ -1072,9 +1072,9 @@ Respuesta: 2/9
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20231) · [Clase siguiente →](#cl-20233)
+[← Clase anterior](#cl-20615) · [Clase siguiente →](#cl-20617)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Usar el modelo de Laplace para comprender y determinar la probabilidad {#cl-20233}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Usar el modelo de Laplace para comprender y determinar la probabilidad {#cl-20617}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «usar el modelo de laplace para comprender y determinar la probabilidad» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Usar el modelo de Laplace para comprender y determinar la probabilidad.
@@ -1278,7 +1278,7 @@ Respuesta: No, es 1/2
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20232) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-16.md#cl-20234)
+[← Clase anterior](#cl-20616) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-16.md#cl-20618)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

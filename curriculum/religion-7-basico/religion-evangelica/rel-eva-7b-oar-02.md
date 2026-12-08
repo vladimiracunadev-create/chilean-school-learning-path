@@ -52,9 +52,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19480) · [Clase 2](#cl-19481) · [Clase 3](#cl-19482) · [Clase 4](#cl-19483) · [Clase 5](#cl-19484) · [Clase 6](#cl-19485) · [Clase 7](#cl-19486) · [Clase 8](#cl-19487) · [Clase 9](#cl-19488)
+**Clases de este OA:** [Clase 1](#cl-19864) · [Clase 2](#cl-19865) · [Clase 3](#cl-19866) · [Clase 4](#cl-19867) · [Clase 5](#cl-19868) · [Clase 6](#cl-19869) · [Clase 7](#cl-19870) · [Clase 8](#cl-19871) · [Clase 9](#cl-19872)
 
-### Clase 1 de 9: La conversión de Saulo {#cl-19480}
+### Clase 1 de 9: La conversión de Saulo {#cl-19864}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La conversión de Saulo» (unidad 2, objetivo 1): Hechos cuenta que Saulo perseguía a los creyentes, que en el camino a Damasco una luz lo rodeó y Jesús le habló, y que Ananías lo visitó y fue bautizado; Pablo escribe que conocer a Cristo cambió lo que consideraba valioso.
@@ -307,9 +307,9 @@ Respuesta: Su propia explicación de lo que ahora considera valioso
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-7b-oar-01.md#cl-19479) · [Clase siguiente →](#cl-19481)
+[← Última clase del OA anterior](rel-eva-7b-oar-01.md#cl-19863) · [Clase siguiente →](#cl-19865)
 
-### Clase 2 de 9: La preparación de Saulo para el ministerio {#cl-19481}
+### Clase 2 de 9: La preparación de Saulo para el ministerio {#cl-19865}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La preparación de Saulo para el ministerio» (unidad 2, objetivo 2, 1): Hechos cuenta que Saulo anunció a Jesús, fue acogido con ayuda de Bernabé, pasó por Tarso, enseñó un año en Antioquía, llevó ayuda a Judea y fue enviado por la iglesia con Bernabé.
@@ -544,9 +544,9 @@ Respuesta: Damasco, Tarso, Antioquía
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19480) · [Clase siguiente →](#cl-19482)
+[← Clase anterior](#cl-19864) · [Clase siguiente →](#cl-19866)
 
-### Clase 3 de 9: El primer viaje misionero {#cl-19482}
+### Clase 3 de 9: El primer viaje misionero {#cl-19866}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El primer viaje misionero» (unidad 2, objetivo 3, 8): Hechos cuenta que Bernabé y Saulo, llamado también Pablo, anunciaron el mensaje en Chipre y en ciudades de Asia Menor, tuvieron acogida y rechazo, animaron a los nuevos creyentes y regresaron a Antioquía.
@@ -837,9 +837,9 @@ Respuesta: Para fortalecer y organizar a las nuevas comunidades
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19481) · [Clase siguiente →](#cl-19483)
+[← Clase anterior](#cl-19865) · [Clase siguiente →](#cl-19867)
 
-### Clase 4 de 9: El segundo y el tercer viaje misionero {#cl-19483}
+### Clase 4 de 9: El segundo y el tercer viaje misionero {#cl-19867}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El segundo y el tercer viaje misionero» (unidad 2, objetivo 4, 8): Hechos cuenta que Pablo viajó con Silas y Timoteo, pasó a Macedonia, formó comunidades como las de Filipos y Corinto, destacó la actitud de Berea y en otro viaje enseñó largo tiempo en Éfeso.
@@ -1276,9 +1276,9 @@ Respuesta: Escuchaban con interés y comprobaban en las Escrituras
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19482) · [Clase siguiente →](#cl-19484)
+[← Clase anterior](#cl-19866) · [Clase siguiente →](#cl-19868)
 
-### Clase 5 de 9: Gálatas: justificación por gracia y por fe {#cl-19484}
+### Clase 5 de 9: Gálatas: justificación por gracia y por fe {#cl-19868}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Gálatas: justificación por gracia y por fe» (unidad 2, objetivo 5, 9): en la carta a los Gálatas, Pablo enseña que la persona es declarada justa por la fe en Cristo, como regalo de Dios, y no por cumplir las obras de la ley.
@@ -1510,9 +1510,9 @@ Respuesta: La de quienes dicen que ya fue recibida
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19483) · [Clase siguiente →](#cl-19485)
+[← Clase anterior](#cl-19867) · [Clase siguiente →](#cl-19869)
 
-### Clase 6 de 9: Gálatas: el Espíritu y la carne {#cl-19485}
+### Clase 6 de 9: Gálatas: el Espíritu y la carne {#cl-19869}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Gálatas: el Espíritu y la carne» (unidad 2, objetivo 6): Pablo contrasta las obras de la carne, como el odio, las peleas y la envidia, con el fruto del Espíritu, y pide usar la libertad para servir por amor.
@@ -1734,9 +1734,9 @@ Respuesta: Rivalidad y envidia, obras de la carne
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19484) · [Clase siguiente →](#cl-19486)
+[← Clase anterior](#cl-19868) · [Clase siguiente →](#cl-19870)
 
-### Clase 7 de 9: El embajador en cadenas {#cl-19486}
+### Clase 7 de 9: El embajador en cadenas {#cl-19870}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El embajador en cadenas» (unidad 2, objetivo 8, 9, 1): Hechos cuenta que Pablo fue detenido en Jerusalén, explicó su fe ante gobernantes, sobrevivió a un naufragio y en Roma, bajo guardia, siguió anunciando el reino de Dios.
@@ -2050,9 +2050,9 @@ Respuesta: Un viaje con naufragio en que nadie muere
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19485) · [Clase siguiente →](#cl-19487)
+[← Clase anterior](#cl-19869) · [Clase siguiente →](#cl-19871)
 
-### Clase 8 de 9: Colosenses: la vida en Cristo {#cl-19487}
+### Clase 8 de 9: Colosenses: la vida en Cristo {#cl-19871}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Colosenses: la vida en Cristo» (unidad 2, objetivo 7, 9): la carta invita a vivir arraigados en Cristo, que es cabeza del cuerpo, y a vestirse de compasión, paciencia, perdón y amor; en otras cartas Pablo llama templo del Espíritu a los creyentes.
@@ -2310,9 +2310,9 @@ Respuesta: Que cada miembro es necesario para el conjunto
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19486) · [Clase siguiente →](#cl-19488)
+[← Clase anterior](#cl-19870) · [Clase siguiente →](#cl-19872)
 
-### Clase 9 de 9: Filipenses: unidad, entrega y gozo en la adversidad {#cl-19488}
+### Clase 9 de 9: Filipenses: unidad, entrega y gozo en la adversidad {#cl-19872}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Filipenses: unidad, entrega y gozo en la adversidad» (unidad 2, objetivo 9, 8): Pablo escribe preso que su situación ayudó a anunciar el mensaje, pide unidad y humildad siguiendo el ejemplo de Cristo y habla de un gozo y una fuerza que Dios da aun en dificultades.
@@ -2562,7 +2562,7 @@ Respuesta: Considerar las necesidades de cada integrante al buscar solución
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19487) · [Primera clase del OA siguiente →](rel-eva-7b-oar-03.md#cl-19489)
+[← Clase anterior](#cl-19871) · [Primera clase del OA siguiente →](rel-eva-7b-oar-03.md#cl-19873)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

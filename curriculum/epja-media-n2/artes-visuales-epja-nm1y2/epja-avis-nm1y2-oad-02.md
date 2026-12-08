@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18697) · [Clase 2](#cl-18698)
+**Clases de este OA:** [Clase 1](#cl-18745) · [Clase 2](#cl-18746)
 
-### Clase 1 de 2: Reconocer la idea y su vocabulario: Desarrollar y evaluar ideas para sus creaciones visuales con temas de problemas sociales {#cl-18697}
+### Clase 1 de 2: Reconocer la idea y su vocabulario: Desarrollar y evaluar ideas para sus creaciones visuales con temas de problemas sociales {#cl-18745}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «desarrollar y evaluar ideas para sus creaciones visuales con temas de problemas sociales» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Desarrollar y evaluar ideas para sus creaciones visuales con temas de problemas sociales.
@@ -249,9 +249,9 @@ Respuesta: Un dibujo con dos plazas lado a lado, una limpia y una con basura
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-avis-nm1y2-oad-01.md#cl-18696) · [Clase siguiente →](#cl-18698)
+[← Última clase del OA anterior](epja-avis-nm1y2-oad-01.md#cl-18744) · [Clase siguiente →](#cl-18746)
 
-### Clase 2 de 2: Aplicar a una situación de trabajo, hogar o comunidad: Desarrollar y evaluar ideas para sus creaciones visuales con temas de problemas sociales {#cl-18698}
+### Clase 2 de 2: Aplicar a una situación de trabajo, hogar o comunidad: Desarrollar y evaluar ideas para sus creaciones visuales con temas de problemas sociales {#cl-18746}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «desarrollar y evaluar ideas para sus creaciones visuales con temas de problemas sociales» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Desarrollar y evaluar ideas para sus creaciones visuales con temas de problemas sociales.
@@ -455,7 +455,7 @@ Respuesta: La tabla pintada con pintura para exterior
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18697) · [Primera clase del OA siguiente →](epja-avis-nm1y2-oad-03.md#cl-18699)
+[← Clase anterior](#cl-18745) · [Primera clase del OA siguiente →](epja-avis-nm1y2-oad-03.md#cl-18747)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

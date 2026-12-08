@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20796) · [Clase 2](#cl-20797) · [Clase 3](#cl-20798) · [Clase 4](#cl-20799) · [Clase 5](#cl-20800) · [Clase 6](#cl-20801) · [Clase 7](#cl-20802) · [Clase 8](#cl-20803)
+**Clases de este OA:** [Clase 1](#cl-21180) · [Clase 2](#cl-21181) · [Clase 3](#cl-21182) · [Clase 4](#cl-21183) · [Clase 5](#cl-21184) · [Clase 6](#cl-21185) · [Clase 7](#cl-21186) · [Clase 8](#cl-21187)
 
-### Clase 1 de 8: Escucho noticias que sorprenden {#cl-20796}
+### Clase 1 de 8: Escucho noticias que sorprenden {#cl-21180}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer la noticia y la reacción de quien la recibe. Pertenece al módulo «Sorpresa, alivio e inquietud» de la unidad «Réagir et argumenter», donde se aprende a reaccionar con sorpresa, alivio o inquietud, y tranquilizar o alertar.
@@ -293,9 +293,9 @@ Respuesta: No: muestra sorpresa.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-2m-oam-07.md#cl-20795) · [Clase siguiente →](#cl-20797)
+[← Última clase del OA anterior](idi-fra-2m-oam-07.md#cl-21179) · [Clase siguiente →](#cl-21181)
 
-### Clase 2 de 8: Escucho un informativo sobre una inundación {#cl-20797}
+### Clase 2 de 8: Escucho un informativo sobre una inundación {#cl-21181}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir datos que alarman y datos que tranquilizan. Pertenece al módulo «Sorpresa, alivio e inquietud» de la unidad «Réagir et argumenter», donde se aprende a reaccionar con sorpresa, alivio o inquietud, y tranquilizar o alertar.
@@ -538,9 +538,9 @@ Respuesta: Alarma.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20796) · [Clase siguiente →](#cl-20798)
+[← Clase anterior](#cl-21180) · [Clase siguiente →](#cl-21182)
 
-### Clase 3 de 8: Leo noticias curiosas sobre animales {#cl-20798}
+### Clase 3 de 8: Leo noticias curiosas sobre animales {#cl-21182}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: predecir con el título y verificar quién, qué y dónde. Pertenece al módulo «Sorpresa, alivio e inquietud» de la unidad «Réagir et argumenter», donde se aprende a reaccionar con sorpresa, alivio o inquietud, y tranquilizar o alertar.
@@ -772,9 +772,9 @@ Respuesta: Un pato atravesó el correo de Brel.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20797) · [Clase siguiente →](#cl-20799)
+[← Clase anterior](#cl-21181) · [Clase siguiente →](#cl-21183)
 
-### Clase 4 de 8: Leo mensajes enviados durante un temblor {#cl-20799}
+### Clase 4 de 8: Leo mensajes enviados durante un temblor {#cl-21183}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ordenar los mensajes y reconocer inquietud y alivio. Pertenece al módulo «Sorpresa, alivio e inquietud» de la unidad «Réagir et argumenter», donde se aprende a reaccionar con sorpresa, alivio o inquietud, y tranquilizar o alertar.
@@ -1011,9 +1011,9 @@ Respuesta: Inquietud.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20798) · [Clase siguiente →](#cl-20800)
+[← Clase anterior](#cl-21182) · [Clase siguiente →](#cl-21184)
 
-### Clase 5 de 8: Escribo con en e y sin repetir palabras {#cl-20800}
+### Clase 5 de 8: Escribo con en e y sin repetir palabras {#cl-21184}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: sustituir complementos en respuestas breves. Pertenece al módulo «Sorpresa, alivio e inquietud» de la unidad «Réagir et argumenter», donde se aprende a reaccionar con sorpresa, alivio o inquietud, y tranquilizar o alertar.
@@ -1246,9 +1246,9 @@ Respuesta: Oui, je vais y aller.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20799) · [Clase siguiente →](#cl-20801)
+[← Clase anterior](#cl-21183) · [Clase siguiente →](#cl-21185)
 
-### Clase 6 de 8: Escribo un correo para tranquilizar a mi familia {#cl-20801}
+### Clase 6 de 8: Escribo un correo para tranquilizar a mi familia {#cl-21185}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: contar un incidente y su buen final en unas 80 palabras. Pertenece al módulo «Sorpresa, alivio e inquietud» de la unidad «Réagir et argumenter», donde se aprende a reaccionar con sorpresa, alivio o inquietud, y tranquilizar o alertar.
@@ -1487,9 +1487,9 @@ Respuesta: Il pleuvait et je suis tombé.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20800) · [Clase siguiente →](#cl-20802)
+[← Clase anterior](#cl-21184) · [Clase siguiente →](#cl-21186)
 
-### Clase 7 de 8: Reacciono ante una noticia inesperada {#cl-20802}
+### Clase 7 de 8: Reacciono ante una noticia inesperada {#cl-21186}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: encadenar sorpresa, pregunta y comentario en parejas. Pertenece al módulo «Sorpresa, alivio e inquietud» de la unidad «Réagir et argumenter», donde se aprende a reaccionar con sorpresa, alivio o inquietud, y tranquilizar o alertar.
@@ -1727,9 +1727,9 @@ Respuesta: Je suis content pour vous !
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20801) · [Clase siguiente →](#cl-20803)
+[← Clase anterior](#cl-21185) · [Clase siguiente →](#cl-21187)
 
-### Clase 8 de 8: Llamo para avisar y calmar {#cl-20803}
+### Clase 8 de 8: Llamo para avisar y calmar {#cl-21187}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: alertar de un problema y tranquilizar a quien responde. Pertenece al módulo «Sorpresa, alivio e inquietud» de la unidad «Réagir et argumenter», donde se aprende a reaccionar con sorpresa, alivio o inquietud, y tranquilizar o alertar.
@@ -1968,7 +1968,7 @@ Respuesta: Ne t’inquiète pas, personne n’est blessé.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20802) · [Primera clase del OA siguiente →](idi-fra-2m-oam-09.md#cl-20804)
+[← Clase anterior](#cl-21186) · [Primera clase del OA siguiente →](idi-fra-2m-oam-09.md#cl-21188)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

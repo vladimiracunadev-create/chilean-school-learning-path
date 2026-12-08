@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20628) · [Clase 2](#cl-20629) · [Clase 3](#cl-20630) · [Clase 4](#cl-20631) · [Clase 5](#cl-20632) · [Clase 6](#cl-20633) · [Clase 7](#cl-20634) · [Clase 8](#cl-20635)
+**Clases de este OA:** [Clase 1](#cl-21012) · [Clase 2](#cl-21013) · [Clase 3](#cl-21014) · [Clase 4](#cl-21015) · [Clase 5](#cl-21016) · [Clase 6](#cl-21017) · [Clase 7](#cl-21018) · [Clase 8](#cl-21019)
 
-### Clase 1 de 8: Consejo de curso en desacuerdo {#cl-20628}
+### Clase 1 de 8: Consejo de curso en desacuerdo {#cl-21012}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar quién aprueba y quién rechaza cada propuesta de una reunión. Pertenece al módulo «Estar o no de acuerdo» de la unidad «Hier et aujourd’hui», donde se aprende a expresar acuerdo y desacuerdo, aprobar y desaprobar una idea dando una razón.
@@ -297,9 +297,9 @@ Respuesta: Je suis d’accord avec elle.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-1m-oam-01.md#cl-20627) · [Clase siguiente →](#cl-20629)
+[← Última clase del OA anterior](idi-fra-1m-oam-01.md#cl-21011) · [Clase siguiente →](#cl-21013)
 
-### Clase 2 de 8: Opiniones sobre el móvil en clases {#cl-20629}
+### Clase 2 de 8: Opiniones sobre el móvil en clases {#cl-21013}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer mensajes de un foro inventado y clasificarlos a favor, en contra o con matices. Pertenece al módulo «Estar o no de acuerdo» de la unidad «Hier et aujourd’hui», donde se aprende a expresar acuerdo y desacuerdo, aprobar y desaprobar una idea dando una razón.
@@ -538,9 +538,9 @@ Respuesta: Con matices: no está del todo con Kenza.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20628) · [Clase siguiente →](#cl-20630)
+[← Clase anterior](#cl-21012) · [Clase siguiente →](#cl-21014)
 
-### Clase 3 de 8: Reaccionar a afirmaciones {#cl-20630}
+### Clase 3 de 8: Reaccionar a afirmaciones {#cl-21014}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: responder de inmediato a frases polémicas con acuerdo o desacuerdo y una razón. Pertenece al módulo «Estar o no de acuerdo» de la unidad «Hier et aujourd’hui», donde se aprende a expresar acuerdo y desacuerdo, aprobar y desaprobar una idea dando una razón.
@@ -787,9 +787,9 @@ Respuesta: Alors… ça dépend du jour.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20629) · [Clase siguiente →](#cl-20631)
+[← Clase anterior](#cl-21013) · [Clase siguiente →](#cl-21015)
 
-### Clase 4 de 8: Matizar sin ofender {#cl-20631}
+### Clase 4 de 8: Matizar sin ofender {#cl-21015}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: suavizar un desacuerdo con ça dépend y mais en un diálogo de a dos. Pertenece al módulo «Estar o no de acuerdo» de la unidad «Hier et aujourd’hui», donde se aprende a expresar acuerdo y desacuerdo, aprobar y desaprobar una idea dando una razón.
@@ -1032,9 +1032,9 @@ Respuesta: Et si on mélangeait les deux idées ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20630) · [Clase siguiente →](#cl-20632)
+[← Clase anterior](#cl-21014) · [Clase siguiente →](#cl-21016)
 
-### Clase 5 de 8: Tonos que dicen sí o no {#cl-20632}
+### Clase 5 de 8: Tonos que dicen sí o no {#cl-21016}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer por la entonación y la negación la actitud de cada hablante. Pertenece al módulo «Estar o no de acuerdo» de la unidad «Hier et aujourd’hui», donde se aprende a expresar acuerdo y desacuerdo, aprobar y desaprobar una idea dando una razón.
@@ -1271,9 +1271,9 @@ Respuesta: Es una duda.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20631) · [Clase siguiente →](#cl-20633)
+[← Clase anterior](#cl-21015) · [Clase siguiente →](#cl-21017)
 
-### Clase 6 de 8: Propuestas para el recreo {#cl-20633}
+### Clase 6 de 8: Propuestas para el recreo {#cl-21017}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer propuestas del centro de alumnos y localizar el argumento que sostiene cada una. Pertenece al módulo «Estar o no de acuerdo» de la unidad «Hier et aujourd’hui», donde se aprende a expresar acuerdo y desacuerdo, aprobar y desaprobar una idea dando una razón.
@@ -1520,9 +1520,9 @@ Respuesta: No: solo ganará una.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20632) · [Clase siguiente →](#cl-20634)
+[← Clase anterior](#cl-21016) · [Clase siguiente →](#cl-21018)
 
-### Clase 7 de 8: Votación argumentada {#cl-20634}
+### Clase 7 de 8: Votación argumentada {#cl-21018}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: defender en grupo el voto a una propuesta aprobando o desaprobando las otras. Pertenece al módulo «Estar o no de acuerdo» de la unidad «Hier et aujourd’hui», donde se aprende a expresar acuerdo y desacuerdo, aprobar y desaprobar una idea dando una razón.
@@ -1765,9 +1765,9 @@ Respuesta: C’est sympa, mais je n’approuve pas l’horaire.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20633) · [Clase siguiente →](#cl-20635)
+[← Clase anterior](#cl-21017) · [Clase siguiente →](#cl-21019)
 
-### Clase 8 de 8: Mi voto por escrito {#cl-20635}
+### Clase 8 de 8: Mi voto por escrito {#cl-21019}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar un mensaje que apruebe una idea, rechace otra y explique por qué. Pertenece al módulo «Estar o no de acuerdo» de la unidad «Hier et aujourd’hui», donde se aprende a expresar acuerdo y desacuerdo, aprobar y desaprobar una idea dando una razón.
@@ -2012,7 +2012,7 @@ Respuesta: Je comprends qu’il y a du bruit, mais le silence est trop strict.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20634) · [Primera clase del OA siguiente →](idi-fra-1m-oam-03.md#cl-20636)
+[← Clase anterior](#cl-21018) · [Primera clase del OA siguiente →](idi-fra-1m-oam-03.md#cl-21020)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

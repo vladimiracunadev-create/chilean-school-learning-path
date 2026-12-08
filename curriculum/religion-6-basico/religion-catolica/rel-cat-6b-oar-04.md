@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19387) · [Clase 2](#cl-19388) · [Clase 3](#cl-19389) · [Clase 4](#cl-19390) · [Clase 5](#cl-19391) · [Clase 6](#cl-19392)
+**Clases de este OA:** [Clase 1](#cl-19771) · [Clase 2](#cl-19772) · [Clase 3](#cl-19773) · [Clase 4](#cl-19774) · [Clase 5](#cl-19775) · [Clase 6](#cl-19776)
 
-### Clase 1 de 6: Muchos miembros, distintos dones {#cl-19387}
+### Clase 1 de 6: Muchos miembros, distintos dones {#cl-19771}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la diversidad enriquece a la sociedad y a la Iglesia» mediante la etapa de experiencia y preguntas de partida: la carta a los Romanos compara la comunidad con un cuerpo que tiene muchos miembros con funciones distintas, y pide que cada uno ponga su don al servicio de los demás.
@@ -261,9 +261,9 @@ Respuesta: La acogida a las visitas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-6b-oar-02.md#cl-19368) · [Clase siguiente →](#cl-19388)
+[← Última clase del OA anterior](rel-cat-6b-oar-02.md#cl-19752) · [Clase siguiente →](#cl-19772)
 
-### Clase 2 de 6: El cuerpo que necesita a cada parte {#cl-19388}
+### Clase 2 de 6: El cuerpo que necesita a cada parte {#cl-19772}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la diversidad enriquece a la sociedad y a la Iglesia» mediante la etapa de lo que dice la fuente: Pablo explica a los corintios que el cuerpo es uno con muchos miembros, que ninguno puede decir que no necesita a otro y que si uno sufre o es honrado, los demás lo comparten.
@@ -487,9 +487,9 @@ Respuesta: Acompañarlo y animarlo como parte del grupo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19387) · [Clase siguiente →](#cl-19389)
+[← Clase anterior](#cl-19771) · [Clase siguiente →](#cl-19773)
 
-### Clase 3 de 6: Iglesia, Pueblo de Dios y culturas {#cl-19389}
+### Clase 3 de 6: Iglesia, Pueblo de Dios y culturas {#cl-19773}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la diversidad enriquece a la sociedad y a la Iglesia» mediante la etapa de comprensión y vocabulario: la primera carta de Pedro llama pueblo de Dios a la comunidad creyente y la carta a los Gálatas enseña que las diferencias de origen, condición y sexo no impiden ser uno en Cristo.
@@ -704,9 +704,9 @@ Respuesta: No; conviene no suponer y respetar lo que ella decida contar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19388) · [Clase siguiente →](#cl-19390)
+[← Clase anterior](#cl-19772) · [Clase siguiente →](#cl-19774)
 
-### Clase 4 de 6: Pedro aprende a no hacer distinciones {#cl-19390}
+### Clase 4 de 6: Pedro aprende a no hacer distinciones {#cl-19774}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la diversidad enriquece a la sociedad y a la Iglesia» mediante la etapa de ejemplo aplicado a la vida: el libro de los Hechos cuenta que Pedro, en casa de Cornelio, comprendió que Dios no hace diferencias entre personas y acoge a quien en cualquier nación lo respeta y obra con justicia.
@@ -926,9 +926,9 @@ Respuesta: Saludarlo, preguntar con respeto e incluirlo en las actividades
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19389) · [Clase siguiente →](#cl-19391)
+[← Clase anterior](#cl-19773) · [Clase siguiente →](#cl-19775)
 
-### Clase 5 de 6: Un diálogo junto al pozo {#cl-19391}
+### Clase 5 de 6: Un diálogo junto al pozo {#cl-19775}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la diversidad enriquece a la sociedad y a la Iglesia» mediante la etapa de diálogo y reflexión: el evangelio de Juan cuenta que Jesús, cansado, pidió de beber a una mujer samaritana, que ella se extrañó porque judíos y samaritanos no se trataban y que conversaron, lo que sorprendió a los discípulos.
@@ -1147,9 +1147,9 @@ Respuesta: Pedir ayuda concreta, como «¿nos prestan ideas para el puesto?»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19390) · [Clase siguiente →](#cl-19392)
+[← Clase anterior](#cl-19774) · [Clase siguiente →](#cl-19776)
 
-### Clase 6 de 6: Repasamos la diversidad como riqueza {#cl-19392}
+### Clase 6 de 6: Repasamos la diversidad como riqueza {#cl-19776}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la diversidad enriquece a la sociedad y a la Iglesia» mediante la etapa de cierre y autoevaluación: repasar la imagen del cuerpo, el Pueblo de Dios, la acogida de Pedro y el diálogo junto al pozo, y cómo aportan grupos solidarios formados por personas distintas.
@@ -1396,7 +1396,7 @@ Respuesta: Inclusión, junto con servicio
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19391) · [Primera clase del OA siguiente →](rel-cat-6b-oar-06.md#cl-19381)
+[← Clase anterior](#cl-19775) · [Primera clase del OA siguiente →](rel-cat-6b-oar-06.md#cl-19765)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

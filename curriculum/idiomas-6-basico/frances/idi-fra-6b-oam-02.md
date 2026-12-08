@@ -44,9 +44,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20314) · [Clase 2](#cl-20315) · [Clase 3](#cl-20316) · [Clase 4](#cl-20317)
+**Clases de este OA:** [Clase 1](#cl-20698) · [Clase 2](#cl-20699) · [Clase 3](#cl-20700) · [Clase 4](#cl-20701)
 
-### Clase 1 de 4: Escucho a quién presentan {#cl-20314}
+### Clase 1 de 4: Escucho a quién presentan {#cl-20698}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer a la persona presentada y su relación con quien habla. Pertenece al módulo «Presentar a alguien y decir la nacionalidad» de la unidad «Moi, ma famille, mes amis», donde se aprende a presentar a un familiar o amigo y decir su nacionalidad.
@@ -283,9 +283,9 @@ Respuesta: Es su tía.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-6b-oam-01.md#cl-20313) · [Clase siguiente →](#cl-20315)
+[← Última clase del OA anterior](idi-fra-6b-oam-01.md#cl-20697) · [Clase siguiente →](#cl-20699)
 
-### Clase 2 de 4: Leo un álbum de familias del mundo {#cl-20315}
+### Clase 2 de 4: Leo un álbum de familias del mundo {#cl-20699}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: relacionar cada persona de la familia con su nombre y nacionalidad. Pertenece al módulo «Presentar a alguien y decir la nacionalidad» de la unidad «Moi, ma famille, mes amis», donde se aprende a presentar a un familiar o amigo y decir su nacionalidad.
@@ -524,9 +524,9 @@ Respuesta: «Elle est sénégalaise».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20314) · [Clase siguiente →](#cl-20316)
+[← Clase anterior](#cl-20698) · [Clase siguiente →](#cl-20700)
 
-### Clase 3 de 4: Escucho si habla de él o de ella {#cl-20316}
+### Clase 3 de 4: Escucho si habla de él o de ella {#cl-20700}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: discriminar el masculino y el femenino de las nacionalidades al oído. Pertenece al módulo «Presentar a alguien y decir la nacionalidad» de la unidad «Moi, ma famille, mes amis», donde se aprende a presentar a un familiar o amigo y decir su nacionalidad.
@@ -761,9 +761,9 @@ Respuesta: Él.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20315) · [Clase siguiente →](#cl-20317)
+[← Clase anterior](#cl-20699) · [Clase siguiente →](#cl-20701)
 
-### Clase 4 de 4: Escribo la presentación de un personaje {#cl-20317}
+### Clase 4 de 4: Escribo la presentación de un personaje {#cl-20701}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar y redactar una presentación breve en tercera persona. Pertenece al módulo «Presentar a alguien y decir la nacionalidad» de la unidad «Moi, ma famille, mes amis», donde se aprende a presentar a un familiar o amigo y decir su nacionalidad.
@@ -1006,7 +1006,7 @@ Respuesta: «Il a dix ans».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20316) · [Primera clase del OA siguiente →](idi-fra-6b-oam-03.md#cl-20318)
+[← Clase anterior](#cl-20700) · [Primera clase del OA siguiente →](idi-fra-6b-oam-03.md#cl-20702)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18317) · [Clase 2](#cl-18318) · [Clase 3](#cl-18319) · [Clase 4](#cl-18320) · [Clase 5](#cl-18321) · [Clase 6](#cl-18322)
+**Clases de este OA:** [Clase 1](#cl-18365) · [Clase 2](#cl-18366) · [Clase 3](#cl-18367) · [Clase 4](#cl-18368) · [Clase 5](#cl-18369) · [Clase 6](#cl-18370)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar datos e información geográfica para reconocer variables y patrones en relación {#cl-18317}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar datos e información geográfica para reconocer variables y patrones en relación {#cl-18365}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar datos e información geográfica para reconocer variables y patrones en relación» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Analizar datos e información geográfica para reconocer variables y patrones en relación.
@@ -249,9 +249,9 @@ Respuesta: 28.000 habitantes más
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-hgcs-nm1-oad-01.md#cl-18316) · [Clase siguiente →](#cl-18318)
+[← Última clase del OA anterior](epja-hgcs-nm1-oad-01.md#cl-18364) · [Clase siguiente →](#cl-18366)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar datos e información geográfica para reconocer variables y patrones en relación {#cl-18318}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar datos e información geográfica para reconocer variables y patrones en relación {#cl-18366}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar datos e información geográfica para reconocer variables y patrones en relación» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Analizar datos e información geográfica para reconocer variables y patrones en relación.
@@ -456,9 +456,9 @@ Respuesta: 20 %
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18317) · [Clase siguiente →](#cl-18319)
+[← Clase anterior](#cl-18365) · [Clase siguiente →](#cl-18367)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar datos e información geográfica para reconocer variables y patrones en relación {#cl-18319}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar datos e información geográfica para reconocer variables y patrones en relación {#cl-18367}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar datos e información geográfica para reconocer variables y patrones en relación» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Analizar datos e información geográfica para reconocer variables y patrones en relación.
@@ -663,9 +663,9 @@ Respuesta: 100 %
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18318) · [Clase siguiente →](#cl-18320)
+[← Clase anterior](#cl-18366) · [Clase siguiente →](#cl-18368)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Analizar datos e información geográfica para reconocer variables y patrones en relación {#cl-18320}
+### Clase 4 de 6: Practicar juntos con apoyo: Analizar datos e información geográfica para reconocer variables y patrones en relación {#cl-18368}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar datos e información geográfica para reconocer variables y patrones en relación» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Analizar datos e información geográfica para reconocer variables y patrones en relación.
@@ -870,9 +870,9 @@ Respuesta: No: la ubicación sola no explica el crecimiento
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18319) · [Clase siguiente →](#cl-18321)
+[← Clase anterior](#cl-18367) · [Clase siguiente →](#cl-18369)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar datos e información geográfica para reconocer variables y patrones en relación {#cl-18321}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar datos e información geográfica para reconocer variables y patrones en relación {#cl-18369}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar datos e información geográfica para reconocer variables y patrones en relación» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Analizar datos e información geográfica para reconocer variables y patrones en relación.
@@ -1077,9 +1077,9 @@ Respuesta: 5 personas por vivienda
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18320) · [Clase siguiente →](#cl-18322)
+[← Clase anterior](#cl-18368) · [Clase siguiente →](#cl-18370)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar datos e información geográfica para reconocer variables y patrones en relación {#cl-18322}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar datos e información geográfica para reconocer variables y patrones en relación {#cl-18370}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar datos e información geográfica para reconocer variables y patrones en relación» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Analizar datos e información geográfica para reconocer variables y patrones en relación.
@@ -1284,7 +1284,7 @@ Respuesta: Expone datos personales sin permiso
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18321) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-03.md#cl-18323)
+[← Clase anterior](#cl-18369) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-03.md#cl-18371)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

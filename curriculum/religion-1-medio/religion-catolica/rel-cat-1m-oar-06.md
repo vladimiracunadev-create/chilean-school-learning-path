@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19636) · [Clase 2](#cl-19637) · [Clase 3](#cl-19638) · [Clase 4](#cl-19639) · [Clase 5](#cl-19640) · [Clase 6](#cl-19641)
+**Clases de este OA:** [Clase 1](#cl-20020) · [Clase 2](#cl-20021) · [Clase 3](#cl-20022) · [Clase 4](#cl-20023) · [Clase 5](#cl-20024) · [Clase 6](#cl-20025)
 
-### Clase 1 de 6: La búsqueda de lo sagrado {#cl-19636}
+### Clase 1 de 6: La búsqueda de lo sagrado {#cl-20020}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «tradiciones religiosas, oración y respeto a la dignidad» mediante la etapa de experiencia y preguntas de partida: muchas personas buscan sentido mediante el silencio, la gratitud, la fiesta o el rito, y otras lo buscan sin religión; Hechos cuenta que Pablo, en Atenas, observó un altar dedicado a un dios desconocido y habló de la búsqueda de Dios.
@@ -263,9 +263,9 @@ Respuesta: El árbol parece muy valioso para ellos; falta preguntar si lo consid
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-1m-oar-04.md#cl-19629) · [Clase siguiente →](#cl-19637)
+[← Última clase del OA anterior](rel-cat-1m-oar-04.md#cl-20013) · [Clase siguiente →](#cl-20021)
 
-### Clase 2 de 6: La oración en la tradición cristiana {#cl-19637}
+### Clase 2 de 6: La oración en la tradición cristiana {#cl-20021}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «tradiciones religiosas, oración y respeto a la dignidad» mediante la etapa de lo que dice la fuente: Mateo cuenta que Jesús pidió orar sin buscar ser visto ni acumular palabras; Hechos cuenta que la primera comunidad perseveraba en la enseñanza, la comunión, la fracción del pan y las oraciones; el Catecismo distingue formas como bendición, petición, intercesión, acción de gracias y alabanza.
@@ -482,9 +482,9 @@ Respuesta: Contradice la actitud pedida; el problema es lucirse y no reunirse co
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19636) · [Clase siguiente →](#cl-19638)
+[← Clase anterior](#cl-20020) · [Clase siguiente →](#cl-20022)
 
-### Clase 3 de 6: Palabras para hablar de religiones y creencias {#cl-19638}
+### Clase 3 de 6: Palabras para hablar de religiones y creencias {#cl-20022}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «tradiciones religiosas, oración y respeto a la dignidad» mediante la etapa de comprensión y vocabulario: monoteísmo es creer en un solo Dios, politeísmo en varios dioses, ateísmo es no creer que exista Dios y agnosticismo es considerar que no se puede saber; Nostra aetate enseña que las religiones responden a preguntas profundas del ser humano y que la Iglesia no rechaza lo verdadero y santo que hay en ellas.
@@ -686,9 +686,9 @@ Respuesta: No se puede saber con esa frase; participar o no en ritos no basta
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19637) · [Clase siguiente →](#cl-19639)
+[← Clase anterior](#cl-20021) · [Clase siguiente →](#cl-20023)
 
-### Clase 4 de 6: Oración y comunidad en distintas tradiciones {#cl-19639}
+### Clase 4 de 6: Oración y comunidad en distintas tradiciones {#cl-20023}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «tradiciones religiosas, oración y respeto a la dignidad» mediante la etapa de ejemplo aplicado a la vida: el judaísmo celebra el sábado y se reúne en sinagogas; en el islam se ora cinco veces al día mirando hacia La Meca y se ayuna en Ramadán; en el budismo es importante la meditación; el pueblo mapuche celebra el nguillatún como ceremonia comunitaria de petición y agradecimiento.
@@ -890,9 +890,9 @@ Respuesta: «En el judaísmo se celebra el sábado, y las maneras de vivirlo pue
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19638) · [Clase siguiente →](#cl-19640)
+[← Clase anterior](#cl-20022) · [Clase siguiente →](#cl-20024)
 
-### Clase 5 de 6: Diálogo, libertad religiosa y dignidad {#cl-19640}
+### Clase 5 de 6: Diálogo, libertad religiosa y dignidad {#cl-20024}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «tradiciones religiosas, oración y respeto a la dignidad» mediante la etapa de diálogo y reflexión: Dignitatis humanae enseña que toda persona tiene derecho a la libertad religiosa, sin ser forzada a actuar contra su conciencia ni impedida de actuar según ella dentro de justos límites; Nostra aetate rechaza toda discriminación por religión, raza o condición.
@@ -1094,9 +1094,9 @@ Respuesta: No: la libertad de uno no permite forzar ni perjudicar a otro
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19639) · [Clase siguiente →](#cl-19641)
+[← Clase anterior](#cl-20023) · [Clase siguiente →](#cl-20025)
 
-### Clase 6 de 6: Cierre: evaluar con el criterio de la dignidad {#cl-19641}
+### Clase 6 de 6: Cierre: evaluar con el criterio de la dignidad {#cl-20025}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «tradiciones religiosas, oración y respeto a la dignidad» mediante la etapa de cierre y autoevaluación: repasar las formas de oración, las manifestaciones comunitarias, las posturas no creyentes y el criterio de respeto y promoción de la dignidad humana.
@@ -1309,7 +1309,7 @@ Respuesta: Falla el trato digno; corresponde detener los mensajes y pedir apoyo 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19640)
+[← Clase anterior](#cl-20024)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

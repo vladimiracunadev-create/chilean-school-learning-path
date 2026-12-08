@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18533) · [Clase 2](#cl-18534) · [Clase 3](#cl-18535) · [Clase 4](#cl-18536) · [Clase 5](#cl-18537) · [Clase 6](#cl-18538)
+**Clases de este OA:** [Clase 1](#cl-18581) · [Clase 2](#cl-18582) · [Clase 3](#cl-18583) · [Clase 4](#cl-18584) · [Clase 5](#cl-18585) · [Clase 6](#cl-18586)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Variar los parámetros de la función cuadrática {#cl-18533}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Variar los parámetros de la función cuadrática {#cl-18581}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «variar los parámetros de la función cuadrática» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Variar los parámetros de la función cuadrática.
@@ -248,9 +248,9 @@ Respuesta: f(2) = 7; vértice (0, −1)
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nm1-oad-05.md#cl-18532) · [Clase siguiente →](#cl-18534)
+[← Última clase del OA anterior](epja-mate-nm1-oad-05.md#cl-18580) · [Clase siguiente →](#cl-18582)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Variar los parámetros de la función cuadrática {#cl-18534}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Variar los parámetros de la función cuadrática {#cl-18582}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «variar los parámetros de la función cuadrática» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Variar los parámetros de la función cuadrática.
@@ -454,9 +454,9 @@ Respuesta: f(x) = x² − 1
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18533) · [Clase siguiente →](#cl-18535)
+[← Clase anterior](#cl-18581) · [Clase siguiente →](#cl-18583)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Variar los parámetros de la función cuadrática {#cl-18535}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Variar los parámetros de la función cuadrática {#cl-18583}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «variar los parámetros de la función cuadrática» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Variar los parámetros de la función cuadrática.
@@ -660,9 +660,9 @@ Respuesta: Eje x = −5; r(−2) = 9
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18534) · [Clase siguiente →](#cl-18536)
+[← Clase anterior](#cl-18582) · [Clase siguiente →](#cl-18584)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Variar los parámetros de la función cuadrática {#cl-18536}
+### Clase 4 de 6: Practicar juntos con apoyo: Variar los parámetros de la función cuadrática {#cl-18584}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «variar los parámetros de la función cuadrática» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Variar los parámetros de la función cuadrática.
@@ -866,9 +866,9 @@ Respuesta: B(2) = 9 es mayor que C(2) = 4
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18535) · [Clase siguiente →](#cl-18537)
+[← Clase anterior](#cl-18583) · [Clase siguiente →](#cl-18585)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Variar los parámetros de la función cuadrática {#cl-18537}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Variar los parámetros de la función cuadrática {#cl-18585}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «variar los parámetros de la función cuadrática» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Variar los parámetros de la función cuadrática.
@@ -1072,9 +1072,9 @@ Respuesta: C(2) = 18; sube 6
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18536) · [Clase siguiente →](#cl-18538)
+[← Clase anterior](#cl-18584) · [Clase siguiente →](#cl-18586)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Variar los parámetros de la función cuadrática {#cl-18538}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Variar los parámetros de la función cuadrática {#cl-18586}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «variar los parámetros de la función cuadrática» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Variar los parámetros de la función cuadrática.
@@ -1278,7 +1278,7 @@ Respuesta: (x − 5)²
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18537) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-07.md#cl-18539)
+[← Clase anterior](#cl-18585) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-07.md#cl-18587)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

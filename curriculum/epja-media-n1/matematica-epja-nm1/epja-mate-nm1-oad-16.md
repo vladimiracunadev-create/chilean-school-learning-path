@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18593) · [Clase 2](#cl-18594) · [Clase 3](#cl-18595) · [Clase 4](#cl-18596) · [Clase 5](#cl-18597) · [Clase 6](#cl-18598)
+**Clases de este OA:** [Clase 1](#cl-18641) · [Clase 2](#cl-18642) · [Clase 3](#cl-18643) · [Clase 4](#cl-18644) · [Clase 5](#cl-18645) · [Clase 6](#cl-18646)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Transferir las reglas aditiva y multiplicativa a otros contextos {#cl-18593}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Transferir las reglas aditiva y multiplicativa a otros contextos {#cl-18641}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «transferir las reglas aditiva y multiplicativa a otros contextos» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Transferir las reglas aditiva y multiplicativa a otros contextos.
@@ -250,9 +250,9 @@ Respuesta: 4/5
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nm1-oad-15.md#cl-18592) · [Clase siguiente →](#cl-18594)
+[← Última clase del OA anterior](epja-mate-nm1-oad-15.md#cl-18640) · [Clase siguiente →](#cl-18642)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Transferir las reglas aditiva y multiplicativa a otros contextos {#cl-18594}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Transferir las reglas aditiva y multiplicativa a otros contextos {#cl-18642}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «transferir las reglas aditiva y multiplicativa a otros contextos» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Transferir las reglas aditiva y multiplicativa a otros contextos.
@@ -458,9 +458,9 @@ Respuesta: 9/50
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18593) · [Clase siguiente →](#cl-18595)
+[← Clase anterior](#cl-18641) · [Clase siguiente →](#cl-18643)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Transferir las reglas aditiva y multiplicativa a otros contextos {#cl-18595}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Transferir las reglas aditiva y multiplicativa a otros contextos {#cl-18643}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «transferir las reglas aditiva y multiplicativa a otros contextos» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Transferir las reglas aditiva y multiplicativa a otros contextos.
@@ -666,9 +666,9 @@ Respuesta: 3/5
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18594) · [Clase siguiente →](#cl-18596)
+[← Clase anterior](#cl-18642) · [Clase siguiente →](#cl-18644)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Transferir las reglas aditiva y multiplicativa a otros contextos {#cl-18596}
+### Clase 4 de 6: Practicar juntos con apoyo: Transferir las reglas aditiva y multiplicativa a otros contextos {#cl-18644}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «transferir las reglas aditiva y multiplicativa a otros contextos» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Transferir las reglas aditiva y multiplicativa a otros contextos.
@@ -874,9 +874,9 @@ Respuesta: 48/125
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18595) · [Clase siguiente →](#cl-18597)
+[← Clase anterior](#cl-18643) · [Clase siguiente →](#cl-18645)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Transferir las reglas aditiva y multiplicativa a otros contextos {#cl-18597}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Transferir las reglas aditiva y multiplicativa a otros contextos {#cl-18645}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «transferir las reglas aditiva y multiplicativa a otros contextos» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Transferir las reglas aditiva y multiplicativa a otros contextos.
@@ -1082,9 +1082,9 @@ Respuesta: 4/125, o sea 3,2 %
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18596) · [Clase siguiente →](#cl-18598)
+[← Clase anterior](#cl-18644) · [Clase siguiente →](#cl-18646)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Transferir las reglas aditiva y multiplicativa a otros contextos {#cl-18598}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Transferir las reglas aditiva y multiplicativa a otros contextos {#cl-18646}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «transferir las reglas aditiva y multiplicativa a otros contextos» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Transferir las reglas aditiva y multiplicativa a otros contextos.
@@ -1290,7 +1290,7 @@ Respuesta: Al menos una dañada: 19 % (19/100), comprobado con el contrario
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18597)
+[← Clase anterior](#cl-18645)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

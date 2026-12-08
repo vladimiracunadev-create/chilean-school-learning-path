@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18377) · [Clase 2](#cl-18378) · [Clase 3](#cl-18379) · [Clase 4](#cl-18380) · [Clase 5](#cl-18381) · [Clase 6](#cl-18382)
+**Clases de este OA:** [Clase 1](#cl-18425) · [Clase 2](#cl-18426) · [Clase 3](#cl-18427) · [Clase 4](#cl-18428) · [Clase 5](#cl-18429) · [Clase 6](#cl-18430)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad {#cl-18377}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad {#cl-18425}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar y comunicar explicaciones sobre conflictos internos en chile en la segunda mitad» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad.
@@ -249,9 +249,9 @@ Respuesta: Cuatro causas
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-hgcs-nm1-oad-11.md#cl-18376) · [Clase siguiente →](#cl-18378)
+[← Última clase del OA anterior](epja-hgcs-nm1-oad-11.md#cl-18424) · [Clase siguiente →](#cl-18426)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad {#cl-18378}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad {#cl-18426}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar y comunicar explicaciones sobre conflictos internos en chile en la segunda mitad» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad.
@@ -456,9 +456,9 @@ Respuesta: Una causa social
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18377) · [Clase siguiente →](#cl-18379)
+[← Clase anterior](#cl-18425) · [Clase siguiente →](#cl-18427)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad {#cl-18379}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad {#cl-18427}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar y comunicar explicaciones sobre conflictos internos en chile en la segunda mitad» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad.
@@ -663,9 +663,9 @@ Respuesta: Hubo movilización social: desde 1983 hubo protestas nacionales (fuen
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18378) · [Clase siguiente →](#cl-18380)
+[← Clase anterior](#cl-18426) · [Clase siguiente →](#cl-18428)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad {#cl-18380}
+### Clase 4 de 6: Practicar juntos con apoyo: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad {#cl-18428}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar y comunicar explicaciones sobre conflictos internos en chile en la segunda mitad» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad.
@@ -870,9 +870,9 @@ Respuesta: Hubo decisión política: una autoridad sostuvo que se debía conocer
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18379) · [Clase siguiente →](#cl-18381)
+[← Clase anterior](#cl-18427) · [Clase siguiente →](#cl-18429)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad {#cl-18381}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad {#cl-18429}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar y comunicar explicaciones sobre conflictos internos en chile en la segunda mitad» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad.
@@ -1077,9 +1077,9 @@ Respuesta: Según varias fuentes, hubo inflación y escasez de productos
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18380) · [Clase siguiente →](#cl-18382)
+[← Clase anterior](#cl-18428) · [Clase siguiente →](#cl-18430)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad {#cl-18382}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad {#cl-18430}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar y comunicar explicaciones sobre conflictos internos en chile en la segunda mitad» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Elaborar y comunicar explicaciones sobre conflictos internos en Chile en la segunda mitad.
@@ -1284,7 +1284,7 @@ Respuesta: El plebiscito abrió el camino a elecciones libres, aunque quedaron t
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18381) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-13.md#cl-18383)
+[← Clase anterior](#cl-18429) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-13.md#cl-18431)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

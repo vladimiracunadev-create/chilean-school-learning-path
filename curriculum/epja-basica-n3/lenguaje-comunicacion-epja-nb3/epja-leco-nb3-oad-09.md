@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20096) · [Clase 2](#cl-20097) · [Clase 3](#cl-20098) · [Clase 4](#cl-20099) · [Clase 5](#cl-20100) · [Clase 6](#cl-20101)
+**Clases de este OA:** [Clase 1](#cl-20480) · [Clase 2](#cl-20481) · [Clase 3](#cl-20482) · [Clase 4](#cl-20483) · [Clase 5](#cl-20484) · [Clase 6](#cl-20485)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar una entrevista, usando como criterios sus componentes y estructura {#cl-20096}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar una entrevista, usando como criterios sus componentes y estructura {#cl-20480}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar una entrevista, usando como criterios sus componentes y estructura» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Analizar una entrevista, usando como criterios sus componentes y estructura.
@@ -250,9 +250,9 @@ Respuesta: El propósito es que los lectores conozcan cómo es un turno
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leco-nb3-oad-08.md#cl-20095) · [Clase siguiente →](#cl-20097)
+[← Última clase del OA anterior](epja-leco-nb3-oad-08.md#cl-20479) · [Clase siguiente →](#cl-20481)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar una entrevista, usando como criterios sus componentes y estructura {#cl-20097}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar una entrevista, usando como criterios sus componentes y estructura {#cl-20481}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar una entrevista, usando como criterios sus componentes y estructura» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Analizar una entrevista, usando como criterios sus componentes y estructura.
@@ -458,9 +458,9 @@ Respuesta: Su función es presentar y justificar a la entrevistada
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20096) · [Clase siguiente →](#cl-20098)
+[← Clase anterior](#cl-20480) · [Clase siguiente →](#cl-20482)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar una entrevista, usando como criterios sus componentes y estructura {#cl-20098}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar una entrevista, usando como criterios sus componentes y estructura {#cl-20482}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar una entrevista, usando como criterios sus componentes y estructura» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Analizar una entrevista, usando como criterios sus componentes y estructura.
@@ -667,9 +667,9 @@ Analiza esta entrevista en cuatro pasos: tema, temas de las preguntas, función 
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20097) · [Clase siguiente →](#cl-20099)
+[← Clase anterior](#cl-20481) · [Clase siguiente →](#cl-20483)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Analizar una entrevista, usando como criterios sus componentes y estructura {#cl-20099}
+### Clase 4 de 6: Practicar juntos con apoyo: Analizar una entrevista, usando como criterios sus componentes y estructura {#cl-20483}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar una entrevista, usando como criterios sus componentes y estructura» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Analizar una entrevista, usando como criterios sus componentes y estructura.
@@ -876,9 +876,9 @@ Completa la pauta (qué se pregunta, qué responde, hecho u opinión) para dos p
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20098) · [Clase siguiente →](#cl-20100)
+[← Clase anterior](#cl-20482) · [Clase siguiente →](#cl-20484)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar una entrevista, usando como criterios sus componentes y estructura {#cl-20100}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar una entrevista, usando como criterios sus componentes y estructura {#cl-20484}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar una entrevista, usando como criterios sus componentes y estructura» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Analizar una entrevista, usando como criterios sus componentes y estructura.
@@ -1082,9 +1082,9 @@ Respuesta: «¿Podría decirme cuándo me informarán el resultado?»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20099) · [Clase siguiente →](#cl-20101)
+[← Clase anterior](#cl-20483) · [Clase siguiente →](#cl-20485)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar una entrevista, usando como criterios sus componentes y estructura {#cl-20101}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar una entrevista, usando como criterios sus componentes y estructura {#cl-20485}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar una entrevista, usando como criterios sus componentes y estructura» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Analizar una entrevista, usando como criterios sus componentes y estructura.
@@ -1290,7 +1290,7 @@ Evalúa la entrevista con tres criterios y escribe una mejora. Termina con una f
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20100) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-10.md#cl-20102)
+[← Clase anterior](#cl-20484) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-10.md#cl-20486)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

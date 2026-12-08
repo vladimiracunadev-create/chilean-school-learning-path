@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19976) · [Clase 2](#cl-19977) · [Clase 3](#cl-19978) · [Clase 4](#cl-19979) · [Clase 5](#cl-19980) · [Clase 6](#cl-19981)
+**Clases de este OA:** [Clase 1](#cl-20360) · [Clase 2](#cl-20361) · [Clase 3](#cl-20362) · [Clase 4](#cl-20363) · [Clase 5](#cl-20364) · [Clase 6](#cl-20365)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Organizar y presentar datos sobre la célula {#cl-19976}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Organizar y presentar datos sobre la célula {#cl-20360}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar y presentar datos sobre la célula» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Organizar y presentar datos sobre la célula.
@@ -250,9 +250,9 @@ Respuesta: Levadura: una; perro: muchas
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-cnat-nb3-oad-04.md#cl-19975) · [Clase siguiente →](#cl-19977)
+[← Última clase del OA anterior](epja-cnat-nb3-oad-04.md#cl-20359) · [Clase siguiente →](#cl-20361)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Organizar y presentar datos sobre la célula {#cl-19977}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Organizar y presentar datos sobre la célula {#cl-20361}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar y presentar datos sobre la célula» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Organizar y presentar datos sobre la célula.
@@ -458,9 +458,9 @@ Respuesta: Las tres comparten membrana y citoplasma
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19976) · [Clase siguiente →](#cl-19978)
+[← Clase anterior](#cl-20360) · [Clase siguiente →](#cl-20362)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Organizar y presentar datos sobre la célula {#cl-19978}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Organizar y presentar datos sobre la célula {#cl-20362}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar y presentar datos sobre la célula» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Organizar y presentar datos sobre la célula.
@@ -666,9 +666,9 @@ Respuesta: La barra más alta es la del vaso 1
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19977) · [Clase siguiente →](#cl-19979)
+[← Clase anterior](#cl-20361) · [Clase siguiente →](#cl-20363)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Organizar y presentar datos sobre la célula {#cl-19979}
+### Clase 4 de 6: Practicar juntos con apoyo: Organizar y presentar datos sobre la célula {#cl-20363}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar y presentar datos sobre la célula» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Organizar y presentar datos sobre la célula.
@@ -873,9 +873,9 @@ Respuesta: El punto queda en (3 minutos; 5 cm)
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19978) · [Clase siguiente →](#cl-19980)
+[← Clase anterior](#cl-20362) · [Clase siguiente →](#cl-20364)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Organizar y presentar datos sobre la célula {#cl-19980}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Organizar y presentar datos sobre la célula {#cl-20364}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar y presentar datos sobre la célula» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Organizar y presentar datos sobre la célula.
@@ -1079,9 +1079,9 @@ Respuesta: A ganó 1 g y B perdió 3 g en promedio
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19979) · [Clase siguiente →](#cl-19981)
+[← Clase anterior](#cl-20363) · [Clase siguiente →](#cl-20365)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Organizar y presentar datos sobre la célula {#cl-19981}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Organizar y presentar datos sobre la célula {#cl-20365}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar y presentar datos sobre la célula» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Organizar y presentar datos sobre la célula.
@@ -1285,7 +1285,7 @@ Respuesta: El glóbulo se arruga
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19980) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-06.md#cl-19982)
+[← Clase anterior](#cl-20364) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-06.md#cl-20366)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

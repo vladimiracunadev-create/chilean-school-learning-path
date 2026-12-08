@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20132) · [Clase 2](#cl-20133) · [Clase 3](#cl-20134) · [Clase 4](#cl-20135) · [Clase 5](#cl-20136) · [Clase 6](#cl-20137)
+**Clases de este OA:** [Clase 1](#cl-20516) · [Clase 2](#cl-20517) · [Clase 3](#cl-20518) · [Clase 4](#cl-20519) · [Clase 5](#cl-20520) · [Clase 6](#cl-20521)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar personajes tipos presentes en las obras dramáticas {#cl-20132}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar personajes tipos presentes en las obras dramáticas {#cl-20516}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar personajes tipos presentes en las obras dramáticas» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Analizar personajes tipos presentes en las obras dramáticas.
@@ -248,9 +248,9 @@ Respuesta: Critica la falsa sabiduría
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leco-nb3-oad-14.md#cl-20131) · [Clase siguiente →](#cl-20133)
+[← Última clase del OA anterior](epja-leco-nb3-oad-14.md#cl-20515) · [Clase siguiente →](#cl-20517)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar personajes tipos presentes en las obras dramáticas {#cl-20133}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar personajes tipos presentes en las obras dramáticas {#cl-20517}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar personajes tipos presentes en las obras dramáticas» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Analizar personajes tipos presentes en las obras dramáticas.
@@ -455,9 +455,9 @@ Respuesta: El contraste produce risa
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20132) · [Clase siguiente →](#cl-20134)
+[← Clase anterior](#cl-20516) · [Clase siguiente →](#cl-20518)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar personajes tipos presentes en las obras dramáticas {#cl-20134}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar personajes tipos presentes en las obras dramáticas {#cl-20518}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar personajes tipos presentes en las obras dramáticas» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Analizar personajes tipos presentes en las obras dramáticas.
@@ -661,9 +661,9 @@ Respuesta: Toño es un criado astuto en versión de oficina, movido por lealtad
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20133) · [Clase siguiente →](#cl-20135)
+[← Clase anterior](#cl-20517) · [Clase siguiente →](#cl-20519)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Analizar personajes tipos presentes en las obras dramáticas {#cl-20135}
+### Clase 4 de 6: Practicar juntos con apoyo: Analizar personajes tipos presentes en las obras dramáticas {#cl-20519}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar personajes tipos presentes en las obras dramáticas» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Analizar personajes tipos presentes en las obras dramáticas.
@@ -869,9 +869,9 @@ Respuesta: Critica la falsedad por conveniencia
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20134) · [Clase siguiente →](#cl-20136)
+[← Clase anterior](#cl-20518) · [Clase siguiente →](#cl-20520)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar personajes tipos presentes en las obras dramáticas {#cl-20136}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar personajes tipos presentes en las obras dramáticas {#cl-20520}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar personajes tipos presentes en las obras dramáticas» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Analizar personajes tipos presentes en las obras dramáticas.
@@ -1075,9 +1075,9 @@ Respuesta: La suposición daña a quien trabaja
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20135) · [Clase siguiente →](#cl-20137)
+[← Clase anterior](#cl-20519) · [Clase siguiente →](#cl-20521)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar personajes tipos presentes en las obras dramáticas {#cl-20137}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar personajes tipos presentes en las obras dramáticas {#cl-20521}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar personajes tipos presentes en las obras dramáticas» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Analizar personajes tipos presentes en las obras dramáticas.
@@ -1283,7 +1283,7 @@ Respuesta: Es un personaje estático
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20136) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-16.md#cl-20138)
+[← Clase anterior](#cl-20520) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-16.md#cl-20522)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

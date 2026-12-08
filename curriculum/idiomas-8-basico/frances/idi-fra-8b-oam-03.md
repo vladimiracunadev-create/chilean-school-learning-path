@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20516) · [Clase 2](#cl-20517) · [Clase 3](#cl-20518) · [Clase 4](#cl-20519) · [Clase 5](#cl-20520) · [Clase 6](#cl-20521) · [Clase 7](#cl-20522) · [Clase 8](#cl-20523)
+**Clases de este OA:** [Clase 1](#cl-20900) · [Clase 2](#cl-20901) · [Clase 3](#cl-20902) · [Clase 4](#cl-20903) · [Clase 5](#cl-20904) · [Clase 6](#cl-20905) · [Clase 7](#cl-20906) · [Clase 8](#cl-20907)
 
-### Clase 1 de 8: Escucho peticiones en una oficina de informaciones {#cl-20516}
+### Clase 1 de 8: Escucho peticiones en una oficina de informaciones {#cl-20900}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer qué se pide y si el trato es de tú o de usted. Pertenece al módulo «Pedir con cortesía e invitar» de la unidad «Moi et les autres», donde se aprende a pedir y dar información, instrucciones e invitaciones con fórmulas corteses.
@@ -293,9 +293,9 @@ Respuesta: Una entrada o boleto.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-8b-oam-02.md#cl-20515) · [Clase siguiente →](#cl-20517)
+[← Última clase del OA anterior](idi-fra-8b-oam-02.md#cl-20899) · [Clase siguiente →](#cl-20901)
 
-### Clase 2 de 8: Leo una invitación curiosa {#cl-20517}
+### Clase 2 de 8: Leo una invitación curiosa {#cl-20901}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: clasificar las frases según informen, pidan o inviten. Pertenece al módulo «Pedir con cortesía e invitar» de la unidad «Moi et les autres», donde se aprende a pedir y dar información, instrucciones e invitaciones con fórmulas corteses.
@@ -538,9 +538,9 @@ Respuesta: Pide algo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20516) · [Clase siguiente →](#cl-20518)
+[← Clase anterior](#cl-20900) · [Clase siguiente →](#cl-20902)
 
-### Clase 3 de 8: Escribo peticiones corteses {#cl-20518}
+### Clase 3 de 8: Escribo peticiones corteses {#cl-20902}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: transformar órdenes directas en peticiones con condicional. Pertenece al módulo «Pedir con cortesía e invitar» de la unidad «Moi et les autres», donde se aprende a pedir y dar información, instrucciones e invitaciones con fórmulas corteses.
@@ -779,9 +779,9 @@ Respuesta: Pourriez-vous parler moins fort, s’il vous plaît ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20517) · [Clase siguiente →](#cl-20519)
+[← Clase anterior](#cl-20901) · [Clase siguiente →](#cl-20903)
 
-### Clase 4 de 8: Llamo por teléfono para invitar {#cl-20519}
+### Clase 4 de 8: Llamo por teléfono para invitar {#cl-20903}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: simular una llamada con saludo, invitación y despedida. Pertenece al módulo «Pedir con cortesía e invitar» de la unidad «Moi et les autres», donde se aprende a pedir y dar información, instrucciones e invitaciones con fórmulas corteses.
@@ -1022,9 +1022,9 @@ Respuesta: Bonjour, Monsieur. Pourrais-je parler à Hugo, s’il vous plaît ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20518) · [Clase siguiente →](#cl-20520)
+[← Clase anterior](#cl-20902) · [Clase siguiente →](#cl-20904)
 
-### Clase 5 de 8: Escucho instrucciones para llegar a la fiesta {#cl-20520}
+### Clase 5 de 8: Escucho instrucciones para llegar a la fiesta {#cl-20904}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: anotar día, hora, lugar y lo que hay que llevar. Pertenece al módulo «Pedir con cortesía e invitar» de la unidad «Moi et les autres», donde se aprende a pedir y dar información, instrucciones e invitaciones con fórmulas corteses.
@@ -1265,9 +1265,9 @@ Respuesta: No, es opcional.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20519) · [Clase siguiente →](#cl-20521)
+[← Clase anterior](#cl-20903) · [Clase siguiente →](#cl-20905)
 
-### Clase 6 de 8: Escribo con lui y leur {#cl-20521}
+### Clase 6 de 8: Escribo con lui y leur {#cl-20905}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: reemplazar a la persona que recibe el mensaje sin perder el sentido. Pertenece al módulo «Pedir con cortesía e invitar» de la unidad «Moi et les autres», donde se aprende a pedir y dar información, instrucciones e invitaciones con fórmulas corteses.
@@ -1500,9 +1500,9 @@ Respuesta: Tu dois leur répondre.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20520) · [Clase siguiente →](#cl-20522)
+[← Clase anterior](#cl-20904) · [Clase siguiente →](#cl-20906)
 
-### Clase 7 de 8: Escribo una carta para agradecer una invitación {#cl-20522}
+### Clase 7 de 8: Escribo una carta para agradecer una invitación {#cl-20906}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar saludo, agradecimiento, respuesta y despedida. Pertenece al módulo «Pedir con cortesía e invitar» de la unidad «Moi et les autres», donde se aprende a pedir y dar información, instrucciones e invitaciones con fórmulas corteses.
@@ -1747,9 +1747,9 @@ Respuesta: Je vous remercie. Malheureusement, je ne peux pas venir parce que je 
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20521) · [Clase siguiente →](#cl-20523)
+[← Clase anterior](#cl-20905) · [Clase siguiente →](#cl-20907)
 
-### Clase 8 de 8: Pido informes en un centro cultural {#cl-20523}
+### Clase 8 de 8: Pido informes en un centro cultural {#cl-20907}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: hacer preguntas corteses sobre horarios y precios. Pertenece al módulo «Pedir con cortesía e invitar» de la unidad «Moi et les autres», donde se aprende a pedir y dar información, instrucciones e invitaciones con fórmulas corteses.
@@ -1992,7 +1992,7 @@ Respuesta: Pardon, pourriez-vous répéter le prix ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20522) · [Primera clase del OA siguiente →](idi-fra-8b-oam-04.md#cl-20524)
+[← Clase anterior](#cl-20906) · [Primera clase del OA siguiente →](idi-fra-8b-oam-04.md#cl-20908)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

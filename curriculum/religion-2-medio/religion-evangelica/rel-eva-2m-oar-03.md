@@ -54,9 +54,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19730) · [Clase 2](#cl-19731) · [Clase 3](#cl-19732) · [Clase 4](#cl-19733) · [Clase 5](#cl-19734) · [Clase 6](#cl-19735) · [Clase 7](#cl-19736) · [Clase 8](#cl-19737) · [Clase 9](#cl-19738) · [Clase 10](#cl-19739)
+**Clases de este OA:** [Clase 1](#cl-20114) · [Clase 2](#cl-20115) · [Clase 3](#cl-20116) · [Clase 4](#cl-20117) · [Clase 5](#cl-20118) · [Clase 6](#cl-20119) · [Clase 7](#cl-20120) · [Clase 8](#cl-20121) · [Clase 9](#cl-20122) · [Clase 10](#cl-20123)
 
-### Clase 1 de 10: Principios divinos y responsabilidad humana {#cl-19730}
+### Clase 1 de 10: Principios divinos y responsabilidad humana {#cl-20114}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Principios divinos y responsabilidad humana» (unidad 3, objetivo 1): según el programa evangélico, los bienes pertenecen a Dios y las personas los administran como mayordomos; los textos hablan de trabajar, usar bien lo recibido, compartir y no vivir con ansiedad por el dinero.
@@ -329,9 +329,9 @@ Respuesta: $4.000
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-2m-oar-02.md#cl-19729) · [Clase siguiente →](#cl-19731)
+[← Última clase del OA anterior](rel-eva-2m-oar-02.md#cl-20113) · [Clase siguiente →](#cl-20115)
 
-### Clase 2 de 10: Bases bíblicas de la economía {#cl-19731}
+### Clase 2 de 10: Bases bíblicas de la economía {#cl-20115}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Bases bíblicas de la economía» (unidad 3, objetivo 2): la tradición enseña principios económicos: producir con trabajo, honrar a Dios con lo que se tiene, planificar los gastos, recompensar a quien trabaja y estar contentos; los textos usan imágenes del cultivo y de la construcción.
@@ -557,9 +557,9 @@ Respuesta: Planificar antes de gastar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19730) · [Clase siguiente →](#cl-19732)
+[← Clase anterior](#cl-20114) · [Clase siguiente →](#cl-20116)
 
-### Clase 3 de 10: El dinero y el trabajo según la Palabra {#cl-19732}
+### Clase 3 de 10: El dinero y el trabajo según la Palabra {#cl-20116}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El dinero y el trabajo según la Palabra» (unidad 3, objetivo 3): según el programa, la Biblia valora el esfuerzo constante sobre la ganancia rápida y enseña a no confiar en la riqueza incierta sino en Dios; el creyente es responsable de su trabajo y de sus finanzas.
@@ -777,9 +777,9 @@ Respuesta: Prudencia: dudar de ganancias rápidas y sin riesgo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19731) · [Clase siguiente →](#cl-19733)
+[← Clase anterior](#cl-20115) · [Clase siguiente →](#cl-20117)
 
-### Clase 4 de 10: El cristiano frente a la avaricia {#cl-19733}
+### Clase 4 de 10: El cristiano frente a la avaricia {#cl-20117}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El cristiano frente a la avaricia» (unidad 3, objetivo 4): según los textos, la avaricia es el deseo de tener siempre más; el programa enseña que quien ama el dinero no se satisface y que la vida no consiste en acumular posesiones.
@@ -997,9 +997,9 @@ Respuesta: La insatisfacción permanente
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19732) · [Clase siguiente →](#cl-19734)
+[← Clase anterior](#cl-20116) · [Clase siguiente →](#cl-20118)
 
-### Clase 5 de 10: La avaricia y sus efectos para la sociedad {#cl-19734}
+### Clase 5 de 10: La avaricia y sus efectos para la sociedad {#cl-20118}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La avaricia y sus efectos para la sociedad» (unidad 3, objetivo 5): la tradición enseña que el amor al dinero lleva a engañar y a descuidar al necesitado; los textos la relacionan con tentaciones, fortunas hechas con mentira y la parábola de un rico que no veía al pobre de su puerta.
@@ -1228,9 +1228,9 @@ Respuesta: La indiferencia ante quien sufre
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19733) · [Clase siguiente →](#cl-19735)
+[← Clase anterior](#cl-20117) · [Clase siguiente →](#cl-20119)
 
-### Clase 6 de 10: El servidor fiel de Dios {#cl-19735}
+### Clase 6 de 10: El servidor fiel de Dios {#cl-20119}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El servidor fiel de Dios» (unidad 3, objetivo 6): según el programa, el trabajo bien hecho y la fidelidad son parte de la vida de fe; los textos hablan de ser considerado fiel, de trabajar con constancia y de ser fiel en lo pequeño.
@@ -1456,9 +1456,9 @@ Respuesta: No cumple: el perfil pide trabajar bien incluso sin ser observado
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19734) · [Clase siguiente →](#cl-19736)
+[← Clase anterior](#cl-20118) · [Clase siguiente →](#cl-20120)
 
-### Clase 7 de 10: La perspectiva bíblica frente al materialismo {#cl-19736}
+### Clase 7 de 10: La perspectiva bíblica frente al materialismo {#cl-20120}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La perspectiva bíblica frente al materialismo» (unidad 3, objetivo 7): la tradición enseña que las cosas materiales son temporales: los textos hablan de acumular tesoros que no se pierden, de que nadie puede servir a dos señores y de que el corazón sigue a lo que más se valora.
@@ -1681,9 +1681,9 @@ Respuesta: Programa: la economía debe servir a las personas. Otra postura: lo c
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19735) · [Clase siguiente →](#cl-19737)
+[← Clase anterior](#cl-20119) · [Clase siguiente →](#cl-20121)
 
-### Clase 8 de 10: Los beneficios de la generosidad {#cl-19737}
+### Clase 8 de 10: Los beneficios de la generosidad {#cl-20121}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los beneficios de la generosidad» (unidad 3, objetivo 8): según los textos, quien da con alegría recibe y comparte; el programa enseña que la generosidad beneficia a quien da, a quien recibe y a la sociedad, sin que dar sea una forma de comprar bendiciones.
@@ -1901,9 +1901,9 @@ Respuesta: Que dar no es una forma de comprar bendiciones
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19736) · [Clase siguiente →](#cl-19738)
+[← Clase anterior](#cl-20120) · [Clase siguiente →](#cl-20122)
 
-### Clase 9 de 10: La iglesia opuesta al amor al dinero {#cl-19738}
+### Clase 9 de 10: La iglesia opuesta al amor al dinero {#cl-20122}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La iglesia opuesta al amor al dinero» (unidad 3, objetivo 9): según el programa, la iglesia busca ser una comunidad donde se comparte y no se persigue el dinero como meta; los textos advierten contra el amor al dinero, contra agotarse por enriquecerse y piden contentamiento.
@@ -2126,9 +2126,9 @@ Respuesta: No, porque no hay reparto razonable
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19737) · [Clase siguiente →](#cl-19739)
+[← Clase anterior](#cl-20121) · [Clase siguiente →](#cl-20123)
 
-### Clase 10 de 10: La dependencia de Dios y la prosperidad como fin {#cl-19739}
+### Clase 10 de 10: La dependencia de Dios y la prosperidad como fin {#cl-20123}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La dependencia de Dios y la prosperidad como fin» (unidad 3, objetivo 10): la tradición enseña que Dios cuida y que la confianza no depende de tener más; el programa advierte contra convertir la riqueza en meta de la fe y valora el contentamiento.
@@ -2358,7 +2358,7 @@ Respuesta: Que no se debe juzgar a las personas por su situación económica
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19738) · [Primera clase del OA siguiente →](rel-eva-2m-oar-04.md#cl-19740)
+[← Clase anterior](#cl-20122) · [Primera clase del OA siguiente →](rel-eva-2m-oar-04.md#cl-20124)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

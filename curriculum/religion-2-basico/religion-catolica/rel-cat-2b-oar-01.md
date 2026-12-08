@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19068) · [Clase 2](#cl-19069) · [Clase 3](#cl-19070) · [Clase 4](#cl-19071) · [Clase 5](#cl-19072) · [Clase 6](#cl-19073)
+**Clases de este OA:** [Clase 1](#cl-19452) · [Clase 2](#cl-19453) · [Clase 3](#cl-19454) · [Clase 4](#cl-19455) · [Clase 5](#cl-19456) · [Clase 6](#cl-19457)
 
-### Clase 1 de 6: Un lugar cuidado y un lugar descuidado {#cl-19068}
+### Clase 1 de 6: Un lugar cuidado y un lugar descuidado {#cl-19452}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «responsables de cuidar la naturaleza» mediante la etapa de experiencia y preguntas de partida: lo que hacen las personas puede cuidar o dañar el entorno, y eso afecta a quienes viven en él, personas, plantas y animales.
@@ -267,9 +267,9 @@ Respuesta: Porque la basura afecta a los animales
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-2b-oar-04.md#cl-19079) · [Clase siguiente →](#cl-19069)
+[← Última clase del OA anterior](rel-cat-2b-oar-04.md#cl-19463) · [Clase siguiente →](#cl-19453)
 
-### Clase 2 de 6: El relato: la tierra también descansa {#cl-19069}
+### Clase 2 de 6: El relato: la tierra también descansa {#cl-19453}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «responsables de cuidar la naturaleza» mediante la etapa de lo que dice la fuente: el libro del Levítico cuenta que Dios indicó a Moisés sembrar los campos seis años y dejar descansar la tierra el séptimo.
@@ -484,9 +484,9 @@ Respuesta: Cualquiera de los años 1 al 6
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19068) · [Clase siguiente →](#cl-19070)
+[← Clase anterior](#cl-19452) · [Clase siguiente →](#cl-19454)
 
-### Clase 3 de 6: Palabras para entender: responsabilidad, bien común y casa común {#cl-19070}
+### Clase 3 de 6: Palabras para entender: responsabilidad, bien común y casa común {#cl-19454}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «responsables de cuidar la naturaleza» mediante la etapa de comprensión y vocabulario: en esta tradición se llama casa común a la Tierra que todos comparten; ser responsable es hacerse cargo de lo propio para el bien de todos.
@@ -706,9 +706,9 @@ Respuesta: Seca el agua y riega con más cuidado
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19069) · [Clase siguiente →](#cl-19071)
+[← Clase anterior](#cl-19453) · [Clase siguiente →](#cl-19455)
 
-### Clase 4 de 6: Un proyecto para no desperdiciar {#cl-19071}
+### Clase 4 de 6: Un proyecto para no desperdiciar {#cl-19455}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «responsables de cuidar la naturaleza» mediante la etapa de ejemplo aplicado a la vida: el relato de Juan cuenta que, después de compartir el pan, Jesús pidió recoger lo que sobró para que nada se perdiera; se puede planear qué hacer, quién y cuándo.
@@ -930,9 +930,9 @@ Respuesta: Recoger lo sobrante para aprovecharlo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19070) · [Clase siguiente →](#cl-19072)
+[← Clase anterior](#cl-19454) · [Clase siguiente →](#cl-19456)
 
-### Clase 5 de 6: Distintas razones, una tarea compartida {#cl-19072}
+### Clase 5 de 6: Distintas razones, una tarea compartida {#cl-19456}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «responsables de cuidar la naturaleza» mediante la etapa de diálogo y reflexión: para quienes creen, cuidar la naturaleza responde a un regalo de Dios; otras personas la cuidan por otras razones, y todas pueden colaborar.
@@ -1156,9 +1156,9 @@ Respuesta: La tarea de reciclar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19071) · [Clase siguiente →](#cl-19073)
+[← Clase anterior](#cl-19455) · [Clase siguiente →](#cl-19457)
 
-### Clase 6 de 6: Repasamos nuestra responsabilidad {#cl-19073}
+### Clase 6 de 6: Repasamos nuestra responsabilidad {#cl-19457}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «responsables de cuidar la naturaleza» mediante la etapa de cierre y autoevaluación: repasar el descanso de la tierra, la casa común y las acciones concretas que hacen bien al entorno.
@@ -1387,7 +1387,7 @@ Respuesta: Una persona encargada y un día de riego
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19072) · [Primera clase del OA siguiente →](rel-cat-2b-oar-02.md#cl-19056)
+[← Clase anterior](#cl-19456) · [Primera clase del OA siguiente →](rel-cat-2b-oar-02.md#cl-19440)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

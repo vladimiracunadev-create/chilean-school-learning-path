@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20078) · [Clase 2](#cl-20079) · [Clase 3](#cl-20080) · [Clase 4](#cl-20081) · [Clase 5](#cl-20082) · [Clase 6](#cl-20083)
+**Clases de este OA:** [Clase 1](#cl-20462) · [Clase 2](#cl-20463) · [Clase 3](#cl-20464) · [Clase 4](#cl-20465) · [Clase 5](#cl-20466) · [Clase 6](#cl-20467)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar la información de un texto no literario {#cl-20078}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar la información de un texto no literario {#cl-20462}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar la información de un texto no literario» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Analizar la información de un texto no literario.
@@ -248,9 +248,9 @@ Respuesta: Idea principal: lavarse las manos antes de cocinar cuida a la familia
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leco-nb3-oad-05.md#cl-20077) · [Clase siguiente →](#cl-20079)
+[← Última clase del OA anterior](epja-leco-nb3-oad-05.md#cl-20461) · [Clase siguiente →](#cl-20463)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar la información de un texto no literario {#cl-20079}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar la información de un texto no literario {#cl-20463}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar la información de un texto no literario» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Analizar la información de un texto no literario.
@@ -454,9 +454,9 @@ Respuesta: El pronombre mantiene el tema sin repetir el nombre.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20078) · [Clase siguiente →](#cl-20080)
+[← Clase anterior](#cl-20462) · [Clase siguiente →](#cl-20464)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar la información de un texto no literario {#cl-20080}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar la información de un texto no literario {#cl-20464}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar la información de un texto no literario» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Analizar la información de un texto no literario.
@@ -660,9 +660,9 @@ Respuesta: «Incesante» significa que no se detiene.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20079) · [Clase siguiente →](#cl-20081)
+[← Clase anterior](#cl-20463) · [Clase siguiente →](#cl-20465)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Analizar la información de un texto no literario {#cl-20081}
+### Clase 4 de 6: Practicar juntos con apoyo: Analizar la información de un texto no literario {#cl-20465}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar la información de un texto no literario» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Analizar la información de un texto no literario.
@@ -806,8 +806,8 @@ Respuesta: El resumen agrega información que no está.
 - **R1.** A) El reciclaje de papel en la oficina. Todas las oraciones tratan del papel que se recicla.
 - **R2.** A) Reciclar en la oficina se logra con cambios simples. Los demás datos muestran esos cambios simples y su resultado.
 - **R3.** B) a otra caja. La tercera oración las separa de las reutilizables.
-- **C1.** 4resmas. Antes eran 10 y ahora son 6. Cálculo: 10 − 6 = 4.
-- **C2.** 18resmas. Seis resmas por cada uno de los tres meses. Cálculo: 6 × 3 = 18.
+- **C1.** 4 resmas. Antes eran 10 y ahora son 6. Cálculo: 10 − 6 = 4.
+- **C2.** 18 resmas. Seis resmas por cada uno de los tres meses. Cálculo: 6 × 3 = 18.
 - **C3.** B) mostrar un resultado del reciclaje. Evidencia que la práctica tuvo efecto.
 - **A1.** A) Habla de reciclaje.. Solo nombra el asunto sin decir nada de él.
 - **A2.** C) El reciclaje hizo felices a todos los trabajadores. El texto no habla de cómo se sienten las personas.
@@ -866,9 +866,9 @@ Respuesta: El resumen agrega información que no está.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20080) · [Clase siguiente →](#cl-20082)
+[← Clase anterior](#cl-20464) · [Clase siguiente →](#cl-20466)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar la información de un texto no literario {#cl-20082}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar la información de un texto no literario {#cl-20466}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar la información de un texto no literario» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Analizar la información de un texto no literario.
@@ -1012,7 +1012,7 @@ Respuesta: Idea principal: tomar agua y pausar ayuda a enfrentar el calor.
 - **R1.** C) Las caídas al mismo nivel. La primera oración anuncia de qué se hablará.
 - **R2.** A) Un piso mojado, cables o cajas. La segunda oración enumera esas causas.
 - **R3.** B) limpiarlo de inmediato. La charla pide limpiar los derrames enseguida.
-- **C1.** 4medidas. Limpiar, señalizar, ordenar y usar calzado suman cuatro. Cálculo: 1 + 1 + 1 + 1 = 4.
+- **C1.** 4 medidas. Limpiar, señalizar, ordenar y usar calzado suman cuatro. Cálculo: 1 + 1 + 1 + 1 = 4.
 - **C2.** B) las caídas. El pronombre recupera el tema de la charla.
 - **C3.** C) Las caídas se previenen con orden, limpieza y avisos. Une el problema con las medidas.
 - **A1.** C) limpiar / señalizar / ordenar / calzado / avisar. Contiene todas las acciones en pocas palabras.
@@ -1072,9 +1072,9 @@ Respuesta: Idea principal: tomar agua y pausar ayuda a enfrentar el calor.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20081) · [Clase siguiente →](#cl-20083)
+[← Clase anterior](#cl-20465) · [Clase siguiente →](#cl-20467)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar la información de un texto no literario {#cl-20083}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar la información de un texto no literario {#cl-20467}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar la información de un texto no literario» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Analizar la información de un texto no literario.
@@ -1218,8 +1218,8 @@ Respuesta: «La biblioteca presta libros y ofrece otros servicios».
 - **R1.** A) Los servicios de la biblioteca comunal. El texto enumera lo que la biblioteca ofrece.
 - **R2.** B) La biblioteca apoya a la comunidad con varios servicios. Reúne los distintos servicios y la frase final.
 - **R3.** C) Venta de libros. El texto habla de préstamo y no de venta.
-- **C1.** 600visitas. Al total de visitas se le restan las 300 de computadores. Cálculo: 900 − 300 = 600.
-- **C2.** 75visitas. Se divide el total anual de visitas entre los doce meses. Cálculo: 900/12 = 75.
+- **C1.** 600 visitas. Al total de visitas se le restan las 300 de computadores. Cálculo: 900 − 300 = 600.
+- **C2.** 75 visitas. Se divide el total anual de visitas entre los doce meses. Cálculo: 900/12 = 75.
 - **C3.** A) vendrán otras cosas que ofrece. La expresión abre la lista de otros servicios.
 - **A1.** B) 300 visitas fueron para usarlos. La cifra respalda el uso de ese servicio.
 - **A2.** A) equivocado: el total fue 900. Las 300 visitas son solo las de computadores.
@@ -1278,7 +1278,7 @@ Respuesta: «La biblioteca presta libros y ofrece otros servicios».
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20082) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-07.md#cl-20084)
+[← Clase anterior](#cl-20466) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-07.md#cl-20468)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

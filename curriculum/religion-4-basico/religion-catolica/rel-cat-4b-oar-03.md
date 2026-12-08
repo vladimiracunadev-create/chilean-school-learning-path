@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19205) · [Clase 2](#cl-19206) · [Clase 3](#cl-19207) · [Clase 4](#cl-19208) · [Clase 5](#cl-19209) · [Clase 6](#cl-19210)
+**Clases de este OA:** [Clase 1](#cl-19589) · [Clase 2](#cl-19590) · [Clase 3](#cl-19591) · [Clase 4](#cl-19592) · [Clase 5](#cl-19593) · [Clase 6](#cl-19594)
 
-### Clase 1 de 6: Muchas formas de decir algo {#cl-19205}
+### Clase 1 de 6: Muchas formas de decir algo {#cl-19589}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «formas de comunicarse con las personas y con Dios» mediante la etapa de experiencia y preguntas de partida: las personas comunican lo que piensan y sienten con palabras, gestos, escritura, dibujos, música y silencios.
@@ -256,9 +256,9 @@ Respuesta: Mostrando con un gesto que necesita un lápiz, o con una nota corta
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-4b-oar-01.md#cl-19240) · [Clase siguiente →](#cl-19206)
+[← Última clase del OA anterior](rel-cat-4b-oar-01.md#cl-19624) · [Clase siguiente →](#cl-19590)
 
-### Clase 2 de 6: El relato: a imagen de Dios y capaces de responder {#cl-19206}
+### Clase 2 de 6: El relato: a imagen de Dios y capaces de responder {#cl-19590}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «formas de comunicarse con las personas y con Dios» mediante la etapa de lo que dice la fuente: según el programa católico, Génesis cuenta que Dios creó a las personas a su imagen, les habló, las bendijo y les encargó dominar a los demás seres vivos, encargo que la tradición entiende como cuidarlos.
@@ -472,9 +472,9 @@ Respuesta: La tradición católica enseña que ser imagen incluye poder amar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19205) · [Clase siguiente →](#cl-19207)
+[← Clase anterior](#cl-19589) · [Clase siguiente →](#cl-19591)
 
-### Clase 3 de 6: Lo propio de las personas y lo propio de otros seres vivos {#cl-19207}
+### Clase 3 de 6: Lo propio de las personas y lo propio de otros seres vivos {#cl-19591}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «formas de comunicarse con las personas y con Dios» mediante la etapa de comprensión y vocabulario: los animales también se comunican; las personas, además, crean lenguajes, preguntan por el sentido y, según esta tradición, pueden hablar con su Creador y cuidar a los seres más frágiles.
@@ -699,9 +699,9 @@ Respuesta: Pregunta qué es el ser humano para que Dios se acuerde de él
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19206) · [Clase siguiente →](#cl-19208)
+[← Clase anterior](#cl-19590) · [Clase siguiente →](#cl-19592)
 
-### Clase 4 de 6: La oración: agradecer, pedir, perdonar y alabar {#cl-19208}
+### Clase 4 de 6: La oración: agradecer, pedir, perdonar y alabar {#cl-19592}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «formas de comunicarse con las personas y con Dios» mediante la etapa de ejemplo aplicado a la vida: en la tradición católica la oración es un diálogo con Dios que puede agradecer, pedir ayuda, pedir perdón o alabar.
@@ -916,9 +916,9 @@ Respuesta: La primera agradece y la segunda alaba
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19207) · [Clase siguiente →](#cl-19209)
+[← Clase anterior](#cl-19591) · [Clase siguiente →](#cl-19593)
 
-### Clase 5 de 6: Escuchar para convivir en la casa, la escuela y la comunidad {#cl-19209}
+### Clase 5 de 6: Escuchar para convivir en la casa, la escuela y la comunidad {#cl-19593}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «formas de comunicarse con las personas y con Dios» mediante la etapa de diálogo y reflexión: una buena comunicación pide escuchar antes de responder, hablar con respeto y pensar lo que se va a decir.
@@ -1131,9 +1131,9 @@ Respuesta: «Me gusta el árbol; si agrandas las letras, se leerá mejor»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19208) · [Clase siguiente →](#cl-19210)
+[← Clase anterior](#cl-19592) · [Clase siguiente →](#cl-19594)
 
-### Clase 6 de 6: Repasamos las formas de comunicación {#cl-19210}
+### Clase 6 de 6: Repasamos las formas de comunicación {#cl-19594}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «formas de comunicarse con las personas y con Dios» mediante la etapa de cierre y autoevaluación: repasar las formas de comunicarse, el relato de Génesis, los tipos de oración y las actitudes que ayudan a convivir.
@@ -1351,7 +1351,7 @@ Respuesta: Escuchar a cada vecino hasta el final y responder sin enojo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19209) · [Primera clase del OA siguiente →](rel-cat-4b-oar-05.md#cl-19223)
+[← Clase anterior](#cl-19593) · [Primera clase del OA siguiente →](rel-cat-4b-oar-05.md#cl-19607)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

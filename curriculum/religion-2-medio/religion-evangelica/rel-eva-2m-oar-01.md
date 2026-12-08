@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19720) · [Clase 2](#cl-19721) · [Clase 3](#cl-19722) · [Clase 4](#cl-19723) · [Clase 5](#cl-19724)
+**Clases de este OA:** [Clase 1](#cl-20104) · [Clase 2](#cl-20105) · [Clase 3](#cl-20106) · [Clase 4](#cl-20107) · [Clase 5](#cl-20108)
 
-### Clase 1 de 5: La gran misión de ser representantes de Dios {#cl-19720}
+### Clase 1 de 5: La gran misión de ser representantes de Dios {#cl-20104}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La gran misión de ser representantes de Dios» (unidad 1, objetivo 1): según el programa evangélico, un embajador es quien representa a su país en otro; los textos cuentan que Jesús envió a sus discípulos al mundo y que Pablo se llamó embajador de Cristo, con un mensaje de reconciliación entre Dios y las personas.
@@ -273,9 +273,9 @@ Respuesta: Según el programa, representar no es imponer; Sofía confunde ambas 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19721)
+[Clase siguiente →](#cl-20105)
 
-### Clase 2 de 5: Los verdaderos embajadores de Cristo {#cl-19721}
+### Clase 2 de 5: Los verdaderos embajadores de Cristo {#cl-20105}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los verdaderos embajadores de Cristo» (unidad 1, objetivo 2): la tradición evangélica enseña que un representante creíble se reconoce por su carácter; los textos hablan de personas de buena reputación, de fe y amor conocidos, de obrar con honestidad ante Dios y ante la gente, y de un buen testimonio de todos.
@@ -498,9 +498,9 @@ Respuesta: 2 Corintios 8:21: administrar con honestidad ante todos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19720) · [Clase siguiente →](#cl-19722)
+[← Clase anterior](#cl-20104) · [Clase siguiente →](#cl-20106)
 
-### Clase 3 de 5: Herramientas de Dios para dar testimonio {#cl-19722}
+### Clase 3 de 5: Herramientas de Dios para dar testimonio {#cl-20106}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Herramientas de Dios para dar testimonio» (unidad 1, objetivo 3): según el programa, Dios entrega a sus testigos la Palabra, que los textos presentan como verdad que perdura, junto con la dirección del Espíritu y una vida transformada; el testigo debe estudiarla y usarla con rectitud.
@@ -731,9 +731,9 @@ Respuesta: Es una interpretación de la tradición evangélica
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19721) · [Clase siguiente →](#cl-19723)
+[← Clase anterior](#cl-20105) · [Clase siguiente →](#cl-20107)
 
-### Clase 4 de 5: El poder del Espíritu y la dirección de la Iglesia {#cl-19723}
+### Clase 4 de 5: El poder del Espíritu y la dirección de la Iglesia {#cl-20107}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El poder del Espíritu y la dirección de la Iglesia» (unidad 1, objetivo 4): la tradición evangélica enseña que el Espíritu Santo guía a la Iglesia en la Gran Comisión: los textos hablan de que enseña lo que decir, recuerda lo que Jesús enseñó y da sabiduría para conocer a Dios.
@@ -951,9 +951,9 @@ Respuesta: La afirmación va más allá de los textos: la clase aclara que no el
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19722) · [Clase siguiente →](#cl-19724)
+[← Clase anterior](#cl-20106) · [Clase siguiente →](#cl-20108)
 
-### Clase 5 de 5: Dios muestra su autoridad para dar testimonio {#cl-19724}
+### Clase 5 de 5: Dios muestra su autoridad para dar testimonio {#cl-20108}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Dios muestra su autoridad para dar testimonio» (unidad 1, objetivo 5): según el programa, en los textos Jesús declara que tiene toda autoridad y envía a sus discípulos con esa autoridad; la tradición entiende que se ejerce con servicio, nunca con dominio, y que enviar no significa aceptar maltrato.
@@ -1172,7 +1172,7 @@ Respuesta: Consultar a un profesional; el relato no sustituye la atención médi
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19723) · [Primera clase del OA siguiente →](rel-eva-2m-oar-02.md#cl-19725)
+[← Clase anterior](#cl-20107) · [Primera clase del OA siguiente →](rel-eva-2m-oar-02.md#cl-20109)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

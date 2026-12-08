@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19295) · [Clase 2](#cl-19296) · [Clase 3](#cl-19297) · [Clase 4](#cl-19298) · [Clase 5](#cl-19299) · [Clase 6](#cl-19300)
+**Clases de este OA:** [Clase 1](#cl-19679) · [Clase 2](#cl-19680) · [Clase 3](#cl-19681) · [Clase 4](#cl-19682) · [Clase 5](#cl-19683) · [Clase 6](#cl-19684)
 
-### Clase 1 de 6: ¿Qué nos hace felices? {#cl-19295}
+### Clase 1 de 6: ¿Qué nos hace felices? {#cl-19679}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los valores del Sermón de la Montaña» mediante la etapa de experiencia y preguntas de partida: las personas buscan la felicidad de muchas maneras; el evangelio de Mateo cuenta que Jesús subió a un monte, se sentó, se le acercaron sus discípulos y comenzó a enseñar quiénes pueden llamarse felices.
@@ -263,9 +263,9 @@ Respuesta: Sube a un monte y se sienta, y sus discípulos se acercan
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-5b-oar-02.md#cl-19282) · [Clase siguiente →](#cl-19296)
+[← Última clase del OA anterior](rel-cat-5b-oar-02.md#cl-19666) · [Clase siguiente →](#cl-19680)
 
-### Clase 2 de 6: Las bienaventuranzas: felices según Jesús {#cl-19296}
+### Clase 2 de 6: Las bienaventuranzas: felices según Jesús {#cl-19680}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los valores del Sermón de la Montaña» mediante la etapa de lo que dice la fuente: según Mateo, Jesús llama felices a quienes se reconocen pobres ante Dios, a quienes sufren, a los mansos, a quienes anhelan justicia, a los compasivos, a los de corazón limpio, a quienes trabajan por la paz y a los perseguidos por hacer el bien.
@@ -483,9 +483,9 @@ Respuesta: Recuerda a los compasivos, a quienes se promete recibir compasión
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19295) · [Clase siguiente →](#cl-19297)
+[← Clase anterior](#cl-19679) · [Clase siguiente →](#cl-19681)
 
-### Clase 3 de 6: Misericordia, mansedumbre y paz {#cl-19297}
+### Clase 3 de 6: Misericordia, mansedumbre y paz {#cl-19681}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los valores del Sermón de la Montaña» mediante la etapa de comprensión y vocabulario: misericordia es compadecerse y ayudar, mansedumbre es actuar sin violencia, corazón limpio es tener intenciones sinceras y trabajar por la paz es acercar a quienes están en conflicto.
@@ -700,9 +700,9 @@ Respuesta: Sí, pone un límite sin violencia y pide apoyo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19296) · [Clase siguiente →](#cl-19298)
+[← Clase anterior](#cl-19680) · [Clase siguiente →](#cl-19682)
 
-### Clase 4 de 6: La oración de Jesús y la vida diaria {#cl-19298}
+### Clase 4 de 6: La oración de Jesús y la vida diaria {#cl-19682}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los valores del Sermón de la Montaña» mediante la etapa de ejemplo aplicado a la vida: en el Sermón de la Montaña, Jesús enseña a orar sin muchas palabras y propone dirigirse al Padre para honrar su nombre, pedir su Reino, el pan diario, perdón y ayuda frente al mal.
@@ -919,9 +919,9 @@ Respuesta: No; es un consejo que Jesús da según Mateo antes de proponer la ora
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19297) · [Clase siguiente →](#cl-19299)
+[← Clase anterior](#cl-19681) · [Clase siguiente →](#cl-19683)
 
-### Clase 5 de 6: Mirarse antes de criticar {#cl-19299}
+### Clase 5 de 6: Mirarse antes de criticar {#cl-19683}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los valores del Sermón de la Montaña» mediante la etapa de diálogo y reflexión: Jesús advierte contra juzgar con dureza y usa la imagen de quien ve una astilla en el ojo ajeno sin notar la viga en el propio.
@@ -1134,9 +1134,9 @@ Respuesta: «Yo también he gritado; bajemos la voz los dos»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19298) · [Clase siguiente →](#cl-19300)
+[← Clase anterior](#cl-19682) · [Clase siguiente →](#cl-19684)
 
-### Clase 6 de 6: Repasamos el Sermón de la Montaña {#cl-19300}
+### Clase 6 de 6: Repasamos el Sermón de la Montaña {#cl-19684}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «los valores del Sermón de la Montaña» mediante la etapa de cierre y autoevaluación: repasar las bienaventuranzas, la oración y las enseñanzas sobre juzgar; el sermón termina comparando a quien las practica con quien construye su casa sobre roca.
@@ -1361,7 +1361,7 @@ Respuesta: El sensato practica lo que oye; el otro no lo hace
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19299) · [Primera clase del OA siguiente →](rel-cat-5b-oar-01.md#cl-19289)
+[← Clase anterior](#cl-19683) · [Primera clase del OA siguiente →](rel-cat-5b-oar-01.md#cl-19673)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18699) · [Clase 2](#cl-18700) · [Clase 3](#cl-18701) · [Clase 4](#cl-18702) · [Clase 5](#cl-18703) · [Clase 6](#cl-18704)
+**Clases de este OA:** [Clase 1](#cl-18747) · [Clase 2](#cl-18748) · [Clase 3](#cl-18749) · [Clase 4](#cl-18750) · [Clase 5](#cl-18751) · [Clase 6](#cl-18752)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Realizar trabajos visuales basándose en una idea {#cl-18699}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Realizar trabajos visuales basándose en una idea {#cl-18747}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «realizar trabajos visuales basándose en una idea» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Realizar trabajos visuales basándose en una idea.
@@ -248,9 +248,9 @@ Respuesta: Letras grandes y alto contraste, por ejemplo blanco sobre azul oscuro
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-avis-nm1y2-oad-02.md#cl-18698) · [Clase siguiente →](#cl-18700)
+[← Última clase del OA anterior](epja-avis-nm1y2-oad-02.md#cl-18746) · [Clase siguiente →](#cl-18748)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Realizar trabajos visuales basándose en una idea {#cl-18700}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Realizar trabajos visuales basándose en una idea {#cl-18748}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «realizar trabajos visuales basándose en una idea» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Realizar trabajos visuales basándose en una idea.
@@ -454,9 +454,9 @@ Respuesta: La imagen del centro
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18699) · [Clase siguiente →](#cl-18701)
+[← Clase anterior](#cl-18747) · [Clase siguiente →](#cl-18749)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Realizar trabajos visuales basándose en una idea {#cl-18701}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Realizar trabajos visuales basándose en una idea {#cl-18749}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «realizar trabajos visuales basándose en una idea» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Realizar trabajos visuales basándose en una idea.
@@ -660,9 +660,9 @@ Respuesta: Primero el fondo y las formas grandes
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18700) · [Clase siguiente →](#cl-18702)
+[← Clase anterior](#cl-18748) · [Clase siguiente →](#cl-18750)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Realizar trabajos visuales basándose en una idea {#cl-18702}
+### Clase 4 de 6: Practicar juntos con apoyo: Realizar trabajos visuales basándose en una idea {#cl-18750}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «realizar trabajos visuales basándose en una idea» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Realizar trabajos visuales basándose en una idea.
@@ -866,9 +866,9 @@ Respuesta: Amarillo con azul
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18701) · [Clase siguiente →](#cl-18703)
+[← Clase anterior](#cl-18749) · [Clase siguiente →](#cl-18751)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Realizar trabajos visuales basándose en una idea {#cl-18703}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Realizar trabajos visuales basándose en una idea {#cl-18751}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «realizar trabajos visuales basándose en una idea» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Realizar trabajos visuales basándose en una idea.
@@ -1072,9 +1072,9 @@ Respuesta: 1 metro
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18702) · [Clase siguiente →](#cl-18704)
+[← Clase anterior](#cl-18750) · [Clase siguiente →](#cl-18752)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Realizar trabajos visuales basándose en una idea {#cl-18704}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Realizar trabajos visuales basándose en una idea {#cl-18752}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «realizar trabajos visuales basándose en una idea» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Realizar trabajos visuales basándose en una idea.
@@ -1278,7 +1278,7 @@ Respuesta: El texto se lee desde 3 metros
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18703) · [Primera clase del OA siguiente →](epja-avis-nm1y2-oad-04.md#cl-18705)
+[← Clase anterior](#cl-18751) · [Primera clase del OA siguiente →](epja-avis-nm1y2-oad-04.md#cl-18753)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

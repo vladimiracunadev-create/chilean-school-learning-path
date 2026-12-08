@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19045) · [Clase 2](#cl-19046) · [Clase 3](#cl-19047) · [Clase 4](#cl-19048) · [Clase 5](#cl-19049) · [Clase 6](#cl-19050) · [Clase 7](#cl-19051)
+**Clases de este OA:** [Clase 1](#cl-19429) · [Clase 2](#cl-19430) · [Clase 3](#cl-19431) · [Clase 4](#cl-19432) · [Clase 5](#cl-19433) · [Clase 6](#cl-19434) · [Clase 7](#cl-19435)
 
-### Clase 1 de 7: Orar es conversar {#cl-19045}
+### Clase 1 de 7: Orar es conversar {#cl-19429}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Orar es conversar» (unidad 5, objetivo 1): en esta tradición orar es hablar con Dios y confiar en que escucha.
@@ -270,9 +270,9 @@ Respuesta: «Proverbios dice que Dios oye la oración de las personas justas»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-1b-oar-04.md#cl-19044) · [Clase siguiente →](#cl-19046)
+[← Última clase del OA anterior](rel-eva-1b-oar-04.md#cl-19428) · [Clase siguiente →](#cl-19430)
 
-### Clase 2 de 7: La oración que enseñó Jesús {#cl-19046}
+### Clase 2 de 7: La oración que enseñó Jesús {#cl-19430}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La oración que enseñó Jesús» (unidad 5, objetivo 2): Mateo y Lucas cuentan que Jesús enseñó una oración que llama Padre a Dios y pide pan, perdón y cuidado.
@@ -492,9 +492,9 @@ Respuesta: Con el nombre Padre
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19045) · [Clase siguiente →](#cl-19047)
+[← Clase anterior](#cl-19429) · [Clase siguiente →](#cl-19431)
 
-### Clase 3 de 7: La iglesia, una familia de fe {#cl-19047}
+### Clase 3 de 7: La iglesia, una familia de fe {#cl-19431}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La iglesia, una familia de fe» (unidad 5, objetivo 3, 4): las comunidades evangélicas se reúnen y se consideran una familia que aprende, ora y se ayuda.
@@ -717,9 +717,9 @@ Respuesta: Las mesas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19046) · [Clase siguiente →](#cl-19048)
+[← Clase anterior](#cl-19430) · [Clase siguiente →](#cl-19432)
 
-### Clase 4 de 7: Dar a conocer lo que se cree {#cl-19048}
+### Clase 4 de 7: Dar a conocer lo que se cree {#cl-19432}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Dar a conocer lo que se cree» (unidad 5, objetivo 5): Romanos enseña que para conocer un mensaje alguien tiene que contarlo; los cristianos hablan de su fe respetando la libertad de otros.
@@ -930,9 +930,9 @@ Respuesta: Respeta su decisión sin presionarlo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19047) · [Clase siguiente →](#cl-19049)
+[← Clase anterior](#cl-19431) · [Clase siguiente →](#cl-19433)
 
-### Clase 5 de 7: El encargo de Jesús a sus seguidores {#cl-19049}
+### Clase 5 de 7: El encargo de Jesús a sus seguidores {#cl-19433}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El encargo de Jesús a sus seguidores» (unidad 5, objetivo 6): en esta tradición se llama gran comisión al encargo de Jesús de anunciar su mensaje y enseñar.
@@ -1150,9 +1150,9 @@ Respuesta: Porque es una tarea que le confiaron
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19048) · [Clase siguiente →](#cl-19050)
+[← Clase anterior](#cl-19432) · [Clase siguiente →](#cl-19434)
 
-### Clase 6 de 7: Ser testigo {#cl-19050}
+### Clase 6 de 7: Ser testigo {#cl-19434}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Ser testigo» (unidad 5, objetivo 6): un testigo cuenta lo que ha visto u oído; Hechos dice que los discípulos serían testigos de Jesús.
@@ -1366,9 +1366,9 @@ Respuesta: Sí, porque lo oyó
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19049) · [Clase siguiente →](#cl-19051)
+[← Clase anterior](#cl-19433) · [Clase siguiente →](#cl-19435)
 
-### Clase 7 de 7: El Espíritu Santo ayuda {#cl-19051}
+### Clase 7 de 7: El Espíritu Santo ayuda {#cl-19435}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El Espíritu Santo ayuda» (unidad 5, objetivo 7): esta tradición enseña que el Espíritu Santo acompaña y ayuda, y que su fruto se nota en amor, alegría, paz y paciencia.
@@ -1587,7 +1587,7 @@ Respuesta: La segunda carta a Timoteo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19050)
+[← Clase anterior](#cl-19434)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

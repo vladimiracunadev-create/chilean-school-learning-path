@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20000) · [Clase 2](#cl-20001) · [Clase 3](#cl-20002) · [Clase 4](#cl-20003) · [Clase 5](#cl-20004) · [Clase 6](#cl-20005)
+**Clases de este OA:** [Clase 1](#cl-20384) · [Clase 2](#cl-20385) · [Clase 3](#cl-20386) · [Clase 4](#cl-20387) · [Clase 5](#cl-20388) · [Clase 6](#cl-20389)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Desarrollar una investigación científica documental para comprender la composición {#cl-20000}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Desarrollar una investigación científica documental para comprender la composición {#cl-20384}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «desarrollar una investigación científica documental para comprender la composición» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Desarrollar una investigación científica documental para comprender la composición.
@@ -248,9 +248,9 @@ Respuesta: Objeto: cable; elemento: cobre
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-cnat-nb3-oad-08.md#cl-19999) · [Clase siguiente →](#cl-20001)
+[← Última clase del OA anterior](epja-cnat-nb3-oad-08.md#cl-20383) · [Clase siguiente →](#cl-20385)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Desarrollar una investigación científica documental para comprender la composición {#cl-20001}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Desarrollar una investigación científica documental para comprender la composición {#cl-20385}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «desarrollar una investigación científica documental para comprender la composición» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Desarrollar una investigación científica documental para comprender la composición.
@@ -454,9 +454,9 @@ Respuesta: Es un elemento
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20000) · [Clase siguiente →](#cl-20002)
+[← Clase anterior](#cl-20384) · [Clase siguiente →](#cl-20386)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Desarrollar una investigación científica documental para comprender la composición {#cl-20002}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Desarrollar una investigación científica documental para comprender la composición {#cl-20386}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «desarrollar una investigación científica documental para comprender la composición» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Desarrollar una investigación científica documental para comprender la composición.
@@ -660,9 +660,9 @@ Respuesta: Thomson | 1897 | electrón | ficha 3
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20001) · [Clase siguiente →](#cl-20003)
+[← Clase anterior](#cl-20385) · [Clase siguiente →](#cl-20387)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Desarrollar una investigación científica documental para comprender la composición {#cl-20003}
+### Clase 4 de 6: Practicar juntos con apoyo: Desarrollar una investigación científica documental para comprender la composición {#cl-20387}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «desarrollar una investigación científica documental para comprender la composición» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Desarrollar una investigación científica documental para comprender la composición.
@@ -866,9 +866,9 @@ Respuesta: Conduce electricidad | cables | fuente A
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20002) · [Clase siguiente →](#cl-20004)
+[← Clase anterior](#cl-20386) · [Clase siguiente →](#cl-20388)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Desarrollar una investigación científica documental para comprender la composición {#cl-20004}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Desarrollar una investigación científica documental para comprender la composición {#cl-20388}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «desarrollar una investigación científica documental para comprender la composición» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Desarrollar una investigación científica documental para comprender la composición.
@@ -1072,9 +1072,9 @@ Respuesta: Es una mezcla, una aleación
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20003) · [Clase siguiente →](#cl-20005)
+[← Clase anterior](#cl-20387) · [Clase siguiente →](#cl-20389)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Desarrollar una investigación científica documental para comprender la composición {#cl-20005}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Desarrollar una investigación científica documental para comprender la composición {#cl-20389}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «desarrollar una investigación científica documental para comprender la composición» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Desarrollar una investigación científica documental para comprender la composición.
@@ -1278,7 +1278,7 @@ Respuesta: Título, autor o institución y fecha
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20004) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-10.md#cl-20006)
+[← Clase anterior](#cl-20388) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-10.md#cl-20390)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

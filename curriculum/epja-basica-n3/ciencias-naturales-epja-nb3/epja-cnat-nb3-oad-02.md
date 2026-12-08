@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19958) · [Clase 2](#cl-19959) · [Clase 3](#cl-19960) · [Clase 4](#cl-19961) · [Clase 5](#cl-19962) · [Clase 6](#cl-19963)
+**Clases de este OA:** [Clase 1](#cl-20342) · [Clase 2](#cl-20343) · [Clase 3](#cl-20344) · [Clase 4](#cl-20345) · [Clase 5](#cl-20346) · [Clase 6](#cl-20347)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Investigar métodos de control de la natalidad {#cl-19958}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Investigar métodos de control de la natalidad {#cl-20342}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar métodos de control de la natalidad» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Investigar métodos de control de la natalidad.
@@ -248,9 +248,9 @@ Respuesta: La responsabilidad es compartida
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-cnat-nb3-oad-01.md#cl-19957) · [Clase siguiente →](#cl-19959)
+[← Última clase del OA anterior](epja-cnat-nb3-oad-01.md#cl-20341) · [Clase siguiente →](#cl-20343)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Investigar métodos de control de la natalidad {#cl-19959}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Investigar métodos de control de la natalidad {#cl-20343}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar métodos de control de la natalidad» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Investigar métodos de control de la natalidad.
@@ -454,9 +454,9 @@ Respuesta: No; para eso se agrega preservativo
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19958) · [Clase siguiente →](#cl-19960)
+[← Clase anterior](#cl-20342) · [Clase siguiente →](#cl-20344)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Investigar métodos de control de la natalidad {#cl-19960}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Investigar métodos de control de la natalidad {#cl-20344}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar métodos de control de la natalidad» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Investigar métodos de control de la natalidad.
@@ -660,9 +660,9 @@ Respuesta: De los tres, solo el preservativo protege de ambas cosas
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19959) · [Clase siguiente →](#cl-19961)
+[← Clase anterior](#cl-20343) · [Clase siguiente →](#cl-20345)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Investigar métodos de control de la natalidad {#cl-19961}
+### Clase 4 de 6: Practicar juntos con apoyo: Investigar métodos de control de la natalidad {#cl-20345}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar métodos de control de la natalidad» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Investigar métodos de control de la natalidad.
@@ -866,9 +866,9 @@ Respuesta: Un cuadro por cada 6 personas
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19960) · [Clase siguiente →](#cl-19962)
+[← Clase anterior](#cl-20344) · [Clase siguiente →](#cl-20346)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Investigar métodos de control de la natalidad {#cl-19962}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Investigar métodos de control de la natalidad {#cl-20346}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar métodos de control de la natalidad» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Investigar métodos de control de la natalidad.
@@ -1072,9 +1072,9 @@ Respuesta: Preservativo, solo o en doble protección
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19961) · [Clase siguiente →](#cl-19963)
+[← Clase anterior](#cl-20345) · [Clase siguiente →](#cl-20347)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Investigar métodos de control de la natalidad {#cl-19963}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Investigar métodos de control de la natalidad {#cl-20347}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar métodos de control de la natalidad» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Investigar métodos de control de la natalidad.
@@ -1278,7 +1278,7 @@ Respuesta: «7 de 10 conocidos opinaron que la píldora es el mejor método»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19962) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-03.md#cl-19964)
+[← Clase anterior](#cl-20346) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-03.md#cl-20348)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

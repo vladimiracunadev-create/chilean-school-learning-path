@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20138) · [Clase 2](#cl-20139) · [Clase 3](#cl-20140) · [Clase 4](#cl-20141) · [Clase 5](#cl-20142) · [Clase 6](#cl-20143)
+**Clases de este OA:** [Clase 1](#cl-20522) · [Clase 2](#cl-20523) · [Clase 3](#cl-20524) · [Clase 4](#cl-20525) · [Clase 5](#cl-20526) · [Clase 6](#cl-20527)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Planificar y participar en un debate {#cl-20138}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Planificar y participar en un debate {#cl-20522}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y participar en un debate» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Planificar y participar en un debate.
@@ -248,9 +248,9 @@ Respuesta: «Es cierto lo de los camiones; podríamos abrir solo en la tarde»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leco-nb3-oad-15.md#cl-20137) · [Clase siguiente →](#cl-20139)
+[← Última clase del OA anterior](epja-leco-nb3-oad-15.md#cl-20521) · [Clase siguiente →](#cl-20523)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Planificar y participar en un debate {#cl-20139}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Planificar y participar en un debate {#cl-20523}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y participar en un debate» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Planificar y participar en un debate.
@@ -455,9 +455,9 @@ Respuesta: «El tiempo es poco, pero con turnos semanales cada familia iría una
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20138) · [Clase siguiente →](#cl-20140)
+[← Clase anterior](#cl-20522) · [Clase siguiente →](#cl-20524)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Planificar y participar en un debate {#cl-20140}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Planificar y participar en un debate {#cl-20524}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y participar en un debate» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Planificar y participar en un debate.
@@ -662,9 +662,9 @@ Respuesta: Los ingresos son insuficientes para cubrir todo el mes
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20139) · [Clase siguiente →](#cl-20141)
+[← Clase anterior](#cl-20523) · [Clase siguiente →](#cl-20525)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Planificar y participar en un debate {#cl-20141}
+### Clase 4 de 6: Practicar juntos con apoyo: Planificar y participar en un debate {#cl-20525}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y participar en un debate» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Planificar y participar en un debate.
@@ -869,9 +869,9 @@ Respuesta: «Las deudas son reales, pero antes de vender conviene averiguar si s
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20140) · [Clase siguiente →](#cl-20142)
+[← Clase anterior](#cl-20524) · [Clase siguiente →](#cl-20526)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Planificar y participar en un debate {#cl-20142}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Planificar y participar en un debate {#cl-20526}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y participar en un debate» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Planificar y participar en un debate.
@@ -1013,9 +1013,9 @@ Respuesta: El argumento mejora si propone quién cubre las horas
 **Solucionario razonado**
 
 - **R1.** A) Es mejor que el padre vaya a una residencia. Está entre comillas en la situación.
-- **R2.** 20minutos. Cada uno de los dos equipos dispone de diez minutos. Cálculo: 10 × 2 = 20.
+- **R2.** 20 minutos. Cada uno de los dos equipos dispone de diez minutos. Cálculo: 10 × 2 = 20.
 - **R3.** C) Apertura, réplica y cierre. El texto de la situación las nombra.
-- **C1.** 2minutos. Se restan al total los minutos ya usados. Cálculo: 10 − 4 − 4 = 2.
+- **C1.** 2 minutos. Se restan al total los minutos ya usados. Cálculo: 10 − 4 − 4 = 2.
 - **C2.** C) En una residencia puede haber atención durante todo el día. Da una razón relacionada con el cuidado.
 - **C3.** C) En casa el padre conserva sus costumbres y afectos. Defiende el cuidado en casa con una razón.
 - **A1.** C) Quién cuida cuando la hija está trabajando. Es el punto débil más probable de esa postura.
@@ -1075,9 +1075,9 @@ Respuesta: El argumento mejora si propone quién cubre las horas
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20141) · [Clase siguiente →](#cl-20143)
+[← Clase anterior](#cl-20525) · [Clase siguiente →](#cl-20527)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Planificar y participar en un debate {#cl-20143}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Planificar y participar en un debate {#cl-20527}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y participar en un debate» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Planificar y participar en un debate.
@@ -1281,7 +1281,7 @@ Respuesta: «Se habló de ruido y de horarios laborales; todos quieren la feria 
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20142)
+[← Clase anterior](#cl-20526)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

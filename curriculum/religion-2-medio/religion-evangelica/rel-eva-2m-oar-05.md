@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19746) · [Clase 2](#cl-19747) · [Clase 3](#cl-19748) · [Clase 4](#cl-19749) · [Clase 5](#cl-19750)
+**Clases de este OA:** [Clase 1](#cl-20130) · [Clase 2](#cl-20131) · [Clase 3](#cl-20132) · [Clase 4](#cl-20133) · [Clase 5](#cl-20134)
 
-### Clase 1 de 5: Toda la creación pertenece a Dios {#cl-19746}
+### Clase 1 de 5: Toda la creación pertenece a Dios {#cl-20130}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Toda la creación pertenece a Dios» (unidad 5, objetivo 1): según el programa evangélico, el relato de Génesis cuenta que Dios hizo todo y lo vio muy bueno, y los salmos dicen que la tierra le pertenece; la tradición enseña que el ser humano recibe la tarea de cuidar lo que no es suyo.
@@ -284,9 +284,9 @@ Respuesta: Texto
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-2m-oar-04.md#cl-19745) · [Clase siguiente →](#cl-19747)
+[← Última clase del OA anterior](rel-eva-2m-oar-04.md#cl-20129) · [Clase siguiente →](#cl-20131)
 
-### Clase 2 de 5: Mayordomía de la creación y descanso de la tierra {#cl-19747}
+### Clase 2 de 5: Mayordomía de la creación y descanso de la tierra {#cl-20131}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Mayordomía de la creación y descanso de la tierra» (unidad 5, objetivo 2): según los textos, Dios puso al ser humano en el huerto para cultivarlo y guardarlo, y la ley del año sabático pide que cada siete años la tierra descanse; la tradición entiende ese descanso como cuidado y confianza.
@@ -506,9 +506,9 @@ Respuesta: El descanso de la tierra
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19746) · [Clase siguiente →](#cl-19748)
+[← Clase anterior](#cl-20130) · [Clase siguiente →](#cl-20132)
 
-### Clase 3 de 5: Principios y mandatos para proteger la creación {#cl-19748}
+### Clase 3 de 5: Principios y mandatos para proteger la creación {#cl-20132}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Principios y mandatos para proteger la creación» (unidad 5, objetivo 3): la tradición señala mandatos bíblicos que protegen la tierra y los animales: dejar descansar el campo, dar reposo a los animales de trabajo, no atar la boca del buey que trilla y respetar a los seres vivos.
@@ -744,9 +744,9 @@ Respuesta: Deuteronomio 25:4
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19747) · [Clase siguiente →](#cl-19749)
+[← Clase anterior](#cl-20131) · [Clase siguiente →](#cl-20133)
 
-### Clase 4 de 5: La creación herida y la manifestación gloriosa de los hijos de Dios {#cl-19749}
+### Clase 4 de 5: La creación herida y la manifestación gloriosa de los hijos de Dios {#cl-20133}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La creación herida y la manifestación gloriosa de los hijos de Dios» (unidad 5, objetivo 4): según el programa, los textos cuentan que, tras la caída, la tierra produce con dificultad, y Pablo escribe que la creación espera con ansia ser liberada; la tradición ve en esa espera un llamado a cuidar desde ya.
@@ -978,9 +978,9 @@ Respuesta: Creencia de la tradición
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19748) · [Clase siguiente →](#cl-19750)
+[← Clase anterior](#cl-20132) · [Clase siguiente →](#cl-20134)
 
-### Clase 5 de 5: La esperanza de restauración de la creación {#cl-19750}
+### Clase 5 de 5: La esperanza de restauración de la creación {#cl-20134}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La esperanza de restauración de la creación» (unidad 5, objetivo 5): según el programa, los textos hablan de que la creación será restaurada y de una paz entre seres vivos; la tradición entiende que esa esperanza invita a cuidar ya, y los textos de Noé muestran un pacto con los seres vivos.
@@ -1213,7 +1213,7 @@ Respuesta: Actúa hoy para cuidarla
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19749)
+[← Clase anterior](#cl-20133)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

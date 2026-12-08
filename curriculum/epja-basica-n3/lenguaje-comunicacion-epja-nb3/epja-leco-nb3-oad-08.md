@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20090) · [Clase 2](#cl-20091) · [Clase 3](#cl-20092) · [Clase 4](#cl-20093) · [Clase 5](#cl-20094) · [Clase 6](#cl-20095)
+**Clases de este OA:** [Clase 1](#cl-20474) · [Clase 2](#cl-20475) · [Clase 3](#cl-20476) · [Clase 4](#cl-20477) · [Clase 5](#cl-20478) · [Clase 6](#cl-20479)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Sintetizar la información elaborando una infografía {#cl-20090}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Sintetizar la información elaborando una infografía {#cl-20474}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «sintetizar la información elaborando una infografía» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Sintetizar la información elaborando una infografía.
@@ -187,7 +187,7 @@ Respuesta: Conviene la cama.
 **Solucionario razonado**
 
 - **R1.** B) El cuidado del agua en casa. El título de la lámina anuncia ese asunto.
-- **R2.** 3consejos. Hay un consejo en cada uno de los tres bloques. Cálculo: 1 + 1 + 1 = 3.
+- **R2.** 3 consejos. Hay un consejo en cada uno de los tres bloques. Cálculo: 1 + 1 + 1 = 3.
 - **R3.** B) Una ducha. La descripción asocia ese ícono al consejo.
 - **C1.** B) la junta de vecinos de ejemplo. Lo indica la fuente al pie.
 - **C2.** B) Para representar reutilizar agua para regar. Acompaña el consejo de regar con agua usada.
@@ -249,9 +249,9 @@ Respuesta: Conviene la cama.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leco-nb3-oad-07.md#cl-20089) · [Clase siguiente →](#cl-20091)
+[← Última clase del OA anterior](epja-leco-nb3-oad-07.md#cl-20473) · [Clase siguiente →](#cl-20475)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Sintetizar la información elaborando una infografía {#cl-20091}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Sintetizar la información elaborando una infografía {#cl-20475}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «sintetizar la información elaborando una infografía» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Sintetizar la información elaborando una infografía.
@@ -395,8 +395,8 @@ Respuesta: Título grande, pasos medianos y fuente pequeña.
 - **R1.** B) Presentar el tema. Es el título escrito arriba y con letras grandes.
 - **R2.** A) el orden de los pasos. Los números marcan la secuencia que sigue el proceso.
 - **R3.** C) Martes. Con 18 personas es la mayor cifra.
-- **C1.** 39personas. Se suman las tres cifras de las barras. Cálculo: 12 + 18 + 9 = 39.
-- **C2.** 9personas. La diferencia entre dieciocho y nueve. Cálculo: 18 − 9 = 9.
+- **C1.** 39 personas. Se suman las tres cifras de las barras. Cálculo: 12 + 18 + 9 = 39.
+- **C2.** 9 personas. La diferencia entre dieciocho y nueve. Cálculo: 18 − 9 = 9.
 - **C3.** B) Entrevista. La caja 2 sigue a la caja 1.
 - **A1.** B) La zona 4. En esa zona aparece escrita la fuente de los datos.
 - **A2.** En el centro de salud. La zona 4 lo indica expresamente.
@@ -455,9 +455,9 @@ Respuesta: Título grande, pasos medianos y fuente pequeña.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20090) · [Clase siguiente →](#cl-20092)
+[← Clase anterior](#cl-20474) · [Clase siguiente →](#cl-20476)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Sintetizar la información elaborando una infografía {#cl-20092}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Sintetizar la información elaborando una infografía {#cl-20476}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «sintetizar la información elaborando una infografía» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Sintetizar la información elaborando una infografía.
@@ -606,7 +606,7 @@ Respuesta: Bloque «Mientras funciona»: ventila y aleja de telas.
 - **C3.** Con un verbo. Un verbo al comienzo indica claramente qué hacer.
 - **A1.** A) Revisa, ventila, aleja las telas y apaga al dormir. Recoge las acciones del texto sin cambiar su sentido.
 - **A2.** A) exagera lo que dice el texto. El texto reconoce que ayudan y que piden cuidado.
-- **A3.** 3momentos. Antes, durante y al dormir son tres momentos. Cálculo: 1 + 1 + 1 = 3.
+- **A3.** 3 momentos. Antes, durante y al dormir son tres momentos. Cálculo: 1 + 1 + 1 = 3.
 - **Z1.** Aléjalas de las telas. Conserva la acción y el objeto de riesgo en pocas palabras.
 - **Z2.** C) Ventila exactamente cada diez minutos. El texto no entrega ninguna frecuencia.
 - **D1.** B) comprobar que no falte ni sobre información. Se compara la síntesis con el original.
@@ -661,9 +661,9 @@ Respuesta: Bloque «Mientras funciona»: ventila y aleja de telas.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20091) · [Clase siguiente →](#cl-20093)
+[← Clase anterior](#cl-20475) · [Clase siguiente →](#cl-20477)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Sintetizar la información elaborando una infografía {#cl-20093}
+### Clase 4 de 6: Practicar juntos con apoyo: Sintetizar la información elaborando una infografía {#cl-20477}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «sintetizar la información elaborando una infografía» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Sintetizar la información elaborando una infografía.
@@ -804,13 +804,13 @@ Respuesta: Se puede decir «la mayoría».
 
 **Solucionario razonado**
 
-- **R1.** 40vecinos. Las partes suman las 40 personas encuestadas. Cálculo: 20 + 12 + 6 + 2 = 40.
+- **R1.** 40 vecinos. Las partes suman las 40 personas encuestadas. Cálculo: 20 + 12 + 6 + 2 = 40.
 - **R2.** A) caminar. Veinte es la cifra mayor de las cuatro registradas.
-- **R3.** 20vecinos. Al total se le restan quienes caminan. Cálculo: 40 − 20 = 20.
-- **C1.** 6figuras. Doce vecinos divididos en grupos de dos. Cálculo: 12/2 = 6.
+- **R3.** 20 vecinos. Al total se le restan quienes caminan. Cálculo: 40 − 20 = 20.
+- **C1.** 6 figuras. Doce vecinos divididos en grupos de dos. Cálculo: 12/2 = 6.
 - **C2.** B) la mitad. 20 de 40 es exactamente la mitad.
 - **C3.** C) Auto. Solo dos personas van en auto.
-- **A1.** 6vecinos. La diferencia entre las dos cifras. Cálculo: 12 − 6 = 6.
+- **A1.** 6 vecinos. La diferencia entre las dos cifras. Cálculo: 12 − 6 = 6.
 - **A2.** 20 de 40. Muestra la cifra junto al total.
 - **A3.** B) falso según la encuesta: hay 2. Los datos muestran que dos encuestados usan el auto.
 - **Z1.** C) De 40 vecinos encuestados, la mitad va caminando a la feria. Precisa el grupo y la proporción.
@@ -867,9 +867,9 @@ Respuesta: Se puede decir «la mayoría».
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20092) · [Clase siguiente →](#cl-20094)
+[← Clase anterior](#cl-20476) · [Clase siguiente →](#cl-20478)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Sintetizar la información elaborando una infografía {#cl-20094}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Sintetizar la información elaborando una infografía {#cl-20478}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «sintetizar la información elaborando una infografía» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Sintetizar la información elaborando una infografía.
@@ -1012,7 +1012,7 @@ Respuesta: «Todas las personas son bienvenidas».
 
 - **R1.** C) Invitar al curso. El encargo pide una infografía para invitar.
 - **R2.** B) personas del barrio que quieran aprender. El curso es para quienes quieren aprender a usarlos.
-- **R3.** 8horas. Cuatro sesiones de dos horas cada una. Cálculo: 4 × 2 = 8.
+- **R3.** 8 horas. Cuatro sesiones de dos horas cada una. Cálculo: 4 × 2 = 8.
 - **C1.** A) El nombre del monitor. El encargo no menciona quién enseña.
 - **C2.** A) refuerza un prejuicio sobre la edad. Presenta a la persona mayor como incapaz.
 - **C3.** B) Aprende a tu ritmo, te acompañamos. Invita con respeto y sin encasillar.
@@ -1073,9 +1073,9 @@ Respuesta: «Todas las personas son bienvenidas».
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20093) · [Clase siguiente →](#cl-20095)
+[← Clase anterior](#cl-20477) · [Clase siguiente →](#cl-20479)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Sintetizar la información elaborando una infografía {#cl-20095}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Sintetizar la información elaborando una infografía {#cl-20479}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «sintetizar la información elaborando una infografía» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Sintetizar la información elaborando una infografía.
@@ -1225,7 +1225,7 @@ Respuesta: «Buen tema; probemos una frase por bloque».
 - **A1.** A) quitarla o conseguir su fuente. Una cifra sin respaldo no debe presentarse como cierta.
 - **A2.** Logro o mejora, evidencia y propuesta. Así el juicio queda fundado y útil.
 - **A3.** B) Acorta cada párrafo a una frase con verbo. Es concreta y se refiere al trabajo.
-- **Z1.** 1criterios. De cinco criterios se restan los cuatro ya logrados. Cálculo: 5 − 4 = 1.
+- **Z1.** 1 criterios. De cinco criterios se restan los cuatro ya logrados. Cálculo: 5 − 4 = 1.
 - **Z2.** A) un acierto observable. Reconocer lo logrado facilita escuchar la mejora.
 - **D1.** Cambiarlo por un plato con verduras y frutas.. La imagen nueva se relaciona con la alimentación.
 - **D2.** C) Numerar los bloques de arriba abajo. Los números indican por dónde seguir leyendo la lámina.
@@ -1279,7 +1279,7 @@ Respuesta: «Buen tema; probemos una frase por bloque».
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20094) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-09.md#cl-20096)
+[← Clase anterior](#cl-20478) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-09.md#cl-20480)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

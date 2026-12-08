@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20684) · [Clase 2](#cl-20685) · [Clase 3](#cl-20686) · [Clase 4](#cl-20687) · [Clase 5](#cl-20688) · [Clase 6](#cl-20689) · [Clase 7](#cl-20690) · [Clase 8](#cl-20691)
+**Clases de este OA:** [Clase 1](#cl-21068) · [Clase 2](#cl-21069) · [Clase 3](#cl-21070) · [Clase 4](#cl-21071) · [Clase 5](#cl-21072) · [Clase 6](#cl-21073) · [Clase 7](#cl-21074) · [Clase 8](#cl-21075)
 
-### Clase 1 de 8: Consultas en la mediateca {#cl-20684}
+### Clase 1 de 8: Consultas en la mediateca {#cl-21068}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: anotar horarios, condiciones y prohibiciones que informa la encargada. Pertenece al módulo «Informarse y fijar normas» de la unidad «À mon avis», donde se aprende a dar y buscar información, expresar satisfacción e interés y señalar obligaciones y prohibiciones.
@@ -301,9 +301,9 @@ Respuesta: Se necesita el carné.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-1m-oam-08.md#cl-20683) · [Clase siguiente →](#cl-20685)
+[← Última clase del OA anterior](idi-fra-1m-oam-08.md#cl-21067) · [Clase siguiente →](#cl-21069)
 
-### Clase 2 de 8: Normas de un parque natural {#cl-20685}
+### Clase 2 de 8: Normas de un parque natural {#cl-21069}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: distinguir obligaciones, prohibiciones y consejos en un reglamento. Pertenece al módulo «Informarse y fijar normas» de la unidad «À mon avis», donde se aprende a dar y buscar información, expresar satisfacción e interés y señalar obligaciones y prohibiciones.
@@ -564,9 +564,9 @@ Respuesta: Solo en la playa vigilada, en julio y agosto.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20684) · [Clase siguiente →](#cl-20686)
+[← Clase anterior](#cl-21068) · [Clase siguiente →](#cl-21070)
 
-### Clase 3 de 8: Pedir informes de un taller {#cl-20686}
+### Clase 3 de 8: Pedir informes de un taller {#cl-21070}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: hacer preguntas formales y mostrar interés o desinterés. Pertenece al módulo «Informarse y fijar normas» de la unidad «À mon avis», donde se aprende a dar y buscar información, expresar satisfacción e interés y señalar obligaciones y prohibiciones.
@@ -821,9 +821,9 @@ Respuesta: Quelle idée !
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20685) · [Clase siguiente →](#cl-20687)
+[← Clase anterior](#cl-21069) · [Clase siguiente →](#cl-21071)
 
-### Clase 4 de 8: Es necesario que vengas {#cl-20687}
+### Clase 4 de 8: Es necesario que vengas {#cl-21071}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir normas de convivencia con il faut que y ne pas. Pertenece al módulo «Informarse y fijar normas» de la unidad «À mon avis», donde se aprende a dar y buscar información, expresar satisfacción e interés y señalar obligaciones y prohibiciones.
@@ -1074,9 +1074,9 @@ Respuesta: Ne pas courir dans le couloir : on peut tomber.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20686) · [Clase siguiente →](#cl-20688)
+[← Clase anterior](#cl-21070) · [Clase siguiente →](#cl-21072)
 
-### Clase 5 de 8: Qué decepción, qué suerte {#cl-20688}
+### Clase 5 de 8: Qué decepción, qué suerte {#cl-21072}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar si cada hablante queda satisfecho y por qué. Pertenece al módulo «Informarse y fijar normas» de la unidad «À mon avis», donde se aprende a dar y buscar información, expresar satisfacción e interés y señalar obligaciones y prohibiciones.
@@ -1321,9 +1321,9 @@ Respuesta: No quedó satisfecho.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20687) · [Clase siguiente →](#cl-20689)
+[← Clase anterior](#cl-21071) · [Clase siguiente →](#cl-21073)
 
-### Clase 6 de 8: Folleto de actividades de invierno {#cl-20689}
+### Clase 6 de 8: Folleto de actividades de invierno {#cl-21073}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: buscar datos precisos y decidir cuál actividad vale la pena. Pertenece al módulo «Informarse y fijar normas» de la unidad «À mon avis», donde se aprende a dar y buscar información, expresar satisfacción e interés y señalar obligaciones y prohibiciones.
@@ -1580,9 +1580,9 @@ Respuesta: La escultura en hielo; la pista abre recién a las 14 h.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20688) · [Clase siguiente →](#cl-20690)
+[← Clase anterior](#cl-21072) · [Clase siguiente →](#cl-21074)
 
-### Clase 7 de 8: Guía que advierte a los visitantes {#cl-20690}
+### Clase 7 de 8: Guía que advierte a los visitantes {#cl-21074}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: explicar normas de una visita y reaccionar a preguntas. Pertenece al módulo «Informarse y fijar normas» de la unidad «À mon avis», donde se aprende a dar y buscar información, expresar satisfacción e interés y señalar obligaciones y prohibiciones.
@@ -1841,9 +1841,9 @@ Respuesta: Pas aujourd’hui, mais vous pouvez revenir samedi.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20689) · [Clase siguiente →](#cl-20691)
+[← Clase anterior](#cl-21073) · [Clase siguiente →](#cl-21075)
 
-### Clase 8 de 8: Solicitud de información por correo {#cl-20691}
+### Clase 8 de 8: Solicitud de información por correo {#cl-21075}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar un correo que pida datos y exprese interés. Pertenece al módulo «Informarse y fijar normas» de la unidad «À mon avis», donde se aprende a dar y buscar información, expresar satisfacción e interés y señalar obligaciones y prohibiciones.
@@ -2094,7 +2094,7 @@ Respuesta: Faut-il réserver ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20690) · [Primera clase del OA siguiente →](idi-fra-1m-oam-10.md#cl-20692)
+[← Clase anterior](#cl-21074) · [Primera clase del OA siguiente →](idi-fra-1m-oam-10.md#cl-21076)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

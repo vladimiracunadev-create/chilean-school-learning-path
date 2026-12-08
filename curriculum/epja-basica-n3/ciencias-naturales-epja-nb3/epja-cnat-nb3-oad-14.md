@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20030) · [Clase 2](#cl-20031) · [Clase 3](#cl-20032) · [Clase 4](#cl-20033) · [Clase 5](#cl-20034) · [Clase 6](#cl-20035)
+**Clases de este OA:** [Clase 1](#cl-20414) · [Clase 2](#cl-20415) · [Clase 3](#cl-20416) · [Clase 4](#cl-20417) · [Clase 5](#cl-20418) · [Clase 6](#cl-20419)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre {#cl-20030}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre {#cl-20414}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre.
@@ -247,9 +247,9 @@ Respuesta: Probar ambos pares en el mismo lugar y en las mismas condiciones
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-cnat-nb3-oad-13.md#cl-20029) · [Clase siguiente →](#cl-20031)
+[← Última clase del OA anterior](epja-cnat-nb3-oad-13.md#cl-20413) · [Clase siguiente →](#cl-20415)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre {#cl-20031}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre {#cl-20415}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre.
@@ -453,9 +453,9 @@ Respuesta: Es repetible pero no válido: hay que ajustarlo a cero
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20030) · [Clase siguiente →](#cl-20032)
+[← Clase anterior](#cl-20414) · [Clase siguiente →](#cl-20416)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre {#cl-20032}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre {#cl-20416}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre.
@@ -658,9 +658,9 @@ Respuesta: La replicabilidad mejora si se describen la cara apoyada y la lija
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20031) · [Clase siguiente →](#cl-20033)
+[← Clase anterior](#cl-20415) · [Clase siguiente →](#cl-20417)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre {#cl-20033}
+### Clase 4 de 6: Practicar juntos con apoyo: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre {#cl-20417}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre.
@@ -863,9 +863,9 @@ Respuesta: 4,1 cm
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20032) · [Clase siguiente →](#cl-20034)
+[← Clase anterior](#cl-20416) · [Clase siguiente →](#cl-20418)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre {#cl-20034}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre {#cl-20418}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre.
@@ -1068,9 +1068,9 @@ Respuesta: Con 50 kg en ese pasillo, la goma pidió menos fuerza para partir
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20033) · [Clase siguiente →](#cl-20035)
+[← Clase anterior](#cl-20417) · [Clase siguiente →](#cl-20419)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre {#cl-20035}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre {#cl-20419}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Evaluar la validez, confiabilidad y replicabilidad de investigaciones científicas sobre.
@@ -1273,7 +1273,7 @@ Respuesta: Arrastrar 1 kg y 2 kg sobre la misma madera, tres veces cada uno
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20034) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-15.md#cl-20036)
+[← Clase anterior](#cl-20418) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-15.md#cl-20420)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

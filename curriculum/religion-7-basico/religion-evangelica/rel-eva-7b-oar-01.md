@@ -51,9 +51,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19472) · [Clase 2](#cl-19473) · [Clase 3](#cl-19474) · [Clase 4](#cl-19475) · [Clase 5](#cl-19476) · [Clase 6](#cl-19477) · [Clase 7](#cl-19478) · [Clase 8](#cl-19479)
+**Clases de este OA:** [Clase 1](#cl-19856) · [Clase 2](#cl-19857) · [Clase 3](#cl-19858) · [Clase 4](#cl-19859) · [Clase 5](#cl-19860) · [Clase 6](#cl-19861) · [Clase 7](#cl-19862) · [Clase 8](#cl-19863)
 
-### Clase 1 de 8: Pentecostés y el nacimiento de la iglesia {#cl-19472}
+### Clase 1 de 8: Pentecostés y el nacimiento de la iglesia {#cl-19856}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Pentecostés y el nacimiento de la iglesia» (unidad 1, objetivo 1, 4): Hechos cuenta que en Pentecostés los seguidores de Jesús fueron llenos del Espíritu Santo, Pedro predicó y muchas personas formaron una comunidad que aprendía, compartía y oraba; la tradición la entiende como cuerpo y esposa de Cristo.
@@ -300,9 +300,9 @@ Respuesta: Que los creyentes son distintos y forman una sola unidad en Cristo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-7b-oar-00.md#cl-19471) · [Clase siguiente →](#cl-19473)
+[← Última clase del OA anterior](rel-eva-7b-oar-00.md#cl-19855) · [Clase siguiente →](#cl-19857)
 
-### Clase 2 de 8: La promesa del Espíritu Santo {#cl-19473}
+### Clase 2 de 8: La promesa del Espíritu Santo {#cl-19857}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La promesa del Espíritu Santo» (unidad 1, objetivo 2): según los textos, Jesús prometió enviar el Espíritu Santo para acompañar, enseñar, recordar sus palabras y dar fuerza a sus testigos.
@@ -530,9 +530,9 @@ Respuesta: Jerusalén, Judea, Samaria y lo último de la tierra
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19472) · [Clase siguiente →](#cl-19474)
+[← Clase anterior](#cl-19856) · [Clase siguiente →](#cl-19858)
 
-### Clase 3 de 8: La conversión de un oficial romano {#cl-19474}
+### Clase 3 de 8: La conversión de un oficial romano {#cl-19858}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La conversión de un oficial romano» (unidad 1, objetivo 3, 2): Hechos cuenta que el centurión Cornelio y los suyos escucharon a Pedro, recibieron el Espíritu Santo y fueron bautizados; Pedro comprendió que Dios no hace diferencia entre pueblos.
@@ -799,9 +799,9 @@ Respuesta: No; esa frase pertenece a la conversación con Nicodemo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19473) · [Clase siguiente →](#cl-19475)
+[← Clase anterior](#cl-19857) · [Clase siguiente →](#cl-19859)
 
-### Clase 4 de 8: La iglesia en Jerusalén: verdad y valentía {#cl-19475}
+### Clase 4 de 8: La iglesia en Jerusalén: verdad y valentía {#cl-19859}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La iglesia en Jerusalén: verdad y valentía» (unidad 1, objetivo 1, 5, 7): Hechos 5 cuenta que Ananías y Safira aparentaron entregar todo y mintieron, que los apóstoles sirvieron a muchos enfermos y que, aun detenidos y castigados, siguieron enseñando.
@@ -1058,9 +1058,9 @@ Respuesta: Dejarlos, porque el tiempo mostraría el origen de la obra
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19474) · [Clase siguiente →](#cl-19476)
+[← Clase anterior](#cl-19858) · [Clase siguiente →](#cl-19860)
 
-### Clase 5 de 8: Esteban, el primer mártir {#cl-19476}
+### Clase 5 de 8: Esteban, el primer mártir {#cl-19860}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Esteban, el primer mártir» (unidad 1, objetivo 5, 8): Hechos cuenta que Esteban sirvió y habló con sabiduría, fue acusado falsamente, dio testimonio ante el Concilio y murió pidiendo perdón para quienes lo atacaban.
@@ -1292,9 +1292,9 @@ Respuesta: Pide que no se les tome en cuenta ese pecado
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19475) · [Clase siguiente →](#cl-19477)
+[← Clase anterior](#cl-19859) · [Clase siguiente →](#cl-19861)
 
-### Clase 6 de 8: Avivamiento en Samaria {#cl-19477}
+### Clase 6 de 8: Avivamiento en Samaria {#cl-19861}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Avivamiento en Samaria» (unidad 1, objetivo 6, 8, 7): Hechos cuenta que Felipe anunció a Cristo en Samaria, hubo gran alegría y bautismos, y que Simón quiso comprar con dinero el poder de los apóstoles y Pedro lo corrigió.
@@ -1527,9 +1527,9 @@ Respuesta: Que el don de Dios no se compra y su intención no era recta
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19476) · [Clase siguiente →](#cl-19478)
+[← Clase anterior](#cl-19860) · [Clase siguiente →](#cl-19862)
 
-### Clase 7 de 8: Cómo el evangelio llegó a un viajero de Etiopía {#cl-19478}
+### Clase 7 de 8: Cómo el evangelio llegó a un viajero de Etiopía {#cl-19862}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cómo el evangelio llegó a un viajero de Etiopía» (unidad 1, objetivo 6, 3): Hechos cuenta que Felipe explicó a un alto funcionario etíope lo que leía en Isaías, le anunció a Jesús y lo bautizó, y que el hombre siguió su camino con alegría.
@@ -1752,9 +1752,9 @@ Respuesta: No está; el relato termina cuando continúa el viaje
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19477) · [Clase siguiente →](#cl-19479)
+[← Clase anterior](#cl-19861) · [Clase siguiente →](#cl-19863)
 
-### Clase 8 de 8: Avivamiento y persecución desde la puerta Hermosa {#cl-19479}
+### Clase 8 de 8: Avivamiento y persecución desde la puerta Hermosa {#cl-19863}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Avivamiento y persecución desde la puerta Hermosa» (unidad 1, objetivo 8, 5, 1): Hechos cuenta que un hombre que no podía caminar fue sanado en la puerta Hermosa, Pedro predicó, muchos creyeron, las autoridades detuvieron a Pedro y a Juan y la iglesia oró pidiendo valentía.
@@ -2022,7 +2022,7 @@ Respuesta: Valentía para seguir anunciando el mensaje
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19478) · [Primera clase del OA siguiente →](rel-eva-7b-oar-02.md#cl-19480)
+[← Clase anterior](#cl-19862) · [Primera clase del OA siguiente →](rel-eva-7b-oar-02.md#cl-19864)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

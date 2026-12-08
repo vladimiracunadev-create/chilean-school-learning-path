@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19970) · [Clase 2](#cl-19971) · [Clase 3](#cl-19972) · [Clase 4](#cl-19973) · [Clase 5](#cl-19974) · [Clase 6](#cl-19975)
+**Clases de este OA:** [Clase 1](#cl-20354) · [Clase 2](#cl-20355) · [Clase 3](#cl-20356) · [Clase 4](#cl-20357) · [Clase 5](#cl-20358) · [Clase 6](#cl-20359)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Investigar las características de los microorganismos y sus efectos en el ambiente {#cl-19970}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Investigar las características de los microorganismos y sus efectos en el ambiente {#cl-20354}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar las características de los microorganismos y sus efectos en el ambiente» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Investigar las características de los microorganismos y sus efectos en el ambiente.
@@ -248,9 +248,9 @@ Respuesta: Se reciclan materiales en la tierra
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-cnat-nb3-oad-03.md#cl-19969) · [Clase siguiente →](#cl-19971)
+[← Última clase del OA anterior](epja-cnat-nb3-oad-03.md#cl-20353) · [Clase siguiente →](#cl-20355)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Investigar las características de los microorganismos y sus efectos en el ambiente {#cl-19971}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Investigar las características de los microorganismos y sus efectos en el ambiente {#cl-20355}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar las características de los microorganismos y sus efectos en el ambiente» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Investigar las características de los microorganismos y sus efectos en el ambiente.
@@ -454,9 +454,9 @@ Respuesta: Es material genético con cubierta que necesita una célula
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19970) · [Clase siguiente →](#cl-19972)
+[← Clase anterior](#cl-20354) · [Clase siguiente →](#cl-20356)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Investigar las características de los microorganismos y sus efectos en el ambiente {#cl-19972}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Investigar las características de los microorganismos y sus efectos en el ambiente {#cl-20356}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar las características de los microorganismos y sus efectos en el ambiente» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Investigar las características de los microorganismos y sus efectos en el ambiente.
@@ -660,9 +660,9 @@ Respuesta: En este ensayo, el calor adelantó la aparición del moho
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19971) · [Clase siguiente →](#cl-19973)
+[← Clase anterior](#cl-20355) · [Clase siguiente →](#cl-20357)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Investigar las características de los microorganismos y sus efectos en el ambiente {#cl-19973}
+### Clase 4 de 6: Practicar juntos con apoyo: Investigar las características de los microorganismos y sus efectos en el ambiente {#cl-20357}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar las características de los microorganismos y sus efectos en el ambiente» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Investigar las características de los microorganismos y sus efectos en el ambiente.
@@ -866,9 +866,9 @@ Respuesta: Los restos se vuelven abono
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19972) · [Clase siguiente →](#cl-19974)
+[← Clase anterior](#cl-20356) · [Clase siguiente →](#cl-20358)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Investigar las características de los microorganismos y sus efectos en el ambiente {#cl-19974}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Investigar las características de los microorganismos y sus efectos en el ambiente {#cl-20358}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar las características de los microorganismos y sus efectos en el ambiente» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Investigar las características de los microorganismos y sus efectos en el ambiente.
@@ -1072,9 +1072,9 @@ Respuesta: Separar crudos y cocidos y lavar utensilios
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19973) · [Clase siguiente →](#cl-19975)
+[← Clase anterior](#cl-20357) · [Clase siguiente →](#cl-20359)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Investigar las características de los microorganismos y sus efectos en el ambiente {#cl-19975}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Investigar las características de los microorganismos y sus efectos en el ambiente {#cl-20359}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar las características de los microorganismos y sus efectos en el ambiente» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Investigar las características de los microorganismos y sus efectos en el ambiente.
@@ -1278,7 +1278,7 @@ Respuesta: «Refrigerar frena el crecimiento, pero no mata a todos»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19974) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-05.md#cl-19976)
+[← Clase anterior](#cl-20358) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-05.md#cl-20360)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

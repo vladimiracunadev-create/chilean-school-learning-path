@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18311) · [Clase 2](#cl-18312) · [Clase 3](#cl-18313) · [Clase 4](#cl-18314) · [Clase 5](#cl-18315) · [Clase 6](#cl-18316)
+**Clases de este OA:** [Clase 1](#cl-18359) · [Clase 2](#cl-18360) · [Clase 3](#cl-18361) · [Clase 4](#cl-18362) · [Clase 5](#cl-18363) · [Clase 6](#cl-18364)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales {#cl-18311}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales {#cl-18359}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio en procesos políticos y económicos globales» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales.
@@ -249,9 +249,9 @@ Respuesta: 8 prendas al día
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[Clase siguiente →](#cl-18312)
+[Clase siguiente →](#cl-18360)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales {#cl-18312}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales {#cl-18360}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio en procesos políticos y económicos globales» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales.
@@ -456,9 +456,9 @@ Respuesta: Para obtener materias primas y mercados para sus productos
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18311) · [Clase siguiente →](#cl-18313)
+[← Clase anterior](#cl-18359) · [Clase siguiente →](#cl-18361)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales {#cl-18313}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales {#cl-18361}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio en procesos políticos y económicos globales» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales.
@@ -665,9 +665,9 @@ Respuesta: Se mantuvo la diferencia entre dueños y trabajadores
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18312) · [Clase siguiente →](#cl-18314)
+[← Clase anterior](#cl-18360) · [Clase siguiente →](#cl-18362)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales {#cl-18314}
+### Clase 4 de 6: Practicar juntos con apoyo: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales {#cl-18362}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio en procesos políticos y económicos globales» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales.
@@ -873,9 +873,9 @@ Respuesta: Coinciden en que la fábrica daba ingresos a familias; difieren en c�
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18313) · [Clase siguiente →](#cl-18315)
+[← Clase anterior](#cl-18361) · [Clase siguiente →](#cl-18363)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales {#cl-18315}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales {#cl-18363}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio en procesos políticos y económicos globales» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales.
@@ -1080,9 +1080,9 @@ Respuesta: Cambió el poder de decisión: pasó de autoridades locales a un gobe
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18314) · [Clase siguiente →](#cl-18316)
+[← Clase anterior](#cl-18362) · [Clase siguiente →](#cl-18364)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales {#cl-18316}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales {#cl-18364}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio en procesos políticos y económicos globales» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Analizar elementos de continuidad y cambio en procesos políticos y económicos globales.
@@ -1287,7 +1287,7 @@ Respuesta: El resumen exagera: falta reconocer lo que se mantuvo
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18315) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-02.md#cl-18317)
+[← Clase anterior](#cl-18363) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-02.md#cl-18365)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20084) · [Clase 2](#cl-20085) · [Clase 3](#cl-20086) · [Clase 4](#cl-20087) · [Clase 5](#cl-20088) · [Clase 6](#cl-20089)
+**Clases de este OA:** [Clase 1](#cl-20468) · [Clase 2](#cl-20469) · [Clase 3](#cl-20470) · [Clase 4](#cl-20471) · [Clase 5](#cl-20472) · [Clase 6](#cl-20473)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Organizar la información de un texto no literario {#cl-20084}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Organizar la información de un texto no literario {#cl-20468}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar la información de un texto no literario» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Organizar la información de un texto no literario.
@@ -187,7 +187,7 @@ Respuesta: Presencial: lunes a viernes.
 **Solucionario razonado**
 
 - **R1.** C) Pedir un certificado. Es el tema del que salen todas las vías.
-- **R2.** 3ramas. Hay una rama por cada vía: presencial, en línea y teléfono. Cálculo: 1 + 1 + 1 = 3.
+- **R2.** 3 ramas. Hay una rama por cada vía: presencial, en línea y teléfono. Cálculo: 1 + 1 + 1 = 3.
 - **R3.** A) Llega al correo. El texto asocia el envío al correo con la vía en línea.
 - **C1.** B) solo orientación. El texto dice que por teléfono únicamente se orienta.
 - **C2.** C) Presencial. Presencial agrupa los datos de una forma de atención.
@@ -249,9 +249,9 @@ Respuesta: Presencial: lunes a viernes.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leco-nb3-oad-06.md#cl-20083) · [Clase siguiente →](#cl-20085)
+[← Última clase del OA anterior](epja-leco-nb3-oad-06.md#cl-20467) · [Clase siguiente →](#cl-20469)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Organizar la información de un texto no literario {#cl-20085}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Organizar la información de un texto no literario {#cl-20469}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar la información de un texto no literario» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Organizar la información de un texto no literario.
@@ -396,7 +396,7 @@ Respuesta: Ejercicio — favorece → bienestar.
 - **R2.** B) Cuadro comparativo. Se contrastan las ventajas de dos planes.
 - **R3.** B) Línea de tiempo. Son hechos ubicados en distintos años.
 - **C1.** A) un mapa conceptual. Se trata de ideas y de las relaciones entre ellas.
-- **C2.** 7años. Se resta el año de fundación al de ampliación. Cálculo: 2012 − 2005 = 7.
+- **C2.** 7 años. Se resta el año de fundación al de ampliación. Cálculo: 2012 − 2005 = 7.
 - **C3.** A) entre 2005 y 2020. La línea sigue el orden en que ocurrieron.
 - **A1.** B) Los criterios, como velocidad o precio. Las filas son los aspectos que se comparan.
 - **A2.** calma (o quita). Expresa la relación del primer concepto con el segundo.
@@ -455,9 +455,9 @@ Respuesta: Ejercicio — favorece → bienestar.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20084) · [Clase siguiente →](#cl-20086)
+[← Clase anterior](#cl-20468) · [Clase siguiente →](#cl-20470)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Organizar la información de un texto no literario {#cl-20086}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Organizar la información de un texto no literario {#cl-20470}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar la información de un texto no literario» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Organizar la información de un texto no literario.
@@ -605,7 +605,7 @@ Respuesta: Pantallas — pueden retrasar → sueño.
 - **C1.** A) pueden retrasar. El texto habla de una posibilidad y de retraso.
 - **C2.** B) Permite que la memoria lo ordene. La segunda oración describe esa función del sueño.
 - **C3.** A) dificulta. La falta de sueño la vuelve más difícil.
-- **A1.** 5líneas. Cada concepto distinto del principal aporta una línea. Cálculo: 6 − 1 = 5.
+- **A1.** 5 líneas. Cada concepto distinto del principal aporta una línea. Cálculo: 6 − 1 = 5.
 - **A2.** Leer cada unión como una oración. Si la oración suena falsa, el enlace está mal.
 - **A3.** C) Las pantallas de noche ayudan a ordenar lo aprendido. El texto no afirma nada así.
 - **Z1.** B) subrayar conceptos y luego unirlos. Primero se necesitan las ideas que se van a conectar.
@@ -662,9 +662,9 @@ Respuesta: Pantallas — pueden retrasar → sueño.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20085) · [Clase siguiente →](#cl-20087)
+[← Clase anterior](#cl-20469) · [Clase siguiente →](#cl-20471)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Organizar la información de un texto no literario {#cl-20087}
+### Clase 4 de 6: Practicar juntos con apoyo: Organizar la información de un texto no literario {#cl-20471}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar la información de un texto no literario» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Organizar la información de un texto no literario.
@@ -808,8 +808,8 @@ Respuesta: «No se informa».
 - **R1.** B) jueves. El texto sitúa electricidad los jueves.
 - **R2.** B) Sí, en los dos. La última oración lo dice para ambos.
 - **R3.** A) Los dos entregan constancia. Es el único rasgo compartido que se informa.
-- **C1.** 20cupos. Doce de costura más ocho de electricidad. Cálculo: 12 + 8 = 20.
-- **C2.** 12.000pesos. Cuatro meses a 3.000 pesos cada uno. Cálculo: 4 × 3000 = 12.000.
+- **C1.** 20 cupos. Doce de costura más ocho de electricidad. Cálculo: 12 + 8 = 20.
+- **C2.** 12.000 pesos. Cuatro meses a 3.000 pesos cada uno. Cálculo: 4 × 3000 = 12.000.
 - **C3.** A) gratuito. El texto dice que no se cobra.
 - **A1.** B) Día. Saber si puede asistir depende del día del taller.
 - **A2.** No se informa. Cuando falta un dato, no se debe inventar.
@@ -868,9 +868,9 @@ Respuesta: «No se informa».
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20086) · [Clase siguiente →](#cl-20088)
+[← Clase anterior](#cl-20470) · [Clase siguiente →](#cl-20472)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Organizar la información de un texto no literario {#cl-20088}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Organizar la información de un texto no literario {#cl-20472}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar la información de un texto no literario» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Organizar la información de un texto no literario.
@@ -1075,9 +1075,9 @@ Respuesta: «Herramientas para quien repara en casa».
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20087) · [Clase siguiente →](#cl-20089)
+[← Clase anterior](#cl-20471) · [Clase siguiente →](#cl-20473)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Organizar la información de un texto no literario {#cl-20089}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Organizar la información de un texto no literario {#cl-20473}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar la información de un texto no literario» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Organizar la información de un texto no literario.
@@ -1223,7 +1223,7 @@ Respuesta: «Cómo retirar un encargo».
 - **R3.** B) restos de comida. El texto dice que no se reciben.
 - **C1.** B) separar → llevar → retirar. Sigue el orden que da el texto.
 - **C2.** A) viernes. El texto fija el viernes como día de retiro.
-- **C3.** 3tipos. Papel, vidrio y latas son tres. Cálculo: 1 + 1 + 1 = 3.
+- **C3.** 3 tipos. Papel, vidrio y latas son tres. Cálculo: 1 + 1 + 1 = 3.
 - **A1.** Fidelidad (no es fiel). El organizador debe respetar el texto.
 - **A2.** A) claridad. Sin título cuesta saber de qué trata.
 - **A3.** A) Alguien podría dejar restos de comida en la sala. Un dato falso lleva a una acción equivocada.
@@ -1281,7 +1281,7 @@ Respuesta: «Cómo retirar un encargo».
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20088) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-08.md#cl-20090)
+[← Clase anterior](#cl-20472) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-08.md#cl-20474)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

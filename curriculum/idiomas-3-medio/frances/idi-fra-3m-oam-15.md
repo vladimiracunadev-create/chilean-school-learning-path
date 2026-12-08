@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20972) · [Clase 2](#cl-20973) · [Clase 3](#cl-20974) · [Clase 4](#cl-20975) · [Clase 5](#cl-20976) · [Clase 6](#cl-20977) · [Clase 7](#cl-20978) · [Clase 8](#cl-20979)
+**Clases de este OA:** [Clase 1](#cl-21356) · [Clase 2](#cl-21357) · [Clase 3](#cl-21358) · [Clase 4](#cl-21359) · [Clase 5](#cl-21360) · [Clase 6](#cl-21361) · [Clase 7](#cl-21362) · [Clase 8](#cl-21363)
 
-### Clase 1 de 8: Bases de un fondo para proyectos juveniles {#cl-20972}
+### Clase 1 de 8: Bases de un fondo para proyectos juveniles {#cl-21356}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar requisitos y criterios que debe cumplir la postulación. Pertenece al módulo «Presentar un proyecto y simular el DELF 1 A3» de la unidad «Vers le DELF 1 A3», donde se aprende a argumentar y justificar un proyecto y rendir una simulación con tareas originales de lectura, carta formal y presentación oral.
@@ -289,9 +289,9 @@ Respuesta: La utilidad para los habitantes.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-3m-oam-14.md#cl-20971) · [Clase siguiente →](#cl-20973)
+[← Última clase del OA anterior](idi-fra-3m-oam-14.md#cl-21355) · [Clase siguiente →](#cl-21357)
 
-### Clase 2 de 8: Dossier de un proyecto de cine en la plaza {#cl-20973}
+### Clase 2 de 8: Dossier de un proyecto de cine en la plaza {#cl-21357}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconocer en una postulación inventada causas, objetivos, intenciones y apoyos pedidos. Pertenece al módulo «Presentar un proyecto y simular el DELF 1 A3» de la unidad «Vers le DELF 1 A3», donde se aprende a argumentar y justificar un proyecto y rendir una simulación con tareas originales de lectura, carta formal y presentación oral.
@@ -530,9 +530,9 @@ Respuesta: Sí: 1 400, dentro del máximo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20972) · [Clase siguiente →](#cl-20974)
+[← Clase anterior](#cl-21356) · [Clase siguiente →](#cl-21358)
 
-### Clase 3 de 8: Defensa grabada de un proyecto comunitario {#cl-20974}
+### Clase 3 de 8: Defensa grabada de un proyecto comunitario {#cl-21358}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: anotar justificaciones y preguntas del jurado como práctica complementaria. Pertenece al módulo «Presentar un proyecto y simular el DELF 1 A3» de la unidad «Vers le DELF 1 A3», donde se aprende a argumentar y justificar un proyecto y rendir una simulación con tareas originales de lectura, carta formal y presentación oral.
@@ -771,9 +771,9 @@ Respuesta: Que la reserva de semillas se vacíe.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20973) · [Clase siguiente →](#cl-20975)
+[← Clase anterior](#cl-21357) · [Clase siguiente →](#cl-21359)
 
-### Clase 4 de 8: Simulación A3: análisis de un artículo de unas 400 palabras {#cl-20975}
+### Clase 4 de 8: Simulación A3: análisis de un artículo de unas 400 palabras {#cl-21359}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: responder en 45 minutos preguntas cerradas sobre función, origen, tema y desarrollo. Pertenece al módulo «Presentar un proyecto y simular el DELF 1 A3» de la unidad «Vers le DELF 1 A3», donde se aprende a argumentar y justificar un proyecto y rendir una simulación con tareas originales de lectura, carta formal y presentación oral.
@@ -1008,9 +1008,9 @@ Respuesta: Las dificultades iniciales y la regla adoptada.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20974) · [Clase siguiente →](#cl-20976)
+[← Clase anterior](#cl-21358) · [Clase siguiente →](#cl-21360)
 
-### Clase 5 de 8: Corrección razonada de la prueba de lectura {#cl-20976}
+### Clase 5 de 8: Corrección razonada de la prueba de lectura {#cl-21360}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: justificar cada respuesta con el texto y revisar la gestión del tiempo. Pertenece al módulo «Presentar un proyecto y simular el DELF 1 A3» de la unidad «Vers le DELF 1 A3», donde se aprende a argumentar y justificar un proyecto y rendir una simulación con tareas originales de lectura, carta formal y presentación oral.
@@ -1249,9 +1249,9 @@ Respuesta: La cuota todavía no ha subido.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20975) · [Clase siguiente →](#cl-20977)
+[← Clase anterior](#cl-21359) · [Clase siguiente →](#cl-21361)
 
-### Clase 6 de 8: Simulación A3: carta formal en 45 minutos {#cl-20977}
+### Clase 6 de 8: Simulación A3: carta formal en 45 minutos {#cl-21361}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar a partir de un anuncio una carta de unas 100 a 150 palabras que presente y justifique un proyecto. Pertenece al módulo «Presentar un proyecto y simular el DELF 1 A3» de la unidad «Vers le DELF 1 A3», donde se aprende a argumentar y justificar un proyecto y rendir una simulación con tareas originales de lectura, carta formal y presentación oral.
@@ -1492,9 +1492,9 @@ Respuesta: Ces rencontres offriraient un moment.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20976) · [Clase siguiente →](#cl-20978)
+[← Clase anterior](#cl-21360) · [Clase siguiente →](#cl-21362)
 
-### Clase 7 de 8: Simulación A3: presentar y comentar ante un interlocutor {#cl-20978}
+### Clase 7 de 8: Simulación A3: presentar y comentar ante un interlocutor {#cl-21362}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preparar en 15 minutos un documento breve, reformularlo y dialogar sobre él en diez minutos. Pertenece al módulo «Presentar un proyecto y simular el DELF 1 A3» de la unidad «Vers le DELF 1 A3», donde se aprende a argumentar y justificar un proyecto y rendir una simulación con tareas originales de lectura, carta formal y presentación oral.
@@ -1733,9 +1733,9 @@ Respuesta: Je comprends, mais le téléphone reste accessible en cas d’urgence
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20977) · [Clase siguiente →](#cl-20979)
+[← Clase anterior](#cl-21361) · [Clase siguiente →](#cl-21363)
 
-### Clase 8 de 8: Retroalimentación oral del profesor ficticio {#cl-20979}
+### Clase 8 de 8: Retroalimentación oral del profesor ficticio {#cl-21363}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: comprender observaciones sobre el desempeño y fijar metas para 4.º medio. Pertenece al módulo «Presentar un proyecto y simular el DELF 1 A3» de la unidad «Vers le DELF 1 A3», donde se aprende a argumentar y justificar un proyecto y rendir una simulación con tareas originales de lectura, carta formal y presentación oral.
@@ -1968,7 +1968,7 @@ Respuesta: Un artículo por semana, con tres verbos anotados.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20978)
+[← Clase anterior](#cl-21362)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

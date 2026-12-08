@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20412) · [Clase 2](#cl-20413) · [Clase 3](#cl-20414) · [Clase 4](#cl-20415) · [Clase 5](#cl-20416) · [Clase 6](#cl-20417) · [Clase 7](#cl-20418) · [Clase 8](#cl-20419)
+**Clases de este OA:** [Clase 1](#cl-20796) · [Clase 2](#cl-20797) · [Clase 3](#cl-20798) · [Clase 4](#cl-20799) · [Clase 5](#cl-20800) · [Clase 6](#cl-20801) · [Clase 7](#cl-20802) · [Clase 8](#cl-20803)
 
-### Clase 1 de 8: Allô, je viens d’arriver {#cl-20412}
+### Clase 1 de 8: Allô, je viens d’arriver {#cl-20796}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: entender en una llamada qué acaba de hacer cada personaje. Pertenece al módulo «Lo que acaba de pasar y repaso de la unidad» de la unidad «Moi et les autres», donde se aprende a contar un hecho recién ocurrido y reunir lo aprendido en la primera unidad.
@@ -304,9 +304,9 @@ Respuesta: Malo vient d’arriver.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-7b-oam-04.md#cl-20411) · [Clase siguiente →](#cl-20413)
+[← Última clase del OA anterior](idi-fra-7b-oam-04.md#cl-20795) · [Clase siguiente →](#cl-20797)
 
-### Clase 2 de 8: Mensajes en el refrigerador {#cl-20413}
+### Clase 2 de 8: Mensajes en el refrigerador {#cl-20797}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer notas y ordenar los hechos recientes. Pertenece al módulo «Lo que acaba de pasar y repaso de la unidad» de la unidad «Moi et les autres», donde se aprende a contar un hecho recién ocurrido y reunir lo aprendido en la primera unidad.
@@ -566,9 +566,9 @@ Respuesta: Il est cinq heures moins le quart.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20412) · [Clase siguiente →](#cl-20414)
+[← Clase anterior](#cl-20796) · [Clase siguiente →](#cl-20798)
 
-### Clase 3 de 8: Acabo de hacerlo {#cl-20414}
+### Clase 3 de 8: Acabo de hacerlo {#cl-20798}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: decir qué se acaba de hacer a partir de situaciones. Pertenece al módulo «Lo que acaba de pasar y repaso de la unidad» de la unidad «Moi et les autres», donde se aprende a contar un hecho recién ocurrido y reunir lo aprendido en la primera unidad.
@@ -819,9 +819,9 @@ Respuesta: Les filles viennent de partir.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20413) · [Clase siguiente →](#cl-20415)
+[← Clase anterior](#cl-20797) · [Clase siguiente →](#cl-20799)
 
-### Clase 4 de 8: Transformo con venir de {#cl-20415}
+### Clase 4 de 8: Transformo con venir de {#cl-20799}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: reescribir acciones como hechos recién ocurridos. Pertenece al módulo «Lo que acaba de pasar y repaso de la unidad» de la unidad «Moi et les autres», donde se aprende a contar un hecho recién ocurrido y reunir lo aprendido en la primera unidad.
@@ -1074,9 +1074,9 @@ Respuesta: Tu viens de te lever.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20414) · [Clase siguiente →](#cl-20416)
+[← Clase anterior](#cl-20798) · [Clase siguiente →](#cl-20800)
 
-### Clase 5 de 8: Hace cuánto {#cl-20416}
+### Clase 5 de 8: Hace cuánto {#cl-20800}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar cuánto tiempo hace de cada hecho. Pertenece al módulo «Lo que acaba de pasar y repaso de la unidad» de la unidad «Moi et les autres», donde se aprende a contar un hecho recién ocurrido y reunir lo aprendido en la primera unidad.
@@ -1324,9 +1324,9 @@ Respuesta: A las 14.50.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20415) · [Clase siguiente →](#cl-20417)
+[← Clase anterior](#cl-20799) · [Clase siguiente →](#cl-20801)
 
-### Clase 6 de 8: Una conversación telefónica {#cl-20417}
+### Clase 6 de 8: Una conversación telefónica {#cl-20801}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: sostener una llamada breve con saludo, novedad y despedida. Pertenece al módulo «Lo que acaba de pasar y repaso de la unidad» de la unidad «Moi et les autres», donde se aprende a contar un hecho recién ocurrido y reunir lo aprendido en la primera unidad.
@@ -1577,9 +1577,9 @@ Respuesta: Ce n’est pas possible ! Quand ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20416) · [Clase siguiente →](#cl-20418)
+[← Clase anterior](#cl-20800) · [Clase siguiente →](#cl-20802)
 
-### Clase 7 de 8: Boletín de la clase {#cl-20418}
+### Clase 7 de 8: Boletín de la clase {#cl-20802}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar como repaso de la unidad una noticia con presentaciones, gustos y hechos recientes. Pertenece al módulo «Lo que acaba de pasar y repaso de la unidad» de la unidad «Moi et les autres», donde se aprende a contar un hecho recién ocurrido y reunir lo aprendido en la primera unidad.
@@ -1828,9 +1828,9 @@ Respuesta: Léo vient d’arriver.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20417) · [Clase siguiente →](#cl-20419)
+[← Clase anterior](#cl-20801) · [Clase siguiente →](#cl-20803)
 
-### Clase 8 de 8: Evaluación de la unidad 1 {#cl-20419}
+### Clase 8 de 8: Evaluación de la unidad 1 {#cl-20803}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: mostrar lo aprendido en una prueba breve de las cuatro habilidades con una carta corta. Pertenece al módulo «Lo que acaba de pasar y repaso de la unidad» de la unidad «Moi et les autres», donde se aprende a contar un hecho recién ocurrido y reunir lo aprendido en la primera unidad.
@@ -2075,7 +2075,7 @@ Respuesta: El jueves.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20418) · [Primera clase del OA siguiente →](idi-fra-7b-oam-06.md#cl-20420)
+[← Clase anterior](#cl-20802) · [Primera clase del OA siguiente →](idi-fra-7b-oam-06.md#cl-20804)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

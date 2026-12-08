@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18431) · [Clase 2](#cl-18432) · [Clase 3](#cl-18433) · [Clase 4](#cl-18434) · [Clase 5](#cl-18435) · [Clase 6](#cl-18436)
+**Clases de este OA:** [Clase 1](#cl-18479) · [Clase 2](#cl-18480) · [Clase 3](#cl-18481) · [Clase 4](#cl-18482) · [Clase 5](#cl-18483) · [Clase 6](#cl-18484)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar un texto no literario {#cl-18431}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar un texto no literario {#cl-18479}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar un texto no literario» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Analizar un texto no literario.
@@ -248,9 +248,9 @@ Respuesta: Propósito: indicar qué hacer y evitar que alguien vaya sin document
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leli-nm1-oad-04.md#cl-18430) · [Clase siguiente →](#cl-18432)
+[← Última clase del OA anterior](epja-leli-nm1-oad-04.md#cl-18478) · [Clase siguiente →](#cl-18480)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar un texto no literario {#cl-18432}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar un texto no literario {#cl-18480}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar un texto no literario» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Analizar un texto no literario.
@@ -454,9 +454,9 @@ Respuesta: La primera fuente es más confiable que «dicen que»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18431) · [Clase siguiente →](#cl-18433)
+[← Clase anterior](#cl-18479) · [Clase siguiente →](#cl-18481)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar un texto no literario {#cl-18433}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar un texto no literario {#cl-18481}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar un texto no literario» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Analizar un texto no literario.
@@ -660,9 +660,9 @@ Respuesta: Hora de término inconsistente
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18432) · [Clase siguiente →](#cl-18434)
+[← Clase anterior](#cl-18480) · [Clase siguiente →](#cl-18482)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Analizar un texto no literario {#cl-18434}
+### Clase 4 de 6: Practicar juntos con apoyo: Analizar un texto no literario {#cl-18482}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar un texto no literario» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Analizar un texto no literario.
@@ -866,9 +866,9 @@ Respuesta: El mensaje presiona sin dar información comprobable
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18433) · [Clase siguiente →](#cl-18435)
+[← Clase anterior](#cl-18481) · [Clase siguiente →](#cl-18483)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar un texto no literario {#cl-18435}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar un texto no literario {#cl-18483}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar un texto no literario» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Analizar un texto no literario.
@@ -1072,9 +1072,9 @@ Respuesta: La cuenta no es consistente: hay que consultar
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18434) · [Clase siguiente →](#cl-18436)
+[← Clase anterior](#cl-18482) · [Clase siguiente →](#cl-18484)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar un texto no literario {#cl-18436}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar un texto no literario {#cl-18484}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar un texto no literario» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Analizar un texto no literario.
@@ -1278,7 +1278,7 @@ Respuesta: No estacionen en la zona
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18435) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-06.md#cl-18437)
+[← Clase anterior](#cl-18483) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-06.md#cl-18485)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

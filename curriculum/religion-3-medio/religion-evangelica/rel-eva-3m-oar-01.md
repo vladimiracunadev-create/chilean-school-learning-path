@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19820) · [Clase 2](#cl-19821) · [Clase 3](#cl-19822) · [Clase 4](#cl-19823) · [Clase 5](#cl-19824)
+**Clases de este OA:** [Clase 1](#cl-20204) · [Clase 2](#cl-20205) · [Clase 3](#cl-20206) · [Clase 4](#cl-20207) · [Clase 5](#cl-20208)
 
-### Clase 1 de 5: La responsabilidad del ser humano al interpretar la ciencia y la tecnología {#cl-19820}
+### Clase 1 de 5: La responsabilidad del ser humano al interpretar la ciencia y la tecnología {#cl-20204}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La responsabilidad del ser humano al interpretar la ciencia y la tecnología» (unidad 1, objetivo 1): según el programa evangélico, la ciencia entrega datos medidos y las personas los interpretan desde un marco de creencias; los textos muestran a quienes construyeron con técnica una ciudad y una torre para hacerse un nombre, y la sabiduría de Salomón sobre plantas y animales; la tradición enseña que quien investiga es responsable de cómo interpreta y usa lo que descubre.
@@ -272,9 +272,9 @@ Respuesta: El relato cuenta su sabiduría y su saber sobre plantas y animales; l
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19821)
+[Clase siguiente →](#cl-20205)
 
-### Clase 2 de 5: La ciencia y las leyes que, según la tradición, Dios puso en la creación {#cl-19821}
+### Clase 2 de 5: La ciencia y las leyes que, según la tradición, Dios puso en la creación {#cl-20205}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La ciencia y las leyes que, según la tradición, Dios puso en la creación» (unidad 1, objetivo 2): según el programa evangélico, la ciencia que llama verdadera reconoce un orden en la naturaleza y lo busca; la tradición enseña que ese orden refleja a su creador, y los textos celebran el cielo, las aguas, los animales y los tiempos como obra de Dios; la ciencia como método estudia la naturaleza con observación y comprobación, y esa afirmación sobre el creador es una creencia que unas personas comparten y otras no.
@@ -539,9 +539,9 @@ Respuesta: Salmos 104
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19820) · [Clase siguiente →](#cl-19822)
+[← Clase anterior](#cl-20204) · [Clase siguiente →](#cl-20206)
 
-### Clase 3 de 5: El bien y el mal en el uso de la ciencia y la tecnología {#cl-19822}
+### Clase 3 de 5: El bien y el mal en el uso de la ciencia y la tecnología {#cl-20206}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El bien y el mal en el uso de la ciencia y la tecnología» (unidad 1, objetivo 3): según el programa evangélico, el conocimiento tiene responsabilidad moral: los textos hablan de conocer el bien y el mal, de que la sabiduría empieza con respeto a Dios y de apartarse del mal para hacer el bien; el programa propone que la ciencia sirva a la dignidad de cada persona, que esta tradición entiende como imagen de Dios desde la gestación, y que no se la manipule ni dañe.
@@ -767,9 +767,9 @@ Respuesta: Según el programa evangélico, la dignidad de cada persona nace de q
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19821) · [Clase siguiente →](#cl-19823)
+[← Clase anterior](#cl-20205) · [Clase siguiente →](#cl-20207)
 
-### Clase 4 de 5: Libertad en Cristo frente a la esclavitud de ideologías e idolatría {#cl-19823}
+### Clase 4 de 5: Libertad en Cristo frente a la esclavitud de ideologías e idolatría {#cl-20207}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Libertad en Cristo frente a la esclavitud de ideologías e idolatría» (unidad 1, objetivo 4): según el programa evangélico, un sistema de ideas que se vuelve absoluto y pretende explicarlo todo puede esclavizar, también cuando se apoya en la ciencia o en la técnica; los textos hablan de no hacerse esclavo de personas, de fijarse en lo verdadero y de una libertad que nace de conocer la verdad; la tradición llama idolatría a poner algo creado en lugar de Dios.
@@ -996,9 +996,9 @@ Respuesta: Que critica absolutizarla, no el método científico
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19822) · [Clase siguiente →](#cl-19824)
+[← Clase anterior](#cl-20206) · [Clase siguiente →](#cl-20208)
 
-### Clase 5 de 5: Creyentes que han aportado a la ciencia y a la tecnología {#cl-19824}
+### Clase 5 de 5: Creyentes que han aportado a la ciencia y a la tecnología {#cl-20208}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Creyentes que han aportado a la ciencia y a la tecnología» (unidad 1, objetivo 5): según el programa evangélico, los textos presentan personas que aportaron conocimiento y técnica, como quien planificó el almacenamiento de alimento, un artesano y quien construyó una embarcación grande; la tradición recuerda también a científicos creyentes de la historia y enseña que creer y hacer ciencia no se excluyen, aunque la ciencia la hacen personas de muchas creencias y de ninguna.
@@ -1279,7 +1279,7 @@ Respuesta: Génesis 41:14-48
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19823) · [Primera clase del OA siguiente →](rel-eva-3m-oar-02.md#cl-19825)
+[← Clase anterior](#cl-20207) · [Primera clase del OA siguiente →](rel-eva-3m-oar-02.md#cl-20209)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

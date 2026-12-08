@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19357) · [Clase 2](#cl-19358) · [Clase 3](#cl-19359) · [Clase 4](#cl-19360) · [Clase 5](#cl-19361) · [Clase 6](#cl-19362)
+**Clases de este OA:** [Clase 1](#cl-19741) · [Clase 2](#cl-19742) · [Clase 3](#cl-19743) · [Clase 4](#cl-19744) · [Clase 5](#cl-19745) · [Clase 6](#cl-19746)
 
-### Clase 1 de 6: Crecer es más que ganar estatura {#cl-19357}
+### Clase 1 de 6: Crecer es más que ganar estatura {#cl-19741}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «crecer en los afectos, en las relaciones y en la vida interior» mediante la etapa de experiencia y preguntas de partida: el evangelio de Lucas resume la niñez de Jesús diciendo que crecía en sabiduría, en estatura y en el aprecio de Dios y de las personas; según el programa católico, crecer incluye los afectos, las relaciones y la vida interior.
@@ -257,9 +257,9 @@ Respuesta: El crecimiento afectivo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19358)
+[Clase siguiente →](#cl-19742)
 
-### Clase 2 de 6: Jesús llama amigos a sus discípulos {#cl-19358}
+### Clase 2 de 6: Jesús llama amigos a sus discípulos {#cl-19742}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «crecer en los afectos, en las relaciones y en la vida interior» mediante la etapa de lo que dice la fuente: el evangelio de Juan cuenta que Jesús pidió a sus discípulos amarse unos a otros como él los había amado, y que los llamó amigos porque les dio a conocer lo que había oído de su Padre.
@@ -471,9 +471,9 @@ Respuesta: No; conviene negarse y contar lo ocurrido a un adulto de confianza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19357) · [Clase siguiente →](#cl-19359)
+[← Clase anterior](#cl-19741) · [Clase siguiente →](#cl-19743)
 
-### Clase 3 de 6: Afectivo, social y espiritual: tres palabras {#cl-19359}
+### Clase 3 de 6: Afectivo, social y espiritual: tres palabras {#cl-19743}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «crecer en los afectos, en las relaciones y en la vida interior» mediante la etapa de comprensión y vocabulario: la carta a los Gálatas nombra como fruto del Espíritu el amor, la alegría, la paz, la paciencia, la amabilidad, la bondad, la fidelidad, la mansedumbre y el dominio de sí.
@@ -684,9 +684,9 @@ Respuesta: La paciencia
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19358) · [Clase siguiente →](#cl-19360)
+[← Clase anterior](#cl-19742) · [Clase siguiente →](#cl-19744)
 
-### Clase 4 de 6: Una pausa para descansar y ordenar lo que se siente {#cl-19360}
+### Clase 4 de 6: Una pausa para descansar y ordenar lo que se siente {#cl-19744}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «crecer en los afectos, en las relaciones y en la vida interior» mediante la etapa de ejemplo aplicado a la vida: el evangelio de Marcos cuenta que los apóstoles volvieron a contar a Jesús lo que habían hecho y que él los invitó a ir a un lugar tranquilo para descansar, porque eran tantos los que iban y venían que no alcanzaban ni a comer.
@@ -897,9 +897,9 @@ Respuesta: Detenerse, respirar y volver a conversar cuando esté más tranquila
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19359) · [Clase siguiente →](#cl-19361)
+[← Clase anterior](#cl-19743) · [Clase siguiente →](#cl-19745)
 
-### Clase 5 de 6: Acompañar la alegría y la pena de otros {#cl-19361}
+### Clase 5 de 6: Acompañar la alegría y la pena de otros {#cl-19745}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «crecer en los afectos, en las relaciones y en la vida interior» mediante la etapa de diálogo y reflexión: la carta a los Romanos anima a alegrarse con quienes están alegres y a llorar con quienes lloran; acompañar pide escuchar sin burlarse y sin obligar a hablar.
@@ -1108,9 +1108,9 @@ Respuesta: Acompañarla en calma y ofrecer ayuda sin presionar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19360) · [Clase siguiente →](#cl-19362)
+[← Clase anterior](#cl-19744) · [Clase siguiente →](#cl-19746)
 
-### Clase 6 de 6: Repasamos cómo crece una persona {#cl-19362}
+### Clase 6 de 6: Repasamos cómo crece una persona {#cl-19746}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «crecer en los afectos, en las relaciones y en la vida interior» mediante la etapa de cierre y autoevaluación: repasar las dimensiones afectiva, social y espiritual con la niñez de Jesús, la amistad, el fruto del Espíritu, el descanso y la empatía.
@@ -1331,7 +1331,7 @@ Respuesta: La social y la afectiva, con Romanos 12,15 como apoyo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19361) · [Primera clase del OA siguiente →](rel-cat-6b-oar-05.md#cl-19375)
+[← Clase anterior](#cl-19745) · [Primera clase del OA siguiente →](rel-cat-6b-oar-05.md#cl-19759)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

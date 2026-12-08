@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19444) · [Clase 2](#cl-19445) · [Clase 3](#cl-19446) · [Clase 4](#cl-19447) · [Clase 5](#cl-19448) · [Clase 6](#cl-19449)
+**Clases de este OA:** [Clase 1](#cl-19828) · [Clase 2](#cl-19829) · [Clase 3](#cl-19830) · [Clase 4](#cl-19831) · [Clase 5](#cl-19832) · [Clase 6](#cl-19833)
 
-### Clase 1 de 6: Acciones que van más allá del momento {#cl-19444}
+### Clase 1 de 6: Acciones que van más allá del momento {#cl-19828}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dimensión trascendente: relación con los demás y con Dios» mediante la etapa de experiencia y preguntas de partida: muchas acciones tienen un propósito que supera el beneficio inmediato, como cuidar algo que otros disfrutarán; la tradición católica ve ahí una apertura a la trascendencia.
@@ -257,9 +257,9 @@ Respuesta: El que corre para apoyar a su equipo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-7b-oar-04.md#cl-19455) · [Clase siguiente →](#cl-19445)
+[← Última clase del OA anterior](rel-cat-7b-oar-04.md#cl-19839) · [Clase siguiente →](#cl-19829)
 
-### Clase 2 de 6: El relato: Jesús y Nicodemo {#cl-19445}
+### Clase 2 de 6: El relato: Jesús y Nicodemo {#cl-19829}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dimensión trascendente: relación con los demás y con Dios» mediante la etapa de lo que dice la fuente: el evangelio de Juan cuenta que Nicodemo visitó de noche a Jesús, quien le habló de nacer de lo alto y del Espíritu, y comparó a quien nace del Espíritu con el viento, cuyo origen no se ve.
@@ -483,9 +483,9 @@ Respuesta: Se notan, aunque no se controla de dónde vienen ni adónde van
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19444) · [Clase siguiente →](#cl-19446)
+[← Clase anterior](#cl-19828) · [Clase siguiente →](#cl-19830)
 
-### Clase 3 de 6: Trascendencia, inmanencia, espiritualidad y religiosidad {#cl-19446}
+### Clase 3 de 6: Trascendencia, inmanencia, espiritualidad y religiosidad {#cl-19830}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dimensión trascendente: relación con los demás y con Dios» mediante la etapa de comprensión y vocabulario: inmanencia es lo que queda en lo inmediato y trascendencia lo que va más allá; la espiritualidad cultiva la vida interior y la religiosidad la relaciona con Dios o lo sagrado.
@@ -695,9 +695,9 @@ Respuesta: Muestra espiritualidad, no necesariamente religiosidad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19445) · [Clase siguiente →](#cl-19447)
+[← Clase anterior](#cl-19829) · [Clase siguiente →](#cl-19831)
 
-### Clase 4 de 6: Amar a Dios y a las personas en una misma vida {#cl-19447}
+### Clase 4 de 6: Amar a Dios y a las personas en una misma vida {#cl-19831}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dimensión trascendente: relación con los demás y con Dios» mediante la etapa de ejemplo aplicado a la vida: según el programa católico, la relación con Dios y con las personas van unidas: la primera carta de Juan afirma que no se puede amar a Dios despreciando al hermano.
@@ -914,9 +914,9 @@ Respuesta: Lleva a una acción de inclusión lo que expresa en la fe
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19446) · [Clase siguiente →](#cl-19448)
+[← Clase anterior](#cl-19830) · [Clase siguiente →](#cl-19832)
 
-### Clase 5 de 6: Dar razones sin respuestas fáciles {#cl-19448}
+### Clase 5 de 6: Dar razones sin respuestas fáciles {#cl-19832}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dimensión trascendente: relación con los demás y con Dios» mediante la etapa de diálogo y reflexión: ante preguntas difíciles de la vida, dialogar pide escuchar, preguntar, dar razones con suavidad y respeto y reconocer lo que no se sabe.
@@ -1127,9 +1127,9 @@ Respuesta: Dar su razón con respeto y sin atacar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19447) · [Clase siguiente →](#cl-19449)
+[← Clase anterior](#cl-19831) · [Clase siguiente →](#cl-19833)
 
-### Clase 6 de 6: Repasamos la dimensión trascendente {#cl-19449}
+### Clase 6 de 6: Repasamos la dimensión trascendente {#cl-19833}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dimensión trascendente: relación con los demás y con Dios» mediante la etapa de cierre y autoevaluación: repasar acciones trascendentes, el diálogo con Nicodemo, las palabras clave, el vínculo entre amar a Dios y al prójimo y el diálogo respetuoso.
@@ -1358,7 +1358,7 @@ Respuesta: 1 Juan 4,20-21
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19448)
+[← Clase anterior](#cl-19832)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

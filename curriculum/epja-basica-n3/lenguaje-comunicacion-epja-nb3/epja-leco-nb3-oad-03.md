@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20060) · [Clase 2](#cl-20061) · [Clase 3](#cl-20062) · [Clase 4](#cl-20063) · [Clase 5](#cl-20064) · [Clase 6](#cl-20065)
+**Clases de este OA:** [Clase 1](#cl-20444) · [Clase 2](#cl-20445) · [Clase 3](#cl-20446) · [Clase 4](#cl-20447) · [Clase 5](#cl-20448) · [Clase 6](#cl-20449)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Dialogar para explorar ideas (módulo 1, desempeño 3) {#cl-20060}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Dialogar para explorar ideas (módulo 1, desempeño 3) {#cl-20444}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «dialogar para explorar ideas (módulo 1, desempeño 3)» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Dialogar para explorar ideas (módulo 1, desempeño 3).
@@ -248,9 +248,9 @@ Respuesta: Rasgo: de buen carácter
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leco-nb3-oad-02.md#cl-20059) · [Clase siguiente →](#cl-20061)
+[← Última clase del OA anterior](epja-leco-nb3-oad-02.md#cl-20443) · [Clase siguiente →](#cl-20445)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Dialogar para explorar ideas (módulo 1, desempeño 3) {#cl-20061}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Dialogar para explorar ideas (módulo 1, desempeño 3) {#cl-20445}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «dialogar para explorar ideas (módulo 1, desempeño 3)» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Dialogar para explorar ideas (módulo 1, desempeño 3).
@@ -456,9 +456,9 @@ Respuesta: La cocina es lugar de paso y llegada
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20060) · [Clase siguiente →](#cl-20062)
+[← Clase anterior](#cl-20444) · [Clase siguiente →](#cl-20446)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Dialogar para explorar ideas (módulo 1, desempeño 3) {#cl-20062}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Dialogar para explorar ideas (módulo 1, desempeño 3) {#cl-20446}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «dialogar para explorar ideas (módulo 1, desempeño 3)» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Dialogar para explorar ideas (módulo 1, desempeño 3).
@@ -663,9 +663,9 @@ Respuesta: Sugiere esperar con calma
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20061) · [Clase siguiente →](#cl-20063)
+[← Clase anterior](#cl-20445) · [Clase siguiente →](#cl-20447)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Dialogar para explorar ideas (módulo 1, desempeño 3) {#cl-20063}
+### Clase 4 de 6: Practicar juntos con apoyo: Dialogar para explorar ideas (módulo 1, desempeño 3) {#cl-20447}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «dialogar para explorar ideas (módulo 1, desempeño 3)» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Dialogar para explorar ideas (módulo 1, desempeño 3).
@@ -869,9 +869,9 @@ Respuesta: «Coincidimos en que cuida; falta ver qué es “puntillas largas”�
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20062) · [Clase siguiente →](#cl-20064)
+[← Clase anterior](#cl-20446) · [Clase siguiente →](#cl-20448)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Dialogar para explorar ideas (módulo 1, desempeño 3) {#cl-20064}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Dialogar para explorar ideas (módulo 1, desempeño 3) {#cl-20448}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «dialogar para explorar ideas (módulo 1, desempeño 3)» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Dialogar para explorar ideas (módulo 1, desempeño 3).
@@ -1075,9 +1075,9 @@ Respuesta: Lectura lenta con dos pausas
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20063) · [Clase siguiente →](#cl-20065)
+[← Clase anterior](#cl-20447) · [Clase siguiente →](#cl-20449)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Dialogar para explorar ideas (módulo 1, desempeño 3) {#cl-20065}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Dialogar para explorar ideas (módulo 1, desempeño 3) {#cl-20449}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «dialogar para explorar ideas (módulo 1, desempeño 3)» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Dialogar para explorar ideas (módulo 1, desempeño 3).
@@ -1281,7 +1281,7 @@ Respuesta: «Ahora veo cuidado, porque podar ayuda a crecer»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20064) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-04.md#cl-20066)
+[← Clase anterior](#cl-20448) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-04.md#cl-20450)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

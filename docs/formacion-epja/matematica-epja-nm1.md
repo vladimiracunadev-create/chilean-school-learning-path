@@ -43,12 +43,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy aprenderé qué es una raíz cuadrada: el lado de un cuadrado cuando se conoce su área. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-01.md#cl-18503) |
-| 2 | Hoy aprenderé el vocabulario de las raíces (radicando, índice) y a representar raíces cuadradas y cúbicas con dibujos y con símbolos. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-01.md#cl-18504) |
-| 3 | Hoy aprenderé a ubicar una raíz que no es exacta entre dos números enteros, a aproximarla con una tabla y a reconocer un número irracional. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-01.md#cl-18505) |
-| 4 | Hoy practicaré el teorema de Pitágoras con apoyo: calcular la hipotenusa de un triángulo rectángulo usando una raíz cuadrada. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-01.md#cl-18506) |
-| 5 | Hoy aplicaré raíces y el teorema de Pitágoras a situaciones de trabajo y a ordenar números irracionales. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-01.md#cl-18507) |
-| 6 | Hoy revisaré lo aprendido sobre raíces: comprobar resultados, comunicar con claridad y decidir qué repasar. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-01.md#cl-18508) |
+| 1 | Hoy aprenderé qué es una raíz cuadrada: el lado de un cuadrado cuando se conoce su área. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-01.md#cl-18551) |
+| 2 | Hoy aprenderé el vocabulario de las raíces (radicando, índice) y a representar raíces cuadradas y cúbicas con dibujos y con símbolos. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-01.md#cl-18552) |
+| 3 | Hoy aprenderé a ubicar una raíz que no es exacta entre dos números enteros, a aproximarla con una tabla y a reconocer un número irracional. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-01.md#cl-18553) |
+| 4 | Hoy practicaré el teorema de Pitágoras con apoyo: calcular la hipotenusa de un triángulo rectángulo usando una raíz cuadrada. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-01.md#cl-18554) |
+| 5 | Hoy aplicaré raíces y el teorema de Pitágoras a situaciones de trabajo y a ordenar números irracionales. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-01.md#cl-18555) |
+| 6 | Hoy revisaré lo aprendido sobre raíces: comprobar resultados, comunicar con claridad y decidir qué repasar. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-01.md#cl-18556) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 
@@ -64,12 +64,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy aprenderé qué es un modelo matemático y a evaluarlo con una raíz: calcular el lado de un terreno a partir de su área. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-02.md#cl-18509) |
-| 2 | Hoy aprenderé el vocabulario de los modelos (variable, parámetro, simplificación) y a leer una tabla de valores de un modelo con raíz. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-02.md#cl-18510) |
-| 3 | Hoy veré cómo aparece una raíz al despejar la talla en el modelo del IMC, leyendo un formulario de ejemplo con datos inventados. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-02.md#cl-18511) |
-| 4 | Hoy practicaré cómo variar los datos de un modelo (masa, talla, área) y comparar cómo cambian los resultados. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-02.md#cl-18512) |
-| 5 | Hoy elegiré el modelo que corresponde en situaciones de diseño (pisos, baldosas, mesas) y ajustaré un parámetro para mejorar su precisión. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-02.md#cl-18513) |
-| 6 | Hoy revisaré qué tan bien funciona un modelo con raíz, lo compararé con datos y comunicaré mi postura con razones. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-02.md#cl-18514) |
+| 1 | Hoy aprenderé qué es un modelo matemático y a evaluarlo con una raíz: calcular el lado de un terreno a partir de su área. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-02.md#cl-18557) |
+| 2 | Hoy aprenderé el vocabulario de los modelos (variable, parámetro, simplificación) y a leer una tabla de valores de un modelo con raíz. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-02.md#cl-18558) |
+| 3 | Hoy veré cómo aparece una raíz al despejar la talla en el modelo del IMC, leyendo un formulario de ejemplo con datos inventados. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-02.md#cl-18559) |
+| 4 | Hoy practicaré cómo variar los datos de un modelo (masa, talla, área) y comparar cómo cambian los resultados. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-02.md#cl-18560) |
+| 5 | Hoy elegiré el modelo que corresponde en situaciones de diseño (pisos, baldosas, mesas) y ajustaré un parámetro para mejorar su precisión. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-02.md#cl-18561) |
+| 6 | Hoy revisaré qué tan bien funciona un modelo con raíz, lo compararé con datos y comunicaré mi postura con razones. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-02.md#cl-18562) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 
@@ -85,12 +85,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy aprenderé qué es una potencia, cómo se leen la base y el exponente y cómo se calcula como multiplicación repetida. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-03.md#cl-18515) |
-| 2 | Hoy aprenderé qué es la escritura científica, cómo se lee y cómo pasar un número grande a la forma a × 10ⁿ. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-03.md#cl-18516) |
-| 3 | Hoy veré paso a paso cómo escribir grandes distancias en escritura científica y cómo volver al número completo. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-03.md#cl-18517) |
-| 4 | Hoy practicaré con apoyo los exponentes negativos para cantidades muy pequeñas y la multiplicación y división de potencias de 10. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-03.md#cl-18518) |
-| 5 | Hoy aplicaré la escritura científica a situaciones de trabajo, producción y comunidad, y compararé cantidades de distinto tamaño. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-03.md#cl-18519) |
-| 6 | Hoy revisaré cálculos con escritura científica, detectaré errores y explicaré cómo comprobar un resultado. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-03.md#cl-18520) |
+| 1 | Hoy aprenderé qué es una potencia, cómo se leen la base y el exponente y cómo se calcula como multiplicación repetida. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-03.md#cl-18563) |
+| 2 | Hoy aprenderé qué es la escritura científica, cómo se lee y cómo pasar un número grande a la forma a × 10ⁿ. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-03.md#cl-18564) |
+| 3 | Hoy veré paso a paso cómo escribir grandes distancias en escritura científica y cómo volver al número completo. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-03.md#cl-18565) |
+| 4 | Hoy practicaré con apoyo los exponentes negativos para cantidades muy pequeñas y la multiplicación y división de potencias de 10. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-03.md#cl-18566) |
+| 5 | Hoy aplicaré la escritura científica a situaciones de trabajo, producción y comunidad, y compararé cantidades de distinto tamaño. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-03.md#cl-18567) |
+| 6 | Hoy revisaré cálculos con escritura científica, detectaré errores y explicaré cómo comprobar un resultado. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-03.md#cl-18568) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 
@@ -107,12 +107,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy aprenderé a descubrir un patrón al multiplicar potencias de igual base y a escribirlo como una conjetura. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-04.md#cl-18521) |
-| 2 | Hoy aprenderé el vocabulario para argumentar (conjetura, caso, contraejemplo, propiedad) y descubriré cómo se dividen potencias de igual base. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-04.md#cl-18522) |
-| 3 | Hoy veré paso a paso dos propiedades más: la potencia de una potencia y la potencia de un producto. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-04.md#cl-18523) |
-| 4 | Hoy practicaré con apoyo cómo se construyen el exponente cero y el exponente negativo a partir de un patrón. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-04.md#cl-18524) |
-| 5 | Hoy aplicaré las propiedades de potencias para entender cómo se relacionan con las raíces y qué conjeturas sobre raíces son ciertas. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-04.md#cl-18525) |
-| 6 | Hoy revisaré qué conjeturas sobre potencias y raíces se sostienen, fundamentaré una con razones y comunicaré mi conclusión. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-04.md#cl-18526) |
+| 1 | Hoy aprenderé a descubrir un patrón al multiplicar potencias de igual base y a escribirlo como una conjetura. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-04.md#cl-18569) |
+| 2 | Hoy aprenderé el vocabulario para argumentar (conjetura, caso, contraejemplo, propiedad) y descubriré cómo se dividen potencias de igual base. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-04.md#cl-18570) |
+| 3 | Hoy veré paso a paso dos propiedades más: la potencia de una potencia y la potencia de un producto. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-04.md#cl-18571) |
+| 4 | Hoy practicaré con apoyo cómo se construyen el exponente cero y el exponente negativo a partir de un patrón. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-04.md#cl-18572) |
+| 5 | Hoy aplicaré las propiedades de potencias para entender cómo se relacionan con las raíces y qué conjeturas sobre raíces son ciertas. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-04.md#cl-18573) |
+| 6 | Hoy revisaré qué conjeturas sobre potencias y raíces se sostienen, fundamentaré una con razones y comunicaré mi conclusión. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-04.md#cl-18574) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 
@@ -140,12 +140,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy reconoceré situaciones donde una cantidad depende del cuadrado de otra y las distinguiré de las que crecen de a pasos iguales. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-05.md#cl-18527) |
-| 2 | Hoy aprenderé qué es una función cuadrática, a leer f(x) = x² y a describir su tabla y su curva con palabras. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-05.md#cl-18528) |
-| 3 | Hoy aprenderé a calcular valores de f(x) = a·x² paso a paso y a decir cómo abre la curva según el número a. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-05.md#cl-18529) |
-| 4 | Hoy practicaré, con apoyo, cómo pasar entre tabla, fórmula y descripción de una función a·x² y cómo comprobar que el modelo calza. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-05.md#cl-18530) |
-| 5 | Hoy aplicaré modelos cuadráticos a situaciones de trabajo y hogar, elegiré el modelo que corresponde y diré hasta dónde sirve. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-05.md#cl-18531) |
-| 6 | Hoy evaluaré tres modelos con datos medidos, decidiré cuál se ajusta mejor, diré hasta dónde sirve y comunicaré mi decisión. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-05.md#cl-18532) |
+| 1 | Hoy reconoceré situaciones donde una cantidad depende del cuadrado de otra y las distinguiré de las que crecen de a pasos iguales. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-05.md#cl-18575) |
+| 2 | Hoy aprenderé qué es una función cuadrática, a leer f(x) = x² y a describir su tabla y su curva con palabras. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-05.md#cl-18576) |
+| 3 | Hoy aprenderé a calcular valores de f(x) = a·x² paso a paso y a decir cómo abre la curva según el número a. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-05.md#cl-18577) |
+| 4 | Hoy practicaré, con apoyo, cómo pasar entre tabla, fórmula y descripción de una función a·x² y cómo comprobar que el modelo calza. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-05.md#cl-18578) |
+| 5 | Hoy aplicaré modelos cuadráticos a situaciones de trabajo y hogar, elegiré el modelo que corresponde y diré hasta dónde sirve. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-05.md#cl-18579) |
+| 6 | Hoy evaluaré tres modelos con datos medidos, decidiré cuál se ajusta mejor, diré hasta dónde sirve y comunicaré mi decisión. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-05.md#cl-18580) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 
@@ -161,12 +161,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy descubriré cómo cambia una función cuadrática cuando le sumo un número fijo, y por qué conviene cambiar un número a la vez y mirar el efecto. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-06.md#cl-18533) |
-| 2 | Hoy aprenderé el vocabulario para describir una parábola f(x) = a·x² + c: abertura, vértice, eje de simetría y valor mínimo o máximo. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-06.md#cl-18534) |
-| 3 | Hoy aprenderé, paso a paso, cómo las fórmulas (x − b)² y (x + b)² mueven la parábola hacia los lados y dónde queda su vértice. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-06.md#cl-18535) |
-| 4 | Hoy practicaré, con apoyo, cómo emparejar fórmulas con sus descripciones y cómo calcular valores sabiendo qué hace cada número. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-06.md#cl-18536) |
-| 5 | Hoy aplicaré lo aprendido a dos situaciones: cambiaré un dato del problema, calcularé de nuevo y compararé qué cambió y qué no. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-06.md#cl-18537) |
-| 6 | Hoy revisaré y compararé tres modelos, cambiaré una condición y decidiré cuál conviene según la situación, explicando mi decisión. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-06.md#cl-18538) |
+| 1 | Hoy descubriré cómo cambia una función cuadrática cuando le sumo un número fijo, y por qué conviene cambiar un número a la vez y mirar el efecto. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-06.md#cl-18581) |
+| 2 | Hoy aprenderé el vocabulario para describir una parábola f(x) = a·x² + c: abertura, vértice, eje de simetría y valor mínimo o máximo. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-06.md#cl-18582) |
+| 3 | Hoy aprenderé, paso a paso, cómo las fórmulas (x − b)² y (x + b)² mueven la parábola hacia los lados y dónde queda su vértice. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-06.md#cl-18583) |
+| 4 | Hoy practicaré, con apoyo, cómo emparejar fórmulas con sus descripciones y cómo calcular valores sabiendo qué hace cada número. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-06.md#cl-18584) |
+| 5 | Hoy aplicaré lo aprendido a dos situaciones: cambiaré un dato del problema, calcularé de nuevo y compararé qué cambió y qué no. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-06.md#cl-18585) |
+| 6 | Hoy revisaré y compararé tres modelos, cambiaré una condición y decidiré cuál conviene según la situación, explicando mi decisión. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-06.md#cl-18586) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 
@@ -183,12 +183,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy reconoceré el cuadrado de un binomio (x + a)² como el área de un cuadrado ampliado y lo calcularé de dos maneras. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-07.md#cl-18539) |
-| 2 | Hoy aprenderé los tres productos notables más usados, el cuadrado de una suma, el cuadrado de una resta y la suma por diferencia, y su vocabulario. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-07.md#cl-18540) |
-| 3 | Hoy aprenderé el paso a paso para desarrollar productos notables, usarlos en cálculos con números y reconocer un cuadrado de binomio ya desarrollado. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-07.md#cl-18541) |
-| 4 | Hoy practicaré, con apoyo, el producto de binomios con un término común y a devolver un trinomio a su forma de producto. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-07.md#cl-18542) |
-| 5 | Hoy aplicaré los productos notables para comparar dos modelos de área de una bodega, evaluarlos y decidir cuál conviene según la situación. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-07.md#cl-18543) |
-| 6 | Hoy revisaré resoluciones de productos notables hechas por otras personas, comprobaré con valores, corregiré lo que esté mal y comunicaré mi revisión. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-07.md#cl-18544) |
+| 1 | Hoy reconoceré el cuadrado de un binomio (x + a)² como el área de un cuadrado ampliado y lo calcularé de dos maneras. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-07.md#cl-18587) |
+| 2 | Hoy aprenderé los tres productos notables más usados, el cuadrado de una suma, el cuadrado de una resta y la suma por diferencia, y su vocabulario. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-07.md#cl-18588) |
+| 3 | Hoy aprenderé el paso a paso para desarrollar productos notables, usarlos en cálculos con números y reconocer un cuadrado de binomio ya desarrollado. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-07.md#cl-18589) |
+| 4 | Hoy practicaré, con apoyo, el producto de binomios con un término común y a devolver un trinomio a su forma de producto. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-07.md#cl-18590) |
+| 5 | Hoy aplicaré los productos notables para comparar dos modelos de área de una bodega, evaluarlos y decidir cuál conviene según la situación. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-07.md#cl-18591) |
+| 6 | Hoy revisaré resoluciones de productos notables hechas por otras personas, comprobaré con valores, corregiré lo que esté mal y comunicaré mi revisión. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-07.md#cl-18592) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 
@@ -205,12 +205,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy entenderé qué es preguntar «al revés» en una función cuadrática y cómo la ecuación x² = 49 sirve para hallar el lado de un patio. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-08.md#cl-18545) |
-| 2 | Hoy aprenderé el vocabulario de la ecuación cuadrática (forma general, solución, raíz) y resolveré las que tienen la forma a·x² + c = 0. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-08.md#cl-18546) |
-| 3 | Hoy aprenderé, paso a paso, a resolver ecuaciones cuadráticas factorizando y usando la regla del producto cero. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-08.md#cl-18547) |
-| 4 | Hoy practicaré, con apoyo, el uso de la fórmula general y del discriminante para decidir cuántas soluciones tiene una ecuación y calcularlas. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-08.md#cl-18548) |
-| 5 | Hoy aplicaré las ecuaciones cuadráticas a problemas de trabajo y hogar, interpretando las soluciones y comprobándolas en el problema. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-08.md#cl-18549) |
-| 6 | Hoy revisaré resoluciones de ecuaciones cuadráticas hechas por otras personas, comprobaré por sustitución, variaré una condición y comunicaré mi decisión. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-08.md#cl-18550) |
+| 1 | Hoy entenderé qué es preguntar «al revés» en una función cuadrática y cómo la ecuación x² = 49 sirve para hallar el lado de un patio. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-08.md#cl-18593) |
+| 2 | Hoy aprenderé el vocabulario de la ecuación cuadrática (forma general, solución, raíz) y resolveré las que tienen la forma a·x² + c = 0. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-08.md#cl-18594) |
+| 3 | Hoy aprenderé, paso a paso, a resolver ecuaciones cuadráticas factorizando y usando la regla del producto cero. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-08.md#cl-18595) |
+| 4 | Hoy practicaré, con apoyo, el uso de la fórmula general y del discriminante para decidir cuántas soluciones tiene una ecuación y calcularlas. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-08.md#cl-18596) |
+| 5 | Hoy aplicaré las ecuaciones cuadráticas a problemas de trabajo y hogar, interpretando las soluciones y comprobándolas en el problema. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-08.md#cl-18597) |
+| 6 | Hoy revisaré resoluciones de ecuaciones cuadráticas hechas por otras personas, comprobaré por sustitución, variaré una condición y comunicaré mi decisión. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-08.md#cl-18598) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 
@@ -238,12 +238,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy aprenderé a pasar una compra de la vida diaria a una ecuación con dos incógnitas, x e y. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-09.md#cl-18551) |
-| 2 | Hoy aprenderé a leer puntos en el plano cartesiano y a ver una ecuación lineal como una recta formada por parejas (x, y). | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-09.md#cl-18552) |
-| 3 | Hoy aprenderé a armar un sistema de dos ecuaciones desde un texto y a comprobar si una pareja de valores es su solución. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-09.md#cl-18553) |
-| 4 | Hoy practicaré cómo dos ecuaciones lineales se ven en una tabla y en el plano, y cómo se lee el punto donde se cruzan. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-09.md#cl-18554) |
-| 5 | Hoy aplicaré lo aprendido a una situación de trabajo: plantear el sistema, comprobar una solución y decir qué significa en el taller. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-09.md#cl-18555) |
-| 6 | Hoy revisaré lo logrado: reconocer cuántas soluciones puede tener un sistema, detectar errores de planteo y decidir qué practicar después. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-09.md#cl-18556) |
+| 1 | Hoy aprenderé a pasar una compra de la vida diaria a una ecuación con dos incógnitas, x e y. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-09.md#cl-18599) |
+| 2 | Hoy aprenderé a leer puntos en el plano cartesiano y a ver una ecuación lineal como una recta formada por parejas (x, y). | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-09.md#cl-18600) |
+| 3 | Hoy aprenderé a armar un sistema de dos ecuaciones desde un texto y a comprobar si una pareja de valores es su solución. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-09.md#cl-18601) |
+| 4 | Hoy practicaré cómo dos ecuaciones lineales se ven en una tabla y en el plano, y cómo se lee el punto donde se cruzan. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-09.md#cl-18602) |
+| 5 | Hoy aplicaré lo aprendido a una situación de trabajo: plantear el sistema, comprobar una solución y decir qué significa en el taller. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-09.md#cl-18603) |
+| 6 | Hoy revisaré lo logrado: reconocer cuántas soluciones puede tener un sistema, detectar errores de planteo y decidir qué practicar después. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-09.md#cl-18604) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 
@@ -259,12 +259,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy aprenderé a resolver un sistema con tablas y con el gráfico: buscar la pareja que está en las dos rectas y comprobarla. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-10.md#cl-18557) |
-| 2 | Hoy aprenderé el método de igualación: cuando dos ecuaciones dan la misma incógnita, se igualan y se resuelve una sola ecuación. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-10.md#cl-18558) |
-| 3 | Hoy aprenderé el método de sustitución: reemplazar una incógnita despejada en la otra ecuación y resolver con una sola letra. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-10.md#cl-18559) |
-| 4 | Hoy aprenderé el método de reducción: sumar o restar ecuaciones para eliminar una incógnita, multiplicando primero si hace falta. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-10.md#cl-18560) |
-| 5 | Hoy aplicaré los tres métodos a un problema de trabajo: plantear el sistema, elegir una estrategia, resolver y comprobar. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-10.md#cl-18561) |
-| 6 | Hoy revisaré lo logrado: evaluar resoluciones ajenas, detectar errores, interpretar casos sin solución o con infinitas y planear mi práctica. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-10.md#cl-18562) |
+| 1 | Hoy aprenderé a resolver un sistema con tablas y con el gráfico: buscar la pareja que está en las dos rectas y comprobarla. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-10.md#cl-18605) |
+| 2 | Hoy aprenderé el método de igualación: cuando dos ecuaciones dan la misma incógnita, se igualan y se resuelve una sola ecuación. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-10.md#cl-18606) |
+| 3 | Hoy aprenderé el método de sustitución: reemplazar una incógnita despejada en la otra ecuación y resolver con una sola letra. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-10.md#cl-18607) |
+| 4 | Hoy aprenderé el método de reducción: sumar o restar ecuaciones para eliminar una incógnita, multiplicando primero si hace falta. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-10.md#cl-18608) |
+| 5 | Hoy aplicaré los tres métodos a un problema de trabajo: plantear el sistema, elegir una estrategia, resolver y comprobar. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-10.md#cl-18609) |
+| 6 | Hoy revisaré lo logrado: evaluar resoluciones ajenas, detectar errores, interpretar casos sin solución o con infinitas y planear mi práctica. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-10.md#cl-18610) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 
@@ -280,12 +280,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy partiré de lo que ya conozco, las ampliaciones, las reducciones y los planos, para descubrir que cambiar el tamaño sin cambiar la forma multiplica todas las medidas por el mismo número. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-11.md#cl-18563) |
-| 2 | Hoy aprenderé el vocabulario de la homotecia: centro, factor, figura original e imagen, y qué se mantiene y qué cambia. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-11.md#cl-18564) |
-| 3 | Hoy aprenderé paso a paso a calcular el factor k de una homotecia y a usarlo para hallar otras distancias. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-11.md#cl-18565) |
-| 4 | Hoy practicaré con apoyo cómo se ve una homotecia en el plano cartesiano y qué pasa con el perímetro y con el área cuando cambia k. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-11.md#cl-18566) |
-| 5 | Hoy aplicaré la homotecia a una situación de la vida real: medir una altura inalcanzable con sombras, igual que en un trabajo forestal o de construcción. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-11.md#cl-18567) |
-| 6 | Hoy revisaré lo logrado: cómo cambia el resultado cuando varío el factor, qué errores pueden aparecer y qué debo seguir practicando. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-11.md#cl-18568) |
+| 1 | Hoy partiré de lo que ya conozco, las ampliaciones, las reducciones y los planos, para descubrir que cambiar el tamaño sin cambiar la forma multiplica todas las medidas por el mismo número. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-11.md#cl-18611) |
+| 2 | Hoy aprenderé el vocabulario de la homotecia: centro, factor, figura original e imagen, y qué se mantiene y qué cambia. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-11.md#cl-18612) |
+| 3 | Hoy aprenderé paso a paso a calcular el factor k de una homotecia y a usarlo para hallar otras distancias. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-11.md#cl-18613) |
+| 4 | Hoy practicaré con apoyo cómo se ve una homotecia en el plano cartesiano y qué pasa con el perímetro y con el área cuando cambia k. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-11.md#cl-18614) |
+| 5 | Hoy aplicaré la homotecia a una situación de la vida real: medir una altura inalcanzable con sombras, igual que en un trabajo forestal o de construcción. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-11.md#cl-18615) |
+| 6 | Hoy revisaré lo logrado: cómo cambia el resultado cuando varío el factor, qué errores pueden aparecer y qué debo seguir practicando. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-11.md#cl-18616) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 
@@ -301,12 +301,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy partiré de la proporcionalidad y de la regla de tres que ya uso, para prepararme a demostrar el teorema de Thales. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-12.md#cl-18569) |
-| 2 | Hoy conoceré el enunciado del teorema de Thales, su vocabulario y cómo usarlo para hallar un segmento desconocido. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-12.md#cl-18570) |
-| 3 | Hoy veré cómo se aplica paso a paso el teorema de Thales en un triángulo con una recta paralela a un lado. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-12.md#cl-18571) |
-| 4 | Hoy practicaré con apoyo una demostración simple: leer cada paso, ver qué razón lo justifica y completar los pasos que faltan. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-12.md#cl-18572) |
-| 5 | Hoy aplicaré el teorema de Thales a situaciones de la vida real, como calles, escaleras y terrenos, y comprobaré que se cumplan las condiciones. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-12.md#cl-18573) |
-| 6 | Hoy revisaré lo logrado: detectar saltos o errores en demostraciones y cálculos con Thales, mejorar una demostración y decidir qué practicar. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-12.md#cl-18574) |
+| 1 | Hoy partiré de la proporcionalidad y de la regla de tres que ya uso, para prepararme a demostrar el teorema de Thales. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-12.md#cl-18617) |
+| 2 | Hoy conoceré el enunciado del teorema de Thales, su vocabulario y cómo usarlo para hallar un segmento desconocido. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-12.md#cl-18618) |
+| 3 | Hoy veré cómo se aplica paso a paso el teorema de Thales en un triángulo con una recta paralela a un lado. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-12.md#cl-18619) |
+| 4 | Hoy practicaré con apoyo una demostración simple: leer cada paso, ver qué razón lo justifica y completar los pasos que faltan. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-12.md#cl-18620) |
+| 5 | Hoy aplicaré el teorema de Thales a situaciones de la vida real, como calles, escaleras y terrenos, y comprobaré que se cumplan las condiciones. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-12.md#cl-18621) |
+| 6 | Hoy revisaré lo logrado: detectar saltos o errores en demostraciones y cálculos con Thales, mejorar una demostración y decidir qué practicar. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-12.md#cl-18622) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 
@@ -332,12 +332,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy reconoceré qué es una situación aleatoria, listaré sus resultados posibles y diré si un suceso es seguro, probable o imposible. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-13.md#cl-18575) |
-| 2 | Hoy aprenderé la regla de Laplace: probabilidad igual a casos favorables dividido por casos posibles. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-13.md#cl-18576) |
-| 3 | Hoy aprenderé un método de cuatro pasos para calcular probabilidades con Laplace y a usar el suceso contrario. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-13.md#cl-18577) |
-| 4 | Hoy practicaré Laplace con dos dados: contar parejas en una tabla y calcular la probabilidad de cada suma. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-13.md#cl-18578) |
-| 5 | Hoy aprenderé a variar una condición inicial, cambiar un dato a la vez y comparar cómo cambia la probabilidad. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-13.md#cl-18579) |
-| 6 | Hoy revisaré lo aprendido: compararé probabilidades de varias situaciones, comprobaré mis cálculos y decidiré qué practicar. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-13.md#cl-18580) |
+| 1 | Hoy reconoceré qué es una situación aleatoria, listaré sus resultados posibles y diré si un suceso es seguro, probable o imposible. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-13.md#cl-18623) |
+| 2 | Hoy aprenderé la regla de Laplace: probabilidad igual a casos favorables dividido por casos posibles. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-13.md#cl-18624) |
+| 3 | Hoy aprenderé un método de cuatro pasos para calcular probabilidades con Laplace y a usar el suceso contrario. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-13.md#cl-18625) |
+| 4 | Hoy practicaré Laplace con dos dados: contar parejas en una tabla y calcular la probabilidad de cada suma. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-13.md#cl-18626) |
+| 5 | Hoy aprenderé a variar una condición inicial, cambiar un dato a la vez y comparar cómo cambia la probabilidad. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-13.md#cl-18627) |
+| 6 | Hoy revisaré lo aprendido: compararé probabilidades de varias situaciones, comprobaré mis cálculos y decidiré qué practicar. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-13.md#cl-18628) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 
@@ -353,12 +353,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy aprenderé a contar los resultados de una situación en dos etapas con un diagrama de árbol y a multiplicar para no olvidar ninguno. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-14.md#cl-18581) |
-| 2 | Hoy aprenderé a poner la probabilidad en cada rama del árbol y a multiplicar a lo largo del camino con la regla multiplicativa. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-14.md#cl-18582) |
-| 3 | Hoy aprenderé a construir paso a paso un árbol de probabilidad completo y a calcular cada camino multiplicando. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-14.md#cl-18583) |
-| 4 | Hoy practicaré la regla multiplicativa con tres etapas y aprenderé a calcular el camino de aprobar todos los controles. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-14.md#cl-18584) |
-| 5 | Hoy aprenderé a usar la regla multiplicativa cuando no se devuelve lo que se saca: las probabilidades de la segunda etapa cambian. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-14.md#cl-18585) |
-| 6 | Hoy aprenderé a evaluar un árbol de probabilidad ya hecho: comprobar sus ramas, estimar si el resultado es razonable y corregir errores. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-14.md#cl-18586) |
+| 1 | Hoy aprenderé a contar los resultados de una situación en dos etapas con un diagrama de árbol y a multiplicar para no olvidar ninguno. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-14.md#cl-18629) |
+| 2 | Hoy aprenderé a poner la probabilidad en cada rama del árbol y a multiplicar a lo largo del camino con la regla multiplicativa. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-14.md#cl-18630) |
+| 3 | Hoy aprenderé a construir paso a paso un árbol de probabilidad completo y a calcular cada camino multiplicando. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-14.md#cl-18631) |
+| 4 | Hoy practicaré la regla multiplicativa con tres etapas y aprenderé a calcular el camino de aprobar todos los controles. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-14.md#cl-18632) |
+| 5 | Hoy aprenderé a usar la regla multiplicativa cuando no se devuelve lo que se saca: las probabilidades de la segunda etapa cambian. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-14.md#cl-18633) |
+| 6 | Hoy aprenderé a evaluar un árbol de probabilidad ya hecho: comprobar sus ramas, estimar si el resultado es razonable y corregir errores. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-14.md#cl-18634) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 
@@ -374,12 +374,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy aprenderé a calcular la probabilidad de «uno u otro» cuando los dos sucesos no pueden ocurrir a la vez: se suman. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-15.md#cl-18587) |
-| 2 | Hoy aprenderé a distinguir sucesos excluyentes de los que se cruzan, y a corregir la suma cuando hay casos que se cuentan dos veces. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-15.md#cl-18588) |
-| 3 | Hoy aprenderé a sumar ramas finales de un árbol cuando un resultado puede ocurrir por más de un camino. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-15.md#cl-18589) |
-| 4 | Hoy practicaré la regla aditiva con sucesos que se cruzan: sumar y restar lo que se contó dos veces. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-15.md#cl-18590) |
-| 5 | Hoy aplicaré la regla aditiva con árboles a un control de calidad: sumar caminos y comprobar con el suceso contrario. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-15.md#cl-18591) |
-| 6 | Hoy aprenderé a evaluar un cálculo con la regla aditiva: comprobar las sumas, detectar errores y juzgar si el resultado es razonable. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-15.md#cl-18592) |
+| 1 | Hoy aprenderé a calcular la probabilidad de «uno u otro» cuando los dos sucesos no pueden ocurrir a la vez: se suman. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-15.md#cl-18635) |
+| 2 | Hoy aprenderé a distinguir sucesos excluyentes de los que se cruzan, y a corregir la suma cuando hay casos que se cuentan dos veces. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-15.md#cl-18636) |
+| 3 | Hoy aprenderé a sumar ramas finales de un árbol cuando un resultado puede ocurrir por más de un camino. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-15.md#cl-18637) |
+| 4 | Hoy practicaré la regla aditiva con sucesos que se cruzan: sumar y restar lo que se contó dos veces. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-15.md#cl-18638) |
+| 5 | Hoy aplicaré la regla aditiva con árboles a un control de calidad: sumar caminos y comprobar con el suceso contrario. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-15.md#cl-18639) |
+| 6 | Hoy aprenderé a evaluar un cálculo con la regla aditiva: comprobar las sumas, detectar errores y juzgar si el resultado es razonable. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-15.md#cl-18640) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 
@@ -396,12 +396,12 @@ Reúne 16 actividades de desempeño en 4 módulos obligatorios. Cada una se trab
 
 | Clase | Qué se trabaja | Ficha |
 |---:|---|---|
-| 1 | Hoy aprenderé a reconocer en una frase si debo multiplicar (cosas seguidas) o sumar (una cosa u otra) y a mezclar las dos reglas. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-16.md#cl-18593) |
-| 2 | Hoy aprenderé a usar una guía de tres preguntas para decidir qué regla aplicar y a combinar las dos en un mismo árbol. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-16.md#cl-18594) |
-| 3 | Hoy aprenderé a resolver paso a paso un problema que necesita las dos reglas: un árbol sin devolución y una pregunta de «fichas distintas». | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-16.md#cl-18595) |
-| 4 | Hoy practicaré con apoyo un árbol de tres etapas: multiplicar los caminos, sumar los favorables y usar el contrario. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-16.md#cl-18596) |
-| 5 | Hoy aprenderé a transferir las dos reglas a una situación de trabajo: elegir una máquina y luego revisar la pieza, y calcular el total de piezas con falla. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-16.md#cl-18597) |
-| 6 | Hoy revisaré todo el módulo: elegiré la regla correcta para cada pregunta, comprobaré los resultados y comunicaré mi procedimiento con claridad. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-16.md#cl-18598) |
+| 1 | Hoy aprenderé a reconocer en una frase si debo multiplicar (cosas seguidas) o sumar (una cosa u otra) y a mezclar las dos reglas. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-16.md#cl-18641) |
+| 2 | Hoy aprenderé a usar una guía de tres preguntas para decidir qué regla aplicar y a combinar las dos en un mismo árbol. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-16.md#cl-18642) |
+| 3 | Hoy aprenderé a resolver paso a paso un problema que necesita las dos reglas: un árbol sin devolución y una pregunta de «fichas distintas». | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-16.md#cl-18643) |
+| 4 | Hoy practicaré con apoyo un árbol de tres etapas: multiplicar los caminos, sumar los favorables y usar el contrario. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-16.md#cl-18644) |
+| 5 | Hoy aprenderé a transferir las dos reglas a una situación de trabajo: elegir una máquina y luego revisar la pieza, y calcular el total de piezas con falla. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-16.md#cl-18645) |
+| 6 | Hoy revisaré todo el módulo: elegiré la regla correcta para cada pregunta, comprobaré los resultados y comunicaré mi procedimiento con claridad. | [Educación Media Nivel 1](../../curriculum/epja-media-n1/matematica-epja-nm1/epja-mate-nm1-oad-16.md#cl-18646) |
 
 [Programa de estudio EPJA (fuente del objetivo)](https://www.curriculumnacional.cl/recursos/programa-estudio-epja-matematica-nivel-1-educacion-media)
 

@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18503) · [Clase 2](#cl-18504) · [Clase 3](#cl-18505) · [Clase 4](#cl-18506) · [Clase 5](#cl-18507) · [Clase 6](#cl-18508)
+**Clases de este OA:** [Clase 1](#cl-18551) · [Clase 2](#cl-18552) · [Clase 3](#cl-18553) · [Clase 4](#cl-18554) · [Clase 5](#cl-18555) · [Clase 6](#cl-18556)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar {#cl-18503}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar {#cl-18551}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar raíces y sus propiedades de forma pictórica o simbólica para ampliar» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar.
@@ -248,9 +248,9 @@ Respuesta: El borde mide 20 m.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[Clase siguiente →](#cl-18504)
+[Clase siguiente →](#cl-18552)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar {#cl-18504}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar {#cl-18552}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar raíces y sus propiedades de forma pictórica o simbólica para ampliar» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar.
@@ -454,9 +454,9 @@ Respuesta: Hay 11 cuadraditos por lado.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18503) · [Clase siguiente →](#cl-18505)
+[← Clase anterior](#cl-18551) · [Clase siguiente →](#cl-18553)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar {#cl-18505}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar {#cl-18553}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar raíces y sus propiedades de forma pictórica o simbólica para ampliar» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar.
@@ -660,9 +660,9 @@ Respuesta: √20 ≈ 4,5 (aproximadamente).
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18504) · [Clase siguiente →](#cl-18506)
+[← Clase anterior](#cl-18552) · [Clase siguiente →](#cl-18554)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar {#cl-18506}
+### Clase 4 de 6: Practicar juntos con apoyo: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar {#cl-18554}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar raíces y sus propiedades de forma pictórica o simbólica para ampliar» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar.
@@ -866,9 +866,9 @@ Respuesta: √13 m, aproximadamente 3,6 m.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18505) · [Clase siguiente →](#cl-18507)
+[← Clase anterior](#cl-18553) · [Clase siguiente →](#cl-18555)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar {#cl-18507}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar {#cl-18555}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar raíces y sus propiedades de forma pictórica o simbólica para ampliar» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar.
@@ -1072,9 +1072,9 @@ Respuesta: La diagonal debe medir 100 cm.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18506) · [Clase siguiente →](#cl-18508)
+[← Clase anterior](#cl-18554) · [Clase siguiente →](#cl-18556)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar {#cl-18508}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar {#cl-18556}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar raíces y sus propiedades de forma pictórica o simbólica para ampliar» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Representar raíces y sus propiedades de forma pictórica o simbólica para ampliar.
@@ -1278,7 +1278,7 @@ Respuesta: La hipotenusa es 13.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18507) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-02.md#cl-18509)
+[← Clase anterior](#cl-18555) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-02.md#cl-18557)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

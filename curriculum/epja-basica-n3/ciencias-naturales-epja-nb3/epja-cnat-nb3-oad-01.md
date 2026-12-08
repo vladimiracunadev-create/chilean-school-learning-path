@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19952) · [Clase 2](#cl-19953) · [Clase 3](#cl-19954) · [Clase 4](#cl-19955) · [Clase 5](#cl-19956) · [Clase 6](#cl-19957)
+**Clases de este OA:** [Clase 1](#cl-20336) · [Clase 2](#cl-20337) · [Clase 3](#cl-20338) · [Clase 4](#cl-20339) · [Clase 5](#cl-20340) · [Clase 6](#cl-20341)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Formular preguntas sobre aspectos biológicos {#cl-19952}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Formular preguntas sobre aspectos biológicos {#cl-20336}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular preguntas sobre aspectos biológicos» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Formular preguntas sobre aspectos biológicos.
@@ -248,9 +248,9 @@ Respuesta: «¿Qué cambios ocurren en el cuerpo durante la menopausia?»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[Clase siguiente →](#cl-19953)
+[Clase siguiente →](#cl-20337)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Formular preguntas sobre aspectos biológicos {#cl-19953}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Formular preguntas sobre aspectos biológicos {#cl-20337}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular preguntas sobre aspectos biológicos» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Formular preguntas sobre aspectos biológicos.
@@ -454,9 +454,9 @@ Respuesta: «¿Dónde ocurre la fecundación del óvulo por el espermatozoide?»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19952) · [Clase siguiente →](#cl-19954)
+[← Clase anterior](#cl-20336) · [Clase siguiente →](#cl-20338)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Formular preguntas sobre aspectos biológicos {#cl-19954}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Formular preguntas sobre aspectos biológicos {#cl-20338}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular preguntas sobre aspectos biológicos» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Formular preguntas sobre aspectos biológicos.
@@ -660,9 +660,9 @@ Respuesta: No así; sí «¿a qué edad se casan las personas de un registro de 
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19953) · [Clase siguiente →](#cl-19955)
+[← Clase anterior](#cl-20337) · [Clase siguiente →](#cl-20339)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Formular preguntas sobre aspectos biológicos {#cl-19955}
+### Clase 4 de 6: Practicar juntos con apoyo: Formular preguntas sobre aspectos biológicos {#cl-20339}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular preguntas sobre aspectos biológicos» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Formular preguntas sobre aspectos biológicos.
@@ -866,9 +866,9 @@ Respuesta: Es falso
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19954) · [Clase siguiente →](#cl-19956)
+[← Clase anterior](#cl-20338) · [Clase siguiente →](#cl-20340)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Formular preguntas sobre aspectos biológicos {#cl-19956}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Formular preguntas sobre aspectos biológicos {#cl-20340}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular preguntas sobre aspectos biológicos» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Formular preguntas sobre aspectos biológicos.
@@ -1072,9 +1072,9 @@ Respuesta: Se informa a todo el grupo dónde pedir ayuda
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19955) · [Clase siguiente →](#cl-19957)
+[← Clase anterior](#cl-20339) · [Clase siguiente →](#cl-20341)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Formular preguntas sobre aspectos biológicos {#cl-19957}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Formular preguntas sobre aspectos biológicos {#cl-20341}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «formular preguntas sobre aspectos biológicos» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Formular preguntas sobre aspectos biológicos.
@@ -1278,7 +1278,7 @@ Respuesta: «¿Qué factores influyen en los cambios de ánimo de las personas?�
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19956) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-02.md#cl-19958)
+[← Clase anterior](#cl-20340) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-02.md#cl-20342)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

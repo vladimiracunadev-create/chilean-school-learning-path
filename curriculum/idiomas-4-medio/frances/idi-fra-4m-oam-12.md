@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-21068) · [Clase 2](#cl-21069) · [Clase 3](#cl-21070) · [Clase 4](#cl-21071) · [Clase 5](#cl-21072) · [Clase 6](#cl-21073) · [Clase 7](#cl-21074) · [Clase 8](#cl-21075)
+**Clases de este OA:** [Clase 1](#cl-21452) · [Clase 2](#cl-21453) · [Clase 3](#cl-21454) · [Clase 4](#cl-21455) · [Clase 5](#cl-21456) · [Clase 6](#cl-21457) · [Clase 7](#cl-21458) · [Clase 8](#cl-21459)
 
-### Clase 1 de 8: Leo tres ofertas de trabajo de verano {#cl-21068}
+### Clase 1 de 8: Leo tres ofertas de trabajo de verano {#cl-21452}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comparar condiciones y descartar con criterios. Pertenece al módulo «Elegir y argumentar por escrito» de la unidad «Vers le DELF A4», donde se aprende a elegir entre varias ofertas y sostener la preferencia con un texto argumentativo ordenado.
@@ -305,9 +305,9 @@ Respuesta: A, porque exige menos horas por lo mismo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-4m-oam-11.md#cl-21067) · [Clase siguiente →](#cl-21069)
+[← Última clase del OA anterior](idi-fra-4m-oam-11.md#cl-21451) · [Clase siguiente →](#cl-21453)
 
-### Clase 2 de 8: Escucho a un comité que elige una candidatura {#cl-21069}
+### Clase 2 de 8: Escucho a un comité que elige una candidatura {#cl-21453}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar el orden de preferencia y sus razones. Pertenece al módulo «Elegir y argumentar por escrito» de la unidad «Vers le DELF A4», donde se aprende a elegir entre varias ofertas y sostener la preferencia con un texto argumentativo ordenado.
@@ -554,9 +554,9 @@ Respuesta: Que llega tarde.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21068) · [Clase siguiente →](#cl-21070)
+[← Clase anterior](#cl-21452) · [Clase siguiente →](#cl-21454)
 
-### Clase 3 de 8: Escribo un informe breve de selección {#cl-21070}
+### Clase 3 de 8: Escribo un informe breve de selección {#cl-21454}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: presentar opciones, elegida y justificación en unas 130 palabras. Pertenece al módulo «Elegir y argumentar por escrito» de la unidad «Vers le DELF A4», donde se aprende a elegir entre varias ofertas y sostener la preferencia con un texto argumentativo ordenado.
@@ -797,9 +797,9 @@ Respuesta: Nous privilégions le train, car il est ponctuel.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21069) · [Clase siguiente →](#cl-21071)
+[← Clase anterior](#cl-21453) · [Clase siguiente →](#cl-21455)
 
-### Clase 4 de 8: Escribo un argumento con plan de tres partes {#cl-21071}
+### Clase 4 de 8: Escribo un argumento con plan de tres partes {#cl-21455}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: ordenar tesis, razones con ejemplo y conclusión. Pertenece al módulo «Elegir y argumentar por escrito» de la unidad «Vers le DELF A4», donde se aprende a elegir entre varias ofertas y sostener la preferencia con un texto argumentativo ordenado.
@@ -1046,9 +1046,9 @@ Respuesta: Par exemple, un nouvel élève se fait des amis dans une équipe.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21070) · [Clase siguiente →](#cl-21072)
+[← Clase anterior](#cl-21454) · [Clase siguiente →](#cl-21456)
 
-### Clase 5 de 8: Leo un editorial sobre trabajar mientras se estudia {#cl-21072}
+### Clase 5 de 8: Leo un editorial sobre trabajar mientras se estudia {#cl-21456}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconocer la intención del autor y su recorrido en unas 300 palabras. Pertenece al módulo «Elegir y argumentar por escrito» de la unidad «Vers le DELF A4», donde se aprende a elegir entre varias ofertas y sostener la preferencia con un texto argumentativo ordenado.
@@ -1311,9 +1311,9 @@ Respuesta: Busca convencer de adoptar una propuesta.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21071) · [Clase siguiente →](#cl-21073)
+[← Clase anterior](#cl-21455) · [Clase siguiente →](#cl-21457)
 
-### Clase 6 de 8: Presento mi opción entre tres becas {#cl-21073}
+### Clase 6 de 8: Presento mi opción entre tres becas {#cl-21457}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: justificar la preferencia y explicar por qué no las otras. Pertenece al módulo «Elegir y argumentar por escrito» de la unidad «Vers le DELF A4», donde se aprende a elegir entre varias ofertas y sostener la preferencia con un texto argumentativo ordenado.
@@ -1564,9 +1564,9 @@ Respuesta: Ce cours est intéressant, mais l’horaire ne me convient pas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21072) · [Clase siguiente →](#cl-21074)
+[← Clase anterior](#cl-21456) · [Clase siguiente →](#cl-21458)
 
-### Clase 7 de 8: Escribo una carta de postulación {#cl-21074}
+### Clase 7 de 8: Escribo una carta de postulación {#cl-21458}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: pedir una práctica argumentando disponibilidad e intereses. Pertenece al módulo «Elegir y argumentar por escrito» de la unidad «Vers le DELF A4», donde se aprende a elegir entre varias ofertas y sostener la preferencia con un texto argumentativo ordenado.
@@ -1813,9 +1813,9 @@ Respuesta: Je suis disponible du deux au treize juillet, le matin.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21073) · [Clase siguiente →](#cl-21075)
+[← Clase anterior](#cl-21457) · [Clase siguiente →](#cl-21459)
 
-### Clase 8 de 8: Escucho opiniones sobre estudiar o trabajar primero {#cl-21075}
+### Clase 8 de 8: Escucho opiniones sobre estudiar o trabajar primero {#cl-21459}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: asociar cada postura con su hablante. Pertenece al módulo «Elegir y argumentar por escrito» de la unidad «Vers le DELF A4», donde se aprende a elegir entre varias ofertas y sostener la preferencia con un texto argumentativo ordenado.
@@ -2064,7 +2064,7 @@ Respuesta: Prefiere esperar.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21074) · [Primera clase del OA siguiente →](idi-fra-4m-oam-13.md#cl-21076)
+[← Clase anterior](#cl-21458) · [Primera clase del OA siguiente →](idi-fra-4m-oam-13.md#cl-21460)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

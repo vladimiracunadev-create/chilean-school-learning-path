@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20612) · [Clase 2](#cl-20613) · [Clase 3](#cl-20614) · [Clase 4](#cl-20615) · [Clase 5](#cl-20616) · [Clase 6](#cl-20617) · [Clase 7](#cl-20618) · [Clase 8](#cl-20619)
+**Clases de este OA:** [Clase 1](#cl-20996) · [Clase 2](#cl-20997) · [Clase 3](#cl-20998) · [Clase 4](#cl-20999) · [Clase 5](#cl-21000) · [Clase 6](#cl-21001) · [Clase 7](#cl-21002) · [Clase 8](#cl-21003)
 
-### Clase 1 de 8: Escucho una compra en el almacén {#cl-20612}
+### Clase 1 de 8: Escucho una compra en el almacén {#cl-20996}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: responder opción múltiple con tres escuchas y objetivo distinto. Pertenece al módulo «Preparación y simulación DELF 1 A1» de la unidad «Vers le DELF A1», donde se aprende a enfrentar las cuatro tareas del nivel: leer, escuchar, escribir una carta amistosa y conversar.
@@ -293,9 +293,9 @@ Respuesta: Hay que corregir: son verdes.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-8b-oam-14.md#cl-20611) · [Clase siguiente →](#cl-20613)
+[← Última clase del OA anterior](idi-fra-8b-oam-14.md#cl-20995) · [Clase siguiente →](#cl-20997)
 
-### Clase 2 de 8: Leo un documento con puntos de vista {#cl-20613}
+### Clase 2 de 8: Leo un documento con puntos de vista {#cl-20997}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar tema e ideas esenciales en un texto de unas 300 palabras. Pertenece al módulo «Preparación y simulación DELF 1 A1» de la unidad «Vers le DELF A1», donde se aprende a enfrentar las cuatro tareas del nivel: leer, escuchar, escribir una carta amistosa y conversar.
@@ -533,9 +533,9 @@ Respuesta: Basile.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20612) · [Clase siguiente →](#cl-20614)
+[← Clase anterior](#cl-20996) · [Clase siguiente →](#cl-20998)
 
-### Clase 3 de 8: Ensayo la carta amistosa {#cl-20614}
+### Clase 3 de 8: Ensayo la carta amistosa {#cl-20998}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: planificar y redactar unas cien palabras con evento reciente y propuesta. Pertenece al módulo «Preparación y simulación DELF 1 A1» de la unidad «Vers le DELF A1», donde se aprende a enfrentar las cuatro tareas del nivel: leer, escuchar, escribir una carta amistosa y conversar.
@@ -776,9 +776,9 @@ Respuesta: Tu veux jouer samedi au parc à quinze heures ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20613) · [Clase siguiente →](#cl-20615)
+[← Clase anterior](#cl-20997) · [Clase siguiente →](#cl-20999)
 
-### Clase 4 de 8: Preparo notas y converso {#cl-20615}
+### Clase 4 de 8: Preparo notas y converso {#cl-20999}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: tomar apuntes sobre un tema cotidiano e iniciar el intercambio. Pertenece al módulo «Preparación y simulación DELF 1 A1» de la unidad «Vers le DELF A1», donde se aprende a enfrentar las cuatro tareas del nivel: leer, escuchar, escribir una carta amistosa y conversar.
@@ -1023,9 +1023,9 @@ Respuesta: Bonjour ! J’aimerais parler de musique. Tu écoutes quoi ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20614) · [Clase siguiente →](#cl-20616)
+[← Clase anterior](#cl-20998) · [Clase siguiente →](#cl-21000)
 
-### Clase 5 de 8: Reviso y mejoro mi carta {#cl-20616}
+### Clase 5 de 8: Reviso y mejoro mi carta {#cl-21000}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: autocorregir registro, orden, tiempos verbales y saludo final. Pertenece al módulo «Preparación y simulación DELF 1 A1» de la unidad «Vers le DELF A1», donde se aprende a enfrentar las cuatro tareas del nivel: leer, escuchar, escribir una carta amistosa y conversar.
@@ -1272,9 +1272,9 @@ Respuesta: Une journée géniale.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20615) · [Clase siguiente →](#cl-20617)
+[← Clase anterior](#cl-20999) · [Clase siguiente →](#cl-21001)
 
-### Clase 6 de 8: Simulo la prueba escrita completa {#cl-20617}
+### Clase 6 de 8: Simulo la prueba escrita completa {#cl-21001}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir en tiempo fijado una carta con relato e invitación. Pertenece al módulo «Preparación y simulación DELF 1 A1» de la unidad «Vers le DELF A1», donde se aprende a enfrentar las cuatro tareas del nivel: leer, escuchar, escribir una carta amistosa y conversar.
@@ -1509,9 +1509,9 @@ Respuesta: Primero completar, luego corregir verbos.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20616) · [Clase siguiente →](#cl-20618)
+[← Clase anterior](#cl-21000) · [Clase siguiente →](#cl-21002)
 
-### Clase 7 de 8: Simulo la prueba de comprensión auditiva {#cl-20618}
+### Clase 7 de 8: Simulo la prueba de comprensión auditiva {#cl-21002}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: resolver preguntas cerradas sobre un documento de la vida diaria. Pertenece al módulo «Preparación y simulación DELF 1 A1» de la unidad «Vers le DELF A1», donde se aprende a enfrentar las cuatro tareas del nivel: leer, escuchar, escribir una carta amistosa y conversar.
@@ -1750,9 +1750,9 @@ Respuesta: Cierra a las 17.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20617) · [Clase siguiente →](#cl-20619)
+[← Clase anterior](#cl-21001) · [Clase siguiente →](#cl-21003)
 
-### Clase 8 de 8: Simulo la conversación del examen {#cl-20619}
+### Clase 8 de 8: Simulo la conversación del examen {#cl-21003}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: sostener un diálogo sobre un tema cotidiano y pedir aclaraciones. Pertenece al módulo «Preparación y simulación DELF 1 A1» de la unidad «Vers le DELF A1», donde se aprende a enfrentar las cuatro tareas del nivel: leer, escuchar, escribir una carta amistosa y conversar.
@@ -1997,7 +1997,7 @@ Respuesta: Oui, j’aime lire parce que c’est calme.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20618)
+[← Clase anterior](#cl-21002)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20270) · [Clase 2](#cl-20271) · [Clase 3](#cl-20272) · [Clase 4](#cl-20273) · [Clase 5](#cl-20274)
+**Clases de este OA:** [Clase 1](#cl-20654) · [Clase 2](#cl-20655) · [Clase 3](#cl-20656) · [Clase 4](#cl-20657) · [Clase 5](#cl-20658)
 
-### Clase 1 de 5: Sigo instrucciones de la sala {#cl-20270}
+### Clase 1 de 5: Sigo instrucciones de la sala {#cl-20654}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: comprender y ejecutar órdenes simples en orden. Pertenece al módulo «Instrucciones: pedir, aceptar, negar» de la unidad «À l’école», donde se aprende a pedir a alguien hacer algo, aceptar o rechazar con cortesía.
@@ -280,9 +280,9 @@ Respuesta: Écoute !
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-5b-oam-07.md#cl-20269) · [Clase siguiente →](#cl-20271)
+[← Última clase del OA anterior](idi-fra-5b-oam-07.md#cl-20653) · [Clase siguiente →](#cl-20655)
 
-### Clase 2 de 5: Leo las instrucciones de una manualidad {#cl-20271}
+### Clase 2 de 5: Leo las instrucciones de una manualidad {#cl-20655}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ordenar los pasos escritos de una actividad. Pertenece al módulo «Instrucciones: pedir, aceptar, negar» de la unidad «À l’école», donde se aprende a pedir a alguien hacer algo, aceptar o rechazar con cortesía.
@@ -517,9 +517,9 @@ Respuesta: Découpe le rond y después Colle le rond.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20270) · [Clase siguiente →](#cl-20272)
+[← Clase anterior](#cl-20654) · [Clase siguiente →](#cl-20656)
 
-### Clase 3 de 5: Escucho si aceptan o no {#cl-20272}
+### Clase 3 de 5: Escucho si aceptan o no {#cl-20656}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer aceptación y rechazo. Pertenece al módulo «Instrucciones: pedir, aceptar, negar» de la unidad «À l’école», donde se aprende a pedir a alguien hacer algo, aceptar o rechazar con cortesía.
@@ -752,9 +752,9 @@ Respuesta: No acepta porque está cantando.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20271) · [Clase siguiente →](#cl-20273)
+[← Clase anterior](#cl-20655) · [Clase siguiente →](#cl-20657)
 
-### Clase 4 de 5: Doy instrucciones en parejas {#cl-20273}
+### Clase 4 de 5: Doy instrucciones en parejas {#cl-20657}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: pedir algo con imperativo y por favor, y responder. Pertenece al módulo «Instrucciones: pedir, aceptar, negar» de la unidad «À l’école», donde se aprende a pedir a alguien hacer algo, aceptar o rechazar con cortesía.
@@ -989,9 +989,9 @@ Respuesta: Non, désolée.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20272) · [Clase siguiente →](#cl-20274)
+[← Clase anterior](#cl-20656) · [Clase siguiente →](#cl-20658)
 
-### Clase 5 de 5: Escribo mi lista de instrucciones {#cl-20274}
+### Clase 5 de 5: Escribo mi lista de instrucciones {#cl-20658}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar órdenes con el verbo correcto. Pertenece al módulo «Instrucciones: pedir, aceptar, negar» de la unidad «À l’école», donde se aprende a pedir a alguien hacer algo, aceptar o rechazar con cortesía.
@@ -1226,7 +1226,7 @@ Respuesta: Ouvre ton livre.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20273) · [Primera clase del OA siguiente →](idi-fra-5b-oam-09.md#cl-20275)
+[← Clase anterior](#cl-20657) · [Primera clase del OA siguiente →](idi-fra-5b-oam-09.md#cl-20659)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18485) · [Clase 2](#cl-18486) · [Clase 3](#cl-18487) · [Clase 4](#cl-18488) · [Clase 5](#cl-18489) · [Clase 6](#cl-18490)
+**Clases de este OA:** [Clase 1](#cl-18533) · [Clase 2](#cl-18534) · [Clase 3](#cl-18535) · [Clase 4](#cl-18536) · [Clase 5](#cl-18537) · [Clase 6](#cl-18538)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Investigar una obra literaria para identificar relaciones de intertextualidad literaria {#cl-18485}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Investigar una obra literaria para identificar relaciones de intertextualidad literaria {#cl-18533}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar una obra literaria para identificar relaciones de intertextualidad literaria» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Investigar una obra literaria para identificar relaciones de intertextualidad literaria.
@@ -249,9 +249,9 @@ Respuesta: Pregunta clara que se puede investigar
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leli-nm1-oad-13.md#cl-18484) · [Clase siguiente →](#cl-18486)
+[← Última clase del OA anterior](epja-leli-nm1-oad-13.md#cl-18532) · [Clase siguiente →](#cl-18534)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Investigar una obra literaria para identificar relaciones de intertextualidad literaria {#cl-18486}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Investigar una obra literaria para identificar relaciones de intertextualidad literaria {#cl-18534}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar una obra literaria para identificar relaciones de intertextualidad literaria» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Investigar una obra literaria para identificar relaciones de intertextualidad literaria.
@@ -457,9 +457,9 @@ Respuesta: La Ficha B no es válida
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18485) · [Clase siguiente →](#cl-18487)
+[← Clase anterior](#cl-18533) · [Clase siguiente →](#cl-18535)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Investigar una obra literaria para identificar relaciones de intertextualidad literaria {#cl-18487}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Investigar una obra literaria para identificar relaciones de intertextualidad literaria {#cl-18535}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar una obra literaria para identificar relaciones de intertextualidad literaria» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Investigar una obra literaria para identificar relaciones de intertextualidad literaria.
@@ -666,9 +666,9 @@ Respuesta: No sirve como evidencia
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18486) · [Clase siguiente →](#cl-18488)
+[← Clase anterior](#cl-18534) · [Clase siguiente →](#cl-18536)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Investigar una obra literaria para identificar relaciones de intertextualidad literaria {#cl-18488}
+### Clase 4 de 6: Practicar juntos con apoyo: Investigar una obra literaria para identificar relaciones de intertextualidad literaria {#cl-18536}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar una obra literaria para identificar relaciones de intertextualidad literaria» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Investigar una obra literaria para identificar relaciones de intertextualidad literaria.
@@ -873,9 +873,9 @@ Respuesta: La imagen no aporta evidencia, solo adorno
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18487) · [Clase siguiente →](#cl-18489)
+[← Clase anterior](#cl-18535) · [Clase siguiente →](#cl-18537)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Investigar una obra literaria para identificar relaciones de intertextualidad literaria {#cl-18489}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Investigar una obra literaria para identificar relaciones de intertextualidad literaria {#cl-18537}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar una obra literaria para identificar relaciones de intertextualidad literaria» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Investigar una obra literaria para identificar relaciones de intertextualidad literaria.
@@ -1080,9 +1080,9 @@ Respuesta: Símbolo compartido: una guía que permite orientarse
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18488) · [Clase siguiente →](#cl-18490)
+[← Clase anterior](#cl-18536) · [Clase siguiente →](#cl-18538)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Investigar una obra literaria para identificar relaciones de intertextualidad literaria {#cl-18490}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Investigar una obra literaria para identificar relaciones de intertextualidad literaria {#cl-18538}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «investigar una obra literaria para identificar relaciones de intertextualidad literaria» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Investigar una obra literaria para identificar relaciones de intertextualidad literaria.
@@ -1286,7 +1286,7 @@ Respuesta: «En este relato, Marta repite el gesto de Penélope»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18489) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-15.md#cl-18491)
+[← Clase anterior](#cl-18537) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-15.md#cl-18539)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

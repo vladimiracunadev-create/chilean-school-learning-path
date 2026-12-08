@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18839) · [Clase 2](#cl-18840)
+**Clases de este OA:** [Clase 1](#cl-19031) · [Clase 2](#cl-19032)
 
-### Clase 1 de 2: Reconocer la idea y su vocabulario: Reconocer características principales de la filosofía {#cl-18839}
+### Clase 1 de 2: Reconocer la idea y su vocabulario: Reconocer características principales de la filosofía {#cl-19031}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «reconocer características principales de la filosofía» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Reconocer características principales de la filosofía.
@@ -248,9 +248,9 @@ Respuesta: A la realidad y al conocimiento
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[Clase siguiente →](#cl-18840)
+[Clase siguiente →](#cl-19032)
 
-### Clase 2 de 2: Aplicar a una situación de trabajo, hogar o comunidad: Reconocer características principales de la filosofía {#cl-18840}
+### Clase 2 de 2: Aplicar a una situación de trabajo, hogar o comunidad: Reconocer características principales de la filosofía {#cl-19032}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «reconocer características principales de la filosofía» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Reconocer características principales de la filosofía.
@@ -454,7 +454,7 @@ Respuesta: Habría que cumplir también una orden injusta
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18839) · [Primera clase del OA siguiente →](epja-filo-nm1y2-oad-02.md#cl-18841)
+[← Clase anterior](#cl-19031) · [Primera clase del OA siguiente →](epja-filo-nm1y2-oad-02.md#cl-19033)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

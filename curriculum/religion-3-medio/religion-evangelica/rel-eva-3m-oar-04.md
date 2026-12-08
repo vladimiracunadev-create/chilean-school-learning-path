@@ -55,9 +55,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19839) · [Clase 2](#cl-19840) · [Clase 3](#cl-19841) · [Clase 4](#cl-19842) · [Clase 5](#cl-19843) · [Clase 6](#cl-19844) · [Clase 7](#cl-19845) · [Clase 8](#cl-19846) · [Clase 9](#cl-19847) · [Clase 10](#cl-19848)
+**Clases de este OA:** [Clase 1](#cl-20223) · [Clase 2](#cl-20224) · [Clase 3](#cl-20225) · [Clase 4](#cl-20226) · [Clase 5](#cl-20227) · [Clase 6](#cl-20228) · [Clase 7](#cl-20229) · [Clase 8](#cl-20230) · [Clase 9](#cl-20231) · [Clase 10](#cl-20232)
 
-### Clase 1 de 10: La Reforma luterana y las cinco solas {#cl-19839}
+### Clase 1 de 10: La Reforma luterana y las cinco solas {#cl-20223}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La Reforma luterana y las cinco solas» (unidad 4, objetivo 1): según el programa evangélico, la Reforma luterana nació en el siglo XVI cuando Martín Lutero cuestionó prácticas de la Iglesia de su tiempo; la tradición resume sus bases en cinco afirmaciones: solo la Escritura, solo la fe, solo la gracia, solo Cristo y solo a Dios la gloria; la tradición católica enseña otra relación entre Escritura, tradición, fe y obras, y ambas posturas se presentan con respeto.
@@ -284,9 +284,9 @@ Respuesta: Según la tradición católica, la Biblia se valora junto con la trad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-3m-oar-03.md#cl-19838) · [Clase siguiente →](#cl-19840)
+[← Última clase del OA anterior](rel-eva-3m-oar-03.md#cl-20222) · [Clase siguiente →](#cl-20224)
 
-### Clase 2 de 10: La Reforma en Suiza: Zuinglio y Calvino {#cl-19840}
+### Clase 2 de 10: La Reforma en Suiza: Zuinglio y Calvino {#cl-20224}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La Reforma en Suiza: Zuinglio y Calvino» (unidad 4, objetivo 2): según el programa evangélico, la reforma suiza tuvo dos figuras: Ulrico Zuinglio, en Zúrich, y Juan Calvino, en Ginebra; el programa destaca su énfasis en la autoridad de la Biblia y de Cristo y en la salvación solo en él, y que los pastores pudieran casarse; la tradición reformada enseña también la soberanía de Dios, que otras tradiciones protestantes entienden distinto.
@@ -517,9 +517,9 @@ Respuesta: La tradición reformada lo lee como una enseñanza sobre el propósit
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19839) · [Clase siguiente →](#cl-19841)
+[← Clase anterior](#cl-20223) · [Clase siguiente →](#cl-20225)
 
-### Clase 3 de 10: La Reforma en Inglaterra {#cl-19841}
+### Clase 3 de 10: La Reforma en Inglaterra {#cl-20225}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La Reforma en Inglaterra» (unidad 4, objetivo 3): según el programa evangélico, la Iglesia de Inglaterra nació en el siglo XVI por razones políticas, como el deseo del rey de resolver su matrimonio y de afirmar su autoridad sobre la iglesia del reino, y por razones doctrinales, que el programa valora más cuando llevan a poner a Cristo en el centro; los historiadores debaten cuánto fue reforma religiosa y cuánto decisión política.
@@ -750,9 +750,9 @@ Respuesta: Según el programa evangélico, importa si Cristo ocupa el centro de 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19840) · [Clase siguiente →](#cl-19842)
+[← Clase anterior](#cl-20224) · [Clase siguiente →](#cl-20226)
 
-### Clase 4 de 10: Los anabaptistas en tiempo de la Reforma {#cl-19842}
+### Clase 4 de 10: Los anabaptistas en tiempo de la Reforma {#cl-20226}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los anabaptistas en tiempo de la Reforma» (unidad 4, objetivo 4): según el programa evangélico, los anabaptistas, grupos surgidos en el siglo XVI, defendían el bautismo de quienes deciden por sí mismos, la libertad de conciencia, el rechazo de la violencia y la separación entre iglesia y Estado; fueron perseguidos por autoridades católicas y también protestantes de su tiempo; el programa lo presenta como parte de su historia.
@@ -989,9 +989,9 @@ Respuesta: Las tradiciones que bautizan a niños, como la católica y la luteran
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19841) · [Clase siguiente →](#cl-19843)
+[← Clase anterior](#cl-20225) · [Clase siguiente →](#cl-20227)
 
-### Clase 5 de 10: Aportes del pietismo y del puritanismo {#cl-19843}
+### Clase 5 de 10: Aportes del pietismo y del puritanismo {#cl-20227}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Aportes del pietismo y del puritanismo» (unidad 4, objetivo 5): según el programa evangélico, el pietismo (una renovación religiosa alemana del siglo XVII) y el puritanismo (un movimiento inglés que quería purificar la vida religiosa) aportaron énfasis en la pureza de vida, el conocimiento de la Biblia, un conocimiento personal de Cristo, la vida nueva y la evangelización; la tradición los valora, y los historiadores reconocen también su influencia en la educación y en la vida social.
@@ -1234,9 +1234,9 @@ Respuesta: Según el programa evangélico, ambos movimientos destacaron una vida
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19842) · [Clase siguiente →](#cl-19844)
+[← Clase anterior](#cl-20226) · [Clase siguiente →](#cl-20228)
 
-### Clase 6 de 10: La influencia de la Ilustración en la iglesia: ciencia y religión {#cl-19844}
+### Clase 6 de 10: La influencia de la Ilustración en la iglesia: ciencia y religión {#cl-20228}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La influencia de la Ilustración en la iglesia: ciencia y religión» (unidad 4, objetivo 6): según el programa evangélico, la Ilustración, un movimiento del siglo XVIII que valoraba la razón, la observación y la crítica a la autoridad, produjo efectos en la iglesia: impulsó la tolerancia y el estudio científico y, según el programa, llevó a algunos a confiar en la razón sin lugar para Dios; la tradición enseña que la razón es un don limitado y que ciencia y fe pueden convivir; varios pensadores ilustrados eran creyentes y otros no.
@@ -1463,9 +1463,9 @@ Respuesta: Según el programa evangélico, la razón es un don limitado
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19843) · [Clase siguiente →](#cl-19845)
+[← Clase anterior](#cl-20227) · [Clase siguiente →](#cl-20229)
 
-### Clase 7 de 10: La llegada del protestantismo a América Latina {#cl-19845}
+### Clase 7 de 10: La llegada del protestantismo a América Latina {#cl-20229}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La llegada del protestantismo a América Latina» (unidad 4, objetivo 7): según el programa evangélico, el protestantismo llegó a América Latina sobre todo desde el siglo XIX por medio de misioneros, sociedades bíblicas e inmigrantes; los textos hablan de llevar el mensaje a todos los pueblos y de que quienes lo siguen pueden enfrentar oposición; la tradición enseña a responder con paz; las relaciones con la Iglesia católica fueron tensas en algunas épocas y hoy hay libertad de culto y también cooperación.
@@ -1698,9 +1698,9 @@ Respuesta: Según el programa evangélico, Mateo 5:44 pide amar a los enemigos y
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19844) · [Clase siguiente →](#cl-19846)
+[← Clase anterior](#cl-20228) · [Clase siguiente →](#cl-20230)
 
-### Clase 8 de 10: El metodismo y el gran avivamiento {#cl-19846}
+### Clase 8 de 10: El metodismo y el gran avivamiento {#cl-20230}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El metodismo y el gran avivamiento» (unidad 4, objetivo 8): según el programa evangélico, el metodismo surgió en Inglaterra en el siglo XVIII con John Wesley, que insistía en un método de vida, la oración, el estudio y el servicio a los pobres; el avivamiento posterior, también en Estados Unidos, se describe como un tiempo de renovación espiritual; los textos hablan de avivar lo recibido y de renovación; los historiadores señalan también su influencia social.
@@ -1935,9 +1935,9 @@ Respuesta: El texto habla de avivar un don; el programa lo lee como imagen de re
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19845) · [Clase siguiente →](#cl-19847)
+[← Clase anterior](#cl-20229) · [Clase siguiente →](#cl-20231)
 
-### Clase 9 de 10: El comienzo del movimiento pentecostal y su expansión mundial {#cl-19847}
+### Clase 9 de 10: El comienzo del movimiento pentecostal y su expansión mundial {#cl-20231}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El comienzo del movimiento pentecostal y su expansión mundial» (unidad 4, objetivo 9): según el programa evangélico, el movimiento pentecostal surgió a comienzos del siglo XX en Estados Unidos y se extendió por el mundo; se apoya en el relato de Pentecostés, donde una multitud oyó hablar en su propio idioma, y enfatiza la adoración y la experiencia del Espíritu; otras tradiciones cristianas interpretan esos dones de distinta manera.
@@ -2180,9 +2180,9 @@ Respuesta: Según el programa evangélico, el movimiento pentecostal enfatiza la
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19846) · [Clase siguiente →](#cl-19848)
+[← Clase anterior](#cl-20230) · [Clase siguiente →](#cl-20232)
 
-### Clase 10 de 10: Los movimientos ecuménicos y las organizaciones del siglo XX {#cl-19848}
+### Clase 10 de 10: Los movimientos ecuménicos y las organizaciones del siglo XX {#cl-20232}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los movimientos ecuménicos y las organizaciones del siglo XX» (unidad 4, objetivo 10): según el programa evangélico, el movimiento ecuménico busca unir a iglesias de distintas tradiciones y, a partir del siglo XX, dio origen a organizaciones; el programa es cauteloso porque teme que la unidad lleve a mezclar doctrinas y usa textos del Antiguo Testamento sobre no mezclarse con otros pueblos; muchas iglesias evangélicas, ortodoxas y católicas participan o dialogan porque entienden que Jesús pidió unidad; ambas posturas se presentan con respeto.
@@ -2412,7 +2412,7 @@ Respuesta: Quienes apoyan el ecumenismo citan Juan 17:21 y sostienen que se pued
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19847)
+[← Clase anterior](#cl-20231)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

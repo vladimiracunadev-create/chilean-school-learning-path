@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18365) · [Clase 2](#cl-18366) · [Clase 3](#cl-18367) · [Clase 4](#cl-18368) · [Clase 5](#cl-18369) · [Clase 6](#cl-18370)
+**Clases de este OA:** [Clase 1](#cl-18413) · [Clase 2](#cl-18414) · [Clase 3](#cl-18415) · [Clase 4](#cl-18416) · [Clase 5](#cl-18417) · [Clase 6](#cl-18418)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Explicar considerando distintas perspectivas {#cl-18365}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Explicar considerando distintas perspectivas {#cl-18413}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar considerando distintas perspectivas» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Explicar considerando distintas perspectivas.
@@ -249,9 +249,9 @@ Respuesta: Dimensión económica
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-hgcs-nm1-oad-09.md#cl-18364) · [Clase siguiente →](#cl-18366)
+[← Última clase del OA anterior](epja-hgcs-nm1-oad-09.md#cl-18412) · [Clase siguiente →](#cl-18414)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Explicar considerando distintas perspectivas {#cl-18366}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Explicar considerando distintas perspectivas {#cl-18414}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar considerando distintas perspectivas» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Explicar considerando distintas perspectivas.
@@ -456,9 +456,9 @@ Respuesta: Consecuencia a largo plazo
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18365) · [Clase siguiente →](#cl-18367)
+[← Clase anterior](#cl-18413) · [Clase siguiente →](#cl-18415)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Explicar considerando distintas perspectivas {#cl-18367}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Explicar considerando distintas perspectivas {#cl-18415}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar considerando distintas perspectivas» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Explicar considerando distintas perspectivas.
@@ -663,9 +663,9 @@ Respuesta: Hacinamiento en la vivienda (fuente A), corto plazo
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18366) · [Clase siguiente →](#cl-18368)
+[← Clase anterior](#cl-18414) · [Clase siguiente →](#cl-18416)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Explicar considerando distintas perspectivas {#cl-18368}
+### Clase 4 de 6: Practicar juntos con apoyo: Explicar considerando distintas perspectivas {#cl-18416}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar considerando distintas perspectivas» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Explicar considerando distintas perspectivas.
@@ -870,9 +870,9 @@ Respuesta: La perspectiva de la comunidad, que defendía su territorio
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18367) · [Clase siguiente →](#cl-18369)
+[← Clase anterior](#cl-18415) · [Clase siguiente →](#cl-18417)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Explicar considerando distintas perspectivas {#cl-18369}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Explicar considerando distintas perspectivas {#cl-18417}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar considerando distintas perspectivas» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Explicar considerando distintas perspectivas.
@@ -1077,9 +1077,9 @@ Respuesta: Las mujeres se organizaron y presionaron; por eso se reconoció su vo
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18368) · [Clase siguiente →](#cl-18370)
+[← Clase anterior](#cl-18416) · [Clase siguiente →](#cl-18418)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Explicar considerando distintas perspectivas {#cl-18370}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Explicar considerando distintas perspectivas {#cl-18418}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «explicar considerando distintas perspectivas» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Explicar considerando distintas perspectivas.
@@ -1284,7 +1284,7 @@ Respuesta: Antes de 1877 las mujeres tenían pocas oportunidades de estudio y no
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18369) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-11.md#cl-18371)
+[← Clase anterior](#cl-18417) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-11.md#cl-18419)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

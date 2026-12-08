@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18557) · [Clase 2](#cl-18558) · [Clase 3](#cl-18559) · [Clase 4](#cl-18560) · [Clase 5](#cl-18561) · [Clase 6](#cl-18562)
+**Clases de este OA:** [Clase 1](#cl-18605) · [Clase 2](#cl-18606) · [Clase 3](#cl-18607) · [Clase 4](#cl-18608) · [Clase 5](#cl-18609) · [Clase 6](#cl-18610)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales {#cl-18557}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales {#cl-18605}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales.
@@ -248,9 +248,9 @@ Respuesta: No es solución
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nm1-oad-09.md#cl-18556) · [Clase siguiente →](#cl-18558)
+[← Última clase del OA anterior](epja-mate-nm1-oad-09.md#cl-18604) · [Clase siguiente →](#cl-18606)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales {#cl-18558}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales {#cl-18606}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales.
@@ -454,9 +454,9 @@ Respuesta: y = 7, la solución es (3, 7)
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18557) · [Clase siguiente →](#cl-18559)
+[← Clase anterior](#cl-18605) · [Clase siguiente →](#cl-18607)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales {#cl-18559}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales {#cl-18607}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales.
@@ -660,9 +660,9 @@ Respuesta: x = 5, la solución es (5, 4)
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18558) · [Clase siguiente →](#cl-18560)
+[← Clase anterior](#cl-18606) · [Clase siguiente →](#cl-18608)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales {#cl-18560}
+### Clase 4 de 6: Practicar juntos con apoyo: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales {#cl-18608}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales.
@@ -866,9 +866,9 @@ Respuesta: x = 3, y luego y = 3
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18559) · [Clase siguiente →](#cl-18561)
+[← Clase anterior](#cl-18607) · [Clase siguiente →](#cl-18609)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales {#cl-18561}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales {#cl-18609}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales.
@@ -1072,9 +1072,9 @@ Respuesta: Una caja cuesta $4.000 y la otra, $8.000
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18560) · [Clase siguiente →](#cl-18562)
+[← Clase anterior](#cl-18608) · [Clase siguiente →](#cl-18610)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales {#cl-18562}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales {#cl-18610}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Resolver problemas expresando situaciones en el plano cartesiano y ecuaciones lineales.
@@ -1278,7 +1278,7 @@ Respuesta: Infinitas soluciones
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18561) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-11.md#cl-18563)
+[← Clase anterior](#cl-18609) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-11.md#cl-18611)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

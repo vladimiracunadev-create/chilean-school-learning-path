@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18695) · [Clase 2](#cl-18696)
+**Clases de este OA:** [Clase 1](#cl-18743) · [Clase 2](#cl-18744)
 
-### Clase 1 de 2: Reconocer la idea y su vocabulario: Experimentar diferentes posibilidades de aplicación de un procedimiento gráfico (dibujo {#cl-18695}
+### Clase 1 de 2: Reconocer la idea y su vocabulario: Experimentar diferentes posibilidades de aplicación de un procedimiento gráfico (dibujo {#cl-18743}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «experimentar diferentes posibilidades de aplicación de un procedimiento gráfico (dibujo» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Experimentar diferentes posibilidades de aplicación de un procedimiento gráfico (dibujo.
@@ -249,9 +249,9 @@ Respuesta: Gráfico: es un collage
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[Clase siguiente →](#cl-18696)
+[Clase siguiente →](#cl-18744)
 
-### Clase 2 de 2: Aplicar a una situación de trabajo, hogar o comunidad: Experimentar diferentes posibilidades de aplicación de un procedimiento gráfico (dibujo {#cl-18696}
+### Clase 2 de 2: Aplicar a una situación de trabajo, hogar o comunidad: Experimentar diferentes posibilidades de aplicación de un procedimiento gráfico (dibujo {#cl-18744}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «experimentar diferentes posibilidades de aplicación de un procedimiento gráfico (dibujo» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Experimentar diferentes posibilidades de aplicación de un procedimiento gráfico (dibujo.
@@ -455,7 +455,7 @@ Respuesta: 5 puntos
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18695) · [Primera clase del OA siguiente →](epja-avis-nm1y2-oad-02.md#cl-18697)
+[← Clase anterior](#cl-18743) · [Primera clase del OA siguiente →](epja-avis-nm1y2-oad-02.md#cl-18745)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

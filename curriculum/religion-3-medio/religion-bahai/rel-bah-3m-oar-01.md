@@ -47,9 +47,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19751) · [Clase 2](#cl-19752) · [Clase 3](#cl-19753) · [Clase 4](#cl-19754) · [Clase 5](#cl-19755) · [Clase 6](#cl-19756) · [Clase 7](#cl-19757) · [Clase 8](#cl-19758) · [Clase 9](#cl-19759)
+**Clases de este OA:** [Clase 1](#cl-20135) · [Clase 2](#cl-20136) · [Clase 3](#cl-20137) · [Clase 4](#cl-20138) · [Clase 5](#cl-20139) · [Clase 6](#cl-20140) · [Clase 7](#cl-20141) · [Clase 8](#cl-20142) · [Clase 9](#cl-20143)
 
-### Clase 1 de 9: La naturaleza humana {#cl-19751}
+### Clase 1 de 9: La naturaleza humana {#cl-20135}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La naturaleza humana» (unidad 1, objetivo 1): según la fe bahá'í, el ser humano tiene una naturaleza espiritual y otra material; su realidad más propia es la espiritual, que le permite conocer, amar y servir.
@@ -253,9 +253,9 @@ Respuesta: La primera parte es una observación que se comprueba y la segunda es
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19752)
+[Clase siguiente →](#cl-20136)
 
-### Clase 2 de 9: El mundo interior {#cl-19752}
+### Clase 2 de 9: El mundo interior {#cl-20136}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El mundo interior» (unidad 1, objetivo 1): el programa bahá'í llama mundo interior al espacio de pensamientos, deseos y valores desde el cual cada persona actúa y se transforma.
@@ -459,9 +459,9 @@ Respuesta: Muestra una distancia entre el valor y la decisión, que sirve como d
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19751) · [Clase siguiente →](#cl-19753)
+[← Clase anterior](#cl-20135) · [Clase siguiente →](#cl-20137)
 
-### Clase 3 de 9: El poder creador del ser humano {#cl-19753}
+### Clase 3 de 9: El poder creador del ser humano {#cl-20137}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El poder creador del ser humano» (unidad 1, objetivo 1): según el programa bahá'í, las personas pueden crear ideas, obras y cambios en sí mismas y en su entorno; este poder se orienta con valores.
@@ -665,9 +665,9 @@ Respuesta: No se cumplió la cooperación, porque dos compañeros quedaron fuera
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19752) · [Clase siguiente →](#cl-19754)
+[← Clase anterior](#cl-20136) · [Clase siguiente →](#cl-20138)
 
-### Clase 4 de 9: La meditación para calmar la angustia {#cl-19754}
+### Clase 4 de 9: La meditación para calmar la angustia {#cl-20138}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La meditación para calmar la angustia» (unidad 1, objetivo 1): la fe bahá'í recomienda la meditación como pausa de reflexión; para la angustia intensa, la psicología sugiere además pedir ayuda profesional y hablar con alguien de confianza.
@@ -871,9 +871,9 @@ Respuesta: No basta: debe hablar con un adulto de confianza y consultar a un pro
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19753) · [Clase siguiente →](#cl-19755)
+[← Clase anterior](#cl-20137) · [Clase siguiente →](#cl-20139)
 
-### Clase 5 de 9: La Palabra Sagrada, alimento del alma {#cl-19755}
+### Clase 5 de 9: La Palabra Sagrada, alimento del alma {#cl-20139}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La Palabra Sagrada, alimento del alma» (unidad 1, objetivo 2): según la fe bahá'í, leer con regularidad los textos sagrados alimenta el alma como el alimento nutre el cuerpo.
@@ -1077,9 +1077,9 @@ Respuesta: La primera es una enseñanza atribuida y la segunda es una observaci�
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19754) · [Clase siguiente →](#cl-19756)
+[← Clase anterior](#cl-20138) · [Clase siguiente →](#cl-20140)
 
-### Clase 6 de 9: Leer escritos del Báb, Bahá'u'lláh y 'Abdu'l-Bahá {#cl-19756}
+### Clase 6 de 9: Leer escritos del Báb, Bahá'u'lláh y 'Abdu'l-Bahá {#cl-20140}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Leer escritos del Báb, Bahá'u'lláh y 'Abdu'l-Bahá» (unidad 1, objetivo 2): el programa propone estudiar pasajes escogidos de sus escritos; se aprende a ubicar la obra, resumir sin copiar e interpretar con prudencia.
@@ -1283,9 +1283,9 @@ Respuesta: Falla porque presenta su interpretación como voz de la tradición; c
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19755) · [Clase siguiente →](#cl-19757)
+[← Clase anterior](#cl-20139) · [Clase siguiente →](#cl-20141)
 
-### Clase 7 de 9: Veracidad, honradez y confiabilidad {#cl-19757}
+### Clase 7 de 9: Veracidad, honradez y confiabilidad {#cl-20141}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Veracidad, honradez y confiabilidad» (unidad 1, objetivo 3): según la fe bahá'í, la transformación personal incluye la veracidad, la honradez y la confiabilidad como virtudes que sostienen la confianza social.
@@ -1489,9 +1489,9 @@ Respuesta: Le señala los errores concretos con respeto y le ofrece ayudar.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19756) · [Clase siguiente →](#cl-19758)
+[← Clase anterior](#cl-20140) · [Clase siguiente →](#cl-20142)
 
-### Clase 8 de 9: Buen carácter, rectitud y fe {#cl-19758}
+### Clase 8 de 9: Buen carácter, rectitud y fe {#cl-20142}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Buen carácter, rectitud y fe» (unidad 1, objetivo 3): el programa bahá'í suma el buen carácter, la rectitud y la fe como cualidades de una persona transformada, que se ven en la conducta y no solo en los discursos.
@@ -1695,9 +1695,9 @@ Respuesta: El primero no es observable porque no dice qué hacer; el segundo sí
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19757) · [Clase siguiente →](#cl-19759)
+[← Clase anterior](#cl-20141) · [Clase siguiente →](#cl-20143)
 
-### Clase 9 de 9: Las pruebas y el crecimiento espiritual {#cl-19759}
+### Clase 9 de 9: Las pruebas y el crecimiento espiritual {#cl-20143}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Las pruebas y el crecimiento espiritual» (unidad 1, objetivo 3): según la fe bahá'í, las dificultades son oportunidades de crecimiento; esto no significa buscar el sufrimiento ni aceptar un daño, y ante abuso o riesgo se pide ayuda.
@@ -1901,7 +1901,7 @@ Respuesta: Es una situación que exige ayuda: debe avisar a un adulto de confian
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19758) · [Primera clase del OA siguiente →](rel-bah-3m-oar-02.md#cl-19760)
+[← Clase anterior](#cl-20142) · [Primera clase del OA siguiente →](rel-bah-3m-oar-02.md#cl-20144)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

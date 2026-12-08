@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19904) · [Clase 2](#cl-19905) · [Clase 3](#cl-19906) · [Clase 4](#cl-19907) · [Clase 5](#cl-19908) · [Clase 6](#cl-19909)
+**Clases de este OA:** [Clase 1](#cl-20288) · [Clase 2](#cl-20289) · [Clase 3](#cl-20290) · [Clase 4](#cl-20291) · [Clase 5](#cl-20292) · [Clase 6](#cl-20293)
 
-### Clase 1 de 6: Labores que sostienen la vida diaria {#cl-19904}
+### Clase 1 de 6: Labores que sostienen la vida diaria {#cl-20288}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el trabajo como servicio al prójimo y construcción de la sociedad» mediante la etapa de experiencia y preguntas de partida: muchas labores, pagadas o no, hacen posible la vida de otros; el Génesis cuenta que el ser humano recibió la tarea de cultivar y cuidar, y en Marcos la gente de su pueblo identifica a Jesús como carpintero.
@@ -262,9 +262,9 @@ Respuesta: Debe decir que el texto muestra ese oficio y que deducir el valor de 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-4m-oar-04.md#cl-19921) · [Clase siguiente →](#cl-19905)
+[← Última clase del OA anterior](rel-cat-4m-oar-04.md#cl-20305) · [Clase siguiente →](#cl-20289)
 
-### Clase 2 de 6: Jesús que sirve: tres textos {#cl-19905}
+### Clase 2 de 6: Jesús que sirve: tres textos {#cl-20289}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el trabajo como servicio al prójimo y construcción de la sociedad» mediante la etapa de lo que dice la fuente: Juan cuenta que Jesús lavó los pies de sus discípulos como ejemplo; en Marcos enseña que quien quiera ser grande debe servir; la parábola del buen samaritano muestra un auxilio concreto a un desconocido.
@@ -515,9 +515,9 @@ Respuesta: La diferencia que el relato destaca es la ayuda concreta que sigue a 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19904) · [Clase siguiente →](#cl-19906)
+[← Clase anterior](#cl-20288) · [Clase siguiente →](#cl-20290)
 
-### Clase 3 de 6: Trabajo, dignidad y bien común {#cl-19906}
+### Clase 3 de 6: Trabajo, dignidad y bien común {#cl-20290}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el trabajo como servicio al prójimo y construcción de la sociedad» mediante la etapa de comprensión y vocabulario: el Concilio enseña que con el trabajo la persona se sostiene, se une a otros, los sirve y colabora con la creación; Juan Pablo II enseña que el valor del trabajo viene ante todo de que quien lo realiza es una persona.
@@ -721,9 +721,9 @@ Respuesta: Ambas labores aportan a condiciones sociales que benefician a muchas 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19905) · [Clase siguiente →](#cl-19907)
+[← Clase anterior](#cl-20289) · [Clase siguiente →](#cl-20291)
 
-### Clase 4 de 6: Ver, juzgar y actuar ante una necesidad del barrio {#cl-19907}
+### Clase 4 de 6: Ver, juzgar y actuar ante una necesidad del barrio {#cl-20291}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el trabajo como servicio al prójimo y construcción de la sociedad» mediante la etapa de ejemplo aplicado a la vida: Juan XXIII propone examinar la situación, juzgarla con principios y decidir qué hacer; el samaritano del relato ve al herido, se conmueve y actúa con medios concretos.
@@ -937,9 +937,9 @@ Respuesta: La respuesta ataca la causa, tiene responsables adultos y un resultad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19906) · [Clase siguiente →](#cl-19908)
+[← Clase anterior](#cl-20290) · [Clase siguiente →](#cl-20292)
 
-### Clase 5 de 6: Servir no es dejarse explotar {#cl-19908}
+### Clase 5 de 6: Servir no es dejarse explotar {#cl-20292}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el trabajo como servicio al prójimo y construcción de la sociedad» mediante la etapa de diálogo y reflexión: la encíclica Laborem exercens presenta el salario justo como una prueba concreta de la justicia de un sistema; la carta de Santiago denuncia el jornal retenido; el servicio gratuito es libre y no reemplaza derechos.
@@ -1155,9 +1155,9 @@ Respuesta: Tiene los rasgos de voluntariado, aunque aun así requiere condicione
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19907) · [Clase siguiente →](#cl-19909)
+[← Clase anterior](#cl-20291) · [Clase siguiente →](#cl-20293)
 
-### Clase 6 de 6: Cierre: una labor que construye sociedad {#cl-19909}
+### Clase 6 de 6: Cierre: una labor que construye sociedad {#cl-20293}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el trabajo como servicio al prójimo y construcción de la sociedad» mediante la etapa de cierre y autoevaluación: Pablo escribe que hay dones y servicios diversos, dados para el provecho común; el relato del juicio en Mateo identifica a Jesús con quienes pasan necesidad; un proyecto de servicio parte de un diagnóstico y se evalúa.
@@ -1381,7 +1381,7 @@ Respuesta: Puede decir que, como aplicación, las capacidades distintas del curs
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19908) · [Primera clase del OA siguiente →](rel-cat-4m-oar-06.md#cl-19898)
+[← Clase anterior](#cl-20292) · [Primera clase del OA siguiente →](rel-cat-4m-oar-06.md#cl-20282)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

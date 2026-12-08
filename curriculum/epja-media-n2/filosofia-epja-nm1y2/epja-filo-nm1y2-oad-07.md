@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18857) · [Clase 2](#cl-18858) · [Clase 3](#cl-18859)
+**Clases de este OA:** [Clase 1](#cl-19049) · [Clase 2](#cl-19050) · [Clase 3](#cl-19051)
 
-### Clase 1 de 3: Reconocer la idea y su vocabulario: Dialogar sobre perspectivas filosóficas respecto de la naturaleza humana {#cl-18857}
+### Clase 1 de 3: Reconocer la idea y su vocabulario: Dialogar sobre perspectivas filosóficas respecto de la naturaleza humana {#cl-19049}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «dialogar sobre perspectivas filosóficas respecto de la naturaleza humana» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Dialogar sobre perspectivas filosóficas respecto de la naturaleza humana.
@@ -249,9 +249,9 @@ Respuesta: Un contraejemplo
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-filo-nm1y2-oad-06.md#cl-18856) · [Clase siguiente →](#cl-18858)
+[← Última clase del OA anterior](epja-filo-nm1y2-oad-06.md#cl-19048) · [Clase siguiente →](#cl-19050)
 
-### Clase 2 de 3: Practicar juntos con apoyo: Dialogar sobre perspectivas filosóficas respecto de la naturaleza humana {#cl-18858}
+### Clase 2 de 3: Practicar juntos con apoyo: Dialogar sobre perspectivas filosóficas respecto de la naturaleza humana {#cl-19050}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «dialogar sobre perspectivas filosóficas respecto de la naturaleza humana» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Dialogar sobre perspectivas filosóficas respecto de la naturaleza humana.
@@ -456,9 +456,9 @@ Respuesta: Ataque personal
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18857) · [Clase siguiente →](#cl-18859)
+[← Clase anterior](#cl-19049) · [Clase siguiente →](#cl-19051)
 
-### Clase 3 de 3: Aplicar a una situación de trabajo, hogar o comunidad: Dialogar sobre perspectivas filosóficas respecto de la naturaleza humana {#cl-18859}
+### Clase 3 de 3: Aplicar a una situación de trabajo, hogar o comunidad: Dialogar sobre perspectivas filosóficas respecto de la naturaleza humana {#cl-19051}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «dialogar sobre perspectivas filosóficas respecto de la naturaleza humana» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Dialogar sobre perspectivas filosóficas respecto de la naturaleza humana.
@@ -663,7 +663,7 @@ Respuesta: Ataque personal
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18858) · [Primera clase del OA siguiente →](epja-filo-nm1y2-oad-08.md#cl-18860)
+[← Clase anterior](#cl-19050) · [Primera clase del OA siguiente →](epja-filo-nm1y2-oad-08.md#cl-19052)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

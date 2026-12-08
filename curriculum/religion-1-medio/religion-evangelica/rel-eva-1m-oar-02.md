@@ -56,9 +56,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19647) · [Clase 2](#cl-19648) · [Clase 3](#cl-19649) · [Clase 4](#cl-19650) · [Clase 5](#cl-19651) · [Clase 6](#cl-19652) · [Clase 7](#cl-19653) · [Clase 8](#cl-19654) · [Clase 9](#cl-19655) · [Clase 10](#cl-19656) · [Clase 11](#cl-19657)
+**Clases de este OA:** [Clase 1](#cl-20031) · [Clase 2](#cl-20032) · [Clase 3](#cl-20033) · [Clase 4](#cl-20034) · [Clase 5](#cl-20035) · [Clase 6](#cl-20036) · [Clase 7](#cl-20037) · [Clase 8](#cl-20038) · [Clase 9](#cl-20039) · [Clase 10](#cl-20040) · [Clase 11](#cl-20041)
 
-### Clase 1 de 11: El amor de Dios manifestado en Cristo {#cl-19647}
+### Clase 1 de 11: El amor de Dios manifestado en Cristo {#cl-20031}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El amor de Dios manifestado en Cristo» (unidad 2, objetivo 1): esta tradición enseña que el amor de Dios se muestra de la manera más clara en Cristo; los textos dicen que Dios amó primero, que dio a su Hijo y que el amor no consiste en que nosotros amemos sino en que él nos amó; la clase describe esta enseñanza.
@@ -294,9 +294,9 @@ Respuesta: La primera es texto y la segunda es conclusión del programa.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-1m-oar-01.md#cl-19646) · [Clase siguiente →](#cl-19648)
+[← Última clase del OA anterior](rel-eva-1m-oar-01.md#cl-20030) · [Clase siguiente →](#cl-20032)
 
-### Clase 2 de 11: Recibir y corresponder al amor de Dios {#cl-19648}
+### Clase 2 de 11: Recibir y corresponder al amor de Dios {#cl-20032}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Recibir y corresponder al amor de Dios» (unidad 2, objetivo 2): según el programa evangélico, recibir el amor de Dios se describe con dos palabras: arrepentimiento (cambiar de rumbo) y fe (confianza); corresponder es responder con una vida coherente; la clase describe estos conceptos sin pedir a nadie que los adopte.
@@ -525,9 +525,9 @@ Respuesta: La primera se parece a la gracia; la segunda es un premio por mérito
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19647) · [Clase siguiente →](#cl-19649)
+[← Clase anterior](#cl-20031) · [Clase siguiente →](#cl-20033)
 
-### Clase 3 de 11: Amar a Dios por sobre todas las cosas {#cl-19649}
+### Clase 3 de 11: Amar a Dios por sobre todas las cosas {#cl-20033}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Amar a Dios por sobre todas las cosas» (unidad 2, objetivo 2): esta tradición enseña que el mandato central es amar a Dios con todo el ser; los textos lo vinculan con el amor de Dios y lo llaman el primer mandamiento; la clase analiza qué quiere decir «por sobre todas las cosas» y cómo se distingue de abandonar lo demás.
@@ -754,9 +754,9 @@ Respuesta: No hace falta dejar la música: el mandato ordena prioridades, no pid
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19648) · [Clase siguiente →](#cl-19650)
+[← Clase anterior](#cl-20032) · [Clase siguiente →](#cl-20034)
 
-### Clase 4 de 11: El amor de Dios refleja el amor al prójimo {#cl-19650}
+### Clase 4 de 11: El amor de Dios refleja el amor al prójimo {#cl-20034}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El amor de Dios refleja el amor al prójimo» (unidad 2, objetivo 3): según el programa evangélico, el amor a Dios se expresa en cómo se trata al prójimo; los textos citan los mandamientos sobre la convivencia (honrar a los padres, no matar, no robar, no mentir) y la parábola del buen samaritano, que muestra ayudar a alguien sin importar quién sea.
@@ -994,9 +994,9 @@ Respuesta: Invitarlo se acerca a la parábola porque responde a su necesidad con
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19649) · [Clase siguiente →](#cl-19651)
+[← Clase anterior](#cl-20033) · [Clase siguiente →](#cl-20035)
 
-### Clase 5 de 11: Diferencias entre el amor ágape y el eros {#cl-19651}
+### Clase 5 de 11: Diferencias entre el amor ágape y el eros {#cl-20035}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Diferencias entre el amor ágape y el eros» (unidad 2, objetivo 4): esta tradición distingue dos formas de amor: ágape, un amor que se entrega buscando el bien del otro, y eros, el amor de atracción y afecto de pareja que los textos presentan en el marco del matrimonio; el programa los compara en una tabla; la clase los describe con respeto y sin detalles íntimos.
@@ -1237,9 +1237,9 @@ Respuesta: Describe ágape, porque no depende de la atracción ni de lo que se r
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19650) · [Clase siguiente →](#cl-19652)
+[← Clase anterior](#cl-20034) · [Clase siguiente →](#cl-20036)
 
-### Clase 6 de 11: Características del amor ágape {#cl-19652}
+### Clase 6 de 11: Características del amor ágape {#cl-20036}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Características del amor ágape» (unidad 2, objetivo 5): según el programa evangélico, los textos describen el amor ágape con rasgos concretos: paciencia, bondad, perdón repetido, respeto al otro, ausencia de envidia y alegría con la verdad; el programa lo llama fruto del Espíritu; la clase analiza esos rasgos en casos.
@@ -1486,9 +1486,9 @@ Respuesta: Se pone en práctica el perdón, que evita guardar rencor.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19651) · [Clase siguiente →](#cl-19653)
+[← Clase anterior](#cl-20035) · [Clase siguiente →](#cl-20037)
 
-### Clase 7 de 11: Crucificando la carne en beneficio del amor al prójimo {#cl-19653}
+### Clase 7 de 11: Crucificando la carne en beneficio del amor al prójimo {#cl-20037}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Crucificando la carne en beneficio del amor al prójimo» (unidad 2, objetivo 6): esta tradición llama «carne» a la inclinación egoísta de la persona y «vivir en el Espíritu» a vivir guiado por el amor; los textos hablan de morir al propio ego, de no dejarse dominar por el miedo y de un amor del que nada separa; la expresión es simbólica y no significa dañarse ni negar el propio valor.
@@ -1723,9 +1723,9 @@ Respuesta: Buscaría una ayuda desinteresada, que no dependa de que lo miren.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19652) · [Clase siguiente →](#cl-19654)
+[← Clase anterior](#cl-20036) · [Clase siguiente →](#cl-20038)
 
-### Clase 8 de 11: Amor y resentimiento {#cl-19654}
+### Clase 8 de 11: Amor y resentimiento {#cl-20038}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Amor y resentimiento» (unidad 2, objetivo 7): según el programa evangélico, el resentimiento es una amargura guardada que daña a quien la guarda y al trato con los demás; los textos piden perdonar y no dejar que brote una raíz de amargura; el programa distingue perdonar de aceptar que el daño continúe.
@@ -1959,9 +1959,9 @@ Respuesta: Leer con calma y responder cuando esté lista ayuda sin exponerla al 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19653) · [Clase siguiente →](#cl-19655)
+[← Clase anterior](#cl-20037) · [Clase siguiente →](#cl-20039)
 
-### Clase 9 de 11: Amor verdadero y conceptos erróneos del amor {#cl-19655}
+### Clase 9 de 11: Amor verdadero y conceptos erróneos del amor {#cl-20039}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Amor verdadero y conceptos erróneos del amor» (unidad 2, objetivo 7): esta tradición enseña que el amor verdadero se muestra en entrega y en buscar el bien del otro, incluso de quien no es cercano; los textos hablan de dar la vida por los amigos, de amar a los enemigos y de que el amor perfecto echa fuera el temor; la clase contrasta esta idea con concepciones erróneas como el amor como posesión o como simple emoción.
@@ -2182,9 +2182,9 @@ Respuesta: No: la entrega busca el bien del otro y no consiste en aceptar maltra
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19654) · [Clase siguiente →](#cl-19656)
+[← Clase anterior](#cl-20038) · [Clase siguiente →](#cl-20040)
 
-### Clase 10 de 11: Relación entre amor y sabiduría {#cl-19656}
+### Clase 10 de 11: Relación entre amor y sabiduría {#cl-20040}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Relación entre amor y sabiduría» (unidad 2, objetivo 8): según el programa evangélico, los textos de Proverbios presentan el respeto a Dios como inicio del conocimiento y piden buscar sabiduría; esta tradición entiende que amar sin sabiduría puede dañar y que la sabiduría guía al amor para que busque lo que de verdad conviene.
@@ -2409,9 +2409,9 @@ Respuesta: ¿Qué ayuda es mejor para Rocío y no solo la más rápida?
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19655) · [Clase siguiente →](#cl-19657)
+[← Clase anterior](#cl-20039) · [Clase siguiente →](#cl-20041)
 
-### Clase 11 de 11: Cultura del amor en y a través de la iglesia {#cl-19657}
+### Clase 11 de 11: Cultura del amor en y a través de la iglesia {#cl-20041}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cultura del amor en y a través de la iglesia» (unidad 2, objetivo 9): esta tradición enseña que el Reino se manifiesta cuando quienes pertenecen a la iglesia construyen una cultura del amor: se cuidan entre sí, comparten y se reconocen por cómo se tratan; el programa lo contrasta con los principios del mundo; la clase describe esa visión y cómo se ve desde fuera.
@@ -2640,7 +2640,7 @@ Respuesta: Cumple apertura, transparencia y trato respetuoso en los desacuerdos.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19656) · [Primera clase del OA siguiente →](rel-eva-1m-oar-03.md#cl-19658)
+[← Clase anterior](#cl-20040) · [Primera clase del OA siguiente →](rel-eva-1m-oar-03.md#cl-20042)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

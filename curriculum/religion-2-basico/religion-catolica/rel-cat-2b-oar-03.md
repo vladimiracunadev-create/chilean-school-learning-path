@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19062) · [Clase 2](#cl-19063) · [Clase 3](#cl-19064) · [Clase 4](#cl-19065) · [Clase 5](#cl-19066) · [Clase 6](#cl-19067)
+**Clases de este OA:** [Clase 1](#cl-19446) · [Clase 2](#cl-19447) · [Clase 3](#cl-19448) · [Clase 4](#cl-19449) · [Clase 5](#cl-19450) · [Clase 6](#cl-19451)
 
-### Clase 1 de 6: Personas que se juntan, conversan, quieren y crean {#cl-19062}
+### Clase 1 de 6: Personas que se juntan, conversan, quieren y crean {#cl-19446}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «lo que somos y lo que ayuda a construir un lugar mejor» mediante la etapa de experiencia y preguntas de partida: las personas viven con otras, conversan, quieren y crean cosas nuevas, y esos rasgos sirven para preparar algo en común.
@@ -257,9 +257,9 @@ Respuesta: Juntos resisten más que uno solo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19063)
+[Clase siguiente →](#cl-19447)
 
-### Clase 2 de 6: El relato: Zaqueo recibe a Jesús y cambia {#cl-19063}
+### Clase 2 de 6: El relato: Zaqueo recibe a Jesús y cambia {#cl-19447}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «lo que somos y lo que ayuda a construir un lugar mejor» mediante la etapa de lo que dice la fuente: el relato de Lucas cuenta que Zaqueo subió a un árbol para ver a Jesús, lo recibió en su casa y decidió dar a los pobres y devolver lo cobrado de más.
@@ -477,9 +477,9 @@ Respuesta: Para poder ver a Jesús
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19062) · [Clase siguiente →](#cl-19064)
+[← Clase anterior](#cl-19446) · [Clase siguiente →](#cl-19448)
 
-### Clase 3 de 6: Palabras para entender: social, dialogante, que ama y que crea {#cl-19064}
+### Clase 3 de 6: Palabras para entender: social, dialogante, que ama y que crea {#cl-19448}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «lo que somos y lo que ayuda a construir un lugar mejor» mediante la etapa de comprensión y vocabulario: el relato de Génesis cuenta que la persona puso nombre a los animales; en esta tradición las capacidades de nombrar, conversar, amar y crear se entienden como parte de lo humano.
@@ -689,9 +689,9 @@ Respuesta: Pensaron y crearon un nombre para reconocerla
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19063) · [Clase siguiente →](#cl-19065)
+[← Clase anterior](#cl-19447) · [Clase siguiente →](#cl-19449)
 
-### Clase 4 de 6: Lo que ayuda y lo que dificulta convivir {#cl-19065}
+### Clase 4 de 6: Lo que ayuda y lo que dificulta convivir {#cl-19449}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «lo que somos y lo que ayuda a construir un lugar mejor» mediante la etapa de ejemplo aplicado a la vida: las palabras amables, la bondad y el perdón ayudan a convivir; las palabras que hieren y las burlas lo dificultan.
@@ -903,9 +903,9 @@ Respuesta: «Se está despegando, ¿lo arreglamos juntos?»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19064) · [Clase siguiente →](#cl-19066)
+[← Clase anterior](#cl-19448) · [Clase siguiente →](#cl-19450)
 
-### Clase 5 de 6: Escuchar y responder: con Dios y con los demás {#cl-19066}
+### Clase 5 de 6: Escuchar y responder: con Dios y con los demás {#cl-19450}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «lo que somos y lo que ayuda a construir un lugar mejor» mediante la etapa de diálogo y reflexión: el relato cuenta que el niño Samuel oyó que lo llamaban, creyó que era Elí y aprendió a responder que escuchaba; esta tradición une el escuchar con la relación con Dios y con los demás.
@@ -1123,9 +1123,9 @@ Respuesta: Tres veces
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19065) · [Clase siguiente →](#cl-19067)
+[← Clase anterior](#cl-19449) · [Clase siguiente →](#cl-19451)
 
-### Clase 6 de 6: Repasamos cómo construir un lugar mejor {#cl-19067}
+### Clase 6 de 6: Repasamos cómo construir un lugar mejor {#cl-19451}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «lo que somos y lo que ayuda a construir un lugar mejor» mediante la etapa de cierre y autoevaluación: repasar los rasgos de las personas, el cambio de Zaqueo y las acciones que cuidan la convivencia.
@@ -1347,7 +1347,7 @@ Respuesta: A Zaqueo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19066) · [Primera clase del OA siguiente →](rel-cat-2b-oar-04.md#cl-19074)
+[← Clase anterior](#cl-19450) · [Primera clase del OA siguiente →](rel-cat-2b-oar-04.md#cl-19458)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

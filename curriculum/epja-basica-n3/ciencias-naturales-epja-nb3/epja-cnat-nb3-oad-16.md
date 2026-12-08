@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20042) · [Clase 2](#cl-20043) · [Clase 3](#cl-20044) · [Clase 4](#cl-20045) · [Clase 5](#cl-20046) · [Clase 6](#cl-20047)
+**Clases de este OA:** [Clase 1](#cl-20426) · [Clase 2](#cl-20427) · [Clase 3](#cl-20428) · [Clase 4](#cl-20429) · [Clase 5](#cl-20430) · [Clase 6](#cl-20431)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica {#cl-20042}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica {#cl-20426}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y desarrollar investigaciones documentales sobre la actividad sísmica» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica.
@@ -247,9 +247,9 @@ Respuesta: No se puede comprobar su origen: es un rumor
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-cnat-nb3-oad-15.md#cl-20041) · [Clase siguiente →](#cl-20043)
+[← Última clase del OA anterior](epja-cnat-nb3-oad-15.md#cl-20425) · [Clase siguiente →](#cl-20427)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica {#cl-20043}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica {#cl-20427}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y desarrollar investigaciones documentales sobre la actividad sísmica» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica.
@@ -453,9 +453,9 @@ Respuesta: En la superficie, en ese pueblo
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20042) · [Clase siguiente →](#cl-20044)
+[← Clase anterior](#cl-20426) · [Clase siguiente →](#cl-20428)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica {#cl-20044}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica {#cl-20428}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y desarrollar investigaciones documentales sobre la actividad sísmica» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica.
@@ -658,9 +658,9 @@ Respuesta: 1960, Valdivia, 9,5; fuente consultada y fecha de consulta
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20043) · [Clase siguiente →](#cl-20045)
+[← Clase anterior](#cl-20427) · [Clase siguiente →](#cl-20429)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica {#cl-20045}
+### Clase 4 de 6: Practicar juntos con apoyo: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica {#cl-20429}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y desarrollar investigaciones documentales sobre la actividad sísmica» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica.
@@ -863,9 +863,9 @@ Respuesta: El servicio geológico informa alerta amarilla por aumento de sismos 
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20044) · [Clase siguiente →](#cl-20046)
+[← Clase anterior](#cl-20428) · [Clase siguiente →](#cl-20430)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica {#cl-20046}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica {#cl-20430}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y desarrollar investigaciones documentales sobre la actividad sísmica» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica.
@@ -1068,9 +1068,9 @@ Respuesta: Si el sismo te dificulta estar de pie, evacúa de inmediato a la zona
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20045) · [Clase siguiente →](#cl-20047)
+[← Clase anterior](#cl-20429) · [Clase siguiente →](#cl-20431)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica {#cl-20047}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica {#cl-20431}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y desarrollar investigaciones documentales sobre la actividad sísmica» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Planificar y desarrollar investigaciones documentales sobre la actividad sísmica.
@@ -1273,7 +1273,7 @@ Respuesta: Se elimina y se explica el origen del magma con una fuente
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20046)
+[← Clase anterior](#cl-20430)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

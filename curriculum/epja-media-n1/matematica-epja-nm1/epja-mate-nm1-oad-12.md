@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18569) · [Clase 2](#cl-18570) · [Clase 3](#cl-18571) · [Clase 4](#cl-18572) · [Clase 5](#cl-18573) · [Clase 6](#cl-18574)
+**Clases de este OA:** [Clase 1](#cl-18617) · [Clase 2](#cl-18618) · [Clase 3](#cl-18619) · [Clase 4](#cl-18620) · [Clase 5](#cl-18621) · [Clase 6](#cl-18622)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades {#cl-18569}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades {#cl-18617}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «realizar demostraciones simples sobre el teorema de thales y otras propiedades» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades.
@@ -248,9 +248,9 @@ Respuesta: 15
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nm1-oad-11.md#cl-18568) · [Clase siguiente →](#cl-18570)
+[← Última clase del OA anterior](epja-mate-nm1-oad-11.md#cl-18616) · [Clase siguiente →](#cl-18618)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades {#cl-18570}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades {#cl-18618}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «realizar demostraciones simples sobre el teorema de thales y otras propiedades» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades.
@@ -455,9 +455,9 @@ Respuesta: Que las rectas sean paralelas
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18569) · [Clase siguiente →](#cl-18571)
+[← Clase anterior](#cl-18617) · [Clase siguiente →](#cl-18619)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades {#cl-18571}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades {#cl-18619}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «realizar demostraciones simples sobre el teorema de thales y otras propiedades» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades.
@@ -661,9 +661,9 @@ Respuesta: PQ = 9
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18570) · [Clase siguiente →](#cl-18572)
+[← Clase anterior](#cl-18618) · [Clase siguiente →](#cl-18620)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades {#cl-18572}
+### Clase 4 de 6: Practicar juntos con apoyo: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades {#cl-18620}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «realizar demostraciones simples sobre el teorema de thales y otras propiedades» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades.
@@ -867,9 +867,9 @@ Respuesta: SQ = 9
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18571) · [Clase siguiente →](#cl-18573)
+[← Clase anterior](#cl-18619) · [Clase siguiente →](#cl-18621)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades {#cl-18573}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades {#cl-18621}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «realizar demostraciones simples sobre el teorema de thales y otras propiedades» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades.
@@ -1073,9 +1073,9 @@ Respuesta: No
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18572) · [Clase siguiente →](#cl-18574)
+[← Clase anterior](#cl-18620) · [Clase siguiente →](#cl-18622)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades {#cl-18574}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades {#cl-18622}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «realizar demostraciones simples sobre el teorema de thales y otras propiedades» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Realizar demostraciones simples sobre el teorema de Thales y otras propiedades.
@@ -1279,7 +1279,7 @@ Respuesta: Está mal: debe ser 8
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18573) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-13.md#cl-18575)
+[← Clase anterior](#cl-18621) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-13.md#cl-18623)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

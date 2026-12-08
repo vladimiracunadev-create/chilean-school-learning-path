@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19778) · [Clase 2](#cl-19779) · [Clase 3](#cl-19780) · [Clase 4](#cl-19781) · [Clase 5](#cl-19782) · [Clase 6](#cl-19783)
+**Clases de este OA:** [Clase 1](#cl-20162) · [Clase 2](#cl-20163) · [Clase 3](#cl-20164) · [Clase 4](#cl-20165) · [Clase 5](#cl-20166) · [Clase 6](#cl-20167)
 
-### Clase 1 de 6: Amistad y conocimiento mutuo {#cl-19778}
+### Clase 1 de 6: Amistad y conocimiento mutuo {#cl-20162}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Amistad y conocimiento mutuo» (unidad 4, objetivo 1): según la fe bahá'í, antes de unirse en pareja conviene conocerse bien: valores, carácter, formas de vida y creencias, de modo que la elección sea libre e informada.
@@ -255,9 +255,9 @@ Respuesta: No: hay presión, y conocerse no es presionar.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-bah-3m-oar-03.md#cl-19777) · [Clase siguiente →](#cl-19779)
+[← Última clase del OA anterior](rel-bah-3m-oar-03.md#cl-20161) · [Clase siguiente →](#cl-20163)
 
-### Clase 2 de 6: Unidos en el amor a Dios {#cl-19779}
+### Clase 2 de 6: Unidos en el amor a Dios {#cl-20163}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Unidos en el amor a Dios» (unidad 4, objetivo 1): según el programa bahá'í, una pareja sólida comparte una base espiritual; la fe bahá'í lo ve como amor a Dios, mientras que otras personas pueden basarse en otros valores compartidos.
@@ -461,9 +461,9 @@ Respuesta: Es el tercer paso: revisar que ambos lo vivan.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19778) · [Clase siguiente →](#cl-19780)
+[← Clase anterior](#cl-20162) · [Clase siguiente →](#cl-20164)
 
-### Clase 3 de 6: La castidad como autodisciplina {#cl-19780}
+### Clase 3 de 6: La castidad como autodisciplina {#cl-20164}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La castidad como autodisciplina» (unidad 4, objetivo 2): la fe bahá'í entiende la castidad como autodisciplina y autoconocimiento; rige para hombres y mujeres por igual y se vive dentro del matrimonio.
@@ -667,9 +667,9 @@ Respuesta: Ilustra la autodisciplina: guía su conducta según una meta.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19779) · [Clase siguiente →](#cl-19781)
+[← Clase anterior](#cl-20163) · [Clase siguiente →](#cl-20165)
 
-### Clase 4 de 6: Castidad y salud: prevención {#cl-19781}
+### Clase 4 de 6: Castidad y salud: prevención {#cl-20165}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Castidad y salud: prevención» (unidad 4, objetivo 2): el programa bahá'í indica que la castidad evita enfermedades de transmisión sexual y embarazos no deseados; la salud pública agrega otras medidas de prevención e información confiable.
@@ -873,9 +873,9 @@ Respuesta: No: se apoya en un rumor y debe contrastarse con una fuente de salud 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19780) · [Clase siguiente →](#cl-19782)
+[← Clase anterior](#cl-20164) · [Clase siguiente →](#cl-20166)
 
-### Clase 5 de 6: Lealtad y fidelidad {#cl-19782}
+### Clase 5 de 6: Lealtad y fidelidad {#cl-20166}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Lealtad y fidelidad» (unidad 4, objetivo 3): según la fe bahá'í, la lealtad y la fidelidad son la base de la unión matrimonial porque sostienen la confianza.
@@ -1079,9 +1079,9 @@ Respuesta: No: es control, y la lealtad no incluye control ni presión.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19781) · [Clase siguiente →](#cl-19783)
+[← Clase anterior](#cl-20165) · [Clase siguiente →](#cl-20167)
 
-### Clase 6 de 6: La aceptación de los padres {#cl-19783}
+### Clase 6 de 6: La aceptación de los padres {#cl-20167}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La aceptación de los padres» (unidad 4, objetivo 3): la fe bahá'í pide el consentimiento de los padres vivos de ambas personas para casarse; es una ley bahá'í y no una exigencia del matrimonio civil en Chile.
@@ -1285,7 +1285,7 @@ Respuesta: La fe bahá'í lo pide como ley religiosa, y el matrimonio civil en C
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19782)
+[← Clase anterior](#cl-20166)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

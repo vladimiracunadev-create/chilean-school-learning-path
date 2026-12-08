@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19871) · [Clase 2](#cl-19872) · [Clase 3](#cl-19873) · [Clase 4](#cl-19874) · [Clase 5](#cl-19875) · [Clase 6](#cl-19876) · [Clase 7](#cl-19877)
+**Clases de este OA:** [Clase 1](#cl-20255) · [Clase 2](#cl-20256) · [Clase 3](#cl-20257) · [Clase 4](#cl-20258) · [Clase 5](#cl-20259) · [Clase 6](#cl-20260) · [Clase 7](#cl-20261)
 
-### Clase 1 de 7: Hombre y mujer, dos alas {#cl-19871}
+### Clase 1 de 7: Hombre y mujer, dos alas {#cl-20255}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Hombre y mujer, dos alas» (unidad 4, objetivo 1): según la fe bahá'í, hombres y mujeres son como las dos alas de un ave: la humanidad vuela solo si ambos se desarrollan por igual.
@@ -252,9 +252,9 @@ Respuesta: La igualdad es de derechos y de oportunidades, y no vuelve idénticas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-bah-4m-oar-03.md#cl-19870) · [Clase siguiente →](#cl-19872)
+[← Última clase del OA anterior](rel-bah-4m-oar-03.md#cl-20254) · [Clase siguiente →](#cl-20256)
 
-### Clase 2 de 7: Perfecciones humanas para ambos sexos {#cl-19872}
+### Clase 2 de 7: Perfecciones humanas para ambos sexos {#cl-20256}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Perfecciones humanas para ambos sexos» (unidad 4, objetivo 1): el programa bahá'í afirma que la inteligencia, la capacidad de amar, la compasión y la justicia son alcanzables por hombres y mujeres por igual.
@@ -458,9 +458,9 @@ Respuesta: «La inteligencia es alcanzable por hombres y mujeres por igual; cual
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19871) · [Clase siguiente →](#cl-19873)
+[← Clase anterior](#cl-20255) · [Clase siguiente →](#cl-20257)
 
-### Clase 3 de 7: La base espiritual del matrimonio {#cl-19873}
+### Clase 3 de 7: La base espiritual del matrimonio {#cl-20257}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La base espiritual del matrimonio» (unidad 4, objetivo 2): según la fe bahá'í, el matrimonio es una unión espiritual y comunitaria además de legal; se funda en el amor, el respeto y la consulta.
@@ -664,9 +664,9 @@ Respuesta: No: la consulta escucha las dos opiniones antes de decidir.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19872) · [Clase siguiente →](#cl-19874)
+[← Clase anterior](#cl-20256) · [Clase siguiente →](#cl-20258)
 
-### Clase 4 de 7: Lealtad, fidelidad y desprendimiento {#cl-19874}
+### Clase 4 de 7: Lealtad, fidelidad y desprendimiento {#cl-20258}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Lealtad, fidelidad y desprendimiento» (unidad 4, objetivo 2): el programa bahá'í destaca la lealtad, la fidelidad y el desprendimiento, entendido como no aferrarse al propio interés, como pilares de la pareja.
@@ -870,9 +870,9 @@ Respuesta: No: es miedo y maltrato, y conviene contarlo a un adulto de confianza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19873) · [Clase siguiente →](#cl-19875)
+[← Clase anterior](#cl-20257) · [Clase siguiente →](#cl-20259)
 
-### Clase 5 de 7: Afrontar las pruebas del matrimonio {#cl-19875}
+### Clase 5 de 7: Afrontar las pruebas del matrimonio {#cl-20259}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Afrontar las pruebas del matrimonio» (unidad 4, objetivo 2): según la fe bahá'í, las pruebas del matrimonio se enfrentan con consulta y pueden orientarse con la Asamblea Espiritual Local; ante violencia o riesgo se pide ayuda de inmediato.
@@ -1076,9 +1076,9 @@ Respuesta: No: es violencia, y se pide ayuda de inmediato a un adulto de confian
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19874) · [Clase siguiente →](#cl-19876)
+[← Clase anterior](#cl-20258) · [Clase siguiente →](#cl-20260)
 
-### Clase 6 de 7: La unidad familiar y la unidad humana {#cl-19876}
+### Clase 6 de 7: La unidad familiar y la unidad humana {#cl-20260}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La unidad familiar y la unidad humana» (unidad 4, objetivo 2): según la fe bahá'í, la familia unida es la base de la unidad del género humano.
@@ -1282,9 +1282,9 @@ Respuesta: Que, según la fe bahá'í, la familia unida es la base de la unidad 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19875) · [Clase siguiente →](#cl-19877)
+[← Clase anterior](#cl-20259) · [Clase siguiente →](#cl-20261)
 
-### Clase 7 de 7: Unidad en todos los mundos de Dios {#cl-19877}
+### Clase 7 de 7: Unidad en todos los mundos de Dios {#cl-20261}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Unidad en todos los mundos de Dios» (unidad 4, objetivo 2): la fe bahá'í enseña que el lazo entre dos personas unidas por amor espiritual continúa más allá de esta vida, según su creencia.
@@ -1488,7 +1488,7 @@ Respuesta: Falta la atribución y sobra el juicio: debe decir «según la fe bah
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19876) · [Primera clase del OA siguiente →](rel-bah-4m-oar-05.md#cl-19878)
+[← Clase anterior](#cl-20260) · [Primera clase del OA siguiente →](rel-bah-4m-oar-05.md#cl-20262)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

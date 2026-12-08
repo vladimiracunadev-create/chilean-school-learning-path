@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20388) · [Clase 2](#cl-20389) · [Clase 3](#cl-20390) · [Clase 4](#cl-20391) · [Clase 5](#cl-20392) · [Clase 6](#cl-20393) · [Clase 7](#cl-20394) · [Clase 8](#cl-20395)
+**Clases de este OA:** [Clase 1](#cl-20772) · [Clase 2](#cl-20773) · [Clase 3](#cl-20774) · [Clase 4](#cl-20775) · [Clase 5](#cl-20776) · [Clase 6](#cl-20777) · [Clase 7](#cl-20778) · [Clase 8](#cl-20779)
 
-### Clase 1 de 8: Encuentro en un campamento {#cl-20388}
+### Clase 1 de 8: Encuentro en un campamento {#cl-20772}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar nombre, edad, nacionalidad y ciudad de dos personajes. Pertenece al módulo «Presentarse y pedir datos» de la unidad «Moi et les autres», donde se aprende a presentarse y pedir a otra persona que se presente, con nombre, edad, nacionalidad, ciudad y ocupación.
@@ -299,9 +299,9 @@ Respuesta: Porque suena la n: es femenino.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-7b-oam-01.md#cl-20387) · [Clase siguiente →](#cl-20389)
+[← Última clase del OA anterior](idi-fra-7b-oam-01.md#cl-20771) · [Clase siguiente →](#cl-20773)
 
-### Clase 2 de 8: Una ficha de inscripción {#cl-20389}
+### Clase 2 de 8: Una ficha de inscripción {#cl-20773}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer una ficha completa y responder preguntas sobre sus datos. Pertenece al módulo «Presentarse y pedir datos» de la unidad «Moi et les autres», donde se aprende a presentarse y pedir a otra persona que se presente, con nombre, edad, nacionalidad, ciudad y ocupación.
@@ -554,9 +554,9 @@ Respuesta: El adjetivo del mensaje está en femenino.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20388) · [Clase siguiente →](#cl-20390)
+[← Clase anterior](#cl-20772) · [Clase siguiente →](#cl-20774)
 
-### Clase 3 de 8: Entrevista a un personaje {#cl-20390}
+### Clase 3 de 8: Entrevista a un personaje {#cl-20774}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y responder los datos personales de un personaje inventado. Pertenece al módulo «Presentarse y pedir datos» de la unidad «Moi et les autres», donde se aprende a presentarse y pedir a otra persona que se presente, con nombre, edad, nacionalidad, ciudad y ocupación.
@@ -805,9 +805,9 @@ Respuesta: J’ai treize ans.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20389) · [Clase siguiente →](#cl-20391)
+[← Clase anterior](#cl-20773) · [Clase siguiente →](#cl-20775)
 
-### Clase 4 de 8: Lleno un formulario {#cl-20391}
+### Clase 4 de 8: Lleno un formulario {#cl-20775}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar un formulario con los datos de un personaje, en francés. Pertenece al módulo «Presentarse y pedir datos» de la unidad «Moi et les autres», donde se aprende a presentarse y pedir a otra persona que se presente, con nombre, edad, nacionalidad, ciudad y ocupación.
@@ -1060,9 +1060,9 @@ Respuesta: Activité préférée : le football.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20390) · [Clase siguiente →](#cl-20392)
+[← Clase anterior](#cl-20774) · [Clase siguiente →](#cl-20776)
 
-### Clase 5 de 8: Quién vive dónde {#cl-20392}
+### Clase 5 de 8: Quién vive dónde {#cl-20776}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: asociar personajes con ciudades y países al escuchar presentaciones seguidas. Pertenece al módulo «Presentarse y pedir datos» de la unidad «Moi et les autres», donde se aprende a presentarse y pedir a otra persona que se presente, con nombre, edad, nacionalidad, ciudad y ocupación.
@@ -1303,9 +1303,9 @@ Respuesta: Léna.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20391) · [Clase siguiente →](#cl-20393)
+[← Clase anterior](#cl-20775) · [Clase siguiente →](#cl-20777)
 
-### Clase 6 de 8: Perfiles de una revista escolar {#cl-20393}
+### Clase 6 de 8: Perfiles de una revista escolar {#cl-20777}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comparar perfiles cortos y decidir qué tienen en común con aussi y non plus. Pertenece al módulo «Presentarse y pedir datos» de la unidad «Moi et les autres», donde se aprende a presentarse y pedir a otra persona que se presente, con nombre, edad, nacionalidad, ciudad y ocupación.
@@ -1556,9 +1556,9 @@ Respuesta: Je n’ai pas de chien.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20392) · [Clase siguiente →](#cl-20394)
+[← Clase anterior](#cl-20776) · [Clase siguiente →](#cl-20778)
 
-### Clase 7 de 8: Presentación en un minuto {#cl-20394}
+### Clase 7 de 8: Presentación en un minuto {#cl-20778}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: hacer una autopresentación continua de un personaje con au y en. Pertenece al módulo «Presentarse y pedir datos» de la unidad «Moi et les autres», donde se aprende a presentarse y pedir a otra persona que se presente, con nombre, edad, nacionalidad, ciudad y ocupación.
@@ -1801,9 +1801,9 @@ Respuesta: J’aime la musique et j’ai une guitare.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20393) · [Clase siguiente →](#cl-20395)
+[← Clase anterior](#cl-20777) · [Clase siguiente →](#cl-20779)
 
-### Clase 8 de 8: Mensaje a un corresponsal {#cl-20395}
+### Clase 8 de 8: Mensaje a un corresponsal {#cl-20779}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar un primer mensaje de presentación con un modelo. Pertenece al módulo «Presentarse y pedir datos» de la unidad «Moi et les autres», donde se aprende a presentarse y pedir a otra persona que se presente, con nombre, edad, nacionalidad, ciudad y ocupación.
@@ -2058,7 +2058,7 @@ Respuesta: Je suis chilien.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20394) · [Primera clase del OA siguiente →](idi-fra-7b-oam-03.md#cl-20396)
+[← Clase anterior](#cl-20778) · [Primera clase del OA siguiente →](idi-fra-7b-oam-03.md#cl-20780)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

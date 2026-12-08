@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18278) · [Clase 2](#cl-18279) · [Clase 3](#cl-18280)
+**Clases de este OA:** [Clase 1](#cl-18326) · [Clase 2](#cl-18327) · [Clase 3](#cl-18328)
 
-### Clase 1 de 3: Reconocer la idea y su vocabulario: Elaborar visiones personales y preguntas sobre el sentido de la vida {#cl-18278}
+### Clase 1 de 3: Reconocer la idea y su vocabulario: Elaborar visiones personales y preguntas sobre el sentido de la vida {#cl-18326}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar visiones personales y preguntas sobre el sentido de la vida» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Elaborar visiones personales y preguntas sobre el sentido de la vida.
@@ -249,9 +249,9 @@ Respuesta: Que todas las personas quieren ser ricas
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-filo-nm1y2-oad-05.md#cl-18277) · [Clase siguiente →](#cl-18279)
+[← Última clase del OA anterior](epja-filo-nm1y2-oad-05.md#cl-18325) · [Clase siguiente →](#cl-18327)
 
-### Clase 2 de 3: Practicar juntos con apoyo: Elaborar visiones personales y preguntas sobre el sentido de la vida {#cl-18279}
+### Clase 2 de 3: Practicar juntos con apoyo: Elaborar visiones personales y preguntas sobre el sentido de la vida {#cl-18327}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar visiones personales y preguntas sobre el sentido de la vida» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Elaborar visiones personales y preguntas sobre el sentido de la vida.
@@ -456,9 +456,9 @@ Respuesta: Cada persona es responsable de su sentido
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18278) · [Clase siguiente →](#cl-18280)
+[← Clase anterior](#cl-18326) · [Clase siguiente →](#cl-18328)
 
-### Clase 3 de 3: Aplicar a una situación de trabajo, hogar o comunidad: Elaborar visiones personales y preguntas sobre el sentido de la vida {#cl-18280}
+### Clase 3 de 3: Aplicar a una situación de trabajo, hogar o comunidad: Elaborar visiones personales y preguntas sobre el sentido de la vida {#cl-18328}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar visiones personales y preguntas sobre el sentido de la vida» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Elaborar visiones personales y preguntas sobre el sentido de la vida.
@@ -663,7 +663,7 @@ Respuesta: Concede un punto y mantiene su posición
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18279) · [Primera clase del OA siguiente →](epja-filo-nm1y2-oad-07.md#cl-18281)
+[← Clase anterior](#cl-18327) · [Primera clase del OA siguiente →](epja-filo-nm1y2-oad-07.md#cl-18329)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

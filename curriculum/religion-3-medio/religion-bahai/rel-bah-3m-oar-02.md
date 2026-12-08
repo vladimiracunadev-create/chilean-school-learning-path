@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19760) · [Clase 2](#cl-19761) · [Clase 3](#cl-19762) · [Clase 4](#cl-19763) · [Clase 5](#cl-19764) · [Clase 6](#cl-19765) · [Clase 7](#cl-19766)
+**Clases de este OA:** [Clase 1](#cl-20144) · [Clase 2](#cl-20145) · [Clase 3](#cl-20146) · [Clase 4](#cl-20147) · [Clase 5](#cl-20148) · [Clase 6](#cl-20149) · [Clase 7](#cl-20150)
 
-### Clase 1 de 7: El Convenio de Dios con la humanidad {#cl-19760}
+### Clase 1 de 7: El Convenio de Dios con la humanidad {#cl-20144}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El Convenio de Dios con la humanidad» (unidad 2, objetivo 1): según la fe bahá'í, el Convenio es una promesa espiritual de Dios a la humanidad y de las personas hacia Dios, que ordena cómo mantener la unidad de la comunidad.
@@ -251,9 +251,9 @@ Respuesta: Estar escrito y firmado es del contrato legal, y buscar la unidad de 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-bah-3m-oar-01.md#cl-19759) · [Clase siguiente →](#cl-19761)
+[← Última clase del OA anterior](rel-bah-3m-oar-01.md#cl-20143) · [Clase siguiente →](#cl-20145)
 
-### Clase 2 de 7: Obediencia al Convenio {#cl-19761}
+### Clase 2 de 7: Obediencia al Convenio {#cl-20145}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Obediencia al Convenio» (unidad 2, objetivo 1): la fe bahá'í enseña que obedecer el Convenio significa seguir la guía designada para mantener unida a la comunidad, sin que eso implique aceptar nada que dañe a otros.
@@ -457,9 +457,9 @@ Respuesta: No: la obediencia no incluye aceptar un daño, y Paz debe avisar a un
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19760) · [Clase siguiente →](#cl-19762)
+[← Clase anterior](#cl-20144) · [Clase siguiente →](#cl-20146)
 
-### Clase 3 de 7: La Voluntad y Testamento de Bahá'u'lláh y 'Abdu'l-Bahá {#cl-19762}
+### Clase 3 de 7: La Voluntad y Testamento de Bahá'u'lláh y 'Abdu'l-Bahá {#cl-20146}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La Voluntad y Testamento de Bahá'u'lláh y 'Abdu'l-Bahá» (unidad 2, objetivo 1): según la fe bahá'í, Bahá'u'lláh designó a su hijo 'Abdu'l-Bahá como sucesor e intérprete, y 'Abdu'l-Bahá nombró en su testamento a Shoghi Effendi como Guardián.
@@ -663,9 +663,9 @@ Respuesta: Se parece a la voluntad y testamento de Bahá'u'lláh, que designó a
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19761) · [Clase siguiente →](#cl-19763)
+[← Clase anterior](#cl-20145) · [Clase siguiente →](#cl-20147)
 
-### Clase 4 de 7: El Convenio y la nueva civilización {#cl-19763}
+### Clase 4 de 7: El Convenio y la nueva civilización {#cl-20147}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El Convenio y la nueva civilización» (unidad 2, objetivo 1): el programa bahá'í sostiene que mantener el Convenio mantiene unida a la comunidad y apoya el surgimiento de una nueva civilización mundial.
@@ -869,9 +869,9 @@ Respuesta: Muestra que un acuerdo mantenido ayuda al trabajo de un grupo, pero n
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19762) · [Clase siguiente →](#cl-19764)
+[← Clase anterior](#cl-20146) · [Clase siguiente →](#cl-20148)
 
-### Clase 5 de 7: El Orden Administrativo bahá'í {#cl-19764}
+### Clase 5 de 7: El Orden Administrativo bahá'í {#cl-20148}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El Orden Administrativo bahá'í» (unidad 2, objetivo 2): la fe bahá'í tiene un orden administrativo sin clero: se rige por instituciones elegidas, que consultan y deciden en conjunto.
@@ -1075,9 +1075,9 @@ Respuesta: Comparte que sus integrantes son elegidos, que consultan y que decide
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19763) · [Clase siguiente →](#cl-19765)
+[← Clase anterior](#cl-20147) · [Clase siguiente →](#cl-20149)
 
-### Clase 6 de 7: Casa Universal de Justicia y Asambleas Espirituales {#cl-19765}
+### Clase 6 de 7: Casa Universal de Justicia y Asambleas Espirituales {#cl-20149}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Casa Universal de Justicia y Asambleas Espirituales» (unidad 2, objetivo 2): según la fe bahá'í, la Casa Universal de Justicia es la institución suprema, con sede en Haifa; las Asambleas Espirituales Nacionales y Locales actúan en cada país y comunidad.
@@ -1281,9 +1281,9 @@ Respuesta: Falla porque suprema significa que está en el nivel más alto de la 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19764) · [Clase siguiente →](#cl-19766)
+[← Clase anterior](#cl-20148) · [Clase siguiente →](#cl-20150)
 
-### Clase 7 de 7: Propósito y funcionamiento de las instituciones {#cl-19766}
+### Clase 7 de 7: Propósito y funcionamiento de las instituciones {#cl-20150}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Propósito y funcionamiento de las instituciones» (unidad 2, objetivo 2): el programa bahá'í explica que las instituciones sirven para consultar, organizar la educación y ayudar a las personas; se eligen sin campañas ni candidaturas.
@@ -1487,7 +1487,7 @@ Respuesta: No: pegar carteles pidiendo votos es una campaña, y el programa desc
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19765) · [Primera clase del OA siguiente →](rel-bah-3m-oar-03.md#cl-19767)
+[← Clase anterior](#cl-20149) · [Primera clase del OA siguiente →](rel-bah-3m-oar-03.md#cl-20151)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

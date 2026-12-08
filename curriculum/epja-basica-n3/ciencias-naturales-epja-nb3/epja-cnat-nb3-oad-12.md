@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20018) · [Clase 2](#cl-20019) · [Clase 3](#cl-20020) · [Clase 4](#cl-20021) · [Clase 5](#cl-20022) · [Clase 6](#cl-20023)
+**Clases de este OA:** [Clase 1](#cl-20402) · [Clase 2](#cl-20403) · [Clase 3](#cl-20404) · [Clase 4](#cl-20405) · [Clase 5](#cl-20406) · [Clase 6](#cl-20407)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar los resultados de una investigación científica para determinar relaciones entre {#cl-20018}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar los resultados de una investigación científica para determinar relaciones entre {#cl-20402}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los resultados de una investigación científica para determinar relaciones entre» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Analizar los resultados de una investigación científica para determinar relaciones entre.
@@ -248,9 +248,9 @@ Respuesta: Sí, es de contacto
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-cnat-nb3-oad-11.md#cl-20017) · [Clase siguiente →](#cl-20019)
+[← Última clase del OA anterior](epja-cnat-nb3-oad-11.md#cl-20401) · [Clase siguiente →](#cl-20403)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar los resultados de una investigación científica para determinar relaciones entre {#cl-20019}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar los resultados de una investigación científica para determinar relaciones entre {#cl-20403}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los resultados de una investigación científica para determinar relaciones entre» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Analizar los resultados de una investigación científica para determinar relaciones entre.
@@ -454,9 +454,9 @@ Respuesta: Se repelen
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20018) · [Clase siguiente →](#cl-20020)
+[← Clase anterior](#cl-20402) · [Clase siguiente →](#cl-20404)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar los resultados de una investigación científica para determinar relaciones entre {#cl-20020}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar los resultados de una investigación científica para determinar relaciones entre {#cl-20404}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los resultados de una investigación científica para determinar relaciones entre» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Analizar los resultados de una investigación científica para determinar relaciones entre.
@@ -660,9 +660,9 @@ Respuesta: 0,40 A
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20019) · [Clase siguiente →](#cl-20021)
+[← Clase anterior](#cl-20403) · [Clase siguiente →](#cl-20405)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Analizar los resultados de una investigación científica para determinar relaciones entre {#cl-20021}
+### Clase 4 de 6: Practicar juntos con apoyo: Analizar los resultados de una investigación científica para determinar relaciones entre {#cl-20405}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los resultados de una investigación científica para determinar relaciones entre» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Analizar los resultados de una investigación científica para determinar relaciones entre.
@@ -866,9 +866,9 @@ Respuesta: Cuando la resistencia aumenta, la corriente disminuye y el voltaje se
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20020) · [Clase siguiente →](#cl-20022)
+[← Clase anterior](#cl-20404) · [Clase siguiente →](#cl-20406)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar los resultados de una investigación científica para determinar relaciones entre {#cl-20022}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar los resultados de una investigación científica para determinar relaciones entre {#cl-20406}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los resultados de una investigación científica para determinar relaciones entre» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Analizar los resultados de una investigación científica para determinar relaciones entre.
@@ -1072,9 +1072,9 @@ Respuesta: 400 pesos
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20021) · [Clase siguiente →](#cl-20023)
+[← Clase anterior](#cl-20405) · [Clase siguiente →](#cl-20407)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar los resultados de una investigación científica para determinar relaciones entre {#cl-20023}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar los resultados de una investigación científica para determinar relaciones entre {#cl-20407}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los resultados de una investigación científica para determinar relaciones entre» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Analizar los resultados de una investigación científica para determinar relaciones entre.
@@ -1278,7 +1278,7 @@ Respuesta: 20 ohms
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20022) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-13.md#cl-20024)
+[← Clase anterior](#cl-20406) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-13.md#cl-20408)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

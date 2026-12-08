@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18383) · [Clase 2](#cl-18384) · [Clase 3](#cl-18385) · [Clase 4](#cl-18386) · [Clase 5](#cl-18387) · [Clase 6](#cl-18388)
+**Clases de este OA:** [Clase 1](#cl-18431) · [Clase 2](#cl-18432) · [Clase 3](#cl-18433) · [Clase 4](#cl-18434) · [Clase 5](#cl-18435) · [Clase 6](#cl-18436)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar elementos de continuidad y cambio entre conflictos internos en Chile {#cl-18383}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar elementos de continuidad y cambio entre conflictos internos en Chile {#cl-18431}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio entre conflictos internos en chile» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Analizar elementos de continuidad y cambio entre conflictos internos en Chile.
@@ -249,9 +249,9 @@ Respuesta: Mezcla lo que se ve con un juicio que la fuente no respalda
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-hgcs-nm1-oad-12.md#cl-18382) · [Clase siguiente →](#cl-18384)
+[← Última clase del OA anterior](epja-hgcs-nm1-oad-12.md#cl-18430) · [Clase siguiente →](#cl-18432)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar elementos de continuidad y cambio entre conflictos internos en Chile {#cl-18384}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar elementos de continuidad y cambio entre conflictos internos en Chile {#cl-18432}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio entre conflictos internos en chile» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Analizar elementos de continuidad y cambio entre conflictos internos en Chile.
@@ -456,9 +456,9 @@ Respuesta: Sí: abrió el camino de la dictadura a un gobierno elegido
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18383) · [Clase siguiente →](#cl-18385)
+[← Clase anterior](#cl-18431) · [Clase siguiente →](#cl-18433)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar elementos de continuidad y cambio entre conflictos internos en Chile {#cl-18385}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar elementos de continuidad y cambio entre conflictos internos en Chile {#cl-18433}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio entre conflictos internos en chile» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Analizar elementos de continuidad y cambio entre conflictos internos en Chile.
@@ -663,9 +663,9 @@ Respuesta: Dimensión social: la organización vecinal
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18384) · [Clase siguiente →](#cl-18386)
+[← Clase anterior](#cl-18432) · [Clase siguiente →](#cl-18434)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Analizar elementos de continuidad y cambio entre conflictos internos en Chile {#cl-18386}
+### Clase 4 de 6: Practicar juntos con apoyo: Analizar elementos de continuidad y cambio entre conflictos internos en Chile {#cl-18434}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio entre conflictos internos en chile» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Analizar elementos de continuidad y cambio entre conflictos internos en Chile.
@@ -870,9 +870,9 @@ Respuesta: Continuidad: la organización comunitaria se mantuvo, pese a las limi
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18385) · [Clase siguiente →](#cl-18387)
+[← Clase anterior](#cl-18433) · [Clase siguiente →](#cl-18435)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar elementos de continuidad y cambio entre conflictos internos en Chile {#cl-18387}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar elementos de continuidad y cambio entre conflictos internos en Chile {#cl-18435}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio entre conflictos internos en chile» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Analizar elementos de continuidad y cambio entre conflictos internos en Chile.
@@ -1077,9 +1077,9 @@ Respuesta: Cambió el contexto político y la causa de la crisis
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18386) · [Clase siguiente →](#cl-18388)
+[← Clase anterior](#cl-18434) · [Clase siguiente →](#cl-18436)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar elementos de continuidad y cambio entre conflictos internos en Chile {#cl-18388}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar elementos de continuidad y cambio entre conflictos internos en Chile {#cl-18436}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio entre conflictos internos en chile» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Analizar elementos de continuidad y cambio entre conflictos internos en Chile.
@@ -1284,7 +1284,7 @@ Respuesta: El Informe Rettig es más antiguo
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18387) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-14.md#cl-18389)
+[← Clase anterior](#cl-18435) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-14.md#cl-18437)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

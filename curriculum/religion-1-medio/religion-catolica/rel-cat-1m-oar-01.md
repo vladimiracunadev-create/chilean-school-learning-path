@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19606) · [Clase 2](#cl-19607) · [Clase 3](#cl-19608) · [Clase 4](#cl-19609) · [Clase 5](#cl-19610) · [Clase 6](#cl-19611)
+**Clases de este OA:** [Clase 1](#cl-19990) · [Clase 2](#cl-19991) · [Clase 3](#cl-19992) · [Clase 4](#cl-19993) · [Clase 5](#cl-19994) · [Clase 6](#cl-19995)
 
-### Clase 1 de 6: Avances que cambian la vida diaria {#cl-19606}
+### Clase 1 de 6: Avances que cambian la vida diaria {#cl-19990}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «ciencia, tecnología y ecología al servicio de las personas y de la casa común» mediante la etapa de experiencia y preguntas de partida: un avance puede evaluarse preguntando a quién ayuda, a quién deja fuera y qué efecto tiene en el entorno; el relato de Génesis cuenta que el ser humano fue puesto en el jardín para cultivarlo y cuidarlo.
@@ -258,9 +258,9 @@ Respuesta: La fecha de instalación es un hecho; que todo sea mejor es un juicio
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-1m-oar-05.md#cl-19635) · [Clase siguiente →](#cl-19607)
+[← Última clase del OA anterior](rel-cat-1m-oar-05.md#cl-20019) · [Clase siguiente →](#cl-19991)
 
-### Clase 2 de 6: Laudato si’: el poder de la técnica y la responsabilidad {#cl-19607}
+### Clase 2 de 6: Laudato si’: el poder de la técnica y la responsabilidad {#cl-19991}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «ciencia, tecnología y ecología al servicio de las personas y de la casa común» mediante la etapa de lo que dice la fuente: la encíclica Laudato si’ del papa Francisco (2015) reconoce que la ciencia y la técnica bien orientadas mejoran la calidad de vida, y advierte que más poder no equivale a progreso si no crecen la responsabilidad, los valores y la conciencia.
@@ -463,9 +463,9 @@ Respuesta: No basta: la cifra muestra más poder, pero falta mostrar un uso resp
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19606) · [Clase siguiente →](#cl-19608)
+[← Clase anterior](#cl-19990) · [Clase siguiente →](#cl-19992)
 
-### Clase 3 de 6: Desarrollo humano integral y ecología integral {#cl-19608}
+### Clase 3 de 6: Desarrollo humano integral y ecología integral {#cl-19992}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «ciencia, tecnología y ecología al servicio de las personas y de la casa común» mediante la etapa de comprensión y vocabulario: el papa Pablo VI enseñó en Populorum progressio (1967) que el desarrollo auténtico no se reduce al crecimiento económico y debe promover a todas las personas y a toda la persona; Laudato si’ enseña que la crisis social y la ambiental son una sola crisis; el Informe sobre Desarrollo Humano de la ONU (PNUD, 1990) define el desarrollo humano como ampliar las opciones de las personas.
@@ -669,9 +669,9 @@ Respuesta: Es un solo problema con una cara social y otra ambiental, que convien
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19607) · [Clase siguiente →](#cl-19609)
+[← Clase anterior](#cl-19991) · [Clase siguiente →](#cl-19993)
 
-### Clase 4 de 6: Evaluar una tecnología con criterios {#cl-19609}
+### Clase 4 de 6: Evaluar una tecnología con criterios {#cl-19993}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «ciencia, tecnología y ecología al servicio de las personas y de la casa común» mediante la etapa de ejemplo aplicado a la vida: Laudato si’ plantea que es posible limitar la técnica, orientarla y ponerla al servicio de un progreso más sano, humano, social e integral, como cuando comunidades de pequeños productores eligen formas de producir menos contaminantes; en Mateo, Jesús enseña a reconocer a las personas por sus frutos.
@@ -883,9 +883,9 @@ Respuesta: El texto habla de reconocer a las personas; mirar así una tecnologí
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19608) · [Clase siguiente →](#cl-19610)
+[← Clase anterior](#cl-19992) · [Clase siguiente →](#cl-19994)
 
-### Clase 5 de 6: Ciencia, fe y límites éticos en diálogo {#cl-19610}
+### Clase 5 de 6: Ciencia, fe y límites éticos en diálogo {#cl-19994}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «ciencia, tecnología y ecología al servicio de las personas y de la casa común» mediante la etapa de diálogo y reflexión: Laudato si’ sostiene que la ciencia y la religión miran la realidad de modos distintos y pueden dialogar con provecho, y pide un debate científico y social amplio y responsable sobre intervenciones como los organismos genéticamente modificados.
@@ -1087,9 +1087,9 @@ Respuesta: Sí: pueden acordar una regla de transparencia sin renunciar a sus ra
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19609) · [Clase siguiente →](#cl-19611)
+[← Clase anterior](#cl-19993) · [Clase siguiente →](#cl-19995)
 
-### Clase 6 de 6: Cierre: argumentar sobre desarrollo y casa común {#cl-19611}
+### Clase 6 de 6: Cierre: argumentar sobre desarrollo y casa común {#cl-19995}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «ciencia, tecnología y ecología al servicio de las personas y de la casa común» mediante la etapa de cierre y autoevaluación: repasar los criterios sobre el avance técnico, el desarrollo integral y la ecología integral, y construir un texto con tesis, argumentos y conclusión.
@@ -1300,7 +1300,7 @@ Respuesta: Es un riesgo real; por eso la prueba tendrá registro y fecha para de
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19610) · [Primera clase del OA siguiente →](rel-cat-1m-oar-03.md#cl-19618)
+[← Clase anterior](#cl-19994) · [Primera clase del OA siguiente →](rel-cat-1m-oar-03.md#cl-20002)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

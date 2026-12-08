@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19201) · [Clase 2](#cl-19202) · [Clase 3](#cl-19203) · [Clase 4](#cl-19204)
+**Clases de este OA:** [Clase 1](#cl-19585) · [Clase 2](#cl-19586) · [Clase 3](#cl-19587) · [Clase 4](#cl-19588)
 
-### Clase 1 de 4: Las profesiones y el servicio {#cl-19201}
+### Clase 1 de 4: Las profesiones y el servicio {#cl-19585}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Las profesiones y el servicio» (unidad 1, objetivo 1): el programa ortodoxo enseña que cada profesión puede ser una forma de servir; el apóstol Pablo escribió que conviene servirse por amor unos a otros.
@@ -265,9 +265,9 @@ Respuesta: Los dos pueden servir
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19202)
+[Clase siguiente →](#cl-19586)
 
-### Clase 2 de 4: Jesús lava los pies de sus discípulos {#cl-19202}
+### Clase 2 de 4: Jesús lava los pies de sus discípulos {#cl-19586}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Jesús lava los pies de sus discípulos» (unidad 1, objetivo 2): Juan cuenta que Jesús lavó los pies de sus discípulos como señal de servicio; el programa ortodoxo presenta a Jesús como modelo de servicio.
@@ -497,9 +497,9 @@ Respuesta: Tina
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19201) · [Clase siguiente →](#cl-19203)
+[← Clase anterior](#cl-19585) · [Clase siguiente →](#cl-19587)
 
-### Clase 3 de 4: La primera comunidad: compartir y ayudarse {#cl-19203}
+### Clase 3 de 4: La primera comunidad: compartir y ayudarse {#cl-19587}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «La primera comunidad: compartir y ayudarse» (unidad 1, objetivo 3): Hechos cuenta que los primeros seguidores de Jesús compartían sus bienes y nadie pasaba necesidad; el programa ortodoxo la presenta como modelo de fraternidad.
@@ -721,9 +721,9 @@ Respuesta: Repone
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19202) · [Clase siguiente →](#cl-19204)
+[← Clase anterior](#cl-19586) · [Clase siguiente →](#cl-19588)
 
-### Clase 4 de 4: Crecer para servir mejor {#cl-19204}
+### Clase 4 de 4: Crecer para servir mejor {#cl-19588}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Crecer para servir mejor» (unidad 1, objetivo 4): Lucas cuenta que Jesús crecía en estatura y en sabiduría; según el programa ortodoxo, para servir hay que crecer en cuerpo y en espíritu.
@@ -933,7 +933,7 @@ Respuesta: Practicar con la regla hasta aprender
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19203)
+[← Clase anterior](#cl-19587)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

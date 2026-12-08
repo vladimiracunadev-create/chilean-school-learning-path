@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18725) · [Clase 2](#cl-18726) · [Clase 3](#cl-18727) · [Clase 4](#cl-18728)
+**Clases de este OA:** [Clase 1](#cl-18773) · [Clase 2](#cl-18774) · [Clase 3](#cl-18775) · [Clase 4](#cl-18776)
 
-### Clase 1 de 4: Partir de lo que ya se sabe y de la vida diaria: Crear un cortometraje, un documental o una performance en que se explicita una visión {#cl-18725}
+### Clase 1 de 4: Partir de lo que ya se sabe y de la vida diaria: Crear un cortometraje, un documental o una performance en que se explicita una visión {#cl-18773}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «crear un cortometraje, un documental o una performance en que se explicita una visión» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Crear un cortometraje, un documental o una performance en que se explicita una visión.
@@ -248,9 +248,9 @@ Respuesta: Documental
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-avis-nm1y2-oad-10.md#cl-18724) · [Clase siguiente →](#cl-18726)
+[← Última clase del OA anterior](epja-avis-nm1y2-oad-10.md#cl-18772) · [Clase siguiente →](#cl-18774)
 
-### Clase 2 de 4: Ver cómo se hace, paso a paso: Crear un cortometraje, un documental o una performance en que se explicita una visión {#cl-18726}
+### Clase 2 de 4: Ver cómo se hace, paso a paso: Crear un cortometraje, un documental o una performance en que se explicita una visión {#cl-18774}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «crear un cortometraje, un documental o una performance en que se explicita una visión» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Crear un cortometraje, un documental o una performance en que se explicita una visión.
@@ -454,9 +454,9 @@ Respuesta: Plano general, viento y poca luz
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18725) · [Clase siguiente →](#cl-18727)
+[← Clase anterior](#cl-18773) · [Clase siguiente →](#cl-18775)
 
-### Clase 3 de 4: Aplicar a una situación de trabajo, hogar o comunidad: Crear un cortometraje, un documental o una performance en que se explicita una visión {#cl-18727}
+### Clase 3 de 4: Aplicar a una situación de trabajo, hogar o comunidad: Crear un cortometraje, un documental o una performance en que se explicita una visión {#cl-18775}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «crear un cortometraje, un documental o una performance en que se explicita una visión» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Crear un cortometraje, un documental o una performance en que se explicita una visión.
@@ -660,9 +660,9 @@ Respuesta: 75 minutos
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18726) · [Clase siguiente →](#cl-18728)
+[← Clase anterior](#cl-18774) · [Clase siguiente →](#cl-18776)
 
-### Clase 4 de 4: Revisar lo logrado y decidir los pasos siguientes: Crear un cortometraje, un documental o una performance en que se explicita una visión {#cl-18728}
+### Clase 4 de 4: Revisar lo logrado y decidir los pasos siguientes: Crear un cortometraje, un documental o una performance en que se explicita una visión {#cl-18776}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «crear un cortometraje, un documental o una performance en que se explicita una visión» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Crear un cortometraje, un documental o una performance en que se explicita una visión.
@@ -866,7 +866,7 @@ Respuesta: Agregar un gesto de ofrecer la luz
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18727) · [Primera clase del OA siguiente →](epja-avis-nm1y2-oad-12.md#cl-18729)
+[← Clase anterior](#cl-18775) · [Primera clase del OA siguiente →](epja-avis-nm1y2-oad-12.md#cl-18777)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

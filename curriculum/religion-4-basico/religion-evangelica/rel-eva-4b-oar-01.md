@@ -52,9 +52,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19244) · [Clase 2](#cl-19245) · [Clase 3](#cl-19246) · [Clase 4](#cl-19247) · [Clase 5](#cl-19248) · [Clase 6](#cl-19249) · [Clase 7](#cl-19250) · [Clase 8](#cl-19251)
+**Clases de este OA:** [Clase 1](#cl-19628) · [Clase 2](#cl-19629) · [Clase 3](#cl-19630) · [Clase 4](#cl-19631) · [Clase 5](#cl-19632) · [Clase 6](#cl-19633) · [Clase 7](#cl-19634) · [Clase 8](#cl-19635)
 
-### Clase 1 de 8: Enseñanzas del libro de Josué {#cl-19244}
+### Clase 1 de 8: Enseñanzas del libro de Josué {#cl-19628}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Enseñanzas del libro de Josué» (unidad 1, objetivo 1): el libro cuenta que Dios animó a Josué a ser valiente, a meditar la Ley, y que el pueblo cruzó el río Jordán confiando en su guía.
@@ -288,9 +288,9 @@ Respuesta: En Josué 3
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-4b-oar-00.md#cl-19243) · [Clase siguiente →](#cl-19245)
+[← Última clase del OA anterior](rel-eva-4b-oar-00.md#cl-19627) · [Clase siguiente →](#cl-19629)
 
-### Clase 2 de 8: Grandes promesas para el pueblo {#cl-19245}
+### Clase 2 de 8: Grandes promesas para el pueblo {#cl-19629}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Grandes promesas para el pueblo» (unidad 1, objetivo 2): el libro cuenta que Dios prometió a su pueblo ayuda y una tierra, y que al final se dice que sus buenas promesas se cumplieron.
@@ -506,9 +506,9 @@ Respuesta: Josué
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19244) · [Clase siguiente →](#cl-19246)
+[← Clase anterior](#cl-19628) · [Clase siguiente →](#cl-19630)
 
-### Clase 3 de 8: Promesas que recibe Josué {#cl-19246}
+### Clase 3 de 8: Promesas que recibe Josué {#cl-19630}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Promesas que recibe Josué» (unidad 1, objetivo 3): Dios prometió dar a Josué y a su pueblo los lugares que pisaran, y a Josué acompañarlo como a Moisés, no dejarlo y estar con él dondequiera que fuera.
@@ -724,9 +724,9 @@ Respuesta: En Josué 1:3
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19245) · [Clase siguiente →](#cl-19247)
+[← Clase anterior](#cl-19629) · [Clase siguiente →](#cl-19631)
 
-### Clase 4 de 8: Meditar la palabra para vivir las promesas {#cl-19247}
+### Clase 4 de 8: Meditar la palabra para vivir las promesas {#cl-19631}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Meditar la palabra para vivir las promesas» (unidad 1, objetivo 4): en el relato Dios pide a Josué pensar en el libro de la Ley de día y de noche, cumplirlo y no temer; esta tradición enseña que sus hijos se acercan hoy a la Biblia con ese ejemplo.
@@ -937,9 +937,9 @@ Respuesta: Hacer una acción concreta, como preguntar su duda
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19246) · [Clase siguiente →](#cl-19248)
+[← Clase anterior](#cl-19630) · [Clase siguiente →](#cl-19632)
 
-### Clase 5 de 8: Fe y obediencia hasta el final {#cl-19248}
+### Clase 5 de 8: Fe y obediencia hasta el final {#cl-19632}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Fe y obediencia hasta el final» (unidad 1, objetivo 5): al despedirse, Josué recuerda que no falló ninguna de las buenas promesas y pide al pueblo mantenerse fiel.
@@ -1157,9 +1157,9 @@ Respuesta: Muestra fidelidad a su compromiso
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19247) · [Clase siguiente →](#cl-19249)
+[← Clase anterior](#cl-19631) · [Clase siguiente →](#cl-19633)
 
-### Clase 6 de 8: Las promesas en nuestro tiempo {#cl-19249}
+### Clase 6 de 8: Las promesas en nuestro tiempo {#cl-19633}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Las promesas en nuestro tiempo» (unidad 1, objetivo 6): esta tradición relaciona las promesas con hoy: Pedro habla de promesas muy valiosas, Jesús ofrece descanso a los cansados y Esdras se dispuso a estudiar, practicar y enseñar la Ley.
@@ -1378,9 +1378,9 @@ Respuesta: La tradición evangélica
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19248) · [Clase siguiente →](#cl-19250)
+[← Clase anterior](#cl-19632) · [Clase siguiente →](#cl-19634)
 
-### Clase 7 de 8: La buena batalla de la fe {#cl-19250}
+### Clase 7 de 8: La buena batalla de la fe {#cl-19634}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La buena batalla de la fe» (unidad 1, objetivo 7): Pablo anima a Timoteo a pelear la buena batalla de la fe: una imagen de perseverar buscando la justicia, el amor, la paciencia y la mansedumbre.
@@ -1591,9 +1591,9 @@ Respuesta: Paciencia
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19249) · [Clase siguiente →](#cl-19251)
+[← Clase anterior](#cl-19633) · [Clase siguiente →](#cl-19635)
 
-### Clase 8 de 8: Unidos y dependiendo de Dios {#cl-19251}
+### Clase 8 de 8: Unidos y dependiendo de Dios {#cl-19635}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Unidos y dependiendo de Dios» (unidad 1, objetivo 8): en esta tradición se enseña a depender de Dios: Pedro habla de participar de su naturaleza por sus promesas y Juan enseña que quien guarda su palabra permanece unido a él.
@@ -1808,7 +1808,7 @@ Respuesta: Representa confiar y depender de quien guía
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19250) · [Primera clase del OA siguiente →](rel-eva-4b-oar-02.md#cl-19252)
+[← Clase anterior](#cl-19634) · [Primera clase del OA siguiente →](rel-eva-4b-oar-02.md#cl-19636)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

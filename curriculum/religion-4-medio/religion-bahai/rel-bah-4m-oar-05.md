@@ -48,9 +48,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19878) · [Clase 2](#cl-19879) · [Clase 3](#cl-19880) · [Clase 4](#cl-19881) · [Clase 5](#cl-19882) · [Clase 6](#cl-19883) · [Clase 7](#cl-19884) · [Clase 8](#cl-19885)
+**Clases de este OA:** [Clase 1](#cl-20262) · [Clase 2](#cl-20263) · [Clase 3](#cl-20264) · [Clase 4](#cl-20265) · [Clase 5](#cl-20266) · [Clase 6](#cl-20267) · [Clase 7](#cl-20268) · [Clase 8](#cl-20269)
 
-### Clase 1 de 8: Animales y seres humanos: cuerpo, alma y mente {#cl-19878}
+### Clase 1 de 8: Animales y seres humanos: cuerpo, alma y mente {#cl-20262}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Animales y seres humanos: cuerpo, alma y mente» (unidad 5, objetivo 1): según la fe bahá'í, a diferencia de los animales, el ser humano posee un alma racional que piensa, ama y elige; el cuerpo y la mente se distinguen del alma.
@@ -254,9 +254,9 @@ Respuesta: La rodilla pertenece al cuerpo y recordar la tabla pertenece a la men
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-bah-4m-oar-04.md#cl-19877) · [Clase siguiente →](#cl-19879)
+[← Última clase del OA anterior](rel-bah-4m-oar-04.md#cl-20261) · [Clase siguiente →](#cl-20263)
 
-### Clase 2 de 8: Nacimiento y desarrollo del alma y la mente {#cl-19879}
+### Clase 2 de 8: Nacimiento y desarrollo del alma y la mente {#cl-20263}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Nacimiento y desarrollo del alma y la mente» (unidad 5, objetivo 1): la fe bahá'í enseña que el alma comienza a existir con el cuerpo y se desarrolla toda la vida; la mente crece con la educación.
@@ -460,9 +460,9 @@ Respuesta: Dividir con decimales hace crecer la mente, y ayudar sin pedir nada m
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19878) · [Clase siguiente →](#cl-19880)
+[← Clase anterior](#cl-20262) · [Clase siguiente →](#cl-20264)
 
-### Clase 3 de 8: La reencarnación según la fe bahá'í {#cl-19880}
+### Clase 3 de 8: La reencarnación según la fe bahá'í {#cl-20264}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La reencarnación según la fe bahá'í» (unidad 5, objetivo 1): según el programa, la fe bahá'í considera que la reencarnación no es parte de su enseñanza; otras tradiciones la enseñan y el programa la presenta así, con 'Abdu'l-Bahá como fuente.
@@ -666,9 +666,9 @@ Respuesta: «Según el programa bahá'í, la reencarnación no es parte de su en
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19879) · [Clase siguiente →](#cl-19881)
+[← Clase anterior](#cl-20263) · [Clase siguiente →](#cl-20265)
 
-### Clase 4 de 8: Paraíso e infierno como estados del alma {#cl-19881}
+### Clase 4 de 8: Paraíso e infierno como estados del alma {#cl-20265}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Paraíso e infierno como estados del alma» (unidad 5, objetivo 2): según la fe bahá'í, paraíso e infierno no son lugares sino estados del alma: cercanía o lejanía de Dios.
@@ -872,9 +872,9 @@ Respuesta: Muestra el estado de cerca, que es sentirse unida.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19880) · [Clase siguiente →](#cl-19882)
+[← Clase anterior](#cl-20264) · [Clase siguiente →](#cl-20266)
 
-### Clase 5 de 8: Los Siete Valles {#cl-19882}
+### Clase 5 de 8: Los Siete Valles {#cl-20266}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Los Siete Valles» (unidad 5, objetivo 2): «Los Siete Valles» es una obra de Bahá'u'lláh que describe siete etapas simbólicas del camino espiritual; el programa la propone como ejemplo del progreso del alma.
@@ -1078,9 +1078,9 @@ Respuesta: No: es una virtud elegida por el grupo, y la clase no reproduce las e
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19881) · [Clase siguiente →](#cl-19883)
+[← Clase anterior](#cl-20265) · [Clase siguiente →](#cl-20267)
 
-### Clase 6 de 8: El progreso del alma en los mundos de Dios {#cl-19883}
+### Clase 6 de 8: El progreso del alma en los mundos de Dios {#cl-20267}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El progreso del alma en los mundos de Dios» (unidad 5, objetivo 3): según la fe bahá'í, el alma continúa su desarrollo después de la muerte en los «mundos de Dios», acercándose a Dios.
@@ -1284,9 +1284,9 @@ Respuesta: Que el alma, según la fe bahá'í, no se mide con notas: su progreso
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19882) · [Clase siguiente →](#cl-19884)
+[← Clase anterior](#cl-20266) · [Clase siguiente →](#cl-20268)
 
-### Clase 7 de 8: La muerte, mensajera de alegría {#cl-19884}
+### Clase 7 de 8: La muerte, mensajera de alegría {#cl-20268}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La muerte, mensajera de alegría» (unidad 5, objetivo 3): la fe bahá'í describe la muerte como una mensajera de alegría para quien vive con fe; esta enseñanza no pretende restar importancia al dolor del duelo, que es real.
@@ -1490,9 +1490,9 @@ Respuesta: La B: primero se reconoce el dolor.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19883) · [Clase siguiente →](#cl-19885)
+[← Clase anterior](#cl-20267) · [Clase siguiente →](#cl-20269)
 
-### Clase 8 de 8: Orar por los fallecidos {#cl-19885}
+### Clase 8 de 8: Orar por los fallecidos {#cl-20269}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Orar por los fallecidos» (unidad 5, objetivo 3): la fe bahá'í tiene oraciones por los difuntos, que buscan el progreso del alma; se rezan como acto de afecto y recuerdo.
@@ -1696,7 +1696,7 @@ Respuesta: Mantener viva la memoria con afecto.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19884)
+[← Clase anterior](#cl-20268)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

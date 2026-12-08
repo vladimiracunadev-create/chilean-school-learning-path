@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-21044) · [Clase 2](#cl-21045) · [Clase 3](#cl-21046) · [Clase 4](#cl-21047) · [Clase 5](#cl-21048) · [Clase 6](#cl-21049) · [Clase 7](#cl-21050) · [Clase 8](#cl-21051)
+**Clases de este OA:** [Clase 1](#cl-21428) · [Clase 2](#cl-21429) · [Clase 3](#cl-21430) · [Clase 4](#cl-21431) · [Clase 5](#cl-21432) · [Clase 6](#cl-21433) · [Clase 7](#cl-21434) · [Clase 8](#cl-21435)
 
-### Clase 1 de 8: Leo el manual de un aparato escolar {#cl-21044}
+### Clase 1 de 8: Leo el manual de un aparato escolar {#cl-21428}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ordenar instrucciones en infinitivo y detectar advertencias. Pertenece al módulo «Pedir acciones, instruir y narrar» de la unidad «Raisonner et synthétiser», donde se aprende a pedir a alguien que haga algo, dar instrucciones y consejos, y redactar un relato en pasado.
@@ -307,9 +307,9 @@ Respuesta: «Ne jamais secouer».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-4m-oam-08.md#cl-21043) · [Clase siguiente →](#cl-21045)
+[← Última clase del OA anterior](idi-fra-4m-oam-08.md#cl-21427) · [Clase siguiente →](#cl-21429)
 
-### Clase 2 de 8: Escucho las órdenes de una jefa de taller {#cl-21045}
+### Clase 2 de 8: Escucho las órdenes de una jefa de taller {#cl-21429}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: anotar tareas, responsables y urgencias. Pertenece al módulo «Pedir acciones, instruir y narrar» de la unidad «Raisonner et synthétiser», donde se aprende a pedir a alguien que haga algo, dar instrucciones y consejos, y redactar un relato en pasado.
@@ -556,9 +556,9 @@ Respuesta: No es urgente.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21044) · [Clase siguiente →](#cl-21046)
+[← Clase anterior](#cl-21428) · [Clase siguiente →](#cl-21430)
 
-### Clase 3 de 8: Escribo un instructivo de laboratorio {#cl-21046}
+### Clase 3 de 8: Escribo un instructivo de laboratorio {#cl-21430}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar pasos en infinitivo y en imperativo. Pertenece al módulo «Pedir acciones, instruir y narrar» de la unidad «Raisonner et synthétiser», donde se aprende a pedir a alguien que haga algo, dar instrucciones y consejos, y redactar un relato en pasado.
@@ -797,9 +797,9 @@ Respuesta: Nettoyez-la.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21045) · [Clase siguiente →](#cl-21047)
+[← Clase anterior](#cl-21429) · [Clase siguiente →](#cl-21431)
 
-### Clase 4 de 8: Pido ayuda técnica por teléfono {#cl-21047}
+### Clase 4 de 8: Pido ayuda técnica por teléfono {#cl-21431}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: describir el problema, pedir acciones y confirmar los pasos. Pertenece al módulo «Pedir acciones, instruir y narrar» de la unidad «Raisonner et synthétiser», donde se aprende a pedir a alguien que haga algo, dar instrucciones y consejos, y redactar un relato en pasado.
@@ -1042,9 +1042,9 @@ Respuesta: Si j’ai bien compris, je ferme le programme, puis je redémarre ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21046) · [Clase siguiente →](#cl-21048)
+[← Clase anterior](#cl-21430) · [Clase siguiente →](#cl-21432)
 
-### Clase 5 de 8: Leo la historia de un descubrimiento casual {#cl-21048}
+### Clase 5 de 8: Leo la historia de un descubrimiento casual {#cl-21432}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconstruir la secuencia de hechos en unas 280 palabras. Pertenece al módulo «Pedir acciones, instruir y narrar» de la unidad «Raisonner et synthétiser», donde se aprende a pedir a alguien que haga algo, dar instrucciones y consejos, y redactar un relato en pasado.
@@ -1311,9 +1311,9 @@ Respuesta: Se rompió la lámpara.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21047) · [Clase siguiente →](#cl-21049)
+[← Clase anterior](#cl-21431) · [Clase siguiente →](#cl-21433)
 
-### Clase 6 de 8: Escribo el relato de una invención imaginaria {#cl-21049}
+### Clase 6 de 8: Escribo el relato de una invención imaginaria {#cl-21433}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: narrar en unas 140 palabras con concordancias y adjetivos bien ubicados. Pertenece al módulo «Pedir acciones, instruir y narrar» de la unidad «Raisonner et synthétiser», donde se aprende a pedir a alguien que haga algo, dar instrucciones y consejos, y redactar un relato en pasado.
@@ -1558,9 +1558,9 @@ Respuesta: Une grosse machine bruyante.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21048) · [Clase siguiente →](#cl-21050)
+[← Clase anterior](#cl-21432) · [Clase siguiente →](#cl-21434)
 
-### Clase 7 de 8: Corrijo la concordancia en un relato ajeno {#cl-21050}
+### Clase 7 de 8: Corrijo la concordancia en un relato ajeno {#cl-21434}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: ajustar participios con avoir y reubicar adjetivos. Pertenece al módulo «Pedir acciones, instruir y narrar» de la unidad «Raisonner et synthétiser», donde se aprende a pedir a alguien que haga algo, dar instrucciones y consejos, y redactar un relato en pasado.
@@ -1803,9 +1803,9 @@ Respuesta: No: es quien fue mi profesor.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21049) · [Clase siguiente →](#cl-21051)
+[← Clase anterior](#cl-21433) · [Clase siguiente →](#cl-21435)
 
-### Clase 8 de 8: Escucho el testimonio de un primer día de práctica {#cl-21051}
+### Clase 8 de 8: Escucho el testimonio de un primer día de práctica {#cl-21435}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: separar consejos recibidos de hechos narrados. Pertenece al módulo «Pedir acciones, instruir y narrar» de la unidad «Raisonner et synthétiser», donde se aprende a pedir a alguien que haga algo, dar instrucciones y consejos, y redactar un relato en pasado.
@@ -2050,7 +2050,7 @@ Respuesta: Consejo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21050) · [Primera clase del OA siguiente →](idi-fra-4m-oam-10.md#cl-21052)
+[← Clase anterior](#cl-21434) · [Primera clase del OA siguiente →](idi-fra-4m-oam-10.md#cl-21436)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19272) · [Clase 2](#cl-19273) · [Clase 3](#cl-19274) · [Clase 4](#cl-19275) · [Clase 5](#cl-19276)
+**Clases de este OA:** [Clase 1](#cl-19656) · [Clase 2](#cl-19657) · [Clase 3](#cl-19658) · [Clase 4](#cl-19659) · [Clase 5](#cl-19660)
 
-### Clase 1 de 5: Abraham, Isaac y Jacob {#cl-19272}
+### Clase 1 de 5: Abraham, Isaac y Jacob {#cl-19656}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Abraham, Isaac y Jacob» (unidad 1, objetivo 1): Génesis cuenta que Dios llamó a Abraham a dejar su tierra y le prometió una gran descendencia; después vinieron su hijo Isaac y su nieto Jacob; el programa ortodoxo presenta a Abraham como modelo de quien confía.
@@ -285,9 +285,9 @@ Respuesta: Génesis cuenta que Dios prometió a Abraham una descendencia grande
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19273)
+[Clase siguiente →](#cl-19657)
 
-### Clase 2 de 5: José: de la injusticia al perdón {#cl-19273}
+### Clase 2 de 5: José: de la injusticia al perdón {#cl-19657}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «José: de la injusticia al perdón» (unidad 1, objetivo 2): Génesis cuenta que José fue vendido por sus hermanos, llegó a Egipto, ayudó a guardar alimentos y al final los perdonó; el programa ortodoxo destaca su importancia para la descendencia de Abraham.
@@ -520,9 +520,9 @@ Respuesta: Guarda alimentos para después
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19272) · [Clase siguiente →](#cl-19274)
+[← Clase anterior](#cl-19656) · [Clase siguiente →](#cl-19658)
 
-### Clase 3 de 5: Moisés y los mandamientos {#cl-19274}
+### Clase 3 de 5: Moisés y los mandamientos {#cl-19658}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Moisés y los mandamientos» (unidad 1, objetivo 2): Éxodo cuenta que Moisés recibió en el monte Sinaí los mandamientos, señal de la alianza de Dios con su pueblo; se explican con palabras propias, sin transcribirlos.
@@ -757,9 +757,9 @@ Respuesta: No: el cartel es del curso inventado
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19273) · [Clase siguiente →](#cl-19275)
+[← Clase anterior](#cl-19657) · [Clase siguiente →](#cl-19659)
 
-### Clase 4 de 5: La liberación de Egipto {#cl-19275}
+### Clase 4 de 5: La liberación de Egipto {#cl-19659}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «La liberación de Egipto» (unidad 1, objetivo 3): Éxodo cuenta que Dios escuchó el clamor de su pueblo esclavo y lo sacó de Egipto, y que cruzó el mar; la tradición cristiana ve en esa liberación un anticipo de la redención del Nuevo Testamento.
@@ -986,9 +986,9 @@ Respuesta: Ahora pueden salir
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19274) · [Clase siguiente →](#cl-19276)
+[← Clase anterior](#cl-19658) · [Clase siguiente →](#cl-19660)
 
-### Clase 5 de 5: Un camino de vida {#cl-19276}
+### Clase 5 de 5: Un camino de vida {#cl-19660}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Un camino de vida» (unidad 1, objetivo 4): Deuteronomio y el Salmo 1 hablan de dos caminos, el del bien y el del mal; el programa ortodoxo enseña que Dios propone un camino para crecer en el bien.
@@ -1209,7 +1209,7 @@ Respuesta: Según el programa ortodoxo, Dios propone un camino para crecer en el
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19275)
+[← Clase anterior](#cl-19659)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

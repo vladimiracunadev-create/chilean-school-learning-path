@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20295) · [Clase 2](#cl-20296) · [Clase 3](#cl-20297) · [Clase 4](#cl-20298) · [Clase 5](#cl-20299)
+**Clases de este OA:** [Clase 1](#cl-20679) · [Clase 2](#cl-20680) · [Clase 3](#cl-20681) · [Clase 4](#cl-20682) · [Clase 5](#cl-20683)
 
-### Clase 1 de 5: Escucho un itinerario {#cl-20295}
+### Clase 1 de 5: Escucho un itinerario {#cl-20679}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: seguir indicaciones en un plano descrito. Pertenece al módulo «Pedir e indicar el camino» de la unidad «Là où je vis», donde se aprende a pedir que indiquen un camino e indicar un itinerario.
@@ -300,9 +300,9 @@ Respuesta: Primero sigo derecho y después doblo a la izquierda.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-5b-oam-12.md#cl-20294) · [Clase siguiente →](#cl-20296)
+[← Última clase del OA anterior](idi-fra-5b-oam-12.md#cl-20678) · [Clase siguiente →](#cl-20680)
 
-### Clase 2 de 5: Leo el plano del barrio {#cl-20296}
+### Clase 2 de 5: Leo el plano del barrio {#cl-20680}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: relacionar lugares y transportes en un folleto. Pertenece al módulo «Pedir e indicar el camino» de la unidad «Là où je vis», donde se aprende a pedir que indiquen un camino e indicar un itinerario.
@@ -555,9 +555,9 @@ Respuesta: Je vais au musée.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20295) · [Clase siguiente →](#cl-20297)
+[← Clase anterior](#cl-20679) · [Clase siguiente →](#cl-20681)
 
-### Clase 3 de 5: Escucho a quién se dirigen {#cl-20297}
+### Clase 3 de 5: Escucho a quién se dirigen {#cl-20681}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir tu y vous según la situación. Pertenece al módulo «Pedir e indicar el camino» de la unidad «Là où je vis», donde se aprende a pedir que indiquen un camino e indicar un itinerario.
@@ -813,9 +813,9 @@ Respuesta: Vous tournez à gauche.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20296) · [Clase siguiente →](#cl-20298)
+[← Clase anterior](#cl-20680) · [Clase siguiente →](#cl-20682)
 
-### Clase 4 de 5: Pregunto el camino con cortesía {#cl-20298}
+### Clase 4 de 5: Pregunto el camino con cortesía {#cl-20682}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: pedir e indicar un itinerario en parejas. Pertenece al módulo «Pedir e indicar el camino» de la unidad «Là où je vis», donde se aprende a pedir que indiquen un camino e indicar un itinerario.
@@ -1071,9 +1071,9 @@ Respuesta: Merci beaucoup, Madame. Au revoir !
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20297) · [Clase siguiente →](#cl-20299)
+[← Clase anterior](#cl-20681) · [Clase siguiente →](#cl-20683)
 
-### Clase 5 de 5: Leo un paseo por París {#cl-20299}
+### Clase 5 de 5: Leo un paseo por París {#cl-20683}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comprender un recorrido sencillo por la ciudad. Pertenece al módulo «Pedir e indicar el camino» de la unidad «Là où je vis», donde se aprende a pedir que indiquen un camino e indicar un itinerario.
@@ -1330,7 +1330,7 @@ Respuesta: Es grande (elle est grande).
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20298) · [Primera clase del OA siguiente →](idi-fra-5b-oam-14.md#cl-20300)
+[← Clase anterior](#cl-20682) · [Primera clase del OA siguiente →](idi-fra-5b-oam-14.md#cl-20684)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

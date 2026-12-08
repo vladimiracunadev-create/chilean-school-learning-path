@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19624) · [Clase 2](#cl-19625) · [Clase 3](#cl-19626) · [Clase 4](#cl-19627) · [Clase 5](#cl-19628) · [Clase 6](#cl-19629)
+**Clases de este OA:** [Clase 1](#cl-20008) · [Clase 2](#cl-20009) · [Clase 3](#cl-20010) · [Clase 4](#cl-20011) · [Clase 5](#cl-20012) · [Clase 6](#cl-20013)
 
-### Clase 1 de 6: ¿Qué es vivir con plenitud? {#cl-19624}
+### Clase 1 de 6: ¿Qué es vivir con plenitud? {#cl-20008}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «plenitud de vida y el mensaje de Jesús para humanizar la sociedad» mediante la etapa de experiencia y preguntas de partida: las personas entienden la vida plena de formas distintas; el evangelio de Juan pone en boca de Jesús que vino para que tengan vida en abundancia.
@@ -257,9 +257,9 @@ Respuesta: No resiste el criterio, porque cualquier derrota dejaría la vida sin
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-1m-oar-03.md#cl-19623) · [Clase siguiente →](#cl-19625)
+[← Última clase del OA anterior](rel-cat-1m-oar-03.md#cl-20007) · [Clase siguiente →](#cl-20009)
 
-### Clase 2 de 6: El centro del mensaje: amar a Dios y al prójimo {#cl-19625}
+### Clase 2 de 6: El centro del mensaje: amar a Dios y al prójimo {#cl-20009}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «plenitud de vida y el mensaje de Jesús para humanizar la sociedad» mediante la etapa de lo que dice la fuente: Mateo cuenta que un maestro de la ley preguntó por el mandamiento mayor y Jesús unió el amor a Dios con el amor al prójimo como a uno mismo; en Juan, Jesús pide a sus discípulos amarse como él los amó.
@@ -480,9 +480,9 @@ Respuesta: Ofrecerle compartir con discreción, como a uno le gustaría ser trat
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19624) · [Clase siguiente →](#cl-19626)
+[← Clase anterior](#cl-20008) · [Clase siguiente →](#cl-20010)
 
-### Clase 3 de 6: Plenitud, santidad y humanizar {#cl-19626}
+### Clase 3 de 6: Plenitud, santidad y humanizar {#cl-20010}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «plenitud de vida y el mensaje de Jesús para humanizar la sociedad» mediante la etapa de comprensión y vocabulario: el Concilio Vaticano II enseña en Lumen gentium que todos los cristianos están llamados a la plenitud de la vida cristiana y a la perfección del amor, y que esa santidad favorece un modo de vida más humano en la sociedad; Gaudete et exsultate (2018) la sitúa en las tareas de cada día.
@@ -684,9 +684,9 @@ Respuesta: El acto humaniza porque incluye a alguien y mejora el trato del grupo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19625) · [Clase siguiente →](#cl-19627)
+[← Clase anterior](#cl-20009) · [Clase siguiente →](#cl-20011)
 
-### Clase 4 de 6: Un testimonio chileno: Alberto Hurtado {#cl-19627}
+### Clase 4 de 6: Un testimonio chileno: Alberto Hurtado {#cl-20011}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «plenitud de vida y el mensaje de Jesús para humanizar la sociedad» mediante la etapa de ejemplo aplicado a la vida: Alberto Hurtado (1901-1952), sacerdote jesuita chileno, fundó el Hogar de Cristo en 1944 y fue canonizado en 2005; la primera carta de Juan pide amar con hechos y no solo con palabras.
@@ -897,9 +897,9 @@ Respuesta: Escribir cartas pedidas por el centro, organizadas y supervisadas por
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19626) · [Clase siguiente →](#cl-19628)
+[← Clase anterior](#cl-20010) · [Clase siguiente →](#cl-20012)
 
-### Clase 5 de 6: Diálogo sobre los caminos de sentido {#cl-19628}
+### Clase 5 de 6: Diálogo sobre los caminos de sentido {#cl-20012}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «plenitud de vida y el mensaje de Jesús para humanizar la sociedad» mediante la etapa de diálogo y reflexión: la primera carta de Pedro pide explicar la propia esperanza con suavidad y respeto; Gaudium et spes propone dialogar también con quienes aprecian valores humanos sin reconocer a Dios.
@@ -1110,9 +1110,9 @@ Respuesta: «Con gusto te explico por qué esto me da esperanza», dicho sin bur
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19627) · [Clase siguiente →](#cl-19629)
+[← Clase anterior](#cl-20011) · [Clase siguiente →](#cl-20013)
 
-### Clase 6 de 6: Cierre: el amor como camino de plenitud {#cl-19629}
+### Clase 6 de 6: Cierre: el amor como camino de plenitud {#cl-20013}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «plenitud de vida y el mensaje de Jesús para humanizar la sociedad» mediante la etapa de cierre y autoevaluación: repasar las ideas de plenitud, el mandamiento del amor, la santidad cotidiana y los testimonios que humanizan.
@@ -1333,7 +1333,7 @@ Respuesta: Según Mateo, se pide querer al prójimo; por eso la carta de Juan ex
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19628) · [Primera clase del OA siguiente →](rel-cat-1m-oar-06.md#cl-19636)
+[← Clase anterior](#cl-20012) · [Primera clase del OA siguiente →](rel-cat-1m-oar-06.md#cl-20020)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

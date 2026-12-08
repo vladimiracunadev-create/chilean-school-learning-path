@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18395) · [Clase 2](#cl-18396) · [Clase 3](#cl-18397) · [Clase 4](#cl-18398) · [Clase 5](#cl-18399) · [Clase 6](#cl-18400)
+**Clases de este OA:** [Clase 1](#cl-18443) · [Clase 2](#cl-18444) · [Clase 3](#cl-18445) · [Clase 4](#cl-18446) · [Clase 5](#cl-18447) · [Clase 6](#cl-18448)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Elaborar y comunicar explicaciones {#cl-18395}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Elaborar y comunicar explicaciones {#cl-18443}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar y comunicar explicaciones» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Elaborar y comunicar explicaciones.
@@ -249,9 +249,9 @@ Respuesta: Que la identidad del barrio se enriquece con aportes distintos
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-hgcs-nm1-oad-14.md#cl-18394) · [Clase siguiente →](#cl-18396)
+[← Última clase del OA anterior](epja-hgcs-nm1-oad-14.md#cl-18442) · [Clase siguiente →](#cl-18444)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Elaborar y comunicar explicaciones {#cl-18396}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Elaborar y comunicar explicaciones {#cl-18444}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar y comunicar explicaciones» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Elaborar y comunicar explicaciones.
@@ -456,9 +456,9 @@ Respuesta: Patrimonio material inmueble
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18395) · [Clase siguiente →](#cl-18397)
+[← Clase anterior](#cl-18443) · [Clase siguiente →](#cl-18445)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Elaborar y comunicar explicaciones {#cl-18397}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Elaborar y comunicar explicaciones {#cl-18445}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar y comunicar explicaciones» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Elaborar y comunicar explicaciones.
@@ -663,9 +663,9 @@ Respuesta: El registro municipal de 1990 y 2023
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18396) · [Clase siguiente →](#cl-18398)
+[← Clase anterior](#cl-18444) · [Clase siguiente →](#cl-18446)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Elaborar y comunicar explicaciones {#cl-18398}
+### Clase 4 de 6: Practicar juntos con apoyo: Elaborar y comunicar explicaciones {#cl-18446}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar y comunicar explicaciones» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Elaborar y comunicar explicaciones.
@@ -870,9 +870,9 @@ Respuesta: Además
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18397) · [Clase siguiente →](#cl-18399)
+[← Clase anterior](#cl-18445) · [Clase siguiente →](#cl-18447)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Elaborar y comunicar explicaciones {#cl-18399}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Elaborar y comunicar explicaciones {#cl-18447}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar y comunicar explicaciones» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Elaborar y comunicar explicaciones.
@@ -1077,9 +1077,9 @@ Respuesta: Generaliza un caso a todo un pueblo
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18398) · [Clase siguiente →](#cl-18400)
+[← Clase anterior](#cl-18446) · [Clase siguiente →](#cl-18448)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Elaborar y comunicar explicaciones {#cl-18400}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Elaborar y comunicar explicaciones {#cl-18448}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar y comunicar explicaciones» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Elaborar y comunicar explicaciones.
@@ -1284,7 +1284,7 @@ Respuesta: «Según el registro y los relatos, las familias migrantes aportaron 
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18399) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-16.md#cl-18401)
+[← Clase anterior](#cl-18447) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-16.md#cl-18449)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -55,9 +55,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19922) · [Clase 2](#cl-19923) · [Clase 3](#cl-19924) · [Clase 4](#cl-19925) · [Clase 5](#cl-19926) · [Clase 6](#cl-19927) · [Clase 7](#cl-19928) · [Clase 8](#cl-19929) · [Clase 9](#cl-19930) · [Clase 10](#cl-19931)
+**Clases de este OA:** [Clase 1](#cl-20306) · [Clase 2](#cl-20307) · [Clase 3](#cl-20308) · [Clase 4](#cl-20309) · [Clase 5](#cl-20310) · [Clase 6](#cl-20311) · [Clase 7](#cl-20312) · [Clase 8](#cl-20313) · [Clase 9](#cl-20314) · [Clase 10](#cl-20315)
 
-### Clase 1 de 10: Cosmovisión, paradigma y axiomas {#cl-19922}
+### Clase 1 de 10: Cosmovisión, paradigma y axiomas {#cl-20306}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cosmovisión, paradigma y axiomas» (unidad 1, objetivo 1): según el programa evangélico, toda persona interpreta la realidad desde una cosmovisión, que es el conjunto de ideas con que explica el mundo; un paradigma es un modelo de pensamiento aceptado que orienta esa interpretación y un axioma es una afirmación que se toma como punto de partida sin demostrarla dentro del propio sistema; el programa sostiene que esto vale para toda cosmovisión, creyente o no, y enseña que importan porque guían decisiones.
@@ -275,9 +275,9 @@ Respuesta: El desacuerdo está en el punto de partida sobre qué cuenta como pre
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19923)
+[Clase siguiente →](#cl-20307)
 
-### Clase 2 de 10: Cosmovisión cristiana: Dios existe, creación caída y redención {#cl-19923}
+### Clase 2 de 10: Cosmovisión cristiana: Dios existe, creación caída y redención {#cl-20307}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cosmovisión cristiana: Dios existe, creación caída y redención» (unidad 1, objetivo 2): según el programa evangélico, la cosmovisión cristiana se organiza en tres axiomas: Dios existe, la creación está caída por la desobediencia humana y la redención es la restauración que esta tradición atribuye a Cristo; se describe como un marco que ordena la lectura de la Biblia, sin pretender demostrarlo ni exigir adhesión.
@@ -553,9 +553,9 @@ Respuesta: Un mundo creado por Dios, dañado por la desobediencia y restaurado, 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19922) · [Clase siguiente →](#cl-19924)
+[← Clase anterior](#cl-20306) · [Clase siguiente →](#cl-20308)
 
-### Clase 3 de 10: Creer en Dios como acto racional {#cl-19924}
+### Clase 3 de 10: Creer en Dios como acto racional {#cl-20308}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Creer en Dios como acto racional» (unidad 1, objetivo 3): el programa evangélico sostiene que creer en Dios no se opone a la razón: los textos hablan de que los rasgos de la creación hacen visible algo de Dios y de estar listo para dar razón de la esperanza con respeto; la apologética es, según el programa, la presentación razonada de la fe frente a la duda o la incredulidad, hecha con mansedumbre y sin descalificar a nadie.
@@ -781,9 +781,9 @@ Respuesta: La forma es válida, pero la primera premisa es falsa, así que la co
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19923) · [Clase siguiente →](#cl-19925)
+[← Clase anterior](#cl-20307) · [Clase siguiente →](#cl-20309)
 
-### Clase 4 de 10: Teorías que niegan a Dios: creación y evolución {#cl-19925}
+### Clase 4 de 10: Teorías que niegan a Dios: creación y evolución {#cl-20309}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Teorías que niegan a Dios: creación y evolución» (unidad 1, objetivo 4): el programa evangélico sostiene que las teorías basadas en la ciencia que descartan a Dios tienen «puntos de quiebre», es decir, preguntas que para esta tradición quedan sin responder; la clase distingue lo que la ciencia establece con su método (cómo ocurren los procesos naturales), lo que enseña la tradición (que Dios es el origen y el sentido) y lo que cada postura argumenta; dentro de las iglesias evangélicas hay lecturas distintas de la relación entre Génesis y la evolución.
@@ -1010,9 +1010,9 @@ Respuesta: Mezcla una enseñanza de fe con un juicio sobre el método de la cien
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19924) · [Clase siguiente →](#cl-19926)
+[← Clase anterior](#cl-20308) · [Clase siguiente →](#cl-20310)
 
-### Clase 5 de 10: Argumentos principales sobre la existencia de Dios {#cl-19926}
+### Clase 5 de 10: Argumentos principales sobre la existencia de Dios {#cl-20310}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Argumentos principales sobre la existencia de Dios» (unidad 1, objetivo 5): el programa evangélico presenta tres argumentos clásicos: el cosmológico (si el universo tuvo comienzo, necesita una causa), el teleológico (el orden y la complejidad sugieren un diseño) y el ontológico (la idea de un ser máximo incluiría su existencia); se tratan como argumentos con premisas, no como pruebas, y cada uno tiene objeciones que las personas no creyentes y algunos creyentes han planteado.
@@ -1245,9 +1245,9 @@ Respuesta: Cuestiona la premisa de que el universo comenzó a existir
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19925) · [Clase siguiente →](#cl-19927)
+[← Clase anterior](#cl-20309) · [Clase siguiente →](#cl-20311)
 
-### Clase 6 de 10: Argumentos de la obra creadora de Dios {#cl-19927}
+### Clase 6 de 10: Argumentos de la obra creadora de Dios {#cl-20311}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Argumentos de la obra creadora de Dios» (unidad 1, objetivo 6): según el programa evangélico, cuatro razones respaldan la obra creadora de Dios: que el universo tuvo causa, que sus leyes son ordenadas, que los seres vivos parecen diseñados y que los relatos bíblicos de la creación enseñan a Dios como origen; se presentan como argumentos con objeciones, y la clase señala que entre quienes aceptan la creación hay lecturas distintas de Génesis 1.
@@ -1524,9 +1524,9 @@ Respuesta: La cuarta se apoya en la autoridad de los textos, así que sirve sobr
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19926) · [Clase siguiente →](#cl-19928)
+[← Clase anterior](#cl-20310) · [Clase siguiente →](#cl-20312)
 
-### Clase 7 de 10: La creación y los atributos de Dios {#cl-19928}
+### Clase 7 de 10: La creación y los atributos de Dios {#cl-20312}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La creación y los atributos de Dios» (unidad 1, objetivo 7): según el programa evangélico, de la creación se deducen atributos de Dios: omnipotencia (poder sin límite), omnisciencia (conocimiento de todo) y omnipresencia (presencia en todo lugar); los textos hablan de un poder grande, de que nada se oculta a Dios y de que está cerca; la clase distingue el razonamiento que va de la creación al atributo de la afirmación de fe.
@@ -1764,9 +1764,9 @@ Respuesta: Es una inferencia, una lectura de la tradición y no una deducción l
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19927) · [Clase siguiente →](#cl-19929)
+[← Clase anterior](#cl-20311) · [Clase siguiente →](#cl-20313)
 
-### Clase 8 de 10: Dios existe, entonces es mi hacedor, dueño y juez {#cl-19929}
+### Clase 8 de 10: Dios existe, entonces es mi hacedor, dueño y juez {#cl-20313}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Dios existe, entonces es mi hacedor, dueño y juez» (unidad 1, objetivo 8): según el programa evangélico, si Dios existe y creó el mundo, entonces es su dueño y puede exigir y juzgar; la clase trabaja la estructura «si… entonces…» y aclara que la conclusión solo vale para quien acepta la premisa; la tradición presenta el juicio como justicia de Dios, no como amenaza a quien piensa distinto.
@@ -1988,9 +1988,9 @@ Respuesta: No: el patio pudo mojarse por otra causa
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19928) · [Clase siguiente →](#cl-19930)
+[← Clase anterior](#cl-20312) · [Clase siguiente →](#cl-20314)
 
-### Clase 9 de 10: Revelación general y revelación especial {#cl-19930}
+### Clase 9 de 10: Revelación general y revelación especial {#cl-20314}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Revelación general y revelación especial» (unidad 1, objetivo 9): según el programa evangélico, Dios se da a conocer de dos modos: la revelación general, que sería accesible a todos a través de la creación, y la revelación especial, que los textos presentan en la persona de Jesús y en la Biblia; la tradición enseña que la fe se apoya en esa revelación y no en un salto al vacío.
@@ -2237,9 +2237,9 @@ Respuesta: Mirar los cuadros es la revelación general y que él hable de sí es
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19929) · [Clase siguiente →](#cl-19931)
+[← Clase anterior](#cl-20313) · [Clase siguiente →](#cl-20315)
 
-### Clase 10 de 10: Relación personal con Dios {#cl-19931}
+### Clase 10 de 10: Relación personal con Dios {#cl-20315}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Relación personal con Dios» (unidad 1, objetivo 10): según el programa evangélico, conocer a Dios no es solo conocer datos sobre Él sino una relación personal; los textos hablan de la vida eterna como conocer a Dios, del temor reverente como comienzo de la sabiduría y de crecer en carácter; la clase describe cómo lo entiende esta tradición y lo analiza sin pedir a nadie que lo adopte.
@@ -2471,7 +2471,7 @@ Respuesta: Que una relación implica trato, tiempo y confianza, y no solo repeti
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19930) · [Primera clase del OA siguiente →](rel-eva-4m-oar-02.md#cl-19932)
+[← Clase anterior](#cl-20314) · [Primera clase del OA siguiente →](rel-eva-4m-oar-02.md#cl-20316)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

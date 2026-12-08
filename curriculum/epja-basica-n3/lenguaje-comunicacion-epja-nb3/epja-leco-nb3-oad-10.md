@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20102) · [Clase 2](#cl-20103) · [Clase 3](#cl-20104) · [Clase 4](#cl-20105) · [Clase 5](#cl-20106) · [Clase 6](#cl-20107)
+**Clases de este OA:** [Clase 1](#cl-20486) · [Clase 2](#cl-20487) · [Clase 3](#cl-20488) · [Clase 4](#cl-20489) · [Clase 5](#cl-20490) · [Clase 6](#cl-20491)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Identificar oraciones interrogativas directas e indirectas en entrevistas {#cl-20102}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Identificar oraciones interrogativas directas e indirectas en entrevistas {#cl-20486}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «identificar oraciones interrogativas directas e indirectas en entrevistas» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Identificar oraciones interrogativas directas e indirectas en entrevistas.
@@ -248,9 +248,9 @@ Respuesta: Es una interrogativa indirecta
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leco-nb3-oad-09.md#cl-20101) · [Clase siguiente →](#cl-20103)
+[← Última clase del OA anterior](epja-leco-nb3-oad-09.md#cl-20485) · [Clase siguiente →](#cl-20487)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Identificar oraciones interrogativas directas e indirectas en entrevistas {#cl-20103}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Identificar oraciones interrogativas directas e indirectas en entrevistas {#cl-20487}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «identificar oraciones interrogativas directas e indirectas en entrevistas» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Identificar oraciones interrogativas directas e indirectas en entrevistas.
@@ -454,9 +454,9 @@ Respuesta: Cuándo (pregunta) y cuando (sin preguntar)
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20102) · [Clase siguiente →](#cl-20104)
+[← Clase anterior](#cl-20486) · [Clase siguiente →](#cl-20488)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Identificar oraciones interrogativas directas e indirectas en entrevistas {#cl-20104}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Identificar oraciones interrogativas directas e indirectas en entrevistas {#cl-20488}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «identificar oraciones interrogativas directas e indirectas en entrevistas» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Identificar oraciones interrogativas directas e indirectas en entrevistas.
@@ -663,9 +663,9 @@ Corrige las cuatro notas aplicando los tres pasos.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20103) · [Clase siguiente →](#cl-20105)
+[← Clase anterior](#cl-20487) · [Clase siguiente →](#cl-20489)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Identificar oraciones interrogativas directas e indirectas en entrevistas {#cl-20105}
+### Clase 4 de 6: Practicar juntos con apoyo: Identificar oraciones interrogativas directas e indirectas en entrevistas {#cl-20489}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «identificar oraciones interrogativas directas e indirectas en entrevistas» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Identificar oraciones interrogativas directas e indirectas en entrevistas.
@@ -872,9 +872,9 @@ Reescribe en estilo indirecto la pregunta citada y en estilo directo la primera 
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20104) · [Clase siguiente →](#cl-20106)
+[← Clase anterior](#cl-20488) · [Clase siguiente →](#cl-20490)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Identificar oraciones interrogativas directas e indirectas en entrevistas {#cl-20106}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Identificar oraciones interrogativas directas e indirectas en entrevistas {#cl-20490}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «identificar oraciones interrogativas directas e indirectas en entrevistas» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Identificar oraciones interrogativas directas e indirectas en entrevistas.
@@ -1080,9 +1080,9 @@ Reescribe el correo completo, corregido, y agrega una pregunta indirecta sobre p
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20105) · [Clase siguiente →](#cl-20107)
+[← Clase anterior](#cl-20489) · [Clase siguiente →](#cl-20491)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Identificar oraciones interrogativas directas e indirectas en entrevistas {#cl-20107}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Identificar oraciones interrogativas directas e indirectas en entrevistas {#cl-20491}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «identificar oraciones interrogativas directas e indirectas en entrevistas» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Identificar oraciones interrogativas directas e indirectas en entrevistas.
@@ -1286,7 +1286,7 @@ Respuesta: La respuesta no es coherente; debería nombrar a alguien
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20106) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-11.md#cl-20108)
+[← Clase anterior](#cl-20490) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-11.md#cl-20492)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

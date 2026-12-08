@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18461) · [Clase 2](#cl-18462) · [Clase 3](#cl-18463) · [Clase 4](#cl-18464) · [Clase 5](#cl-18465) · [Clase 6](#cl-18466)
+**Clases de este OA:** [Clase 1](#cl-18509) · [Clase 2](#cl-18510) · [Clase 3](#cl-18511) · [Clase 4](#cl-18512) · [Clase 5](#cl-18513) · [Clase 6](#cl-18514)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Organizar la información recopilada sobre una persona de la cultura chilena {#cl-18461}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Organizar la información recopilada sobre una persona de la cultura chilena {#cl-18509}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar la información recopilada sobre una persona de la cultura chilena» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Organizar la información recopilada sobre una persona de la cultura chilena.
@@ -248,9 +248,9 @@ Respuesta: 1995 fundación; 2005 con 45 puestos
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leli-nm1-oad-09.md#cl-18460) · [Clase siguiente →](#cl-18462)
+[← Última clase del OA anterior](epja-leli-nm1-oad-09.md#cl-18508) · [Clase siguiente →](#cl-18510)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Organizar la información recopilada sobre una persona de la cultura chilena {#cl-18462}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Organizar la información recopilada sobre una persona de la cultura chilena {#cl-18510}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar la información recopilada sobre una persona de la cultura chilena» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Organizar la información recopilada sobre una persona de la cultura chilena.
@@ -454,9 +454,9 @@ Respuesta: 2000: 20 puestos; 2010: 45 puestos
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18461) · [Clase siguiente →](#cl-18463)
+[← Clase anterior](#cl-18509) · [Clase siguiente →](#cl-18511)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Organizar la información recopilada sobre una persona de la cultura chilena {#cl-18463}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Organizar la información recopilada sobre una persona de la cultura chilena {#cl-18511}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar la información recopilada sobre una persona de la cultura chilena» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Organizar la información recopilada sobre una persona de la cultura chilena.
@@ -660,9 +660,9 @@ Respuesta: Se descarta del esquema
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18462) · [Clase siguiente →](#cl-18464)
+[← Clase anterior](#cl-18510) · [Clase siguiente →](#cl-18512)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Organizar la información recopilada sobre una persona de la cultura chilena {#cl-18464}
+### Clase 4 de 6: Practicar juntos con apoyo: Organizar la información recopilada sobre una persona de la cultura chilena {#cl-18512}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar la información recopilada sobre una persona de la cultura chilena» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Organizar la información recopilada sobre una persona de la cultura chilena.
@@ -866,9 +866,9 @@ Respuesta: Doña Clara organizó la feria. Ella llevó las cuentas
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18463) · [Clase siguiente →](#cl-18465)
+[← Clase anterior](#cl-18511) · [Clase siguiente →](#cl-18513)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Organizar la información recopilada sobre una persona de la cultura chilena {#cl-18465}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Organizar la información recopilada sobre una persona de la cultura chilena {#cl-18513}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar la información recopilada sobre una persona de la cultura chilena» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Organizar la información recopilada sobre una persona de la cultura chilena.
@@ -1072,9 +1072,9 @@ Respuesta: La feria comenzó en 1995 (Vega, 2012).
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18464) · [Clase siguiente →](#cl-18466)
+[← Clase anterior](#cl-18512) · [Clase siguiente →](#cl-18514)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Organizar la información recopilada sobre una persona de la cultura chilena {#cl-18466}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Organizar la información recopilada sobre una persona de la cultura chilena {#cl-18514}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «organizar la información recopilada sobre una persona de la cultura chilena» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Organizar la información recopilada sobre una persona de la cultura chilena.
@@ -1278,7 +1278,7 @@ Respuesta: Incumple el criterio 4; hay que agregar la cita
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18465) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-11.md#cl-18467)
+[← Clase anterior](#cl-18513) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-11.md#cl-18515)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

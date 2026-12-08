@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20216) · [Clase 2](#cl-20217) · [Clase 3](#cl-20218) · [Clase 4](#cl-20219) · [Clase 5](#cl-20220) · [Clase 6](#cl-20221)
+**Clases de este OA:** [Clase 1](#cl-20600) · [Clase 2](#cl-20601) · [Clase 3](#cl-20602) · [Clase 4](#cl-20603) · [Clase 5](#cl-20604) · [Clase 6](#cl-20605)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Expresar las razones y porcentajes que se encuentran en diferentes contextos {#cl-20216}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Expresar las razones y porcentajes que se encuentran en diferentes contextos {#cl-20600}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar las razones y porcentajes que se encuentran en diferentes contextos» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Expresar las razones y porcentajes que se encuentran en diferentes contextos.
@@ -248,9 +248,9 @@ Respuesta: 3 : 10
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nb3-oad-12.md#cl-20215) · [Clase siguiente →](#cl-20217)
+[← Última clase del OA anterior](epja-mate-nb3-oad-12.md#cl-20599) · [Clase siguiente →](#cl-20601)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Expresar las razones y porcentajes que se encuentran en diferentes contextos {#cl-20217}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Expresar las razones y porcentajes que se encuentran en diferentes contextos {#cl-20601}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar las razones y porcentajes que se encuentran en diferentes contextos» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Expresar las razones y porcentajes que se encuentran en diferentes contextos.
@@ -454,9 +454,9 @@ Respuesta: 90 %
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20216) · [Clase siguiente →](#cl-20218)
+[← Clase anterior](#cl-20600) · [Clase siguiente →](#cl-20602)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Expresar las razones y porcentajes que se encuentran en diferentes contextos {#cl-20218}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Expresar las razones y porcentajes que se encuentran en diferentes contextos {#cl-20602}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar las razones y porcentajes que se encuentran en diferentes contextos» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Expresar las razones y porcentajes que se encuentran en diferentes contextos.
@@ -661,9 +661,9 @@ Respuesta: 900
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20217) · [Clase siguiente →](#cl-20219)
+[← Clase anterior](#cl-20601) · [Clase siguiente →](#cl-20603)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Expresar las razones y porcentajes que se encuentran en diferentes contextos {#cl-20219}
+### Clase 4 de 6: Practicar juntos con apoyo: Expresar las razones y porcentajes que se encuentran en diferentes contextos {#cl-20603}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar las razones y porcentajes que se encuentran en diferentes contextos» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Expresar las razones y porcentajes que se encuentran en diferentes contextos.
@@ -867,9 +867,9 @@ Respuesta: El grupo B
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20218) · [Clase siguiente →](#cl-20220)
+[← Clase anterior](#cl-20602) · [Clase siguiente →](#cl-20604)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Expresar las razones y porcentajes que se encuentran en diferentes contextos {#cl-20220}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Expresar las razones y porcentajes que se encuentran en diferentes contextos {#cl-20604}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar las razones y porcentajes que se encuentran en diferentes contextos» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Expresar las razones y porcentajes que se encuentran en diferentes contextos.
@@ -1073,9 +1073,9 @@ Respuesta: $6.000
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20219) · [Clase siguiente →](#cl-20221)
+[← Clase anterior](#cl-20603) · [Clase siguiente →](#cl-20605)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Expresar las razones y porcentajes que se encuentran en diferentes contextos {#cl-20221}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Expresar las razones y porcentajes que se encuentran en diferentes contextos {#cl-20605}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar las razones y porcentajes que se encuentran en diferentes contextos» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Expresar las razones y porcentajes que se encuentran en diferentes contextos.
@@ -1279,7 +1279,7 @@ Respuesta: No
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20220) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-14.md#cl-20222)
+[← Clase anterior](#cl-20604) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-14.md#cl-20606)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

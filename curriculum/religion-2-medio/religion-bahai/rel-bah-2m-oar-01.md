@@ -47,9 +47,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19669) · [Clase 2](#cl-19670) · [Clase 3](#cl-19671) · [Clase 4](#cl-19672) · [Clase 5](#cl-19673) · [Clase 6](#cl-19674)
+**Clases de este OA:** [Clase 1](#cl-20053) · [Clase 2](#cl-20054) · [Clase 3](#cl-20055) · [Clase 4](#cl-20056) · [Clase 5](#cl-20057) · [Clase 6](#cl-20058)
 
-### Clase 1 de 6: Cambios que promueven la unidad humana {#cl-19669}
+### Clase 1 de 6: Cambios que promueven la unidad humana {#cl-20053}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Cambios que promueven la unidad humana» (unidad 1, objetivo 1): el programa bahá'í destaca cambios de los siglos XIX y XX, como el telégrafo, el ferrocarril y los acuerdos internacionales, que acercaron a pueblos y apoyan la idea de unidad humana.
@@ -253,9 +253,9 @@ Respuesta: La primera parte es un hecho que se comprueba y la segunda es una lec
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19670)
+[Clase siguiente →](#cl-20054)
 
-### Clase 2 de 6: El Báb, el Punto Primordial {#cl-19670}
+### Clase 2 de 6: El Báb, el Punto Primordial {#cl-20054}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El Báb, el Punto Primordial» (unidad 1, objetivo 2): según la fe bahá'í, en 1844 un joven comerciante de Shiraz llamado Mirza Alí Muhammad se presentó como el Báb, «la Puerta», anunciando a otro Mensajero; el programa lo llama Punto Primordial.
@@ -459,9 +459,9 @@ Respuesta: El año y la ciudad se ubican con fuentes históricas; el anuncio de 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19669) · [Clase siguiente →](#cl-19671)
+[← Clase anterior](#cl-20053) · [Clase siguiente →](#cl-20055)
 
-### Clase 3 de 6: Antecedentes de Bahá'u'lláh {#cl-19671}
+### Clase 3 de 6: Antecedentes de Bahá'u'lláh {#cl-20055}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Antecedentes de Bahá'u'lláh» (unidad 1, objetivo 2): la fe bahá'í cuenta que Mirza Husayn Alí, llamado Bahá'u'lláh, nació en Teherán en 1817, apoyó al Báb y en 1863 declaró ser el Mensajero anunciado por él.
@@ -665,9 +665,9 @@ Respuesta: Coinciden en el apoyo al Báb y difieren en cómo tratan la declaraci
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19670) · [Clase siguiente →](#cl-19672)
+[← Clase anterior](#cl-20054) · [Clase siguiente →](#cl-20056)
 
-### Clase 4 de 6: Bahá'u'lláh, Mensajero para esta época {#cl-19672}
+### Clase 4 de 6: Bahá'u'lláh, Mensajero para esta época {#cl-20056}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Bahá'u'lláh, Mensajero para esta época» (unidad 1, objetivo 3): según la fe bahá'í, Bahá'u'lláh es el Mensajero de Dios para esta época y su mensaje central es la unidad de Dios, de la religión y de la humanidad.
@@ -871,9 +871,9 @@ Respuesta: Proponer una reunión con una tarea compartida aplica la unidad de la
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19671) · [Clase siguiente →](#cl-19673)
+[← Clase anterior](#cl-20055) · [Clase siguiente →](#cl-20057)
 
-### Clase 5 de 6: Los doce principios, primera parte {#cl-19673}
+### Clase 5 de 6: Los doce principios, primera parte {#cl-20057}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Los doce principios, primera parte» (unidad 1, objetivo 3): una lista habitual de la fe bahá'í incluye la unidad de Dios, la unidad de la religión, la unidad de la humanidad, la búsqueda independiente de la verdad, la armonía entre ciencia y religión y la igualdad de hombres y mujeres.
@@ -1077,9 +1077,9 @@ Respuesta: Lía aplica el principio comparando la noticia con varias fuentes ant
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19672) · [Clase siguiente →](#cl-19674)
+[← Clase anterior](#cl-20056) · [Clase siguiente →](#cl-20058)
 
-### Clase 6 de 6: Los doce principios, segunda parte {#cl-19674}
+### Clase 6 de 6: Los doce principios, segunda parte {#cl-20058}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Los doce principios, segunda parte» (unidad 1, objetivo 3): la misma lista incluye la eliminación de los prejuicios, la educación universal, un idioma auxiliar común, la paz mundial, la solución espiritual de los problemas económicos y una forma de gobierno mundial.
@@ -1283,7 +1283,7 @@ Respuesta: La agrupación es una decisión del curso y puede discutirse, pero la
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19673) · [Primera clase del OA siguiente →](rel-bah-2m-oar-02.md#cl-19675)
+[← Clase anterior](#cl-20057) · [Primera clase del OA siguiente →](rel-bah-2m-oar-02.md#cl-20059)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19947) · [Clase 2](#cl-19948) · [Clase 3](#cl-19949) · [Clase 4](#cl-19950) · [Clase 5](#cl-19951)
+**Clases de este OA:** [Clase 1](#cl-20331) · [Clase 2](#cl-20332) · [Clase 3](#cl-20333) · [Clase 4](#cl-20334) · [Clase 5](#cl-20335)
 
-### Clase 1 de 5: La arqueología y la veracidad de la Biblia {#cl-19947}
+### Clase 1 de 5: La arqueología y la veracidad de la Biblia {#cl-20331}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La arqueología y la veracidad de la Biblia» (unidad 5, objetivo 1): según el programa evangélico, la arqueología confirma la veracidad de la Biblia; sus defensores citan lugares y relatos como la torre de Babel, el palacio de Jericó o el estanque de Gabaón como ejemplos; la clase presenta ese argumento con su alcance (la arqueología puede corroborar que un lugar, un nombre o una costumbre existieron) y sus límites (no prueba afirmaciones religiosas y los especialistas discuten muchas interpretaciones).
@@ -320,9 +320,9 @@ Respuesta: Describir qué se halló, indicar qué relato se relaciona y señalar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-4m-oar-04.md#cl-19946) · [Clase siguiente →](#cl-19948)
+[← Última clase del OA anterior](rel-eva-4m-oar-04.md#cl-20330) · [Clase siguiente →](#cl-20332)
 
-### Clase 2 de 5: Profecías cumplidas {#cl-19948}
+### Clase 2 de 5: Profecías cumplidas {#cl-20332}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Profecías cumplidas» (unidad 5, objetivo 2): según el programa evangélico, las profecías cumplidas muestran que la Biblia es confiable; la clase examina ejemplos con la estructura de un argumento (qué dice el texto antes, qué cuenta el texto después, qué interpretaciones hay) e incluye las objeciones: que algunos textos fueron escritos tras los hechos, que algunas profecías son ambiguas y que otras tradiciones, como la judía, leen varios pasajes de otro modo.
@@ -557,9 +557,9 @@ Respuesta: No: es tan general que casi cualquier hecho la cumpliría
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19947) · [Clase siguiente →](#cl-19949)
+[← Clase anterior](#cl-20331) · [Clase siguiente →](#cl-20333)
 
-### Clase 3 de 5: La unidad de la Biblia {#cl-19949}
+### Clase 3 de 5: La unidad de la Biblia {#cl-20333}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La unidad de la Biblia» (unidad 5, objetivo 3): según el programa evangélico, la Biblia muestra una unidad sobrenatural: diversos autores, épocas y lugares comparten un hilo conductor; los textos dicen que toda la Escritura es inspirada y que sus autores hablaron movidos por Dios; la clase presenta el argumento con las objeciones de quienes destacan la diversidad de géneros y de puntos de vista dentro de la Biblia.
@@ -778,9 +778,9 @@ Respuesta: Si la unidad es de tema, de relato o de autoría
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19948) · [Clase siguiente →](#cl-19950)
+[← Clase anterior](#cl-20332) · [Clase siguiente →](#cl-20334)
 
-### Clase 4 de 5: El canon de la Biblia y el Espíritu Santo {#cl-19950}
+### Clase 4 de 5: El canon de la Biblia y el Espíritu Santo {#cl-20334}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El canon de la Biblia y el Espíritu Santo» (unidad 5, objetivo 4): según el programa evangélico, el canon, es decir, la lista de libros reconocidos como Escritura, fue establecido por el testimonio del Espíritu Santo y no por una autoridad eclesiástica; la clase presenta esta postura, nota que los historiadores describen un reconocimiento gradual y que otras confesiones cristianas, como la católica y la ortodoxa, entienden el proceso de otro modo y no incluyen exactamente los mismos libros.
@@ -998,9 +998,9 @@ Respuesta: Las listas católica y ortodoxa incluyen más libros
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19949) · [Clase siguiente →](#cl-19951)
+[← Clase anterior](#cl-20333) · [Clase siguiente →](#cl-20335)
 
-### Clase 5 de 5: El efecto sobrenatural de la Biblia {#cl-19951}
+### Clase 5 de 5: El efecto sobrenatural de la Biblia {#cl-20335}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El efecto sobrenatural de la Biblia» (unidad 5, objetivo 5): según el programa evangélico, la Biblia tiene un carácter y un efecto sobrenaturales: los textos la describen como viva y eficaz, como luz para el camino y como palabra que permanece, y que enseña y anima; la clase explica cómo lo entiende la tradición, qué valor tiene el testimonio personal como experiencia y por qué un testimonio no funciona como prueba externa para otras personas.
@@ -1236,7 +1236,7 @@ Respuesta: Que nunca reemplazan la atención médica
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19950)
+[← Clase anterior](#cl-20334)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

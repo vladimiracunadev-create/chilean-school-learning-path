@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18413) · [Clase 2](#cl-18414) · [Clase 3](#cl-18415) · [Clase 4](#cl-18416) · [Clase 5](#cl-18417) · [Clase 6](#cl-18418)
+**Clases de este OA:** [Clase 1](#cl-18461) · [Clase 2](#cl-18462) · [Clase 3](#cl-18463) · [Clase 4](#cl-18464) · [Clase 5](#cl-18465) · [Clase 6](#cl-18466)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado {#cl-18413}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado {#cl-18461}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado.
@@ -250,9 +250,9 @@ Respuesta: Significa asustarse mucho; transmite impresión
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leli-nm1-oad-01.md#cl-18412) · [Clase siguiente →](#cl-18414)
+[← Última clase del OA anterior](epja-leli-nm1-oad-01.md#cl-18460) · [Clase siguiente →](#cl-18462)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado {#cl-18414}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado {#cl-18462}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado.
@@ -458,9 +458,9 @@ Respuesta: Comparación, con personificación
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18413) · [Clase siguiente →](#cl-18415)
+[← Clase anterior](#cl-18461) · [Clase siguiente →](#cl-18463)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado {#cl-18415}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado {#cl-18463}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado.
@@ -667,9 +667,9 @@ Respuesta: La espera une a quienes la comparten
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18414) · [Clase siguiente →](#cl-18416)
+[← Clase anterior](#cl-18462) · [Clase siguiente →](#cl-18464)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado {#cl-18416}
+### Clase 4 de 6: Practicar juntos con apoyo: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado {#cl-18464}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado.
@@ -874,9 +874,9 @@ Respuesta: Rima asonante
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18415) · [Clase siguiente →](#cl-18417)
+[← Clase anterior](#cl-18463) · [Clase siguiente →](#cl-18465)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado {#cl-18417}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado {#cl-18465}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado.
@@ -1082,9 +1082,9 @@ Respuesta: Comparación; alivio al terminar el turno
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18416) · [Clase siguiente →](#cl-18418)
+[← Clase anterior](#cl-18464) · [Clase siguiente →](#cl-18466)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado {#cl-18418}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado {#cl-18466}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Analizar un poema a partir de los significados o efectos del lenguaje en sentido figurado.
@@ -1291,7 +1291,7 @@ Respuesta: Cumple tres criterios y medio
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18417) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-03.md#cl-18419)
+[← Clase anterior](#cl-18465) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-03.md#cl-18467)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

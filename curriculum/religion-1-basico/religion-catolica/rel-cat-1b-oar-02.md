@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19001) · [Clase 2](#cl-19002) · [Clase 3](#cl-19003) · [Clase 4](#cl-19004) · [Clase 5](#cl-19005) · [Clase 6](#cl-19006)
+**Clases de este OA:** [Clase 1](#cl-19385) · [Clase 2](#cl-19386) · [Clase 3](#cl-19387) · [Clase 4](#cl-19388) · [Clase 5](#cl-19389) · [Clase 6](#cl-19390)
 
-### Clase 1 de 6: Quiénes nos acompañan cada día {#cl-19001}
+### Clase 1 de 6: Quiénes nos acompañan cada día {#cl-19385}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «mis relaciones con los demás y con la naturaleza» mediante la etapa de experiencia y preguntas de partida: las personas necesitan de otras para vivir y crecer; hay distintas familias y distintas personas que cuidan.
@@ -256,9 +256,9 @@ Respuesta: Atiende su salud
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-1b-oar-01.md#cl-19000) · [Clase siguiente →](#cl-19002)
+[← Última clase del OA anterior](rel-cat-1b-oar-01.md#cl-19384) · [Clase siguiente →](#cl-19386)
 
-### Clase 2 de 6: El relato: Rut acompaña a Noemí {#cl-19002}
+### Clase 2 de 6: El relato: Rut acompaña a Noemí {#cl-19386}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «mis relaciones con los demás y con la naturaleza» mediante la etapa de lo que dice la fuente: según el programa católico, la familia es un regalo; el libro de Rut cuenta cómo una joven no deja sola a su suegra.
@@ -479,9 +479,9 @@ Respuesta: Noemí
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19001) · [Clase siguiente →](#cl-19003)
+[← Clase anterior](#cl-19385) · [Clase siguiente →](#cl-19387)
 
-### Clase 3 de 6: Palabras para entender: amistad y acuerdo {#cl-19003}
+### Clase 3 de 6: Palabras para entender: amistad y acuerdo {#cl-19387}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «mis relaciones con los demás y con la naturaleza» mediante la etapa de comprensión y vocabulario: una amistad crece con tiempo, respeto y gestos de cariño; un acuerdo se logra conversando.
@@ -698,9 +698,9 @@ Respuesta: Es un gesto de amistad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19002) · [Clase siguiente →](#cl-19004)
+[← Clase anterior](#cl-19386) · [Clase siguiente →](#cl-19388)
 
-### Clase 4 de 6: Rasgos que aprendemos de otros {#cl-19004}
+### Clase 4 de 6: Rasgos que aprendemos de otros {#cl-19388}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «mis relaciones con los demás y con la naturaleza» mediante la etapa de ejemplo aplicado a la vida: de las personas cercanas se aprenden modos de hablar, ayudar, cocinar o celebrar.
@@ -910,9 +910,9 @@ Respuesta: No lo copia y pide con calma
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19003) · [Clase siguiente →](#cl-19005)
+[← Clase anterior](#cl-19387) · [Clase siguiente →](#cl-19389)
 
-### Clase 5 de 6: Resolvemos problemas conversando {#cl-19005}
+### Clase 5 de 6: Resolvemos problemas conversando {#cl-19389}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «mis relaciones con los demás y con la naturaleza» mediante la etapa de diálogo y reflexión: escuchar, esperar el turno y pedir ayuda favorecen una buena convivencia, se tenga o no la misma creencia.
@@ -1124,9 +1124,9 @@ Respuesta: Pide ayuda a un adulto
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19004) · [Clase siguiente →](#cl-19006)
+[← Clase anterior](#cl-19388) · [Clase siguiente →](#cl-19390)
 
-### Clase 6 de 6: Repasamos nuestras relaciones {#cl-19006}
+### Clase 6 de 6: Repasamos nuestras relaciones {#cl-19390}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «mis relaciones con los demás y con la naturaleza» mediante la etapa de cierre y autoevaluación: repasar quiénes cuidan, la historia de Rut, la amistad, los acuerdos y el cuidado de un ser vivo.
@@ -1339,7 +1339,7 @@ Respuesta: Ambas necesitan cuidado constante
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19005) · [Primera clase del OA siguiente →](rel-cat-1b-oar-05.md#cl-19007)
+[← Clase anterior](#cl-19389) · [Primera clase del OA siguiente →](rel-cat-1b-oar-05.md#cl-19391)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

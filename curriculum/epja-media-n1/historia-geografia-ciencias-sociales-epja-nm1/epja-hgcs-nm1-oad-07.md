@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18347) · [Clase 2](#cl-18348) · [Clase 3](#cl-18349) · [Clase 4](#cl-18350) · [Clase 5](#cl-18351) · [Clase 6](#cl-18352)
+**Clases de este OA:** [Clase 1](#cl-18395) · [Clase 2](#cl-18396) · [Clase 3](#cl-18397) · [Clase 4](#cl-18398) · [Clase 5](#cl-18399) · [Clase 6](#cl-18400)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias {#cl-18347}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias {#cl-18395}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «caracterizar conflictos globales y regionales del siglo xx y sus consecuencias» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias.
@@ -249,9 +249,9 @@ Respuesta: 4 años
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-hgcs-nm1-oad-06.md#cl-18346) · [Clase siguiente →](#cl-18348)
+[← Última clase del OA anterior](epja-hgcs-nm1-oad-06.md#cl-18394) · [Clase siguiente →](#cl-18396)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias {#cl-18348}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias {#cl-18396}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «caracterizar conflictos globales y regionales del siglo xx y sus consecuencias» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias.
@@ -456,9 +456,9 @@ Respuesta: 17 años
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18347) · [Clase siguiente →](#cl-18349)
+[← Clase anterior](#cl-18395) · [Clase siguiente →](#cl-18397)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias {#cl-18349}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias {#cl-18397}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «caracterizar conflictos globales y regionales del siglo xx y sus consecuencias» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias.
@@ -663,9 +663,9 @@ Respuesta: Causa: rivalidades y alianzas. Desencadenante: el asesinato en Saraje
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18348) · [Clase siguiente →](#cl-18350)
+[← Clase anterior](#cl-18396) · [Clase siguiente →](#cl-18398)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias {#cl-18350}
+### Clase 4 de 6: Practicar juntos con apoyo: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias {#cl-18398}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «caracterizar conflictos globales y regionales del siglo xx y sus consecuencias» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias.
@@ -869,9 +869,9 @@ Respuesta: Partido único y propaganda
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18349) · [Clase siguiente →](#cl-18351)
+[← Clase anterior](#cl-18397) · [Clase siguiente →](#cl-18399)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias {#cl-18351}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias {#cl-18399}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «caracterizar conflictos globales y regionales del siglo xx y sus consecuencias» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias.
@@ -1076,9 +1076,9 @@ Respuesta: 17 años
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18350) · [Clase siguiente →](#cl-18352)
+[← Clase anterior](#cl-18398) · [Clase siguiente →](#cl-18400)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias {#cl-18352}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias {#cl-18400}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «caracterizar conflictos globales y regionales del siglo xx y sus consecuencias» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Caracterizar conflictos globales y regionales del siglo XX y sus consecuencias.
@@ -1282,7 +1282,7 @@ Respuesta: Sí, es correcta
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18351) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-08.md#cl-18353)
+[← Clase anterior](#cl-18399) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-08.md#cl-18401)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20210) · [Clase 2](#cl-20211) · [Clase 3](#cl-20212) · [Clase 4](#cl-20213) · [Clase 5](#cl-20214) · [Clase 6](#cl-20215)
+**Clases de este OA:** [Clase 1](#cl-20594) · [Clase 2](#cl-20595) · [Clase 3](#cl-20596) · [Clase 4](#cl-20597) · [Clase 5](#cl-20598) · [Clase 6](#cl-20599)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas {#cl-20210}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas {#cl-20594}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar estrategias asociadas al teorema de pitágoras para encontrar medidas» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas.
@@ -247,9 +247,9 @@ Respuesta: La esquina es recta
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nb3-oad-11.md#cl-20209) · [Clase siguiente →](#cl-20211)
+[← Última clase del OA anterior](epja-mate-nb3-oad-11.md#cl-20593) · [Clase siguiente →](#cl-20595)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas {#cl-20211}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas {#cl-20595}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar estrategias asociadas al teorema de pitágoras para encontrar medidas» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas.
@@ -453,9 +453,9 @@ Respuesta: 36 + 64 = 100
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20210) · [Clase siguiente →](#cl-20212)
+[← Clase anterior](#cl-20594) · [Clase siguiente →](#cl-20596)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas {#cl-20212}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas {#cl-20596}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar estrategias asociadas al teorema de pitágoras para encontrar medidas» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas.
@@ -658,9 +658,9 @@ Respuesta: 25
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20211) · [Clase siguiente →](#cl-20213)
+[← Clase anterior](#cl-20595) · [Clase siguiente →](#cl-20597)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas {#cl-20213}
+### Clase 4 de 6: Practicar juntos con apoyo: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas {#cl-20597}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar estrategias asociadas al teorema de pitágoras para encontrar medidas» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas.
@@ -863,9 +863,9 @@ Respuesta: Sí
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20212) · [Clase siguiente →](#cl-20214)
+[← Clase anterior](#cl-20596) · [Clase siguiente →](#cl-20598)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas {#cl-20214}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas {#cl-20598}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar estrategias asociadas al teorema de pitágoras para encontrar medidas» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas.
@@ -1068,9 +1068,9 @@ Respuesta: 13 m
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20213) · [Clase siguiente →](#cl-20215)
+[← Clase anterior](#cl-20597) · [Clase siguiente →](#cl-20599)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas {#cl-20215}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas {#cl-20599}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar estrategias asociadas al teorema de pitágoras para encontrar medidas» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Seleccionar estrategias asociadas al teorema de Pitágoras para encontrar medidas.
@@ -1273,7 +1273,7 @@ Respuesta: No es razonable
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20214) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-13.md#cl-20216)
+[← Clase anterior](#cl-20598) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-13.md#cl-20600)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

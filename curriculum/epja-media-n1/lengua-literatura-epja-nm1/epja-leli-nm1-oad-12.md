@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18473) · [Clase 2](#cl-18474) · [Clase 3](#cl-18475) · [Clase 4](#cl-18476) · [Clase 5](#cl-18477) · [Clase 6](#cl-18478)
+**Clases de este OA:** [Clase 1](#cl-18521) · [Clase 2](#cl-18522) · [Clase 3](#cl-18523) · [Clase 4](#cl-18524) · [Clase 5](#cl-18525) · [Clase 6](#cl-18526)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Evaluar su texto y lo reescriben {#cl-18473}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Evaluar su texto y lo reescriben {#cl-18521}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar su texto y lo reescriben» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Evaluar su texto y lo reescriben.
@@ -248,9 +248,9 @@ Respuesta: Se reescribe: «Pido hora el martes porque tengo libre»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leli-nm1-oad-11.md#cl-18472) · [Clase siguiente →](#cl-18474)
+[← Última clase del OA anterior](epja-leli-nm1-oad-11.md#cl-18520) · [Clase siguiente →](#cl-18522)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Evaluar su texto y lo reescriben {#cl-18474}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Evaluar su texto y lo reescriben {#cl-18522}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar su texto y lo reescriben» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Evaluar su texto y lo reescriben.
@@ -454,9 +454,9 @@ Respuesta: La clase es el lunes a las 18, en la sala 3
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18473) · [Clase siguiente →](#cl-18475)
+[← Clase anterior](#cl-18521) · [Clase siguiente →](#cl-18523)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Evaluar su texto y lo reescriben {#cl-18475}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Evaluar su texto y lo reescriben {#cl-18523}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar su texto y lo reescriben» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Evaluar su texto y lo reescriben.
@@ -660,9 +660,9 @@ Respuesta: Se deja un solo horario, el verificado
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18474) · [Clase siguiente →](#cl-18476)
+[← Clase anterior](#cl-18522) · [Clase siguiente →](#cl-18524)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Evaluar su texto y lo reescriben {#cl-18476}
+### Clase 4 de 6: Practicar juntos con apoyo: Evaluar su texto y lo reescriben {#cl-18524}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar su texto y lo reescriben» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Evaluar su texto y lo reescriben.
@@ -866,9 +866,9 @@ Respuesta: Llovió y se mojó la calle
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18475) · [Clase siguiente →](#cl-18477)
+[← Clase anterior](#cl-18523) · [Clase siguiente →](#cl-18525)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Evaluar su texto y lo reescriben {#cl-18477}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Evaluar su texto y lo reescriben {#cl-18525}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar su texto y lo reescriben» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Evaluar su texto y lo reescriben.
@@ -1072,9 +1072,9 @@ Respuesta: Se quita
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18476) · [Clase siguiente →](#cl-18478)
+[← Clase anterior](#cl-18524) · [Clase siguiente →](#cl-18526)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Evaluar su texto y lo reescriben {#cl-18478}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Evaluar su texto y lo reescriben {#cl-18526}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar su texto y lo reescriben» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Evaluar su texto y lo reescriben.
@@ -1278,7 +1278,7 @@ Respuesta: Se agrega la cita antes de entregar
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18477) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-13.md#cl-18479)
+[← Clase anterior](#cl-18525) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-13.md#cl-18527)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

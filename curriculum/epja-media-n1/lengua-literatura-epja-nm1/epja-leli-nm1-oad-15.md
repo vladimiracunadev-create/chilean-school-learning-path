@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18491) · [Clase 2](#cl-18492) · [Clase 3](#cl-18493) · [Clase 4](#cl-18494) · [Clase 5](#cl-18495) · [Clase 6](#cl-18496)
+**Clases de este OA:** [Clase 1](#cl-18539) · [Clase 2](#cl-18540) · [Clase 3](#cl-18541) · [Clase 4](#cl-18542) · [Clase 5](#cl-18543) · [Clase 6](#cl-18544)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Escribir una interpretación de una obra literaria {#cl-18491}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Escribir una interpretación de una obra literaria {#cl-18539}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «escribir una interpretación de una obra literaria» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Escribir una interpretación de una obra literaria.
@@ -248,9 +248,9 @@ Respuesta: El dato respalda la interpretación
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leli-nm1-oad-14.md#cl-18490) · [Clase siguiente →](#cl-18492)
+[← Última clase del OA anterior](epja-leli-nm1-oad-14.md#cl-18538) · [Clase siguiente →](#cl-18540)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Escribir una interpretación de una obra literaria {#cl-18492}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Escribir una interpretación de una obra literaria {#cl-18540}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «escribir una interpretación de una obra literaria» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Escribir una interpretación de una obra literaria.
@@ -455,9 +455,9 @@ Respuesta: Paráfrasis fiel a la frase
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18491) · [Clase siguiente →](#cl-18493)
+[← Clase anterior](#cl-18539) · [Clase siguiente →](#cl-18541)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Escribir una interpretación de una obra literaria {#cl-18493}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Escribir una interpretación de una obra literaria {#cl-18541}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «escribir una interpretación de una obra literaria» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Escribir una interpretación de una obra literaria.
@@ -662,9 +662,9 @@ Respuesta: Párrafo con tesis, dos evidencias y cierre
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18492) · [Clase siguiente →](#cl-18494)
+[← Clase anterior](#cl-18540) · [Clase siguiente →](#cl-18542)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Escribir una interpretación de una obra literaria {#cl-18494}
+### Clase 4 de 6: Practicar juntos con apoyo: Escribir una interpretación de una obra literaria {#cl-18542}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «escribir una interpretación de una obra literaria» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Escribir una interpretación de una obra literaria.
@@ -868,9 +868,9 @@ Respuesta: Interpretación con tesis
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18493) · [Clase siguiente →](#cl-18495)
+[← Clase anterior](#cl-18541) · [Clase siguiente →](#cl-18543)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Escribir una interpretación de una obra literaria {#cl-18495}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Escribir una interpretación de una obra literaria {#cl-18543}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «escribir una interpretación de una obra literaria» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Escribir una interpretación de una obra literaria.
@@ -1076,9 +1076,9 @@ Respuesta: Se parecen en desobedecer y asumir consecuencias; cambia la gravedad 
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18494) · [Clase siguiente →](#cl-18496)
+[← Clase anterior](#cl-18542) · [Clase siguiente →](#cl-18544)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Escribir una interpretación de una obra literaria {#cl-18496}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Escribir una interpretación de una obra literaria {#cl-18544}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «escribir una interpretación de una obra literaria» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Escribir una interpretación de una obra literaria.
@@ -1285,7 +1285,7 @@ Respuesta: Texto con tesis, evidencia y relación
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18495) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-16.md#cl-18497)
+[← Clase anterior](#cl-18543) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-16.md#cl-18545)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

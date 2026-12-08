@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-21052) · [Clase 2](#cl-21053) · [Clase 3](#cl-21054) · [Clase 4](#cl-21055) · [Clase 5](#cl-21056) · [Clase 6](#cl-21057) · [Clase 7](#cl-21058) · [Clase 8](#cl-21059)
+**Clases de este OA:** [Clase 1](#cl-21436) · [Clase 2](#cl-21437) · [Clase 3](#cl-21438) · [Clase 4](#cl-21439) · [Clase 5](#cl-21440) · [Clase 6](#cl-21441) · [Clase 7](#cl-21442) · [Clase 8](#cl-21443)
 
-### Clase 1 de 8: Escucho críticas dichas con guante blanco {#cl-21052}
+### Clase 1 de 8: Escucho críticas dichas con guante blanco {#cl-21436}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer la opinión real detrás de la atenuación. Pertenece al módulo «Matizar y sintetizar» de la unidad «Raisonner et synthétiser», donde se aprende a atenuar una opinión y resumir o sintetizar documentos para comunicarlos a otra persona.
@@ -297,9 +297,9 @@ Respuesta: No: tiene dudas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-4m-oam-09.md#cl-21051) · [Clase siguiente →](#cl-21053)
+[← Última clase del OA anterior](idi-fra-4m-oam-09.md#cl-21435) · [Clase siguiente →](#cl-21437)
 
-### Clase 2 de 8: Leo tres notas sobre objetos innovadores {#cl-21053}
+### Clase 2 de 8: Leo tres notas sobre objetos innovadores {#cl-21437}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: asociar cada información con su texto y resumirlo en una línea. Pertenece al módulo «Matizar y sintetizar» de la unidad «Raisonner et synthétiser», donde se aprende a atenuar una opinión y resumir o sintetizar documentos para comunicarlos a otra persona.
@@ -556,9 +556,9 @@ Respuesta: No: es lo que dice el vendedor.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21052) · [Clase siguiente →](#cl-21054)
+[← Clase anterior](#cl-21436) · [Clase siguiente →](#cl-21438)
 
-### Clase 3 de 8: Escribo titulares nominalizando oraciones {#cl-21054}
+### Clase 3 de 8: Escribo titulares nominalizando oraciones {#cl-21438}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: convertir verbos y adjetivos en sustantivos para condensar. Pertenece al módulo «Matizar y sintetizar» de la unidad «Raisonner et synthétiser», donde se aprende a atenuar una opinión y resumir o sintetizar documentos para comunicarlos a otra persona.
@@ -797,9 +797,9 @@ Respuesta: La rareté de l’eau.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21053) · [Clase siguiente →](#cl-21055)
+[← Clase anterior](#cl-21437) · [Clase siguiente →](#cl-21439)
 
-### Clase 4 de 8: Suavizo un desacuerdo entre colegas {#cl-21055}
+### Clase 4 de 8: Suavizo un desacuerdo entre colegas {#cl-21439}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: reformular juicios tajantes en un juego de roles. Pertenece al módulo «Matizar y sintetizar» de la unidad «Raisonner et synthétiser», donde se aprende a atenuar una opinión y resumir o sintetizar documentos para comunicarlos a otra persona.
@@ -1038,9 +1038,9 @@ Respuesta: Je ne suis pas convaincu ; on pourrait le tester.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21054) · [Clase siguiente →](#cl-21056)
+[← Clase anterior](#cl-21438) · [Clase siguiente →](#cl-21440)
 
-### Clase 5 de 8: Leo un artículo extenso sobre cuidar los océanos {#cl-21056}
+### Clase 5 de 8: Leo un artículo extenso sobre cuidar los océanos {#cl-21440}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: completar un esquema jerárquico de unas 300 palabras. Pertenece al módulo «Matizar y sintetizar» de la unidad «Raisonner et synthétiser», donde se aprende a atenuar una opinión y resumir o sintetizar documentos para comunicarlos a otra persona.
@@ -1307,9 +1307,9 @@ Respuesta: Les nuisances (las molestias).
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21055) · [Clase siguiente →](#cl-21057)
+[← Clase anterior](#cl-21439) · [Clase siguiente →](#cl-21441)
 
-### Clase 6 de 8: Escucho una explicación sobre un invento agrícola {#cl-21057}
+### Clase 6 de 8: Escucho una explicación sobre un invento agrícola {#cl-21441}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: tomar notas de problema, funcionamiento y utilidad. Pertenece al módulo «Matizar y sintetizar» de la unidad «Raisonner et synthétiser», donde se aprende a atenuar una opinión y resumir o sintetizar documentos para comunicarlos a otra persona.
@@ -1552,9 +1552,9 @@ Respuesta: pluie → arrêt.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21056) · [Clase siguiente →](#cl-21058)
+[← Clase anterior](#cl-21440) · [Clase siguiente →](#cl-21442)
 
-### Clase 7 de 8: Escribo la síntesis de dos documentos {#cl-21058}
+### Clase 7 de 8: Escribo la síntesis de dos documentos {#cl-21442}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: reunir en unas 100 palabras lo común y lo distinto. Pertenece al módulo «Matizar y sintetizar» de la unidad «Raisonner et synthétiser», donde se aprende a atenuar una opinión y resumir o sintetizar documentos para comunicarlos a otra persona.
@@ -1791,9 +1791,9 @@ Respuesta: A aime le matin, tandis que B préfère le soir.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21057) · [Clase siguiente →](#cl-21059)
+[← Clase anterior](#cl-21441) · [Clase siguiente →](#cl-21443)
 
-### Clase 8 de 8: Resumo un documento a quien no lo leyó {#cl-21059}
+### Clase 8 de 8: Resumo un documento a quien no lo leyó {#cl-21443}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: comunicar lo esencial y contestar sus preguntas. Pertenece al módulo «Matizar y sintetizar» de la unidad «Raisonner et synthétiser», donde se aprende a atenuar una opinión y resumir o sintetizar documentos para comunicarlos a otra persona.
@@ -2038,7 +2038,7 @@ Respuesta: Le texte ne le précise pas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21058) · [Primera clase del OA siguiente →](idi-fra-4m-oam-11.md#cl-21060)
+[← Clase anterior](#cl-21442) · [Primera clase del OA siguiente →](idi-fra-4m-oam-11.md#cl-21444)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18873) · [Clase 2](#cl-18874)
+**Clases de este OA:** [Clase 1](#cl-19065) · [Clase 2](#cl-19066)
 
-### Clase 1 de 2: Reconocer la idea y su vocabulario: Participar en un diálogo y comparten visiones personales sobre una controversia {#cl-18873}
+### Clase 1 de 2: Reconocer la idea y su vocabulario: Participar en un diálogo y comparten visiones personales sobre una controversia {#cl-19065}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «participar en un diálogo y comparten visiones personales sobre una controversia» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Participar en un diálogo y comparten visiones personales sobre una controversia.
@@ -248,9 +248,9 @@ Respuesta: La confianza y la responsabilidad
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-filo-nm1y2-oad-11.md#cl-18872) · [Clase siguiente →](#cl-18874)
+[← Última clase del OA anterior](epja-filo-nm1y2-oad-11.md#cl-19064) · [Clase siguiente →](#cl-19066)
 
-### Clase 2 de 2: Aplicar a una situación de trabajo, hogar o comunidad: Participar en un diálogo y comparten visiones personales sobre una controversia {#cl-18874}
+### Clase 2 de 2: Aplicar a una situación de trabajo, hogar o comunidad: Participar en un diálogo y comparten visiones personales sobre una controversia {#cl-19066}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «participar en un diálogo y comparten visiones personales sobre una controversia» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Participar en un diálogo y comparten visiones personales sobre una controversia.
@@ -454,7 +454,7 @@ Respuesta: La tesis
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18873) · [Primera clase del OA siguiente →](epja-filo-nm1y2-oad-13.md#cl-18875)
+[← Clase anterior](#cl-19065) · [Primera clase del OA siguiente →](epja-filo-nm1y2-oad-13.md#cl-19067)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

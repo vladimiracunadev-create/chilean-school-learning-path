@@ -48,9 +48,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19124) · [Clase 2](#cl-19125) · [Clase 3](#cl-19126)
+**Clases de este OA:** [Clase 1](#cl-19508) · [Clase 2](#cl-19509) · [Clase 3](#cl-19510)
 
-### Clase 1 de 3: Una voz que pide escuchar a Jesús {#cl-19124}
+### Clase 1 de 3: Una voz que pide escuchar a Jesús {#cl-19508}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Una voz que pide escuchar a Jesús» (unidad 1, objetivo 1): Mateo cuenta que Jesús subió a un monte con tres discípulos y que una voz pidió escuchar a Jesús; el programa ortodoxo enseña que Dios se comunica en Jesús.
@@ -268,9 +268,9 @@ Respuesta: B, A, C
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19125)
+[Clase siguiente →](#cl-19509)
 
-### Clase 2 de 3: La oración: hablar con Dios {#cl-19125}
+### Clase 2 de 3: La oración: hablar con Dios {#cl-19509}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «La oración: hablar con Dios» (unidad 1, objetivo 2): Lucas cuenta que los discípulos pidieron a Jesús que les enseñara a orar y Jesús les enseñó una oración breve; el programa ortodoxo valora la oración como comunicación con Dios.
@@ -487,9 +487,9 @@ Respuesta: Saludar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19124) · [Clase siguiente →](#cl-19126)
+[← Clase anterior](#cl-19508) · [Clase siguiente →](#cl-19510)
 
-### Clase 3 de 3: El amor mejora cómo nos hablamos {#cl-19126}
+### Clase 3 de 3: El amor mejora cómo nos hablamos {#cl-19510}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «El amor mejora cómo nos hablamos» (unidad 1, objetivo 3): Juan cuenta que Jesús pidió a sus discípulos amarse unos a otros; según el programa ortodoxo, solo desde el amor se construye una sociedad mejor al comunicarse.
@@ -705,7 +705,7 @@ Respuesta: «Perdón, te escucho»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19125)
+[← Clase anterior](#cl-19509)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19708) · [Clase 2](#cl-19709) · [Clase 3](#cl-19710) · [Clase 4](#cl-19711) · [Clase 5](#cl-19712) · [Clase 6](#cl-19713)
+**Clases de este OA:** [Clase 1](#cl-20092) · [Clase 2](#cl-20093) · [Clase 3](#cl-20094) · [Clase 4](#cl-20095) · [Clase 5](#cl-20096) · [Clase 6](#cl-20097)
 
-### Clase 1 de 6: Preguntas que vuelven en cada época {#cl-19708}
+### Clase 1 de 6: Preguntas que vuelven en cada época {#cl-20092}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las grandes preguntas sobre el sentido de la vida y la misión» mediante la etapa de experiencia y preguntas de partida: Gaudium et spes recoge preguntas que muchas personas se hacen: qué es el ser humano, qué sentido tienen el dolor, el mal y la muerte, y qué hay después de esta vida; el salmo 8 también pregunta qué es el ser humano al contemplar el cielo.
@@ -269,9 +269,9 @@ Respuesta: La pregunta nace al contemplar el cielo; la respuesta afirma, desde l
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-2m-oar-04.md#cl-19707) · [Clase siguiente →](#cl-19709)
+[← Última clase del OA anterior](rel-cat-2m-oar-04.md#cl-20091) · [Clase siguiente →](#cl-20093)
 
-### Clase 2 de 6: Qohélet: una búsqueda sin respuestas fáciles {#cl-19709}
+### Clase 2 de 6: Qohélet: una búsqueda sin respuestas fáciles {#cl-20093}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las grandes preguntas sobre el sentido de la vida y la misión» mediante la etapa de lo que dice la fuente: el libro del Eclesiastés presenta a un sabio que pregunta qué provecho deja tanto esfuerzo, insiste en que muchas cosas son pasajeras como un soplo y observa que hay un tiempo para cada cosa.
@@ -495,9 +495,9 @@ Respuesta: Que las etapas cambian y piden distintas acciones, sin que el texto i
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19708) · [Clase siguiente →](#cl-19710)
+[← Clase anterior](#cl-20092) · [Clase siguiente →](#cl-20094)
 
-### Clase 3 de 6: Sentido, misión y el Espíritu Santo {#cl-19710}
+### Clase 3 de 6: Sentido, misión y el Espíritu Santo {#cl-20094}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las grandes preguntas sobre el sentido de la vida y la misión» mediante la etapa de comprensión y vocabulario: en esta tradición se enseña que el Espíritu Santo ayuda a comprender y orienta la búsqueda; el evangelio de Juan cuenta que Jesús prometió a sus discípulos un defensor que les enseñaría, les recordaría sus palabras y los guiaría hacia la verdad.
@@ -712,9 +712,9 @@ Respuesta: En la tradición católica se enseña, a partir de Juan 14,26 y 16,13
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19709) · [Clase siguiente →](#cl-19711)
+[← Clase anterior](#cl-20093) · [Clase siguiente →](#cl-20095)
 
-### Clase 4 de 6: Un hombre que busca y Nicodemo {#cl-19711}
+### Clase 4 de 6: Un hombre que busca y Nicodemo {#cl-20095}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las grandes preguntas sobre el sentido de la vida y la misión» mediante la etapa de ejemplo aplicado a la vida: Marcos cuenta que un hombre preguntó a Jesús qué hacer para heredar la vida eterna y se fue triste ante su propuesta, porque tenía muchos bienes; Juan cuenta que Nicodemo fue de noche a conversar con Jesús, quien le habló de nacer de nuevo por el Espíritu.
@@ -941,9 +941,9 @@ Respuesta: Que Jesús se refiere a otro tipo de nacimiento, una transformación 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19710) · [Clase siguiente →](#cl-19712)
+[← Clase anterior](#cl-20094) · [Clase siguiente →](#cl-20096)
 
-### Clase 5 de 6: Diálogo: preguntas compartidas, respuestas diversas {#cl-19712}
+### Clase 5 de 6: Diálogo: preguntas compartidas, respuestas diversas {#cl-20096}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las grandes preguntas sobre el sentido de la vida y la misión» mediante la etapa de diálogo y reflexión: Nostra aetate enseña que las personas esperan de las religiones respuesta a los enigmas de la condición humana; la filosofía, como en el Sócrates que presenta Platón, defiende examinar la propia vida, y pueblos originarios como el mapuche entienden el buen vivir en relación con la comunidad y la tierra.
@@ -1146,9 +1146,9 @@ Respuesta: Una versión justa dice que Sócrates propone revisar la propia vida 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19711) · [Clase siguiente →](#cl-19713)
+[← Clase anterior](#cl-20095) · [Clase siguiente →](#cl-20097)
 
-### Clase 6 de 6: Cierre: un mapa de preguntas y misión {#cl-19713}
+### Clase 6 de 6: Cierre: un mapa de preguntas y misión {#cl-20097}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las grandes preguntas sobre el sentido de la vida y la misión» mediante la etapa de cierre y autoevaluación: repasar las preguntas existenciales, la voz del Eclesiastés, la promesa del Espíritu en Juan y el diálogo entre respuestas.
@@ -1370,7 +1370,7 @@ Respuesta: Una versión abierta es: «¿Qué papel puede tener la duda al buscar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19712) · [Primera clase del OA siguiente →](rel-cat-2m-oar-06.md#cl-19714)
+[← Clase anterior](#cl-20096) · [Primera clase del OA siguiente →](rel-cat-2m-oar-06.md#cl-20098)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

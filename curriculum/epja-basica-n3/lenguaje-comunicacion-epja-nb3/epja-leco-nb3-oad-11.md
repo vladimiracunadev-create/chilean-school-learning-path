@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20108) · [Clase 2](#cl-20109) · [Clase 3](#cl-20110) · [Clase 4](#cl-20111) · [Clase 5](#cl-20112) · [Clase 6](#cl-20113)
+**Clases de este OA:** [Clase 1](#cl-20492) · [Clase 2](#cl-20493) · [Clase 3](#cl-20494) · [Clase 4](#cl-20495) · [Clase 5](#cl-20496) · [Clase 6](#cl-20497)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar los recursos lingüísticos de cohesión en textos informativos {#cl-20108}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar los recursos lingüísticos de cohesión en textos informativos {#cl-20492}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los recursos lingüísticos de cohesión en textos informativos» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Analizar los recursos lingüísticos de cohesión en textos informativos.
@@ -251,9 +251,9 @@ Copia el texto en tu cuaderno y marca con flechas «ella», «allí», «además
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leco-nb3-oad-10.md#cl-20107) · [Clase siguiente →](#cl-20109)
+[← Última clase del OA anterior](epja-leco-nb3-oad-10.md#cl-20491) · [Clase siguiente →](#cl-20493)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar los recursos lingüísticos de cohesión en textos informativos {#cl-20109}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar los recursos lingüísticos de cohesión en textos informativos {#cl-20493}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los recursos lingüísticos de cohesión en textos informativos» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Analizar los recursos lingüísticos de cohesión en textos informativos.
@@ -457,9 +457,9 @@ Respuesta: El médico llegó. El doctor revisó la ficha.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20108) · [Clase siguiente →](#cl-20110)
+[← Clase anterior](#cl-20492) · [Clase siguiente →](#cl-20494)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar los recursos lingüísticos de cohesión en textos informativos {#cl-20110}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar los recursos lingüísticos de cohesión en textos informativos {#cl-20494}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los recursos lingüísticos de cohesión en textos informativos» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Analizar los recursos lingüísticos de cohesión en textos informativos.
@@ -665,9 +665,9 @@ Haz un esquema con los pasos del texto y anota al lado cada conector y su funci�
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20109) · [Clase siguiente →](#cl-20111)
+[← Clase anterior](#cl-20493) · [Clase siguiente →](#cl-20495)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Analizar los recursos lingüísticos de cohesión en textos informativos {#cl-20111}
+### Clase 4 de 6: Practicar juntos con apoyo: Analizar los recursos lingüísticos de cohesión en textos informativos {#cl-20495}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los recursos lingüísticos de cohesión en textos informativos» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Analizar los recursos lingüísticos de cohesión en textos informativos.
@@ -873,9 +873,9 @@ Subraya la cadena de referencia y escribe qué palabra se omite en dos lugares.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20110) · [Clase siguiente →](#cl-20112)
+[← Clase anterior](#cl-20494) · [Clase siguiente →](#cl-20496)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar los recursos lingüísticos de cohesión en textos informativos {#cl-20112}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar los recursos lingüísticos de cohesión en textos informativos {#cl-20496}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los recursos lingüísticos de cohesión en textos informativos» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Analizar los recursos lingüísticos de cohesión en textos informativos.
@@ -1079,9 +1079,9 @@ Respuesta: «Ello» resume que subió el pasaje
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20111) · [Clase siguiente →](#cl-20113)
+[← Clase anterior](#cl-20495) · [Clase siguiente →](#cl-20497)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar los recursos lingüísticos de cohesión en textos informativos {#cl-20113}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar los recursos lingüísticos de cohesión en textos informativos {#cl-20497}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los recursos lingüísticos de cohesión en textos informativos» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Analizar los recursos lingüísticos de cohesión en textos informativos.
@@ -1287,7 +1287,7 @@ Reescribe el texto con al menos tres recursos de cohesión, sin cambiar datos. A
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20112) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-12.md#cl-20114)
+[← Clase anterior](#cl-20496) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-12.md#cl-20498)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

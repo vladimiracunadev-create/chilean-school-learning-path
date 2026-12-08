@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20732) · [Clase 2](#cl-20733) · [Clase 3](#cl-20734) · [Clase 4](#cl-20735) · [Clase 5](#cl-20736) · [Clase 6](#cl-20737) · [Clase 7](#cl-20738) · [Clase 8](#cl-20739)
+**Clases de este OA:** [Clase 1](#cl-21116) · [Clase 2](#cl-21117) · [Clase 3](#cl-21118) · [Clase 4](#cl-21119) · [Clase 5](#cl-21120) · [Clase 6](#cl-21121) · [Clase 7](#cl-21122) · [Clase 8](#cl-21123)
 
-### Clase 1 de 8: Simulacro A2: anuncios y mensajes {#cl-20732}
+### Clase 1 de 8: Simulacro A2: anuncios y mensajes {#cl-21116}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: responder preguntas sobre interlocutores, lugar, tema y detalles con tres escuchas. Pertenece al módulo «Evaluación de la unidad 3» de la unidad «Choisir, conseiller, accueillir», donde se aprende a demostrar en las cuatro habilidades lo aprendido en la unidad y en el año con tareas orientadas al DELF A2.
@@ -277,9 +277,9 @@ Respuesta: 16.00 – 18.00
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-1m-oam-14.md#cl-20731) · [Clase siguiente →](#cl-20733)
+[← Última clase del OA anterior](idi-fra-1m-oam-14.md#cl-21115) · [Clase siguiente →](#cl-21117)
 
-### Clase 2 de 8: Simulacro A2: documentos de la vida diaria {#cl-20733}
+### Clase 2 de 8: Simulacro A2: documentos de la vida diaria {#cl-21117}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: resolver tareas sobre un correo, un aviso y un artículo breve. Pertenece al módulo «Evaluación de la unidad 3» de la unidad «Choisir, conseiller, accueillir», donde se aprende a demostrar en las cuatro habilidades lo aprendido en la unidad y en el año con tareas orientadas al DELF A2.
@@ -514,9 +514,9 @@ Respuesta: En el gimnasio Pasteur, con ejercicios sin agua.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20732) · [Clase siguiente →](#cl-20734)
+[← Clase anterior](#cl-21116) · [Clase siguiente →](#cl-21118)
 
-### Clase 3 de 8: Exposición de un tema polémico {#cl-20734}
+### Clase 3 de 8: Exposición de un tema polémico {#cl-21118}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: presentar y argumentar un punto de vista durante varios minutos con ejemplos. Pertenece al módulo «Evaluación de la unidad 3» de la unidad «Choisir, conseiller, accueillir», donde se aprende a demostrar en las cuatro habilidades lo aprendido en la unidad y en el año con tareas orientadas al DELF A2.
@@ -755,9 +755,9 @@ Respuesta: Laissez-moi réfléchir… Si c’est le cas, on pourrait demander au
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20733) · [Clase siguiente →](#cl-20735)
+[← Clase anterior](#cl-21117) · [Clase siguiente →](#cl-21119)
 
-### Clase 4 de 8: Simulacro A2: relato y respuesta {#cl-20735}
+### Clase 4 de 8: Simulacro A2: relato y respuesta {#cl-21119}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: narrar una experiencia pasada y responder una invitación dando razones. Pertenece al módulo «Evaluación de la unidad 3» de la unidad «Choisir, conseiller, accueillir», donde se aprende a demostrar en las cuatro habilidades lo aprendido en la unidad y en el año con tareas orientadas al DELF A2.
@@ -988,9 +988,9 @@ Respuesta: Merci, je ne pourrai pas à sept heures, mais j’arriverai à huit h
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20734) · [Clase siguiente →](#cl-20736)
+[← Clase anterior](#cl-21118) · [Clase siguiente →](#cl-21120)
 
-### Clase 5 de 8: Estrategias para lo que no se entendió {#cl-20736}
+### Clase 5 de 8: Estrategias para lo que no se entendió {#cl-21120}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: analizar los errores de escucha y practicar la búsqueda de palabras clave. Pertenece al módulo «Evaluación de la unidad 3» de la unidad «Choisir, conseiller, accueillir», donde se aprende a demostrar en las cuatro habilidades lo aprendido en la unidad y en el año con tareas orientadas al DELF A2.
@@ -1215,9 +1215,9 @@ Respuesta: La cita del martes ya no se puede hacer.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20735) · [Clase siguiente →](#cl-20737)
+[← Clase anterior](#cl-21119) · [Clase siguiente →](#cl-21121)
 
-### Clase 6 de 8: Texto de 300 palabras sobre estudiar en otra ciudad {#cl-20737}
+### Clase 6 de 8: Texto de 300 palabras sobre estudiar en otra ciudad {#cl-21121}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar problema y puntos de vista en un documento largo. Pertenece al módulo «Evaluación de la unidad 3» de la unidad «Choisir, conseiller, accueillir», donde se aprende a demostrar en las cuatro habilidades lo aprendido en la unidad y en el año con tareas orientadas al DELF A2.
@@ -1450,9 +1450,9 @@ Respuesta: Le preocupa la distancia, pero está orgulloso.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20736) · [Clase siguiente →](#cl-20738)
+[← Clase anterior](#cl-21120) · [Clase siguiente →](#cl-21122)
 
-### Clase 7 de 8: Diálogo final con el examinador {#cl-20738}
+### Clase 7 de 8: Diálogo final con el examinador {#cl-21122}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: responder preguntas personales y resolver una situación en pareja. Pertenece al módulo «Evaluación de la unidad 3» de la unidad «Choisir, conseiller, accueillir», donde se aprende a demostrar en las cuatro habilidades lo aprendido en la unidad y en el año con tareas orientadas al DELF A2.
@@ -1695,9 +1695,9 @@ Respuesta: C’est joli, mais ça dure peu. Que dirais-tu d’un album ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20737) · [Clase siguiente →](#cl-20739)
+[← Clase anterior](#cl-21121) · [Clase siguiente →](#cl-21123)
 
-### Clase 8 de 8: Balance del año y metas {#cl-20739}
+### Clase 8 de 8: Balance del año y metas {#cl-21123}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir unas 100 palabras que evalúen lo aprendido y fijen un plan. Pertenece al módulo «Evaluación de la unidad 3» de la unidad «Choisir, conseiller, accueillir», donde se aprende a demostrar en las cuatro habilidades lo aprendido en la unidad y en el año con tareas orientadas al DELF A2.
@@ -1926,7 +1926,7 @@ Respuesta: Je répéterai un dialogue deux fois par semaine.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20738)
+[← Clase anterior](#cl-21122)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

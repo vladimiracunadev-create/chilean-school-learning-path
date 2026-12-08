@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20812) · [Clase 2](#cl-20813) · [Clase 3](#cl-20814) · [Clase 4](#cl-20815) · [Clase 5](#cl-20816) · [Clase 6](#cl-20817) · [Clase 7](#cl-20818) · [Clase 8](#cl-20819)
+**Clases de este OA:** [Clase 1](#cl-21196) · [Clase 2](#cl-21197) · [Clase 3](#cl-21198) · [Clase 4](#cl-21199) · [Clase 5](#cl-21200) · [Clase 6](#cl-21201) · [Clase 7](#cl-21202) · [Clase 8](#cl-21203)
 
-### Clase 1 de 8: Escucho un debate sobre reciclar en el liceo {#cl-20812}
+### Clase 1 de 8: Escucho un debate sobre reciclar en el liceo {#cl-21196}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: completar una transcripción con las palabras que faltan. Pertenece al módulo «Opinar y defender la opinión» de la unidad «Réagir et argumenter», donde se aprende a expresar una opinión sobre un tema general y defenderla comparando ventajas e inconvenientes.
@@ -297,9 +297,9 @@ Respuesta: Passionnant.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-2m-oam-09.md#cl-20811) · [Clase siguiente →](#cl-20813)
+[← Última clase del OA anterior](idi-fra-2m-oam-09.md#cl-21195) · [Clase siguiente →](#cl-21197)
 
-### Clase 2 de 8: Leo ventajas e inconvenientes de la bicicleta {#cl-20813}
+### Clase 2 de 8: Leo ventajas e inconvenientes de la bicicleta {#cl-21197}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ordenar argumentos a favor y en contra. Pertenece al módulo «Opinar y defender la opinión» de la unidad «Réagir et argumenter», donde se aprende a expresar una opinión sobre un tema general y defenderla comparando ventajas e inconvenientes.
@@ -550,9 +550,9 @@ Respuesta: «Par contre».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20812) · [Clase siguiente →](#cl-20814)
+[← Clase anterior](#cl-21196) · [Clase siguiente →](#cl-21198)
 
-### Clase 3 de 8: Escribo gestos cotidianos para cuidar el ambiente {#cl-20814}
+### Clase 3 de 8: Escribo gestos cotidianos para cuidar el ambiente {#cl-21198}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: explicar en unas 100 palabras qué puede hacer cada persona. Pertenece al módulo «Opinar y defender la opinión» de la unidad «Réagir et argumenter», donde se aprende a expresar una opinión sobre un tema general y defenderla comparando ventajas e inconvenientes.
@@ -797,9 +797,9 @@ Respuesta: J’ai une gourde qui remplace les bouteilles.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20813) · [Clase siguiente →](#cl-20815)
+[← Clase anterior](#cl-21197) · [Clase siguiente →](#cl-21199)
 
-### Clase 4 de 8: Defiendo una postura sobre el cuidado del planeta {#cl-20815}
+### Clase 4 de 8: Defiendo una postura sobre el cuidado del planeta {#cl-21199}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: exponer un punto de vista frente a quien defiende el contrario. Pertenece al módulo «Opinar y defender la opinión» de la unidad «Réagir et argumenter», donde se aprende a expresar una opinión sobre un tema general y defenderla comparando ventajas e inconvenientes.
@@ -1042,9 +1042,9 @@ Respuesta: On pourrait essayer une semaine.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20814) · [Clase siguiente →](#cl-20816)
+[← Clase anterior](#cl-21198) · [Clase siguiente →](#cl-21200)
 
-### Clase 5 de 8: Leo un foro sobre estudiar con música {#cl-20816}
+### Clase 5 de 8: Leo un foro sobre estudiar con música {#cl-21200}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar quién está a favor, en contra o duda. Pertenece al módulo «Opinar y defender la opinión» de la unidad «Réagir et argumenter», donde se aprende a expresar una opinión sobre un tema general y defenderla comparando ventajas e inconvenientes.
@@ -1291,9 +1291,9 @@ Respuesta: En contra.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20815) · [Clase siguiente →](#cl-20817)
+[← Clase anterior](#cl-21199) · [Clase siguiente →](#cl-21201)
 
-### Clase 6 de 8: Preciso mis ideas usando relativos {#cl-20817}
+### Clase 6 de 8: Preciso mis ideas usando relativos {#cl-21201}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: unir ideas en voz alta con qui, que y où al opinar. Pertenece al módulo «Opinar y defender la opinión» de la unidad «Réagir et argumenter», donde se aprende a expresar una opinión sobre un tema general y defenderla comparando ventajas e inconvenientes.
@@ -1536,9 +1536,9 @@ Respuesta: C’est un parc où je cours.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20816) · [Clase siguiente →](#cl-20818)
+[← Clase anterior](#cl-21200) · [Clase siguiente →](#cl-21202)
 
-### Clase 7 de 8: Expongo ventajas e inconvenientes del internado {#cl-20818}
+### Clase 7 de 8: Expongo ventajas e inconvenientes del internado {#cl-21202}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: comparar dos caras de un tema antes de decidir. Pertenece al módulo «Opinar y defender la opinión» de la unidad «Réagir et argumenter», donde se aprende a expresar una opinión sobre un tema general y defenderla comparando ventajas e inconvenientes.
@@ -1787,9 +1787,9 @@ Respuesta: En revanche, on se fait de nouveaux amis.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20817) · [Clase siguiente →](#cl-20819)
+[← Clase anterior](#cl-21201) · [Clase siguiente →](#cl-21203)
 
-### Clase 8 de 8: Escucho opiniones sobre las vacaciones solidarias {#cl-20819}
+### Clase 8 de 8: Escucho opiniones sobre las vacaciones solidarias {#cl-21203}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer la tesis de cada persona y un argumento. Pertenece al módulo «Opinar y defender la opinión» de la unidad «Réagir et argumenter», donde se aprende a expresar una opinión sobre un tema general y defenderla comparando ventajas e inconvenientes.
@@ -2030,7 +2030,7 @@ Respuesta: No: solo en verano.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20818) · [Primera clase del OA siguiente →](idi-fra-2m-oam-11.md#cl-20820)
+[← Clase anterior](#cl-21202) · [Primera clase del OA siguiente →](idi-fra-2m-oam-11.md#cl-21204)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

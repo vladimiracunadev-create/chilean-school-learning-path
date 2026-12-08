@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20365) · [Clase 2](#cl-20366) · [Clase 3](#cl-20367) · [Clase 4](#cl-20368) · [Clase 5](#cl-20369)
+**Clases de este OA:** [Clase 1](#cl-20749) · [Clase 2](#cl-20750) · [Clase 3](#cl-20751) · [Clase 4](#cl-20752) · [Clase 5](#cl-20753)
 
-### Clase 1 de 5: Escucho felicitaciones y adivino la ocasión {#cl-20365}
+### Clase 1 de 5: Escucho felicitaciones y adivino la ocasión {#cl-20749}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: relacionar cada saludo festivo con su celebración. Pertenece al módulo «Felicitaciones y buenos deseos» de la unidad «Les vacances, les fêtes», donde se aprende a felicitar a alguien por un acontecimiento especial.
@@ -276,9 +276,9 @@ Respuesta: «Félicitations !».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-6b-oam-12.md#cl-20364) · [Clase siguiente →](#cl-20366)
+[← Última clase del OA anterior](idi-fra-6b-oam-12.md#cl-20748) · [Clase siguiente →](#cl-20750)
 
-### Clase 2 de 5: Leo tarjetas de cumpleaños {#cl-20366}
+### Clase 2 de 5: Leo tarjetas de cumpleaños {#cl-20750}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar remitente, destinatario y deseo. Pertenece al módulo «Felicitaciones y buenos deseos» de la unidad «Les vacances, les fêtes», donde se aprende a felicitar a alguien por un acontecimiento especial.
@@ -525,9 +525,9 @@ Respuesta: Que es alguien de confianza: su abuela.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20365) · [Clase siguiente →](#cl-20367)
+[← Clase anterior](#cl-20749) · [Clase siguiente →](#cl-20751)
 
-### Clase 3 de 5: Escucho cómo se celebra en dos países {#cl-20367}
+### Clase 3 de 5: Escucho cómo se celebra en dos países {#cl-20751}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: obtener información de un relato sobre fiestas. Pertenece al módulo «Felicitaciones y buenos deseos» de la unidad «Les vacances, les fêtes», donde se aprende a felicitar a alguien por un acontecimiento especial.
@@ -770,9 +770,9 @@ Respuesta: El clima: frío en Francia y calor en Chile.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20366) · [Clase siguiente →](#cl-20368)
+[← Clase anterior](#cl-20750) · [Clase siguiente →](#cl-20752)
 
-### Clase 4 de 5: Felicito y agradezco en voz alta {#cl-20368}
+### Clase 4 de 5: Felicito y agradezco en voz alta {#cl-20752}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: dar y recibir felicitaciones con entonación expresiva. Pertenece al módulo «Felicitaciones y buenos deseos» de la unidad «Les vacances, les fêtes», donde se aprende a felicitar a alguien por un acontecimiento especial.
@@ -1017,9 +1017,9 @@ Respuesta: «C’est pour vous, Madame».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20367) · [Clase siguiente →](#cl-20369)
+[← Clase anterior](#cl-20751) · [Clase siguiente →](#cl-20753)
 
-### Clase 5 de 5: Escribo una tarjeta para una ocasión {#cl-20369}
+### Clase 5 de 5: Escribo una tarjeta para una ocasión {#cl-20753}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar una tarjeta con deseo concordado. Pertenece al módulo «Felicitaciones y buenos deseos» de la unidad «Les vacances, les fêtes», donde se aprende a felicitar a alguien por un acontecimiento especial.
@@ -1256,7 +1256,7 @@ Respuesta: «Je vous souhaite un joyeux Noël».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20368) · [Primera clase del OA siguiente →](idi-fra-6b-oam-14.md#cl-20370)
+[← Clase anterior](#cl-20752) · [Primera clase del OA siguiente →](idi-fra-6b-oam-14.md#cl-20754)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19964) · [Clase 2](#cl-19965) · [Clase 3](#cl-19966) · [Clase 4](#cl-19967) · [Clase 5](#cl-19968) · [Clase 6](#cl-19969)
+**Clases de este OA:** [Clase 1](#cl-20348) · [Clase 2](#cl-20349) · [Clase 3](#cl-20350) · [Clase 4](#cl-20351) · [Clase 5](#cl-20352) · [Clase 6](#cl-20353)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar datos sobre Infecciones de transmisión sexual {#cl-19964}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar datos sobre Infecciones de transmisión sexual {#cl-20348}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar datos sobre infecciones de transmisión sexual» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Analizar datos sobre Infecciones de transmisión sexual.
@@ -248,9 +248,9 @@ Respuesta: Porque se puede tener una ITS sin molestias
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-cnat-nb3-oad-02.md#cl-19963) · [Clase siguiente →](#cl-19965)
+[← Última clase del OA anterior](epja-cnat-nb3-oad-02.md#cl-20347) · [Clase siguiente →](#cl-20349)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar datos sobre Infecciones de transmisión sexual {#cl-19965}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar datos sobre Infecciones de transmisión sexual {#cl-20349}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar datos sobre infecciones de transmisión sexual» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Analizar datos sobre Infecciones de transmisión sexual.
@@ -454,9 +454,9 @@ Respuesta: No son lo mismo
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19964) · [Clase siguiente →](#cl-19966)
+[← Clase anterior](#cl-20348) · [Clase siguiente →](#cl-20350)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar datos sobre Infecciones de transmisión sexual {#cl-19966}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar datos sobre Infecciones de transmisión sexual {#cl-20350}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar datos sobre infecciones de transmisión sexual» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Analizar datos sobre Infecciones de transmisión sexual.
@@ -660,9 +660,9 @@ Respuesta: No subió: se mantuvo en 10 %
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19965) · [Clase siguiente →](#cl-19967)
+[← Clase anterior](#cl-20349) · [Clase siguiente →](#cl-20351)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Analizar datos sobre Infecciones de transmisión sexual {#cl-19967}
+### Clase 4 de 6: Practicar juntos con apoyo: Analizar datos sobre Infecciones de transmisión sexual {#cl-20351}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar datos sobre infecciones de transmisión sexual» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Analizar datos sobre Infecciones de transmisión sexual.
@@ -866,9 +866,9 @@ Respuesta: Porque puede quedar piel expuesta
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19966) · [Clase siguiente →](#cl-19968)
+[← Clase anterior](#cl-20350) · [Clase siguiente →](#cl-20352)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar datos sobre Infecciones de transmisión sexual {#cl-19968}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar datos sobre Infecciones de transmisión sexual {#cl-20352}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar datos sobre infecciones de transmisión sexual» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Analizar datos sobre Infecciones de transmisión sexual.
@@ -1072,9 +1072,9 @@ Respuesta: 88 %
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19967) · [Clase siguiente →](#cl-19969)
+[← Clase anterior](#cl-20351) · [Clase siguiente →](#cl-20353)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar datos sobre Infecciones de transmisión sexual {#cl-19969}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar datos sobre Infecciones de transmisión sexual {#cl-20353}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar datos sobre infecciones de transmisión sexual» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Analizar datos sobre Infecciones de transmisión sexual.
@@ -1278,7 +1278,7 @@ Respuesta: «Cualquier persona expuesta puede contraer una ITS»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19968) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-04.md#cl-19970)
+[← Clase anterior](#cl-20352) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-04.md#cl-20354)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

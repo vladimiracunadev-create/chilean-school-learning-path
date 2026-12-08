@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19586) · [Clase 2](#cl-19587) · [Clase 3](#cl-19588) · [Clase 4](#cl-19589) · [Clase 5](#cl-19590)
+**Clases de este OA:** [Clase 1](#cl-19970) · [Clase 2](#cl-19971) · [Clase 3](#cl-19972) · [Clase 4](#cl-19973) · [Clase 5](#cl-19974)
 
-### Clase 1 de 5: Conocer a Dios, el primer paso {#cl-19586}
+### Clase 1 de 5: Conocer a Dios, el primer paso {#cl-19970}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Conocer a Dios, el primer paso» (unidad 1, objetivo 1): según la fe bahá'í, el primer deber de las personas es reconocer a Dios; se enseña que su esencia no se puede abarcar y que se lo conoce por sus obras y por sus Mensajeros.
@@ -255,9 +255,9 @@ Respuesta: Según la tradición, se conoce a Dios por sus obras y Mensajeros, no
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19587)
+[Clase siguiente →](#cl-19971)
 
-### Clase 2 de 5: Evidencias de Dios según la fe bahá'í {#cl-19587}
+### Clase 2 de 5: Evidencias de Dios según la fe bahá'í {#cl-19971}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Evidencias de Dios según la fe bahá'í» (unidad 1, objetivo 1): esta fe presenta como evidencias el orden y la belleza de la naturaleza, la vida y la existencia de los Mensajeros; son razones de la tradición, no pruebas científicas que todos deban aceptar.
@@ -460,9 +460,9 @@ Respuesta: Se la escucha con respeto, porque la clase presenta una evidencia de 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19586) · [Clase siguiente →](#cl-19588)
+[← Clase anterior](#cl-19970) · [Clase siguiente →](#cl-19972)
 
-### Clase 3 de 5: Dios y su criatura {#cl-19588}
+### Clase 3 de 5: Dios y su criatura {#cl-19972}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Dios y su criatura» (unidad 1, objetivo 2): según la fe bahá'í, Dios creó a los seres humanos para que lo conozcan y lo amen, y su relación se expresa en el amor de Dios por la criatura y en la guía que envía.
@@ -665,9 +665,9 @@ Respuesta: Esa frase es una meta propia y va en la segunda columna, no en la de 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19587) · [Clase siguiente →](#cl-19589)
+[← Clase anterior](#cl-19971) · [Clase siguiente →](#cl-19973)
 
-### Clase 4 de 5: El orden de la creación y el ser humano {#cl-19589}
+### Clase 4 de 5: El orden de la creación y el ser humano {#cl-19973}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El orden de la creación y el ser humano» (unidad 1, objetivo 2): según esta fe, la creación es ordenada y el ser humano es su expresión más perfecta porque puede conocer, amar y reflejar cualidades de Dios.
@@ -870,9 +870,9 @@ Respuesta: Según la tradición, la capacidad humana se vincula con responsabili
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19588) · [Clase siguiente →](#cl-19590)
+[← Clase anterior](#cl-19972) · [Clase siguiente →](#cl-19974)
 
-### Clase 5 de 5: Alma, mente y espíritu {#cl-19590}
+### Clase 5 de 5: Alma, mente y espíritu {#cl-19974}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Alma, mente y espíritu» (unidad 1, objetivo 2): la fe bahá'í enseña que el alma racional es la realidad propia de cada persona, la mente es un poder del alma y el espíritu es el aliento divino que le da vida espiritual.
@@ -1074,7 +1074,7 @@ Respuesta: El dato describe el cerebro; la enseñanza sobre el alma pertenece a 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19589) · [Primera clase del OA siguiente →](rel-bah-1m-oar-02.md#cl-19591)
+[← Clase anterior](#cl-19973) · [Primera clase del OA siguiente →](rel-bah-1m-oar-02.md#cl-19975)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

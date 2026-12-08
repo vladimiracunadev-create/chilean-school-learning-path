@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20836) · [Clase 2](#cl-20837) · [Clase 3](#cl-20838) · [Clase 4](#cl-20839) · [Clase 5](#cl-20840) · [Clase 6](#cl-20841) · [Clase 7](#cl-20842) · [Clase 8](#cl-20843)
+**Clases de este OA:** [Clase 1](#cl-21220) · [Clase 2](#cl-21221) · [Clase 3](#cl-21222) · [Clase 4](#cl-21223) · [Clase 5](#cl-21224) · [Clase 6](#cl-21225) · [Clase 7](#cl-21226) · [Clase 8](#cl-21227)
 
-### Clase 1 de 8: Escucho testimonios sobre fumar a los quince {#cl-20836}
+### Clase 1 de 8: Escucho testimonios sobre fumar a los quince {#cl-21220}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: clasificar cada voz a favor o en contra de una prohibición. Pertenece al módulo «Argumentar de forma coherente» de la unidad «Vers le DELF A2», donde se aprende a exponer una opinión y encadenar causas y consecuencias en un argumento simple.
@@ -283,9 +283,9 @@ Respuesta: Apoya la prohibición solo de noche.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-2m-oam-12.md#cl-20835) · [Clase siguiente →](#cl-20837)
+[← Última clase del OA anterior](idi-fra-2m-oam-12.md#cl-21219) · [Clase siguiente →](#cl-21221)
 
-### Clase 2 de 8: Leo un foro sobre prohibir las bebidas energéticas {#cl-20837}
+### Clase 2 de 8: Leo un foro sobre prohibir las bebidas energéticas {#cl-21221}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar posición y argumento de cada participante. Pertenece al módulo «Argumentar de forma coherente» de la unidad «Vers le DELF A2», donde se aprende a exponer una opinión y encadenar causas y consecuencias en un argumento simple.
@@ -524,9 +524,9 @@ Respuesta: Posición matizada: se permiten con correa.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20836) · [Clase siguiente →](#cl-20838)
+[← Clase anterior](#cl-21220) · [Clase siguiente →](#cl-21222)
 
-### Clase 3 de 8: Escribo mi opinión en un foro {#cl-20838}
+### Clase 3 de 8: Escribo mi opinión en un foro {#cl-21222}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: tomar posición en unas 100 palabras con causa y consecuencia. Pertenece al módulo «Argumentar de forma coherente» de la unidad «Vers le DELF A2», donde se aprende a exponer una opinión y encadenar causas y consecuencias en un argumento simple.
@@ -769,9 +769,9 @@ Respuesta: C’est vrai, c’est pourquoi on pourrait commencer avec peu de mat�
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20837) · [Clase siguiente →](#cl-20839)
+[← Clase anterior](#cl-21221) · [Clase siguiente →](#cl-21223)
 
-### Clase 4 de 8: Convenzo a un amigo de dejar un mal hábito {#cl-20839}
+### Clase 4 de 8: Convenzo a un amigo de dejar un mal hábito {#cl-21223}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: argumentar y responder a sus excusas. Pertenece al módulo «Argumentar de forma coherente» de la unidad «Vers le DELF A2», donde se aprende a exponer una opinión y encadenar causas y consecuencias en un argumento simple.
@@ -1012,9 +1012,9 @@ Respuesta: Je comprends, mais tu peux ajouter du citron.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20838) · [Clase siguiente →](#cl-20840)
+[← Clase anterior](#cl-21222) · [Clase siguiente →](#cl-21224)
 
-### Clase 5 de 8: Escribo títulos transformando verbos en sustantivos {#cl-20840}
+### Clase 5 de 8: Escribo títulos transformando verbos en sustantivos {#cl-21224}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: nominalizar frases para resumir argumentos. Pertenece al módulo «Argumentar de forma coherente» de la unidad «Vers le DELF A2», donde se aprende a exponer una opinión y encadenar causas y consecuencias en un argumento simple.
@@ -1255,9 +1255,9 @@ Respuesta: La réduction des déchets.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20839) · [Clase siguiente →](#cl-20841)
+[← Clase anterior](#cl-21223) · [Clase siguiente →](#cl-21225)
 
-### Clase 6 de 8: Escucho una entrevista sobre el sueño adolescente {#cl-20841}
+### Clase 6 de 8: Escucho una entrevista sobre el sueño adolescente {#cl-21225}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: unir cada causa con su consecuencia. Pertenece al módulo «Argumentar de forma coherente» de la unidad «Vers le DELF A2», donde se aprende a exponer una opinión y encadenar causas y consecuencias en un argumento simple.
@@ -1500,9 +1500,9 @@ Respuesta: Consecuencia: se cierra la ventana.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20840) · [Clase siguiente →](#cl-20842)
+[← Clase anterior](#cl-21224) · [Clase siguiente →](#cl-21226)
 
-### Clase 7 de 8: Leo un texto con razones encadenadas sobre el deporte {#cl-20842}
+### Clase 7 de 8: Leo un texto con razones encadenadas sobre el deporte {#cl-21226}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconstruir el esquema del razonamiento. Pertenece al módulo «Argumentar de forma coherente» de la unidad «Vers le DELF A2», donde se aprende a exponer una opinión y encadenar causas y consecuencias en un argumento simple.
@@ -1747,9 +1747,9 @@ Respuesta: La razón es la sombra; la calle es ejemplo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20841) · [Clase siguiente →](#cl-20843)
+[← Clase anterior](#cl-21225) · [Clase siguiente →](#cl-21227)
 
-### Clase 8 de 8: Argumento en tres pasos {#cl-20843}
+### Clase 8 de 8: Argumento en tres pasos {#cl-21227}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: enunciar tesis, razón y ejemplo sin leer. Pertenece al módulo «Argumentar de forma coherente» de la unidad «Vers le DELF A2», donde se aprende a exponer una opinión y encadenar causas y consecuencias en un argumento simple.
@@ -1988,7 +1988,7 @@ Respuesta: C’est vrai, mais ils servent pendant beaucoup d’années.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20842) · [Primera clase del OA siguiente →](idi-fra-2m-oam-14.md#cl-20844)
+[← Clase anterior](#cl-21226) · [Primera clase del OA siguiente →](idi-fra-2m-oam-14.md#cl-21228)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

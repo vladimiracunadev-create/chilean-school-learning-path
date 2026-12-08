@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18437) · [Clase 2](#cl-18438) · [Clase 3](#cl-18439) · [Clase 4](#cl-18440) · [Clase 5](#cl-18441) · [Clase 6](#cl-18442)
+**Clases de este OA:** [Clase 1](#cl-18485) · [Clase 2](#cl-18486) · [Clase 3](#cl-18487) · [Clase 4](#cl-18488) · [Clase 5](#cl-18489) · [Clase 6](#cl-18490)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar los recursos lingüísticos de un texto para identificar sus propósitos {#cl-18437}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar los recursos lingüísticos de un texto para identificar sus propósitos {#cl-18485}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los recursos lingüísticos de un texto para identificar sus propósitos» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Analizar los recursos lingüísticos de un texto para identificar sus propósitos.
@@ -248,9 +248,9 @@ Respuesta: Propósito implícito: persuadir para que compre
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leli-nm1-oad-05.md#cl-18436) · [Clase siguiente →](#cl-18438)
+[← Última clase del OA anterior](epja-leli-nm1-oad-05.md#cl-18484) · [Clase siguiente →](#cl-18486)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar los recursos lingüísticos de un texto para identificar sus propósitos {#cl-18438}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar los recursos lingüísticos de un texto para identificar sus propósitos {#cl-18486}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los recursos lingüísticos de un texto para identificar sus propósitos» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Analizar los recursos lingüísticos de un texto para identificar sus propósitos.
@@ -454,9 +454,9 @@ Respuesta: Efecto: atraer la atención y apurar a la persona
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18437) · [Clase siguiente →](#cl-18439)
+[← Clase anterior](#cl-18485) · [Clase siguiente →](#cl-18487)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar los recursos lingüísticos de un texto para identificar sus propósitos {#cl-18439}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar los recursos lingüísticos de un texto para identificar sus propósitos {#cl-18487}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los recursos lingüísticos de un texto para identificar sus propósitos» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Analizar los recursos lingüísticos de un texto para identificar sus propósitos.
@@ -662,9 +662,9 @@ Respuesta: El total es $100.000
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18438) · [Clase siguiente →](#cl-18440)
+[← Clase anterior](#cl-18486) · [Clase siguiente →](#cl-18488)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Analizar los recursos lingüísticos de un texto para identificar sus propósitos {#cl-18440}
+### Clase 4 de 6: Practicar juntos con apoyo: Analizar los recursos lingüísticos de un texto para identificar sus propósitos {#cl-18488}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los recursos lingüísticos de un texto para identificar sus propósitos» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Analizar los recursos lingüísticos de un texto para identificar sus propósitos.
@@ -868,9 +868,9 @@ Respuesta: Autoridad sin nombre: no se puede verificar
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18439) · [Clase siguiente →](#cl-18441)
+[← Clase anterior](#cl-18487) · [Clase siguiente →](#cl-18489)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar los recursos lingüísticos de un texto para identificar sus propósitos {#cl-18441}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar los recursos lingüísticos de un texto para identificar sus propósitos {#cl-18489}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los recursos lingüísticos de un texto para identificar sus propósitos» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Analizar los recursos lingüísticos de un texto para identificar sus propósitos.
@@ -1074,9 +1074,9 @@ Respuesta: Promesa sin datos y con urgencia: no hay cómo verificarla
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18440) · [Clase siguiente →](#cl-18442)
+[← Clase anterior](#cl-18488) · [Clase siguiente →](#cl-18490)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar los recursos lingüísticos de un texto para identificar sus propósitos {#cl-18442}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar los recursos lingüísticos de un texto para identificar sus propósitos {#cl-18490}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar los recursos lingüísticos de un texto para identificar sus propósitos» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Analizar los recursos lingüísticos de un texto para identificar sus propósitos.
@@ -1280,7 +1280,7 @@ Respuesta: La imagen apela a la emoción, no a los datos
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18441) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-07.md#cl-18443)
+[← Clase anterior](#cl-18489) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-07.md#cl-18491)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19450) · [Clase 2](#cl-19451) · [Clase 3](#cl-19452) · [Clase 4](#cl-19453) · [Clase 5](#cl-19454) · [Clase 6](#cl-19455)
+**Clases de este OA:** [Clase 1](#cl-19834) · [Clase 2](#cl-19835) · [Clase 3](#cl-19836) · [Clase 4](#cl-19837) · [Clase 5](#cl-19838) · [Clase 6](#cl-19839)
 
-### Clase 1 de 6: Una comunidad se arma entre todos {#cl-19450}
+### Clase 1 de 6: Una comunidad se arma entre todos {#cl-19834}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el aporte cristiano a la construcción social» mediante la etapa de experiencia y preguntas de partida: una comunidad necesita aportes distintos y compromisos cumplidos; Pablo la compara con un cuerpo cuyas partes se necesitan y sienten juntas.
@@ -269,9 +269,9 @@ Respuesta: Que las funciones diferentes se necesitan mutuamente
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-7b-oar-03.md#cl-19437) · [Clase siguiente →](#cl-19451)
+[← Última clase del OA anterior](rel-cat-7b-oar-03.md#cl-19821) · [Clase siguiente →](#cl-19835)
 
-### Clase 2 de 6: El relato: Jesús lava los pies {#cl-19451}
+### Clase 2 de 6: El relato: Jesús lava los pies {#cl-19835}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el aporte cristiano a la construcción social» mediante la etapa de lo que dice la fuente: el evangelio de Juan cuenta que, en una cena, Jesús lavó los pies de sus discípulos y les pidió hacer unos con otros lo que él había hecho.
@@ -497,9 +497,9 @@ Respuesta: Ponerse al servicio unos de otros
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19450) · [Clase siguiente →](#cl-19452)
+[← Clase anterior](#cl-19834) · [Clase siguiente →](#cl-19836)
 
-### Clase 3 de 6: Alianza, fidelidad y fraternidad {#cl-19452}
+### Clase 3 de 6: Alianza, fidelidad y fraternidad {#cl-19836}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el aporte cristiano a la construcción social» mediante la etapa de comprensión y vocabulario: según el programa católico, la Biblia describe a Dios como fiel a su alianza; el profeta Oseas lo expresa con palabras de matrimonio: justicia, derecho, amor, compasión y fidelidad.
@@ -716,9 +716,9 @@ Respuesta: Para expresar un vínculo cercano y fiel entre Dios y su pueblo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19451) · [Clase siguiente →](#cl-19453)
+[← Clase anterior](#cl-19835) · [Clase siguiente →](#cl-19837)
 
-### Clase 4 de 6: Compartir y organizarse: los panes y los peces {#cl-19453}
+### Clase 4 de 6: Compartir y organizarse: los panes y los peces {#cl-19837}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el aporte cristiano a la construcción social» mediante la etapa de ejemplo aplicado a la vida: el evangelio de Marcos cuenta que Jesús se compadeció de una multitud, pidió a sus discípulos dar de comer, y con cinco panes y dos peces repartidos en grupos todos se saciaron.
@@ -938,9 +938,9 @@ Respuesta: Porque ordena la entrega y facilita atender a cada persona
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19452) · [Clase siguiente →](#cl-19454)
+[← Clase anterior](#cl-19836) · [Clase siguiente →](#cl-19838)
 
-### Clase 5 de 6: Ser grande sirviendo {#cl-19454}
+### Clase 5 de 6: Ser grande sirviendo {#cl-19838}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el aporte cristiano a la construcción social» mediante la etapa de diálogo y reflexión: ante el pedido de Santiago y Juan de ocupar los primeros puestos, Jesús enseña que quien quiera ser grande debe servir y que no deben dominar a otros.
@@ -1160,9 +1160,9 @@ Respuesta: Úrsula, porque orienta su cargo a servir
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19453) · [Clase siguiente →](#cl-19455)
+[← Clase anterior](#cl-19837) · [Clase siguiente →](#cl-19839)
 
-### Clase 6 de 6: Repasamos el aporte a la sociedad {#cl-19455}
+### Clase 6 de 6: Repasamos el aporte a la sociedad {#cl-19839}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «el aporte cristiano a la construcción social» mediante la etapa de cierre y autoevaluación: repasar la comparación del cuerpo, el lavado de pies, la fidelidad, los panes compartidos y el servicio como aportes a la convivencia social.
@@ -1379,7 +1379,7 @@ Respuesta: A la fidelidad a un compromiso
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19454) · [Primera clase del OA siguiente →](rel-cat-7b-oar-06.md#cl-19444)
+[← Clase anterior](#cl-19838) · [Primera clase del OA siguiente →](rel-cat-7b-oar-06.md#cl-19828)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

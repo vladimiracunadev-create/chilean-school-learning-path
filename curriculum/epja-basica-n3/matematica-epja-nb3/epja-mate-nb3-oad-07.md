@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20180) · [Clase 2](#cl-20181) · [Clase 3](#cl-20182) · [Clase 4](#cl-20183) · [Clase 5](#cl-20184) · [Clase 6](#cl-20185)
+**Clases de este OA:** [Clase 1](#cl-20564) · [Clase 2](#cl-20565) · [Clase 3](#cl-20566) · [Clase 4](#cl-20567) · [Clase 5](#cl-20568) · [Clase 6](#cl-20569)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad {#cl-20180}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad {#cl-20564}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar matemáticamente información de un cambio comenzando con la proporcionalidad» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad.
@@ -248,9 +248,9 @@ Respuesta: $24.000.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nb3-oad-06.md#cl-20179) · [Clase siguiente →](#cl-20181)
+[← Última clase del OA anterior](epja-mate-nb3-oad-06.md#cl-20563) · [Clase siguiente →](#cl-20565)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad {#cl-20181}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad {#cl-20565}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar matemáticamente información de un cambio comenzando con la proporcionalidad» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad.
@@ -454,9 +454,9 @@ Respuesta: m = 15 litros por minuto.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20180) · [Clase siguiente →](#cl-20182)
+[← Clase anterior](#cl-20564) · [Clase siguiente →](#cl-20566)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad {#cl-20182}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad {#cl-20566}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar matemáticamente información de un cambio comenzando con la proporcionalidad» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad.
@@ -660,9 +660,9 @@ Respuesta: x = 13.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20181) · [Clase siguiente →](#cl-20183)
+[← Clase anterior](#cl-20565) · [Clase siguiente →](#cl-20567)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad {#cl-20183}
+### Clase 4 de 6: Practicar juntos con apoyo: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad {#cl-20567}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar matemáticamente información de un cambio comenzando con la proporcionalidad» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad.
@@ -866,9 +866,9 @@ Respuesta: 10 km.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20182) · [Clase siguiente →](#cl-20184)
+[← Clase anterior](#cl-20566) · [Clase siguiente →](#cl-20568)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad {#cl-20184}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad {#cl-20568}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar matemáticamente información de un cambio comenzando con la proporcionalidad» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad.
@@ -1073,9 +1073,9 @@ Respuesta: 1.000 g de base.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20183) · [Clase siguiente →](#cl-20185)
+[← Clase anterior](#cl-20567) · [Clase siguiente →](#cl-20569)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad {#cl-20185}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad {#cl-20569}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar matemáticamente información de un cambio comenzando con la proporcionalidad» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Expresar matemáticamente información de un cambio comenzando con la proporcionalidad.
@@ -1279,7 +1279,7 @@ Respuesta: Cerca de 200; exacto 199.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20184) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-08.md#cl-20186)
+[← Clase anterior](#cl-20568) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-08.md#cl-20570)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

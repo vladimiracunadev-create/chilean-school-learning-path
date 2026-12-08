@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20174) · [Clase 2](#cl-20175) · [Clase 3](#cl-20176) · [Clase 4](#cl-20177) · [Clase 5](#cl-20178) · [Clase 6](#cl-20179)
+**Clases de este OA:** [Clase 1](#cl-20558) · [Clase 2](#cl-20559) · [Clase 3](#cl-20560) · [Clase 4](#cl-20561) · [Clase 5](#cl-20562) · [Clase 6](#cl-20563)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Contrastar la proporcionalidad directa e inversa {#cl-20174}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Contrastar la proporcionalidad directa e inversa {#cl-20558}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar la proporcionalidad directa e inversa» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Contrastar la proporcionalidad directa e inversa.
@@ -248,9 +248,9 @@ Respuesta: Tardan 4 horas: es inversa.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nb3-oad-05.md#cl-20173) · [Clase siguiente →](#cl-20175)
+[← Última clase del OA anterior](epja-mate-nb3-oad-05.md#cl-20557) · [Clase siguiente →](#cl-20559)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Contrastar la proporcionalidad directa e inversa {#cl-20175}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Contrastar la proporcionalidad directa e inversa {#cl-20559}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar la proporcionalidad directa e inversa» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Contrastar la proporcionalidad directa e inversa.
@@ -454,9 +454,9 @@ Respuesta: Sí, el producto constante es 60.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20174) · [Clase siguiente →](#cl-20176)
+[← Clase anterior](#cl-20558) · [Clase siguiente →](#cl-20560)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Contrastar la proporcionalidad directa e inversa {#cl-20176}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Contrastar la proporcionalidad directa e inversa {#cl-20560}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar la proporcionalidad directa e inversa» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Contrastar la proporcionalidad directa e inversa.
@@ -660,9 +660,9 @@ Respuesta: y = 36 ÷ x.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20175) · [Clase siguiente →](#cl-20177)
+[← Clase anterior](#cl-20559) · [Clase siguiente →](#cl-20561)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Contrastar la proporcionalidad directa e inversa {#cl-20177}
+### Clase 4 de 6: Practicar juntos con apoyo: Contrastar la proporcionalidad directa e inversa {#cl-20561}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar la proporcionalidad directa e inversa» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Contrastar la proporcionalidad directa e inversa.
@@ -866,9 +866,9 @@ Respuesta: 10 días.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20176) · [Clase siguiente →](#cl-20178)
+[← Clase anterior](#cl-20560) · [Clase siguiente →](#cl-20562)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Contrastar la proporcionalidad directa e inversa {#cl-20178}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Contrastar la proporcionalidad directa e inversa {#cl-20562}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar la proporcionalidad directa e inversa» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Contrastar la proporcionalidad directa e inversa.
@@ -1072,9 +1072,9 @@ Respuesta: $4.000 por persona.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20177) · [Clase siguiente →](#cl-20179)
+[← Clase anterior](#cl-20561) · [Clase siguiente →](#cl-20563)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Contrastar la proporcionalidad directa e inversa {#cl-20179}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Contrastar la proporcionalidad directa e inversa {#cl-20563}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar la proporcionalidad directa e inversa» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Contrastar la proporcionalidad directa e inversa.
@@ -1278,7 +1278,7 @@ Respuesta: Inversa, constante 56.
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20178) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-07.md#cl-20180)
+[← Clase anterior](#cl-20562) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-07.md#cl-20564)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

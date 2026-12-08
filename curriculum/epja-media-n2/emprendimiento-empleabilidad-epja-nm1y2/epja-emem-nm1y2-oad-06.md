@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18806) · [Clase 2](#cl-18807) · [Clase 3](#cl-18808)
+**Clases de este OA:** [Clase 1](#cl-18998) · [Clase 2](#cl-18999) · [Clase 3](#cl-19000)
 
-### Clase 1 de 3: Reconocer la idea y su vocabulario: Evaluar las implicancias de las regulaciones asociadas a la creación y operación {#cl-18806}
+### Clase 1 de 3: Reconocer la idea y su vocabulario: Evaluar las implicancias de las regulaciones asociadas a la creación y operación {#cl-18998}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar las implicancias de las regulaciones asociadas a la creación y operación» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Evaluar las implicancias de las regulaciones asociadas a la creación y operación.
@@ -248,9 +248,9 @@ Respuesta: En la fuente oficial vigente
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-emem-nm1y2-oad-05.md#cl-18805) · [Clase siguiente →](#cl-18807)
+[← Última clase del OA anterior](epja-emem-nm1y2-oad-05.md#cl-18997) · [Clase siguiente →](#cl-18999)
 
-### Clase 2 de 3: Practicar juntos con apoyo: Evaluar las implicancias de las regulaciones asociadas a la creación y operación {#cl-18807}
+### Clase 2 de 3: Practicar juntos con apoyo: Evaluar las implicancias de las regulaciones asociadas a la creación y operación {#cl-18999}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar las implicancias de las regulaciones asociadas a la creación y operación» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Evaluar las implicancias de las regulaciones asociadas a la creación y operación.
@@ -454,9 +454,9 @@ Respuesta: $428.000
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18806) · [Clase siguiente →](#cl-18808)
+[← Clase anterior](#cl-18998) · [Clase siguiente →](#cl-19000)
 
-### Clase 3 de 3: Aplicar a una situación de trabajo, hogar o comunidad: Evaluar las implicancias de las regulaciones asociadas a la creación y operación {#cl-18808}
+### Clase 3 de 3: Aplicar a una situación de trabajo, hogar o comunidad: Evaluar las implicancias de las regulaciones asociadas a la creación y operación {#cl-19000}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar las implicancias de las regulaciones asociadas a la creación y operación» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Evaluar las implicancias de las regulaciones asociadas a la creación y operación.
@@ -660,7 +660,7 @@ Respuesta: El documento de la municipalidad
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18807) · [Primera clase del OA siguiente →](epja-emem-nm1y2-oad-07.md#cl-18809)
+[← Clase anterior](#cl-18999) · [Primera clase del OA siguiente →](epja-emem-nm1y2-oad-07.md#cl-19001)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

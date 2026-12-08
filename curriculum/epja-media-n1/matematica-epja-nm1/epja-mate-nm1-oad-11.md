@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18563) · [Clase 2](#cl-18564) · [Clase 3](#cl-18565) · [Clase 4](#cl-18566) · [Clase 5](#cl-18567) · [Clase 6](#cl-18568)
+**Clases de este OA:** [Clase 1](#cl-18611) · [Clase 2](#cl-18612) · [Clase 3](#cl-18613) · [Clase 4](#cl-18614) · [Clase 5](#cl-18615) · [Clase 6](#cl-18616)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas {#cl-18563}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas {#cl-18611}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas.
@@ -248,9 +248,9 @@ Respuesta: 6 cm
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nm1-oad-10.md#cl-18562) · [Clase siguiente →](#cl-18564)
+[← Última clase del OA anterior](epja-mate-nm1-oad-10.md#cl-18610) · [Clase siguiente →](#cl-18612)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas {#cl-18564}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas {#cl-18612}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas.
@@ -455,9 +455,9 @@ Respuesta: Reduce
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18563) · [Clase siguiente →](#cl-18565)
+[← Clase anterior](#cl-18611) · [Clase siguiente →](#cl-18613)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas {#cl-18565}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas {#cl-18613}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas.
@@ -661,9 +661,9 @@ Respuesta: 12 cm
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18564) · [Clase siguiente →](#cl-18566)
+[← Clase anterior](#cl-18612) · [Clase siguiente →](#cl-18614)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas {#cl-18566}
+### Clase 4 de 6: Practicar juntos con apoyo: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas {#cl-18614}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas.
@@ -867,9 +867,9 @@ Respuesta: 36 unidades cuadradas, que es 9 veces el área original (4)
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18565) · [Clase siguiente →](#cl-18567)
+[← Clase anterior](#cl-18613) · [Clase siguiente →](#cl-18615)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas {#cl-18567}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas {#cl-18615}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas.
@@ -1073,9 +1073,9 @@ Respuesta: Para que las dos sombras estén en la misma unidad
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18566) · [Clase siguiente →](#cl-18568)
+[← Clase anterior](#cl-18614) · [Clase siguiente →](#cl-18616)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas {#cl-18568}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas {#cl-18616}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Variar parámetros o condiciones iniciales para descubrir las propiedades homotéticas.
@@ -1279,7 +1279,7 @@ Respuesta: Mayor
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18567) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-12.md#cl-18569)
+[← Clase anterior](#cl-18615) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-12.md#cl-18617)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

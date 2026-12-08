@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20260) · [Clase 2](#cl-20261) · [Clase 3](#cl-20262) · [Clase 4](#cl-20263) · [Clase 5](#cl-20264)
+**Clases de este OA:** [Clase 1](#cl-20644) · [Clase 2](#cl-20645) · [Clase 3](#cl-20646) · [Clase 4](#cl-20647) · [Clase 5](#cl-20648)
 
-### Clase 1 de 5: Escucho qué hay en la mochila {#cl-20260}
+### Clase 1 de 5: Escucho qué hay en la mochila {#cl-20644}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer útiles nombrados en un diálogo. Pertenece al módulo «Objetos y personas de la escuela» de la unidad «À l’école», donde se aprende a pedir y dar información sobre un objeto o una persona.
@@ -282,9 +282,9 @@ Respuesta: Es femenino en francés.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-5b-oam-05.md#cl-20259) · [Clase siguiente →](#cl-20261)
+[← Última clase del OA anterior](idi-fra-5b-oam-05.md#cl-20643) · [Clase siguiente →](#cl-20645)
 
-### Clase 2 de 5: Leo etiquetas de la sala {#cl-20261}
+### Clase 2 de 5: Leo etiquetas de la sala {#cl-20645}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: asociar palabra y objeto y notar un/une. Pertenece al módulo «Objetos y personas de la escuela» de la unidad «À l’école», donde se aprende a pedir y dar información sobre un objeto o una persona.
@@ -531,9 +531,9 @@ Respuesta: la fenêtre
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20260) · [Clase siguiente →](#cl-20262)
+[← Clase anterior](#cl-20644) · [Clase siguiente →](#cl-20646)
 
-### Clase 3 de 5: Escucho quién es quién {#cl-20262}
+### Clase 3 de 5: Escucho quién es quién {#cl-20646}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar personas de la escuela presentadas con C’est. Pertenece al módulo «Objetos y personas de la escuela» de la unidad «À l’école», donde se aprende a pedir y dar información sobre un objeto o una persona.
@@ -770,9 +770,9 @@ Respuesta: Qui est-ce ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20261) · [Clase siguiente →](#cl-20263)
+[← Clase anterior](#cl-20645) · [Clase siguiente →](#cl-20647)
 
-### Clase 4 de 5: Pregunto qué es y quién es {#cl-20263}
+### Clase 4 de 5: Pregunto qué es y quién es {#cl-20647}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y responder señalando objetos y personas. Pertenece al módulo «Objetos y personas de la escuela» de la unidad «À l’école», donde se aprende a pedir y dar información sobre un objeto o una persona.
@@ -1007,9 +1007,9 @@ Respuesta: Non, c’est un livre.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20262) · [Clase siguiente →](#cl-20264)
+[← Clase anterior](#cl-20646) · [Clase siguiente →](#cl-20648)
 
-### Clase 5 de 5: Rotulo mi estuche {#cl-20264}
+### Clase 5 de 5: Rotulo mi estuche {#cl-20648}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir palabras con su artículo. Pertenece al módulo «Objetos y personas de la escuela» de la unidad «À l’école», donde se aprende a pedir y dar información sobre un objeto o una persona.
@@ -1244,7 +1244,7 @@ Respuesta: une règle
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20263) · [Primera clase del OA siguiente →](idi-fra-5b-oam-07.md#cl-20265)
+[← Clase anterior](#cl-20647) · [Primera clase del OA siguiente →](idi-fra-5b-oam-07.md#cl-20649)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

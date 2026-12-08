@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18419) · [Clase 2](#cl-18420) · [Clase 3](#cl-18421) · [Clase 4](#cl-18422) · [Clase 5](#cl-18423) · [Clase 6](#cl-18424)
+**Clases de este OA:** [Clase 1](#cl-18467) · [Clase 2](#cl-18468) · [Clase 3](#cl-18469) · [Clase 4](#cl-18470) · [Clase 5](#cl-18471) · [Clase 6](#cl-18472)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Construir una interpretación de la obra {#cl-18419}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Construir una interpretación de la obra {#cl-18467}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «construir una interpretación de la obra» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Construir una interpretación de la obra.
@@ -250,9 +250,9 @@ Respuesta: A es opinión; B interpreta
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leli-nm1-oad-02.md#cl-18418) · [Clase siguiente →](#cl-18420)
+[← Última clase del OA anterior](epja-leli-nm1-oad-02.md#cl-18466) · [Clase siguiente →](#cl-18468)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Construir una interpretación de la obra {#cl-18420}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Construir una interpretación de la obra {#cl-18468}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «construir una interpretación de la obra» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Construir una interpretación de la obra.
@@ -458,9 +458,9 @@ Respuesta: Tres evidencias de apego al lugar
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18419) · [Clase siguiente →](#cl-18421)
+[← Clase anterior](#cl-18467) · [Clase siguiente →](#cl-18469)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Construir una interpretación de la obra {#cl-18421}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Construir una interpretación de la obra {#cl-18469}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «construir una interpretación de la obra» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Construir una interpretación de la obra.
@@ -666,9 +666,9 @@ Respuesta: Hipótesis apoyada por dos citas y el contexto
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18420) · [Clase siguiente →](#cl-18422)
+[← Clase anterior](#cl-18468) · [Clase siguiente →](#cl-18470)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Construir una interpretación de la obra {#cl-18422}
+### Clase 4 de 6: Practicar juntos con apoyo: Construir una interpretación de la obra {#cl-18470}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «construir una interpretación de la obra» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Construir una interpretación de la obra.
@@ -874,9 +874,9 @@ Respuesta: Dos evidencias y un contexto
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18421) · [Clase siguiente →](#cl-18423)
+[← Clase anterior](#cl-18469) · [Clase siguiente →](#cl-18471)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Construir una interpretación de la obra {#cl-18423}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Construir una interpretación de la obra {#cl-18471}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «construir una interpretación de la obra» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Construir una interpretación de la obra.
@@ -1082,9 +1082,9 @@ Respuesta: El contexto explica el valor del lugar
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18422) · [Clase siguiente →](#cl-18424)
+[← Clase anterior](#cl-18470) · [Clase siguiente →](#cl-18472)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Construir una interpretación de la obra {#cl-18424}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Construir una interpretación de la obra {#cl-18472}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «construir una interpretación de la obra» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Construir una interpretación de la obra.
@@ -1290,7 +1290,7 @@ Respuesta: Cumple los tres criterios
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18423) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-04.md#cl-18425)
+[← Clase anterior](#cl-18471) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-04.md#cl-18473)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

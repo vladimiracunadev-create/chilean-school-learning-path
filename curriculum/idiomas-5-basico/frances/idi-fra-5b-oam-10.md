@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20280) · [Clase 2](#cl-20281) · [Clase 3](#cl-20282) · [Clase 4](#cl-20283) · [Clase 5](#cl-20284)
+**Clases de este OA:** [Clase 1](#cl-20664) · [Clase 2](#cl-20665) · [Clase 3](#cl-20666) · [Clase 4](#cl-20667) · [Clase 5](#cl-20668)
 
-### Clase 1 de 5: Escucho la semana de Chloé {#cl-20280}
+### Clase 1 de 5: Escucho la semana de Chloé {#cl-20664}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: ordenar los días y actividades oídos. Pertenece al módulo «Ayer, hoy y mañana» de la unidad «À l’école», donde se aprende a situarse en el tiempo con los días de la semana.
@@ -292,9 +292,9 @@ Respuesta: lundi, vendredi.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-5b-oam-09.md#cl-20279) · [Clase siguiente →](#cl-20281)
+[← Última clase del OA anterior](idi-fra-5b-oam-09.md#cl-20663) · [Clase siguiente →](#cl-20665)
 
-### Clase 2 de 5: Leo una agenda {#cl-20281}
+### Clase 2 de 5: Leo una agenda {#cl-20665}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: decidir qué pasa hoy, ayer o mañana. Pertenece al módulo «Ayer, hoy y mañana» de la unidad «À l’école», donde se aprende a situarse en el tiempo con los días de la semana.
@@ -546,9 +546,9 @@ Respuesta: Mercredi.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20280) · [Clase siguiente →](#cl-20282)
+[← Clase anterior](#cl-20664) · [Clase siguiente →](#cl-20666)
 
-### Clase 3 de 5: Escucho y repito una rima de la semana {#cl-20282}
+### Clase 3 de 5: Escucho y repito una rima de la semana {#cl-20666}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: memorizar los días con una rima original. Pertenece al módulo «Ayer, hoy y mañana» de la unidad «À l’école», donde se aprende a situarse en el tiempo con los días de la semana.
@@ -796,9 +796,9 @@ Respuesta: chante
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20281) · [Clase siguiente →](#cl-20283)
+[← Clase anterior](#cl-20665) · [Clase siguiente →](#cl-20667)
 
-### Clase 4 de 5: Cuento mi semana {#cl-20283}
+### Clase 4 de 5: Cuento mi semana {#cl-20667}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: decir el día y una actividad habitual. Pertenece al módulo «Ayer, hoy y mañana» de la unidad «À l’école», donde se aprende a situarse en el tiempo con los días de la semana.
@@ -1042,9 +1042,9 @@ Respuesta: C’est vendredi.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20282) · [Clase siguiente →](#cl-20284)
+[← Clase anterior](#cl-20666) · [Clase siguiente →](#cl-20668)
 
-### Clase 5 de 5: Repaso la unidad con el periódico del curso {#cl-20284}
+### Clase 5 de 5: Repaso la unidad con el periódico del curso {#cl-20668}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: integrar objetos, acciones, órdenes, hora y días. Pertenece al módulo «Ayer, hoy y mañana» de la unidad «À l’école», donde se aprende a situarse en el tiempo con los días de la semana.
@@ -1296,7 +1296,7 @@ Respuesta: Prends un livre, s’il te plaît.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20283) · [Primera clase del OA siguiente →](idi-fra-5b-oam-11.md#cl-20285)
+[← Clase anterior](#cl-20667) · [Primera clase del OA siguiente →](idi-fra-5b-oam-11.md#cl-20669)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

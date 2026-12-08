@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-21020) · [Clase 2](#cl-21021) · [Clase 3](#cl-21022) · [Clase 4](#cl-21023) · [Clase 5](#cl-21024) · [Clase 6](#cl-21025) · [Clase 7](#cl-21026) · [Clase 8](#cl-21027)
+**Clases de este OA:** [Clase 1](#cl-21404) · [Clase 2](#cl-21405) · [Clase 3](#cl-21406) · [Clase 4](#cl-21407) · [Clase 5](#cl-21408) · [Clase 6](#cl-21409) · [Clase 7](#cl-21410) · [Clase 8](#cl-21411)
 
-### Clase 1 de 8: Escucho por qué subió el consumo de energía {#cl-21020}
+### Clase 1 de 8: Escucho por qué subió el consumo de energía {#cl-21404}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: unir causas y consecuencias en un esquema. Pertenece al módulo «Causas, comparaciones y metáforas» de la unidad «Raisonner et synthétiser», donde se aprende a relacionar hechos por causa y consecuencia, comparar para evaluar y comprender metáforas frecuentes.
@@ -285,9 +285,9 @@ Respuesta: Cierro la ventana.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-4m-oam-05.md#cl-21019) · [Clase siguiente →](#cl-21021)
+[← Última clase del OA anterior](idi-fra-4m-oam-05.md#cl-21403) · [Clase siguiente →](#cl-21405)
 
-### Clase 2 de 8: Leo un artículo sobre dos fuentes de energía {#cl-21021}
+### Clase 2 de 8: Leo un artículo sobre dos fuentes de energía {#cl-21405}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comparar ventajas y costos en unas 280 palabras. Pertenece al módulo «Causas, comparaciones y metáforas» de la unidad «Raisonner et synthétiser», donde se aprende a relacionar hechos por causa y consecuencia, comparar para evaluar y comprender metáforas frecuentes.
@@ -522,9 +522,9 @@ Respuesta: Le prix du sac et celui du livre.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21020) · [Clase siguiente →](#cl-21022)
+[← Clase anterior](#cl-21404) · [Clase siguiente →](#cl-21406)
 
-### Clase 3 de 8: Leo poemas breves sobre el mar {#cl-21022}
+### Clase 3 de 8: Leo poemas breves sobre el mar {#cl-21406}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: interpretar comparaciones y metáforas a partir del contexto. Pertenece al módulo «Causas, comparaciones y metáforas» de la unidad «Raisonner et synthétiser», donde se aprende a relacionar hechos por causa y consecuencia, comparar para evaluar y comprender metáforas frecuentes.
@@ -805,9 +805,9 @@ Respuesta: Que las manos están muy frías.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21021) · [Clase siguiente →](#cl-21023)
+[← Clase anterior](#cl-21405) · [Clase siguiente →](#cl-21407)
 
-### Clase 4 de 8: Escribo cadenas de causa y consecuencia {#cl-21023}
+### Clase 4 de 8: Escribo cadenas de causa y consecuencia {#cl-21407}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: enlazar hechos con conectores variados. Pertenece al módulo «Causas, comparaciones y metáforas» de la unidad «Raisonner et synthétiser», donde se aprende a relacionar hechos por causa y consecuencia, comparar para evaluar y comprender metáforas frecuentes.
@@ -1042,9 +1042,9 @@ Respuesta: La panne est due à la pluie.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21022) · [Clase siguiente →](#cl-21024)
+[← Clase anterior](#cl-21406) · [Clase siguiente →](#cl-21408)
 
-### Clase 5 de 8: Comparo dos formas de llegar al liceo {#cl-21024}
+### Clase 5 de 8: Comparo dos formas de llegar al liceo {#cl-21408}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: evaluar con comparativos y superlativos y concluir. Pertenece al módulo «Causas, comparaciones y metáforas» de la unidad «Raisonner et synthétiser», donde se aprende a relacionar hechos por causa y consecuencia, comparar para evaluar y comprender metáforas frecuentes.
@@ -1281,9 +1281,9 @@ Respuesta: C’est la route la plus courte.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21023) · [Clase siguiente →](#cl-21025)
+[← Clase anterior](#cl-21407) · [Clase siguiente →](#cl-21409)
 
-### Clase 6 de 8: Escucho descripciones llenas de imágenes {#cl-21025}
+### Clase 6 de 8: Escucho descripciones llenas de imágenes {#cl-21409}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: adivinar qué se describe y señalar la metáfora. Pertenece al módulo «Causas, comparaciones y metáforas» de la unidad «Raisonner et synthétiser», donde se aprende a relacionar hechos por causa y consecuencia, comparar para evaluar y comprender metáforas frecuentes.
@@ -1512,9 +1512,9 @@ Respuesta: «Ma chambre est une jungle»: está muy desordenada.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21024) · [Clase siguiente →](#cl-21026)
+[← Clase anterior](#cl-21408) · [Clase siguiente →](#cl-21410)
 
-### Clase 7 de 8: Escribo un lugar como si fuera otra cosa {#cl-21026}
+### Clase 7 de 8: Escribo un lugar como si fuera otra cosa {#cl-21410}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar unas 90 palabras con dos comparaciones y una metáfora. Pertenece al módulo «Causas, comparaciones y metáforas» de la unidad «Raisonner et synthétiser», donde se aprende a relacionar hechos por causa y consecuencia, comparar para evaluar y comprender metáforas frecuentes.
@@ -1755,9 +1755,9 @@ Respuesta: Les lampes brillent comme des étoiles.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21025) · [Clase siguiente →](#cl-21027)
+[← Clase anterior](#cl-21409) · [Clase siguiente →](#cl-21411)
 
-### Clase 8 de 8: Informo por escrito el origen de un problema ambiental {#cl-21027}
+### Clase 8 de 8: Informo por escrito el origen de un problema ambiental {#cl-21411}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: explicar causas y efectos en unas 110 palabras. Pertenece al módulo «Causas, comparaciones y metáforas» de la unidad «Raisonner et synthétiser», donde se aprende a relacionar hechos por causa y consecuencia, comparar para evaluar y comprender metáforas frecuentes.
@@ -1998,7 +1998,7 @@ Respuesta: Le vent apporte probablement les papiers.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21026) · [Primera clase del OA siguiente →](idi-fra-4m-oam-07.md#cl-21028)
+[← Clase anterior](#cl-21410) · [Primera clase del OA siguiente →](idi-fra-4m-oam-07.md#cl-21412)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

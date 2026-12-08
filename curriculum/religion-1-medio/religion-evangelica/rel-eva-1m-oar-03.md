@@ -56,9 +56,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19658) · [Clase 2](#cl-19659) · [Clase 3](#cl-19660) · [Clase 4](#cl-19661) · [Clase 5](#cl-19662) · [Clase 6](#cl-19663) · [Clase 7](#cl-19664) · [Clase 8](#cl-19665) · [Clase 9](#cl-19666) · [Clase 10](#cl-19667) · [Clase 11](#cl-19668)
+**Clases de este OA:** [Clase 1](#cl-20042) · [Clase 2](#cl-20043) · [Clase 3](#cl-20044) · [Clase 4](#cl-20045) · [Clase 5](#cl-20046) · [Clase 6](#cl-20047) · [Clase 7](#cl-20048) · [Clase 8](#cl-20049) · [Clase 9](#cl-20050) · [Clase 10](#cl-20051) · [Clase 11](#cl-20052)
 
-### Clase 1 de 11: La creación del ser humano y el diseño del matrimonio {#cl-19658}
+### Clase 1 de 11: La creación del ser humano y el diseño del matrimonio {#cl-20042}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La creación del ser humano y el diseño del matrimonio» (unidad 3, objetivo 1): según el programa evangélico, Génesis presenta a la humanidad creada a imagen de Dios como hombre y mujer, y Jesús recuerda ese relato al hablar del matrimonio; el programa entiende el matrimonio entre un hombre y una mujer como el diseño de Dios para la unión y sus diferencias; es un ideal desde su fe, y se respeta a las familias de todo tipo.
@@ -278,9 +278,9 @@ Respuesta: Que su familia merece respeto; el programa presenta un ideal y la cla
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-1m-oar-02.md#cl-19657) · [Clase siguiente →](#cl-19659)
+[← Última clase del OA anterior](rel-eva-1m-oar-02.md#cl-20041) · [Clase siguiente →](#cl-20043)
 
-### Clase 2 de 11: El plan de Dios para el matrimonio {#cl-19659}
+### Clase 2 de 11: El plan de Dios para el matrimonio {#cl-20043}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El plan de Dios para el matrimonio» (unidad 3, objetivo 2): esta tradición entiende que Génesis 2:24 enseña tres elementos del matrimonio: dejar al padre y a la madre, unirse a la pareja y formar una unidad; los textos presentan el relato de la creación de la mujer como compañía; la clase describe esos elementos.
@@ -501,9 +501,9 @@ Respuesta: Se relaciona con unirse a la pareja, que responde a la soledad.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19658) · [Clase siguiente →](#cl-19660)
+[← Clase anterior](#cl-20042) · [Clase siguiente →](#cl-20044)
 
-### Clase 3 de 11: Dejar sanamente al padre y a la madre {#cl-19660}
+### Clase 3 de 11: Dejar sanamente al padre y a la madre {#cl-20044}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Dejar sanamente al padre y a la madre» (unidad 3, objetivo 3): según el programa evangélico, «dejar padre y madre» significa independizarse para formar una nueva familia sin romper la relación ni dejar de honrar a los padres; el programa distingue salir sanamente (con acuerdo, gratitud y respeto) de salir de mala manera.
@@ -721,9 +721,9 @@ Respuesta: Avisar con tiempo y agradecer, y acordar cómo mantener contacto.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19659) · [Clase siguiente →](#cl-19661)
+[← Clase anterior](#cl-20043) · [Clase siguiente →](#cl-20045)
 
-### Clase 4 de 11: El pacto matrimonial {#cl-19661}
+### Clase 4 de 11: El pacto matrimonial {#cl-20045}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El pacto matrimonial» (unidad 3, objetivo 4): esta tradición entiende el matrimonio como un pacto: una promesa pública y duradera con compromisos de fidelidad y cuidado mutuo; los textos usan la imagen del amor de Cristo por la iglesia y mencionan la idea de pacto en el matrimonio; la clase explica el concepto y cómo se vive el compromiso.
@@ -953,9 +953,9 @@ Respuesta: Pueden usar fidelidad y cuidado del bien del otro; también valdría 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19660) · [Clase siguiente →](#cl-19662)
+[← Clase anterior](#cl-20044) · [Clase siguiente →](#cl-20046)
 
-### Clase 5 de 11: El propósito de la sexualidad y la procreación {#cl-19662}
+### Clase 5 de 11: El propósito de la sexualidad y la procreación {#cl-20046}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El propósito de la sexualidad y la procreación» (unidad 3, objetivo 5): según el programa evangélico, los textos presentan la unión de la pareja («una sola carne») y la bendición de tener hijos como parte del diseño de Dios dentro del matrimonio; el programa formula fundamentos como respeto, compromiso y cuidado; la clase trabaja la idea con delicadeza, sin detalles íntimos y sin juzgar a quienes piensan o viven distinto.
@@ -1178,9 +1178,9 @@ Respuesta: Decir que no con claridad y avisar a un adulto de confianza.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19661) · [Clase siguiente →](#cl-19663)
+[← Clase anterior](#cl-20045) · [Clase siguiente →](#cl-20047)
 
-### Clase 6 de 11: El amor por sobre los sentimientos en el matrimonio {#cl-19663}
+### Clase 6 de 11: El amor por sobre los sentimientos en el matrimonio {#cl-20047}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El amor por sobre los sentimientos en el matrimonio» (unidad 3, objetivo 6): esta tradición enseña que el amor matrimonial es un compromiso que se decide y se cuida, no solo una emoción que va y viene; los textos describen un amor paciente, bondadoso y fiel que se vive también cuando los sentimientos cambian; la clase analiza esta idea y la comunicación como forma de cuidar el compromiso.
@@ -1397,9 +1397,9 @@ Respuesta: Decir lo que molesta sin insultar y pedir algo concreto.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19662) · [Clase siguiente →](#cl-19664)
+[← Clase anterior](#cl-20046) · [Clase siguiente →](#cl-20048)
 
-### Clase 7 de 11: El modelo de Dios para la familia {#cl-19664}
+### Clase 7 de 11: El modelo de Dios para la familia {#cl-20048}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El modelo de Dios para la familia» (unidad 3, objetivo 7): según el programa evangélico, el modelo bíblico de familia incluye padre, madre e hijos, con responsabilidades que el programa describe: amor y cuidado de los padres, respeto y cooperación de los hijos; es un ideal desde su fe y existen muchas formas de familia; obedecer nunca significa aceptar maltrato.
@@ -1620,9 +1620,9 @@ Respuesta: Debe avisar a un adulto de confianza, porque obedecer no es aceptar m
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19663) · [Clase siguiente →](#cl-19665)
+[← Clase anterior](#cl-20047) · [Clase siguiente →](#cl-20049)
 
-### Clase 8 de 11: Honrar a la familia con debilidades humanas {#cl-19665}
+### Clase 8 de 11: Honrar a la familia con debilidades humanas {#cl-20049}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Honrar a la familia con debilidades humanas» (unidad 3, objetivo 8): esta tradición enseña a honrar a los padres y cuidar a la familia aun sabiendo que todas las personas tienen debilidades; los textos hablan del deber de proveer a los parientes y de honrar con una promesa; el programa distingue honrar de obedecer algo dañino.
@@ -1842,9 +1842,9 @@ Respuesta: Hablarlo con calma si es seguro y pedir ayuda a un adulto de confianz
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19664) · [Clase siguiente →](#cl-19666)
+[← Clase anterior](#cl-20048) · [Clase siguiente →](#cl-20050)
 
-### Clase 9 de 11: Sanar heridas familiares por el perdón: el relato de José {#cl-19666}
+### Clase 9 de 11: Sanar heridas familiares por el perdón: el relato de José {#cl-20050}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Sanar heridas familiares por el perdón: el relato de José» (unidad 3, objetivo 9): según el programa evangélico, la historia de José enseña cómo el perdón puede sanar una familia herida: sus hermanos lo vendieron, pasó años lejos y, al reencontrarse, decidió no vengarse; esta tradición lo entiende como ejemplo de sanar heridas sin negar que hubo daño.
@@ -2093,9 +2093,9 @@ Respuesta: Sí: se puede perdonar y reconstruir la confianza de a poco.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19665) · [Clase siguiente →](#cl-19667)
+[← Clase anterior](#cl-20049) · [Clase siguiente →](#cl-20051)
 
-### Clase 10 de 11: Cómo elegir pareja según el programa {#cl-19667}
+### Clase 10 de 11: Cómo elegir pareja según el programa {#cl-20051}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cómo elegir pareja según el programa» (unidad 3, objetivo 10): esta tradición ofrece pautas para elegir pareja: valores compartidos, carácter reflejado en el fruto del Espíritu y poner la relación bajo la guía de Dios; los textos citados hablan de no unirse en yugo desigual con quienes no comparten la fe, de las cualidades del carácter y de la dependencia de Dios; es una visión desde esa fe y otras personas eligen con otros criterios.
@@ -2316,9 +2316,9 @@ Respuesta: Son señales de alerta; hay que pedir ayuda a un adulto de confianza.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19666) · [Clase siguiente →](#cl-19668)
+[← Clase anterior](#cl-20050) · [Clase siguiente →](#cl-20052)
 
-### Clase 11 de 11: El noviazgo y la voluntad de Dios {#cl-19668}
+### Clase 11 de 11: El noviazgo y la voluntad de Dios {#cl-20052}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El noviazgo y la voluntad de Dios» (unidad 3, objetivo 10): según el programa evangélico, el noviazgo se vive guiado por el amor de Dios y la búsqueda de su voluntad; los textos mencionan que Dios es amor y piden renovar la mente para discernir lo bueno; en la práctica la clase subraya respeto, límites claros, ausencia de presión y comunicación honesta.
@@ -2533,7 +2533,7 @@ Respuesta: Mateo debe respetar su ritmo; insistir es presión.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19667)
+[← Clase anterior](#cl-20051)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

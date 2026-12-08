@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18995) · [Clase 2](#cl-18996) · [Clase 3](#cl-18997) · [Clase 4](#cl-18998) · [Clase 5](#cl-18999) · [Clase 6](#cl-19000)
+**Clases de este OA:** [Clase 1](#cl-19379) · [Clase 2](#cl-19380) · [Clase 3](#cl-19381) · [Clase 4](#cl-19382) · [Clase 5](#cl-19383) · [Clase 6](#cl-19384)
 
-### Clase 1 de 6: ¿Qué nos da la naturaleza? {#cl-18995}
+### Clase 1 de 6: ¿Qué nos da la naturaleza? {#cl-19379}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «cuidar y respetar a las personas y a la naturaleza» mediante la etapa de experiencia y preguntas de partida: la naturaleza entrega alimento, ropa, remedios, abrigo y lugares para jugar.
@@ -257,9 +257,9 @@ Respuesta: La sombra de un árbol
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-1b-oar-04.md#cl-18994) · [Clase siguiente →](#cl-18996)
+[← Última clase del OA anterior](rel-cat-1b-oar-04.md#cl-19378) · [Clase siguiente →](#cl-19380)
 
-### Clase 2 de 6: El relato: cuidar el jardín {#cl-18996}
+### Clase 2 de 6: El relato: cuidar el jardín {#cl-19380}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «cuidar y respetar a las personas y a la naturaleza» mediante la etapa de lo que dice la fuente: según el programa católico, Génesis cuenta que Dios puso al ser humano en un jardín para trabajarlo y cuidarlo.
@@ -475,9 +475,9 @@ Respuesta: Un cartel con un nombre por día
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-18995) · [Clase siguiente →](#cl-18997)
+[← Clase anterior](#cl-19379) · [Clase siguiente →](#cl-19381)
 
-### Clase 3 de 6: Palabras para entender: cuidar, respetar y prójimo {#cl-18997}
+### Clase 3 de 6: Palabras para entender: cuidar, respetar y prójimo {#cl-19381}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «cuidar y respetar a las personas y a la naturaleza» mediante la etapa de comprensión y vocabulario: en esta tradición se llama prójimo a la persona cercana o necesitada a quien se puede ayudar.
@@ -700,9 +700,9 @@ Respuesta: Pide ayuda adulta y acompaña
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-18996) · [Clase siguiente →](#cl-18998)
+[← Clase anterior](#cl-19380) · [Clase siguiente →](#cl-19382)
 
-### Clase 4 de 6: Cuido la sala, el patio y los animales {#cl-18998}
+### Clase 4 de 6: Cuido la sala, el patio y los animales {#cl-19382}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «cuidar y respetar a las personas y a la naturaleza» mediante la etapa de ejemplo aplicado a la vida: cuidar se nota en acciones: botar la basura, no desperdiciar agua, tratar bien a los animales y ordenar.
@@ -913,9 +913,9 @@ Respuesta: Avisa sin tocarlo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-18997) · [Clase siguiente →](#cl-18999)
+[← Clase anterior](#cl-19381) · [Clase siguiente →](#cl-19383)
 
-### Clase 5 de 6: Cuidar es tarea de todas las personas {#cl-18999}
+### Clase 5 de 6: Cuidar es tarea de todas las personas {#cl-19383}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «cuidar y respetar a las personas y a la naturaleza» mediante la etapa de diálogo y reflexión: creyentes y no creyentes pueden cuidar; en la fe católica además se hace como respuesta a Dios creador.
@@ -1124,9 +1124,9 @@ Respuesta: No rayarlos y cuidarlos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-18998) · [Clase siguiente →](#cl-19000)
+[← Clase anterior](#cl-19382) · [Clase siguiente →](#cl-19384)
 
-### Clase 6 de 6: Repasamos cómo cuidar y respetar {#cl-19000}
+### Clase 6 de 6: Repasamos cómo cuidar y respetar {#cl-19384}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «cuidar y respetar a las personas y a la naturaleza» mediante la etapa de cierre y autoevaluación: repasar acciones de cuidado, el relato del jardín y la historia del buen samaritano.
@@ -1351,7 +1351,7 @@ Respuesta: Regamos la planta por turnos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-18999) · [Primera clase del OA siguiente →](rel-cat-1b-oar-02.md#cl-19001)
+[← Clase anterior](#cl-19383) · [Primera clase del OA siguiente →](rel-cat-1b-oar-02.md#cl-19385)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

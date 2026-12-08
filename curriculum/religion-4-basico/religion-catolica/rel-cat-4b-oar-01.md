@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19235) · [Clase 2](#cl-19236) · [Clase 3](#cl-19237) · [Clase 4](#cl-19238) · [Clase 5](#cl-19239) · [Clase 6](#cl-19240)
+**Clases de este OA:** [Clase 1](#cl-19619) · [Clase 2](#cl-19620) · [Clase 3](#cl-19621) · [Clase 4](#cl-19622) · [Clase 5](#cl-19623) · [Clase 6](#cl-19624)
 
-### Clase 1 de 6: Todo está conectado en el entorno {#cl-19235}
+### Clase 1 de 6: Todo está conectado en el entorno {#cl-19619}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las personas y la naturaleza: el cuidado de la casa común» mediante la etapa de experiencia y preguntas de partida: las personas, los animales, las plantas, el agua y el suelo dependen unos de otros, y lo que hace la gente puede dañar o proteger ese equilibrio.
@@ -292,9 +292,9 @@ Respuesta: Animales del campo, aves, ganado y personas que cultivan
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-4b-oar-02.md#cl-19222) · [Clase siguiente →](#cl-19236)
+[← Última clase del OA anterior](rel-cat-4b-oar-02.md#cl-19606) · [Clase siguiente →](#cl-19620)
 
-### Clase 2 de 6: El relato: cultivar y cuidar el jardín {#cl-19236}
+### Clase 2 de 6: El relato: cultivar y cuidar el jardín {#cl-19620}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las personas y la naturaleza: el cuidado de la casa común» mediante la etapa de lo que dice la fuente: según el programa católico, Génesis cuenta que Dios puso al ser humano en el jardín del Edén para que lo cultivara y lo cuidara.
@@ -516,9 +516,9 @@ Respuesta: Una cultiva y el otro cuida
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19235) · [Clase siguiente →](#cl-19237)
+[← Clase anterior](#cl-19619) · [Clase siguiente →](#cl-19621)
 
-### Clase 3 de 6: Dos relatos, un mismo cuidado {#cl-19237}
+### Clase 3 de 6: Dos relatos, un mismo cuidado {#cl-19621}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las personas y la naturaleza: el cuidado de la casa común» mediante la etapa de comprensión y vocabulario: el primer relato cuenta la creación en siete días y el encargo dado a las personas; el segundo cuenta el jardín; la tradición católica enseña que dominar la tierra significa administrarla con responsabilidad.
@@ -742,9 +742,9 @@ Respuesta: Como administrar la tierra sin dañarla, cuidándola
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19236) · [Clase siguiente →](#cl-19238)
+[← Clase anterior](#cl-19620) · [Clase siguiente →](#cl-19622)
 
-### Clase 4 de 6: Laudato si': la casa común {#cl-19238}
+### Clase 4 de 6: Laudato si': la casa común {#cl-19622}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las personas y la naturaleza: el cuidado de la casa común» mediante la etapa de ejemplo aplicado a la vida: en la encíclica Laudato si', publicada en 2015, el papa Francisco llama a la Tierra casa común e invita a todas las personas a cuidarla y a pensar en los más pobres y en las próximas generaciones.
@@ -968,9 +968,9 @@ Respuesta: A otras personas y a las próximas generaciones
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19237) · [Clase siguiente →](#cl-19239)
+[← Clase anterior](#cl-19621) · [Clase siguiente →](#cl-19623)
 
-### Clase 5 de 6: Francisco de Asís y la responsabilidad ante los seres vivos {#cl-19239}
+### Clase 5 de 6: Francisco de Asís y la responsabilidad ante los seres vivos {#cl-19623}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las personas y la naturaleza: el cuidado de la casa común» mediante la etapa de diálogo y reflexión: la tradición católica recuerda a Francisco de Asís por llamar hermanos a los seres de la creación; tener una mascota exige alimentarla, protegerla y respetar a los vecinos.
@@ -1198,9 +1198,9 @@ Respuesta: Preocuparse de verdad por el bienestar del animal
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19238) · [Clase siguiente →](#cl-19240)
+[← Clase anterior](#cl-19622) · [Clase siguiente →](#cl-19624)
 
-### Clase 6 de 6: Repasamos nuestra relación con la creación {#cl-19240}
+### Clase 6 de 6: Repasamos nuestra relación con la creación {#cl-19624}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las personas y la naturaleza: el cuidado de la casa común» mediante la etapa de cierre y autoevaluación: repasar la conexión entre seres vivos, los dos relatos, la casa común y las responsabilidades concretas, junto con la relación con los demás.
@@ -1449,7 +1449,7 @@ Respuesta: Poner una caja rotulada y asignar quién la revisa
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19239) · [Primera clase del OA siguiente →](rel-cat-4b-oar-03.md#cl-19205)
+[← Clase anterior](#cl-19623) · [Primera clase del OA siguiente →](rel-cat-4b-oar-03.md#cl-19589)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

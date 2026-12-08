@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19675) · [Clase 2](#cl-19676) · [Clase 3](#cl-19677) · [Clase 4](#cl-19678) · [Clase 5](#cl-19679)
+**Clases de este OA:** [Clase 1](#cl-20059) · [Clase 2](#cl-20060) · [Clase 3](#cl-20061) · [Clase 4](#cl-20062) · [Clase 5](#cl-20063)
 
-### Clase 1 de 5: Los grandes ciclos de la historia {#cl-19675}
+### Clase 1 de 5: Los grandes ciclos de la historia {#cl-20059}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Los grandes ciclos de la historia» (unidad 2, objetivo 1): según la fe bahá'í, la historia humana se organiza en ciclos: cada Mensajero abre un ciclo con nuevas enseñanzas y la fe bahá'í se entiende como el comienzo de uno nuevo.
@@ -252,9 +252,9 @@ Respuesta: La frase correcta es: según la fe bahá'í, la historia se organiza 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-bah-2m-oar-01.md#cl-19674) · [Clase siguiente →](#cl-19676)
+[← Última clase del OA anterior](rel-bah-2m-oar-01.md#cl-20058) · [Clase siguiente →](#cl-20060)
 
-### Clase 2 de 5: La humanidad como una persona que crece {#cl-19676}
+### Clase 2 de 5: La humanidad como una persona que crece {#cl-20060}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La humanidad como una persona que crece» (unidad 2, objetivo 1): la fe bahá'í compara la historia con la vida personal: infancia, adolescencia y madurez, y sostiene que hoy la humanidad entra en su etapa de madurez.
@@ -458,9 +458,9 @@ Respuesta: La frase correcta atribuye la comparación a la fe bahá'í y no la p
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19675) · [Clase siguiente →](#cl-19677)
+[← Clase anterior](#cl-20059) · [Clase siguiente →](#cl-20061)
 
-### Clase 3 de 5: Mensajeros e historia humana {#cl-19677}
+### Clase 3 de 5: Mensajeros e historia humana {#cl-20061}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Mensajeros e historia humana» (unidad 2, objetivo 2): según el programa bahá'í, los Mensajeros influyeron en la historia al promover leyes, educación y cohesión social; la lectura histórica académica analiza esas influencias con otras fuentes.
@@ -664,9 +664,9 @@ Respuesta: Las reglas del mercado ilustran las leyes y la escuela ilustra la edu
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19676) · [Clase siguiente →](#cl-19678)
+[← Clase anterior](#cl-20060) · [Clase siguiente →](#cl-20062)
 
-### Clase 4 de 5: Fuerzas espirituales para el desarrollo {#cl-19678}
+### Clase 4 de 5: Fuerzas espirituales para el desarrollo {#cl-20062}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Fuerzas espirituales para el desarrollo» (unidad 2, objetivo 3): el programa bahá'í sostiene que la civilización necesita fuerzas espirituales como la fe, la justicia y el servicio, además de la técnica y el comercio.
@@ -870,9 +870,9 @@ Respuesta: El grupo B puede responder que, según el programa bahá'í, la técn
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19677) · [Clase siguiente →](#cl-19679)
+[← Clase anterior](#cl-20061) · [Clase siguiente →](#cl-20063)
 
-### Clase 5 de 5: La unidad humana sobre los prejuicios {#cl-19679}
+### Clase 5 de 5: La unidad humana sobre los prejuicios {#cl-20063}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La unidad humana sobre los prejuicios» (unidad 2, objetivo 3): según la fe bahá'í, la unidad del género humano exige superar los prejuicios sociales, religiosos y de raza, sin borrar las diferencias culturales.
@@ -1076,7 +1076,7 @@ Respuesta: La unidad que presenta la clase respeta las diferencias culturales, p
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19678) · [Primera clase del OA siguiente →](rel-bah-2m-oar-03.md#cl-19680)
+[← Clase anterior](#cl-20062) · [Primera clase del OA siguiente →](rel-bah-2m-oar-03.md#cl-20064)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

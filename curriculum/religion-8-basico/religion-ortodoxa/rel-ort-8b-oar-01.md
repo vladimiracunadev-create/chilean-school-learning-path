@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19581) · [Clase 2](#cl-19582) · [Clase 3](#cl-19583) · [Clase 4](#cl-19584) · [Clase 5](#cl-19585)
+**Clases de este OA:** [Clase 1](#cl-19965) · [Clase 2](#cl-19966) · [Clase 3](#cl-19967) · [Clase 4](#cl-19968) · [Clase 5](#cl-19969)
 
-### Clase 1 de 5: Palestina en tiempos de Jesús {#cl-19581}
+### Clase 1 de 5: Palestina en tiempos de Jesús {#cl-19965}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Palestina en tiempos de Jesús» (unidad 1, objetivo 1): los evangelios sitúan a Jesús en una tierra dividida en regiones como Galilea, Samaria y Judea, gobernada en esa época por autoridades que respondían al emperador de Roma.
@@ -276,9 +276,9 @@ Respuesta: La autoridad máxima es la reina Sol y la local es Ariel.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19582)
+[Clase siguiente →](#cl-19966)
 
-### Clase 2 de 5: El Verbo y la espera de su llegada {#cl-19582}
+### Clase 2 de 5: El Verbo y la espera de su llegada {#cl-19966}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «El Verbo y la espera de su llegada» (unidad 1, objetivo 2): Juan cuenta que el Verbo estaba desde el principio y se hizo ser humano; el programa ortodoxo reconoce en Jesús al Verbo de Dios encarnado; Lucas cuenta que un anciano, Simeón, esperaba su llegada.
@@ -513,9 +513,9 @@ Respuesta: Espera la llegada de su tía y, cuando llega, sonríe.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19581) · [Clase siguiente →](#cl-19583)
+[← Clase anterior](#cl-19965) · [Clase siguiente →](#cl-19967)
 
-### Clase 3 de 5: Juan Bautista y las personas que rodearon a Jesús {#cl-19583}
+### Clase 3 de 5: Juan Bautista y las personas que rodearon a Jesús {#cl-19967}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Juan Bautista y las personas que rodearon a Jesús» (unidad 1, objetivo 3): los evangelios cuentan que Juan Bautista anunció la llegada de Jesús; Lucas cuenta que sus padres fueron Zacarías e Isabel; el programa ortodoxo lo presenta como el último de los profetas y el precursor.
@@ -771,9 +771,9 @@ Respuesta: Lo sostiene el club, no un dato comprobado.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19582) · [Clase siguiente →](#cl-19584)
+[← Clase anterior](#cl-19966) · [Clase siguiente →](#cl-19968)
 
-### Clase 4 de 5: La muerte y la resurrección según los evangelios {#cl-19584}
+### Clase 4 de 5: La muerte y la resurrección según los evangelios {#cl-19968}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «La muerte y la resurrección según los evangelios» (unidad 1, objetivo 4): los evangelios cuentan que Jesús murió, que lo sepultaron y que unas mujeres hallaron la tumba vacía; el programa ortodoxo enseña que la resurrección es el acontecimiento más importante de la historia de la salvación.
@@ -1014,9 +1014,9 @@ Respuesta: Fueron al amanecer del primer día de la semana.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19583) · [Clase siguiente →](#cl-19585)
+[← Clase anterior](#cl-19967) · [Clase siguiente →](#cl-19969)
 
-### Clase 5 de 5: Jesucristo presente en la Iglesia {#cl-19585}
+### Clase 5 de 5: Jesucristo presente en la Iglesia {#cl-19969}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Jesucristo presente en la Iglesia» (unidad 1, objetivo 5): Mateo cuenta que Jesús prometió estar con sus discípulos y Pablo compara a la comunidad con un cuerpo; el programa ortodoxo enseña que en la Iglesia está presente Jesucristo en medio de la humanidad.
@@ -1238,7 +1238,7 @@ Respuesta: La primera es una promesa y la segunda una comparación.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19584)
+[← Clase anterior](#cl-19968)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

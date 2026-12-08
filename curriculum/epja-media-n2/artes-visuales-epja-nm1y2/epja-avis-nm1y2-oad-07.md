@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18712) · [Clase 2](#cl-18713) · [Clase 3](#cl-18714) · [Clase 4](#cl-18715) · [Clase 5](#cl-18716)
+**Clases de este OA:** [Clase 1](#cl-18760) · [Clase 2](#cl-18761) · [Clase 3](#cl-18762) · [Clase 4](#cl-18763) · [Clase 5](#cl-18764)
 
-### Clase 1 de 5: Partir de lo que ya se sabe y de la vida diaria: Llevar a cabo sus ideas de trabajos de arte {#cl-18712}
+### Clase 1 de 5: Partir de lo que ya se sabe y de la vida diaria: Llevar a cabo sus ideas de trabajos de arte {#cl-18760}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «llevar a cabo sus ideas de trabajos de arte» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Llevar a cabo sus ideas de trabajos de arte.
@@ -248,9 +248,9 @@ Respuesta: Frotado con lápiz
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-avis-nm1y2-oad-06.md#cl-18711) · [Clase siguiente →](#cl-18713)
+[← Última clase del OA anterior](epja-avis-nm1y2-oad-06.md#cl-18759) · [Clase siguiente →](#cl-18761)
 
-### Clase 2 de 5: Ver cómo se hace, paso a paso: Llevar a cabo sus ideas de trabajos de arte {#cl-18713}
+### Clase 2 de 5: Ver cómo se hace, paso a paso: Llevar a cabo sus ideas de trabajos de arte {#cl-18761}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «llevar a cabo sus ideas de trabajos de arte» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Llevar a cabo sus ideas de trabajos de arte.
@@ -454,9 +454,9 @@ Respuesta: Fondo, formas grandes y detalles
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18712) · [Clase siguiente →](#cl-18714)
+[← Clase anterior](#cl-18760) · [Clase siguiente →](#cl-18762)
 
-### Clase 3 de 5: Practicar juntos con apoyo: Llevar a cabo sus ideas de trabajos de arte {#cl-18714}
+### Clase 3 de 5: Practicar juntos con apoyo: Llevar a cabo sus ideas de trabajos de arte {#cl-18762}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «llevar a cabo sus ideas de trabajos de arte» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Llevar a cabo sus ideas de trabajos de arte.
@@ -660,9 +660,9 @@ Respuesta: En el lado derecho
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18713) · [Clase siguiente →](#cl-18715)
+[← Clase anterior](#cl-18761) · [Clase siguiente →](#cl-18763)
 
-### Clase 4 de 5: Aplicar a una situación de trabajo, hogar o comunidad: Llevar a cabo sus ideas de trabajos de arte {#cl-18715}
+### Clase 4 de 5: Aplicar a una situación de trabajo, hogar o comunidad: Llevar a cabo sus ideas de trabajos de arte {#cl-18763}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «llevar a cabo sus ideas de trabajos de arte» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Llevar a cabo sus ideas de trabajos de arte.
@@ -866,9 +866,9 @@ Respuesta: 11 letras
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18714) · [Clase siguiente →](#cl-18716)
+[← Clase anterior](#cl-18762) · [Clase siguiente →](#cl-18764)
 
-### Clase 5 de 5: Revisar lo logrado y decidir los pasos siguientes: Llevar a cabo sus ideas de trabajos de arte {#cl-18716}
+### Clase 5 de 5: Revisar lo logrado y decidir los pasos siguientes: Llevar a cabo sus ideas de trabajos de arte {#cl-18764}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «llevar a cabo sus ideas de trabajos de arte» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Llevar a cabo sus ideas de trabajos de arte.
@@ -1072,7 +1072,7 @@ Respuesta: Esperar a que la capa anterior se seque
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18715) · [Primera clase del OA siguiente →](epja-avis-nm1y2-oad-08.md#cl-18717)
+[← Clase anterior](#cl-18763) · [Primera clase del OA siguiente →](epja-avis-nm1y2-oad-08.md#cl-18765)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

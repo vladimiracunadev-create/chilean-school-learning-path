@@ -49,9 +49,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19401) · [Clase 2](#cl-19402) · [Clase 3](#cl-19403) · [Clase 4](#cl-19404)
+**Clases de este OA:** [Clase 1](#cl-19785) · [Clase 2](#cl-19786) · [Clase 3](#cl-19787) · [Clase 4](#cl-19788)
 
-### Clase 1 de 4: El nacimiento de Jesús y las profecías {#cl-19401}
+### Clase 1 de 4: El nacimiento de Jesús y las profecías {#cl-19785}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El nacimiento de Jesús y las profecías» (unidad 2, objetivo 1): Mateo cuenta el anuncio a José, el nombre Jesús y lo une con la señal de Emanuel dicha por Isaías; Miqueas nombra a Belén, lugar donde Mateo y Lucas sitúan el nacimiento.
@@ -295,9 +295,9 @@ Respuesta: Lucas habla del censo y Mateo del sueño de José
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-6b-oar-01.md#cl-19400) · [Clase siguiente →](#cl-19402)
+[← Última clase del OA anterior](rel-eva-6b-oar-01.md#cl-19784) · [Clase siguiente →](#cl-19786)
 
-### Clase 2 de 4: La preexistencia y divinidad de Cristo {#cl-19402}
+### Clase 2 de 4: La preexistencia y divinidad de Cristo {#cl-19786}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La preexistencia y divinidad de Cristo» (unidad 2, objetivo 2): Juan llama Verbo a quien estaba con Dios y era Dios desde el principio, y dice que se hizo ser humano; en el mismo evangelio Jesús habla de una gloria anterior al mundo y de existir antes que Abraham.
@@ -532,9 +532,9 @@ Respuesta: Ambos hablan de una existencia anterior a su vida en la tierra
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19401) · [Clase siguiente →](#cl-19403)
+[← Clase anterior](#cl-19785) · [Clase siguiente →](#cl-19787)
 
-### Clase 3 de 4: Los primeros años de Jesús {#cl-19403}
+### Clase 3 de 4: Los primeros años de Jesús {#cl-19787}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los primeros años de Jesús» (unidad 2, objetivo 3): Lucas cuenta la noticia a los pastores, la presentación en el templo con Simeón y Ana, el crecimiento en Nazaret y el viaje a Jerusalén a los doce años; Mateo cuenta la visita de unos sabios y la huida a Egipto.
@@ -814,9 +814,9 @@ Respuesta: Huyó para proteger al niño y luego regresó a vivir en Nazaret
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19402) · [Clase siguiente →](#cl-19404)
+[← Clase anterior](#cl-19786) · [Clase siguiente →](#cl-19788)
 
-### Clase 4 de 4: La familia terrenal de Jesús {#cl-19404}
+### Clase 4 de 4: La familia terrenal de Jesús {#cl-19788}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La familia terrenal de Jesús» (unidad 2, objetivo 4): los evangelios presentan a María, que acepta el anuncio; a José, carpintero que protege; y mencionan hermanos y hermanas; Lucas dice que Jesús crecía en sabiduría dentro de ese hogar.
@@ -1074,7 +1074,7 @@ Respuesta: Recibió a María en su casa y se hizo cargo del niño
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19403) · [Primera clase del OA siguiente →](rel-eva-6b-oar-03.md#cl-19405)
+[← Clase anterior](#cl-19787) · [Primera clase del OA siguiente →](rel-eva-6b-oar-03.md#cl-19789)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

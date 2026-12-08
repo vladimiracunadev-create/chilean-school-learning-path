@@ -44,9 +44,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20318) · [Clase 2](#cl-20319) · [Clase 3](#cl-20320) · [Clase 4](#cl-20321)
+**Clases de este OA:** [Clase 1](#cl-20702) · [Clase 2](#cl-20703) · [Clase 3](#cl-20704) · [Clase 4](#cl-20705)
 
-### Clase 1 de 4: Escucho qué toman al desayuno {#cl-20318}
+### Clase 1 de 4: Escucho qué toman al desayuno {#cl-20702}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar alimentos y preferencias en un diálogo de desayuno. Pertenece al módulo «Gustos y comidas» de la unidad «Moi, ma famille, mes amis», donde se aprende a expresar preferencias sobre la comida y pedir lo que se quiere.
@@ -285,9 +285,9 @@ Respuesta: Elige el jugo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-6b-oam-02.md#cl-20317) · [Clase siguiente →](#cl-20319)
+[← Última clase del OA anterior](idi-fra-6b-oam-02.md#cl-20701) · [Clase siguiente →](#cl-20703)
 
-### Clase 2 de 4: Leo la receta de una ensalada de frutas {#cl-20319}
+### Clase 2 de 4: Leo la receta de una ensalada de frutas {#cl-20703}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: seguir ingredientes y pasos de una receta con apoyo del contexto. Pertenece al módulo «Gustos y comidas» de la unidad «Moi, ma famille, mes amis», donde se aprende a expresar preferencias sobre la comida y pedir lo que se quiere.
@@ -534,9 +534,9 @@ Respuesta: Cortar las manzanas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20318) · [Clase siguiente →](#cl-20320)
+[← Clase anterior](#cl-20702) · [Clase siguiente →](#cl-20704)
 
-### Clase 3 de 4: Armo frases con du, de la y des {#cl-20320}
+### Clase 3 de 4: Armo frases con du, de la y des {#cl-20704}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar frases de comida eligiendo el artículo de cantidad. Pertenece al módulo «Gustos y comidas» de la unidad «Moi, ma famille, mes amis», donde se aprende a expresar preferencias sobre la comida y pedir lo que se quiere.
@@ -769,9 +769,9 @@ Respuesta: «Je ne mange pas de riz».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20319) · [Clase siguiente →](#cl-20321)
+[← Clase anterior](#cl-20703) · [Clase siguiente →](#cl-20705)
 
-### Clase 4 de 4: Escucho un pedido en un café {#cl-20321}
+### Clase 4 de 4: Escucho un pedido en un café {#cl-20705}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: comprender qué pide cada persona y qué no quiere. Pertenece al módulo «Gustos y comidas» de la unidad «Moi, ma famille, mes amis», donde se aprende a expresar preferencias sobre la comida y pedir lo que se quiere.
@@ -1010,7 +1010,7 @@ Respuesta: «vous prenez».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20320) · [Primera clase del OA siguiente →](idi-fra-6b-oam-04.md#cl-20322)
+[← Clase anterior](#cl-20704) · [Primera clase del OA siguiente →](idi-fra-6b-oam-04.md#cl-20706)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

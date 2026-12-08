@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-21060) · [Clase 2](#cl-21061) · [Clase 3](#cl-21062) · [Clase 4](#cl-21063) · [Clase 5](#cl-21064) · [Clase 6](#cl-21065) · [Clase 7](#cl-21066) · [Clase 8](#cl-21067)
+**Clases de este OA:** [Clase 1](#cl-21444) · [Clase 2](#cl-21445) · [Clase 3](#cl-21446) · [Clase 4](#cl-21447) · [Clase 5](#cl-21448) · [Clase 6](#cl-21449) · [Clase 7](#cl-21450) · [Clase 8](#cl-21451)
 
-### Clase 1 de 8: Escucho una llamada a la secretaría de un instituto {#cl-21060}
+### Clase 1 de 8: Escucho una llamada a la secretaría de un instituto {#cl-21444}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: completar requisitos, fechas y costos tras dos escuchas. Pertenece al módulo «Pedir información y evocar mi trayectoria» de la unidad «Vers le DELF A4», donde se aprende a solicitar y presentar información en el ámbito académico y laboral, y describir y relatar recuerdos propios.
@@ -299,9 +299,9 @@ Respuesta: No del todo: hay que pagar diez euros de material.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-4m-oam-10.md#cl-21059) · [Clase siguiente →](#cl-21061)
+[← Última clase del OA anterior](idi-fra-4m-oam-10.md#cl-21443) · [Clase siguiente →](#cl-21445)
 
-### Clase 2 de 8: Leo ofertas de formación y completo un esquema {#cl-21061}
+### Clase 2 de 8: Leo ofertas de formación y completo un esquema {#cl-21445}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reunir datos de varios documentos de hasta 300 palabras. Pertenece al módulo «Pedir información y evocar mi trayectoria» de la unidad «Vers le DELF A4», donde se aprende a solicitar y presentar información en el ámbito académico y laboral, y describir y relatar recuerdos propios.
@@ -562,9 +562,9 @@ Respuesta: Sí, porque coincide con su disponibilidad.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21060) · [Clase siguiente →](#cl-21062)
+[← Clase anterior](#cl-21444) · [Clase siguiente →](#cl-21446)
 
-### Clase 3 de 8: Escribo una solicitud de información {#cl-21062}
+### Clase 3 de 8: Escribo una solicitud de información {#cl-21446}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar una carta formal con tres preguntas corteses. Pertenece al módulo «Pedir información y evocar mi trayectoria» de la unidad «Vers le DELF A4», donde se aprende a solicitar y presentar información en el ámbito académico y laboral, y describir y relatar recuerdos propios.
@@ -807,9 +807,9 @@ Respuesta: Je souhaiterais savoir s’il y a un internat.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21061) · [Clase siguiente →](#cl-21063)
+[← Clase anterior](#cl-21445) · [Clase siguiente →](#cl-21447)
 
-### Clase 4 de 8: Escribo mi currículum en francés {#cl-21063}
+### Clase 4 de 8: Escribo mi currículum en francés {#cl-21447}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: organizar datos, estudios, experiencias e intereses de un perfil ficticio o propio. Pertenece al módulo «Pedir información y evocar mi trayectoria» de la unidad «Vers le DELF A4», donde se aprende a solicitar y presentar información en el ámbito académico y laboral, y describir y relatar recuerdos propios.
@@ -1060,9 +1060,9 @@ Respuesta: Primero la venta de 2026.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21062) · [Clase siguiente →](#cl-21064)
+[← Clase anterior](#cl-21446) · [Clase siguiente →](#cl-21448)
 
-### Clase 5 de 8: Leo recuerdos de infancia de un narrador inventado {#cl-21064}
+### Clase 5 de 8: Leo recuerdos de infancia de un narrador inventado {#cl-21448}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: distinguir la descripción del decorado de los sucesos. Pertenece al módulo «Pedir información y evocar mi trayectoria» de la unidad «Vers le DELF A4», donde se aprende a solicitar y presentar información en el ámbito académico y laboral, y describir y relatar recuerdos propios.
@@ -1317,9 +1317,9 @@ Respuesta: Anuncia un suceso inesperado.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21063) · [Clase siguiente →](#cl-21065)
+[← Clase anterior](#cl-21447) · [Clase siguiente →](#cl-21449)
 
-### Clase 6 de 8: Pido informes en una feria de estudios {#cl-21065}
+### Clase 6 de 8: Pido informes en una feria de estudios {#cl-21449}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y presentar la información obtenida. Pertenece al módulo «Pedir información y evocar mi trayectoria» de la unidad «Vers le DELF A4», donde se aprende a solicitar y presentar información en el ámbito académico y laboral, y describir y relatar recuerdos propios.
@@ -1568,9 +1568,9 @@ Respuesta: Selon lui, le logement est cher.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21064) · [Clase siguiente →](#cl-21066)
+[← Clase anterior](#cl-21448) · [Clase siguiente →](#cl-21450)
 
-### Clase 7 de 8: Relato un recuerdo que marcó mi vocación {#cl-21066}
+### Clase 7 de 8: Relato un recuerdo que marcó mi vocación {#cl-21450}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: contar y describir durante un minuto y responder preguntas. Pertenece al módulo «Pedir información y evocar mi trayectoria» de la unidad «Vers le DELF A4», donde se aprende a solicitar y presentar información en el ámbito académico y laboral, y describir y relatar recuerdos propios.
@@ -1821,9 +1821,9 @@ Respuesta: C’est ma professeure qui m’a aidé ; elle m’a prêté des livre
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21065) · [Clase siguiente →](#cl-21067)
+[← Clase anterior](#cl-21449) · [Clase siguiente →](#cl-21451)
 
-### Clase 8 de 8: Escucho a una profesional contar sus comienzos {#cl-21067}
+### Clase 8 de 8: Escucho a una profesional contar sus comienzos {#cl-21451}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: ordenar etapas y reconocer su actitud. Pertenece al módulo «Pedir información y evocar mi trayectoria» de la unidad «Vers le DELF A4», donde se aprende a solicitar y presentar información en el ámbito académico y laboral, y describir y relatar recuerdos propios.
@@ -2070,7 +2070,7 @@ Respuesta: Orgullo, sin negar la dificultad.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21066) · [Primera clase del OA siguiente →](idi-fra-4m-oam-12.md#cl-21068)
+[← Clase anterior](#cl-21450) · [Primera clase del OA siguiente →](idi-fra-4m-oam-12.md#cl-21452)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

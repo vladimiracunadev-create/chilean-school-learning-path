@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19145) · [Clase 2](#cl-19146) · [Clase 3](#cl-19147) · [Clase 4](#cl-19148) · [Clase 5](#cl-19149) · [Clase 6](#cl-19150)
+**Clases de este OA:** [Clase 1](#cl-19529) · [Clase 2](#cl-19530) · [Clase 3](#cl-19531) · [Clase 4](#cl-19532) · [Clase 5](#cl-19533) · [Clase 6](#cl-19534)
 
-### Clase 1 de 6: Actitudes que ayudan y actitudes que frenan {#cl-19145}
+### Clase 1 de 6: Actitudes que ayudan y actitudes que frenan {#cl-19529}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «actitudes que ayudan a crecer a uno mismo y a los demás» mediante la etapa de experiencia y preguntas de partida: Jesús enseñó a tratar a los demás como uno quiere ser tratado; algunas actitudes ayudan a aprender y convivir y otras lo dificultan.
@@ -256,9 +256,9 @@ Respuesta: Joel puede participar y el equipo suma un jugador
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-3b-oar-01.md#cl-19162) · [Clase siguiente →](#cl-19146)
+[← Última clase del OA anterior](rel-cat-3b-oar-01.md#cl-19546) · [Clase siguiente →](#cl-19530)
 
-### Clase 2 de 6: El relato del buen samaritano {#cl-19146}
+### Clase 2 de 6: El relato del buen samaritano {#cl-19530}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «actitudes que ayudan a crecer a uno mismo y a los demás» mediante la etapa de lo que dice la fuente: Jesús contó que un hombre quedó herido en el camino; un sacerdote y un levita pasaron de largo, y un samaritano se compadeció, lo curó, lo llevó a una posada y pagó por su cuidado.
@@ -479,9 +479,9 @@ Respuesta: Lo vendó, lo llevó, lo cuidó y pagó al posadero
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19145) · [Clase siguiente →](#cl-19147)
+[← Clase anterior](#cl-19529) · [Clase siguiente →](#cl-19531)
 
-### Clase 3 de 6: Palabras para entender: comunidad, compartir y solidaridad {#cl-19147}
+### Clase 3 de 6: Palabras para entender: comunidad, compartir y solidaridad {#cl-19531}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «actitudes que ayudan a crecer a uno mismo y a los demás» mediante la etapa de comprensión y vocabulario: los Hechos de los Apóstoles cuentan que los primeros cristianos escuchaban la enseñanza, se reunían, partían el pan, oraban, compartían sus bienes con quien necesitaba y vivían con alegría.
@@ -695,9 +695,9 @@ Respuesta: Usándolo juntos y por turnos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19146) · [Clase siguiente →](#cl-19148)
+[← Clase anterior](#cl-19530) · [Clase siguiente →](#cl-19532)
 
-### Clase 4 de 6: Resolver juntos una necesidad {#cl-19148}
+### Clase 4 de 6: Resolver juntos una necesidad {#cl-19532}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «actitudes que ayudan a crecer a uno mismo y a los demás» mediante la etapa de ejemplo aplicado a la vida: los Hechos cuentan que las viudas de un grupo quedaban desatendidas en el reparto diario; los apóstoles pidieron a la comunidad elegir siete hombres para encargarse.
@@ -911,9 +911,9 @@ Respuesta: Escuchar el problema, acordar y nombrar encargados
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19147) · [Clase siguiente →](#cl-19149)
+[← Clase anterior](#cl-19531) · [Clase siguiente →](#cl-19533)
 
-### Clase 5 de 6: Conversar para reconciliarse {#cl-19149}
+### Clase 5 de 6: Conversar para reconciliarse {#cl-19533}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «actitudes que ayudan a crecer a uno mismo y a los demás» mediante la etapa de diálogo y reflexión: Jesús enseñó que, si un hermano falla contra alguien, se le hable primero a solas; decir la verdad con respeto abre un camino de reconciliación, y ante un daño se pide ayuda a un adulto.
@@ -1122,9 +1122,9 @@ Respuesta: «Fui yo, sin querer. Perdona. Te ayudo a armarla»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19148) · [Clase siguiente →](#cl-19150)
+[← Clase anterior](#cl-19532) · [Clase siguiente →](#cl-19534)
 
-### Clase 6 de 6: Repasamos las actitudes que hacen crecer {#cl-19150}
+### Clase 6 de 6: Repasamos las actitudes que hacen crecer {#cl-19534}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «actitudes que ayudan a crecer a uno mismo y a los demás» mediante la etapa de cierre y autoevaluación: repasar el trato a los demás, el relato del samaritano, la primera comunidad, el reparto a las viudas y la conversación para reconciliarse.
@@ -1364,7 +1364,7 @@ Respuesta: Ayuda al herido y hace crecer a quien cuida
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19149) · [Primera clase del OA siguiente →](rel-cat-3b-oar-04.md#cl-19127)
+[← Clase anterior](#cl-19533) · [Primera clase del OA siguiente →](rel-cat-3b-oar-04.md#cl-19511)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

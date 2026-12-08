@@ -55,9 +55,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19416) · [Clase 2](#cl-19417) · [Clase 3](#cl-19418) · [Clase 4](#cl-19419) · [Clase 5](#cl-19420) · [Clase 6](#cl-19421) · [Clase 7](#cl-19422) · [Clase 8](#cl-19423) · [Clase 9](#cl-19424) · [Clase 10](#cl-19425) · [Clase 11](#cl-19426)
+**Clases de este OA:** [Clase 1](#cl-19800) · [Clase 2](#cl-19801) · [Clase 3](#cl-19802) · [Clase 4](#cl-19803) · [Clase 5](#cl-19804) · [Clase 6](#cl-19805) · [Clase 7](#cl-19806) · [Clase 8](#cl-19807) · [Clase 9](#cl-19808) · [Clase 10](#cl-19809) · [Clase 11](#cl-19810)
 
-### Clase 1 de 11: Palestina en tiempo de Jesús {#cl-19416}
+### Clase 1 de 11: Palestina en tiempo de Jesús {#cl-19800}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Palestina en tiempo de Jesús» (unidad 4, objetivo 1): Lucas fecha la actividad de Juan bajo el emperador Tiberio, con Poncio Pilato en Judea, Herodes en Galilea y Anás y Caifás como sumos sacerdotes; Mateo muestra a Jesús recorriendo Galilea y reuniendo gente de varias regiones.
@@ -274,9 +274,9 @@ Respuesta: Galilea
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-6b-oar-03.md#cl-19415) · [Clase siguiente →](#cl-19417)
+[← Última clase del OA anterior](rel-eva-6b-oar-03.md#cl-19799) · [Clase siguiente →](#cl-19801)
 
-### Clase 2 de 11: El Sanedrín y Jesús {#cl-19417}
+### Clase 2 de 11: El Sanedrín y Jesús {#cl-19801}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El Sanedrín y Jesús» (unidad 4, objetivo 2): Mateo cuenta que Jesús fue llevado ante Caifás y el consejo, que buscaron testimonios falsos, que lo acusaron de blasfemia cuando habló del Hijo del Hombre y que Pedro negó conocerlo y lloró.
@@ -504,9 +504,9 @@ Respuesta: Ante Caifás, ropa rasgada y llanto de Pedro
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19416) · [Clase siguiente →](#cl-19418)
+[← Clase anterior](#cl-19800) · [Clase siguiente →](#cl-19802)
 
-### Clase 3 de 11: El sacrificio de Jesús {#cl-19418}
+### Clase 3 de 11: El sacrificio de Jesús {#cl-19802}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El sacrificio de Jesús» (unidad 4, objetivo 3): Isaías 53 describe a un siervo que carga males ajenos y los cristianos lo leen sobre Jesús; Filipenses, Efesios, Gálatas y 1 Juan presentan su muerte como entrega que trae perdón; Job confía en un redentor vivo.
@@ -741,9 +741,9 @@ Respuesta: Que la entrega de Cristo se relaciona con el perdón
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19417) · [Clase siguiente →](#cl-19419)
+[← Clase anterior](#cl-19801) · [Clase siguiente →](#cl-19803)
 
-### Clase 4 de 11: Muerte y resurrección de Jesús {#cl-19419}
+### Clase 4 de 11: Muerte y resurrección de Jesús {#cl-19803}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Muerte y resurrección de Jesús» (unidad 4, objetivo 4): Mateo cuenta que Jesús anunció que moriría y resucitaría; Juan relata la cruz y lo presenta como la resurrección y la vida; Romanos habla de pecado, regalo de vida y poder; 1 Tesalonicenses anima con esperanza.
@@ -992,9 +992,9 @@ Respuesta: El regalo de Dios, que es vida eterna
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19418) · [Clase siguiente →](#cl-19420)
+[← Clase anterior](#cl-19802) · [Clase siguiente →](#cl-19804)
 
-### Clase 5 de 11: La historicidad de la resurrección {#cl-19420}
+### Clase 5 de 11: La historicidad de la resurrección {#cl-19804}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La historicidad de la resurrección» (unidad 4, objetivo 5): la tradición ofrece razones: Pablo enumera testigos, Lucas dice haber investigado con cuidado y 2 Pedro afirma hablar como testigo; fuera de la Biblia, el historiador romano Tácito menciona la ejecución de Cristo bajo Pilato, sin hablar de resurrección como hecho.
@@ -1228,9 +1228,9 @@ Respuesta: Que un autor no cristiano menciona la ejecución, no que demuestre la
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19419) · [Clase siguiente →](#cl-19421)
+[← Clase anterior](#cl-19803) · [Clase siguiente →](#cl-19805)
 
-### Clase 6 de 11: Jesucristo subió al cielo {#cl-19421}
+### Clase 6 de 11: Jesucristo subió al cielo {#cl-19805}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesucristo subió al cielo» (unidad 4, objetivo 6): Lucas y Hechos cuentan que, tras prometer el Espíritu y encargar ser testigos, Jesús fue elevado mientras bendecía y una nube lo ocultó; Efesios lo presenta sentado a la derecha de Dios, por encima de todo poder.
@@ -1471,9 +1471,9 @@ Respuesta: Que la tradición le reconoce honor y autoridad
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19420) · [Clase siguiente →](#cl-19422)
+[← Clase anterior](#cl-19804) · [Clase siguiente →](#cl-19806)
 
-### Clase 7 de 11: El poder transformador de Cristo {#cl-19422}
+### Clase 7 de 11: El poder transformador de Cristo {#cl-19806}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El poder transformador de Cristo» (unidad 4, objetivo 7): Pablo relata que pasó de perseguir a los cristianos a ser enviado como testigo; la samaritana, tras conversar junto a un pozo, dejó su cántaro y habló de Jesús en su pueblo.
@@ -1740,9 +1740,9 @@ Respuesta: Muchos samaritanos se acercaron y creyeron en él
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19421) · [Clase siguiente →](#cl-19423)
+[← Clase anterior](#cl-19805) · [Clase siguiente →](#cl-19807)
 
-### Clase 8 de 11: Jesucristo, Señor y Salvador {#cl-19423}
+### Clase 8 de 11: Jesucristo, Señor y Salvador {#cl-19807}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesucristo, Señor y Salvador» (unidad 4, objetivo 8): varios textos presentan a Jesús como camino, mediador y salvador que busca lo perdido, da vida abundante y recibe a quien cree; la tradición resume así por qué lo llama Señor y Salvador.
@@ -1997,9 +1997,9 @@ Respuesta: Que, según esta tradición, acerca a las personas a Dios
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19422) · [Clase siguiente →](#cl-19424)
+[← Clase anterior](#cl-19806) · [Clase siguiente →](#cl-19808)
 
-### Clase 9 de 11: La Gran Comisión {#cl-19424}
+### Clase 9 de 11: La Gran Comisión {#cl-19808}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La Gran Comisión» (unidad 4, objetivo 9): los evangelios cuentan que Jesús resucitado envió a sus discípulos a anunciar el mensaje, hacer discípulos, bautizar y enseñar, les deseó paz, les prometió su compañía y les pidió esperar poder.
@@ -2243,9 +2243,9 @@ Respuesta: Juan
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19423) · [Clase siguiente →](#cl-19425)
+[← Clase anterior](#cl-19807) · [Clase siguiente →](#cl-19809)
 
-### Clase 10 de 11: Proclamemos el mensaje de salvación: proyecto {#cl-19425}
+### Clase 10 de 11: Proclamemos el mensaje de salvación: proyecto {#cl-19809}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Proclamemos el mensaje de salvación: proyecto» (unidad 4, objetivo 10): Hechos y las cartas resumen el mensaje que la tradición proclama: Cristo murió y resucitó, ofrece salvación y vida a quien cree, sin distinguir origen; la clase diseña un proyecto informativo y respetuoso.
@@ -2476,9 +2476,9 @@ Respuesta: No; es viable hacer un mural de papel reutilizado
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19424) · [Clase siguiente →](#cl-19426)
+[← Clase anterior](#cl-19808) · [Clase siguiente →](#cl-19810)
 
-### Clase 11 de 11: Las buenas nuevas de salvación {#cl-19426}
+### Clase 11 de 11: Las buenas nuevas de salvación {#cl-19810}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Las buenas nuevas de salvación» (unidad 4, objetivo 11): los textos hablan de buenas noticias: un enviado anuncia a los pobres, Juan y Jesús proclaman el Reino, los doce salen a anunciar y sanar, Pablo elogia a los mensajeros y Mateo une felicidad, paz y misericordia.
@@ -2717,7 +2717,7 @@ Respuesta: Invitarlo a jugar si quiere, sin pedirle nada a cambio
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19425)
+[← Clase anterior](#cl-19809)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

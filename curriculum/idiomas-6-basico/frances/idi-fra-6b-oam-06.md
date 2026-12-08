@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20330) · [Clase 2](#cl-20331) · [Clase 3](#cl-20332) · [Clase 4](#cl-20333) · [Clase 5](#cl-20334)
+**Clases de este OA:** [Clase 1](#cl-20714) · [Clase 2](#cl-20715) · [Clase 3](#cl-20716) · [Clase 4](#cl-20717) · [Clase 5](#cl-20718)
 
-### Clase 1 de 5: Escucho la descripción de una foto {#cl-20330}
+### Clase 1 de 5: Escucho la descripción de una foto {#cl-20714}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer a la persona descrita entre varias. Pertenece al módulo «Fotos de una carta: describir» de la unidad «Les loisirs, les sports», donde se aprende a pedir y dar información sobre objetos y personas.
@@ -323,9 +323,9 @@ Respuesta: Sí, usa anteojos rojos.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-6b-oam-05.md#cl-20329) · [Clase siguiente →](#cl-20331)
+[← Última clase del OA anterior](idi-fra-6b-oam-05.md#cl-20713) · [Clase siguiente →](#cl-20715)
 
-### Clase 2 de 5: Leo la carta de un amigo con fotos {#cl-20331}
+### Clase 2 de 5: Leo la carta de un amigo con fotos {#cl-20715}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: obtener información global y detalles de una carta. Pertenece al módulo «Fotos de una carta: describir» de la unidad «Les loisirs, les sports», donde se aprende a pedir y dar información sobre objetos y personas.
@@ -585,9 +585,9 @@ Respuesta: Julie, la hermana de Mathis.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20330) · [Clase siguiente →](#cl-20332)
+[← Clase anterior](#cl-20714) · [Clase siguiente →](#cl-20716)
 
-### Clase 3 de 5: Escucho qué hay en la foto {#cl-20332}
+### Clase 3 de 5: Escucho qué hay en la foto {#cl-20716}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar objetos y cantidades anunciados con il y a. Pertenece al módulo «Fotos de una carta: describir» de la unidad «Les loisirs, les sports», donde se aprende a pedir y dar información sobre objetos y personas.
@@ -861,9 +861,9 @@ Respuesta: Cero.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20331) · [Clase siguiente →](#cl-20333)
+[← Clase anterior](#cl-20715) · [Clase siguiente →](#cl-20717)
 
-### Clase 4 de 5: Pregunto y describo quién es quién {#cl-20333}
+### Clase 4 de 5: Pregunto y describo quién es quién {#cl-20717}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: hacer y responder preguntas para adivinar un personaje. Pertenece al módulo «Fotos de una carta: describir» de la unidad «Les loisirs, les sports», donde se aprende a pedir y dar información sobre objetos y personas.
@@ -1130,9 +1130,9 @@ Respuesta: Elle porte des lunettes ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20332) · [Clase siguiente →](#cl-20334)
+[← Clase anterior](#cl-20716) · [Clase siguiente →](#cl-20718)
 
-### Clase 5 de 5: Describo a un personaje en pocas líneas {#cl-20334}
+### Clase 5 de 5: Describo a un personaje en pocas líneas {#cl-20718}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir una descripción con adjetivos concordados. Pertenece al módulo «Fotos de una carta: describir» de la unidad «Les loisirs, les sports», donde se aprende a pedir y dar información sobre objetos y personas.
@@ -1377,7 +1377,7 @@ Respuesta: les yeux bleus
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20333) · [Primera clase del OA siguiente →](idi-fra-6b-oam-07.md#cl-20335)
+[← Clase anterior](#cl-20717) · [Primera clase del OA siguiente →](idi-fra-6b-oam-07.md#cl-20719)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

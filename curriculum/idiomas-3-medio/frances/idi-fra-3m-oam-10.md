@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20932) · [Clase 2](#cl-20933) · [Clase 3](#cl-20934) · [Clase 4](#cl-20935) · [Clase 5](#cl-20936) · [Clase 6](#cl-20937) · [Clase 7](#cl-20938) · [Clase 8](#cl-20939)
+**Clases de este OA:** [Clase 1](#cl-21316) · [Clase 2](#cl-21317) · [Clase 3](#cl-21318) · [Clase 4](#cl-21319) · [Clase 5](#cl-21320) · [Clase 6](#cl-21321) · [Clase 7](#cl-21322) · [Clase 8](#cl-21323)
 
-### Clase 1 de 8: Una fiesta de barrio contada desde Bélgica ficticia {#cl-20932}
+### Clase 1 de 8: Una fiesta de barrio contada desde Bélgica ficticia {#cl-21316}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: relacionar costumbres descritas con su contexto. Pertenece al módulo «Relacionar textos y culturas, y cerrar la unidad 2» de la unidad «Analyser et raisonner», donde se aprende a relacionar el contenido de documentos con prácticas culturales y demostrar lo aprendido en la unidad.
@@ -285,9 +285,9 @@ Respuesta: Es una invitación a conocerse, como una puerta abierta.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-3m-oam-09.md#cl-20931) · [Clase siguiente →](#cl-20933)
+[← Última clase del OA anterior](idi-fra-3m-oam-09.md#cl-21315) · [Clase siguiente →](#cl-21317)
 
-### Clase 2 de 8: Septiembre de patrimonio en dos países {#cl-20933}
+### Clase 2 de 8: Septiembre de patrimonio en dos países {#cl-21317}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comparar prácticas de visita en documentos paralelos. Pertenece al módulo «Relacionar textos y culturas, y cerrar la unidad 2» de la unidad «Analyser et raisonner», donde se aprende a relacionar el contenido de documentos con prácticas culturales y demostrar lo aprendido en la unidad.
@@ -528,9 +528,9 @@ Respuesta: La entrada sí; el pan se paga.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20932) · [Clase siguiente →](#cl-20934)
+[← Clase anterior](#cl-21316) · [Clase siguiente →](#cl-21318)
 
-### Clase 3 de 8: Mi tradición explicada a un francófono {#cl-20934}
+### Clase 3 de 8: Mi tradición explicada a un francófono {#cl-21318}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: presentar una práctica chilena relacionándola con un texto leído. Pertenece al módulo «Relacionar textos y culturas, y cerrar la unidad 2» de la unidad «Analyser et raisonner», donde se aprende a relacionar el contenido de documentos con prácticas culturales y demostrar lo aprendido en la unidad.
@@ -773,9 +773,9 @@ Respuesta: Admite que se come mucho, pero destaca el encuentro.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20933) · [Clase siguiente →](#cl-20935)
+[← Clase anterior](#cl-21317) · [Clase siguiente →](#cl-21319)
 
-### Clase 4 de 8: Dos comidas de domingo frente a frente {#cl-20935}
+### Clase 4 de 8: Dos comidas de domingo frente a frente {#cl-21319}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: reconocer semejanzas, diferencias y estereotipos en dos testimonios escritos. Pertenece al módulo «Relacionar textos y culturas, y cerrar la unidad 2» de la unidad «Analyser et raisonner», donde se aprende a relacionar el contenido de documentos con prácticas culturales y demostrar lo aprendido en la unidad.
@@ -1006,9 +1006,9 @@ Respuesta: Ambas se quedan mucho tiempo en la mesa conversando.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20934) · [Clase siguiente →](#cl-20936)
+[← Clase anterior](#cl-21318) · [Clase siguiente →](#cl-21320)
 
-### Clase 5 de 8: Control de escucha: entrevista a una artesana {#cl-20936}
+### Clase 5 de 8: Control de escucha: entrevista a una artesana {#cl-21320}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: contestar preguntas cerradas sobre naturaleza, tema y contenido. Pertenece al módulo «Relacionar textos y culturas, y cerrar la unidad 2» de la unidad «Analyser et raisonner», donde se aprende a relacionar el contenido de documentos con prácticas culturales y demostrar lo aprendido en la unidad.
@@ -1247,9 +1247,9 @@ Respuesta: Dos semanas duró el curso; seis horas toma un canasto grande.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20935) · [Clase siguiente →](#cl-20937)
+[← Clase anterior](#cl-21319) · [Clase siguiente →](#cl-21321)
 
-### Clase 6 de 8: Control de comprensión: informe sobre un museo itinerante {#cl-20937}
+### Clase 6 de 8: Control de comprensión: informe sobre un museo itinerante {#cl-21321}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: analizar función, tono y puntos de vista con selección múltiple. Pertenece al módulo «Relacionar textos y culturas, y cerrar la unidad 2» de la unidad «Analyser et raisonner», donde se aprende a relacionar el contenido de documentos con prácticas culturales y demostrar lo aprendido en la unidad.
@@ -1494,9 +1494,9 @@ Respuesta: Madame Ludivine Roux.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20936) · [Clase siguiente →](#cl-20938)
+[← Clase anterior](#cl-21320) · [Clase siguiente →](#cl-21322)
 
-### Clase 7 de 8: Control de síntesis escrita {#cl-20938}
+### Clase 7 de 8: Control de síntesis escrita {#cl-21322}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: resumir un documento y comentarlo en un párrafo razonado. Pertenece al módulo «Relacionar textos y culturas, y cerrar la unidad 2» de la unidad «Analyser et raisonner», donde se aprende a relacionar el contenido de documentos con prácticas culturales y demostrar lo aprendido en la unidad.
@@ -1729,9 +1729,9 @@ Respuesta: No; pertenece al comentario.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20937) · [Clase siguiente →](#cl-20939)
+[← Clase anterior](#cl-21321) · [Clase siguiente →](#cl-21323)
 
-### Clase 8 de 8: Balance de la unidad a partir de las respuestas oídas {#cl-20939}
+### Clase 8 de 8: Balance de la unidad a partir de las respuestas oídas {#cl-21323}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: volver a escuchar los pasajes difíciles y fijar estrategias de predicción. Pertenece al módulo «Relacionar textos y culturas, y cerrar la unidad 2» de la unidad «Analyser et raisonner», donde se aprende a relacionar el contenido de documentos con prácticas culturales y demostrar lo aprendido en la unidad.
@@ -1968,7 +1968,7 @@ Respuesta: Sí, salvo por el ruido.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20938) · [Primera clase del OA siguiente →](idi-fra-3m-oam-11.md#cl-20940)
+[← Clase anterior](#cl-21322) · [Primera clase del OA siguiente →](idi-fra-3m-oam-11.md#cl-21324)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

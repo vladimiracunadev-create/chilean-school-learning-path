@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19028) · [Clase 2](#cl-19029) · [Clase 3](#cl-19030) · [Clase 4](#cl-19031) · [Clase 5](#cl-19032) · [Clase 6](#cl-19033) · [Clase 7](#cl-19034) · [Clase 8](#cl-19035) · [Clase 9](#cl-19036)
+**Clases de este OA:** [Clase 1](#cl-19412) · [Clase 2](#cl-19413) · [Clase 3](#cl-19414) · [Clase 4](#cl-19415) · [Clase 5](#cl-19416) · [Clase 6](#cl-19417) · [Clase 7](#cl-19418) · [Clase 8](#cl-19419) · [Clase 9](#cl-19420)
 
-### Clase 1 de 9: Un salvador anunciado {#cl-19028}
+### Clase 1 de 9: Un salvador anunciado {#cl-19412}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Un salvador anunciado» (unidad 3, objetivo 1): en esta tradición se enseña que profetas anunciaron mucho antes que nacería un salvador, y se menciona Belén.
@@ -270,9 +270,9 @@ Respuesta: Primero el anuncio y después el nacimiento
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-1b-oar-02.md#cl-19027) · [Clase siguiente →](#cl-19029)
+[← Última clase del OA anterior](rel-eva-1b-oar-02.md#cl-19411) · [Clase siguiente →](#cl-19413)
 
-### Clase 2 de 9: Elisabet se alegra con María {#cl-19029}
+### Clase 2 de 9: Elisabet se alegra con María {#cl-19413}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Elisabet se alegra con María» (unidad 3, objetivo 2): Lucas cuenta que María visitó a su pariente Elisabet, que también esperaba un hijo, y ambas se alegraron.
@@ -504,9 +504,9 @@ Respuesta: Con un canto de alegría y alabanza a Dios
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19028) · [Clase siguiente →](#cl-19030)
+[← Clase anterior](#cl-19412) · [Clase siguiente →](#cl-19414)
 
-### Clase 3 de 9: La tierra donde vivió Jesús {#cl-19030}
+### Clase 3 de 9: La tierra donde vivió Jesús {#cl-19414}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La tierra donde vivió Jesús» (unidad 3, objetivo 3): los evangelios mencionan pueblos como Nazaret y Belén, un viaje entre ellos y la región de Galilea.
@@ -733,9 +733,9 @@ Respuesta: Judea
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19029) · [Clase siguiente →](#cl-19031)
+[← Clase anterior](#cl-19413) · [Clase siguiente →](#cl-19415)
 
-### Clase 4 de 9: El nacimiento de Jesús {#cl-19031}
+### Clase 4 de 9: El nacimiento de Jesús {#cl-19415}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El nacimiento de Jesús» (unidad 3, objetivo 4): Mateo y Lucas cuentan que Jesús nació en Belén, de María, y que su llegada fue buena noticia.
@@ -975,9 +975,9 @@ Respuesta: Recibió a María e hizo lo que el ángel le dijo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19030) · [Clase siguiente →](#cl-19032)
+[← Clase anterior](#cl-19414) · [Clase siguiente →](#cl-19416)
 
-### Clase 5 de 9: Jesús llama discípulos {#cl-19032}
+### Clase 5 de 9: Jesús llama discípulos {#cl-19416}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús llama discípulos» (unidad 3, objetivo 5): los evangelios cuentan que Jesús llamó a doce discípulos, les enseñó y los envió de dos en dos.
@@ -1202,9 +1202,9 @@ Respuesta: Autoridad para repartir las hojas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19031) · [Clase siguiente →](#cl-19033)
+[← Clase anterior](#cl-19415) · [Clase siguiente →](#cl-19417)
 
-### Clase 6 de 9: Los milagros de Jesús {#cl-19033}
+### Clase 6 de 9: Los milagros de Jesús {#cl-19417}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los milagros de Jesús» (unidad 3, objetivo 6): los evangelios cuentan hechos que llaman milagros: una pesca muy grande y sanaciones de personas enfermas.
@@ -1454,9 +1454,9 @@ Respuesta: Avisar a un adulto y acompañar al compañero a enfermería
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19032) · [Clase siguiente →](#cl-19034)
+[← Clase anterior](#cl-19416) · [Clase siguiente →](#cl-19418)
 
-### Clase 7 de 9: Jesús es juzgado {#cl-19034}
+### Clase 7 de 9: Jesús es juzgado {#cl-19418}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús es juzgado» (unidad 3, objetivo 7): los evangelios cuentan que Jesús fue arrestado y llevado ante las autoridades, que lo acusaron injustamente según el relato.
@@ -1701,9 +1701,9 @@ Respuesta: Pedir que Beni cuente y revisar qué pasó
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19033) · [Clase siguiente →](#cl-19035)
+[← Clase anterior](#cl-19417) · [Clase siguiente →](#cl-19419)
 
-### Clase 8 de 9: La muerte de Jesús {#cl-19035}
+### Clase 8 de 9: La muerte de Jesús {#cl-19419}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La muerte de Jesús» (unidad 3, objetivo 7): Juan y Lucas cuentan que Jesús murió en una cruz; la tradición evangélica enseña que murió para salvar.
@@ -1948,9 +1948,9 @@ Respuesta: «Murió para salvar»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19034) · [Clase siguiente →](#cl-19036)
+[← Clase anterior](#cl-19418) · [Clase siguiente →](#cl-19420)
 
-### Clase 9 de 9: Jesús vence la muerte {#cl-19036}
+### Clase 9 de 9: Jesús vence la muerte {#cl-19420}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús vence la muerte» (unidad 3, objetivo 8): la Biblia cuenta que Jesús resucitó y se mostró a sus seguidores; esta tradición ve en ello su victoria sobre la muerte.
@@ -2173,7 +2173,7 @@ Respuesta: Esta tradición enseña que Jesús venció la muerte al resucitar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19035) · [Primera clase del OA siguiente →](rel-eva-1b-oar-04.md#cl-19037)
+[← Clase anterior](#cl-19419) · [Primera clase del OA siguiente →](rel-eva-1b-oar-04.md#cl-19421)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

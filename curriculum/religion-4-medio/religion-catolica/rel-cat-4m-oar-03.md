@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19886) · [Clase 2](#cl-19887) · [Clase 3](#cl-19888) · [Clase 4](#cl-19889) · [Clase 5](#cl-19890) · [Clase 6](#cl-19891)
+**Clases de este OA:** [Clase 1](#cl-20270) · [Clase 2](#cl-20271) · [Clase 3](#cl-20272) · [Clase 4](#cl-20273) · [Clase 5](#cl-20274) · [Clase 6](#cl-20275)
 
-### Clase 1 de 6: Valer sin condiciones: dignidad y utilidad {#cl-19886}
+### Clase 1 de 6: Valer sin condiciones: dignidad y utilidad {#cl-20270}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dignidad de la persona, ser abierto a la trascendencia y a los demás» mediante la etapa de experiencia y preguntas de partida: se distingue entre el precio o la utilidad de algo y la dignidad de una persona, que no depende de su rendimiento; el relato de Génesis cuenta que Dios creó al ser humano, varón y mujer, a su imagen.
@@ -261,9 +261,9 @@ Respuesta: El relato expresa una convicción de fe sobre el valor humano; no es 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19887)
+[Clase siguiente →](#cl-20271)
 
-### Clase 2 de 6: Dialogar con Dios y con el mundo {#cl-19887}
+### Clase 2 de 6: Dialogar con Dios y con el mundo {#cl-20271}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dignidad de la persona, ser abierto a la trascendencia y a los demás» mediante la etapa de lo que dice la fuente: Gaudium et spes pone el fundamento principal de la dignidad en el llamado a la unión y al diálogo con Dios, y que el ser humano es por naturaleza social; el salmo 8 se asombra de que Dios se acuerde del ser humano.
@@ -486,9 +486,9 @@ Respuesta: El salmo expresa admiración y dignidad humana en lenguaje de fe; no 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19886) · [Clase siguiente →](#cl-19888)
+[← Clase anterior](#cl-20270) · [Clase siguiente →](#cl-20272)
 
-### Clase 3 de 6: Conciencia, libertad y vida social {#cl-19888}
+### Clase 3 de 6: Conciencia, libertad y vida social {#cl-20272}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dignidad de la persona, ser abierto a la trascendencia y a los demás» mediante la etapa de comprensión y vocabulario: Gaudium et spes describe la conciencia como el núcleo donde la persona reconoce el deber de hacer el bien, vincula la dignidad con una libertad que elige sin coacción y muestra que persona y sociedad se necesitan mutuamente.
@@ -693,9 +693,9 @@ Respuesta: Querer algo no demuestra que sea bueno; hace falta un juicio atento a
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19887) · [Clase siguiente →](#cl-19889)
+[← Clase anterior](#cl-20271) · [Clase siguiente →](#cl-20273)
 
-### Clase 4 de 6: Derechos y condiciones dignas: juzgar un caso {#cl-19889}
+### Clase 4 de 6: Derechos y condiciones dignas: juzgar un caso {#cl-20273}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dignidad de la persona, ser abierto a la trascendencia y a los demás» mediante la etapa de ejemplo aplicado a la vida: Pacem in terris afirma que cada ser humano es persona con derechos y deberes universales e inviolables; Gaudium et spes pide considerar al prójimo como a uno mismo y rechaza las condiciones de vida y de trabajo que degradan.
@@ -900,9 +900,9 @@ Respuesta: Hay que investigar ese pago por una vía segura antes de afirmar un r
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19888) · [Clase siguiente →](#cl-19890)
+[← Clase anterior](#cl-20272) · [Clase siguiente →](#cl-20274)
 
-### Clase 5 de 6: Libertad religiosa y diálogo entre convicciones {#cl-19890}
+### Clase 5 de 6: Libertad religiosa y diálogo entre convicciones {#cl-20274}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dignidad de la persona, ser abierto a la trascendencia y a los demás» mediante la etapa de diálogo y reflexión: Dignitatis humanae enseña que la persona tiene derecho a no ser forzada ni impedida en materia religiosa, dentro de límites justos; Gaudium et spes pide respetar a quien piensa distinto; la Declaración Universal de Derechos Humanos incluye la libertad de pensamiento, conciencia y religión.
@@ -1107,9 +1107,9 @@ Respuesta: El Concilio no aprobó la Declaración Universal; se deben nombrar y 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19889) · [Clase siguiente →](#cl-19891)
+[← Clase anterior](#cl-20273) · [Clase siguiente →](#cl-20275)
 
-### Clase 6 de 6: Cierre: argumentar el respeto de toda persona {#cl-19891}
+### Clase 6 de 6: Cierre: argumentar el respeto de toda persona {#cl-20275}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dignidad de la persona, ser abierto a la trascendencia y a los demás» mediante la etapa de cierre y autoevaluación: se reúnen las razones sobre dignidad, dimensiones, derechos y diálogo; Gaudium et spes enseña la igualdad fundamental y pide superar toda discriminación, y la parábola del buen samaritano muestra a alguien que se hace prójimo de un desconocido.
@@ -1334,7 +1334,7 @@ Respuesta: No: esos detalles deben retirarse; el relato muestra cuidado hacia un
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19890) · [Primera clase del OA siguiente →](rel-cat-4m-oar-01.md#cl-19910)
+[← Clase anterior](#cl-20274) · [Primera clase del OA siguiente →](rel-cat-4m-oar-01.md#cl-20294)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

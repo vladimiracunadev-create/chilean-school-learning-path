@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20716) · [Clase 2](#cl-20717) · [Clase 3](#cl-20718) · [Clase 4](#cl-20719) · [Clase 5](#cl-20720) · [Clase 6](#cl-20721) · [Clase 7](#cl-20722) · [Clase 8](#cl-20723)
+**Clases de este OA:** [Clase 1](#cl-21100) · [Clase 2](#cl-21101) · [Clase 3](#cl-21102) · [Clase 4](#cl-21103) · [Clase 5](#cl-21104) · [Clase 6](#cl-21105) · [Clase 7](#cl-21106) · [Clase 8](#cl-21107)
 
-### Clase 1 de 8: Programa de consejos para estudiantes {#cl-20716}
+### Clase 1 de 8: Programa de consejos para estudiantes {#cl-21100}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: relacionar cada problema con el consejo y la razón que se entrega. Pertenece al módulo «Hipótesis, argumentos y consejos» de la unidad «Choisir, conseiller, accueillir», donde se aprende a formular hipótesis, argumentar, reconocer argumentos y dar consejos.
@@ -287,9 +287,9 @@ Respuesta: Porque la amiga la conoce y así tendrá menos miedo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-1m-oam-12.md#cl-20715) · [Clase siguiente →](#cl-20717)
+[← Última clase del OA anterior](idi-fra-1m-oam-12.md#cl-21099) · [Clase siguiente →](#cl-21101)
 
-### Clase 2 de 8: Tribuna sobre trabajar en vacaciones {#cl-20717}
+### Clase 2 de 8: Tribuna sobre trabajar en vacaciones {#cl-21101}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: señalar la tesis, los argumentos y los conectores de un texto. Pertenece al módulo «Hipótesis, argumentos y consejos» de la unidad «Choisir, conseiller, accueillir», donde se aprende a formular hipótesis, argumentar, reconocer argumentos y dar consejos.
@@ -524,9 +524,9 @@ Respuesta: Cuando vendió helados y comprendió cuánto cuestan unos zapatos.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20716) · [Clase siguiente →](#cl-20718)
+[← Clase anterior](#cl-21100) · [Clase siguiente →](#cl-21102)
 
-### Clase 3 de 8: Si pasa esto, haremos aquello {#cl-20718}
+### Clase 3 de 8: Si pasa esto, haremos aquello {#cl-21102}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: encadenar hipótesis sobre un paseo que puede fallar. Pertenece al módulo «Hipótesis, argumentos y consejos» de la unidad «Choisir, conseiller, accueillir», donde se aprende a formular hipótesis, argumentar, reconocer argumentos y dar consejos.
@@ -767,9 +767,9 @@ Respuesta: Si le musée est fermé, nous irons chez Sacha.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20717) · [Clase siguiente →](#cl-20719)
+[← Clase anterior](#cl-21101) · [Clase siguiente →](#cl-21103)
 
-### Clase 4 de 8: Respuesta a la consejera {#cl-20719}
+### Clase 4 de 8: Respuesta a la consejera {#cl-21103}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir consejos con condicional a quien duda de su vocación. Pertenece al módulo «Hipótesis, argumentos y consejos» de la unidad «Choisir, conseiller, accueillir», donde se aprende a formular hipótesis, argumentar, reconocer argumentos y dar consejos.
@@ -998,9 +998,9 @@ Respuesta: À ta place, je ferais une liste.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20718) · [Clase siguiente →](#cl-20720)
+[← Clase anterior](#cl-21102) · [Clase siguiente →](#cl-21104)
 
-### Clase 5 de 8: Argumento fuerte o débil {#cl-20720}
+### Clase 5 de 8: Argumento fuerte o débil {#cl-21104}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: escuchar razones y decidir cuáles respaldan de verdad una idea. Pertenece al módulo «Hipótesis, argumentos y consejos» de la unidad «Choisir, conseiller, accueillir», donde se aprende a formular hipótesis, argumentar, reconocer argumentos y dar consejos.
@@ -1239,9 +1239,9 @@ Respuesta: Es débil porque no se relaciona con la decisión.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20719) · [Clase siguiente →](#cl-20721)
+[← Clase anterior](#cl-21103) · [Clase siguiente →](#cl-21105)
 
-### Clase 6 de 8: Cuento de las decisiones posibles {#cl-20721}
+### Clase 6 de 8: Cuento de las decisiones posibles {#cl-21105}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: seguir las ramas de un relato según cada hipótesis. Pertenece al módulo «Hipótesis, argumentos y consejos» de la unidad «Choisir, conseiller, accueillir», donde se aprende a formular hipótesis, argumentar, reconocer argumentos y dar consejos.
@@ -1472,9 +1472,9 @@ Respuesta: En ambas llega a tiempo, pero solo en C queda tranquila.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20720) · [Clase siguiente →](#cl-20722)
+[← Clase anterior](#cl-21104) · [Clase siguiente →](#cl-21106)
 
-### Clase 7 de 8: Convencer a un indeciso {#cl-20722}
+### Clase 7 de 8: Convencer a un indeciso {#cl-21106}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: persuadir con argumentos ordenados y consejos corteses. Pertenece al módulo «Hipótesis, argumentos y consejos» de la unidad «Choisir, conseiller, accueillir», donde se aprende a formular hipótesis, argumentar, reconocer argumentos y dar consejos.
@@ -1713,9 +1713,9 @@ Respuesta: Ir a mirar un ensayo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20721) · [Clase siguiente →](#cl-20723)
+[← Clase anterior](#cl-21105) · [Clase siguiente →](#cl-21107)
 
-### Clase 8 de 8: Texto argumentativo sobre el voluntariado {#cl-20723}
+### Clase 8 de 8: Texto argumentativo sobre el voluntariado {#cl-21107}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar unas 100 palabras con posición, dos argumentos y ejemplo. Pertenece al módulo «Hipótesis, argumentos y consejos» de la unidad «Choisir, conseiller, accueillir», donde se aprende a formular hipótesis, argumentar, reconocer argumentos y dar consejos.
@@ -1948,7 +1948,7 @@ Respuesta: On apprend à coopérer. Par exemple, Léonie parle avec les visiteur
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20722) · [Primera clase del OA siguiente →](idi-fra-1m-oam-14.md#cl-20724)
+[← Clase anterior](#cl-21106) · [Primera clase del OA siguiente →](idi-fra-1m-oam-14.md#cl-21108)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

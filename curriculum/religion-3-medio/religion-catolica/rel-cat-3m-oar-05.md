@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19790) · [Clase 2](#cl-19791) · [Clase 3](#cl-19792) · [Clase 4](#cl-19793) · [Clase 5](#cl-19794) · [Clase 6](#cl-19795)
+**Clases de este OA:** [Clase 1](#cl-20174) · [Clase 2](#cl-20175) · [Clase 3](#cl-20176) · [Clase 4](#cl-20177) · [Clase 5](#cl-20178) · [Clase 6](#cl-20179)
 
-### Clase 1 de 6: Decidir cuando nadie vigila {#cl-19790}
+### Clase 1 de 6: Decidir cuando nadie vigila {#cl-20174}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la moral cristiana como ayuda para decidir y vivir al estilo de Jesús» mediante la etapa de experiencia y preguntas de partida: las decisiones muestran qué se valora; Gaudium et spes llama conciencia al núcleo interior donde, según esta enseñanza, la persona reconoce la llamada a hacer el bien y evitar el mal.
@@ -252,9 +252,9 @@ Respuesta: Confunde el riesgo de sanción con la calidad moral de la acción.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19791)
+[Clase siguiente →](#cl-20175)
 
-### Clase 2 de 6: El joven que pregunta por lo bueno {#cl-19791}
+### Clase 2 de 6: El joven que pregunta por lo bueno {#cl-20175}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la moral cristiana como ayuda para decidir y vivir al estilo de Jesús» mediante la etapa de lo que dice la fuente: Mateo cuenta que un joven preguntó a Jesús qué debía hacer de bueno; Jesús le recordó los mandamientos, lo invitó a vender sus bienes, darlos a los pobres y seguirlo, y el joven se fue triste; Juan Pablo II lee su pregunta como una búsqueda del sentido de la vida.
@@ -472,9 +472,9 @@ Respuesta: Según esta lectura, la inquietud de Gael apunta más allá de la reg
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19790) · [Clase siguiente →](#cl-19792)
+[← Clase anterior](#cl-20174) · [Clase siguiente →](#cl-20176)
 
-### Clase 3 de 6: Conciencia, libertad y juicio ético {#cl-19792}
+### Clase 3 de 6: Conciencia, libertad y juicio ético {#cl-20176}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la moral cristiana como ayuda para decidir y vivir al estilo de Jesús» mediante la etapa de comprensión y vocabulario: el Catecismo enseña que la conciencia es un juicio de la razón que debe formarse, y que para evaluar un acto se consideran lo que se hace, la intención y las circunstancias.
@@ -678,9 +678,9 @@ Respuesta: No lo es; puede reparar devolviendo o pidiendo autorización y buscar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19791) · [Clase siguiente →](#cl-19793)
+[← Clase anterior](#cl-20175) · [Clase siguiente →](#cl-20177)
 
-### Clase 4 de 6: Ver, juzgar y actuar ante un caso {#cl-19793}
+### Clase 4 de 6: Ver, juzgar y actuar ante un caso {#cl-20177}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la moral cristiana como ayuda para decidir y vivir al estilo de Jesús» mediante la etapa de ejemplo aplicado a la vida: el papa Juan XXIII recomendó en Mater et magistra observar la situación, valorarla a la luz de los principios y decidir qué hacer; Lucas transmite la invitación de Jesús a tratar a los demás como cada uno quiere ser tratado.
@@ -892,9 +892,9 @@ Respuesta: Se informa lo que consta y se deja a los adultos responsables averigu
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19792) · [Clase siguiente →](#cl-19794)
+[← Clase anterior](#cl-20176) · [Clase siguiente →](#cl-20178)
 
-### Clase 5 de 6: Diálogo: qué puede aportar la moral cristiana {#cl-19794}
+### Clase 5 de 6: Diálogo: qué puede aportar la moral cristiana {#cl-20178}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la moral cristiana como ayuda para decidir y vivir al estilo de Jesús» mediante la etapa de diálogo y reflexión: Pablo escribe que personas sin la ley de Moisés pueden cumplir lo que ella pide, con su conciencia como testigo; Gaudium et spes enseña que la fidelidad a la conciencia une a cristianos y no cristianos en la búsqueda de la verdad y del bien.
@@ -1107,9 +1107,9 @@ Respuesta: El diálogo reconoce el riesgo y precisa que perdón no equivale a im
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19793) · [Clase siguiente →](#cl-19795)
+[← Clase anterior](#cl-20177) · [Clase siguiente →](#cl-20179)
 
-### Clase 6 de 6: Cierre: optar al estilo de Jesús en un plan concreto {#cl-19795}
+### Clase 6 de 6: Cierre: optar al estilo de Jesús en un plan concreto {#cl-20179}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la moral cristiana como ayuda para decidir y vivir al estilo de Jesús» mediante la etapa de cierre y autoevaluación: repasar conciencia, criterios de juicio y pasos de decisión, y relacionarlos con la carta a los Filipenses, que invita a mirar el interés de los otros teniendo las actitudes de Cristo.
@@ -1327,7 +1327,7 @@ Respuesta: Es razonable si los horarios calzan, puede cumplir y no se compromete
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19794) · [Primera clase del OA siguiente →](rel-cat-3m-oar-02.md#cl-19808)
+[← Clase anterior](#cl-20178) · [Primera clase del OA siguiente →](rel-cat-3m-oar-02.md#cl-20192)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

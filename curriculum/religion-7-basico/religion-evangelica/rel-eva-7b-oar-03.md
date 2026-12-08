@@ -54,9 +54,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19489) · [Clase 2](#cl-19490) · [Clase 3](#cl-19491) · [Clase 4](#cl-19492) · [Clase 5](#cl-19493) · [Clase 6](#cl-19494) · [Clase 7](#cl-19495) · [Clase 8](#cl-19496) · [Clase 9](#cl-19497) · [Clase 10](#cl-19498) · [Clase 11](#cl-19499)
+**Clases de este OA:** [Clase 1](#cl-19873) · [Clase 2](#cl-19874) · [Clase 3](#cl-19875) · [Clase 4](#cl-19876) · [Clase 5](#cl-19877) · [Clase 6](#cl-19878) · [Clase 7](#cl-19879) · [Clase 8](#cl-19880) · [Clase 9](#cl-19881) · [Clase 10](#cl-19882) · [Clase 11](#cl-19883)
 
-### Clase 1 de 11: La iglesia imperfecta con una naturaleza espiritual {#cl-19489}
+### Clase 1 de 11: La iglesia imperfecta con una naturaleza espiritual {#cl-19873}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La iglesia imperfecta con una naturaleza espiritual» (unidad 3, objetivo 1): Pablo llama santos a los creyentes de Corinto y a la vez les corrige divisiones; en esta tradición la iglesia pertenece a Dios aunque la integren personas imperfectas.
@@ -300,9 +300,9 @@ Respuesta: Que los líderes colaboran y ninguno es motivo para formar bandos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-7b-oar-02.md#cl-19488) · [Clase siguiente →](#cl-19490)
+[← Última clase del OA anterior](rel-eva-7b-oar-02.md#cl-19872) · [Clase siguiente →](#cl-19874)
 
-### Clase 2 de 11: Superar diferencias en la primera iglesia {#cl-19490}
+### Clase 2 de 11: Superar diferencias en la primera iglesia {#cl-19874}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Superar diferencias en la primera iglesia» (unidad 3, objetivo 2, 13): Hechos cuenta que viudas de habla griega eran desatendidas en el reparto diario y que la comunidad eligió a siete personas de buen testimonio para atender la necesidad.
@@ -517,9 +517,9 @@ Respuesta: Escuchar el reclamo sin negarlo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19489) · [Clase siguiente →](#cl-19491)
+[← Clase anterior](#cl-19873) · [Clase siguiente →](#cl-19875)
 
-### Clase 3 de 11: El conflicto entre creyentes judíos y gentiles {#cl-19491}
+### Clase 3 de 11: El conflicto entre creyentes judíos y gentiles {#cl-19875}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El conflicto entre creyentes judíos y gentiles» (unidad 3, objetivo 3, 2): Hechos 15 cuenta que se discutió si los creyentes no judíos debían cumplir la ley de Moisés, que la asamblea escuchó testimonios y las Escrituras y envió una carta que no les imponía esa carga.
@@ -762,9 +762,9 @@ Respuesta: Testimonios y las Escrituras
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19490) · [Clase siguiente →](#cl-19492)
+[← Clase anterior](#cl-19874) · [Clase siguiente →](#cl-19876)
 
-### Clase 4 de 11: Perseverancia y compromiso en la fe {#cl-19492}
+### Clase 4 de 11: Perseverancia y compromiso en la fe {#cl-19876}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Perseverancia y compromiso en la fe» (unidad 3, objetivo 4): Hebreos 11 presenta ejemplos de personas que confiaron en las promesas de Dios, y el mensaje a Laodicea corrige la tibieza e invita a volver a abrir la puerta a Cristo.
@@ -1011,9 +1011,9 @@ Respuesta: Una invitación a volver a la relación, que cada oyente debe respond
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19491) · [Clase siguiente →](#cl-19493)
+[← Clase anterior](#cl-19875) · [Clase siguiente →](#cl-19877)
 
-### Clase 5 de 11: La sana doctrina centrada en Cristo {#cl-19493}
+### Clase 5 de 11: La sana doctrina centrada en Cristo {#cl-19877}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La sana doctrina centrada en Cristo» (unidad 3, objetivo 5): Gálatas y Colosenses discuten enseñanzas de su época que ponían normas, prácticas o seres espirituales en el lugar que, según las cartas, corresponde a Cristo.
@@ -1257,9 +1257,9 @@ Respuesta: La fe que actúa mediante el amor
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19492) · [Clase siguiente →](#cl-19494)
+[← Clase anterior](#cl-19876) · [Clase siguiente →](#cl-19878)
 
-### Clase 6 de 11: El cuidado mutuo en la santidad {#cl-19494}
+### Clase 6 de 11: El cuidado mutuo en la santidad {#cl-19878}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El cuidado mutuo en la santidad» (unidad 3, objetivo 6, 12): los textos enseñan que la comunidad se cuida creciendo en la fe, orando, teniendo compasión con quien duda y corrigiendo con humildad y sinceridad.
@@ -1482,9 +1482,9 @@ Respuesta: No; conviene hablarle con calma y ayudarlo a reparar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19493) · [Clase siguiente →](#cl-19495)
+[← Clase anterior](#cl-19877) · [Clase siguiente →](#cl-19879)
 
-### Clase 7 de 11: La convivencia familiar: unidad y respeto {#cl-19495}
+### Clase 7 de 11: La convivencia familiar: unidad y respeto {#cl-19879}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La convivencia familiar: unidad y respeto» (unidad 3, objetivo 7, 8): según estos textos, una casa dividida no permanece, y quienes forman una familia están llamados a amarse, respetarse y no provocar el enojo de los hijos.
@@ -1713,9 +1713,9 @@ Respuesta: No; también pide a los padres no provocar el enojo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19494) · [Clase siguiente →](#cl-19496)
+[← Clase anterior](#cl-19878) · [Clase siguiente →](#cl-19880)
 
-### Clase 8 de 11: La iglesia supera el clasismo {#cl-19496}
+### Clase 8 de 11: La iglesia supera el clasismo {#cl-19880}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La iglesia supera el clasismo» (unidad 3, objetivo 9): Santiago reprende tratar mejor al rico que al pobre, y Pablo corrige comidas de la comunidad en que unos comían de más y otros pasaban hambre.
@@ -1950,9 +1950,9 @@ Respuesta: Esperarse para compartir juntos
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19495) · [Clase siguiente →](#cl-19497)
+[← Clase anterior](#cl-19879) · [Clase siguiente →](#cl-19881)
 
-### Clase 9 de 11: El perdón frente a los resentimientos {#cl-19497}
+### Clase 9 de 11: El perdón frente a los resentimientos {#cl-19881}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El perdón frente a los resentimientos» (unidad 3, objetivo 10): Pablo y Bernabé discreparon con fuerza por Juan Marcos y se separaron; cartas posteriores piden recibir a Marcos y lo llaman útil, y Colosenses pide soportarse y perdonar.
@@ -2177,9 +2177,9 @@ Respuesta: Sí; puede perdonar y esperar para volver a confiar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19496) · [Clase siguiente →](#cl-19498)
+[← Clase anterior](#cl-19880) · [Clase siguiente →](#cl-19882)
 
-### Clase 10 de 11: La oración de intercesión por la iglesia {#cl-19498}
+### Clase 10 de 11: La oración de intercesión por la iglesia {#cl-19882}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La oración de intercesión por la iglesia» (unidad 3, objetivo 11, 10): Hechos cuenta que mientras Pedro estaba preso la iglesia oraba por él, que fue liberado y que llegó a una casa donde muchos estaban reunidos orando.
@@ -2408,9 +2408,9 @@ Respuesta: Le dicen que no puede ser y Pedro continúa tocando
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19497) · [Clase siguiente →](#cl-19499)
+[← Clase anterior](#cl-19881) · [Clase siguiente →](#cl-19883)
 
-### Clase 11 de 11: Conflictos enfrentados con verdad y misericordia {#cl-19499}
+### Clase 11 de 11: Conflictos enfrentados con verdad y misericordia {#cl-19883}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Conflictos enfrentados con verdad y misericordia» (unidad 3, objetivo 12, 13): los textos enseñan a hablar primero en privado, decir la verdad con amor, no dejar que el enojo domine, pedir sabiduría y perdonar.
@@ -2644,7 +2644,7 @@ Respuesta: Volver a conversar acompañado de una o dos personas
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19498) · [Primera clase del OA siguiente →](rel-eva-7b-oar-04.md#cl-19500)
+[← Clase anterior](#cl-19882) · [Primera clase del OA siguiente →](rel-eva-7b-oar-04.md#cl-19884)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

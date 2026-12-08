@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19618) · [Clase 2](#cl-19619) · [Clase 3](#cl-19620) · [Clase 4](#cl-19621) · [Clase 5](#cl-19622) · [Clase 6](#cl-19623)
+**Clases de este OA:** [Clase 1](#cl-20002) · [Clase 2](#cl-20003) · [Clase 3](#cl-20004) · [Clase 4](#cl-20005) · [Clase 5](#cl-20006) · [Clase 6](#cl-20007)
 
-### Clase 1 de 6: ¿De qué depende el valor de una persona? {#cl-19618}
+### Clase 1 de 6: ¿De qué depende el valor de una persona? {#cl-20002}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dignidad de cada persona y los más desfavorecidos» mediante la etapa de experiencia y preguntas de partida: según el programa católico, la dignidad no depende del éxito, el dinero ni la popularidad; el relato de Génesis cuenta que Dios creó al ser humano, hombre y mujer, a su imagen.
@@ -257,9 +257,9 @@ Respuesta: Respetar es la acción; la imagen de Dios es el fundamento que propon
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-1m-oar-01.md#cl-19611) · [Clase siguiente →](#cl-19619)
+[← Última clase del OA anterior](rel-cat-1m-oar-01.md#cl-19995) · [Clase siguiente →](#cl-20003)
 
-### Clase 2 de 6: El relato del juicio y los más pequeños {#cl-19619}
+### Clase 2 de 6: El relato del juicio y los más pequeños {#cl-20003}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dignidad de cada persona y los más desfavorecidos» mediante la etapa de lo que dice la fuente: el evangelio de Mateo presenta una enseñanza de Jesús en la que dar comida, bebida, acogida, ropa, cuidado y visita a quien lo necesita se considera hecho al propio Jesús.
@@ -474,9 +474,9 @@ Respuesta: Porque Jesús, en la enseñanza narrada, se identifica con quienes ne
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19618) · [Clase siguiente →](#cl-19620)
+[← Clase anterior](#cl-20002) · [Clase siguiente →](#cl-20004)
 
-### Clase 3 de 6: Dignidad y principios del pensamiento social {#cl-19620}
+### Clase 3 de 6: Dignidad y principios del pensamiento social {#cl-20004}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dignidad de cada persona y los más desfavorecidos» mediante la etapa de comprensión y vocabulario: el Compendio de la Doctrina Social de la Iglesia presenta como principios permanentes la dignidad de la persona humana, el bien común, la subsidiariedad y la solidaridad; el bien común reúne las condiciones sociales que permiten a personas y grupos desarrollarse mejor.
@@ -678,9 +678,9 @@ Respuesta: Principalmente bien común; la dignidad explica por qué importa el a
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19619) · [Clase siguiente →](#cl-19621)
+[← Clase anterior](#cl-20003) · [Clase siguiente →](#cl-20005)
 
-### Clase 4 de 6: Preferir a quien está más desprotegido {#cl-19621}
+### Clase 4 de 6: Preferir a quien está más desprotegido {#cl-20005}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dignidad de cada persona y los más desfavorecidos» mediante la etapa de ejemplo aplicado a la vida: la parábola del buen samaritano cuenta que un hombre herido en el camino fue ignorado por un sacerdote y un levita y atendido por un samaritano; la Doctrina Social enseña una opción preferencial por los pobres.
@@ -898,9 +898,9 @@ Respuesta: Activa ayuda preparada desde un lugar seguro y cuida la intimidad del
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19620) · [Clase siguiente →](#cl-19622)
+[← Clase anterior](#cl-20004) · [Clase siguiente →](#cl-20006)
 
-### Clase 5 de 6: Diálogo sobre la dignidad y la no discriminación {#cl-19622}
+### Clase 5 de 6: Diálogo sobre la dignidad y la no discriminación {#cl-20006}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dignidad de cada persona y los más desfavorecidos» mediante la etapa de diálogo y reflexión: el Concilio Vaticano II enseña en Gaudium et spes que debe superarse toda discriminación en los derechos fundamentales; la Declaración Universal de Derechos Humanos (1948) afirma en su artículo 1 que todas las personas nacen libres e iguales en dignidad y derechos.
@@ -1102,9 +1102,9 @@ Respuesta: Mujeres y hombres pueden postular con las mismas condiciones a la coo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19621) · [Clase siguiente →](#cl-19623)
+[← Clase anterior](#cl-20005) · [Clase siguiente →](#cl-20007)
 
-### Clase 6 de 6: Cierre: la dignidad en acciones concretas {#cl-19623}
+### Clase 6 de 6: Cierre: la dignidad en acciones concretas {#cl-20007}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la dignidad de cada persona y los más desfavorecidos» mediante la etapa de cierre y autoevaluación: repasar la imagen de Dios en el relato, la enseñanza sobre los más pequeños y los principios sociales, aplicados a casos concretos.
@@ -1324,7 +1324,7 @@ Respuesta: Conviene un horario o canal que permita participar; el bien común ju
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19622) · [Primera clase del OA siguiente →](rel-cat-1m-oar-04.md#cl-19624)
+[← Clase anterior](#cl-20006) · [Primera clase del OA siguiente →](rel-cat-1m-oar-04.md#cl-20008)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

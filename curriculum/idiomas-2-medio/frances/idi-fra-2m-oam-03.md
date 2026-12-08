@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20756) · [Clase 2](#cl-20757) · [Clase 3](#cl-20758) · [Clase 4](#cl-20759) · [Clase 5](#cl-20760) · [Clase 6](#cl-20761) · [Clase 7](#cl-20762) · [Clase 8](#cl-20763)
+**Clases de este OA:** [Clase 1](#cl-21140) · [Clase 2](#cl-21141) · [Clase 3](#cl-21142) · [Clase 4](#cl-21143) · [Clase 5](#cl-21144) · [Clase 6](#cl-21145) · [Clase 7](#cl-21146) · [Clase 8](#cl-21147)
 
-### Clase 1 de 8: Escucho el relato de un viaje con imprevistos {#cl-20756}
+### Clase 1 de 8: Escucho el relato de un viaje con imprevistos {#cl-21140}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: ordenar secuencias desordenadas tras tres escuchas. Pertenece al módulo «Relatar hechos en orden» de la unidad «Conseiller et raconter», donde se aprende a relatar hechos pasados en orden cronológico, situando cada momento.
@@ -293,9 +293,9 @@ Respuesta: La entrada del perro.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-2m-oam-02.md#cl-20755) · [Clase siguiente →](#cl-20757)
+[← Última clase del OA anterior](idi-fra-2m-oam-02.md#cl-21139) · [Clase siguiente →](#cl-21141)
 
-### Clase 2 de 8: Leo la crónica de una excursión a la montaña {#cl-20757}
+### Clase 2 de 8: Leo la crónica de una excursión a la montaña {#cl-21141}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: separar hechos principales de circunstancias en unas 220 palabras. Pertenece al módulo «Relatar hechos en orden» de la unidad «Conseiller et raconter», donde se aprende a relatar hechos pasados en orden cronológico, situando cada momento.
@@ -564,9 +564,9 @@ Respuesta: No: es una circunstancia.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20756) · [Clase siguiente →](#cl-20758)
+[← Clase anterior](#cl-21140) · [Clase siguiente →](#cl-21142)
 
-### Clase 3 de 8: Leo la biografía breve de una viajera imaginaria {#cl-20758}
+### Clase 3 de 8: Leo la biografía breve de una viajera imaginaria {#cl-21142}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: ubicar los hechos en una línea de tiempo. Pertenece al módulo «Relatar hechos en orden» de la unidad «Conseiller et raconter», donde se aprende a relatar hechos pasados en orden cronológico, situando cada momento.
@@ -819,9 +819,9 @@ Respuesta: En 2020.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20757) · [Clase siguiente →](#cl-20759)
+[← Clase anterior](#cl-21141) · [Clase siguiente →](#cl-21143)
 
-### Clase 4 de 8: Escribo la secuencia de un día inolvidable {#cl-20759}
+### Clase 4 de 8: Escribo la secuencia de un día inolvidable {#cl-21143}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: enlazar los hechos con articuladores y marcas temporales. Pertenece al módulo «Relatar hechos en orden» de la unidad «Conseiller et raconter», donde se aprende a relatar hechos pasados en orden cronológico, situando cada momento.
@@ -1064,9 +1064,9 @@ Respuesta: Quand nous sommes entrés, il y avait beaucoup de monde.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20758) · [Clase siguiente →](#cl-20760)
+[← Clase anterior](#cl-21142) · [Clase siguiente →](#cl-21144)
 
-### Clase 5 de 8: Escribo a un amigo lo que ocurrió en una cena {#cl-20760}
+### Clase 5 de 8: Escribo a un amigo lo que ocurrió en una cena {#cl-21144}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: relatar y describir a una persona en unas 100 palabras. Pertenece al módulo «Relatar hechos en orden» de la unidad «Conseiller et raconter», donde se aprende a relatar hechos pasados en orden cronológico, situando cada momento.
@@ -1319,9 +1319,9 @@ Respuesta: Au moment où nous servions le riz, le téléphone a sonné.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20759) · [Clase siguiente →](#cl-20761)
+[← Clase anterior](#cl-21143) · [Clase siguiente →](#cl-21145)
 
-### Clase 6 de 8: Escucho un testimonio sobre un corte de luz {#cl-20761}
+### Clase 6 de 8: Escucho un testimonio sobre un corte de luz {#cl-21145}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar qué hacían las personas cuando ocurrió el hecho. Pertenece al módulo «Relatar hechos en orden» de la unidad «Conseiller et raconter», donde se aprende a relatar hechos pasados en orden cronológico, situando cada momento.
@@ -1568,9 +1568,9 @@ Respuesta: No: ocurrió después.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20760) · [Clase siguiente →](#cl-20762)
+[← Clase anterior](#cl-21144) · [Clase siguiente →](#cl-21146)
 
-### Clase 7 de 8: Cuento una anécdota con principio y final {#cl-20762}
+### Clase 7 de 8: Cuento una anécdota con principio y final {#cl-21146}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: narrar en voz alta alternando los dos pasados. Pertenece al módulo «Relatar hechos en orden» de la unidad «Conseiller et raconter», donde se aprende a relatar hechos pasados en orden cronológico, situando cada momento.
@@ -1817,9 +1817,9 @@ Respuesta: Je marchais dans le parc et j’ai trouvé une clé.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20761) · [Clase siguiente →](#cl-20763)
+[← Clase anterior](#cl-21145) · [Clase siguiente →](#cl-21147)
 
-### Clase 8 de 8: Reconstruimos un relato entre dos {#cl-20763}
+### Clase 8 de 8: Reconstruimos un relato entre dos {#cl-21147}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar por lo que pasó antes y después para completar la historia. Pertenece al módulo «Relatar hechos en orden» de la unidad «Conseiller et raconter», donde se aprende a relatar hechos pasados en orden cronológico, situando cada momento.
@@ -2068,7 +2068,7 @@ Respuesta: Avant, ils ont pris un funiculaire.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20762) · [Primera clase del OA siguiente →](idi-fra-2m-oam-04.md#cl-20764)
+[← Clase anterior](#cl-21146) · [Primera clase del OA siguiente →](idi-fra-2m-oam-04.md#cl-21148)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

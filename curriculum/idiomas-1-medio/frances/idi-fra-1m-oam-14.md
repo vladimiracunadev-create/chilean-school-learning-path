@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20724) · [Clase 2](#cl-20725) · [Clase 3](#cl-20726) · [Clase 4](#cl-20727) · [Clase 5](#cl-20728) · [Clase 6](#cl-20729) · [Clase 7](#cl-20730) · [Clase 8](#cl-20731)
+**Clases de este OA:** [Clase 1](#cl-21108) · [Clase 2](#cl-21109) · [Clase 3](#cl-21110) · [Clase 4](#cl-21111) · [Clase 5](#cl-21112) · [Clase 6](#cl-21113) · [Clase 7](#cl-21114) · [Clase 8](#cl-21115)
 
-### Clase 1 de 8: Llegada de un alumno de intercambio {#cl-20724}
+### Clase 1 de 8: Llegada de un alumno de intercambio {#cl-21108}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: captar presentaciones, ofrecimientos y respuestas en una bienvenida. Pertenece al módulo «Recibir, felicitar y valorar» de la unidad «Choisir, conseiller, accueillir», donde se aprende a dar la bienvenida, presentarse y despedirse en un registro más rico, felicitar y matizar una opinión.
@@ -293,9 +293,9 @@ Respuesta: Clémence.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-1m-oam-13.md#cl-20723) · [Clase siguiente →](#cl-20725)
+[← Última clase del OA anterior](idi-fra-1m-oam-13.md#cl-21107) · [Clase siguiente →](#cl-21109)
 
-### Clase 2 de 8: Palabras de una ceremonia de premiación {#cl-20725}
+### Clase 2 de 8: Palabras de una ceremonia de premiación {#cl-21109}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar a quién se felicita, por qué logro y con qué fórmula. Pertenece al módulo «Recibir, felicitar y valorar» de la unidad «Choisir, conseiller, accueillir», donde se aprende a dar la bienvenida, presentarse y despedirse en un registro más rico, felicitar y matizar una opinión.
@@ -534,9 +534,9 @@ Respuesta: A Karim, Lise y Joaquín.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20724) · [Clase siguiente →](#cl-20726)
+[← Clase anterior](#cl-21108) · [Clase siguiente →](#cl-21110)
 
-### Clase 3 de 8: Anfitriones por un día {#cl-20726}
+### Clase 3 de 8: Anfitriones por un día {#cl-21110}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: recibir a una visita, ofrecer comodidad y presentar a los demás. Pertenece al módulo «Recibir, felicitar y valorar» de la unidad «Choisir, conseiller, accueillir», donde se aprende a dar la bienvenida, presentarse y despedirse en un registro más rico, felicitar y matizar una opinión.
@@ -779,9 +779,9 @@ Respuesta: Je vous présente Bastien, notre guide.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20725) · [Clase siguiente →](#cl-20727)
+[← Clase anterior](#cl-21109) · [Clase siguiente →](#cl-21111)
 
-### Clase 4 de 8: Felicitar y agradecer un logro {#cl-20727}
+### Clase 4 de 8: Felicitar y agradecer un logro {#cl-21111}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: entregar felicitaciones ajustadas a la confianza y responder. Pertenece al módulo «Recibir, felicitar y valorar» de la unidad «Choisir, conseiller, accueillir», donde se aprende a dar la bienvenida, presentarse y despedirse en un registro más rico, felicitar y matizar una opinión.
@@ -1022,9 +1022,9 @@ Respuesta: Merci, ça me touche. Tu m’as beaucoup aidé.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20726) · [Clase siguiente →](#cl-20728)
+[← Clase anterior](#cl-21110) · [Clase siguiente →](#cl-21112)
 
-### Clase 5 de 8: Despedida de fin de intercambio {#cl-20728}
+### Clase 5 de 8: Despedida de fin de intercambio {#cl-21112}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer balances positivos y negativos de quien se va. Pertenece al módulo «Recibir, felicitar y valorar» de la unidad «Choisir, conseiller, accueillir», donde se aprende a dar la bienvenida, presentarse y despedirse en un registro más rico, felicitar y matizar una opinión.
@@ -1261,9 +1261,9 @@ Respuesta: Julie la invitó a su mesa.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20727) · [Clase siguiente →](#cl-20729)
+[← Clase anterior](#cl-21111) · [Clase siguiente →](#cl-21113)
 
-### Clase 6 de 8: Libro de visitas de un albergue {#cl-20729}
+### Clase 6 de 8: Libro de visitas de un albergue {#cl-21113}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: comparar valoraciones matizadas y decidir cuál es la más favorable. Pertenece al módulo «Recibir, felicitar y valorar» de la unidad «Choisir, conseiller, accueillir», donde se aprende a dar la bienvenida, presentarse y despedirse en un registro más rico, felicitar y matizar una opinión.
@@ -1494,9 +1494,9 @@ Respuesta: Una estadía aceptable, no entusiasta.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20728) · [Clase siguiente →](#cl-20730)
+[← Clase anterior](#cl-21112) · [Clase siguiente →](#cl-21114)
 
-### Clase 7 de 8: Balance de una experiencia {#cl-20730}
+### Clase 7 de 8: Balance de una experiencia {#cl-21114}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: dar una opinión con puntos buenos y mejorables usando mieux y meilleur. Pertenece al módulo «Recibir, felicitar y valorar» de la unidad «Choisir, conseiller, accueillir», donde se aprende a dar la bienvenida, presentarse y despedirse en un registro más rico, felicitar y matizar una opinión.
@@ -1733,9 +1733,9 @@ Respuesta: Par contre, on entendait mal au fond.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20729) · [Clase siguiente →](#cl-20731)
+[← Clase anterior](#cl-21113) · [Clase siguiente →](#cl-21115)
 
-### Clase 8 de 8: Discurso breve de bienvenida {#cl-20731}
+### Clase 8 de 8: Discurso breve de bienvenida {#cl-21115}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar un saludo para recibir a un grupo y desearle una buena estadía. Pertenece al módulo «Recibir, felicitar y valorar» de la unidad «Choisir, conseiller, accueillir», donde se aprende a dar la bienvenida, presentarse y despedirse en un registro más rico, felicitar y matizar una opinión.
@@ -1972,7 +1972,7 @@ Respuesta: Nous vous souhaitons un bon séjour.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20730) · [Primera clase del OA siguiente →](idi-fra-1m-oam-15.md#cl-20732)
+[← Clase anterior](#cl-21114) · [Primera clase del OA siguiente →](idi-fra-1m-oam-15.md#cl-21116)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -45,9 +45,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20300) · [Clase 2](#cl-20301) · [Clase 3](#cl-20302) · [Clase 4](#cl-20303) · [Clase 5](#cl-20304)
+**Clases de este OA:** [Clase 1](#cl-20684) · [Clase 2](#cl-20685) · [Clase 3](#cl-20686) · [Clase 4](#cl-20687) · [Clase 5](#cl-20688)
 
-### Clase 1 de 5: Escucho fechas {#cl-20300}
+### Clase 1 de 5: Escucho fechas {#cl-20684}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: identificar día y mes en anuncios cortos. Pertenece al módulo «La fecha, los meses y las fiestas» de la unidad «Là où je vis», donde se aprende a pedir e indicar la fecha.
@@ -289,9 +289,9 @@ Respuesta: Le premier mai.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-5b-oam-13.md#cl-20299) · [Clase siguiente →](#cl-20301)
+[← Última clase del OA anterior](idi-fra-5b-oam-13.md#cl-20683) · [Clase siguiente →](#cl-20685)
 
-### Clase 2 de 5: Leo un calendario de fiestas {#cl-20301}
+### Clase 2 de 5: Leo un calendario de fiestas {#cl-20685}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: encontrar fechas y celebraciones. Pertenece al módulo «La fecha, los meses y las fiestas» de la unidad «Là où je vis», donde se aprende a pedir e indicar la fecha.
@@ -537,9 +537,9 @@ Respuesta: La fiesta nacional francesa, el día 14.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20300) · [Clase siguiente →](#cl-20302)
+[← Clase anterior](#cl-20684) · [Clase siguiente →](#cl-20686)
 
-### Clase 3 de 5: Escucho una rima de los meses {#cl-20302}
+### Clase 3 de 5: Escucho una rima de los meses {#cl-20686}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: memorizar los meses con una rima original. Pertenece al módulo «La fecha, los meses y las fiestas» de la unidad «Là où je vis», donde se aprende a pedir e indicar la fecha.
@@ -793,9 +793,9 @@ Respuesta: août
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20301) · [Clase siguiente →](#cl-20303)
+[← Clase anterior](#cl-20685) · [Clase siguiente →](#cl-20687)
 
-### Clase 4 de 5: Digo la fecha y mi mes favorito {#cl-20303}
+### Clase 4 de 5: Digo la fecha y mi mes favorito {#cl-20687}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar e indicar fechas. Pertenece al módulo «La fecha, los meses y las fiestas» de la unidad «Là où je vis», donde se aprende a pedir e indicar la fecha.
@@ -1044,9 +1044,9 @@ Respuesta: J’aime décembre parce que c’est Noël.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20302) · [Clase siguiente →](#cl-20304)
+[← Clase anterior](#cl-20686) · [Clase siguiente →](#cl-20688)
 
-### Clase 5 de 5: Escribo una tarjeta de fiesta {#cl-20304}
+### Clase 5 de 5: Escribo una tarjeta de fiesta {#cl-20688}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar una invitación con fecha y lugar. Pertenece al módulo «La fecha, los meses y las fiestas» de la unidad «Là où je vis», donde se aprende a pedir e indicar la fecha.
@@ -1300,7 +1300,7 @@ Respuesta: à la maison
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20303) · [Primera clase del OA siguiente →](idi-fra-5b-oam-15.md#cl-20305)
+[← Clase anterior](#cl-20687) · [Primera clase del OA siguiente →](idi-fra-5b-oam-15.md#cl-20689)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

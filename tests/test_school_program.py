@@ -52,21 +52,21 @@ class SchoolProgramTests(unittest.TestCase):
         self.assertEqual(validate_licensing(), [])
 
     def test_catalog_truth(self):
-        self.assertEqual(self.catalog["class_count"], 21099)
-        self.assertEqual(self.catalog["objective_count"], 4473)
+        self.assertEqual(self.catalog["class_count"], 21483)
+        self.assertEqual(self.catalog["objective_count"], 4553)
         self.assertEqual(self.catalog["course_count"], 12)
-        self.assertEqual(self.catalog["subject_count"], 140)
-        self.assertEqual(len(self.catalog["classes"]), 21099)
+        self.assertEqual(self.catalog["subject_count"], 144)
+        self.assertEqual(len(self.catalog["classes"]), 21483)
         self.assertEqual(self.catalog["schema_version"], 8)
         self.assertEqual(self.catalog["editorial_counts"]["borrador"], 0)
-        self.assertEqual(self.catalog["editorial_counts"]["desarrollada"], 16943)
+        self.assertEqual(self.catalog["editorial_counts"]["desarrollada"], 17327)
         self.assertEqual(self.catalog["editorial_counts"]["integrada"], 4156)
         self.assertEqual(self.catalog["editorial_counts"]["revisada"], 0)
         curriculum_index = (ROOT / "CURRICULUM.md").read_text(encoding="utf-8")
-        self.assertIn("16.943 clases", curriculum_index)
+        self.assertIn("17.327 clases", curriculum_index)
         self.assertIn("4.156 experiencias integradas", curriculum_index)
-        self.assertIn("21.099 registros pedagógicos", curriculum_index)
-        self.assertNotIn("21.099 clases", curriculum_index)
+        self.assertIn("21.483 registros pedagógicos", curriculum_index)
+        self.assertNotIn("21.483 clases", curriculum_index)
 
     def test_current_surfaces_agree_on_complete_levels_through_fourth_middle(self):
         plan = json.loads((ROOT / "content/development-plan.json").read_text(encoding="utf-8"))
@@ -77,9 +77,9 @@ class SchoolProgramTests(unittest.TestCase):
             "control_interno_completo_hasta_4_medio",
         )
         current_surfaces = {
-            "README.md": ("1° básico a 4° medio", "8° básico completo", "1° medio completo", "2° medio completo", "3° medio completo", "4° medio completo", "16.943"),
+            "README.md": ("1° básico a 4° medio", "8° básico completo", "1° medio completo", "2° medio completo", "3° medio completo", "4° medio completo", "17.327"),
             "docs/PLAN_DESARROLLO.md": ("4° medio — desarrollo interno completo", "Definición y orden editorial de 1° básico a 4° medio", "MA2M OA 12", "LE2M OA 24", "FG-MATE-4M-OAC-04", "FG-LELI-4M-OAC-08", "FG-CIAS-3y4-OAC-01", "Gates del desarrollo interno", "- [x] Todos los OA disciplinares"),
-            "site/index.html": ("Doce niveles completos", "4° medio", "16.943 clases", "4.156 experiencias integradas"),
+            "site/index.html": ("Doce niveles completos", "4° medio", "17.327 clases", "4.156 experiencias integradas"),
         }
         stale_tokens = (
             "Siete asignaturas de 7°",
@@ -97,9 +97,9 @@ class SchoolProgramTests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         positive_section = readme.split("### ✅ Sí es", 1)[1].split("### ❌ No es", 1)[0]
         negative_section = readme.split("### ❌ No es", 1)[1].split("## 💡 Idea fuerza", 1)[0]
-        self.assertIn("16.943 clases disciplinares", positive_section)
+        self.assertIn("17.327 clases disciplinares", positive_section)
         self.assertIn("4.156 experiencias de integración transversal", positive_section)
-        self.assertNotIn("16.943 clases disciplinares", negative_section)
+        self.assertNotIn("17.327 clases disciplinares", negative_section)
         self.assertNotIn("4.156 experiencias", negative_section)
         self.assertNotIn("sirve hoy para cuatro cosas", readme)
         for token in (
@@ -112,7 +112,7 @@ class SchoolProgramTests(unittest.TestCase):
             self.assertIn(token, readme)
 
         syllabus = (ROOT / "docs/SYLLABUS.md").read_text(encoding="utf-8")
-        for token in ("4.473 OA", "21.099 registros pedagógicos", "16.943 clases disciplinares", "4.156 experiencias"):
+        for token in ("4.553 OA", "21.483 registros pedagógicos", "17.327 clases disciplinares", "4.156 experiencias"):
             self.assertIn(token, syllabus)
         level_folders = (
             "1-basico", "2-basico", "3-basico", "4-basico", "5-basico", "6-basico",
@@ -129,7 +129,7 @@ class SchoolProgramTests(unittest.TestCase):
             "EDITORIAL_STATUS.md", "VALIDATION_REPORT.md",
         ):
             surface = (ROOT / relative_path).read_text(encoding="utf-8")
-            for token in ("4.473", "21.099", "16.943", "4.156"):
+            for token in ("4.553", "21.483", "17.327", "4.156"):
                 self.assertIn(token, surface, f"{relative_path} omite la cifra canónica {token}")
 
         complete_readme_sections = {
@@ -198,7 +198,7 @@ class SchoolProgramTests(unittest.TestCase):
         self.assertEqual(sum(item["editorial_status"] == "borrador" for item in first_grade), 0)
         self.assertEqual(len({item["oa_code"] for item in first_grade}), 237)
         self.assertEqual(len({item["subject"] for item in first_grade}), 11)
-        self.assertEqual(len(developed), 16943)
+        self.assertEqual(len(developed), 17327)
 
     def test_first_middle_mathematics_and_language_are_complete_and_specific(self):
         first_middle = [item for item in self.catalog["classes"] if item["course_order"] == 9]
@@ -1442,8 +1442,8 @@ class SchoolProgramTests(unittest.TestCase):
 
     def test_class_ids_and_codes_are_unique(self):
         classes = self.catalog["classes"]
-        self.assertEqual([item["id"] for item in classes], list(range(1, 21100)))
-        self.assertEqual(len({item["class_code"] for item in classes}), 21099)
+        self.assertEqual([item["id"] for item in classes], list(range(1, 21484)))
+        self.assertEqual(len({item["class_code"] for item in classes}), 21483)
 
     def test_every_class_has_public_page_and_anchor(self):
         cache = {}

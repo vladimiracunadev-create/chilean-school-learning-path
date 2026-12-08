@@ -44,9 +44,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19680) · [Clase 2](#cl-19681) · [Clase 3](#cl-19682) · [Clase 4](#cl-19683)
+**Clases de este OA:** [Clase 1](#cl-20064) · [Clase 2](#cl-20065) · [Clase 3](#cl-20066) · [Clase 4](#cl-20067)
 
-### Clase 1 de 4: Respeto al mundo natural {#cl-19680}
+### Clase 1 de 4: Respeto al mundo natural {#cl-20064}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Respeto al mundo natural» (unidad 3, objetivo 1): según la fe bahá'í, la naturaleza es obra de Dios y merece respeto; el ser humano la usa con responsabilidad y la cuida.
@@ -251,9 +251,9 @@ Respuesta: Una buena regla dice qué hacer y por qué, y se puede cumplir con o 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-bah-2m-oar-02.md#cl-19679) · [Clase siguiente →](#cl-19681)
+[← Última clase del OA anterior](rel-bah-2m-oar-02.md#cl-20063) · [Clase siguiente →](#cl-20065)
 
-### Clase 2 de 4: Educación y religión para conservar la naturaleza {#cl-19681}
+### Clase 2 de 4: Educación y religión para conservar la naturaleza {#cl-20065}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Educación y religión para conservar la naturaleza» (unidad 3, objetivo 1): el programa bahá'í destaca que la educación y la religión son claves para formar una conducta de cuidado ambiental.
@@ -458,9 +458,9 @@ Respuesta: La segunda describe una conducta; la primera es una idea que aún no 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19680) · [Clase siguiente →](#cl-19682)
+[← Clase anterior](#cl-20064) · [Clase siguiente →](#cl-20066)
 
-### Clase 3 de 4: Un consenso mundial para el ambiente {#cl-19682}
+### Clase 3 de 4: Un consenso mundial para el ambiente {#cl-20066}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Un consenso mundial para el ambiente» (unidad 3, objetivo 1): el programa bahá'í valora los acuerdos internacionales sobre medio ambiente y los ve como señal de unidad humana; los acuerdos nacen de gobiernos y organismos, no de una religión.
@@ -665,9 +665,9 @@ Respuesta: Montealto está en la etapa de la firma y le falta ratificar el acuer
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19681) · [Clase siguiente →](#cl-19683)
+[← Clase anterior](#cl-20065) · [Clase siguiente →](#cl-20067)
 
-### Clase 4 de 4: Estudio de la declaración sobre la naturaleza {#cl-19683}
+### Clase 4 de 4: Estudio de la declaración sobre la naturaleza {#cl-20067}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Estudio de la declaración sobre la naturaleza» (unidad 3, objetivo 1): el programa bahá'í propone estudiar una declaración de la comunidad bahá'í sobre la naturaleza; se aprende a leerla identificando su tesis, sus razones y sus propuestas.
@@ -872,7 +872,7 @@ Respuesta: No es una tesis, es un tema; la tesis afirma algo que el texto defien
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19682)
+[← Clase anterior](#cl-20066)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -47,9 +47,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19025) · [Clase 2](#cl-19026) · [Clase 3](#cl-19027)
+**Clases de este OA:** [Clase 1](#cl-19409) · [Clase 2](#cl-19410) · [Clase 3](#cl-19411)
 
-### Clase 1 de 3: La primera desobediencia en el jardín {#cl-19025}
+### Clase 1 de 3: La primera desobediencia en el jardín {#cl-19409}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La primera desobediencia en el jardín» (unidad 2, objetivo 1): Génesis 3 cuenta que Adán y Eva comieron el fruto que Dios les había pedido no comer y que eso trajo tristeza y distancia.
@@ -283,9 +283,9 @@ Respuesta: Decir la verdad, pedir disculpas y devolver la ficha
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-1b-oar-01.md#cl-19024) · [Clase siguiente →](#cl-19026)
+[← Última clase del OA anterior](rel-eva-1b-oar-01.md#cl-19408) · [Clase siguiente →](#cl-19410)
 
-### Clase 2 de 3: Obedecer trae bendición {#cl-19026}
+### Clase 2 de 3: Obedecer trae bendición {#cl-19410}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Obedecer trae bendición» (unidad 2, objetivo 2): en esta tradición se enseña que amar a Dios se muestra obedeciendo su palabra y que eso trae bien a la vida.
@@ -503,9 +503,9 @@ Respuesta: Dice que no y avisa a un adulto de confianza
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19025) · [Clase siguiente →](#cl-19027)
+[← Clase anterior](#cl-19409) · [Clase siguiente →](#cl-19411)
 
-### Clase 3 de 3: Jesús salva, según la fe evangélica {#cl-19027}
+### Clase 3 de 3: Jesús salva, según la fe evangélica {#cl-19411}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús salva, según la fe evangélica» (unidad 2, objetivo 3): la tradición evangélica enseña que todas las personas fallan y que Jesús perdona y salva.
@@ -724,7 +724,7 @@ Respuesta: Pedir perdón y reconstruir la torre con el amigo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19026) · [Primera clase del OA siguiente →](rel-eva-1b-oar-03.md#cl-19028)
+[← Clase anterior](#cl-19410) · [Primera clase del OA siguiente →](rel-eva-1b-oar-03.md#cl-19412)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

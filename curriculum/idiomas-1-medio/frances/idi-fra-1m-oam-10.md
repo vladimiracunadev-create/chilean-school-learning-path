@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20692) · [Clase 2](#cl-20693) · [Clase 3](#cl-20694) · [Clase 4](#cl-20695) · [Clase 5](#cl-20696) · [Clase 6](#cl-20697) · [Clase 7](#cl-20698) · [Clase 8](#cl-20699)
+**Clases de este OA:** [Clase 1](#cl-21076) · [Clase 2](#cl-21077) · [Clase 3](#cl-21078) · [Clase 4](#cl-21079) · [Clase 5](#cl-21080) · [Clase 6](#cl-21081) · [Clase 7](#cl-21082) · [Clase 8](#cl-21083)
 
-### Clase 1 de 8: Control auditivo: mesa redonda juvenil {#cl-20692}
+### Clase 1 de 8: Control auditivo: mesa redonda juvenil {#cl-21076}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: responder quién opina qué, quién reclama y qué se prohíbe. Pertenece al módulo «Evaluación de la unidad 2» de la unidad «À mon avis», donde se aprende a demostrar en las cuatro habilidades que se opina, se reporta, se reclama y se informa.
@@ -291,9 +291,9 @@ Respuesta: Es una queja.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-1m-oam-09.md#cl-20691) · [Clase siguiente →](#cl-20693)
+[← Última clase del OA anterior](idi-fra-1m-oam-09.md#cl-21075) · [Clase siguiente →](#cl-21077)
 
-### Clase 2 de 8: Control de lectura: columna sobre los videojuegos {#cl-20693}
+### Clase 2 de 8: Control de lectura: columna sobre los videojuegos {#cl-21077}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar tema, problema y opiniones de un texto polémico original. Pertenece al módulo «Evaluación de la unidad 2» de la unidad «À mon avis», donde se aprende a demostrar en las cuatro habilidades que se opina, se reporta, se reclama y se informa.
@@ -540,9 +540,9 @@ Respuesta: Pourtant.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20692) · [Clase siguiente →](#cl-20694)
+[← Clase anterior](#cl-21076) · [Clase siguiente →](#cl-21078)
 
-### Clase 3 de 8: Control oral: sostener una postura {#cl-20694}
+### Clase 3 de 8: Control oral: sostener una postura {#cl-21078}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preparar notas y defender una opinión frente a preguntas. Pertenece al módulo «Evaluación de la unidad 2» de la unidad «À mon avis», donde se aprende a demostrar en las cuatro habilidades que se opina, se reporta, se reclama y se informa.
@@ -779,9 +779,9 @@ Respuesta: Non, je veux dire qu’il n’est pas nécessaire pour bien travaille
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20693) · [Clase siguiente →](#cl-20695)
+[← Clase anterior](#cl-21077) · [Clase siguiente →](#cl-21079)
 
-### Clase 4 de 8: Control escrito: carta de lector {#cl-20695}
+### Clase 4 de 8: Control escrito: carta de lector {#cl-21079}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar unas 80 palabras tomando posición sobre una norma. Pertenece al módulo «Evaluación de la unidad 2» de la unidad «À mon avis», donde se aprende a demostrar en las cuatro habilidades que se opina, se reporta, se reclama y se informa.
@@ -1024,9 +1024,9 @@ Respuesta: Il faudrait changer cette règle.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20694) · [Clase siguiente →](#cl-20696)
+[← Clase anterior](#cl-21078) · [Clase siguiente →](#cl-21080)
 
-### Clase 5 de 8: Segunda escucha con foco en argumentos {#cl-20696}
+### Clase 5 de 8: Segunda escucha con foco en argumentos {#cl-21080}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: anotar argumentos a favor y en contra que se pasaron por alto. Pertenece al módulo «Evaluación de la unidad 2» de la unidad «À mon avis», donde se aprende a demostrar en las cuatro habilidades que se opina, se reporta, se reclama y se informa.
@@ -1265,9 +1265,9 @@ Respuesta: En la columna a favor.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20695) · [Clase siguiente →](#cl-20697)
+[← Clase anterior](#cl-21079) · [Clase siguiente →](#cl-21081)
 
-### Clase 6 de 8: Corrección comentada del cuestionario {#cl-20697}
+### Clase 6 de 8: Corrección comentada del cuestionario {#cl-21081}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: justificar con una línea del texto cada respuesta. Pertenece al módulo «Evaluación de la unidad 2» de la unidad «À mon avis», donde se aprende a demostrar en las cuatro habilidades que se opina, se reporta, se reclama y se informa.
@@ -1520,9 +1520,9 @@ Respuesta: No: habla solo de algunos juegos.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20696) · [Clase siguiente →](#cl-20698)
+[← Clase anterior](#cl-21080) · [Clase siguiente →](#cl-21082)
 
-### Clase 7 de 8: Ensayo mejorado de la defensa {#cl-20698}
+### Clase 7 de 8: Ensayo mejorado de la defensa {#cl-21082}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: repetir la intervención incorporando conectores y ejemplos. Pertenece al módulo «Evaluación de la unidad 2» de la unidad «À mon avis», donde se aprende a demostrar en las cuatro habilidades que se opina, se reporta, se reclama y se informa.
@@ -1759,9 +1759,9 @@ Respuesta: Concede el problema de las familias y propone una sala de estudio.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20697) · [Clase siguiente →](#cl-20699)
+[← Clase anterior](#cl-21081) · [Clase siguiente →](#cl-21083)
 
-### Clase 8 de 8: Segunda versión de la carta {#cl-20699}
+### Clase 8 de 8: Segunda versión de la carta {#cl-21083}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: corregir la carta con un código de errores acordado. Pertenece al módulo «Evaluación de la unidad 2» de la unidad «À mon avis», donde se aprende a demostrar en las cuatro habilidades que se opina, se reporta, se reclama y se informa.
@@ -2010,7 +2010,7 @@ Respuesta: Madame, Monsieur,
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20698) · [Primera clase del OA siguiente →](idi-fra-1m-oam-11.md#cl-20700)
+[← Clase anterior](#cl-21082) · [Primera clase del OA siguiente →](idi-fra-1m-oam-11.md#cl-21084)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

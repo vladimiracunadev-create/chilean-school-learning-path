@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20996) · [Clase 2](#cl-20997) · [Clase 3](#cl-20998) · [Clase 4](#cl-20999) · [Clase 5](#cl-21000) · [Clase 6](#cl-21001) · [Clase 7](#cl-21002) · [Clase 8](#cl-21003)
+**Clases de este OA:** [Clase 1](#cl-21380) · [Clase 2](#cl-21381) · [Clase 3](#cl-21382) · [Clase 4](#cl-21383) · [Clase 5](#cl-21384) · [Clase 6](#cl-21385) · [Clase 7](#cl-21386) · [Clase 8](#cl-21387)
 
-### Clase 1 de 8: Leo convocatorias de voluntariado juvenil {#cl-20996}
+### Clase 1 de 8: Leo convocatorias de voluntariado juvenil {#cl-21380}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: relacionar cada actividad con su finalidad y elegir una. Pertenece al módulo «Proponer, aconsejar y decir para qué» de la unidad «S’informer et décider», donde se aprende a proponer y aconsejar indicando la finalidad, y aceptar, rechazar o dejar la respuesta en suspenso.
@@ -307,9 +307,9 @@ Respuesta: El café de las tareas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-4m-oam-02.md#cl-20995) · [Clase siguiente →](#cl-20997)
+[← Última clase del OA anterior](idi-fra-4m-oam-02.md#cl-21379) · [Clase siguiente →](#cl-21381)
 
-### Clase 2 de 8: Escucho propuestas para el fin de semana {#cl-20997}
+### Clase 2 de 8: Escucho propuestas para el fin de semana {#cl-21381}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: decidir quién acepta, quién rechaza y quién no se compromete. Pertenece al módulo «Proponer, aconsejar y decir para qué» de la unidad «S’informer et décider», donde se aprende a proponer y aconsejar indicando la finalidad, y aceptar, rechazar o dejar la respuesta en suspenso.
@@ -552,9 +552,9 @@ Respuesta: Rechaza el partido y acepta la película.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20996) · [Clase siguiente →](#cl-20998)
+[← Clase anterior](#cl-21380) · [Clase siguiente →](#cl-21382)
 
-### Clase 3 de 8: Escribo para qué sirve cada consejo {#cl-20998}
+### Clase 3 de 8: Escribo para qué sirve cada consejo {#cl-21382}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: completar con pour que, afin de y el modo que corresponde. Pertenece al módulo «Proponer, aconsejar y decir para qué» de la unidad «S’informer et décider», donde se aprende a proponer y aconsejar indicando la finalidad, y aceptar, rechazar o dejar la respuesta en suspenso.
@@ -789,9 +789,9 @@ Respuesta: J’explique le trajet pour que tu ne te perdes pas.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20997) · [Clase siguiente →](#cl-20999)
+[← Clase anterior](#cl-21381) · [Clase siguiente →](#cl-21383)
 
-### Clase 4 de 8: Propongo un taller al centro de alumnos {#cl-20999}
+### Clase 4 de 8: Propongo un taller al centro de alumnos {#cl-21383}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: presentar la idea, su finalidad y responder a las reservas. Pertenece al módulo «Proponer, aconsejar y decir para qué» de la unidad «S’informer et décider», donde se aprende a proponer y aconsejar indicando la finalidad, y aceptar, rechazar o dejar la respuesta en suspenso.
@@ -1030,9 +1030,9 @@ Respuesta: Pour que les élèves parlent avec plus de confiance.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20998) · [Clase siguiente →](#cl-21000)
+[← Clase anterior](#cl-21382) · [Clase siguiente →](#cl-21384)
 
-### Clase 5 de 8: Escribo una invitación a un proyecto solidario {#cl-21000}
+### Clase 5 de 8: Escribo una invitación a un proyecto solidario {#cl-21384}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: proponer en unas 100 palabras explicando objetivos y plazos. Pertenece al módulo «Proponer, aconsejar y decir para qué» de la unidad «S’informer et décider», donde se aprende a proponer y aconsejar indicando la finalidad, y aceptar, rechazar o dejar la respuesta en suspenso.
@@ -1273,9 +1273,9 @@ Respuesta: Pour que les enfants aient des jouets.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20999) · [Clase siguiente →](#cl-21001)
+[← Clase anterior](#cl-21383) · [Clase siguiente →](#cl-21385)
 
-### Clase 6 de 8: Escucho consejos para el primer trabajo de verano {#cl-21001}
+### Clase 6 de 8: Escucho consejos para el primer trabajo de verano {#cl-21385}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: unir cada consejo con lo que busca conseguir. Pertenece al módulo «Proponer, aconsejar y decir para qué» de la unidad «S’informer et décider», donde se aprende a proponer y aconsejar indicando la finalidad, y aceptar, rechazar o dejar la respuesta en suspenso.
@@ -1516,9 +1516,9 @@ Respuesta: Se relee la lista para evitar errores.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21000) · [Clase siguiente →](#cl-21002)
+[← Clase anterior](#cl-21384) · [Clase siguiente →](#cl-21386)
 
-### Clase 7 de 8: Leo mensajes que posponen una respuesta {#cl-21002}
+### Clase 7 de 8: Leo mensajes que posponen una respuesta {#cl-21386}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: distinguir aceptación, negativa y evasiva cortés. Pertenece al módulo «Proponer, aconsejar y decir para qué» de la unidad «S’informer et décider», donde se aprende a proponer y aconsejar indicando la finalidad, y aceptar, rechazar o dejar la respuesta en suspenso.
@@ -1785,9 +1785,9 @@ Respuesta: Evasiva cortés.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21001) · [Clase siguiente →](#cl-21003)
+[← Clase anterior](#cl-21385) · [Clase siguiente →](#cl-21387)
 
-### Clase 8 de 8: Contesto por escrito sin decir ni sí ni no {#cl-21003}
+### Clase 8 de 8: Contesto por escrito sin decir ni sí ni no {#cl-21387}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar un mensaje cortés que gane tiempo sin comprometerse. Pertenece al módulo «Proponer, aconsejar y decir para qué» de la unidad «S’informer et décider», donde se aprende a proponer y aconsejar indicando la finalidad, y aceptar, rechazar o dejar la respuesta en suspenso.
@@ -2024,7 +2024,7 @@ Respuesta: Pourriez-vous me laisser jusqu’à lundi ?
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-21002) · [Primera clase del OA siguiente →](idi-fra-4m-oam-04.md#cl-21004)
+[← Clase anterior](#cl-21386) · [Primera clase del OA siguiente →](idi-fra-4m-oam-04.md#cl-21388)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

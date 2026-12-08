@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18851) · [Clase 2](#cl-18852) · [Clase 3](#cl-18853)
+**Clases de este OA:** [Clase 1](#cl-19043) · [Clase 2](#cl-19044) · [Clase 3](#cl-19045)
 
-### Clase 1 de 3: Reconocer la idea y su vocabulario: Reflexionar en torno al sentido de las acciones humanas {#cl-18851}
+### Clase 1 de 3: Reconocer la idea y su vocabulario: Reflexionar en torno al sentido de las acciones humanas {#cl-19043}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «reflexionar en torno al sentido de las acciones humanas» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Reflexionar en torno al sentido de las acciones humanas.
@@ -249,9 +249,9 @@ Respuesta: Que la persona enferma tenga pan
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-filo-nm1y2-oad-04.md#cl-18850) · [Clase siguiente →](#cl-18852)
+[← Última clase del OA anterior](epja-filo-nm1y2-oad-04.md#cl-19042) · [Clase siguiente →](#cl-19044)
 
-### Clase 2 de 3: Practicar juntos con apoyo: Reflexionar en torno al sentido de las acciones humanas {#cl-18852}
+### Clase 2 de 3: Practicar juntos con apoyo: Reflexionar en torno al sentido de las acciones humanas {#cl-19044}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «reflexionar en torno al sentido de las acciones humanas» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Reflexionar en torno al sentido de las acciones humanas.
@@ -456,9 +456,9 @@ Respuesta: El panadero que busca que su pan quede bien hecho
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18851) · [Clase siguiente →](#cl-18853)
+[← Clase anterior](#cl-19043) · [Clase siguiente →](#cl-19045)
 
-### Clase 3 de 3: Aplicar a una situación de trabajo, hogar o comunidad: Reflexionar en torno al sentido de las acciones humanas {#cl-18853}
+### Clase 3 de 3: Aplicar a una situación de trabajo, hogar o comunidad: Reflexionar en torno al sentido de las acciones humanas {#cl-19045}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «reflexionar en torno al sentido de las acciones humanas» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Reflexionar en torno al sentido de las acciones humanas.
@@ -663,7 +663,7 @@ Respuesta: Cómo su trabajo cuida a las personas que lo reciben
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18852) · [Primera clase del OA siguiente →](epja-filo-nm1y2-oad-06.md#cl-18854)
+[← Clase anterior](#cl-19044) · [Primera clase del OA siguiente →](epja-filo-nm1y2-oad-06.md#cl-19046)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

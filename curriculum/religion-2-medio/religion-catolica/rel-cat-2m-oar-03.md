@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19690) · [Clase 2](#cl-19691) · [Clase 3](#cl-19692) · [Clase 4](#cl-19693) · [Clase 5](#cl-19694) · [Clase 6](#cl-19695)
+**Clases de este OA:** [Clase 1](#cl-20074) · [Clase 2](#cl-20075) · [Clase 3](#cl-20076) · [Clase 4](#cl-20077) · [Clase 5](#cl-20078) · [Clase 6](#cl-20079)
 
-### Clase 1 de 6: Una persona, varias dimensiones {#cl-19690}
+### Clase 1 de 6: Una persona, varias dimensiones {#cl-20074}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las dimensiones de la persona y una sociedad que la respeta y promueve» mediante la etapa de experiencia y preguntas de partida: en la persona se distinguen dimensiones corporal, afectiva, intelectual, social, moral y espiritual, que se influyen entre sí; el evangelio de Lucas cuenta que Jesús, de joven, crecía en sabiduría, en estatura y en gracia ante Dios y ante la gente.
@@ -259,9 +259,9 @@ Respuesta: El descanso reducido podría influir en la concentración; se necesit
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-2m-oar-01.md#cl-19689) · [Clase siguiente →](#cl-19691)
+[← Última clase del OA anterior](rel-cat-2m-oar-01.md#cl-20073) · [Clase siguiente →](#cl-20075)
 
-### Clase 2 de 6: Polvo de la tierra y aliento de vida {#cl-19691}
+### Clase 2 de 6: Polvo de la tierra y aliento de vida {#cl-20075}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las dimensiones de la persona y una sociedad que la respeta y promueve» mediante la etapa de lo que dice la fuente: el relato de Génesis cuenta que Dios formó al ser humano con polvo de la tierra y sopló en él aliento de vida; Gaudium et spes enseña que la persona es una unidad de cuerpo y alma y que no es lícito despreciar la vida corporal.
@@ -472,9 +472,9 @@ Respuesta: Según esa enseñanza, el cartel falla porque el cuerpo forma parte d
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19690) · [Clase siguiente →](#cl-19692)
+[← Clase anterior](#cl-20074) · [Clase siguiente →](#cl-20076)
 
-### Clase 3 de 6: Espiritualidad, religiosidad y trascendencia {#cl-19692}
+### Clase 3 de 6: Espiritualidad, religiosidad y trascendencia {#cl-20076}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las dimensiones de la persona y una sociedad que la respeta y promueve» mediante la etapa de comprensión y vocabulario: el Catecismo enseña que el deseo de Dios está inscrito en el corazón humano y que a lo largo de la historia las personas lo han expresado con creencias, oraciones, cultos y meditaciones; también hay quienes cultivan su vida interior sin pertenecer a una religión.
@@ -677,9 +677,9 @@ Respuesta: Se puede describir como cultivo espiritual para ella, sin atribuirle 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19691) · [Clase siguiente →](#cl-19693)
+[← Clase anterior](#cl-20075) · [Clase siguiente →](#cl-20077)
 
-### Clase 4 de 6: Discernir cualidades y proyecto de vida {#cl-19693}
+### Clase 4 de 6: Discernir cualidades y proyecto de vida {#cl-20077}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las dimensiones de la persona y una sociedad que la respeta y promueve» mediante la etapa de ejemplo aplicado a la vida: discernir es examinar con atención antes de decidir; Pablo pide examinarlo todo y quedarse con lo bueno, y en la carta a los Gálatas nombra como fruto del Espíritu actitudes como el amor, la alegría, la paz y la paciencia.
@@ -896,9 +896,9 @@ Respuesta: Según esos criterios, el propósito de humillar conviene revisarse, 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19692) · [Clase siguiente →](#cl-19694)
+[← Clase anterior](#cl-20076) · [Clase siguiente →](#cl-20078)
 
-### Clase 5 de 6: Diálogo: distintas búsquedas en una sociedad {#cl-19694}
+### Clase 5 de 6: Diálogo: distintas búsquedas en una sociedad {#cl-20078}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las dimensiones de la persona y una sociedad que la respeta y promueve» mediante la etapa de diálogo y reflexión: Gaudium et spes enseña que el respeto y el amor alcanzan también a quienes piensan o actúan de otro modo en materias sociales, políticas y religiosas.
@@ -1102,9 +1102,9 @@ Respuesta: La regla puede pedir voz baja y turnos acordados, sin exigir religió
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19693) · [Clase siguiente →](#cl-19695)
+[← Clase anterior](#cl-20077) · [Clase siguiente →](#cl-20079)
 
-### Clase 6 de 6: Cierre: promover a la persona entera {#cl-19695}
+### Clase 6 de 6: Cierre: promover a la persona entera {#cl-20079}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «las dimensiones de la persona y una sociedad que la respeta y promueve» mediante la etapa de cierre y autoevaluación: repasar las dimensiones, la vida espiritual y religiosa y el discernimiento; Gaudium et spes enseña que el orden social y su progreso deben subordinarse al bien de las personas.
@@ -1316,7 +1316,7 @@ Respuesta: Según esa orientación, conviene ajustar la actividad para que no sa
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19694) · [Primera clase del OA siguiente →](rel-cat-2m-oar-02.md#cl-19696)
+[← Clase anterior](#cl-20078) · [Primera clase del OA siguiente →](rel-cat-2m-oar-02.md#cl-20080)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -44,9 +44,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19849) · [Clase 2](#cl-19850) · [Clase 3](#cl-19851) · [Clase 4](#cl-19852) · [Clase 5](#cl-19853)
+**Clases de este OA:** [Clase 1](#cl-20233) · [Clase 2](#cl-20234) · [Clase 3](#cl-20235) · [Clase 4](#cl-20236) · [Clase 5](#cl-20237)
 
-### Clase 1 de 5: El propósito de las religiones {#cl-19849}
+### Clase 1 de 5: El propósito de las religiones {#cl-20233}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El propósito de las religiones» (unidad 1, objetivo 1): según la fe bahá'í, las religiones educan el carácter, unen comunidades y orientan el sentido de la vida.
@@ -250,9 +250,9 @@ Respuesta: La feria es una observación y la función de unir comunidades es una
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19850)
+[Clase siguiente →](#cl-20234)
 
-### Clase 2 de 5: La religión en las grandes culturas {#cl-19850}
+### Clase 2 de 5: La religión en las grandes culturas {#cl-20234}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «La religión en las grandes culturas» (unidad 1, objetivo 1): el programa bahá'í destaca que las religiones influyeron en el arte, la ciencia, las leyes y las costumbres de grandes civilizaciones.
@@ -456,9 +456,9 @@ Respuesta: La influencia es un hecho histórico y la verdad de la religión es u
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19849) · [Clase siguiente →](#cl-19851)
+[← Clase anterior](#cl-20233) · [Clase siguiente →](#cl-20235)
 
-### Clase 3 de 5: Dios y la naturaleza espiritual humana {#cl-19851}
+### Clase 3 de 5: Dios y la naturaleza espiritual humana {#cl-20235}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Dios y la naturaleza espiritual humana» (unidad 1, objetivo 2): según la fe bahá'í, el ser humano tiene una naturaleza espiritual y puede reflejar cualidades de Dios como el amor y la justicia.
@@ -662,9 +662,9 @@ Respuesta: Muestra justicia, porque aplica las mismas reglas a todos.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19850) · [Clase siguiente →](#cl-19852)
+[← Clase anterior](#cl-20234) · [Clase siguiente →](#cl-20236)
 
-### Clase 4 de 5: El propósito de la vida {#cl-19852}
+### Clase 4 de 5: El propósito de la vida {#cl-20236}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El propósito de la vida» (unidad 1, objetivo 2): la fe bahá'í enseña que el propósito de la vida es conocer y adorar a Dios y servir a la humanidad; otras personas encuentran sentido en otras fuentes.
@@ -868,9 +868,9 @@ Respuesta: La clase no ordena las respuestas: cada una se apoya en una fuente di
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19851) · [Clase siguiente →](#cl-19853)
+[← Clase anterior](#cl-20235) · [Clase siguiente →](#cl-20237)
 
-### Clase 5 de 5: El desarrollo de cualidades espirituales {#cl-19853}
+### Clase 5 de 5: El desarrollo de cualidades espirituales {#cl-20237}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El desarrollo de cualidades espirituales» (unidad 1, objetivo 2): según el programa bahá'í, el propósito se cumple al desarrollar cualidades como la honradez, la paciencia y el servicio; se cultivan con práctica.
@@ -1074,7 +1074,7 @@ Respuesta: Ajusta el hábito, por ejemplo practicando primero en un grupo peque�
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19852) · [Primera clase del OA siguiente →](rel-bah-4m-oar-02.md#cl-19854)
+[← Clase anterior](#cl-20236) · [Primera clase del OA siguiente →](rel-bah-4m-oar-02.md#cl-20238)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

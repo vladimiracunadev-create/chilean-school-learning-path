@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19814) · [Clase 2](#cl-19815) · [Clase 3](#cl-19816) · [Clase 4](#cl-19817) · [Clase 5](#cl-19818) · [Clase 6](#cl-19819)
+**Clases de este OA:** [Clase 1](#cl-20198) · [Clase 2](#cl-20199) · [Clase 3](#cl-20200) · [Clase 4](#cl-20201) · [Clase 5](#cl-20202) · [Clase 6](#cl-20203)
 
-### Clase 1 de 6: Mirar lo que pasa alrededor {#cl-19814}
+### Clase 1 de 6: Mirar lo que pasa alrededor {#cl-20198}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «escrituras y signos de los tiempos para responder a la realidad» mediante la etapa de experiencia y preguntas de partida: Gaudium et spes afirma que las alegrías y las angustias de las personas de hoy, sobre todo de las pobres, son también las de los discípulos de Cristo; responder comienza por observar y distinguir hechos, interpretaciones y propuestas.
@@ -251,9 +251,9 @@ Respuesta: Principalmente política, con posibles efectos culturales y sociales 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-3m-oar-04.md#cl-19807) · [Clase siguiente →](#cl-19815)
+[← Última clase del OA anterior](rel-cat-3m-oar-04.md#cl-20191) · [Clase siguiente →](#cl-20199)
 
-### Clase 2 de 6: Leer los signos de los tiempos {#cl-19815}
+### Clase 2 de 6: Leer los signos de los tiempos {#cl-20199}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «escrituras y signos de los tiempos para responder a la realidad» mediante la etapa de lo que dice la fuente: Lucas cuenta que Jesús reprochó a la gente saber anticipar el tiempo por las nubes y el viento y no interpretar el momento presente; el Concilio pide escrutar los signos de la época e interpretarlos a la luz del Evangelio.
@@ -468,9 +468,9 @@ Respuesta: Con estos datos no se reconoce como signo; podría revisarse si apare
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19814) · [Clase siguiente →](#cl-19816)
+[← Clase anterior](#cl-20198) · [Clase siguiente →](#cl-20200)
 
-### Clase 3 de 6: Claves para responder: dignidad, solidaridad, subsidiariedad y participación {#cl-19816}
+### Clase 3 de 6: Claves para responder: dignidad, solidaridad, subsidiariedad y participación {#cl-20200}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «escrituras y signos de los tiempos para responder a la realidad» mediante la etapa de comprensión y vocabulario: el Compendio de la Doctrina Social de la Iglesia explica la subsidiariedad como apoyo que no reemplaza lo que personas y grupos pueden hacer, la participación como contribución a la vida común y la solidaridad como compromiso firme con los demás.
@@ -674,9 +674,9 @@ Respuesta: La clave descarta tanto el abandono como la absorción; pide apoyo a 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19815) · [Clase siguiente →](#cl-19817)
+[← Clase anterior](#cl-20199) · [Clase siguiente →](#cl-20201)
 
-### Clase 4 de 6: La voz de los profetas ante la injusticia {#cl-19817}
+### Clase 4 de 6: La voz de los profetas ante la injusticia {#cl-20201}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «escrituras y signos de los tiempos para responder a la realidad» mediante la etapa de ejemplo aplicado a la vida: los libros de Amós e Isaías presentan el rechazo de Dios a un culto sin justicia y el llamado a aprender a hacer el bien y defender a quienes están desprotegidos, como huérfanos y viudas.
@@ -896,9 +896,9 @@ Respuesta: Denunciar es señalar con fundamento; no autoriza destruir ni humilla
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19816) · [Clase siguiente →](#cl-19818)
+[← Clase anterior](#cl-20200) · [Clase siguiente →](#cl-20202)
 
-### Clase 5 de 6: Diálogo político y cultural entre posturas distintas {#cl-19818}
+### Clase 5 de 6: Diálogo político y cultural entre posturas distintas {#cl-20202}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «escrituras y signos de los tiempos para responder a la realidad» mediante la etapa de diálogo y reflexión: Pablo VI reconoció en Octogesima adveniens que ante situaciones tan diversas no se propone una solución única y que una misma fe puede llevar a compromisos diferentes; Gaudium et spes admite opiniones legítimas distintas en la vida política.
@@ -1102,9 +1102,9 @@ Respuesta: Las fuentes no respaldan imponer una sola opción en este asunto; se 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19817) · [Clase siguiente →](#cl-19819)
+[← Clase anterior](#cl-20201) · [Clase siguiente →](#cl-20203)
 
-### Clase 6 de 6: Cierre: una propuesta fundada para actuar {#cl-19819}
+### Clase 6 de 6: Cierre: una propuesta fundada para actuar {#cl-20203}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «escrituras y signos de los tiempos para responder a la realidad» mediante la etapa de cierre y autoevaluación: Lucas cuenta que Jesús leyó en la sinagoga de Nazaret un texto de Isaías sobre anunciar buenas noticias a los pobres y libertad a los oprimidos; con ese horizonte se repasan las claves y se diseña una propuesta con diagnóstico, fundamento, acciones y revisión.
@@ -1321,7 +1321,7 @@ Respuesta: Atender cada preferencia respeta la participación y responde a la ex
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19818)
+[← Clase anterior](#cl-20202)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

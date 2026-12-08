@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20192) · [Clase 2](#cl-20193) · [Clase 3](#cl-20194) · [Clase 4](#cl-20195) · [Clase 5](#cl-20196) · [Clase 6](#cl-20197)
+**Clases de este OA:** [Clase 1](#cl-20576) · [Clase 2](#cl-20577) · [Clase 3](#cl-20578) · [Clase 4](#cl-20579) · [Clase 5](#cl-20580) · [Clase 6](#cl-20581)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades {#cl-20192}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades {#cl-20576}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades.
@@ -247,9 +247,9 @@ Respuesta: $2.300
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nb3-oad-08.md#cl-20191) · [Clase siguiente →](#cl-20193)
+[← Última clase del OA anterior](epja-mate-nb3-oad-08.md#cl-20575) · [Clase siguiente →](#cl-20577)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades {#cl-20193}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades {#cl-20577}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades.
@@ -454,9 +454,9 @@ Respuesta: Una inecuación
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20192) · [Clase siguiente →](#cl-20194)
+[← Clase anterior](#cl-20576) · [Clase siguiente →](#cl-20578)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades {#cl-20194}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades {#cl-20578}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades.
@@ -659,9 +659,9 @@ Respuesta: Sí, es solución
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20193) · [Clase siguiente →](#cl-20195)
+[← Clase anterior](#cl-20577) · [Clase siguiente →](#cl-20579)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades {#cl-20195}
+### Clase 4 de 6: Practicar juntos con apoyo: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades {#cl-20579}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades.
@@ -864,9 +864,9 @@ Respuesta: Sí cumple
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20194) · [Clase siguiente →](#cl-20196)
+[← Clase anterior](#cl-20578) · [Clase siguiente →](#cl-20580)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades {#cl-20196}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades {#cl-20580}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades.
@@ -1069,9 +1069,9 @@ Respuesta: 8 km
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20195) · [Clase siguiente →](#cl-20197)
+[← Clase anterior](#cl-20579) · [Clase siguiente →](#cl-20581)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades {#cl-20197}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades {#cl-20581}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Expresar acciones y situaciones cotidianas en lenguaje matemático para indicar cantidades.
@@ -1274,7 +1274,7 @@ Respuesta: Sí cumple
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20196) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-10.md#cl-20198)
+[← Clase anterior](#cl-20580) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-10.md#cl-20582)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

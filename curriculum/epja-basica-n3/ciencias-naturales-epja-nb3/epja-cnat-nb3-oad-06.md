@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19982) · [Clase 2](#cl-19983) · [Clase 3](#cl-19984) · [Clase 4](#cl-19985) · [Clase 5](#cl-19986) · [Clase 6](#cl-19987)
+**Clases de este OA:** [Clase 1](#cl-20366) · [Clase 2](#cl-20367) · [Clase 3](#cl-20368) · [Clase 4](#cl-20369) · [Clase 5](#cl-20370) · [Clase 6](#cl-20371)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano {#cl-19982}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano {#cl-20366}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano.
@@ -250,9 +250,9 @@ Respuesta: ¿Cambian las respiraciones por minuto según la actividad?
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-cnat-nb3-oad-05.md#cl-19981) · [Clase siguiente →](#cl-19983)
+[← Última clase del OA anterior](epja-cnat-nb3-oad-05.md#cl-20365) · [Clase siguiente →](#cl-20367)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano {#cl-19983}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano {#cl-20367}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano.
@@ -458,9 +458,9 @@ Respuesta: Participan el digestivo y el circulatorio
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19982) · [Clase siguiente →](#cl-19984)
+[← Clase anterior](#cl-20366) · [Clase siguiente →](#cl-20368)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano {#cl-19984}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano {#cl-20368}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano.
@@ -665,9 +665,9 @@ Respuesta: El cambio promedio es 20 latidos por minuto
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19983) · [Clase siguiente →](#cl-19985)
+[← Clase anterior](#cl-20367) · [Clase siguiente →](#cl-20369)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano {#cl-19985}
+### Clase 4 de 6: Practicar juntos con apoyo: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano {#cl-20369}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano.
@@ -872,9 +872,9 @@ Respuesta: Bajó 40 latidos por minuto
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19984) · [Clase siguiente →](#cl-19986)
+[← Clase anterior](#cl-20368) · [Clase siguiente →](#cl-20370)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano {#cl-19986}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano {#cl-20370}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano.
@@ -1079,9 +1079,9 @@ Respuesta: Participan digestivo, circulatorio y excretor
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19985) · [Clase siguiente →](#cl-19987)
+[← Clase anterior](#cl-20369) · [Clase siguiente →](#cl-20371)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano {#cl-19987}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano {#cl-20371}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Planificar y analizar resultados de investigaciones sobre los sistemas del cuerpo humano.
@@ -1286,7 +1286,7 @@ Respuesta: Tras 3 minutos de marcha, las respiraciones promedio subieron
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-19986) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-07.md#cl-19988)
+[← Clase anterior](#cl-20370) · [Primera clase del OA siguiente →](epja-cnat-nb3-oad-07.md#cl-20372)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

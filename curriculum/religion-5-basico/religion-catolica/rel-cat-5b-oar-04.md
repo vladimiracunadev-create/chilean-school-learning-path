@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19283) · [Clase 2](#cl-19284) · [Clase 3](#cl-19285) · [Clase 4](#cl-19286) · [Clase 5](#cl-19287) · [Clase 6](#cl-19288)
+**Clases de este OA:** [Clase 1](#cl-19667) · [Clase 2](#cl-19668) · [Clase 3](#cl-19669) · [Clase 4](#cl-19670) · [Clase 5](#cl-19671) · [Clase 6](#cl-19672)
 
-### Clase 1 de 6: ¿Qué es un valor? {#cl-19283}
+### Clase 1 de 6: ¿Qué es un valor? {#cl-19667}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «juzgar situaciones desde el respeto, la tolerancia y la responsabilidad» mediante la etapa de experiencia y preguntas de partida: se llama valor a aquello que una persona o una comunidad considera importante y quiere proteger, como la vida o la honestidad; según el evangelio de Mateo, el corazón se inclina hacia lo que se considera un tesoro.
@@ -257,9 +257,9 @@ Respuesta: Cumple la promesa, porque la confianza pesa más que terminar ahora e
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-5b-oar-03.md#cl-19312) · [Clase siguiente →](#cl-19284)
+[← Última clase del OA anterior](rel-cat-5b-oar-03.md#cl-19696) · [Clase siguiente →](#cl-19668)
 
-### Clase 2 de 6: Textos antiguos que hablan de valores {#cl-19284}
+### Clase 2 de 6: Textos antiguos que hablan de valores {#cl-19668}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «juzgar situaciones desde el respeto, la tolerancia y la responsabilidad» mediante la etapa de lo que dice la fuente: distintos pueblos han dejado escritos sobre cómo vivir: el filósofo griego Aristóteles explicó en la Ética a Nicómaco que las virtudes se adquieren practicándolas, y el profeta Miqueas resume lo bueno en justicia, lealtad compasiva y humildad ante Dios.
@@ -468,9 +468,9 @@ Respuesta: Practicar la paciencia, por ejemplo esperando su turno una y otra vez
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19283) · [Clase siguiente →](#cl-19285)
+[← Clase anterior](#cl-19667) · [Clase siguiente →](#cl-19669)
 
-### Clase 3 de 6: Respeto, tolerancia y responsabilidad {#cl-19285}
+### Clase 3 de 6: Respeto, tolerancia y responsabilidad {#cl-19669}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «juzgar situaciones desde el respeto, la tolerancia y la responsabilidad» mediante la etapa de comprensión y vocabulario: respetar es reconocer la dignidad de cada persona, tolerar es convivir con quien piensa o vive distinto y ser responsable es cumplir lo asumido y responder por los propios actos; textos del Nuevo Testamento piden honrar a todos, soportarse con amor y ser fiel en lo pequeño.
@@ -688,9 +688,9 @@ Respuesta: Con la responsabilidad, según la relación que hace el programa
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19284) · [Clase siguiente →](#cl-19286)
+[← Clase anterior](#cl-19668) · [Clase siguiente →](#cl-19670)
 
-### Clase 4 de 6: Juzgar un caso: el buen samaritano {#cl-19286}
+### Clase 4 de 6: Juzgar un caso: el buen samaritano {#cl-19670}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «juzgar situaciones desde el respeto, la tolerancia y la responsabilidad» mediante la etapa de ejemplo aplicado a la vida: en la parábola de Lucas, un sacerdote y un levita pasan de largo ante un hombre herido en el camino y un samaritano se detiene, lo atiende, lo lleva a una posada y paga su cuidado.
@@ -907,9 +907,9 @@ Respuesta: Muestra empatía y responsabilidad, porque atiende a Nico de forma se
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19285) · [Clase siguiente →](#cl-19287)
+[← Clase anterior](#cl-19669) · [Clase siguiente →](#cl-19671)
 
-### Clase 5 de 6: Opinar sobre un caso sin favoritismos {#cl-19287}
+### Clase 5 de 6: Opinar sobre un caso sin favoritismos {#cl-19671}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «juzgar situaciones desde el respeto, la tolerancia y la responsabilidad» mediante la etapa de diálogo y reflexión: la carta de Santiago critica que en una reunión se dé el buen asiento a quien viste con lujo y se relegue a quien viste pobremente; dialogar sobre un caso pide razones, escucha y juzgar la acción, no a la persona entera.
@@ -1122,9 +1122,9 @@ Respuesta: «Entiendo que quieren elegir, pero dejar fuera por la ropa trata peo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19286) · [Clase siguiente →](#cl-19288)
+[← Clase anterior](#cl-19670) · [Clase siguiente →](#cl-19672)
 
-### Clase 6 de 6: Repasamos cómo juzgar con valores {#cl-19288}
+### Clase 6 de 6: Repasamos cómo juzgar con valores {#cl-19672}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «juzgar situaciones desde el respeto, la tolerancia y la responsabilidad» mediante la etapa de cierre y autoevaluación: repasar qué es un valor, las fuentes antiguas, los valores de convivencia y el análisis de acciones y consecuencias.
@@ -1346,7 +1346,7 @@ Respuesta: Falta responsabilidad y el grupo queda sin material para trabajar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19287) · [Primera clase del OA siguiente →](rel-cat-5b-oar-06.md#cl-19301)
+[← Clase anterior](#cl-19671) · [Primera clase del OA siguiente →](rel-cat-5b-oar-06.md#cl-19685)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -56,9 +56,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19559) · [Clase 2](#cl-19560) · [Clase 3](#cl-19561) · [Clase 4](#cl-19562) · [Clase 5](#cl-19563) · [Clase 6](#cl-19564) · [Clase 7](#cl-19565) · [Clase 8](#cl-19566) · [Clase 9](#cl-19567) · [Clase 10](#cl-19568) · [Clase 11](#cl-19569)
+**Clases de este OA:** [Clase 1](#cl-19943) · [Clase 2](#cl-19944) · [Clase 3](#cl-19945) · [Clase 4](#cl-19946) · [Clase 5](#cl-19947) · [Clase 6](#cl-19948) · [Clase 7](#cl-19949) · [Clase 8](#cl-19950) · [Clase 9](#cl-19951) · [Clase 10](#cl-19952) · [Clase 11](#cl-19953)
 
-### Clase 1 de 11: El plan de Dios para salvar {#cl-19559}
+### Clase 1 de 11: El plan de Dios para salvar {#cl-19943}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El plan de Dios para salvar» (unidad 3, objetivo 1): Mateo cuenta que Jesús anunció su sufrimiento, muerte y resurrección, que Pedro quiso impedirlo y que en un monte se oyó que Jesús era el Hijo amado; la tradición ve un plan eterno nacido del amor.
@@ -300,9 +300,9 @@ Respuesta: 1 Pedro 1:20
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-8b-oar-02.md#cl-19558) · [Clase siguiente →](#cl-19560)
+[← Última clase del OA anterior](rel-eva-8b-oar-02.md#cl-19942) · [Clase siguiente →](#cl-19944)
 
-### Clase 2 de 11: La divinidad de Jesús y la Trinidad {#cl-19560}
+### Clase 2 de 11: La divinidad de Jesús y la Trinidad {#cl-19944}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La divinidad de Jesús y la Trinidad» (unidad 3, objetivo 2): Juan llama Dios a la Palabra y narra que Tomás lo reconoce como Señor y Dios; en el bautismo aparecen el Hijo, el Espíritu y la voz del Padre; la tradición confiesa un solo Dios en tres personas.
@@ -531,9 +531,9 @@ Respuesta: No; sostiene la idea de un solo Dios
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19559) · [Clase siguiente →](#cl-19561)
+[← Clase anterior](#cl-19943) · [Clase siguiente →](#cl-19945)
 
-### Clase 3 de 11: Cristo se hace hombre {#cl-19561}
+### Clase 3 de 11: Cristo se hace hombre {#cl-19945}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cristo se hace hombre» (unidad 3, objetivo 3, 4): Juan escribe que la Palabra se hizo carne y habitó entre las personas; Lucas narra el anuncio a María; Mateo relaciona el nacimiento con palabras de Isaías y Miqueas; la tradición llama encarnación a este misterio.
@@ -777,9 +777,9 @@ Respuesta: La lectura cristiana ve allí un anuncio de Jesús; la judía lo inte
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19560) · [Clase siguiente →](#cl-19562)
+[← Clase anterior](#cl-19944) · [Clase siguiente →](#cl-19946)
 
-### Clase 4 de 11: La niñez y la juventud de Jesús {#cl-19562}
+### Clase 4 de 11: La niñez y la juventud de Jesús {#cl-19946}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La niñez y la juventud de Jesús» (unidad 3, objetivo 1, 4): Lucas cuenta que el niño recibió el nombre Jesús, fue presentado en el templo donde lo reconocieron Simeón y Ana, y que a los doce años conversaba con maestros; creció en sabiduría y estatura.
@@ -1023,9 +1023,9 @@ Respuesta: No, el capítulo no lo cuenta
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19561) · [Clase siguiente →](#cl-19563)
+[← Clase anterior](#cl-19945) · [Clase siguiente →](#cl-19947)
 
-### Clase 5 de 11: Juan el Bautista y el inicio del ministerio de Jesús {#cl-19563}
+### Clase 5 de 11: Juan el Bautista y el inicio del ministerio de Jesús {#cl-19947}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Juan el Bautista y el inicio del ministerio de Jesús» (unidad 3, objetivo 5, 6): los evangelios cuentan que Juan preparó el camino, que Jesús fue bautizado y el Espíritu descendió, que venció la tentación en el desierto y comenzó a anunciar el reino; Cristo significa ungido.
@@ -1291,9 +1291,9 @@ Respuesta: Que se le reconoce como el Ungido, el Mesías
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19562) · [Clase siguiente →](#cl-19564)
+[← Clase anterior](#cl-19946) · [Clase siguiente →](#cl-19948)
 
-### Clase 6 de 11: Jesús llama a sus discípulos {#cl-19564}
+### Clase 6 de 11: Jesús llama a sus discípulos {#cl-19948}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Jesús llama a sus discípulos» (unidad 3, objetivo 6): Lucas cuenta que Jesús pasó la noche orando y luego eligió entre sus discípulos a doce, llamados apóstoles; Marcos agrega que era para estar con él y enviarlos a anunciar.
@@ -1518,9 +1518,9 @@ Respuesta: Para estar con él y enviarlos a predicar
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19563) · [Clase siguiente →](#cl-19565)
+[← Clase anterior](#cl-19947) · [Clase siguiente →](#cl-19949)
 
-### Clase 7 de 11: El ministerio en Galilea {#cl-19565}
+### Clase 7 de 11: El ministerio en Galilea {#cl-19949}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El ministerio en Galilea» (unidad 3, objetivo 5, 6): Mateo cuenta que Jesús llamó a pescadores, recorrió Galilea enseñando, anunciando el reino y sanando, y que lo siguieron multitudes; Hechos resume que Dios lo ungió con el Espíritu Santo y anduvo haciendo el bien.
@@ -1746,9 +1746,9 @@ Respuesta: Una nueva tarea de acercar personas a Dios
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19564) · [Clase siguiente →](#cl-19566)
+[← Clase anterior](#cl-19948) · [Clase siguiente →](#cl-19950)
 
-### Clase 8 de 11: La última semana en Jerusalén {#cl-19566}
+### Clase 8 de 11: La última semana en Jerusalén {#cl-19950}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La última semana en Jerusalén» (unidad 3, objetivo 7): Mateo narra la entrada sobre un asno, el templo, el plan de las autoridades, la unción en Betania, la Pascua, Getsemaní, el arresto y los juicios; relaciona varios hechos con anuncios de los profetas.
@@ -2083,9 +2083,9 @@ Respuesta: El anuncio de Zacarías 9:9
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19565) · [Clase siguiente →](#cl-19567)
+[← Clase anterior](#cl-19949) · [Clase siguiente →](#cl-19951)
 
-### Clase 9 de 11: Cristo sufre y muere por nosotros {#cl-19567}
+### Clase 9 de 11: Cristo sufre y muere por nosotros {#cl-19951}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cristo sufre y muere por nosotros» (unidad 3, objetivo 1, 7): Mateo narra la crucifixión; los cristianos leen el canto del siervo de Isaías como anuncio de esa entrega por otros y Pablo escribe que Jesús se humilló hasta la muerte y fue exaltado para que toda rodilla se doble.
@@ -2336,9 +2336,9 @@ Respuesta: Dios lo exalta y le da un lugar supremo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19566) · [Clase siguiente →](#cl-19568)
+[← Clase anterior](#cl-19950) · [Clase siguiente →](#cl-19952)
 
-### Clase 10 de 11: Cristo vive: la resurrección y su ministerio actual {#cl-19568}
+### Clase 10 de 11: Cristo vive: la resurrección y su ministerio actual {#cl-19952}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cristo vive: la resurrección y su ministerio actual» (unidad 3, objetivo 8): Mateo narra que Jesús resucitado salió al encuentro de las mujeres; Hechos que se mostró cuarenta días y subió al cielo; la tradición enseña que hoy intercede, acompaña y envía a sus seguidores.
@@ -2581,9 +2581,9 @@ Respuesta: Jerusalén, Judea, Samaria y lo último de la tierra
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19567) · [Clase siguiente →](#cl-19569)
+[← Clase anterior](#cl-19951) · [Clase siguiente →](#cl-19953)
 
-### Clase 11 de 11: La segunda venida de Cristo {#cl-19569}
+### Clase 11 de 11: La segunda venida de Cristo {#cl-19953}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La segunda venida de Cristo» (unidad 3, objetivo 9): Juan cuenta que Jesús prometió preparar lugar y volver; Pablo escribe que el Señor descenderá y reunirá a los suyos, palabras para animarse; Mateo advierte que nadie conoce el día ni la hora.
@@ -2810,7 +2810,7 @@ Respuesta: Mateo 24:36
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19568) · [Primera clase del OA siguiente →](rel-eva-8b-oar-04.md#cl-19570)
+[← Clase anterior](#cl-19952) · [Primera clase del OA siguiente →](rel-eva-8b-oar-04.md#cl-19954)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

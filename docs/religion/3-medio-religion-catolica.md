@@ -4,7 +4,7 @@
 
 **Religión Católica · recorrido:** [← 2.º medio](2-medio-religion-catolica.md) · [Todos los niveles de Religión Católica](credo-catolica.md) · [4.º medio →](4-medio-religion-catolica.md)
 
-**[▶ Empezar por la clase 1](../../curriculum/religion-3-medio/religion-catolica/rel-cat-3m-oar-05.md#cl-19790)**
+**[▶ Empezar por la clase 1](../../curriculum/religion-3-medio/religion-catolica/rel-cat-3m-oar-05.md#cl-20174)**
 
 > **Importante.** La asignatura de Religión es **optativa** (Decreto 924 de 1983 del Ministerio de Educación). Este material **no está aprobado ni revisado por la autoridad religiosa ni por una persona**: antes de usarlo en el aula requiere la revisión de la autoridad religiosa que corresponda y de la persona docente autorizada.
 

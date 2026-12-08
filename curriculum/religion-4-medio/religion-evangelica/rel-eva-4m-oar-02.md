@@ -51,9 +51,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19932) · [Clase 2](#cl-19933) · [Clase 3](#cl-19934) · [Clase 4](#cl-19935) · [Clase 5](#cl-19936) · [Clase 6](#cl-19937)
+**Clases de este OA:** [Clase 1](#cl-20316) · [Clase 2](#cl-20317) · [Clase 3](#cl-20318) · [Clase 4](#cl-20319) · [Clase 5](#cl-20320) · [Clase 6](#cl-20321)
 
-### Clase 1 de 6: Dios soberano e infinito {#cl-19932}
+### Clase 1 de 6: Dios soberano e infinito {#cl-20316}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Dios soberano e infinito» (unidad 2, objetivo 1): según el programa evangélico, la soberanía de Dios significa que, en esta tradición, nada existe sin su voluntad y nada se le oculta; los textos hablan de que anuncia el fin desde el principio, de que lo conoce todo de cada persona y de que por Él se hizo todo; el programa lo presenta como fuente de confianza, sin implicar que todo lo que ocurre sea bueno.
@@ -287,9 +287,9 @@ Respuesta: Que no son lo mismo: soberano es autoridad suprema e infinito es no t
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-4m-oar-01.md#cl-19931) · [Clase siguiente →](#cl-19933)
+[← Última clase del OA anterior](rel-eva-4m-oar-01.md#cl-20315) · [Clase siguiente →](#cl-20317)
 
-### Clase 2 de 6: Dios creador de todo y el ser humano {#cl-19933}
+### Clase 2 de 6: Dios creador de todo y el ser humano {#cl-20317}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Dios creador de todo y el ser humano» (unidad 2, objetivo 2): según el programa evangélico, si Dios es creador de todo, entonces el ser humano proviene de Él, es único y no es un accidente; la tradición lee Génesis 1:26-27 como el relato en que Dios crea al ser humano como varón y mujer; la clase aclara que es una enseñanza de fe y que la ciencia y la tradición responden preguntas de distinto tipo.
@@ -500,9 +500,9 @@ Respuesta: Porque su objetivo es distinguir los planos y no afirmar datos cient�
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19932) · [Clase siguiente →](#cl-19934)
+[← Clase anterior](#cl-20316) · [Clase siguiente →](#cl-20318)
 
-### Clase 3 de 6: La dignidad del ser humano como imagen de Dios {#cl-19934}
+### Clase 3 de 6: La dignidad del ser humano como imagen de Dios {#cl-20318}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La dignidad del ser humano como imagen de Dios» (unidad 2, objetivo 3): el programa evangélico enseña que el ser humano tiene una dignidad especial porque, según Génesis, fue creado a imagen de Dios; los textos relacionan esa idea con el respeto a la vida y a las personas; la clase distingue esa dignidad de cualquier ranking entre personas y la presenta como igual para todos, sin comparar a nadie.
@@ -734,9 +734,9 @@ Respuesta: Que hay otras formas de fundamentar la dignidad, como los derechos hu
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19933) · [Clase siguiente →](#cl-19935)
+[← Clase anterior](#cl-20317) · [Clase siguiente →](#cl-20319)
 
-### Clase 4 de 6: La naturaleza del ser humano y la caída {#cl-19935}
+### Clase 4 de 6: La naturaleza del ser humano y la caída {#cl-20319}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La naturaleza del ser humano y la caída» (unidad 2, objetivo 4): según el programa evangélico, Génesis 3 cuenta que el primer hombre y la primera mujer desobedecieron y que eso afectó su relación con Dios y con la creación; la tradición enseña que esa condición alcanza a todos (pecado) y que la creación quedó afectada; la clase presenta esto como enseñanza, evita culpar a nadie y distingue el pecado del valor de la persona.
@@ -1003,9 +1003,9 @@ Respuesta: No: la falla se puede corregir y la dignidad se mantiene
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19934) · [Clase siguiente →](#cl-19936)
+[← Clase anterior](#cl-20318) · [Clase siguiente →](#cl-20320)
 
-### Clase 5 de 6: El ser humano pecador y el planteamiento humanista {#cl-19936}
+### Clase 5 de 6: El ser humano pecador y el planteamiento humanista {#cl-20320}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «El ser humano pecador y el planteamiento humanista» (unidad 2, objetivo 5): el programa evangélico contrasta dos ideas: la bíblica, según la cual el ser humano es capaz de hacer el bien pero está afectado por el pecado y necesita perdón, y la del humanismo, tal como la presenta el programa, según la cual la persona es esencialmente buena y puede mejorar por sí misma; la clase aclara que el humanismo tiene muchas variantes, incluidas versiones cristianas, y que ambas posturas valoran a las personas.
@@ -1227,9 +1227,9 @@ Respuesta: La condición de desobedecer a Dios, según la tradición, que no eli
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19935) · [Clase siguiente →](#cl-19937)
+[← Clase anterior](#cl-20319) · [Clase siguiente →](#cl-20321)
 
-### Clase 6 de 6: Origen del mal, juicio y justicia de Dios {#cl-19937}
+### Clase 6 de 6: Origen del mal, juicio y justicia de Dios {#cl-20321}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Origen del mal, juicio y justicia de Dios» (unidad 2, objetivo 6): según el programa evangélico, el mal es un misterio que la tradición explica con la caída y con la acción de seres espirituales opuestos a Dios, y la justicia de Dios con un juicio final; el programa sostiene que el ateísmo no explica por qué el mal es reconocido como mal; la clase presenta ese argumento junto con las respuestas de las filosofías no religiosas y trata el tema con tacto con quienes sufren.
@@ -1499,7 +1499,7 @@ Respuesta: Porque una explicación general no consuela por sí sola y quien sufr
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19936) · [Primera clase del OA siguiente →](rel-eva-4m-oar-03.md#cl-19938)
+[← Clase anterior](#cl-20320) · [Primera clase del OA siguiente →](rel-eva-4m-oar-03.md#cl-20322)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

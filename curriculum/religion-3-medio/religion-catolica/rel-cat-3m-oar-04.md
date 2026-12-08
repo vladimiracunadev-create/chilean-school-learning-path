@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19802) · [Clase 2](#cl-19803) · [Clase 3](#cl-19804) · [Clase 4](#cl-19805) · [Clase 5](#cl-19806) · [Clase 6](#cl-19807)
+**Clases de este OA:** [Clase 1](#cl-20186) · [Clase 2](#cl-20187) · [Clase 3](#cl-20188) · [Clase 4](#cl-20189) · [Clase 5](#cl-20190) · [Clase 6](#cl-20191)
 
-### Clase 1 de 6: Lo que se aprende en la vida familiar {#cl-19802}
+### Clase 1 de 6: Lo que se aprende en la vida familiar {#cl-20186}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vida familiar, comunión trinitaria y amistad que humaniza» mediante la etapa de experiencia y preguntas de partida: en la convivencia con quienes cuidan se aprenden confianza, respeto y responsabilidad; el Concilio Vaticano II, en Gaudium et spes, presenta la familia como una escuela donde las personas crecen en humanidad.
@@ -251,9 +251,9 @@ Respuesta: No se sostiene: los relatos muestran aprendizajes en hogares distinto
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-3m-oar-03.md#cl-19801) · [Clase siguiente →](#cl-19803)
+[← Última clase del OA anterior](rel-cat-3m-oar-03.md#cl-20185) · [Clase siguiente →](#cl-20187)
 
-### Clase 2 de 6: La Trinidad como comunión de personas {#cl-19803}
+### Clase 2 de 6: La Trinidad como comunión de personas {#cl-20187}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vida familiar, comunión trinitaria y amistad que humaniza» mediante la etapa de lo que dice la fuente: la tradición católica enseña que hay un solo Dios en tres personas distintas, Padre, Hijo y Espíritu Santo, unidas en comunión de amor, y que la familia está llamada a reflejar esa comunión.
@@ -472,9 +472,9 @@ Respuesta: La imagen del coro ilumina la colaboración, pero no explica por comp
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19802) · [Clase siguiente →](#cl-19804)
+[← Clase anterior](#cl-20186) · [Clase siguiente →](#cl-20188)
 
-### Clase 3 de 6: Comunión, amor, amistad y humanización {#cl-19804}
+### Clase 3 de 6: Comunión, amor, amistad y humanización {#cl-20188}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vida familiar, comunión trinitaria y amistad que humaniza» mediante la etapa de comprensión y vocabulario: el evangelio de Juan cuenta que Jesús pidió a sus discípulos amarse como él los amó y los llamó amigos porque les dio a conocer lo que había oído de su Padre.
@@ -689,9 +689,9 @@ Respuesta: No humaniza en este punto: las palabras amables no compensan pedir un
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19803) · [Clase siguiente →](#cl-19805)
+[← Clase anterior](#cl-20187) · [Clase siguiente →](#cl-20189)
 
-### Clase 4 de 6: Jesús y sus apóstoles: aprender a convivir {#cl-19805}
+### Clase 4 de 6: Jesús y sus apóstoles: aprender a convivir {#cl-20189}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vida familiar, comunión trinitaria y amistad que humaniza» mediante la etapa de ejemplo aplicado a la vida: los evangelios cuentan que Jesús invitó a sus apóstoles a descansar después de la misión, corrigió su disputa por quién era el más importante y les lavó los pies como ejemplo de servicio.
@@ -921,9 +921,9 @@ Respuesta: La lectura de Simón invierte el sentido: el servicio mutuo le pide a
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19804) · [Clase siguiente →](#cl-19806)
+[← Clase anterior](#cl-20188) · [Clase siguiente →](#cl-20190)
 
-### Clase 5 de 6: Diálogo sobre familia y sociedad {#cl-19806}
+### Clase 5 de 6: Diálogo sobre familia y sociedad {#cl-20190}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vida familiar, comunión trinitaria y amistad que humaniza» mediante la etapa de diálogo y reflexión: la exhortación Familiaris consortio de Juan Pablo II presenta la familia como célula primera de la sociedad y experiencia de comunión y participación; la Declaración Universal de Derechos Humanos pide que la sociedad y el Estado la protejan.
@@ -1127,9 +1127,9 @@ Respuesta: Primero devuelve la idea con fidelidad y después formula una objeci�
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19805) · [Clase siguiente →](#cl-19807)
+[← Clase anterior](#cl-20189) · [Clase siguiente →](#cl-20191)
 
-### Clase 6 de 6: Cierre: modelos de comunión que humanizan {#cl-19807}
+### Clase 6 de 6: Cierre: modelos de comunión que humanizan {#cl-20191}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vida familiar, comunión trinitaria y amistad que humaniza» mediante la etapa de cierre y autoevaluación: repasar la comunión trinitaria, el trato de Jesús con sus apóstoles y el aporte social de la familia, y usarlos como criterios para proponer mejoras a una convivencia.
@@ -1344,7 +1344,7 @@ Respuesta: La norma falla en dos criterios; escuchar y decidir en conjunto los c
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19806) · [Primera clase del OA siguiente →](rel-cat-3m-oar-06.md#cl-19814)
+[← Clase anterior](#cl-20190) · [Primera clase del OA siguiente →](rel-cat-3m-oar-06.md#cl-20198)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

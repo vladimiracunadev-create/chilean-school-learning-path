@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18527) · [Clase 2](#cl-18528) · [Clase 3](#cl-18529) · [Clase 4](#cl-18530) · [Clase 5](#cl-18531) · [Clase 6](#cl-18532)
+**Clases de este OA:** [Clase 1](#cl-18575) · [Clase 2](#cl-18576) · [Clase 3](#cl-18577) · [Clase 4](#cl-18578) · [Clase 5](#cl-18579) · [Clase 6](#cl-18580)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Seleccionar y ajustan modelos asociados a la función cuadrática {#cl-18527}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Seleccionar y ajustan modelos asociados a la función cuadrática {#cl-18575}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar y ajustan modelos asociados a la función cuadrática» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Seleccionar y ajustan modelos asociados a la función cuadrática.
@@ -248,9 +248,9 @@ Respuesta: La tabla 2
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nm1-oad-04.md#cl-18526) · [Clase siguiente →](#cl-18528)
+[← Última clase del OA anterior](epja-mate-nm1-oad-04.md#cl-18574) · [Clase siguiente →](#cl-18576)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Seleccionar y ajustan modelos asociados a la función cuadrática {#cl-18528}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Seleccionar y ajustan modelos asociados a la función cuadrática {#cl-18576}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar y ajustan modelos asociados a la función cuadrática» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Seleccionar y ajustan modelos asociados a la función cuadrática.
@@ -454,9 +454,9 @@ Respuesta: f(−5) = 25
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18527) · [Clase siguiente →](#cl-18529)
+[← Clase anterior](#cl-18575) · [Clase siguiente →](#cl-18577)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Seleccionar y ajustan modelos asociados a la función cuadrática {#cl-18529}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Seleccionar y ajustan modelos asociados a la función cuadrática {#cl-18577}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar y ajustan modelos asociados a la función cuadrática» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Seleccionar y ajustan modelos asociados a la función cuadrática.
@@ -660,9 +660,9 @@ Respuesta: Abre hacia abajo y g(3) = −18
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18528) · [Clase siguiente →](#cl-18530)
+[← Clase anterior](#cl-18576) · [Clase siguiente →](#cl-18578)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Seleccionar y ajustan modelos asociados a la función cuadrática {#cl-18530}
+### Clase 4 de 6: Practicar juntos con apoyo: Seleccionar y ajustan modelos asociados a la función cuadrática {#cl-18578}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar y ajustan modelos asociados a la función cuadrática» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Seleccionar y ajustan modelos asociados a la función cuadrática.
@@ -866,9 +866,9 @@ Respuesta: f(x) = 5x²
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18529) · [Clase siguiente →](#cl-18531)
+[← Clase anterior](#cl-18577) · [Clase siguiente →](#cl-18579)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Seleccionar y ajustan modelos asociados a la función cuadrática {#cl-18531}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Seleccionar y ajustan modelos asociados a la función cuadrática {#cl-18579}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar y ajustan modelos asociados a la función cuadrática» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Seleccionar y ajustan modelos asociados a la función cuadrática.
@@ -1072,9 +1072,9 @@ Respuesta: 80 m
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18530) · [Clase siguiente →](#cl-18532)
+[← Clase anterior](#cl-18578) · [Clase siguiente →](#cl-18580)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Seleccionar y ajustan modelos asociados a la función cuadrática {#cl-18532}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Seleccionar y ajustan modelos asociados a la función cuadrática {#cl-18580}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «seleccionar y ajustan modelos asociados a la función cuadrática» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Seleccionar y ajustan modelos asociados a la función cuadrática.
@@ -1278,7 +1278,7 @@ Respuesta: El modelo A
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18531) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-06.md#cl-18533)
+[← Clase anterior](#cl-18579) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-06.md#cl-18581)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

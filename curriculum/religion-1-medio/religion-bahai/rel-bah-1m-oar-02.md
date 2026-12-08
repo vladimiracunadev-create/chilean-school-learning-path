@@ -47,9 +47,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19591) · [Clase 2](#cl-19592) · [Clase 3](#cl-19593) · [Clase 4](#cl-19594) · [Clase 5](#cl-19595)
+**Clases de este OA:** [Clase 1](#cl-19975) · [Clase 2](#cl-19976) · [Clase 3](#cl-19977) · [Clase 4](#cl-19978) · [Clase 5](#cl-19979)
 
-### Clase 1 de 5: El propósito de las religiones {#cl-19591}
+### Clase 1 de 5: El propósito de las religiones {#cl-19975}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El propósito de las religiones» (unidad 2, objetivo 1): según la fe bahá'í, las religiones existen para unir a las personas, educar el carácter y promover la paz; son un solo proceso de enseñanza de Dios a la humanidad.
@@ -253,9 +253,9 @@ Respuesta: La comparación presenta un solo proceso con distintas etapas y no ju
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-bah-1m-oar-01.md#cl-19590) · [Clase siguiente →](#cl-19592)
+[← Última clase del OA anterior](rel-bah-1m-oar-01.md#cl-19974) · [Clase siguiente →](#cl-19976)
 
-### Clase 2 de 5: Los Mensajeros y las civilizaciones {#cl-19592}
+### Clase 2 de 5: Los Mensajeros y las civilizaciones {#cl-19976}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Los Mensajeros y las civilizaciones» (unidad 2, objetivo 1): según esta fe, cada Mensajero de Dios impulsó el desarrollo de una civilización con valores, leyes y educación; el programa pide reconocer esa influencia.
@@ -458,9 +458,9 @@ Respuesta: La historia reconoce influencias sin afirmar una causa única.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19591) · [Clase siguiente →](#cl-19593)
+[← Clase anterior](#cl-19975) · [Clase siguiente →](#cl-19977)
 
-### Clase 3 de 5: El Convenio eterno de Dios {#cl-19593}
+### Clase 3 de 5: El Convenio eterno de Dios {#cl-19977}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «El Convenio eterno de Dios» (unidad 2, objetivo 2): la fe bahá'í enseña que Dios hace un Convenio con la humanidad por medio de cada Mensajero y que la promesa de enviar guía se renueva.
@@ -663,9 +663,9 @@ Respuesta: El convenio de la feria es un acuerdo comercial; el Convenio de la cl
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19592) · [Clase siguiente →](#cl-19594)
+[← Clase anterior](#cl-19976) · [Clase siguiente →](#cl-19978)
 
-### Clase 4 de 5: Los Mensajeros de Dios {#cl-19594}
+### Clase 4 de 5: Los Mensajeros de Dios {#cl-19978}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Los Mensajeros de Dios» (unidad 2, objetivo 2): la fe bahá'í reconoce, entre otros, a Abraham, Moisés, Zoroastro, Buda, Krishna, Jesús, Mahoma, el Báb y Bahá'u'lláh como Mensajeros o Manifestaciones.
@@ -869,9 +869,9 @@ Respuesta: La lista es de la fe bahá'í y otras tradiciones no la comparten; la
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19593) · [Clase siguiente →](#cl-19595)
+[← Clase anterior](#cl-19977) · [Clase siguiente →](#cl-19979)
 
-### Clase 5 de 5: Enseñanzas eternas y enseñanzas sociales {#cl-19595}
+### Clase 5 de 5: Enseñanzas eternas y enseñanzas sociales {#cl-19979}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa bahá'í, trabajar el tema «Enseñanzas eternas y enseñanzas sociales» (unidad 2, objetivo 3): según la fe bahá'í, las verdades espirituales (amar a Dios, la honradez, la compasión) son eternas, mientras que las normas sociales cambian con la época.
@@ -1074,7 +1074,7 @@ Respuesta: La norma de las carretas cambia con la época y la honradez permanece
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19594) · [Primera clase del OA siguiente →](rel-bah-1m-oar-03.md#cl-19596)
+[← Clase anterior](#cl-19978) · [Primera clase del OA siguiente →](rel-bah-1m-oar-03.md#cl-19980)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

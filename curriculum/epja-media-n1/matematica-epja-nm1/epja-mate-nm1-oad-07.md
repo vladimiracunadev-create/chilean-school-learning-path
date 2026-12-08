@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18539) · [Clase 2](#cl-18540) · [Clase 3](#cl-18541) · [Clase 4](#cl-18542) · [Clase 5](#cl-18543) · [Clase 6](#cl-18544)
+**Clases de este OA:** [Clase 1](#cl-18587) · [Clase 2](#cl-18588) · [Clase 3](#cl-18589) · [Clase 4](#cl-18590) · [Clase 5](#cl-18591) · [Clase 6](#cl-18592)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Representar y evaluar modelos comparándolos entre sí para resolver problemas {#cl-18539}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Representar y evaluar modelos comparándolos entre sí para resolver problemas {#cl-18587}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar y evaluar modelos comparándolos entre sí para resolver problemas» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Representar y evaluar modelos comparándolos entre sí para resolver problemas.
@@ -248,9 +248,9 @@ Respuesta: x² + 8x + 16
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nm1-oad-06.md#cl-18538) · [Clase siguiente →](#cl-18540)
+[← Última clase del OA anterior](epja-mate-nm1-oad-06.md#cl-18586) · [Clase siguiente →](#cl-18588)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Representar y evaluar modelos comparándolos entre sí para resolver problemas {#cl-18540}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Representar y evaluar modelos comparándolos entre sí para resolver problemas {#cl-18588}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar y evaluar modelos comparándolos entre sí para resolver problemas» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Representar y evaluar modelos comparándolos entre sí para resolver problemas.
@@ -454,9 +454,9 @@ Respuesta: x² − 25
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18539) · [Clase siguiente →](#cl-18541)
+[← Clase anterior](#cl-18587) · [Clase siguiente →](#cl-18589)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Representar y evaluar modelos comparándolos entre sí para resolver problemas {#cl-18541}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Representar y evaluar modelos comparándolos entre sí para resolver problemas {#cl-18589}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar y evaluar modelos comparándolos entre sí para resolver problemas» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Representar y evaluar modelos comparándolos entre sí para resolver problemas.
@@ -660,9 +660,9 @@ Respuesta: Sí: (x + 5)²
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18540) · [Clase siguiente →](#cl-18542)
+[← Clase anterior](#cl-18588) · [Clase siguiente →](#cl-18590)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Representar y evaluar modelos comparándolos entre sí para resolver problemas {#cl-18542}
+### Clase 4 de 6: Practicar juntos con apoyo: Representar y evaluar modelos comparándolos entre sí para resolver problemas {#cl-18590}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar y evaluar modelos comparándolos entre sí para resolver problemas» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Representar y evaluar modelos comparándolos entre sí para resolver problemas.
@@ -866,9 +866,9 @@ Respuesta: (x + 4)(x + 5)
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18541) · [Clase siguiente →](#cl-18543)
+[← Clase anterior](#cl-18589) · [Clase siguiente →](#cl-18591)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Representar y evaluar modelos comparándolos entre sí para resolver problemas {#cl-18543}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Representar y evaluar modelos comparándolos entre sí para resolver problemas {#cl-18591}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar y evaluar modelos comparándolos entre sí para resolver problemas» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Representar y evaluar modelos comparándolos entre sí para resolver problemas.
@@ -1072,9 +1072,9 @@ Respuesta: x = 10
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18542) · [Clase siguiente →](#cl-18544)
+[← Clase anterior](#cl-18590) · [Clase siguiente →](#cl-18592)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Representar y evaluar modelos comparándolos entre sí para resolver problemas {#cl-18544}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Representar y evaluar modelos comparándolos entre sí para resolver problemas {#cl-18592}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «representar y evaluar modelos comparándolos entre sí para resolver problemas» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Representar y evaluar modelos comparándolos entre sí para resolver problemas.
@@ -1278,7 +1278,7 @@ Respuesta: R2 es correcta
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18543) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-08.md#cl-18545)
+[← Clase anterior](#cl-18591) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-08.md#cl-18593)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

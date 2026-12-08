@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20500) · [Clase 2](#cl-20501) · [Clase 3](#cl-20502) · [Clase 4](#cl-20503) · [Clase 5](#cl-20504) · [Clase 6](#cl-20505) · [Clase 7](#cl-20506) · [Clase 8](#cl-20507)
+**Clases de este OA:** [Clase 1](#cl-20884) · [Clase 2](#cl-20885) · [Clase 3](#cl-20886) · [Clase 4](#cl-20887) · [Clase 5](#cl-20888) · [Clase 6](#cl-20889) · [Clase 7](#cl-20890) · [Clase 8](#cl-20891)
 
-### Clase 1 de 8: Escucho el retrato de una cantante inventada {#cl-20500}
+### Clase 1 de 8: Escucho el retrato de una cantante inventada {#cl-20884}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer nombre, oficio y dos rasgos de la persona descrita. Pertenece al módulo «Presentar y caracterizar a alguien que admiro» de la unidad «Moi et les autres», donde se aprende a presentar, describir y caracterizar a una persona o un personaje, con sus gustos y lo que hace.
@@ -295,9 +295,9 @@ Respuesta: Solo se dice que parece cansado.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[Clase siguiente →](#cl-20501)
+[Clase siguiente →](#cl-20885)
 
-### Clase 2 de 8: Leo la ficha de un artista en una revista escolar {#cl-20501}
+### Clase 2 de 8: Leo la ficha de un artista en una revista escolar {#cl-20885}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar el tema general y completar datos del perfil. Pertenece al módulo «Presentar y caracterizar a alguien que admiro» de la unidad «Moi et les autres», donde se aprende a presentar, describir y caracterizar a una persona o un personaje, con sus gustos y lo que hace.
@@ -542,9 +542,9 @@ Respuesta: Los ensayos cancelados.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20500) · [Clase siguiente →](#cl-20502)
+[← Clase anterior](#cl-20884) · [Clase siguiente →](#cl-20886)
 
-### Clase 3 de 8: Escribo frases para comparar a dos artistas {#cl-20502}
+### Clase 3 de 8: Escribo frases para comparar a dos artistas {#cl-20886}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: usar plus, moins y aussi con adjetivos concordados. Pertenece al módulo «Presentar y caracterizar a alguien que admiro» de la unidad «Moi et les autres», donde se aprende a presentar, describir y caracterizar a una persona o un personaje, con sus gustos y lo que hace.
@@ -781,9 +781,9 @@ Respuesta: Nina est moins drôle qu’Hugo.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20501) · [Clase siguiente →](#cl-20503)
+[← Clase anterior](#cl-20885) · [Clase siguiente →](#cl-20887)
 
-### Clase 4 de 8: Presento a un personaje que admiro {#cl-20503}
+### Clase 4 de 8: Presento a un personaje que admiro {#cl-20887}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: presentar y caracterizar a un personaje ficticio o público en voz alta. Pertenece al módulo «Presentar y caracterizar a alguien que admiro» de la unidad «Moi et les autres», donde se aprende a presentar, describir y caracterizar a una persona o un personaje, con sus gustos y lo que hace.
@@ -1023,9 +1023,9 @@ Respuesta: Parce qu’il est généreux.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20502) · [Clase siguiente →](#cl-20504)
+[← Clase anterior](#cl-20886) · [Clase siguiente →](#cl-20888)
 
-### Clase 5 de 8: Escucho quién es el más y quién el menos {#cl-20504}
+### Clase 5 de 8: Escucho quién es el más y quién el menos {#cl-20888}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: distinguir comparaciones y superlativos en una conversación. Pertenece al módulo «Presentar y caracterizar a alguien que admiro» de la unidad «Moi et les autres», donde se aprende a presentar, describir y caracterizar a una persona o un personaje, con sus gustos y lo que hace.
@@ -1266,9 +1266,9 @@ Respuesta: Max.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20503) · [Clase siguiente →](#cl-20505)
+[← Clase anterior](#cl-20887) · [Clase siguiente →](#cl-20889)
 
-### Clase 6 de 8: Leo una entrevista a un deportista imaginario {#cl-20505}
+### Clase 6 de 8: Leo una entrevista a un deportista imaginario {#cl-20889}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer con objetivo y separar gustos de actividades. Pertenece al módulo «Presentar y caracterizar a alguien que admiro» de la unidad «Moi et les autres», donde se aprende a presentar, describir y caracterizar a una persona o un personaje, con sus gustos y lo que hace.
@@ -1513,9 +1513,9 @@ Respuesta: No: informa un rechazo, va en gustos.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20504) · [Clase siguiente →](#cl-20506)
+[← Clase anterior](#cl-20888) · [Clase siguiente →](#cl-20890)
 
-### Clase 7 de 8: Escribo un retrato de ocho líneas {#cl-20506}
+### Clase 7 de 8: Escribo un retrato de ocho líneas {#cl-20890}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar una descripción ordenada: quién es, cómo es y qué hace. Pertenece al módulo «Presentar y caracterizar a alguien que admiro» de la unidad «Moi et les autres», donde se aprende a presentar, describir y caracterizar a una persona o un personaje, con sus gustos y lo que hace.
@@ -1752,9 +1752,9 @@ Respuesta: En el bloque «qué hace».
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20505) · [Clase siguiente →](#cl-20507)
+[← Clase anterior](#cl-20889) · [Clase siguiente →](#cl-20891)
 
-### Clase 8 de 8: Adivinamos el personaje por sus rasgos {#cl-20507}
+### Clase 8 de 8: Adivinamos el personaje por sus rasgos {#cl-20891}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y responder para descubrir de quién se habla. Pertenece al módulo «Presentar y caracterizar a alguien que admiro» de la unidad «Moi et les autres», donde se aprende a presentar, describir y caracterizar a una persona o un personaje, con sus gustos y lo que hace.
@@ -1997,7 +1997,7 @@ Respuesta: Non, elle ne porte pas de chapeau.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20506) · [Primera clase del OA siguiente →](idi-fra-8b-oam-02.md#cl-20508)
+[← Clase anterior](#cl-20890) · [Primera clase del OA siguiente →](idi-fra-8b-oam-02.md#cl-20892)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

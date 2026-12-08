@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20444) · [Clase 2](#cl-20445) · [Clase 3](#cl-20446) · [Clase 4](#cl-20447) · [Clase 5](#cl-20448) · [Clase 6](#cl-20449) · [Clase 7](#cl-20450) · [Clase 8](#cl-20451)
+**Clases de este OA:** [Clase 1](#cl-20828) · [Clase 2](#cl-20829) · [Clase 3](#cl-20830) · [Clase 4](#cl-20831) · [Clase 5](#cl-20832) · [Clase 6](#cl-20833) · [Clase 7](#cl-20834) · [Clase 8](#cl-20835)
 
-### Clase 1 de 8: Anuncios en la estación {#cl-20444}
+### Clase 1 de 8: Anuncios en la estación {#cl-20828}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: entender destino, andén y hora en anuncios breves. Pertenece al módulo «Moverse en situaciones cotidianas» de la unidad «En ville et en route», donde se aprende a dar y recibir información sobre situaciones cotidianas y situarse en el espacio con transportes y distancias.
@@ -291,9 +291,9 @@ Respuesta: A las ocho y cinco.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-7b-oam-08.md#cl-20443) · [Clase siguiente →](#cl-20445)
+[← Última clase del OA anterior](idi-fra-7b-oam-08.md#cl-20827) · [Clase siguiente →](#cl-20829)
 
-### Clase 2 de 8: Un tablero de salidas {#cl-20445}
+### Clase 2 de 8: Un tablero de salidas {#cl-20829}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: leer una tabla de salidas y elegir el tren correcto. Pertenece al módulo «Moverse en situaciones cotidianas» de la unidad «En ville et en route», donde se aprende a dar y recibir información sobre situaciones cotidianas y situarse en el espacio con transportes y distancias.
@@ -530,9 +530,9 @@ Respuesta: A las 14 h 20.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20444) · [Clase siguiente →](#cl-20446)
+[← Clase anterior](#cl-20828) · [Clase siguiente →](#cl-20830)
 
-### Clase 3 de 8: Cómo vienes a la escuela {#cl-20446}
+### Clase 3 de 8: Cómo vienes a la escuela {#cl-20830}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: preguntar y decir el medio de transporte y el tiempo. Pertenece al módulo «Moverse en situaciones cotidianas» de la unidad «En ville et en route», donde se aprende a dar y recibir información sobre situaciones cotidianas y situarse en el espacio con transportes y distancias.
@@ -771,9 +771,9 @@ Respuesta: Quinze minutes.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20445) · [Clase siguiente →](#cl-20447)
+[← Clase anterior](#cl-20829) · [Clase siguiente →](#cl-20831)
 
-### Clase 4 de 8: A pie o en bus {#cl-20447}
+### Clase 4 de 8: A pie o en bus {#cl-20831}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir frases con on, à pied y en + vehículo. Pertenece al módulo «Moverse en situaciones cotidianas» de la unidad «En ville et en route», donde se aprende a dar y recibir información sobre situaciones cotidianas y situarse en el espacio con transportes y distancias.
@@ -1016,9 +1016,9 @@ Respuesta: On n’y va pas à pied, c’est trop loin.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20446) · [Clase siguiente →](#cl-20448)
+[← Clase anterior](#cl-20830) · [Clase siguiente →](#cl-20832)
 
-### Clase 5 de 8: Planes del sábado {#cl-20448}
+### Clase 5 de 8: Planes del sábado {#cl-20832}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: reconocer planes futuros con aller + infinitivo. Pertenece al módulo «Moverse en situaciones cotidianas» de la unidad «En ville et en route», donde se aprende a dar y recibir información sobre situaciones cotidianas y situarse en el espacio con transportes y distancias.
@@ -1257,9 +1257,9 @@ Respuesta: Elle ne va pas marcher.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20447) · [Clase siguiente →](#cl-20449)
+[← Clase anterior](#cl-20831) · [Clase siguiente →](#cl-20833)
 
-### Clase 6 de 8: Aconsejo un trayecto {#cl-20449}
+### Clase 6 de 8: Aconsejo un trayecto {#cl-20833}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: leer tarifas y horarios inventados y escribir un mensaje que recomiende cómo viajar. Pertenece al módulo «Moverse en situaciones cotidianas» de la unidad «En ville et en route», donde se aprende a dar y recibir información sobre situaciones cotidianas y situarse en el espacio con transportes y distancias.
@@ -1498,9 +1498,9 @@ Respuesta: El bus.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20448) · [Clase siguiente →](#cl-20450)
+[← Clase anterior](#cl-20832) · [Clase siguiente →](#cl-20834)
 
-### Clase 7 de 8: Organizamos una salida {#cl-20450}
+### Clase 7 de 8: Organizamos una salida {#cl-20834}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: acordar en pareja adónde ir, cómo y a qué hora. Pertenece al módulo «Moverse en situaciones cotidianas» de la unidad «En ville et en route», donde se aprende a dar y recibir información sobre situaciones cotidianas y situarse en el espacio con transportes y distancias.
@@ -1743,9 +1743,9 @@ Respuesta: Rendez-vous à dix heures devant le musée.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20449) · [Clase siguiente →](#cl-20451)
+[← Clase anterior](#cl-20833) · [Clase siguiente →](#cl-20835)
 
-### Clase 8 de 8: Invitación con trayecto {#cl-20451}
+### Clase 8 de 8: Invitación con trayecto {#cl-20835}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: escribir una invitación que explique cómo llegar. Pertenece al módulo «Moverse en situaciones cotidianas» de la unidad «En ville et en route», donde se aprende a dar y recibir información sobre situaciones cotidianas y situarse en el espacio con transportes y distancias.
@@ -1986,7 +1986,7 @@ Respuesta: Prends le train et descends à Valmont.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20450) · [Primera clase del OA siguiente →](idi-fra-7b-oam-10.md#cl-20452)
+[← Clase anterior](#cl-20834) · [Primera clase del OA siguiente →](idi-fra-7b-oam-10.md#cl-20836)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

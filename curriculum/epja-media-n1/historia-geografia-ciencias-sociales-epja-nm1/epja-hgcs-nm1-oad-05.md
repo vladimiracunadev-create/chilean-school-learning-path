@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18335) · [Clase 2](#cl-18336) · [Clase 3](#cl-18337) · [Clase 4](#cl-18338) · [Clase 5](#cl-18339) · [Clase 6](#cl-18340)
+**Clases de este OA:** [Clase 1](#cl-18383) · [Clase 2](#cl-18384) · [Clase 3](#cl-18385) · [Clase 4](#cl-18386) · [Clase 5](#cl-18387) · [Clase 6](#cl-18388)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX {#cl-18335}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX {#cl-18383}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar distintas fuentes sobre las revoluciones del siglo xviii e inicios del siglo xix» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX.
@@ -248,9 +248,9 @@ Respuesta: Fuente oral
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-hgcs-nm1-oad-04.md#cl-18334) · [Clase siguiente →](#cl-18336)
+[← Última clase del OA anterior](epja-hgcs-nm1-oad-04.md#cl-18382) · [Clase siguiente →](#cl-18384)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX {#cl-18336}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX {#cl-18384}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar distintas fuentes sobre las revoluciones del siglo xviii e inicios del siglo xix» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX.
@@ -455,9 +455,9 @@ Respuesta: 8 años
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18335) · [Clase siguiente →](#cl-18337)
+[← Clase anterior](#cl-18383) · [Clase siguiente →](#cl-18385)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX {#cl-18337}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX {#cl-18385}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar distintas fuentes sobre las revoluciones del siglo xviii e inicios del siglo xix» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX.
@@ -662,9 +662,9 @@ Respuesta: Dice: se teme por el precio de las telas. No dice: cuánto subió
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18336) · [Clase siguiente →](#cl-18338)
+[← Clase anterior](#cl-18384) · [Clase siguiente →](#cl-18386)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX {#cl-18338}
+### Clase 4 de 6: Practicar juntos con apoyo: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX {#cl-18386}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar distintas fuentes sobre las revoluciones del siglo xviii e inicios del siglo xix» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX.
@@ -868,9 +868,9 @@ Respuesta: En que ambas hablan de la formación de la junta de 1810 en Santiago
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18337) · [Clase siguiente →](#cl-18339)
+[← Clase anterior](#cl-18385) · [Clase siguiente →](#cl-18387)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX {#cl-18339}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX {#cl-18387}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar distintas fuentes sobre las revoluciones del siglo xviii e inicios del siglo xix» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX.
@@ -1075,9 +1075,9 @@ Respuesta: 90 telares más
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18338) · [Clase siguiente →](#cl-18340)
+[← Clase anterior](#cl-18386) · [Clase siguiente →](#cl-18388)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX {#cl-18340}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX {#cl-18388}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar distintas fuentes sobre las revoluciones del siglo xviii e inicios del siglo xix» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Analizar distintas fuentes sobre las revoluciones del siglo XVIII e inicios del siglo XIX.
@@ -1281,7 +1281,7 @@ Respuesta: Trece colonias (1776), Revolución Francesa (1789), independencia de 
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18339) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-06.md#cl-18341)
+[← Clase anterior](#cl-18387) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-06.md#cl-18389)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18401) · [Clase 2](#cl-18402) · [Clase 3](#cl-18403) · [Clase 4](#cl-18404) · [Clase 5](#cl-18405) · [Clase 6](#cl-18406)
+**Clases de este OA:** [Clase 1](#cl-18449) · [Clase 2](#cl-18450) · [Clase 3](#cl-18451) · [Clase 4](#cl-18452) · [Clase 5](#cl-18453) · [Clase 6](#cl-18454)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar elementos de continuidad y cambio en relación con el multiculturalismo {#cl-18401}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar elementos de continuidad y cambio en relación con el multiculturalismo {#cl-18449}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio en relación con el multiculturalismo» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Analizar elementos de continuidad y cambio en relación con el multiculturalismo.
@@ -249,9 +249,9 @@ Respuesta: Un cambio: se transformó el lugar de venta
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-hgcs-nm1-oad-15.md#cl-18400) · [Clase siguiente →](#cl-18402)
+[← Última clase del OA anterior](epja-hgcs-nm1-oad-15.md#cl-18448) · [Clase siguiente →](#cl-18450)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar elementos de continuidad y cambio en relación con el multiculturalismo {#cl-18402}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar elementos de continuidad y cambio en relación con el multiculturalismo {#cl-18450}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio en relación con el multiculturalismo» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Analizar elementos de continuidad y cambio en relación con el multiculturalismo.
@@ -456,9 +456,9 @@ Respuesta: Transformación
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18401) · [Clase siguiente →](#cl-18403)
+[← Clase anterior](#cl-18449) · [Clase siguiente →](#cl-18451)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar elementos de continuidad y cambio en relación con el multiculturalismo {#cl-18403}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar elementos de continuidad y cambio en relación con el multiculturalismo {#cl-18451}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio en relación con el multiculturalismo» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Analizar elementos de continuidad y cambio en relación con el multiculturalismo.
@@ -663,9 +663,9 @@ Respuesta: Una causa política
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18402) · [Clase siguiente →](#cl-18404)
+[← Clase anterior](#cl-18450) · [Clase siguiente →](#cl-18452)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Analizar elementos de continuidad y cambio en relación con el multiculturalismo {#cl-18404}
+### Clase 4 de 6: Practicar juntos con apoyo: Analizar elementos de continuidad y cambio en relación con el multiculturalismo {#cl-18452}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio en relación con el multiculturalismo» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Analizar elementos de continuidad y cambio en relación con el multiculturalismo.
@@ -870,9 +870,9 @@ Respuesta: Un cambio en la feria y una continuidad en la fiesta
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18403) · [Clase siguiente →](#cl-18405)
+[← Clase anterior](#cl-18451) · [Clase siguiente →](#cl-18453)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar elementos de continuidad y cambio en relación con el multiculturalismo {#cl-18405}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar elementos de continuidad y cambio en relación con el multiculturalismo {#cl-18453}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio en relación con el multiculturalismo» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Analizar elementos de continuidad y cambio en relación con el multiculturalismo.
@@ -1077,9 +1077,9 @@ Respuesta: Una lengua que se debilitó en una generación y se retoma en otra
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18404) · [Clase siguiente →](#cl-18406)
+[← Clase anterior](#cl-18452) · [Clase siguiente →](#cl-18454)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar elementos de continuidad y cambio en relación con el multiculturalismo {#cl-18406}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar elementos de continuidad y cambio en relación con el multiculturalismo {#cl-18454}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar elementos de continuidad y cambio en relación con el multiculturalismo» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Analizar elementos de continuidad y cambio en relación con el multiculturalismo.
@@ -1284,7 +1284,7 @@ Respuesta: Falta el consentimiento de la persona
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18405)
+[← Clase anterior](#cl-18453)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

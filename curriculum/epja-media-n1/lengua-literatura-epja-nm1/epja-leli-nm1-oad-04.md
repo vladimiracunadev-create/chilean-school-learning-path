@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18425) · [Clase 2](#cl-18426) · [Clase 3](#cl-18427) · [Clase 4](#cl-18428) · [Clase 5](#cl-18429) · [Clase 6](#cl-18430)
+**Clases de este OA:** [Clase 1](#cl-18473) · [Clase 2](#cl-18474) · [Clase 3](#cl-18475) · [Clase 4](#cl-18476) · [Clase 5](#cl-18477) · [Clase 6](#cl-18478)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Elaborar un comentario literario para comunicar su interpretación de la obra {#cl-18425}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Elaborar un comentario literario para comunicar su interpretación de la obra {#cl-18473}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar un comentario literario para comunicar su interpretación de la obra» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Elaborar un comentario literario para comunicar su interpretación de la obra.
@@ -250,9 +250,9 @@ Respuesta: Opinión convertida en comentario
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-leli-nm1-oad-03.md#cl-18424) · [Clase siguiente →](#cl-18426)
+[← Última clase del OA anterior](epja-leli-nm1-oad-03.md#cl-18472) · [Clase siguiente →](#cl-18474)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Elaborar un comentario literario para comunicar su interpretación de la obra {#cl-18426}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Elaborar un comentario literario para comunicar su interpretación de la obra {#cl-18474}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar un comentario literario para comunicar su interpretación de la obra» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Elaborar un comentario literario para comunicar su interpretación de la obra.
@@ -457,9 +457,9 @@ Respuesta: Conectores: ordenar y consecuencia; referente: «esa frase»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18425) · [Clase siguiente →](#cl-18427)
+[← Clase anterior](#cl-18473) · [Clase siguiente →](#cl-18475)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Elaborar un comentario literario para comunicar su interpretación de la obra {#cl-18427}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Elaborar un comentario literario para comunicar su interpretación de la obra {#cl-18475}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar un comentario literario para comunicar su interpretación de la obra» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Elaborar un comentario literario para comunicar su interpretación de la obra.
@@ -665,9 +665,9 @@ Respuesta: Esquema con introducción, dos argumentos y cierre
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18426) · [Clase siguiente →](#cl-18428)
+[← Clase anterior](#cl-18474) · [Clase siguiente →](#cl-18476)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Elaborar un comentario literario para comunicar su interpretación de la obra {#cl-18428}
+### Clase 4 de 6: Practicar juntos con apoyo: Elaborar un comentario literario para comunicar su interpretación de la obra {#cl-18476}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar un comentario literario para comunicar su interpretación de la obra» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Elaborar un comentario literario para comunicar su interpretación de la obra.
@@ -873,9 +873,9 @@ Respuesta: Con «porque» una oración explica la otra
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18427) · [Clase siguiente →](#cl-18429)
+[← Clase anterior](#cl-18475) · [Clase siguiente →](#cl-18477)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Elaborar un comentario literario para comunicar su interpretación de la obra {#cl-18429}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Elaborar un comentario literario para comunicar su interpretación de la obra {#cl-18477}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar un comentario literario para comunicar su interpretación de la obra» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Elaborar un comentario literario para comunicar su interpretación de la obra.
@@ -1081,9 +1081,9 @@ Respuesta: No tiene coherencia ni cohesión
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18428) · [Clase siguiente →](#cl-18430)
+[← Clase anterior](#cl-18476) · [Clase siguiente →](#cl-18478)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Elaborar un comentario literario para comunicar su interpretación de la obra {#cl-18430}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Elaborar un comentario literario para comunicar su interpretación de la obra {#cl-18478}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «elaborar un comentario literario para comunicar su interpretación de la obra» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Elaborar un comentario literario para comunicar su interpretación de la obra.
@@ -1289,7 +1289,7 @@ Respuesta: Comentario mejorado con tesis, cita y cierre
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18429) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-05.md#cl-18431)
+[← Clase anterior](#cl-18477) · [Primera clase del OA siguiente →](epja-leli-nm1-oad-05.md#cl-18479)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

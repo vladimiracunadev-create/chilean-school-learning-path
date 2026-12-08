@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20048) · [Clase 2](#cl-20049) · [Clase 3](#cl-20050) · [Clase 4](#cl-20051) · [Clase 5](#cl-20052) · [Clase 6](#cl-20053)
+**Clases de este OA:** [Clase 1](#cl-20432) · [Clase 2](#cl-20433) · [Clase 3](#cl-20434) · [Clase 4](#cl-20435) · [Clase 5](#cl-20436) · [Clase 6](#cl-20437)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar textos literarios {#cl-20048}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Analizar textos literarios {#cl-20432}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar textos literarios» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Analizar textos literarios.
@@ -248,9 +248,9 @@ Respuesta: Principal: Raúl; secundaria: la hermana
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[Clase siguiente →](#cl-20049)
+[Clase siguiente →](#cl-20433)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar textos literarios {#cl-20049}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Analizar textos literarios {#cl-20433}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar textos literarios» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Analizar textos literarios.
@@ -455,9 +455,9 @@ Respuesta: Sustantivo: casco; adjetivo: amarillo
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20048) · [Clase siguiente →](#cl-20050)
+[← Clase anterior](#cl-20432) · [Clase siguiente →](#cl-20434)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar textos literarios {#cl-20050}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Analizar textos literarios {#cl-20434}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar textos literarios» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Analizar textos literarios.
@@ -661,9 +661,9 @@ Respuesta: Pronombre: nosotros; adverbio: temprano
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20049) · [Clase siguiente →](#cl-20051)
+[← Clase anterior](#cl-20433) · [Clase siguiente →](#cl-20435)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Analizar textos literarios {#cl-20051}
+### Clase 4 de 6: Practicar juntos con apoyo: Analizar textos literarios {#cl-20435}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar textos literarios» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Analizar textos literarios.
@@ -867,9 +867,9 @@ Respuesta: «El horario nuevo ayuda, aunque a algunos les complica»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20050) · [Clase siguiente →](#cl-20052)
+[← Clase anterior](#cl-20434) · [Clase siguiente →](#cl-20436)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar textos literarios {#cl-20052}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Analizar textos literarios {#cl-20436}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar textos literarios» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Analizar textos literarios.
@@ -1074,9 +1074,9 @@ Respuesta: cocinaba, cocino, cocinaré
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20051) · [Clase siguiente →](#cl-20053)
+[← Clase anterior](#cl-20435) · [Clase siguiente →](#cl-20437)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar textos literarios {#cl-20053}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Analizar textos literarios {#cl-20437}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «analizar textos literarios» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Analizar textos literarios.
@@ -1281,7 +1281,7 @@ Respuesta: «Las paredes pintadas quedaron bonitas»
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20052) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-02.md#cl-20054)
+[← Clase anterior](#cl-20436) · [Primera clase del OA siguiente →](epja-leco-nb3-oad-02.md#cl-20438)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19702) · [Clase 2](#cl-19703) · [Clase 3](#cl-19704) · [Clase 4](#cl-19705) · [Clase 5](#cl-19706) · [Clase 6](#cl-19707)
+**Clases de este OA:** [Clase 1](#cl-20086) · [Clase 2](#cl-20087) · [Clase 3](#cl-20088) · [Clase 4](#cl-20089) · [Clase 5](#cl-20090) · [Clase 6](#cl-20091)
 
-### Clase 1 de 6: Vocación, trabajo y llamada {#cl-19702}
+### Clase 1 de 6: Vocación, trabajo y llamada {#cl-20086}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vocaciones cristianas, servicio y compromiso ciudadano» mediante la etapa de experiencia y preguntas de partida: la palabra vocación viene de un verbo latino que significa llamar y no es idéntica a profesión; el primer libro de Samuel cuenta que el joven Samuel oyó su nombre en la noche, creyó que lo llamaba Elí y aprendió de él a escuchar y responder.
@@ -267,9 +267,9 @@ Respuesta: No: Elí ayuda a reconocer la llamada, pero la respuesta es de Samuel
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-2m-oar-02.md#cl-19701) · [Clase siguiente →](#cl-19703)
+[← Última clase del OA anterior](rel-cat-2m-oar-02.md#cl-20085) · [Clase siguiente →](#cl-20087)
 
-### Clase 2 de 6: Relatos de llamado: Moisés, Jeremías y los pescadores {#cl-19703}
+### Clase 2 de 6: Relatos de llamado: Moisés, Jeremías y los pescadores {#cl-20087}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vocaciones cristianas, servicio y compromiso ciudadano» mediante la etapa de lo que dice la fuente: los relatos cuentan que Moisés dudó de ser capaz y recibió la promesa de compañía, que Jeremías alegó ser demasiado joven y se le pidió no temer, y que Jesús llamó a pescadores que dejaron sus redes para seguirlo.
@@ -499,9 +499,9 @@ Respuesta: No: solo permite decir que el relato no registra dudas y que cuenta u
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19702) · [Clase siguiente →](#cl-19704)
+[← Clase anterior](#cl-20086) · [Clase siguiente →](#cl-20088)
 
-### Clase 3 de 6: Laicado, matrimonio, ministerio y vida consagrada {#cl-19704}
+### Clase 3 de 6: Laicado, matrimonio, ministerio y vida consagrada {#cl-20088}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vocaciones cristianas, servicio y compromiso ciudadano» mediante la etapa de comprensión y vocabulario: el Concilio Vaticano II enseña en Lumen gentium que los laicos buscan el reino de Dios en las tareas del mundo, presenta el matrimonio como camino propio de los esposos, distingue el ministerio ordenado, con obispos, presbíteros y diáconos, y describe el estado religioso, una forma de vida consagrada, mediante los consejos evangélicos.
@@ -704,9 +704,9 @@ Respuesta: Columnas paralelas que muestren diferencias reales sin declarar mejor
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19703) · [Clase siguiente →](#cl-19705)
+[← Clase anterior](#cl-20087) · [Clase siguiente →](#cl-20089)
 
-### Clase 4 de 6: Sal, luz y compromiso ciudadano {#cl-19705}
+### Clase 4 de 6: Sal, luz y compromiso ciudadano {#cl-20089}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vocaciones cristianas, servicio y compromiso ciudadano» mediante la etapa de ejemplo aplicado a la vida: Mateo cuenta que Jesús llamó a sus discípulos sal de la tierra y luz del mundo; Juan Pablo II enseña en Christifideles laici que los fieles laicos no deben desentenderse de la política entendida como búsqueda del bien común.
@@ -921,9 +921,9 @@ Respuesta: No: favorece un interés particular y deja fuera a quienes también u
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19704) · [Clase siguiente →](#cl-19706)
+[← Clase anterior](#cl-20088) · [Clase siguiente →](#cl-20090)
 
-### Clase 5 de 6: Diálogo: caminos distintos de servicio {#cl-19706}
+### Clase 5 de 6: Diálogo: caminos distintos de servicio {#cl-20090}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vocaciones cristianas, servicio y compromiso ciudadano» mediante la etapa de diálogo y reflexión: Pablo compara a la comunidad con un cuerpo cuyos miembros cumplen funciones distintas, con dones como servir, enseñar, animar, compartir y practicar la misericordia; personas sin fe religiosa también hablan de proyectos a los que se sienten llamadas.
@@ -1139,9 +1139,9 @@ Respuesta: Muestra que tareas diferentes pueden complementarse sin que una sola 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19705) · [Clase siguiente →](#cl-19707)
+[← Clase anterior](#cl-20089) · [Clase siguiente →](#cl-20091)
 
-### Clase 6 de 6: Cierre: responder con un aporte ciudadano {#cl-19707}
+### Clase 6 de 6: Cierre: responder con un aporte ciudadano {#cl-20091}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «vocaciones cristianas, servicio y compromiso ciudadano» mediante la etapa de cierre y autoevaluación: repasar los relatos de llamado, las vocaciones cristianas y su servicio; Gaudium et spes enseña que separar la fe de las tareas diarias es un error grave.
@@ -1353,7 +1353,7 @@ Respuesta: La enseñanza pide coherencia: la fe de Rubén debería expresarse ta
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19706) · [Primera clase del OA siguiente →](rel-cat-2m-oar-05.md#cl-19708)
+[← Clase anterior](#cl-20090) · [Primera clase del OA siguiente →](rel-cat-2m-oar-05.md#cl-20092)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

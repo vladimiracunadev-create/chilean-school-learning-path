@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19528) · [Clase 2](#cl-19529) · [Clase 3](#cl-19530) · [Clase 4](#cl-19531) · [Clase 5](#cl-19532) · [Clase 6](#cl-19533)
+**Clases de este OA:** [Clase 1](#cl-19912) · [Clase 2](#cl-19913) · [Clase 3](#cl-19914) · [Clase 4](#cl-19915) · [Clase 5](#cl-19916) · [Clase 6](#cl-19917)
 
-### Clase 1 de 6: Signos que acompañan la vida {#cl-19528}
+### Clase 1 de 6: Signos que acompañan la vida {#cl-19912}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la gracia y los sacramentos en el crecimiento de las personas» mediante la etapa de experiencia y preguntas de partida: los gestos pueden comunicar lo que no se ve, como acogida o cariño; el evangelio de Marcos cuenta que Jesús recibió a unos niños, los abrazó, puso sus manos sobre ellos y los bendijo.
@@ -262,9 +262,9 @@ Respuesta: Los abraza, pone las manos sobre ellos y los bendice
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-8b-oar-01.md#cl-19545) · [Clase siguiente →](#cl-19529)
+[← Última clase del OA anterior](rel-cat-8b-oar-01.md#cl-19929) · [Clase siguiente →](#cl-19913)
 
-### Clase 2 de 6: Camino a Emaús: un encuentro que transforma {#cl-19529}
+### Clase 2 de 6: Camino a Emaús: un encuentro que transforma {#cl-19913}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la gracia y los sacramentos en el crecimiento de las personas» mediante la etapa de lo que dice la fuente: el evangelio de Lucas cuenta que dos discípulos tristes caminaban a Emaús, que Jesús resucitado se les unió sin que lo reconocieran, les explicó las Escrituras, lo reconocieron al partir el pan y volvieron a Jerusalén.
@@ -498,9 +498,9 @@ Respuesta: Lucas cuenta que parte el pan, y la tradición católica relaciona es
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19528) · [Clase siguiente →](#cl-19530)
+[← Clase anterior](#cl-19912) · [Clase siguiente →](#cl-19914)
 
-### Clase 3 de 6: Gracia, sacramento y signo: los siete sacramentos {#cl-19530}
+### Clase 3 de 6: Gracia, sacramento y signo: los siete sacramentos {#cl-19914}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la gracia y los sacramentos en el crecimiento de las personas» mediante la etapa de comprensión y vocabulario: gracia significa don gratuito de Dios; la tradición católica celebra siete sacramentos, de iniciación, de sanación y de servicio a la comunidad; la carta a los Efesios presenta la salvación como regalo y Mateo recoge el encargo de bautizar.
@@ -716,9 +716,9 @@ Respuesta: Porque la tradición la entiende como don gratuito, presentado en Efe
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19529) · [Clase siguiente →](#cl-19531)
+[← Clase anterior](#cl-19913) · [Clase siguiente →](#cl-19915)
 
-### Clase 4 de 6: Discernir un dilema y trazar un plan de vida {#cl-19531}
+### Clase 4 de 6: Discernir un dilema y trazar un plan de vida {#cl-19915}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la gracia y los sacramentos en el crecimiento de las personas» mediante la etapa de ejemplo aplicado a la vida: el primer libro de los Reyes cuenta que Salomón pidió un corazón capaz de escuchar y distinguir el bien del mal; discernir es mirar la situación, reconocer valores, pensar consecuencias, pedir consejo y decidir.
@@ -938,9 +938,9 @@ Respuesta: Pide discernimiento y no riquezas ni larga vida
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19530) · [Clase siguiente →](#cl-19532)
+[← Clase anterior](#cl-19914) · [Clase siguiente →](#cl-19916)
 
-### Clase 5 de 6: La gracia en actos de bondad y justicia {#cl-19532}
+### Clase 5 de 6: La gracia en actos de bondad y justicia {#cl-19916}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la gracia y los sacramentos en el crecimiento de las personas» mediante la etapa de diálogo y reflexión: según el programa católico, la gracia no se encierra en los sacramentos y se hace presente en actos de amor, justicia y misericordia; la primera carta de Juan dice que el amor viene de Dios y las bienaventuranzas llaman felices a los misericordiosos y a quienes trabajan por la paz.
@@ -1159,9 +1159,9 @@ Respuesta: A los misericordiosos, a los de corazón limpio y a quienes trabajan 
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19531) · [Clase siguiente →](#cl-19533)
+[← Clase anterior](#cl-19915) · [Clase siguiente →](#cl-19917)
 
-### Clase 6 de 6: Repasamos la gracia, los sacramentos y el crecimiento {#cl-19533}
+### Clase 6 de 6: Repasamos la gracia, los sacramentos y el crecimiento {#cl-19917}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «la gracia y los sacramentos en el crecimiento de las personas» mediante la etapa de cierre y autoevaluación: repasar el relato de Emaús, los siete sacramentos, el discernimiento y la relación entre gracia y desarrollo personal, familiar y cultural.
@@ -1379,7 +1379,7 @@ Respuesta: Que el horario permita estudiar y entrenar con acompañamiento, y lue
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19532) · [Primera clase del OA siguiente →](rel-cat-8b-oar-04.md#cl-19522)
+[← Clase anterior](#cl-19916) · [Primera clase del OA siguiente →](rel-cat-8b-oar-04.md#cl-19906)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

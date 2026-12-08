@@ -45,9 +45,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19784) · [Clase 2](#cl-19785) · [Clase 3](#cl-19786) · [Clase 4](#cl-19787) · [Clase 5](#cl-19788) · [Clase 6](#cl-19789)
+**Clases de este OA:** [Clase 1](#cl-20168) · [Clase 2](#cl-20169) · [Clase 3](#cl-20170) · [Clase 4](#cl-20171) · [Clase 5](#cl-20172) · [Clase 6](#cl-20173)
 
-### Clase 1 de 6: La cultura que recibimos y la que creamos {#cl-19784}
+### Clase 1 de 6: La cultura que recibimos y la que creamos {#cl-20168}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «aportes de la cultura cristiana a una vida que crece en relación» mediante la etapa de experiencia y preguntas de partida: el Concilio Vaticano II llama cultura a todo aquello con que el ser humano cultiva y desarrolla sus capacidades espirituales y corporales; cada persona recibe una cultura y a la vez la crea y puede transformarla.
@@ -250,9 +250,9 @@ Respuesta: Recibió una técnica y creó un diseño; en la misma acción es here
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-3m-oar-02.md#cl-19813) · [Clase siguiente →](#cl-19785)
+[← Última clase del OA anterior](rel-cat-3m-oar-02.md#cl-20197) · [Clase siguiente →](#cl-20169)
 
-### Clase 2 de 6: Elegir la vida: una fuente bíblica y una encíclica {#cl-19785}
+### Clase 2 de 6: Elegir la vida: una fuente bíblica y una encíclica {#cl-20169}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «aportes de la cultura cristiana a una vida que crece en relación» mediante la etapa de lo que dice la fuente: el libro del Deuteronomio cuenta que Moisés puso ante el pueblo la vida y la muerte y lo llamó a elegir la vida; Juan Pablo II, en la encíclica Evangelium vitae (1995), contrapone una cultura de la vida a una cultura de la muerte y llama a construir entre todos una nueva cultura de la vida.
@@ -464,9 +464,9 @@ Respuesta: El texto llama a elegir la vida; usarlo para el reciclaje es una apli
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19784) · [Clase siguiente →](#cl-19786)
+[← Clase anterior](#cl-20168) · [Clase siguiente →](#cl-20170)
 
-### Clase 3 de 6: Desarrollo y comunión: cuatro palabras y sus relaciones {#cl-19786}
+### Clase 3 de 6: Desarrollo y comunión: cuatro palabras y sus relaciones {#cl-20170}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «aportes de la cultura cristiana a una vida que crece en relación» mediante la etapa de comprensión y vocabulario: según el programa católico, el aporte cultural se examina mirando cómo favorece la vida y la comunión con la naturaleza, con los demás y con Dios; Gaudium et spes pide que la cultura se ordene al desarrollo integral de la persona y al bien de la comunidad; la primera carta de Juan enseña que no se puede amar a Dios y odiar al hermano, y el Salmo 104 alaba a Dios por la variedad de sus criaturas.
@@ -719,9 +719,9 @@ Respuesta: La confianza es desarrollo personal y la biblioteca es desarrollo soc
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19785) · [Clase siguiente →](#cl-19787)
+[← Clase anterior](#cl-20169) · [Clase siguiente →](#cl-20171)
 
-### Clase 4 de 6: Huellas cristianas en la cultura local y nacional {#cl-19787}
+### Clase 4 de 6: Huellas cristianas en la cultura local y nacional {#cl-20171}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «aportes de la cultura cristiana a una vida que crece en relación» mediante la etapa de ejemplo aplicado a la vida: el papa Francisco enseña en Evangelii gaudium que la piedad popular es una forma en que un pueblo expresa su fe con su propia cultura; en Chile, la fiesta de La Tirana y la celebración de Cuasimodo son expresiones conocidas; en la historia occidental, comunidades cristianas impulsaron escuelas, hospitales, obras de arte y la copia de manuscritos.
@@ -924,9 +924,9 @@ Respuesta: Las comunidades cristianas aportaron hospitales, junto con otros acto
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19786) · [Clase siguiente →](#cl-19788)
+[← Clase anterior](#cl-20170) · [Clase siguiente →](#cl-20172)
 
-### Clase 5 de 6: Diálogo: luces y sombras de un aporte {#cl-19788}
+### Clase 5 de 6: Diálogo: luces y sombras de un aporte {#cl-20172}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «aportes de la cultura cristiana a una vida que crece en relación» mediante la etapa de diálogo y reflexión: Gaudium et spes reconoce que no todos los miembros de la Iglesia han sido fieles y que la Iglesia ha recibido mucho de la historia y de las culturas humanas; Evangelii gaudium enseña que el cristianismo no tiene un único modelo cultural.
@@ -1130,9 +1130,9 @@ Respuesta: La exigencia contradice esa enseñanza: no hay una sola forma cultura
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19787) · [Clase siguiente →](#cl-19789)
+[← Clase anterior](#cl-20171) · [Clase siguiente →](#cl-20173)
 
-### Clase 6 de 6: Cierre: una propuesta que promueva vida y comunión {#cl-19789}
+### Clase 6 de 6: Cierre: una propuesta que promueva vida y comunión {#cl-20173}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «aportes de la cultura cristiana a una vida que crece en relación» mediante la etapa de cierre y autoevaluación: el relato de Génesis cuenta que Dios vio que todo lo que había hecho era muy bueno; Francisco de Asís alabó a Dios llamando hermanos al sol y a las demás criaturas; repasar cultura, desarrollo, cultura de la vida y las cuatro relaciones para evaluar o diseñar una propuesta cultural.
@@ -1348,7 +1348,7 @@ Respuesta: Se presenta primero el relato y luego se advierte que el cuidado de l
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19788) · [Primera clase del OA siguiente →](rel-cat-3m-oar-03.md#cl-19796)
+[← Clase anterior](#cl-20172) · [Primera clase del OA siguiente →](rel-cat-3m-oar-03.md#cl-20180)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

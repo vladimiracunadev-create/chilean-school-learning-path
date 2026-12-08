@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19456) · [Clase 2](#cl-19457) · [Clase 3](#cl-19458) · [Clase 4](#cl-19459) · [Clase 5](#cl-19460) · [Clase 6](#cl-19461)
+**Clases de este OA:** [Clase 1](#cl-19840) · [Clase 2](#cl-19841) · [Clase 3](#cl-19842) · [Clase 4](#cl-19843) · [Clase 5](#cl-19844) · [Clase 6](#cl-19845)
 
-### Clase 1 de 6: El mundo de los afectos {#cl-19456}
+### Clase 1 de 6: El mundo de los afectos {#cl-19840}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «religiosidad, fe y vida: el modelo de Jesús» mediante la etapa de experiencia y preguntas de partida: las emociones y los afectos se expresan de maneras sociales como saludar, acompañar o felicitar; el evangelio muestra a Jesús conmovido y llorando por un amigo.
@@ -261,9 +261,9 @@ Respuesta: Se conmovió y lloró por su amigo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-cat-7b-oar-02.md#cl-19443) · [Clase siguiente →](#cl-19457)
+[← Última clase del OA anterior](rel-cat-7b-oar-02.md#cl-19827) · [Clase siguiente →](#cl-19841)
 
-### Clase 2 de 6: El texto: el amor según Pablo {#cl-19457}
+### Clase 2 de 6: El texto: el amor según Pablo {#cl-19841}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «religiosidad, fe y vida: el modelo de Jesús» mediante la etapa de lo que dice la fuente: Pablo escribe que sin amor poco valen los grandes talentos, describe un amor paciente y generoso que no busca solo lo propio, y lo pone por encima de todo.
@@ -485,9 +485,9 @@ Respuesta: Porque sin amor el talento pierde su valor
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19456) · [Clase siguiente →](#cl-19458)
+[← Clase anterior](#cl-19840) · [Clase siguiente →](#cl-19842)
 
-### Clase 3 de 6: Religiosidad, fe, ágape y coherencia {#cl-19458}
+### Clase 3 de 6: Religiosidad, fe, ágape y coherencia {#cl-19842}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «religiosidad, fe y vida: el modelo de Jesús» mediante la etapa de comprensión y vocabulario: la religiosidad expresa la relación con lo sagrado, la fe es confianza en Dios y, según la carta de Santiago, se muestra en obras concretas.
@@ -701,9 +701,9 @@ Respuesta: Palabras que no se acompañan de obras
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19457) · [Clase siguiente →](#cl-19459)
+[← Clase anterior](#cl-19841) · [Clase siguiente →](#cl-19843)
 
-### Clase 4 de 6: Zaqueo: un encuentro que cambia la conducta {#cl-19459}
+### Clase 4 de 6: Zaqueo: un encuentro que cambia la conducta {#cl-19843}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «religiosidad, fe y vida: el modelo de Jesús» mediante la etapa de ejemplo aplicado a la vida: el evangelio de Lucas cuenta que Jesús se alojó en casa de Zaqueo, jefe de cobradores de impuestos, y que él decidió repartir bienes y devolver lo cobrado injustamente.
@@ -922,9 +922,9 @@ Respuesta: Decir la verdad y devolver el dinero
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19458) · [Clase siguiente →](#cl-19460)
+[← Clase anterior](#cl-19842) · [Clase siguiente →](#cl-19844)
 
-### Clase 5 de 6: Libertad y afectos: el límite del otro {#cl-19460}
+### Clase 5 de 6: Libertad y afectos: el límite del otro {#cl-19844}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «religiosidad, fe y vida: el modelo de Jesús» mediante la etapa de diálogo y reflexión: Pablo pide no usar la libertad para el egoísmo sino para servir por amor; expresar afectos de modo libre tiene el límite del respeto por la otra persona.
@@ -1135,9 +1135,9 @@ Respuesta: Preguntando y usando un trato que ella acepte
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19459) · [Clase siguiente →](#cl-19461)
+[← Clase anterior](#cl-19843) · [Clase siguiente →](#cl-19845)
 
-### Clase 6 de 6: Repasamos fe, vida y humanización {#cl-19461}
+### Clase 6 de 6: Repasamos fe, vida y humanización {#cl-19845}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa católico, avanzar en «religiosidad, fe y vida: el modelo de Jesús» mediante la etapa de cierre y autoevaluación: repasar los afectos, el amor según Pablo, la fe con obras, el cambio de Zaqueo y la libertad que respeta, con Jesús como modelo según la tradición católica.
@@ -1363,7 +1363,7 @@ Respuesta: Con 1 Corintios 13: el amor busca el bien y no presume
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19460) · [Primera clase del OA siguiente →](rel-cat-7b-oar-01.md#cl-19462)
+[← Clase anterior](#cl-19844) · [Primera clase del OA siguiente →](rel-cat-7b-oar-01.md#cl-19846)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

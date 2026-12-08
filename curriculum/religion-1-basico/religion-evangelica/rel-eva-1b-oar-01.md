@@ -46,9 +46,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19018) · [Clase 2](#cl-19019) · [Clase 3](#cl-19020) · [Clase 4](#cl-19021) · [Clase 5](#cl-19022) · [Clase 6](#cl-19023) · [Clase 7](#cl-19024)
+**Clases de este OA:** [Clase 1](#cl-19402) · [Clase 2](#cl-19403) · [Clase 3](#cl-19404) · [Clase 4](#cl-19405) · [Clase 5](#cl-19406) · [Clase 6](#cl-19407) · [Clase 7](#cl-19408)
 
-### Clase 1 de 7: Dios, el poderoso Creador del universo {#cl-19018}
+### Clase 1 de 7: Dios, el poderoso Creador del universo {#cl-19402}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Dios, el poderoso Creador del universo» (unidad 1, objetivo 1): en esta tradición se enseña que Dios creó el universo con su poder y por medio de su palabra.
@@ -268,9 +268,9 @@ Respuesta: Decir «Hebreos enseña que el universo fue formado por la palabra de
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Última clase del OA anterior](rel-eva-1b-oar-00.md#cl-19017) · [Clase siguiente →](#cl-19019)
+[← Última clase del OA anterior](rel-eva-1b-oar-00.md#cl-19401) · [Clase siguiente →](#cl-19403)
 
-### Clase 2 de 7: Los seis días de la creación {#cl-19019}
+### Clase 2 de 7: Los seis días de la creación {#cl-19403}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Los seis días de la creación» (unidad 1, objetivo 1, 2): Génesis 1 ordena la creación en seis días: luz, cielo, tierra y plantas, astros, peces y aves, animales y personas.
@@ -508,9 +508,9 @@ Respuesta: El auto
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19018) · [Clase siguiente →](#cl-19020)
+[← Clase anterior](#cl-19402) · [Clase siguiente →](#cl-19404)
 
-### Clase 3 de 7: La creación habla de su Creador {#cl-19020}
+### Clase 3 de 7: La creación habla de su Creador {#cl-19404}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «La creación habla de su Creador» (unidad 1, objetivo 2, 3): Génesis 1 y 2 cuentan que Dios actuó y vio que era bueno; Romanos enseña que lo creado muestra el poder de Dios.
@@ -731,9 +731,9 @@ Respuesta: Polvo de la tierra, aliento y jardín
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19019) · [Clase siguiente →](#cl-19021)
+[← Clase anterior](#cl-19403) · [Clase siguiente →](#cl-19405)
 
-### Clase 4 de 7: Cada persona tiene valor {#cl-19021}
+### Clase 4 de 7: Cada persona tiene valor {#cl-19405}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cada persona tiene valor» (unidad 1, objetivo 3): la tradición evangélica enseña que las personas fueron hechas a imagen y semejanza de Dios y por eso tienen dignidad.
@@ -948,9 +948,9 @@ Respuesta: Preguntarle y lanzar desde una distancia que le sirva
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19020) · [Clase siguiente →](#cl-19022)
+[← Clase anterior](#cl-19404) · [Clase siguiente →](#cl-19406)
 
-### Clase 5 de 7: Dios quiere relacionarse porque ama {#cl-19022}
+### Clase 5 de 7: Dios quiere relacionarse porque ama {#cl-19406}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Dios quiere relacionarse porque ama» (unidad 1, objetivo 4): en esta tradición se enseña que Dios ama a las personas, las llama hijos y busca estar cerca de ellas.
@@ -1164,9 +1164,9 @@ Respuesta: La de querer estar cerca de quien se ama
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19021) · [Clase siguiente →](#cl-19023)
+[← Clase anterior](#cl-19405) · [Clase siguiente →](#cl-19407)
 
-### Clase 6 de 7: Responsables de cuidar lo creado {#cl-19023}
+### Clase 6 de 7: Responsables de cuidar lo creado {#cl-19407}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Responsables de cuidar lo creado» (unidad 1, objetivo 5): los relatos enseñan que las personas reciben el encargo de administrar y cuidar la tierra y los animales.
@@ -1390,9 +1390,9 @@ Respuesta: Sí, porque cuida algo que tiene a cargo
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19022) · [Clase siguiente →](#cl-19024)
+[← Clase anterior](#cl-19406) · [Clase siguiente →](#cl-19408)
 
-### Clase 7 de 7: Cómo describe la Biblia a Dios {#cl-19024}
+### Clase 7 de 7: Cómo describe la Biblia a Dios {#cl-19408}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa evangélico, trabajar el tema «Cómo describe la Biblia a Dios» (unidad 1, objetivo 6): los pasajes del tema describen a Dios como amor, sabio, refugio y quien guía según su voluntad.
@@ -1615,7 +1615,7 @@ Respuesta: «La primera carta de Juan dice que Dios es amor»
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19023) · [Primera clase del OA siguiente →](rel-eva-1b-oar-02.md#cl-19025)
+[← Clase anterior](#cl-19407) · [Primera clase del OA siguiente →](rel-eva-1b-oar-02.md#cl-19409)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

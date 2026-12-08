@@ -50,9 +50,9 @@ Este repositorio no reproduce textos protegidos de los programas ni traducciones
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-19427) · [Clase 2](#cl-19428) · [Clase 3](#cl-19429) · [Clase 4](#cl-19430) · [Clase 5](#cl-19431)
+**Clases de este OA:** [Clase 1](#cl-19811) · [Clase 2](#cl-19812) · [Clase 3](#cl-19813) · [Clase 4](#cl-19814) · [Clase 5](#cl-19815)
 
-### Clase 1 de 5: La Biblia contiene la revelación {#cl-19427}
+### Clase 1 de 5: La Biblia contiene la revelación {#cl-19811}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «La Biblia contiene la revelación» (unidad 1, objetivo 1): el programa ortodoxo enseña que la Biblia es el documento donde quedó escrita la revelación de Dios; una carta del Nuevo Testamento dice que los textos sagrados ayudan a enseñar.
@@ -271,9 +271,9 @@ Respuesta: Revelación es lo que, según la tradición, Dios dio a conocer.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[Clase siguiente →](#cl-19428)
+[Clase siguiente →](#cl-19812)
 
-### Clase 2 de 5: Qué significa «Biblia» y cómo se ubica un pasaje {#cl-19428}
+### Clase 2 de 5: Qué significa «Biblia» y cómo se ubica un pasaje {#cl-19812}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Qué significa «Biblia» y cómo se ubica un pasaje» (unidad 1, objetivo 2): la palabra Biblia viene de un término griego que significa libros; se divide en Antiguo y Nuevo Testamento, y un pasaje se ubica por libro, capítulo y versículo.
@@ -485,9 +485,9 @@ Respuesta: Viene de un término griego que significa libros, y se divide en Anti
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19427) · [Clase siguiente →](#cl-19429)
+[← Clase anterior](#cl-19811) · [Clase siguiente →](#cl-19813)
 
-### Clase 3 de 5: Leer con calma y con ayuda {#cl-19429}
+### Clase 3 de 5: Leer con calma y con ayuda {#cl-19813}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Leer con calma y con ayuda» (unidad 1, objetivo 3): Hechos cuenta que Felipe se acercó a un hombre que leía un texto del profeta Isaías y le ayudó a entenderlo; la lectura se hace mejor con calma y con quien explique.
@@ -707,9 +707,9 @@ Respuesta: Anota sus dudas y las consulta a su profesora.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19428) · [Clase siguiente →](#cl-19430)
+[← Clase anterior](#cl-19812) · [Clase siguiente →](#cl-19814)
 
-### Clase 4 de 5: Las parábolas de Jesús {#cl-19430}
+### Clase 4 de 5: Las parábolas de Jesús {#cl-19814}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «Las parábolas de Jesús» (unidad 1, objetivo 4): Lucas cuenta parábolas de Jesús, como la del buen samaritano y la de la oveja perdida; una parábola es un relato corto que enseña una idea con una historia cotidiana.
@@ -942,9 +942,9 @@ Respuesta: Enseña a compartir con quien no tiene.
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19429) · [Clase siguiente →](#cl-19431)
+[← Clase anterior](#cl-19813) · [Clase siguiente →](#cl-19815)
 
-### Clase 5 de 5: La oración y el Espíritu Santo para comprender {#cl-19431}
+### Clase 5 de 5: La oración y el Espíritu Santo para comprender {#cl-19815}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Según el programa ortodoxo, trabajar el tema «La oración y el Espíritu Santo para comprender» (unidad 1, objetivo 5): Juan cuenta que Jesús prometió que el Espíritu Santo ayudaría a recordar y entender sus enseñanzas; el programa ortodoxo valora la oración y esa ayuda para comprender la Palabra.
@@ -1165,7 +1165,7 @@ Respuesta: No: es una práctica que propone la clase; el programa valora la orac
 **Coordinación de roles profesionales:** La clase de Religión es optativa: la conduce la persona docente autorizada para el credo, que acuerda con el establecimiento una actividad alternativa para quien no la curse; los apoyos de acceso no deciden contenidos de fe.
 
 
-[← Clase anterior](#cl-19430)
+[← Clase anterior](#cl-19814)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20144) · [Clase 2](#cl-20145) · [Clase 3](#cl-20146) · [Clase 4](#cl-20147) · [Clase 5](#cl-20148) · [Clase 6](#cl-20149)
+**Clases de este OA:** [Clase 1](#cl-20528) · [Clase 2](#cl-20529) · [Clase 3](#cl-20530) · [Clase 4](#cl-20531) · [Clase 5](#cl-20532) · [Clase 6](#cl-20533)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Contrastar información entre distintos niveles de representación en la adición {#cl-20144}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Contrastar información entre distintos niveles de representación en la adición {#cl-20528}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar información entre distintos niveles de representación en la adición» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Contrastar información entre distintos niveles de representación en la adición.
@@ -248,9 +248,9 @@ Respuesta: +45
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[Clase siguiente →](#cl-20145)
+[Clase siguiente →](#cl-20529)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Contrastar información entre distintos niveles de representación en la adición {#cl-20145}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Contrastar información entre distintos niveles de representación en la adición {#cl-20529}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar información entre distintos niveles de representación en la adición» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Contrastar información entre distintos niveles de representación en la adición.
@@ -454,9 +454,9 @@ Respuesta: −1 > −6
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20144) · [Clase siguiente →](#cl-20146)
+[← Clase anterior](#cl-20528) · [Clase siguiente →](#cl-20530)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Contrastar información entre distintos niveles de representación en la adición {#cl-20146}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Contrastar información entre distintos niveles de representación en la adición {#cl-20530}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar información entre distintos niveles de representación en la adición» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Contrastar información entre distintos niveles de representación en la adición.
@@ -660,9 +660,9 @@ Respuesta: −7
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20145) · [Clase siguiente →](#cl-20147)
+[← Clase anterior](#cl-20529) · [Clase siguiente →](#cl-20531)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Contrastar información entre distintos niveles de representación en la adición {#cl-20147}
+### Clase 4 de 6: Practicar juntos con apoyo: Contrastar información entre distintos niveles de representación en la adición {#cl-20531}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar información entre distintos niveles de representación en la adición» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Contrastar información entre distintos niveles de representación en la adición.
@@ -866,9 +866,9 @@ Respuesta: 7
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20146) · [Clase siguiente →](#cl-20148)
+[← Clase anterior](#cl-20530) · [Clase siguiente →](#cl-20532)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Contrastar información entre distintos niveles de representación en la adición {#cl-20148}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Contrastar información entre distintos niveles de representación en la adición {#cl-20532}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar información entre distintos niveles de representación en la adición» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Contrastar información entre distintos niveles de representación en la adición.
@@ -1072,9 +1072,9 @@ Respuesta: 20 m
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20147) · [Clase siguiente →](#cl-20149)
+[← Clase anterior](#cl-20531) · [Clase siguiente →](#cl-20533)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Contrastar información entre distintos niveles de representación en la adición {#cl-20149}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Contrastar información entre distintos niveles de representación en la adición {#cl-20533}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «contrastar información entre distintos niveles de representación en la adición» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Contrastar información entre distintos niveles de representación en la adición.
@@ -1278,7 +1278,7 @@ Respuesta: 2
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-20148) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-02.md#cl-20150)
+[← Clase anterior](#cl-20532) · [Primera clase del OA siguiente →](epja-mate-nb3-oad-02.md#cl-20534)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

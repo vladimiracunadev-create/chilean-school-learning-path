@@ -48,9 +48,9 @@ Los textos y diálogos en francés de cada clase son originales del proyecto; no
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-20604) · [Clase 2](#cl-20605) · [Clase 3](#cl-20606) · [Clase 4](#cl-20607) · [Clase 5](#cl-20608) · [Clase 6](#cl-20609) · [Clase 7](#cl-20610) · [Clase 8](#cl-20611)
+**Clases de este OA:** [Clase 1](#cl-20988) · [Clase 2](#cl-20989) · [Clase 3](#cl-20990) · [Clase 4](#cl-20991) · [Clase 5](#cl-20992) · [Clase 6](#cl-20993) · [Clase 7](#cl-20994) · [Clase 8](#cl-20995)
 
-### Clase 1 de 8: Escucho recuerdos de infancia {#cl-20604}
+### Clase 1 de 8: Escucho recuerdos de infancia {#cl-20988}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: separar la descripción del ambiente de los hechos. Pertenece al módulo «Contar y relatar recuerdos» de la unidad «Vers le DELF A1», donde se aprende a relatar una experiencia pasada combinando lo que ocurrió con cómo era la situación.
@@ -290,9 +290,9 @@ Respuesta: Es un hecho.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Última clase del OA anterior](idi-fra-8b-oam-13.md#cl-20603) · [Clase siguiente →](#cl-20605)
+[← Última clase del OA anterior](idi-fra-8b-oam-13.md#cl-20987) · [Clase siguiente →](#cl-20989)
 
-### Clase 2 de 8: Leo un cuento corto original {#cl-20605}
+### Clase 2 de 8: Leo un cuento corto original {#cl-20989}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: identificar personajes, lugar y cambio inesperado. Pertenece al módulo «Contar y relatar recuerdos» de la unidad «Vers le DELF A1», donde se aprende a relatar una experiencia pasada combinando lo que ocurrió con cómo era la situación.
@@ -534,9 +534,9 @@ Respuesta: Es una rutina, no el cambio.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20604) · [Clase siguiente →](#cl-20606)
+[← Clase anterior](#cl-20988) · [Clase siguiente →](#cl-20990)
 
-### Clase 3 de 8: Escribo cómo era antes {#cl-20606}
+### Clase 3 de 8: Escribo cómo era antes {#cl-20990}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: describir costumbres pasadas en imperfecto. Pertenece al módulo «Contar y relatar recuerdos» de la unidad «Vers le DELF A1», donde se aprende a relatar una experiencia pasada combinando lo que ocurrió con cómo era la situación.
@@ -771,9 +771,9 @@ Respuesta: Avant, je lisais des BD. Maintenant, je lis des romans.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20605) · [Clase siguiente →](#cl-20607)
+[← Clase anterior](#cl-20989) · [Clase siguiente →](#cl-20991)
 
-### Clase 4 de 8: Cuento una pelea y su arreglo {#cl-20607}
+### Clase 4 de 8: Cuento una pelea y su arreglo {#cl-20991}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: relatar a un personaje de confianza lo que pasó ayer. Pertenece al módulo «Contar y relatar recuerdos» de la unidad «Vers le DELF A1», donde se aprende a relatar una experiencia pasada combinando lo que ocurrió con cómo era la situación.
@@ -1017,9 +1017,9 @@ Respuesta: Pelea, causa y reconciliación.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20606) · [Clase siguiente →](#cl-20608)
+[← Clase anterior](#cl-20990) · [Clase siguiente →](#cl-20992)
 
-### Clase 5 de 8: Escucho unas vacaciones en la montaña {#cl-20608}
+### Clase 5 de 8: Escucho unas vacaciones en la montaña {#cl-20992}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión auditiva: responder preguntas de opción múltiple sobre el relato. Pertenece al módulo «Contar y relatar recuerdos» de la unidad «Vers le DELF A1», donde se aprende a relatar una experiencia pasada combinando lo que ocurrió con cómo era la situación.
@@ -1258,9 +1258,9 @@ Respuesta: Frío.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20607) · [Clase siguiente →](#cl-20609)
+[← Clase anterior](#cl-20991) · [Clase siguiente →](#cl-20993)
 
-### Clase 6 de 8: Leo la bitácora de un campamento {#cl-20609}
+### Clase 6 de 8: Leo la bitácora de un campamento {#cl-20993}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Comprensión lectora: distinguir hechos puntuales de situaciones habituales. Pertenece al módulo «Contar y relatar recuerdos» de la unidad «Vers le DELF A1», donde se aprende a relatar una experiencia pasada combinando lo que ocurrió con cómo era la situación.
@@ -1502,9 +1502,9 @@ Respuesta: Hecho puntual.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20608) · [Clase siguiente →](#cl-20610)
+[← Clase anterior](#cl-20992) · [Clase siguiente →](#cl-20994)
 
-### Clase 7 de 8: Escribo mis vacaciones de ensueño {#cl-20610}
+### Clase 7 de 8: Escribo mis vacaciones de ensueño {#cl-20994}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión escrita: redactar una carta que cuenta un viaje y propone verse. Pertenece al módulo «Contar y relatar recuerdos» de la unidad «Vers le DELF A1», donde se aprende a relatar una experiencia pasada combinando lo que ocurrió con cómo era la situación.
@@ -1745,9 +1745,9 @@ Respuesta: Il y avait du vent et j’ai fait voler un cerf-volant.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20609) · [Clase siguiente →](#cl-20611)
+[← Clase anterior](#cl-20993) · [Clase siguiente →](#cl-20995)
 
-### Clase 8 de 8: Relato a partir de una serie de viñetas {#cl-20611}
+### Clase 8 de 8: Relato a partir de una serie de viñetas {#cl-20995}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Expresión oral: narrar una historia alternando imperfecto y passé composé. Pertenece al módulo «Contar y relatar recuerdos» de la unidad «Vers le DELF A1», donde se aprende a relatar una experiencia pasada combinando lo que ocurrió con cómo era la situación.
@@ -1986,7 +1986,7 @@ Respuesta: Tout à coup, il a perdu un gant.
 **Coordinación de roles profesionales:** La persona docente de francés conduce la clase; si el establecimiento no tiene una, una persona adulta con la pronunciación preparada puede acompañar sin presentarse como especialista.
 
 
-[← Clase anterior](#cl-20610) · [Primera clase del OA siguiente →](idi-fra-8b-oam-15.md#cl-20612)
+[← Clase anterior](#cl-20994) · [Primera clase del OA siguiente →](idi-fra-8b-oam-15.md#cl-20996)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

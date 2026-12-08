@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18329) · [Clase 2](#cl-18330) · [Clase 3](#cl-18331) · [Clase 4](#cl-18332) · [Clase 5](#cl-18333) · [Clase 6](#cl-18334)
+**Clases de este OA:** [Clase 1](#cl-18377) · [Clase 2](#cl-18378) · [Clase 3](#cl-18379) · [Clase 4](#cl-18380) · [Clase 5](#cl-18381) · [Clase 6](#cl-18382)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX {#cl-18329}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX {#cl-18377}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar la multicausalidad de algunos procesos globales y locales del siglo xix y xx» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX.
@@ -249,9 +249,9 @@ Respuesta: Cuatro causas
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-hgcs-nm1-oad-03.md#cl-18328) · [Clase siguiente →](#cl-18330)
+[← Última clase del OA anterior](epja-hgcs-nm1-oad-03.md#cl-18376) · [Clase siguiente →](#cl-18378)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX {#cl-18330}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX {#cl-18378}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar la multicausalidad de algunos procesos globales y locales del siglo xix y xx» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX.
@@ -456,9 +456,9 @@ Respuesta: La ocupación chilena de Antofagasta en 1879
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18329) · [Clase siguiente →](#cl-18331)
+[← Clase anterior](#cl-18377) · [Clase siguiente →](#cl-18379)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX {#cl-18331}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX {#cl-18379}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar la multicausalidad de algunos procesos globales y locales del siglo xix y xx» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX.
@@ -663,9 +663,9 @@ Respuesta: 800 personas
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18330) · [Clase siguiente →](#cl-18332)
+[← Clase anterior](#cl-18378) · [Clase siguiente →](#cl-18380)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX {#cl-18332}
+### Clase 4 de 6: Practicar juntos con apoyo: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX {#cl-18380}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar la multicausalidad de algunos procesos globales y locales del siglo xix y xx» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX.
@@ -870,9 +870,9 @@ Respuesta: Que la ladera ya tenía un uso previo y que la familia llegó sin sab
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18331) · [Clase siguiente →](#cl-18333)
+[← Clase anterior](#cl-18379) · [Clase siguiente →](#cl-18381)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX {#cl-18333}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX {#cl-18381}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar la multicausalidad de algunos procesos globales y locales del siglo xix y xx» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX.
@@ -1077,9 +1077,9 @@ Respuesta: 3.000 habitantes
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18332) · [Clase siguiente →](#cl-18334)
+[← Clase anterior](#cl-18380) · [Clase siguiente →](#cl-18382)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX {#cl-18334}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX {#cl-18382}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar la multicausalidad de algunos procesos globales y locales del siglo xix y xx» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Evaluar la multicausalidad de algunos procesos globales y locales del siglo XIX y XX.
@@ -1284,7 +1284,7 @@ Respuesta: Cumple los criterios de varias causas y de reconocer lo que falta; le
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18333) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-05.md#cl-18335)
+[← Clase anterior](#cl-18381) · [Primera clase del OA siguiente →](epja-hgcs-nm1-oad-05.md#cl-18383)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.

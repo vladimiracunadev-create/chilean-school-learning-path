@@ -333,6 +333,10 @@ Estado: planes docentes generados por el proyecto desde los programas de estudio
 - **Lenguaje y Comunicación · EPJA Básica N3:** ver la sección «Para revisión de especialista» de su [guía](formacion-epja/lenguaje-comunicacion-epja-nb3.md).
 - **Matemática · EPJA Básica N3:** ver la sección «Para revisión de especialista» de su [guía](formacion-epja/matematica-epja-nb3.md).
 - **Ciencias Naturales · EPJA Básica N3:** ver la sección «Para revisión de especialista» de su [guía](formacion-epja/ciencias-naturales-epja-nb3.md).
+- **Lengua y Literatura · EPJA Media N2:** ver la sección «Para revisión de especialista» de su [guía](formacion-epja/lengua-literatura-epja-nm2.md).
+- **Matemática · EPJA Media N2:** ver la sección «Para revisión de especialista» de su [guía](formacion-epja/matematica-epja-nm2.md).
+- **Ciencias Naturales · EPJA Media N2:** ver la sección «Para revisión de especialista» de su [guía](formacion-epja/ciencias-naturales-epja-nm2.md).
+- **Educación Física y Salud · EPJA Media N1 y N2:** ver la sección «Para revisión de especialista» de su [guía](formacion-epja/educacion-fisica-salud-epja-nm1y2.md).
 <!-- /EPJA:rev -->
 
 <!-- EPJA:rev2 -->

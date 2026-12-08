@@ -42,9 +42,9 @@ Estos recursos asociados no constituyen una lista nacional obligatoria. Este rep
 ## Planificación clase a clase
 La dosificación responde a la amplitud y demanda cognitiva del OA. Intercala recuperación o amplía transferencia según evidencia, manteniendo el objetivo.
 
-**Clases de este OA:** [Clase 1](#cl-18587) · [Clase 2](#cl-18588) · [Clase 3](#cl-18589) · [Clase 4](#cl-18590) · [Clase 5](#cl-18591) · [Clase 6](#cl-18592)
+**Clases de este OA:** [Clase 1](#cl-18635) · [Clase 2](#cl-18636) · [Clase 3](#cl-18637) · [Clase 4](#cl-18638) · [Clase 5](#cl-18639) · [Clase 6](#cl-18640)
 
-### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Evaluar el proceso y comprueban resultados asociados a la regla aditiva {#cl-18587}
+### Clase 1 de 6: Partir de lo que ya se sabe y de la vida diaria: Evaluar el proceso y comprueban resultados asociados a la regla aditiva {#cl-18635}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar el proceso y comprueban resultados asociados a la regla aditiva» y lo conecte con su vida adulta; en esta clase: partir de lo que ya se sabe y de la vida diaria: Evaluar el proceso y comprueban resultados asociados a la regla aditiva.
@@ -250,9 +250,9 @@ Respuesta: 2/3
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Última clase del OA anterior](epja-mate-nm1-oad-14.md#cl-18586) · [Clase siguiente →](#cl-18588)
+[← Última clase del OA anterior](epja-mate-nm1-oad-14.md#cl-18634) · [Clase siguiente →](#cl-18636)
 
-### Clase 2 de 6: Reconocer la idea y su vocabulario: Evaluar el proceso y comprueban resultados asociados a la regla aditiva {#cl-18588}
+### Clase 2 de 6: Reconocer la idea y su vocabulario: Evaluar el proceso y comprueban resultados asociados a la regla aditiva {#cl-18636}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar el proceso y comprueban resultados asociados a la regla aditiva» y lo conecte con su vida adulta; en esta clase: reconocer la idea y su vocabulario: Evaluar el proceso y comprueban resultados asociados a la regla aditiva.
@@ -458,9 +458,9 @@ Respuesta: 2/3
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18587) · [Clase siguiente →](#cl-18589)
+[← Clase anterior](#cl-18635) · [Clase siguiente →](#cl-18637)
 
-### Clase 3 de 6: Ver cómo se hace, paso a paso: Evaluar el proceso y comprueban resultados asociados a la regla aditiva {#cl-18589}
+### Clase 3 de 6: Ver cómo se hace, paso a paso: Evaluar el proceso y comprueban resultados asociados a la regla aditiva {#cl-18637}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar el proceso y comprueban resultados asociados a la regla aditiva» y lo conecte con su vida adulta; en esta clase: ver cómo se hace, paso a paso: Evaluar el proceso y comprueban resultados asociados a la regla aditiva.
@@ -666,9 +666,9 @@ Respuesta: 3/4
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18588) · [Clase siguiente →](#cl-18590)
+[← Clase anterior](#cl-18636) · [Clase siguiente →](#cl-18638)
 
-### Clase 4 de 6: Practicar juntos con apoyo: Evaluar el proceso y comprueban resultados asociados a la regla aditiva {#cl-18590}
+### Clase 4 de 6: Practicar juntos con apoyo: Evaluar el proceso y comprueban resultados asociados a la regla aditiva {#cl-18638}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar el proceso y comprueban resultados asociados a la regla aditiva» y lo conecte con su vida adulta; en esta clase: practicar juntos con apoyo: Evaluar el proceso y comprueban resultados asociados a la regla aditiva.
@@ -874,9 +874,9 @@ Respuesta: 3/20
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18589) · [Clase siguiente →](#cl-18591)
+[← Clase anterior](#cl-18637) · [Clase siguiente →](#cl-18639)
 
-### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Evaluar el proceso y comprueban resultados asociados a la regla aditiva {#cl-18591}
+### Clase 5 de 6: Aplicar a una situación de trabajo, hogar o comunidad: Evaluar el proceso y comprueban resultados asociados a la regla aditiva {#cl-18639}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar el proceso y comprueban resultados asociados a la regla aditiva» y lo conecte con su vida adulta; en esta clase: aplicar a una situación de trabajo, hogar o comunidad: Evaluar el proceso y comprueban resultados asociados a la regla aditiva.
@@ -1082,9 +1082,9 @@ Respuesta: 19/100
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18590) · [Clase siguiente →](#cl-18592)
+[← Clase anterior](#cl-18638) · [Clase siguiente →](#cl-18640)
 
-### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Evaluar el proceso y comprueban resultados asociados a la regla aditiva {#cl-18592}
+### Clase 6 de 6: Revisar lo logrado y decidir los pasos siguientes: Evaluar el proceso y comprueban resultados asociados a la regla aditiva {#cl-18640}
 **Estado editorial:** Desarrollada con contenido específico.
 
 **Propósito docente:** Que cada persona avance en «evaluar el proceso y comprueban resultados asociados a la regla aditiva» y lo conecte con su vida adulta; en esta clase: revisar lo logrado y decidir los pasos siguientes: Evaluar el proceso y comprueban resultados asociados a la regla aditiva.
@@ -1290,7 +1290,7 @@ Respuesta: Error: contó dos veces lluvia-lluvia; el resultado es 7/10
 **Coordinación de roles profesionales:** El docente acuerda con cada persona los apoyos que necesita (lectura, ritmo, tiempos) y resguarda la privacidad de sus datos personales y laborales; el centro coordina horarios compatibles con trabajo y cuidado familiar, y la asistencia irregular se resuelve recuperando la clase, sin sancionar.
 
 
-[← Clase anterior](#cl-18591) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-16.md#cl-18593)
+[← Clase anterior](#cl-18639) · [Primera clase del OA siguiente →](epja-mate-nm1-oad-16.md#cl-18641)
 
 ## Evaluación integradora y realidad escolar
 Evalúa contenido, respuesta al verbo, evidencia o razonamiento y comunicación/revisión. Registra evidencia individual. La propuesta funciona con pizarra, cuaderno y materiales disponibles; la conectividad no es requisito. En cursos numerosos usa respuestas simultáneas, estaciones y grupos temporales. Considera diversidad lingüística, cultural, sensorial y motriz.
