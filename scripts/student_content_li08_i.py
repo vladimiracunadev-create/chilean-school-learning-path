@@ -52,7 +52,7 @@ L(
     ],
     D=[
         ex("¿Qué pregunta sobre la feria de un barrio admite que haya varias versiones? A) ¿Cuál es la historia verdadera de la feria? B) ¿Cómo recuerdan distintas personas su comienzo? C) ¿Quién se equivoca al contar cómo comenzó?", "B", "No supone que exista un solo relato."),
-        ex(f"Un afiche del grupo copia {cita(8, 'aymara', "Suma ist'asinsa")} y agrega: «consejo de nuestra entrevistada». La carpeta no dice que Berta lo haya dicho. ¿Qué corriges?", "Quitar la atribución a Berta y dejar la fuente de la fila", "La cita proviene del diccionario, no del testimonio."),
+        ex("Un afiche del grupo copia " + cita(8, "aymara", "Suma ist'asinsa") + " y agrega: «consejo de nuestra entrevistada». La carpeta no dice que Berta lo haya dicho. ¿Qué corriges?", "Quitar la atribución a Berta y dejar la fuente de la fila", "La cita proviene del diccionario, no del testimonio."),
     ],
     context=[ex("Tu grupo quiere investigar «las historias reservadas» de una comunidad porque suena interesante. ¿Qué propones? A) buscarlas en internet, donde seguramente alguien ya las habrá publicado B) cambiar a un tema que quieran compartir C) grabarlas sin avisar y no decir quién las contó para proteger a la persona", "B", "La curiosidad no autoriza el acceso.")],
     selfcheck=[
